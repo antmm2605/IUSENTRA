@@ -1,7 +1,7 @@
 # Obbligazioni in generale: disposizioni preliminari
 
-- ID: `ist-cc-obbligazioni-in-generale-disposizioni-preliminari` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-in-generale-disposizioni-preliminari` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1173 c.c., art. 1174 c.c., art. 1175 c.c..
 

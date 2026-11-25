@@ -1,7 +1,7 @@
 # Prova per testimoni
 
-- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.p.c., art. 245 c.p.c., art. 246 c.p.c., art. 247 c.p.c..
 

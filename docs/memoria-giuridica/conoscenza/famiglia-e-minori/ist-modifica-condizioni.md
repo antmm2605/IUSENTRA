@@ -1,6 +1,6 @@
 # Modifica delle condizioni di separazione o divorzio
 
-- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 10 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 10 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per la revisione dei provvedimenti con le forme del rito unitario della famiglia, oppure accordo con negoziazione assistita.

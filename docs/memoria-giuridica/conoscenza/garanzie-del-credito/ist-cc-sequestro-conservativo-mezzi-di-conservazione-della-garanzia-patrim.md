@@ -1,7 +1,7 @@
 # Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
 
-- ID: `ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2905 c.c., art. 2906 c.c..
 

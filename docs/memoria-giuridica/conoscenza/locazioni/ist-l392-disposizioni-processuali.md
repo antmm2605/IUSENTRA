@@ -1,7 +1,7 @@
 # Disposizioni processuali
 
-- ID: `ist-l392-disposizioni-processuali` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l392-disposizioni-processuali` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 45 l. 392/1978, art. 54 l. 392/1978, art. 55 l. 392/1978, art. 56 l. 392/1978.
 

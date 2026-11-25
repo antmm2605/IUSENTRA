@@ -1,7 +1,7 @@
-# Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali
+# Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
 
-- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2632 c.c., art. 2633 c.c., art. 2634 c.c., art. 2635 c.c..
 
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte di Cassazione — penale|31061/2026, pronuncia:Corte di Cassazione — penale|38636/2026, pronuncia:Corte costituzionale|437/2006, pronuncia:Corte di Cassazione — penale|19120/2026, pronuncia:Corte di Cassazione — penale|21310/2026, pronuncia:Corte di Cassazione — penale|33942/2026, pronuncia:Corte di Cassazione — penale|38856/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:ccii:17, norma:cpc:21, norma:cpc:413, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali» → «Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali»); ID invariato

@@ -1,7 +1,7 @@
 # Credito fondiario e alle opere pubbliche
 
-- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 38 d.lgs. 385/1993 (TUB), art. 39 d.lgs. 385/1993 (TUB), art. 40 d.lgs. 385/1993 (TUB), art. 40-bis d.lgs. 385/1993 (TUB).
 

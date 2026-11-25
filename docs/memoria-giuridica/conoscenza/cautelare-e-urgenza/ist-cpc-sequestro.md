@@ -1,7 +1,7 @@
-# Sequestro
+# Sequestro (c.p.c., artt. 670-687)
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte costituzionale|25/1992
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:323
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Sequestro» → «Sequestro (c.p.c., artt. 670-687)»); ID invariato

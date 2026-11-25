@@ -1,7 +1,7 @@
-# Recidiva, dell'abitualità e professionalità nel reato e della tendenza a delinquere
+# Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
 
-- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
 
@@ -39,7 +39,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- 266591).In coerenza con tale consolidato orientamento ermeneutico, la sentenzaimpugnata ha desunto la natura abituale della condotta, con argomentazioni nonmanifestamente illogiche, dai numerosi precedenti penali da cui è gravatol’imputato, considerandoli della stessa indole di quello oggetto del presentegiudizio ai sensi dell'art. 101 cod. pen., in tale nozione dovendosi ritenerericompresi non solo quelli che violano una medesima disposizione di legge, maanche quelli che, pur essendo previsti da testi normativi diversi, presentano neicasi concreti - per la natura dei fatti che li costituiscono o dei motivi che li hannodeterminati - caratteri fondamentali comuni (Sez. — _Corte di Cassazione — penale, sez. 7, n. 39924/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - pen., oggetto del capo2) e, rideterminata la pena in anni uno di reclusione ed euro 800,00 di multa, haconfermato nel resto la condanna di Luca Caporiccio in relazione al reato di cuiagli artt. 99 cod. pen., 2, 7 l. — _Corte di Cassazione — penale, sez. 1, n. 40587/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -54,9 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40677/2026, Corte costituzionale, n. 94/2023, Corte costituzionale, n. 418/1998, Corte costituzionale, n. 244/2022, Corte costituzionale, n. 531/2000, Corte di Cassazione — penale, sez. 7, n. 34041/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 7, n. 39924/2026, Corte di Cassazione — penale, sez. 4, n. 36027/2026.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 36027/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -72,6 +72,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 109 c.p. (Effetti della dichiarazione di abitualità, professionalità o tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `8aa18542dc60ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art109
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
+- Corte di Cassazione — penale, sez. 7, n. 39924/2026 (testo integrale) — versione `fcec28acb90b658f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739924O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40587/2026 (testo integrale) — versione `7b1520f78b46b5d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140587S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40415/2026 (testo integrale) — versione `641beab600d5b2cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140415S&rows=1&wt=json
 - Corte costituzionale, n. 154/2025 (testo integrale) — versione `cc1:f30cd659f84b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/154
@@ -86,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:dlgs206:33
+- r7 · 25/11/2026 13:31 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39924/2026

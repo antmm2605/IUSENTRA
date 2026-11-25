@@ -150,8 +150,7 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
 
 
 # --------------------------------------------------------------------------------------------- viste Markdown
-_STATI = {"verificata": "verificata", "verificata_norma_generale": "verificata (norma generale)",
-          "completa_norme_generali": "completa con norme generali", "lacune": "lacune",
+_STATI = {"verificata": "verificata", "completa_norme_generali": "completa con norme generali", "lacune": "lacune",
           "da_riesaminare": "da riesaminare"}
 
 
@@ -176,7 +175,7 @@ def pagina_scheda(s: dict[str, Any]) -> str:
     r = [f"# {s['titolo']}", "", f"- ID: `{s['id']}` · materia: {s['materia']} · revisione {s['revisione']} · "
          f"ultimo controllo {_data_it(s['ultimo_controllo'])}",
          f"- Stato: {_STATI.get(s['stato_verifica'], s['stato_verifica'])} · fonti dirette: {s['fonti_dirette']} · "
-         f"tipo di pagina: scheda di istituto generata (vista, non fonte primaria)", "", f"**Sintesi.** {s.get('sintesi', '')}", ""]
+         f"tipo di pagina: {'pagina di norma (articoli di una partizione del codice, non un istituto)' if s.get('tipo') == 'pagina_di_norma' else 'scheda di istituto generata'} (vista, non fonte primaria)", "", f"**Sintesi.** {s.get('sintesi', '')}", ""]
     d = s.get("descrizione") or {}
     if d.get("sinonimi") or d.get("situazioni"):
         r += ["## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)"]

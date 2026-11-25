@@ -1,7 +1,7 @@
 # Delitti contro l'industria e il commercio
 
-- ID: `ist-cp-delitti-contro-l-industria-e-il-commercio` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-industria-e-il-commercio` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 513 c.p., art. 513-bis c.p., art. 514 c.p., art. 515 c.p..
 

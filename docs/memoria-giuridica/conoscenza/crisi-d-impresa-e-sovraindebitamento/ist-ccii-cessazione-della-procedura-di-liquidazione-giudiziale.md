@@ -1,7 +1,7 @@
 # Cessazione della procedura di liquidazione giudiziale
 
-- ID: `ist-ccii-cessazione-della-procedura-di-liquidazione-giudiziale` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-cessazione-della-procedura-di-liquidazione-giudiziale` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 233 d.lgs. 14/2019 (CCII), art. 234 d.lgs. 14/2019 (CCII), art. 235 d.lgs. 14/2019 (CCII), art. 236 d.lgs. 14/2019 (CCII).
 

@@ -1,7 +1,7 @@
-# Mandato: disposizioni generali
+# Mandato: disposizioni generali (c.c., artt. 1703-1709)
 
-- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1703 c.c., art. 1704 c.c., art. 1705 c.c., art. 1706 c.c..
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13098/2025, pronuncia:Corte di Cassazione — civile|26545/2026, pronuncia:Corte di Cassazione — civile|27268/2026, pronuncia:Corte di Cassazione — penale|39659/2026, pronuncia:Corte di Cassazione — civile|26029/2026, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|29041/2026, pronuncia:Corte di Cassazione — civile|2961
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Mandato: disposizioni generali» → «Mandato: disposizioni generali (c.c., artt. 1703-1709)»); ID invariato

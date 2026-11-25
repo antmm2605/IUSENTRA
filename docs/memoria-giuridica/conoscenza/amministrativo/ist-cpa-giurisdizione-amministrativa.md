@@ -1,7 +1,7 @@
 # Giurisdizione amministrativa
 
-- ID: `ist-cpa-giurisdizione-amministrativa` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-giurisdizione-amministrativa` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 c.p.a., art. 8 c.p.a., art. 9 c.p.a., art. 10 c.p.a..
 

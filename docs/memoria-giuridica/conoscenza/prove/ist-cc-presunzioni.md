@@ -1,7 +1,7 @@
-# Presunzioni
+# Presunzioni (c.c., artt. 2727-2729)
 
-- ID: `ist-cc-presunzioni` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-presunzioni` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2727 c.c., art. 2728 c.c., art. 2729 c.c..
 
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|112/1970, pronuncia:Corte di Cassazione — civile|28472/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r4 · 25/11/2026 13:31 · titolo o materia cambiati («Presunzioni» → «Presunzioni (c.c., artt. 2727-2729)»); ID invariato

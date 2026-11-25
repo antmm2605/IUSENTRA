@@ -1,6 +1,6 @@
 # Decreto ingiuntivo per retribuzioni
 
-- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 17 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 17 · ultimo controllo 25/11/2026 13:31
 - Stato: verificata · fonti dirette: 35 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al tribunale in funzione di giudice del lavoro, con le buste paga; Tribunale in funzione di giudice del lavoro.

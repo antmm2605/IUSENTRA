@@ -1,7 +1,7 @@
 # Distribuzione della somma ricavata (espropriazione immobiliare)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 596 c.p.c., art. 597 c.p.c., art. 598 c.p.c..
 

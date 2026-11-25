@@ -1,7 +1,7 @@
 # Procedimento d'ingiunzione
 
-- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 7 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 633 c.p.c., art. 634 c.p.c., art. 635 c.p.c., art. 636 c.p.c..
 

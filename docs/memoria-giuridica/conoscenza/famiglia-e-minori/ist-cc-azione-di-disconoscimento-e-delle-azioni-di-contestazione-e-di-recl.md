@@ -1,7 +1,7 @@
-# Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio
+# Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
 
-- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.c., art. 245 c.c., art. 246 c.c., art. 247 c.c..
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis
+- r7 · 25/11/2026 13:31 · titolo o materia cambiati («Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio» → «Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio»); ID invariato

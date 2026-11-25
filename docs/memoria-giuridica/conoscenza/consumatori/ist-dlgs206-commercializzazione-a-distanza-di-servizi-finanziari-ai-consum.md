@@ -1,7 +1,7 @@
 # Commercializzazione a distanza di servizi finanziari ai consumatori
 
-- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59-bis d.lgs. 206/2005 (codice del consumo), art. 59-ter d.lgs. 206/2005 (codice del consumo), art. 59-quater d.lgs. 206/2005 (codice del consumo), art. 59-quinquies d.lgs. 206/2005 (codice del consumo).
 

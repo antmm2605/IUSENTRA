@@ -1,7 +1,7 @@
 # Sanzioni civili
 
-- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 185 c.p., art. 186 c.p., art. 187 c.p., art. 188 c.p..
 

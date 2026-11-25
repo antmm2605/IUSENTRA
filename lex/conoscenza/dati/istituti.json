@@ -929,6 +929,20 @@
      "citazione": "art. 703 c.p.c.",
      "rubrica": "Domande di reintegrazione e di manutenzione nel possesso",
      "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:1169",
+     "citazione": "art. 1169 c.c.",
+     "rubrica": "Reintegrazione contro l'acquirente consapevole dello spoglio",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cc:1170",
+     "citazione": "art. 1170 c.c.",
+     "rubrica": "Azione di manutenzione",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
     }
    ],
    "frase_esempio": "Il vicino ha cambiato la serratura del cancello e il mio cliente non può più entrare: cosa facciamo?",
@@ -942,6 +956,16 @@
     "Il vicino ha cambiato la serratura del cancello e non posso più entrare nel mio terreno.",
     "Mentre ero via mi hanno occupato il box e portato via le mie cose.",
     "Hanno chiuso con una sbarra la strada che usavo da sempre per arrivare a casa."
+   ],
+   "fonti_struttura": [
+    {
+     "atto": "cc",
+     "partizione": 137,
+     "percorso": "LIBRO TERZO DELLA PROPRIETÀ > TITOLO VIII DEL POSSESSO > CAPO III Delle azioni a difesa del possesso",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262",
+     "vigente_al": "25/11/2026",
+     "sha256_albero": "599bd148500526f3"
+    }
    ]
   },
   {
@@ -963,6 +987,20 @@
      "citazione": "art. 703 c.p.c.",
      "rubrica": "Domande di reintegrazione e di manutenzione nel possesso",
      "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:704",
+     "citazione": "art. 704 c.p.c.",
+     "rubrica": "Domande di provvedimento possessorio nel corso di giudizio petitorio",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:705",
+     "citazione": "art. 705 c.p.c.",
+     "rubrica": "Divieto di proporre giudizio petitorio",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
     }
    ],
    "frase_esempio": "Il vicino ci molesta nel passaggio sul fondo, possiamo agire in manutenzione?",
@@ -976,6 +1014,16 @@
     "Il vicino ogni tanto mette ostacoli sul passaggio che uso per arrivare al mio fondo.",
     "Il confinante scarica acqua sul mio terreno e mi impedisce di usarlo normalmente.",
     "Qualcuno continua a disturbare il mio uso del cortile anche se non me lo ha tolto."
+   ],
+   "fonti_struttura": [
+    {
+     "atto": "cpc",
+     "partizione": 113,
+     "percorso": "LIBRO QUARTO DEI PROCEDIMENTI SPECIALI > TITOLO I DEI PROCEDIMENTI SOMMARI > CAPO IV Dei procedimenti possessori",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443",
+     "vigente_al": "25/11/2026",
+     "sha256_albero": "7c5c46281b5f93d6"
+    }
    ]
   },
   {
@@ -4144,6 +4192,83 @@
      "citazione": "art. 5 l. 392/1978",
      "rubrica": "Inadempimento del conduttore",
      "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:657",
+     "citazione": "art. 657 c.p.c.",
+     "rubrica": "Intimazione di licenza e di sfratto per finita locazione",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:659",
+     "citazione": "art. 659 c.p.c.",
+     "rubrica": "Rapporto di locazione d'opera",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:660",
+     "citazione": "art. 660 c.p.c.",
+     "rubrica": "Forma dell'intimazione",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:661",
+     "citazione": "art. 661 c.p.c.",
+     "rubrica": "Giudice competente",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:662",
+     "citazione": "art. 662 c.p.c.",
+     "rubrica": "Mancata comparizione del locatore",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:664",
+     "citazione": "art. 664 c.p.c.",
+     "rubrica": "Pagamento dei canoni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:665",
+     "citazione": "art. 665 c.p.c.",
+     "rubrica": "Opposizione, provvedimenti del giudice",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:666",
+     "citazione": "art. 666 c.p.c.",
+     "rubrica": "Contestazione sull'ammontare dei canoni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:667",
+     "citazione": "art. 667 c.p.c.",
+     "rubrica": "Mutamento del rito",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:668",
+     "citazione": "art. 668 c.p.c.",
+     "rubrica": "Opposizione dopo la convalida",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "cpc:669",
+     "citazione": "art. 669 c.p.c.",
+     "rubrica": "Giudizio separato per il pagamento di canoni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
     }
    ],
    "frase_esempio": "L'inquilino non paga da quattro mesi: facciamo lo sfratto?",
@@ -4160,6 +4285,16 @@
     "L'inquilino non paga l'affitto da diversi mesi.",
     "Il conduttore paga sempre in ritardo e non versa le spese condominiali.",
     "Mi è arrivato uno sfratto perché sono indietro con l'affitto."
+   ],
+   "fonti_struttura": [
+    {
+     "atto": "cpc",
+     "partizione": 106,
+     "percorso": "LIBRO QUARTO DEI PROCEDIMENTI SPECIALI > TITOLO I DEI PROCEDIMENTI SOMMARI > CAPO II Del procedimento per convalida di sfratto",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443",
+     "vigente_al": "25/11/2026",
+     "sha256_albero": "7c5c46281b5f93d6"
+    }
    ]
   },
   {
@@ -4490,6 +4625,83 @@
      "citazione": "art. 135 d.lgs. 206/2005 (cod. consumo)",
      "rubrica": "(( (Onere della prova). ))",
      "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "dlgs206:129",
+     "citazione": "art. 129 d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Conformità dei beni al contratto",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:130",
+     "citazione": "art. 130 d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Obblighi del venditore e condotta del consumatore",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:131",
+     "citazione": "art. 131 d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Errata installazione dei beni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:132",
+     "citazione": "art. 132 d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Diritti dei terzi",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:134",
+     "citazione": "art. 134 d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Diritto di regresso",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:135bis",
+     "citazione": "art. 135-bis d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Rimedi",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:135ter",
+     "citazione": "art. 135-ter d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Riparazione o sostituzione",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:135quater",
+     "citazione": "art. 135-quater d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Riduzione del prezzo e risoluzione del contratto",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:135quinquies",
+     "citazione": "art. 135-quinquies d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Garanzie convenzionali",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:135sexies",
+     "citazione": "art. 135-sexies d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Carattere imperativo delle disposizioni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "dlgs206:135septies",
+     "citazione": "art. 135-septies d.lgs. 206/2005 (codice del consumo)",
+     "rubrica": "Tutela in base ad altre disposizioni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
     }
    ],
    "frase_esempio": "Il televisore comprato sei mesi fa si è rotto e il negozio rifiuta la riparazione: diritti del consumatore?",
@@ -4504,6 +4716,16 @@
     "Il televisore comprato da pochi mesi si è rotto e il negozio non vuole ripararlo.",
     "L'auto usata comprata dal concessionario ha un difetto al motore.",
     "Il prodotto che mi hanno consegnato è diverso da quello che avevo ordinato."
+   ],
+   "fonti_struttura": [
+    {
+     "atto": "dlgs206",
+     "partizione": 29,
+     "percorso": "Parte IV SICUREZZA E QUALITÀ > Titolo III GARANZIA LEGALE DI CONFORMITÀ E GARANZIE COMMERCIALI PER I BENI DI CONSUMO > Capo I Della vendita di beni",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206",
+     "vigente_al": "25/11/2026",
+     "sha256_albero": "99b6e80a733e060c"
+    }
    ]
   },
   {
@@ -6612,6 +6834,34 @@
      "citazione": "art. 141 d.lgs. 196/2003",
      "rubrica": "(( (Reclamo al Garante) ))",
      "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "privacy:142",
+     "citazione": "art. 142 d.lgs. 196/2003",
+     "rubrica": "Proposizione del reclamo",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "privacy:143",
+     "citazione": "art. 143 d.lgs. 196/2003",
+     "rubrica": "Decisione del reclamo",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "privacy:144",
+     "citazione": "art. 144 d.lgs. 196/2003",
+     "rubrica": "Segnalazioni",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
+    },
+    {
+     "chiave": "privacy:144bis",
+     "citazione": "art. 144-bis d.lgs. 196/2003",
+     "rubrica": "Revenge porn",
+     "stato_biblioteca": "vigente",
+     "da_struttura": true
     }
    ],
    "frase_esempio": "Un'azienda continua a chiamarmi per pubblicità dopo l'opposizione: reclamo al Garante?",
@@ -6624,6 +6874,16 @@
     "Un'azienda continua a chiamarmi per pubblicità anche dopo che mi sono opposto.",
     "Ho chiesto a una società di cancellare i miei dati e non mi ha risposto.",
     "Il mio datore di lavoro controlla la mia posta elettronica senza avermi informato."
+   ],
+   "fonti_struttura": [
+    {
+     "atto": "privacy",
+     "partizione": 44,
+     "percorso": "PARTE III TUTELA DELL'INTERESSATO E SANZIONI > TITOLO I TUTELA AMMINISTRATIVA E GIURISDIZIONALE CAPO 0.I (ALTERNATIVITÀ DELLE FORME DI TUTELA) > CAPO I TUTELA DINANZI AL GARANTE ...",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196",
+     "vigente_al": "25/11/2026",
+     "sha256_albero": "f294e004bf43a6f9"
+    }
    ]
   },
   {
@@ -7189,7 +7449,7 @@
   {
    "id": "cc_associazioni_e_delle_fondazioni",
    "materia": "persone ed enti",
-   "nome": "Associazioni e delle fondazioni",
+   "nome": "Associazioni e fondazioni",
    "regole": [],
    "norme": [
     {
@@ -7332,7 +7592,7 @@
   {
    "id": "cc_associazioni_non_riconosciute_e_dei_comitati",
    "materia": "persone ed enti",
-   "nome": "Associazioni non riconosciute e dei comitati",
+   "nome": "Associazioni non riconosciute e comitati",
    "regole": [],
    "norme": [
     {
@@ -7408,7 +7668,7 @@
   {
    "id": "cc_domicilio_e_della_residenza",
    "materia": "persone ed enti",
-   "nome": "Domicilio e della residenza",
+   "nome": "Domicilio e residenza",
    "regole": [],
    "norme": [
     {
@@ -7467,7 +7727,7 @@
   {
    "id": "cc_parentela_e_dell_affinita",
    "materia": "famiglia e minori",
-   "nome": "Parentela e dell'affinità",
+   "nome": "Parentela e affinità",
    "regole": [],
    "norme": [
     {
@@ -7753,7 +8013,7 @@
   {
    "id": "cc_diritti_e_dei_doveri_che_nascono_dal_matrimonio",
    "materia": "famiglia e minori",
-   "nome": "Diritti e dei doveri che nascono dal matrimonio",
+   "nome": "Diritti e doveri che nascono dal matrimonio",
    "regole": [],
    "norme": [
     {
@@ -7824,7 +8084,7 @@
   {
    "id": "cc_scioglimento_del_matrimonio_e_della_separazione_dei_coniugi",
    "materia": "famiglia e minori",
-   "nome": "Scioglimento del matrimonio e della separazione dei coniugi",
+   "nome": "Scioglimento del matrimonio e separazione dei coniugi",
    "regole": [],
    "norme": [
     {
@@ -8408,7 +8668,7 @@
   {
    "id": "cc_azione_di_disconoscimento_e_delle_azioni_di_contestazione_e_di_recl",
    "materia": "famiglia e minori",
-   "nome": "Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio",
+   "nome": "Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio",
    "regole": [],
    "norme": [
     {
@@ -8596,7 +8856,7 @@
   {
    "id": "cc_dichiarazione_giudiziale_della_paternita_e_della_maternita",
    "materia": "famiglia e minori",
-   "nome": "Dichiarazione giudiziale della paternità e della maternità",
+   "nome": "Dichiarazione giudiziale della paternità e maternità",
    "regole": [],
    "norme": [
     {
@@ -8916,7 +9176,7 @@
   {
    "id": "cc_tutore_e_del_protutore",
    "materia": "famiglia e minori",
-   "nome": "Tutore e del protutore",
+   "nome": "Tutore e protutore",
    "regole": [],
    "norme": [
     {
@@ -9188,7 +9448,7 @@
   {
    "id": "cc_affiliazione_e_dell_affidamento",
    "materia": "famiglia e minori",
-   "nome": "Affiliazione e dell'affidamento",
+   "nome": "Affiliazione e affidamento",
    "regole": [],
    "norme": [
     {
@@ -9328,7 +9588,7 @@
   {
    "id": "cc_interdizione_della_inabilitazione_e_della_incapacita_naturale",
    "materia": "famiglia e minori",
-   "nome": "Interdizione, della inabilitazione e della incapacità naturale",
+   "nome": "Interdizione, inabilitazione e incapacità naturale",
    "regole": [],
    "norme": [
     {
@@ -9464,7 +9724,7 @@
   {
    "id": "cc_alimenti",
    "materia": "famiglia e minori",
-   "nome": "Alimenti",
+   "nome": "Alimenti (c.c., artt. 433-448-bis)",
    "regole": [],
    "norme": [
     {
@@ -9588,7 +9848,7 @@
   {
    "id": "cc_apertura_della_successione_della_delazione_e_dell_acquisto_dell_ere",
    "materia": "successioni",
-   "nome": "Apertura della successione, della delazione e dell'acquisto dell'eredità",
+   "nome": "Apertura della successione, delazione e acquisto dell'eredità",
    "regole": [],
    "norme": [
     {
@@ -9653,7 +9913,7 @@
   {
    "id": "cc_indegnita",
    "materia": "successioni",
-   "nome": "Indegnità",
+   "nome": "Indegnità (c.c., artt. 463-466)",
    "regole": [],
    "norme": [
     {
@@ -9711,7 +9971,7 @@
   {
    "id": "cc_rappresentazione",
    "materia": "successioni",
-   "nome": "Rappresentazione",
+   "nome": "Rappresentazione (c.c., artt. 467-469)",
    "regole": [],
    "norme": [
     {
@@ -10707,7 +10967,7 @@
   {
    "id": "cc_pubblicazione_dei_testamenti_olografi_e_dei_testamenti_segreti",
    "materia": "successioni",
-   "nome": "Pubblicazione dei testamenti olografi e dei testamenti segreti",
+   "nome": "Pubblicazione dei testamenti olografi e testamenti segreti",
    "regole": [],
    "norme": [
     {
@@ -10759,7 +11019,7 @@
   {
    "id": "cc_istituzione_di_erede_e_dei_legati_disposizioni_generali",
    "materia": "successioni",
-   "nome": "Istituzione di erede e dei legati: disposizioni generali",
+   "nome": "Istituzione di erede e legati: disposizioni generali",
    "regole": [],
    "norme": [
     {
@@ -10843,7 +11103,7 @@
   {
    "id": "cc_legati",
    "materia": "successioni",
-   "nome": "Legati",
+   "nome": "Legati (c.c., artt. 649-673)",
    "regole": [],
    "norme": [
     {
@@ -11269,7 +11529,7 @@
   {
    "id": "cc_divisione_disposizioni_generali",
    "materia": "successioni",
-   "nome": "Divisione: disposizioni generali",
+   "nome": "Divisione: disposizioni generali (c.c., artt. 713-736)",
    "regole": [],
    "norme": [
     {
@@ -11436,7 +11696,7 @@
   {
    "id": "cc_collazione",
    "materia": "successioni",
-   "nome": "Collazione",
+   "nome": "Collazione (c.c., artt. 737-751)",
    "regole": [],
    "norme": [
     {
@@ -11613,7 +11873,7 @@
   {
    "id": "cc_effetti_della_divisione_e_della_garanzia_delle_quote",
    "materia": "successioni",
-   "nome": "Effetti della divisione e della garanzia delle quote",
+   "nome": "Effetti della divisione e garanzia delle quote",
    "regole": [],
    "norme": [
     {
@@ -11665,7 +11925,7 @@
   {
    "id": "cc_annullamento_e_della_rescissione_in_materia_di_divisione",
    "materia": "successioni",
-   "nome": "Annullamento e della rescissione in materia di divisione",
+   "nome": "Annullamento e rescissione in materia di divisione",
    "regole": [],
    "norme": [
     {
@@ -11811,7 +12071,7 @@
   {
    "id": "cc_donazioni_disposizioni_generali",
    "materia": "successioni",
-   "nome": "Donazioni: disposizioni generali",
+   "nome": "Donazioni: disposizioni generali (c.c., artt. 769-773)",
    "regole": [],
    "norme": [
     {
@@ -11940,7 +12200,7 @@
   {
    "id": "cc_forma_e_degli_effetti_della_donazione",
    "materia": "successioni",
-   "nome": "Forma e degli effetti della donazione",
+   "nome": "Forma e effetti della donazione",
    "regole": [],
    "norme": [
     {
@@ -12236,7 +12496,7 @@
   {
    "id": "cc_proprieta_disposizioni_generali",
    "materia": "diritti reali e condominio",
-   "nome": "Proprietà: disposizioni generali",
+   "nome": "Proprietà: disposizioni generali (c.c., artt. 832-839)",
    "regole": [],
    "norme": [
     {
@@ -12366,7 +12626,7 @@
   {
    "id": "cc_distanze_nelle_costruzioni_piantagioni_e_scavi_e_dei_muri_fossi_e_s",
    "materia": "diritti reali e condominio",
-   "nome": "Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi",
+   "nome": "Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi",
    "regole": [],
    "norme": [
     {
@@ -12563,7 +12823,7 @@
   {
    "id": "cc_luci_e_delle_vedute",
    "materia": "diritti reali e condominio",
-   "nome": "Luci e delle vedute",
+   "nome": "Luci e vedute",
    "regole": [],
    "norme": [
     {
@@ -12640,7 +12900,7 @@
   {
    "id": "cc_accessione_della_specificazione_dell_unione_e_della_commistione",
    "materia": "diritti reali e condominio",
-   "nome": "Accessione, della specificazione, dell'unione e della commistione",
+   "nome": "Accessione, specificazione, unione e commistione",
    "regole": [],
    "norme": [
     {
@@ -12806,7 +13066,7 @@
   {
    "id": "cc_superficie",
    "materia": "diritti reali e condominio",
-   "nome": "Superficie",
+   "nome": "Superficie (c.c., artt. 952-956)",
    "regole": [],
    "norme": [
     {
@@ -12865,7 +13125,7 @@
   {
    "id": "cc_usufrutto_disposizioni_generali",
    "materia": "diritti reali e condominio",
-   "nome": "Usufrutto: disposizioni generali",
+   "nome": "Usufrutto: disposizioni generali (c.c., artt. 978-980)",
    "regole": [],
    "norme": [
     {
@@ -13239,7 +13499,7 @@
   {
    "id": "cc_uso_e_dell_abitazione",
    "materia": "diritti reali e condominio",
-   "nome": "Uso e dell'abitazione",
+   "nome": "Uso e abitazione",
    "regole": [],
    "norme": [
     {
@@ -13992,7 +14252,7 @@
   {
    "id": "cc_possesso_disposizioni_generali",
    "materia": "possessorio",
-   "nome": "Possesso: disposizioni generali",
+   "nome": "Possesso: disposizioni generali (c.c., artt. 1140-1147)",
    "regole": [],
    "norme": [
     {
@@ -14069,7 +14329,7 @@
   {
    "id": "cc_diritti_e_degli_obblighi_del_possessore_nella_restituzione_della_co",
    "materia": "possessorio",
-   "nome": "Diritti e degli obblighi del possessore nella restituzione della cosa",
+   "nome": "Diritti e obblighi del possessore nella restituzione della cosa",
    "regole": [],
    "norme": [
     {
@@ -14186,7 +14446,7 @@
   {
    "id": "cc_usucapione",
    "materia": "possessorio",
-   "nome": "Usucapione",
+   "nome": "Usucapione (c.c., artt. 1158-1167)",
    "regole": [],
    "norme": [
     {
@@ -14276,53 +14536,6 @@
     "Coltivo da più di vent'anni un pezzo di terreno che al catasto è del vicino.",
     "Mio nonno ha posseduto la casa per una vita senza atto: posso diventarne proprietario?",
     "Ho comprato un terreno con atto trascritto, ma il venditore non era il proprietario."
-   ]
-  },
-  {
-   "id": "cc_azioni_a_difesa_del_possesso",
-   "materia": "possessorio",
-   "nome": "Azioni a difesa del possesso",
-   "regole": [],
-   "norme": [
-    {
-     "chiave": "cc:1168",
-     "citazione": "art. 1168 c.c.",
-     "rubrica": "Azione di reintegrazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cc:1169",
-     "citazione": "art. 1169 c.c.",
-     "rubrica": "Reintegrazione contro l'acquirente consapevole dello spoglio",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cc:1170",
-     "citazione": "art. 1170 c.c.",
-     "rubrica": "Azione di manutenzione",
-     "stato_biblioteca": "vigente"
-    }
-   ],
-   "origine": "struttura",
-   "fonte_struttura": {
-    "atto": "cc",
-    "partizione": 137,
-    "percorso": "LIBRO TERZO DELLA PROPRIETÀ > TITOLO VIII DEL POSSESSO > CAPO III Delle azioni a difesa del possesso",
-    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262",
-    "vigente_al": "25/11/2026",
-    "sha256_albero": "599bd148500526f3"
-   },
-   "sinonimi": [
-    "azione possessoria",
-    "azione di reintegrazione",
-    "azione di spoglio",
-    "azione di manutenzione",
-    "turbativa del possesso"
-   ],
-   "situazioni": [
-    "Il vicino ha cambiato il lucchetto del cancello e non posso più passare.",
-    "Mentre ero via mi hanno occupato il magazzino e cambiato la serratura.",
-    "Il confinante continua a parcheggiare sul mio viale e a disturbare il mio uso."
    ]
   },
   {
@@ -14713,7 +14926,7 @@
   {
    "id": "cc_novazione",
    "materia": "obbligazioni",
-   "nome": "Novazione",
+   "nome": "Novazione (c.c., artt. 1230-1235)",
    "regole": [],
    "norme": [
     {
@@ -14777,7 +14990,7 @@
   {
    "id": "cc_remissione",
    "materia": "obbligazioni",
-   "nome": "Remissione",
+   "nome": "Remissione (c.c., artt. 1236-1240)",
    "regole": [],
    "norme": [
     {
@@ -14835,7 +15048,7 @@
   {
    "id": "cc_compensazione",
    "materia": "obbligazioni",
-   "nome": "Compensazione",
+   "nome": "Compensazione (c.c., artt. 1241-1252)",
    "regole": [],
    "norme": [
     {
@@ -15065,7 +15278,7 @@
   {
    "id": "cc_delegazione_dell_espromissione_e_dell_accollo",
    "materia": "obbligazioni",
-   "nome": "Delegazione, dell'espromissione e dell'accollo",
+   "nome": "Delegazione, espromissione e accollo",
    "regole": [],
    "norme": [
     {
@@ -16356,7 +16569,7 @@
   {
    "id": "cc_simulazione",
    "materia": "contratti",
-   "nome": "Simulazione",
+   "nome": "Simulazione (c.c., artt. 1414-1417)",
    "regole": [],
    "norme": [
     {
@@ -16410,7 +16623,7 @@
   {
    "id": "cc_incapacita",
    "materia": "contratti",
-   "nome": "Incapacità",
+   "nome": "Incapacità (c.c., artt. 1425-1426)",
    "regole": [],
    "norme": [
     {
@@ -16662,7 +16875,7 @@
   {
    "id": "cc_vendita_disposizioni_generali",
    "materia": "contratti",
-   "nome": "Vendita: disposizioni generali",
+   "nome": "Vendita: disposizioni generali (c.c., artt. 1470-1475)",
    "regole": [],
    "norme": [
     {
@@ -17129,7 +17342,7 @@
   {
    "id": "cc_permuta",
    "materia": "contratti",
-   "nome": "Permuta",
+   "nome": "Permuta (c.c., artt. 1552-1555)",
    "regole": [],
    "norme": [
     {
@@ -17181,7 +17394,7 @@
   {
    "id": "cc_somministrazione",
    "materia": "contratti",
-   "nome": "Somministrazione",
+   "nome": "Somministrazione (c.c., artt. 1559-1570)",
    "regole": [],
    "norme": [
     {
@@ -17282,7 +17495,7 @@
   {
    "id": "cc_locazione_disposizioni_generali",
    "materia": "locazioni",
-   "nome": "Locazione: disposizioni generali",
+   "nome": "Locazione: disposizioni generali (c.c., artt. 1571-1606)",
    "regole": [],
    "norme": [
     {
@@ -17568,7 +17781,7 @@
   {
    "id": "cc_affitto_disposizioni_generali",
    "materia": "locazioni",
-   "nome": "Affitto: disposizioni generali",
+   "nome": "Affitto: disposizioni generali (c.c., artt. 1615-1627)",
    "regole": [],
    "norme": [
     {
@@ -17803,7 +18016,7 @@
   {
    "id": "cc_appalto",
    "materia": "contratti",
-   "nome": "Appalto",
+   "nome": "Appalto (c.c., artt. 1655-1677-bis)",
    "regole": [],
    "norme": [
     {
@@ -18127,7 +18340,7 @@
   {
    "id": "cc_mandato_disposizioni_generali",
    "materia": "contratti",
-   "nome": "Mandato: disposizioni generali",
+   "nome": "Mandato: disposizioni generali (c.c., artt. 1703-1709)",
    "regole": [],
    "norme": [
     {
@@ -18517,7 +18730,7 @@
   {
    "id": "cc_mediazione",
    "materia": "contratti",
-   "nome": "Mediazione",
+   "nome": "Mediazione (c.c., artt. 1754-1765)",
    "regole": [],
    "norme": [
     {
@@ -18749,7 +18962,7 @@
   {
    "id": "cc_comodato",
    "materia": "contratti",
-   "nome": "Comodato",
+   "nome": "Comodato (c.c., artt. 1803-1812)",
    "regole": [],
    "norme": [
     {
@@ -18838,7 +19051,7 @@
   {
    "id": "cc_mutuo",
    "materia": "contratti",
-   "nome": "Mutuo",
+   "nome": "Mutuo (c.c., artt. 1813-1822)",
    "regole": [],
    "norme": [
     {
@@ -19275,7 +19488,7 @@
   {
    "id": "cc_assicurazione_disposizioni_generali",
    "materia": "contratti",
-   "nome": "Assicurazione: disposizioni generali",
+   "nome": "Assicurazione: disposizioni generali (c.c., artt. 1882-1903)",
    "regole": [],
    "norme": [
     {
@@ -19635,7 +19848,7 @@
   {
    "id": "cc_fideiussione_disposizioni_generali",
    "materia": "contratti",
-   "nome": "Fideiussione: disposizioni generali",
+   "nome": "Fideiussione: disposizioni generali (c.c., artt. 1936-1943)",
    "regole": [],
    "norme": [
     {
@@ -19872,7 +20085,7 @@
   {
    "id": "cc_transazione",
    "materia": "contratti",
-   "nome": "Transazione",
+   "nome": "Transazione (c.c., artt. 1965-1976)",
    "regole": [],
    "norme": [
     {
@@ -20621,7 +20834,7 @@
   {
    "id": "cc_imprenditore",
    "materia": "società e impresa",
-   "nome": "Imprenditore",
+   "nome": "Imprenditore (c.c., artt. 2082-2093)",
    "regole": [],
    "norme": [
     {
@@ -20799,7 +21012,7 @@
   {
    "id": "cc_diritti_e_degli_obblighi_delle_parti",
    "materia": "lavoro",
-   "nome": "Diritti e degli obblighi delle parti",
+   "nome": "Diritti e obblighi delle parti",
    "regole": [],
    "norme": [
     {
@@ -20919,7 +21132,7 @@
   {
    "id": "cc_previdenza_e_dell_assistenza",
    "materia": "lavoro",
-   "nome": "Previdenza e dell'assistenza",
+   "nome": "Previdenza e assistenza",
    "regole": [],
    "norme": [
     {
@@ -21099,7 +21312,7 @@
   {
    "id": "cc_tirocinio",
    "materia": "lavoro",
-   "nome": "Tirocinio",
+   "nome": "Tirocinio (c.c., artt. 2130-2134)",
    "regole": [],
    "norme": [
     {
@@ -22419,7 +22632,7 @@
   {
    "id": "cc_conferimenti",
    "materia": "società e impresa",
-   "nome": "Conferimenti",
+   "nome": "Conferimenti (c.c., artt. 2342-2345)",
    "regole": [],
    "norme": [
     {
@@ -22667,7 +22880,7 @@
   {
    "id": "cc_assemblea",
    "materia": "società e impresa",
-   "nome": "Assemblea",
+   "nome": "Assemblea (c.c., artt. 2363-2379-ter)",
    "regole": [],
    "norme": [
     {
@@ -22817,7 +23030,7 @@
   {
    "id": "cc_amministrazione_e_del_controllo_disposizioni_generali",
    "materia": "società e impresa",
-   "nome": "Amministrazione e del controllo: disposizioni generali",
+   "nome": "Amministrazione e controllo: disposizioni generali",
    "regole": [],
    "norme": [
     {
@@ -23162,7 +23375,7 @@
   {
    "id": "cc_bilancio",
    "materia": "società e impresa",
-   "nome": "Bilancio",
+   "nome": "Bilancio (c.c., artt. 2423-2435-ter)",
    "regole": [],
    "norme": [
     {
@@ -23598,7 +23811,7 @@
   {
    "id": "cc_conferimenti_e_delle_quote",
    "materia": "società e impresa",
-   "nome": "Conferimenti e delle quote",
+   "nome": "Conferimenti e quote",
    "regole": [],
    "norme": [
     {
@@ -23705,7 +23918,7 @@
   {
    "id": "cc_amministrazione_della_societa_e_dei_controlli",
    "materia": "società e impresa",
-   "nome": "Amministrazione della società e dei controlli",
+   "nome": "Amministrazione della società e controlli",
    "regole": [],
    "norme": [
     {
@@ -24097,7 +24310,7 @@
   {
    "id": "cc_trasformazione",
    "materia": "società e impresa",
-   "nome": "Trasformazione",
+   "nome": "Trasformazione (c.c., artt. 2498-2500-novies)",
    "regole": [],
    "norme": [
     {
@@ -24576,7 +24789,7 @@
   {
    "id": "cc_azienda_disposizioni_generali",
    "materia": "società e impresa",
-   "nome": "Azienda: disposizioni generali",
+   "nome": "Azienda: disposizioni generali (c.c., artt. 2555-2562)",
    "regole": [],
    "norme": [
     {
@@ -24653,7 +24866,7 @@
   {
    "id": "cc_ditta_e_dell_insegna",
    "materia": "società e impresa",
-   "nome": "Ditta e dell'insegna",
+   "nome": "Ditta e insegna",
    "regole": [],
    "norme": [
     {
@@ -24716,7 +24929,7 @@
   {
    "id": "cc_marchio",
    "materia": "società e impresa",
-   "nome": "Marchio",
+   "nome": "Marchio (c.c., artt. 2569-2574)",
    "regole": [],
    "norme": [
     {
@@ -24916,7 +25129,7 @@
   {
    "id": "cc_falsita",
    "materia": "penale",
-   "nome": "Falsità",
+   "nome": "Falsità (c.c., artt. 2621-2625)",
    "regole": [],
    "norme": [
     {
@@ -25031,7 +25244,7 @@
   {
    "id": "cc_altri_illeciti_delle_circostanze_attenuanti_e_delle_misure_di_sicur",
    "materia": "penale",
-   "nome": "Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali",
+   "nome": "Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali",
    "regole": [],
    "norme": [
     {
@@ -25352,7 +25565,7 @@
   {
    "id": "cc_prove_disposizioni_generali",
    "materia": "prove",
-   "nome": "Prove: disposizioni generali",
+   "nome": "Prove: disposizioni generali (c.c., artt. 2697-2698)",
    "regole": [],
    "norme": [
     {
@@ -25604,7 +25817,7 @@
   {
    "id": "cc_presunzioni",
    "materia": "prove",
-   "nome": "Presunzioni",
+   "nome": "Presunzioni (c.c., artt. 2727-2729)",
    "regole": [],
    "norme": [
     {
@@ -25649,7 +25862,7 @@
   {
    "id": "cc_confessione",
    "materia": "prove",
-   "nome": "Confessione",
+   "nome": "Confessione (c.c., artt. 2730-2735)",
    "regole": [],
    "norme": [
     {
@@ -25763,7 +25976,7 @@
   {
    "id": "cc_responsabilita_patrimoniale_delle_cause_di_prelazione_e_della_conse",
    "materia": "garanzie del credito",
-   "nome": "Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali",
+   "nome": "Responsabilità patrimoniale, cause di prelazione e conservazione della garanzia patrimoniale: disposizioni generali",
    "regole": [],
    "norme": [
     {
@@ -25821,7 +26034,7 @@
   {
    "id": "cc_privilegi_disposizioni_generali",
    "materia": "garanzie del credito",
-   "nome": "Privilegi: disposizioni generali",
+   "nome": "Privilegi: disposizioni generali (c.c., artt. 2745-2750)",
    "regole": [],
    "norme": [
     {
@@ -26087,7 +26300,7 @@
   {
    "id": "cc_pegno_disposizioni_generali",
    "materia": "garanzie del credito",
-   "nome": "Pegno: disposizioni generali",
+   "nome": "Pegno: disposizioni generali (c.c., artt. 2784-2785)",
    "regole": [],
    "norme": [
     {
@@ -26237,7 +26450,7 @@
   {
    "id": "cc_ipoteche_disposizioni_generali",
    "materia": "garanzie del credito",
-   "nome": "Ipoteche: disposizioni generali",
+   "nome": "Ipoteche: disposizioni generali (c.c., artt. 2808-2816)",
    "regole": [],
    "norme": [
     {
@@ -26432,7 +26645,7 @@
   {
    "id": "cc_iscrizione",
    "materia": "garanzie del credito",
-   "nome": "Iscrizione",
+   "nome": "Iscrizione (c.c., artt. 2827-2846)",
    "regole": [],
    "norme": [
     {
@@ -26785,7 +26998,7 @@
   {
    "id": "cc_espropriazione_disposizioni_generali",
    "materia": "esecuzione",
-   "nome": "Espropriazione: disposizioni generali",
+   "nome": "Espropriazione: disposizioni generali (c.c., artt. 2910-2911)",
    "regole": [],
    "norme": [
     {
@@ -26894,7 +27107,7 @@
   {
    "id": "cc_effetti_della_vendita_forzata_e_dell_assegnazione",
    "materia": "esecuzione",
-   "nome": "Effetti della vendita forzata e dell'assegnazione",
+   "nome": "Effetti della vendita forzata e assegnazione",
    "regole": [],
    "norme": [
     {
@@ -27076,7 +27289,7 @@
   {
    "id": "cc_prescrizione_disposizioni_generali",
    "materia": "prescrizione e decadenza",
-   "nome": "Prescrizione: disposizioni generali",
+   "nome": "Prescrizione: disposizioni generali (c.c., artt. 2934-2940)",
    "regole": [],
    "norme": [
     {
@@ -27452,7 +27665,7 @@
   {
    "id": "cc_decadenza",
    "materia": "prescrizione e decadenza",
-   "nome": "Decadenza",
+   "nome": "Decadenza (c.c., artt. 2964-2969)",
    "regole": [],
    "norme": [
     {
@@ -27517,7 +27730,7 @@
   {
    "id": "cpc_giurisdizione_e_della_competenza_in_generale",
    "materia": "civile ordinario",
-   "nome": "Giurisdizione e della competenza in generale",
+   "nome": "Giurisdizione e competenza in generale",
    "regole": [],
    "norme": [
     {
@@ -27836,7 +28049,7 @@
   {
    "id": "cpc_difetto_di_giurisdizione_della_incompetenza_e_della_litispendenza",
    "materia": "civile ordinario",
-   "nome": "Difetto di giurisdizione, della incompetenza e della litispendenza",
+   "nome": "Difetto di giurisdizione, incompetenza e litispendenza",
    "regole": [],
    "norme": [
     {
@@ -27889,7 +28102,7 @@
   {
    "id": "cpc_astensione_della_ricusazione_e_della_responsabilita_dei_giudici",
    "materia": "civile ordinario",
-   "nome": "Astensione, della ricusazione e della responsabilità dei giudici",
+   "nome": "Astensione, ricusazione e responsabilità dei giudici",
    "regole": [],
    "norme": [
     {
@@ -27941,7 +28154,7 @@
   {
    "id": "cpc_consulente_tecnico_del_custode_e_degli_altri_ausiliari_del_giudice",
    "materia": "civile ordinario",
-   "nome": "Consulente tecnico, del custode e degli altri ausiliari del giudice",
+   "nome": "Consulente tecnico, custode e altri ausiliari del giudice",
    "regole": [],
    "norme": [
     {
@@ -28018,7 +28231,7 @@
   {
    "id": "cpc_parti",
    "materia": "civile ordinario",
-   "nome": "Parti",
+   "nome": "Parti (c.p.c., artt. 75-81)",
    "regole": [],
    "norme": [
     {
@@ -28088,7 +28301,7 @@
   {
    "id": "cpc_difensori",
    "materia": "civile ordinario",
-   "nome": "Difensori",
+   "nome": "Difensori (c.p.c., artt. 82-87)",
    "regole": [],
    "norme": [
     {
@@ -28420,7 +28633,7 @@
   {
    "id": "cpc_comunicazioni_e_delle_notificazioni",
    "materia": "civile ordinario",
-   "nome": "Comunicazioni e delle notificazioni",
+   "nome": "Comunicazioni e notificazioni",
    "regole": [],
    "norme": [
     {
@@ -28793,7 +29006,7 @@
   {
    "id": "cpc_nomina_e_delle_indagini_del_consulente_tecnico",
    "materia": "prove",
-   "nome": "Nomina e delle indagini del consulente tecnico",
+   "nome": "Nomina e indagini del consulente tecnico",
    "regole": [],
    "norme": [
     {
@@ -29017,7 +29230,7 @@
   {
    "id": "cpc_riconoscimento_e_della_verificazione_della_scrittura_privata",
    "materia": "prove",
-   "nome": "Riconoscimento e della verificazione della scrittura privata",
+   "nome": "Riconoscimento e verificazione della scrittura privata",
    "regole": [],
    "norme": [
     {
@@ -29157,7 +29370,7 @@
   {
    "id": "cpc_confessione_giudiziale_e_dell_interrogatorio_formale",
    "materia": "prove",
-   "nome": "Confessione giudiziale e dell'interrogatorio formale",
+   "nome": "Confessione giudiziale e interrogatorio formale",
    "regole": [],
    "norme": [
     {
@@ -29427,7 +29640,7 @@
   {
    "id": "cpc_ispezioni_delle_riproduzioni_meccaniche_e_degli_esperimenti",
    "materia": "prove",
-   "nome": "Ispezioni, delle riproduzioni meccaniche e degli esperimenti",
+   "nome": "Ispezioni, riproduzioni meccaniche e esperimenti",
    "regole": [],
    "norme": [
     {
@@ -29723,7 +29936,7 @@
   {
    "id": "cpc_esecutorieta_e_della_notificazione_delle_sentenze",
    "materia": "civile ordinario",
-   "nome": "Esecutorietà e della notificazione delle sentenze",
+   "nome": "Esecutorietà e notificazione delle sentenze",
    "regole": [],
    "norme": [
     {
@@ -29776,7 +29989,7 @@
   {
    "id": "cpc_correzione_delle_sentenze_e_delle_ordinanze",
    "materia": "civile ordinario",
-   "nome": "Correzione delle sentenze e delle ordinanze",
+   "nome": "Correzione delle sentenze e ordinanze",
    "regole": [],
    "norme": [
     {
@@ -30423,7 +30636,7 @@
   {
    "id": "cpc_provvedimenti_impugnabili_e_dei_ricorsi",
    "materia": "impugnazioni civili",
-   "nome": "Provvedimenti impugnabili e dei ricorsi",
+   "nome": "Provvedimenti impugnabili e ricorsi",
    "regole": [],
    "norme": [
     {
@@ -30547,7 +30760,7 @@
   {
    "id": "cpc_procedimento_e_dei_provvedimenti",
    "materia": "impugnazioni civili",
-   "nome": "Procedimento e dei provvedimenti",
+   "nome": "Procedimento e provvedimenti",
    "regole": [],
    "norme": [
     {
@@ -31357,7 +31570,7 @@
   {
    "id": "cpc_procedimento_disposizioni_comuni_al_giudizio_di_primo_grado",
    "materia": "famiglia e minori",
-   "nome": "Procedimento: disposizioni comuni al giudizio di primo grado",
+   "nome": "Procedimento: disposizioni comuni al giudizio di primo grado (c.p.c., artt. 473-bis.11-473-bis.29)",
    "regole": [],
    "norme": [
     {
@@ -31973,7 +32186,7 @@
   {
    "id": "cpc_modi_e_delle_forme_dell_espropriazione_forzata_in_generale",
    "materia": "esecuzione",
-   "nome": "Modi e delle forme dell'espropriazione forzata in generale",
+   "nome": "Modi e forme dell'espropriazione forzata in generale",
    "regole": [],
    "norme": [
     {
@@ -32172,7 +32385,7 @@
   {
    "id": "cpc_vendita_e_dell_assegnazione",
    "materia": "esecuzione",
-   "nome": "Vendita e dell'assegnazione",
+   "nome": "Vendita e assegnazione",
    "regole": [],
    "norme": [
     {
@@ -32450,7 +32663,7 @@
   {
    "id": "cpc_assegnazione_e_della_vendita_espropriazione_mobiliare_presso_il_de",
    "materia": "esecuzione",
-   "nome": "Assegnazione e della vendita (espropriazione mobiliare presso il debitore)",
+   "nome": "Assegnazione e vendita (espropriazione mobiliare presso il debitore)",
    "regole": [],
    "norme": [
     {
@@ -32605,7 +32818,7 @@
   {
    "id": "cpc_assegnazione_e_della_vendita_espropriazione_presso_terzi",
    "materia": "esecuzione",
-   "nome": "Assegnazione e della vendita (espropriazione presso terzi)",
+   "nome": "Assegnazione e vendita (espropriazione presso terzi)",
    "regole": [],
    "norme": [
     {
@@ -32771,7 +32984,7 @@
   {
    "id": "cpc_vendita_e_dell_assegnazione_disposizioni_generali",
    "materia": "esecuzione",
-   "nome": "Vendita e dell'assegnazione: disposizioni generali",
+   "nome": "Vendita e assegnazione: disposizioni generali",
    "regole": [],
    "norme": [
     {
@@ -33262,7 +33475,7 @@
   {
    "id": "cpc_sospensione_del_processo_sospensione_e_dell_estinzione_del_process",
    "materia": "esecuzione",
-   "nome": "Sospensione del processo (sospensione e dell'estinzione del processo)",
+   "nome": "Sospensione del processo (sospensione e estinzione del processo)",
    "regole": [],
    "norme": [
     {
@@ -33332,7 +33545,7 @@
   {
    "id": "cpc_estinzione_del_processo_sospensione_e_dell_estinzione_del_processo",
    "materia": "esecuzione",
-   "nome": "Estinzione del processo (sospensione e dell'estinzione del processo)",
+   "nome": "Estinzione del processo (sospensione e estinzione del processo)",
    "regole": [],
    "norme": [
     {
@@ -33555,113 +33768,6 @@
    ]
   },
   {
-   "id": "cpc_procedimento_per_convalida_di_sfratto",
-   "materia": "locazioni",
-   "nome": "Procedimento per convalida di sfratto",
-   "regole": [],
-   "norme": [
-    {
-     "chiave": "cpc:657",
-     "citazione": "art. 657 c.p.c.",
-     "rubrica": "Intimazione di licenza e di sfratto per finita locazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:658",
-     "citazione": "art. 658 c.p.c.",
-     "rubrica": "Intimazione di sfratto per morosità",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:659",
-     "citazione": "art. 659 c.p.c.",
-     "rubrica": "Rapporto di locazione d'opera",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:660",
-     "citazione": "art. 660 c.p.c.",
-     "rubrica": "Forma dell'intimazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:661",
-     "citazione": "art. 661 c.p.c.",
-     "rubrica": "Giudice competente",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:662",
-     "citazione": "art. 662 c.p.c.",
-     "rubrica": "Mancata comparizione del locatore",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:663",
-     "citazione": "art. 663 c.p.c.",
-     "rubrica": "Mancata comparizione o mancata opposizione dell'intimato",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:664",
-     "citazione": "art. 664 c.p.c.",
-     "rubrica": "Pagamento dei canoni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:665",
-     "citazione": "art. 665 c.p.c.",
-     "rubrica": "Opposizione, provvedimenti del giudice",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:666",
-     "citazione": "art. 666 c.p.c.",
-     "rubrica": "Contestazione sull'ammontare dei canoni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:667",
-     "citazione": "art. 667 c.p.c.",
-     "rubrica": "Mutamento del rito",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:668",
-     "citazione": "art. 668 c.p.c.",
-     "rubrica": "Opposizione dopo la convalida",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:669",
-     "citazione": "art. 669 c.p.c.",
-     "rubrica": "Giudizio separato per il pagamento di canoni",
-     "stato_biblioteca": "vigente"
-    }
-   ],
-   "origine": "struttura",
-   "fonte_struttura": {
-    "atto": "cpc",
-    "partizione": 106,
-    "percorso": "LIBRO QUARTO DEI PROCEDIMENTI SPECIALI > TITOLO I DEI PROCEDIMENTI SOMMARI > CAPO II Del procedimento per convalida di sfratto",
-    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443",
-    "vigente_al": "25/11/2026",
-    "sha256_albero": "7c5c46281b5f93d6"
-   },
-   "sinonimi": [
-    "sfratto per morosità",
-    "sfratto per finita locazione",
-    "licenza per finita locazione",
-    "convalida di sfratto",
-    "intimazione di sfratto"
-   ],
-   "situazioni": [
-    "L'inquilino non paga l'affitto da mesi e voglio riavere la casa.",
-    "Il contratto di locazione è scaduto e il conduttore non se ne va.",
-    "Ho ricevuto un'intimazione di sfratto ma ho già pagato una parte degli arretrati."
-   ]
-  },
-  {
    "id": "cpc_procedimenti_cautelari_in_generale",
    "materia": "cautelare e urgenza",
    "nome": "Procedimenti cautelari in generale",
@@ -33770,7 +33876,7 @@
   {
    "id": "cpc_sequestro",
    "materia": "cautelare e urgenza",
-   "nome": "Sequestro",
+   "nome": "Sequestro (c.p.c., artt. 670-687)",
    "regole": [],
    "norme": [
     {
@@ -33933,53 +34039,6 @@
     "La banca mi ha segnalato ingiustamente in centrale rischi e non ottengo più prestiti.",
     "Il fornitore unico ha interrotto le forniture e la mia azienda rischia di fermarsi.",
     "Hanno pubblicato online contenuti che mi danneggiano e voglio farli togliere subito."
-   ]
-  },
-  {
-   "id": "cpc_procedimenti_possessori",
-   "materia": "possessorio",
-   "nome": "Procedimenti possessori",
-   "regole": [],
-   "norme": [
-    {
-     "chiave": "cpc:703",
-     "citazione": "art. 703 c.p.c.",
-     "rubrica": "Domande di reintegrazione e di manutenzione nel possesso",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:704",
-     "citazione": "art. 704 c.p.c.",
-     "rubrica": "Domande di provvedimento possessorio nel corso di giudizio petitorio",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "cpc:705",
-     "citazione": "art. 705 c.p.c.",
-     "rubrica": "Divieto di proporre giudizio petitorio",
-     "stato_biblioteca": "vigente"
-    }
-   ],
-   "origine": "struttura",
-   "fonte_struttura": {
-    "atto": "cpc",
-    "partizione": 113,
-    "percorso": "LIBRO QUARTO DEI PROCEDIMENTI SPECIALI > TITOLO I DEI PROCEDIMENTI SOMMARI > CAPO IV Dei procedimenti possessori",
-    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443",
-    "vigente_al": "25/11/2026",
-    "sha256_albero": "7c5c46281b5f93d6"
-   },
-   "sinonimi": [
-    "azione di reintegrazione",
-    "azione di manutenzione",
-    "spoglio",
-    "turbativa del possesso",
-    "ricorso possessorio"
-   ],
-   "situazioni": [
-    "Il vicino ha cambiato il lucchetto del cancello e non posso più passare.",
-    "Mi hanno occupato il box auto che uso da anni.",
-    "Il vicino mi disturba continuamente nell'uso del cortile comune."
    ]
   },
   {
@@ -34261,7 +34320,7 @@
   {
    "id": "cpc_arbitri",
    "materia": "arbitrato",
-   "nome": "Arbitri",
+   "nome": "Arbitri (c.p.c., artt. 809-815)",
    "regole": [],
    "norme": [
     {
@@ -34471,7 +34530,7 @@
   {
    "id": "cpc_lodo",
    "materia": "arbitrato",
-   "nome": "Lodo",
+   "nome": "Lodo (c.p.c., artt. 820-826)",
    "regole": [],
    "norme": [
     {
@@ -35465,7 +35524,7 @@
   {
    "id": "cp_imputabilita",
    "materia": "penale",
-   "nome": "Imputabilita",
+   "nome": "Imputabilita (c.p., artt. 85-98)",
    "regole": [],
    "norme": [
     {
@@ -35576,7 +35635,7 @@
   {
    "id": "cp_recidiva_dell_abitualita_e_professionalita_nel_reato_e_della_tenden",
    "materia": "penale",
-   "nome": "Recidiva, dell'abitualità e professionalità nel reato e della tendenza a delinquere",
+   "nome": "Recidiva, abitualità e professionalità nel reato e tendenza a delinquere",
    "regole": [],
    "norme": [
     {
@@ -35750,7 +35809,7 @@
   {
    "id": "cp_persona_offesa_dal_reato_reo_e_della_persona_offesa_dal_reato",
    "materia": "penale",
-   "nome": "Persona offesa dal reato (reo e della persona offesa dal reato)",
+   "nome": "Persona offesa dal reato (reo e persona offesa dal reato)",
    "regole": [],
    "norme": [
     {
@@ -36733,7 +36792,7 @@
   {
    "id": "cp_peculato",
    "materia": "penale",
-   "nome": "Peculato",
+   "nome": "Peculato (c.p., art. 314)",
    "regole": [],
    "norme": [
     {
@@ -37436,7 +37495,7 @@
   {
    "id": "cp_calunnia",
    "materia": "penale",
-   "nome": "Calunnia",
+   "nome": "Calunnia (c.p., art. 368)",
    "regole": [],
    "norme": [
     {
@@ -37603,7 +37662,7 @@
   {
    "id": "cp_evasione",
    "materia": "penale",
-   "nome": "Evasione",
+   "nome": "Evasione (c.p., art. 385)",
    "regole": [],
    "norme": [
     {
@@ -39595,7 +39654,7 @@
   {
    "id": "cp_omicidio",
    "materia": "penale",
-   "nome": "Omicidio",
+   "nome": "Omicidio (c.p., artt. 575-576)",
    "regole": [],
    "norme": [
     {
@@ -40311,7 +40370,7 @@
   {
    "id": "cp_minaccia",
    "materia": "penale",
-   "nome": "Minaccia",
+   "nome": "Minaccia (c.p., art. 612)",
    "regole": [],
    "norme": [
     {
@@ -40752,7 +40811,7 @@
   {
    "id": "cp_furto",
    "materia": "penale",
-   "nome": "Furto",
+   "nome": "Furto (c.p., art. 624)",
    "regole": [],
    "norme": [
     {
@@ -40834,7 +40893,7 @@
   {
    "id": "cp_rapina",
    "materia": "penale",
-   "nome": "Rapina",
+   "nome": "Rapina (c.p., art. 628)",
    "regole": [],
    "norme": [
     {
@@ -40868,7 +40927,7 @@
   {
    "id": "cp_estorsione",
    "materia": "penale",
-   "nome": "Estorsione",
+   "nome": "Estorsione (c.p., art. 629)",
    "regole": [],
    "norme": [
     {
@@ -40936,7 +40995,7 @@
   {
    "id": "cp_danneggiamento",
    "materia": "penale",
-   "nome": "Danneggiamento",
+   "nome": "Danneggiamento (c.p., art. 635)",
    "regole": [],
    "norme": [
     {
@@ -41099,7 +41158,7 @@
   {
    "id": "cp_truffa",
    "materia": "penale",
-   "nome": "Truffa",
+   "nome": "Truffa (c.p., art. 640)",
    "regole": [],
    "norme": [
     {
@@ -41202,7 +41261,7 @@
   {
    "id": "cp_ricettazione",
    "materia": "penale",
-   "nome": "Ricettazione",
+   "nome": "Ricettazione (c.p., art. 648)",
    "regole": [],
    "norme": [
     {
@@ -41235,7 +41294,7 @@
   {
    "id": "cp_riciclaggio",
    "materia": "penale",
-   "nome": "Riciclaggio",
+   "nome": "Riciclaggio (c.p., art. 648-bis)",
    "regole": [],
    "norme": [
     {
@@ -41513,7 +41572,7 @@
   {
    "id": "cpp_competenza_disposizione_generale",
    "materia": "procedura penale",
-   "nome": "Competenza: disposizione generale",
+   "nome": "Competenza: disposizione generale (c.p.p., art. 4)",
    "regole": [],
    "norme": [
     {
@@ -41873,7 +41932,7 @@
   {
    "id": "cpp_imputato",
    "materia": "procedura penale",
-   "nome": "Imputato",
+   "nome": "Imputato (c.p.p., artt. 60-73)",
    "regole": [],
    "norme": [
     {
@@ -42215,7 +42274,7 @@
   {
    "id": "cpp_difensore",
    "materia": "procedura penale",
-   "nome": "Difensore",
+   "nome": "Difensore (c.p.p., artt. 96-108)",
    "regole": [],
    "norme": [
     {
@@ -42321,7 +42380,7 @@
   {
    "id": "cpp_atti_disposizioni_generali",
    "materia": "procedura penale",
-   "nome": "Atti: disposizioni generali",
+   "nome": "Atti: disposizioni generali (c.p.p., artt. 109-124)",
    "regole": [],
    "norme": [
     {
@@ -42469,7 +42528,7 @@
   {
    "id": "cpp_notificazioni",
    "materia": "procedura penale",
-   "nome": "Notificazioni",
+   "nome": "Notificazioni (c.p.p., artt. 148-171)",
    "regole": [],
    "norme": [
     {
@@ -42705,7 +42764,7 @@
   {
    "id": "cpp_nullita",
    "materia": "procedura penale",
-   "nome": "Nullità",
+   "nome": "Nullità (c.p.p., artt. 177-186)",
    "regole": [],
    "norme": [
     {
@@ -42793,7 +42852,7 @@
   {
    "id": "cpp_testimonianza",
    "materia": "procedura penale",
-   "nome": "Testimonianza",
+   "nome": "Testimonianza (c.p.p., artt. 194-207)",
    "regole": [],
    "norme": [
     {
@@ -42917,7 +42976,7 @@
   {
    "id": "cpp_perizia",
    "materia": "procedura penale",
-   "nome": "Perizia",
+   "nome": "Perizia (c.p.p., artt. 220-233)",
    "regole": [],
    "norme": [
     {
@@ -43034,7 +43093,7 @@
   {
    "id": "cpp_documenti",
    "materia": "procedura penale",
-   "nome": "Documenti",
+   "nome": "Documenti (c.p.p., artt. 234-243)",
    "regole": [],
    "norme": [
     {
@@ -43134,7 +43193,7 @@
   {
    "id": "cpp_perquisizioni",
    "materia": "procedura penale",
-   "nome": "Perquisizioni",
+   "nome": "Perquisizioni (c.p.p., artt. 247-252-bis)",
    "regole": [],
    "norme": [
     {
@@ -43204,7 +43263,7 @@
   {
    "id": "cpp_sequestri",
    "materia": "procedura penale",
-   "nome": "Sequestri",
+   "nome": "Sequestri (c.p.p., artt. 253-265)",
    "regole": [],
    "norme": [
     {
@@ -45653,7 +45712,7 @@
   {
    "id": "cpp_dibattimento",
    "materia": "procedura penale",
-   "nome": "Dibattimento",
+   "nome": "Dibattimento (c.p.p., artt. 559-567)",
    "regole": [],
    "norme": [
     {
@@ -45733,7 +45792,7 @@
   {
    "id": "cpp_impugnazioni_disposizioni_generali",
    "materia": "procedura penale",
-   "nome": "Impugnazioni: disposizioni generali",
+   "nome": "Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)",
    "regole": [],
    "norme": [
     {
@@ -46299,7 +46358,7 @@
   {
    "id": "cpp_revisione",
    "materia": "procedura penale",
-   "nome": "Revisione",
+   "nome": "Revisione (c.p.p., artt. 629-647)",
    "regole": [],
    "norme": [
     {
@@ -46446,7 +46505,7 @@
   {
    "id": "cpp_giudicato",
    "materia": "procedura penale",
-   "nome": "Giudicato",
+   "nome": "Giudicato (c.p.p., artt. 648-654)",
    "regole": [],
    "norme": [
     {
@@ -49099,118 +49158,6 @@
    ]
   },
   {
-   "id": "dlgs206_vendita_di_beni",
-   "materia": "consumatori",
-   "nome": "Vendita di beni",
-   "regole": [],
-   "norme": [
-    {
-     "chiave": "codcons:128",
-     "citazione": "art. 128 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Ambito di applicazione e definizioni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:129",
-     "citazione": "art. 129 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Conformità dei beni al contratto",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:130",
-     "citazione": "art. 130 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Obblighi del venditore e condotta del consumatore",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:131",
-     "citazione": "art. 131 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Errata installazione dei beni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:132",
-     "citazione": "art. 132 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Diritti dei terzi",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "codcons:133",
-     "citazione": "art. 133 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Responsabilità del venditore",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:134",
-     "citazione": "art. 134 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Diritto di regresso",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "codcons:135",
-     "citazione": "art. 135 d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Onere della prova",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:135bis",
-     "citazione": "art. 135-bis d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Rimedi",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:135ter",
-     "citazione": "art. 135-ter d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Riparazione o sostituzione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:135quater",
-     "citazione": "art. 135-quater d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Riduzione del prezzo e risoluzione del contratto",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:135quinquies",
-     "citazione": "art. 135-quinquies d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Garanzie convenzionali",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:135sexies",
-     "citazione": "art. 135-sexies d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Carattere imperativo delle disposizioni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "dlgs206:135septies",
-     "citazione": "art. 135-septies d.lgs. 206/2005 (codice del consumo)",
-     "rubrica": "Tutela in base ad altre disposizioni",
-     "stato_biblioteca": "vigente"
-    }
-   ],
-   "origine": "struttura",
-   "fonte_struttura": {
-    "atto": "dlgs206",
-    "partizione": 29,
-    "percorso": "Parte IV SICUREZZA E QUALITÀ > Titolo III GARANZIA LEGALE DI CONFORMITÀ E GARANZIE COMMERCIALI PER I BENI DI CONSUMO > Capo I Della vendita di beni",
-    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206",
-    "vigente_al": "25/11/2026",
-    "sha256_albero": "99b6e80a733e060c"
-   },
-   "sinonimi": [
-    "garanzia legale di conformità",
-    "difetto di conformità",
-    "garanzia del venditore",
-    "errata installazione"
-   ],
-   "situazioni": [
-    "Il telefono nuovo ha smesso di funzionare dopo pochi mesi e il negozio dice di rivolgermi al produttore.",
-    "La cucina montata dal venditore è stata installata male.",
-    "L'auto usata comprata in concessionaria ha difetti che non mi avevano detto."
-   ]
-  },
-  {
    "id": "dlgs206_contratti_di_fornitura_di_contenuto_digitale_e_di_servizi_digi",
    "materia": "consumatori",
    "nome": "Contratti di fornitura di contenuto digitale e di servizi digitali",
@@ -49746,7 +49693,7 @@
   {
    "id": "ccii_competenza_procedimento_per_la_regolazione_giudiziale_della_crisi",
    "materia": "crisi d'impresa e sovraindebitamento",
-   "nome": "Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)",
+   "nome": "Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)",
    "regole": [],
    "norme": [
     {
@@ -49809,7 +49756,7 @@
   {
    "id": "ccii_iniziativa_per_l_accesso_agli_strumenti_di_regolazione_della_cris",
    "materia": "crisi d'impresa e sovraindebitamento",
-   "nome": "Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale",
+   "nome": "Iniziativa per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale",
    "regole": [],
    "norme": [
     {
@@ -49854,7 +49801,7 @@
   {
    "id": "ccii_procedimento_unitario_per_l_accesso_agli_strumenti_di_regolazione",
    "materia": "crisi d'impresa e sovraindebitamento",
-   "nome": "Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale",
+   "nome": "Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale",
    "regole": [],
    "norme": [
     {
@@ -50595,7 +50542,7 @@
   {
    "id": "ccii_strumenti_di_regolazione_della_crisi_e_dell_insolvenza_delle_soci",
    "materia": "crisi d'impresa e sovraindebitamento",
-   "nome": "Strumenti di regolazione della crisi e dell'insolvenza delle società",
+   "nome": "Strumenti di regolazione della crisi e insolvenza delle società",
    "regole": [],
    "norme": [
     {
@@ -51214,7 +51161,7 @@
   {
    "id": "ccii_accertamento_del_passivo_e_dei_diritti_dei_terzi_sui_beni_compres",
    "materia": "crisi d'impresa e sovraindebitamento",
-   "nome": "Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale",
+   "nome": "Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale",
    "regole": [],
    "norme": [
     {
@@ -52647,7 +52594,7 @@
   {
    "id": "tuf_svolgimento_dei_servizi_e_delle_attivita",
    "materia": "bancario e finanziario",
-   "nome": "Svolgimento dei servizi e delle attività",
+   "nome": "Svolgimento dei servizi e attività",
    "regole": [],
    "norme": [
     {
@@ -52736,7 +52683,7 @@
   {
    "id": "tuf_disciplina_dell_offerta_fuori_sede_e_della_vigilanza_sui_consulent",
    "materia": "bancario e finanziario",
-   "nome": "Disciplina dell'offerta fuori sede e della vigilanza sui consulenti finanziari",
+   "nome": "Disciplina dell'offerta fuori sede e vigilanza sui consulenti finanziari",
    "regole": [],
    "norme": [
     {
@@ -52963,7 +52910,7 @@
   {
    "id": "privacy_principi",
    "materia": "privacy",
-   "nome": "Principi",
+   "nome": "Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)",
    "regole": [],
    "norme": [
     {
@@ -53283,62 +53230,6 @@
    "situazioni": [
     "Un giornale online ha pubblicato il mio nome e dettagli sulla mia salute in un articolo.",
     "Sono giornalista e una persona di cui ho scritto vuole sapere da chi ho avuto le informazioni."
-   ]
-  },
-  {
-   "id": "privacy_tutela_dinanzi_al_garante",
-   "materia": "privacy",
-   "nome": "Tutela dinanzi al garante",
-   "regole": [],
-   "norme": [
-    {
-     "chiave": "privacy:141",
-     "citazione": "art. 141 d.lgs. 196/2003",
-     "rubrica": "Reclamo al Garante",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "privacy:142",
-     "citazione": "art. 142 d.lgs. 196/2003",
-     "rubrica": "Proposizione del reclamo",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "privacy:143",
-     "citazione": "art. 143 d.lgs. 196/2003",
-     "rubrica": "Decisione del reclamo",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "privacy:144",
-     "citazione": "art. 144 d.lgs. 196/2003",
-     "rubrica": "Segnalazioni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "privacy:144bis",
-     "citazione": "art. 144-bis d.lgs. 196/2003",
-     "rubrica": "Revenge porn",
-     "stato_biblioteca": "vigente"
-    }
-   ],
-   "origine": "struttura",
-   "fonte_struttura": {
-    "atto": "privacy",
-    "partizione": 44,
-    "percorso": "PARTE III TUTELA DELL'INTERESSATO E SANZIONI > TITOLO I TUTELA AMMINISTRATIVA E GIURISDIZIONALE CAPO 0.I (ALTERNATIVITÀ DELLE FORME DI TUTELA) > CAPO I TUTELA DINANZI AL GARANTE ...",
-    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196",
-    "vigente_al": "25/11/2026",
-    "sha256_albero": "f294e004bf43a6f9"
-   },
-   "sinonimi": [
-    "reclamo al Garante privacy",
-    "segnalazione al Garante",
-    "ricorso al Garante"
-   ],
-   "situazioni": [
-    "Ho chiesto più volte la cancellazione dei miei dati a un'azienda e non mi rispondono: posso rivolgermi al Garante?",
-    "Il condominio pubblica in bacheca i nomi dei morosi e vorrei segnalarlo."
    ]
   },
   {
@@ -55117,7 +55008,7 @@
   {
    "id": "dlgs165_giurisdizione",
    "materia": "pubblico impiego",
-   "nome": "Giurisdizione",
+   "nome": "Giurisdizione (d.lgs. 165/2001, artt. 63-66)",
    "regole": [],
    "norme": [
     {
@@ -55249,7 +55140,7 @@
   {
    "id": "dlgs546_parti_e_della_loro_rappresentanza_e_assistenza_in_giudizio",
    "materia": "tributario",
-   "nome": "Parti e della loro rappresentanza e assistenza in giudizio",
+   "nome": "Parti e loro rappresentanza e assistenza in giudizio",
    "regole": [],
    "norme": [
     {

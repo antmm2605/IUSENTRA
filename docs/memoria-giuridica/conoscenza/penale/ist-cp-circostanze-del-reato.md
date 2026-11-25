@@ -1,7 +1,7 @@
 # Circostanze del reato
 
-- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59 c.p., art. 60 c.p., art. 61 c.p., art. 61-bis c.p..
 

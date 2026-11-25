@@ -181,3 +181,17 @@ def test_blocchi_norma_generale_incostituzionale_caso_concreto():
         if s["stato_verifica"] == "verificata":
             for k in ("termini", "giudice_rito"):
                 assert any(v.get("etichetta") != generatore.ETICHETTA_GENERALE for v in s["sezioni"][k]["voci"]), (i.id, k)
+
+
+def test_pagine_di_norma_non_vanno_a_lex_e_doppioni_fusi():
+    from lex.conoscenza import consultazione, generatore
+
+    ids = {i.id for i in carica()[1]}
+    assert not {"privacy_tutela_dinanzi_al_garante", "cpc_procedimento_per_convalida_di_sfratto",
+                "dlgs206_vendita_di_beni", "cpc_procedimenti_possessori"} & ids
+    nomi = [i.nome for i in carica()[1] if i.origine == "struttura"]
+    assert not any(re.search(r"\be (?:della|delle|degli|dei|del|dell')\b", n) for n in nomi if "(" not in n[:3])
+    ist = next(i for i in carica()[1] if i.id == "cc_comodato")
+    assert generatore.genera_scheda(ist)["tipo"] == "pagina_di_norma"
+    s = consultazione.scheda_per_regola("ricorso_tributario")
+    assert s is None or s.get("tipo") != "pagina_di_norma"

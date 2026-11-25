@@ -1,7 +1,7 @@
-# Rapina
+# Rapina (c.p., art. 628)
 
-- ID: `ist-cp-rapina` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-rapina` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 628 c.p..
 
@@ -64,3 +64,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|3/2026, pronuncia:Corte costituzionale|45/2026, pronuncia:Corte di Cassazione — penale|39570/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:31 · titolo o materia cambiati («Rapina» → «Rapina (c.p., art. 628)»); ID invariato

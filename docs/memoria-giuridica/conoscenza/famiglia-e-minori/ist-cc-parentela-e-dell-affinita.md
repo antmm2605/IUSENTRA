@@ -1,7 +1,7 @@
-# Parentela e dell'affinità
+# Parentela e affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
 
@@ -24,6 +24,7 @@
 
 ## Termini
 - Il locatore che abbia ottenuto la disponibilità dell'immobile per uno dei motivi previsti dall'articolo 29 e che, nel termine di sei mesi dall'avvenuta consegna, non abbia adibito l'immobile ad abitazione propria, del coniuge o dei parenti entro il secondo grado in linea retta, o non abbia adibito l'immobile ad esercizio in proprio di una delle attività indicate all'articolo 27, ovvero non abbia rispettato i termini della concessione o quelli del piano comunale di intervento per quanto attiene l'inizio dei lavori di demolizione, ricostruzione, ristrutturazione o restauro dell'immobile ovvero, in caso di immobili adibiti ad esercizio di albergo, pensione o locanda, non abbia completato i lavori di ricostruzione nel termine stabilito dal Ministero del turismo e dello spettacolo, è tenuto, se il conduttore lo richiede, al ripristino del contratto, salvi i diritti acquistati da terzi in buon — _art. 31 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- Il conduttore ha diritto ad una ulteriore indennità pari all'importo di quelle rispettivamente sopra previste qualora l'immobile venga, da chiunque, adibito all'esercizio della stessa attività o di attività incluse nella medesima tabella merceologica che siano affini a quella già esercitata dal conduttore uscente ed ove il nuovo esercizio venga iniziato entro un anno dalla cessazione del precedente. — _art. 34 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -59,6 +60,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 77 c.c. (Limite della parentela) — testo vigente, aggiornamento archivio n.d., versione `9f529368fdcd407e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art77
 - art. 78 c.c. (Affinità) — testo vigente, aggiornamento archivio n.d., versione `fd9808b19d0037f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art78
 - art. 31 l. 392/1978 (Sanzioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `6e80d801ea9917c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art31
+- art. 34 l. 392/1978 (Indennità per la perdita dell'avviamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `2438a4d4b5abfeda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art34
 - Corte costituzionale, n. 183/2023 (testo integrale) — versione `cc1:70abaf7053d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/183
 - Corte costituzionale, n. 16/2026 (testo integrale) — versione `cc1:fd9ba27d5208` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/16
 
@@ -68,3 +70,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:l392:31, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
+- r6 · 25/11/2026 13:31 · fonti cambiate: norma:l392:34

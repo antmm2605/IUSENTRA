@@ -1,7 +1,7 @@
 # Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
 
-- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 

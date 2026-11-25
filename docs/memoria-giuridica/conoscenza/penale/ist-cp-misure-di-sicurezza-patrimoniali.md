@@ -1,7 +1,7 @@
 # Misure di sicurezza patrimoniali
 
-- ID: `ist-cp-misure-di-sicurezza-patrimoniali` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-misure-di-sicurezza-patrimoniali` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.p., art. 237 c.p., art. 238 c.p., art. 239 c.p..
 

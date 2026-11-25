@@ -1,7 +1,7 @@
 # Controllo delle frontiere, respingimento ed espulsione
 
-- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 286/1998, art. 10-bis d.lgs. 286/1998, art. 10-ter d.lgs. 286/1998, art. 10-quater d.lgs. 286/1998.
 

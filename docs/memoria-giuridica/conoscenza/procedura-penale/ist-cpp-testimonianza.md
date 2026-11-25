@@ -1,7 +1,7 @@
-# Testimonianza
+# Testimonianza (c.p.p., artt. 194-207)
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..
 
@@ -98,3 +98,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
+- r7 · 25/11/2026 13:31 · titolo o materia cambiati («Testimonianza» → «Testimonianza (c.p.p., artt. 194-207)»); ID invariato

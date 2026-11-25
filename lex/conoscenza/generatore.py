@@ -746,6 +746,9 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         contenuto["struttura"] = ist.extra["fonte_struttura"]
     return {
         "id": ist.id_scheda, "istituto": ist.id, "materia": ist.materia, "titolo": ist.nome,
+        # Le partizioni ricavate dai codici senza regola di Lex sono pagine di norma (vista per articoli), non istituti:
+        # Lex non le usa come scheda dell'istituto.
+        "tipo": "pagina_di_norma" if ist.origine == "struttura" and not ist.regole else "istituto",
         "regole": list(ist.regole), "pipeline": PIPELINE, **contenuto,
         "fonti_dirette": len(fonti), "sezioni_compilate": len(sezioni) - len(mancanti),
         "sezioni_mancanti": mancanti, "stato_verifica": stato_verifica(sezioni, lacune, ricerca, senza_nozione,

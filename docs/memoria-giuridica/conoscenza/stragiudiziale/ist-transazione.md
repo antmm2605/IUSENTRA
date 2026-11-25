@@ -1,6 +1,6 @@
 # Transazione
 
-- ID: `ist-transazione` · materia: stragiudiziale · revisione 7 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-transazione` · materia: stragiudiziale · revisione 7 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** contratto di transazione per iscritto.

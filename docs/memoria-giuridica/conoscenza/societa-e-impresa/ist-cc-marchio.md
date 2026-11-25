@@ -1,7 +1,7 @@
-# Marchio
+# Marchio (c.c., artt. 2569-2574)
 
-- ID: `ist-cc-marchio` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-marchio` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2569 c.c., art. 2570 c.c., art. 2571 c.c., art. 2572 c.c..
 
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5866/2024, pronuncia:Corte di Cassazione — civile|21954/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Marchio» → «Marchio (c.c., artt. 2569-2574)»); ID invariato

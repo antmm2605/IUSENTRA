@@ -1,7 +1,7 @@
-# Dichiarazione giudiziale della paternità e della maternità
+# Dichiarazione giudiziale della paternità e maternità
 
-- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 8 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 269 c.c., art. 270 c.c., art. 273 c.c., art. 274 c.c..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, pronuncia:Corte di Cassazione — civile|3539/2026
 - r7 · 25/11/2026 13:22 · fonti cambiate: norma:cpc:473bis, norma:cpc:20, norma:cpc:21
+- r8 · 25/11/2026 13:31 · titolo o materia cambiati («Dichiarazione giudiziale della paternità e della maternità» → «Dichiarazione giudiziale della paternità e maternità»); ID invariato

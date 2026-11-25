@@ -1,7 +1,7 @@
-# Imputabilita
+# Imputabilita (c.p., artt. 85-98)
 
-- ID: `ist-cp-imputabilita` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-imputabilita` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 85 c.p., art. 86 c.p., art. 87 c.p., art. 88 c.p..
 
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|586/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Imputabilita» → «Imputabilita (c.p., artt. 85-98)»); ID invariato

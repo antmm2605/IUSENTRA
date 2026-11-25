@@ -1,7 +1,7 @@
-# Previdenza e dell'assistenza
+# Previdenza e assistenza
 
-- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2114 c.c., art. 2115 c.c., art. 2116 c.c., art. 2117 c.c..
 
@@ -20,8 +20,8 @@
 - L'imprenditore è responsabile del versamento del contributo, anche per la parte che è a carico del prestatore di lavoro, salvo il diritto di rivalsa secondo le leggi speciali. — _art. 2115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Le segnalazioni di cui al comma 1 sono inviate: a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarità di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010 ; b) dall'Istituto nazionale della previdenza sociale, dall'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro e dall'Agenzia delle entrate-Riscossione, entro sessanta giorni decorrenti dal verificarsi delle condizioni o dal superamento degli importi indicati nel medesimo comma 1. — _art. 25-novies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- La transazione conclusa nell'ambito degli accordi di ristrutturazione è risolta di diritto se il debitore non esegue integralmente, entro sessanta giorni dalle scadenze previste, i pagamenti dovuti alle agenzie fiscali , alle regioni e agli enti locali e agli enti gestori di forme di previdenza, assistenza e assicurazioni obbligatorie. — _art. 63 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Le disposizioni di cui al presente titolo non si applicano: a) alle procedure presso sistemi di trattamento dei reclami dei consumatori gestiti dal professionista; b) ai servizi non economici d'interesse generale; c) alle controversie fra professionisti; d) alla negoziazione diretta tra consumatore e professionista; e) ai tentativi di conciliazione giudiziale per la composizione della controversia nel corso di un procedimento giudiziario riguardante la controversia stessa; f) alle procedure avviate da un professionista nei confronti di un consumatore; g) ai servizi di assistenza sanitaria, prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici; h) agli organismi pubblici di istruzione superiore o di formazione continua. — _art. 141 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Le disposizioni delle Sezioni da I a IV del presente Capo non si applicano ai contratti: a) per i servizi sociali, compresi gli alloggi popolari, l'assistenza all'infanzia e il sostegno alle famiglie e alle persone temporaneamente o permanentemente in stato di bisogno, ivi compresa l'assistenza a lungo termine; b) di assistenza sanitaria, per i servizi prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, ivi compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici, sia essa fornita o meno attraverso le strutture di assistenza sanitaria; c) di attività di azzardo che implicano una posta di valore pecuniario in giochi di fortuna, comprese le lotterie, i giochi d'azzardo nei casinò e le scommesse; d) di servizi finanziari non contemplati dalla sezione II-bis - parte III - titolo III - cap — _art. 47 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - È nullo qualsiasi patto diretto ad eludere gli obblighi relativi alla previdenza o all'assistenza. — _art. 2115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -68,8 +68,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2115 c.c. (Contribuzioni) — testo vigente, aggiornamento archivio n.d., versione `e6d959b73573c2d0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2115
 - art. 2116 c.c. (Prestazioni) — testo vigente, aggiornamento archivio n.d., versione `5004595a215641dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2116
 - art. 2117 c.c. (Fondi speciali per la previdenza e l'assistenza) — testo vigente, aggiornamento archivio n.d., versione `ea40db29ac4b5fdc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2117
-- art. 25-novies d.lgs. 14/2019 (CCII) (Segnalazioni dei creditori pubblici qualificati) — testo vigente, aggiornamento archivio 21/11/2026, versione `3ab71d78d0282db6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25novies
-- art. 63 d.lgs. 14/2019 (CCII) (Transazione su crediti tributari e contributivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `ae0b7e5dde7d36c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art63
+- art. 141 d.lgs. 206/2005 (codice del consumo) (Risoluzione extragiudiziale delle controversie) — testo vigente, aggiornamento archivio n.d., versione `dd16a321402a92c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141
+- art. 47 d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `3164a061533bec35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — civile, sez. L, n. 15821/2025 (testo integrale) — versione `0d5e57ae040ac8f7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L15821O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 26356/2026 (testo integrale) — versione `77658eb45e06b335` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U26356S&rows=1&wt=json
@@ -91,3 +91,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2018, pronuncia:Corte di Cassazione — civile|27188/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:25novies, norma:ccii:63, norma:cpc:442, norma:cc:2948, norma:cpc:413
+- r6 · 25/11/2026 13:31 · fonti cambiate: norma:dlgs206:141, norma:dlgs206:47, norma:ccii:25novies, norma:ccii:63

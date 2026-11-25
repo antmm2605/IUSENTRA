@@ -1,7 +1,7 @@
 # Procedimenti cautelari in generale
 
-- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 669-bis c.p.c., art. 669-ter c.p.c., art. 669-quater c.p.c., art. 669-quinquies c.p.c..
 

@@ -1,7 +1,7 @@
-# Assemblea
+# Assemblea (c.c., artt. 2363-2379-ter)
 
-- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2363 c.c., art. 2364 c.c., art. 2364-bis c.c., art. 2365 c.c..
 
@@ -103,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|5045/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assemblea» → «Assemblea (c.c., artt. 2363-2379-ter)»); ID invariato

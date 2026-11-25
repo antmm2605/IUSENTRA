@@ -1,7 +1,7 @@
 # Servitù prediali: disposizioni generali
 
-- ID: `ist-cc-servitu-prediali-disposizioni-generali` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-servitu-prediali-disposizioni-generali` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1027 c.c., art. 1028 c.c., art. 1029 c.c., art. 1030 c.c..
 

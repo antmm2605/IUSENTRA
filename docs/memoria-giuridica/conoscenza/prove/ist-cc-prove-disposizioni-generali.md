@@ -1,7 +1,7 @@
-# Prove: disposizioni generali
+# Prove: disposizioni generali (c.c., artt. 2697-2698)
 
-- ID: `ist-cc-prove-disposizioni-generali` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-prove-disposizioni-generali` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2697 c.c., art. 2698 c.c..
 
@@ -56,3 +56,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|39/2025, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte di Cassazione — civile|29616/2026, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r4 · 25/11/2026 13:31 · titolo o materia cambiati («Prove: disposizioni generali» → «Prove: disposizioni generali (c.c., artt. 2697-2698)»); ID invariato

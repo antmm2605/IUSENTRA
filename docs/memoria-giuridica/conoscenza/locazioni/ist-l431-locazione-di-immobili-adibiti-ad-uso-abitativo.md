@@ -1,7 +1,7 @@
 # Locazione di immobili adibiti ad uso abitativo
 
-- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 431/1998, art. 2 l. 431/1998, art. 3 l. 431/1998.
 

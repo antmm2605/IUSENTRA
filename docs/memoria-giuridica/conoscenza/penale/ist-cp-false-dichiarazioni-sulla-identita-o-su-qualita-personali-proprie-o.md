@@ -1,7 +1,7 @@
 # False dichiarazioni sulla identità o su qualità personali proprie o di altri
 
-- ID: `ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p..
 

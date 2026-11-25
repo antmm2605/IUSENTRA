@@ -1,7 +1,7 @@
-# Confessione
+# Confessione (c.c., artt. 2730-2735)
 
-- ID: `ist-cc-confessione` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-confessione` · materia: prove · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2730 c.c., art. 2731 c.c., art. 2732 c.c., art. 2733 c.c..
 
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28277/2026, pronuncia:Corte di Cassazione — civile|22508/2026, pronuncia:Corte di Cassazione — civile|26569/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Confessione» → «Confessione (c.c., artt. 2730-2735)»); ID invariato

@@ -93,7 +93,7 @@ export function ConoscenzaScheda({ schedaId, puoAnnotare, onClose, contesto = ''
       <Button tone="neutral" onClick={onClose} aria-label="Chiudi la scheda"><X size={16} aria-hidden="true" /></Button>
     </div>
     {s && dati ? <>
-      <div className="iu-cn-badges"><Badge tone={st.tono}>{st.etichetta}</Badge><Badge tone="neutral">Vista generata dalle fonti, non fonte primaria</Badge></div>
+      <div className="iu-cn-badges"><Badge tone={st.tono}>{st.etichetta}</Badge><Badge tone="neutral">Vista generata dalle fonti, non fonte primaria</Badge>{s.tipo === 'pagina_di_norma' ? <Badge tone="neutral">Pagina di norma: articoli di una partizione del codice, non un istituto</Badge> : null}{s.rilascio ? <Badge tone="warning">{s.rilascio.dicitura}</Badge> : null}</div>
       {dati.stato_attuale.motivi.length ? <ul className="iu-cn-motivi" role="alert">{dati.stato_attuale.motivi.map(m => <li key={m}>{m}</li>)}</ul> : null}
       {dati.instaurazione ? <p className="iu-cn-motivi" role="status">{dati.instaurazione.certa ? `Causa instaurata il ${dataOraIt(dati.instaurazione.data).slice(0, 10)} (${dati.instaurazione.motivo}): per ogni norma toccata dalla riforma si indica il testo che si applica.` : dati.instaurazione.periodo ? `Data di instaurazione non certa, ma il numero di ruolo basta (${dati.instaurazione.motivo}): per ogni norma toccata dalla riforma si indica il testo che si applica.` : `Data di instaurazione non certa (${dati.instaurazione.motivo}): per le norme toccate dalla riforma si mostrano le due versioni.`}</p> : null}
       <p className="iu-cn-sintesi">{s.sintesi}</p>

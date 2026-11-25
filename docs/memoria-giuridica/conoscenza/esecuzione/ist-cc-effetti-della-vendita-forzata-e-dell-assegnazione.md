@@ -1,7 +1,7 @@
-# Effetti della vendita forzata e dell'assegnazione
+# Effetti della vendita forzata e assegnazione
 
-- ID: `ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2919 c.c., art. 2920 c.c., art. 2921 c.c., art. 2922 c.c..
 
@@ -33,6 +33,7 @@
 
 ## Giudice e rito
 - La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -73,6 +74,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2928 c.c. (Assegnazione di crediti) — testo vigente, aggiornamento archivio n.d., versione `b706ce953f4a1b01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2928
 - art. 2929 c.c. (Nullità del processo esecutivo) — testo vigente, aggiornamento archivio n.d., versione `896f6391c8f58504` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2929
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — civile, sez. 3, n. 9300/2026 (testo integrale) — versione `51f4734d10f5c460` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309300O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 7676/2026 (testo integrale) — versione `983a9bfd8e15b55a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307676O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 13362/2023 (testo integrale) — versione `6b7a09963ade1366` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023313362O&rows=1&wt=json
@@ -86,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1463/2026, pronuncia:Corte di Cassazione — civile|6964/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:cpc:26
+- r6 · 25/11/2026 13:31 · fonti cambiate: norma:cpc:442

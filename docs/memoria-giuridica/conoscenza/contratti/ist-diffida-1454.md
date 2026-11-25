@@ -1,6 +1,6 @@
 # Diffida ad adempiere (art. 1454)
 
-- ID: `ist-diffida-1454` · materia: contratti · revisione 12 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-diffida-1454` · materia: contratti · revisione 12 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida ad adempiere per iscritto con termine non inferiore a quindici giorni e dichiarazione che, decorso inutilmente, il contratto si intenderà risolto.

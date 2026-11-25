@@ -1,7 +1,7 @@
-# Domicilio e della residenza
+# Domicilio e residenza
 
-- ID: `ist-cc-domicilio-e-della-residenza` · materia: persone ed enti · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-domicilio-e-della-residenza` · materia: persone ed enti · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 43 c.c., art. 44 c.c., art. 45 c.c., art. 46 c.c..
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|209/2022, pronuncia:Corte di Cassazione — civile|29522/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:269, norma:ccii:68, norma:cpc:22, norma:cpc:413, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Domicilio e della residenza» → «Domicilio e residenza»); ID invariato

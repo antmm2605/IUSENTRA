@@ -1,7 +1,7 @@
-# Parti e della loro rappresentanza e assistenza in giudizio
+# Parti e loro rappresentanza e assistenza in giudizio
 
-- ID: `ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 546/1992, art. 11 d.lgs. 546/1992, art. 12 d.lgs. 546/1992, art. 14 d.lgs. 546/1992.
 
@@ -112,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 38/E/2015, pronuncia:Corte costituzionale|248/2017, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|28600/2026, pronuncia:Corte di Cassazione — civile|23044/2026, pronuncia:Corte di Cassazione — civile|26630/2026, pronuncia:Corte di Cassazione — civile|26963/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:25, norma:cpc:409, norma:dlgs546:2
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Parti e della loro rappresentanza e assistenza in giudizio» → «Parti e loro rappresentanza e assistenza in giudizio»); ID invariato

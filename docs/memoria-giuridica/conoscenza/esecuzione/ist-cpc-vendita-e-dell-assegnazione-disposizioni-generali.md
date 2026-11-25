@@ -1,7 +1,7 @@
-# Vendita e dell'assegnazione: disposizioni generali
+# Vendita e assegnazione: disposizioni generali
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 567 c.p.c., art. 568 c.p.c., art. 568-bis c.p.c., art. 569 c.p.c..
 
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|25306/2026, pronuncia:Corte costituzionale|16/2001, pronuncia:Corte costituzionale|191/2016, pronuncia:Corte di Cassazione — civile|12964/2026, pronuncia:Corte di Cassazione — civile|26764/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Vendita e dell'assegnazione: disposizioni generali» → «Vendita e assegnazione: disposizioni generali»); ID invariato

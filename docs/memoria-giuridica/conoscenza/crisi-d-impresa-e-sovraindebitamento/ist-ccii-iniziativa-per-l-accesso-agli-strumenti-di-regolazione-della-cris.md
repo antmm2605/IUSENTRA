@@ -1,7 +1,7 @@
-# Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
+# Iniziativa per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 d.lgs. 14/2019 (CCII), art. 38 d.lgs. 14/2019 (CCII), art. 39 d.lgs. 14/2019 (CCII).
 
@@ -19,8 +19,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- Se l'interruzione è avvenuta mediante uno degli atti indicati dai primi due commi dell'art. 2943, la prescrizione non corre fino al momento in cui passa in giudicato la sentenza che definisce il giudizio. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza è proposta con ricorso del debitore. In deroga a quanto previsto dall'articolo 31 del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221, le start-up innovative diverse dalle imprese minori possono richiedere, con domanda proposta esclusivamente dal debitore, l'accesso agli altri strumenti di regolazione della crisi e dell'insolvenza previsti dal presente codice nonché l'apertura della liquidazione giudiziale. — _art. 37 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,8 +57,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 37 d.lgs. 14/2019 (CCII) (Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `9bfdad40233ed15c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art37
 - art. 38 d.lgs. 14/2019 (CCII) (Iniziativa del pubblico ministero) — testo vigente, aggiornamento archivio 21/11/2026, versione `fe069be72c55ef02` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art38
 - art. 39 d.lgs. 14/2019 (CCII) (Obblighi del debitore che chiede l'accesso a uno strumento di regolazione della crisi e dell'insolvenza o a una procedura di insolvenza) — testo vigente, aggiornamento archivio 21/11/2026, versione `26ac41c9f38b2384` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art39
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
@@ -66,3 +66,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21, norma:ccii:27, norma:ccii:51
+- r4 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2945, norma:cc:2942

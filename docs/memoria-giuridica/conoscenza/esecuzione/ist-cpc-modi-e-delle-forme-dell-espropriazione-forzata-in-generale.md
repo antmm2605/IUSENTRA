@@ -1,7 +1,7 @@
-# Modi e delle forme dell'espropriazione forzata in generale
+# Modi e forme dell'espropriazione forzata in generale
 
-- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p.c., art. 484 c.p.c., art. 485 c.p.c., art. 486 c.p.c..
 
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|9228/2026, pronuncia:Corte di Cassazione — civile|22398/2026, pronuncia:Corte di Cassazione — civile|27921/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:dlgs206:119, norma:cpc:152, norma:cpc:615
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Modi e delle forme dell'espropriazione forzata in generale» → «Modi e forme dell'espropriazione forzata in generale»); ID invariato

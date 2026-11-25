@@ -1,6 +1,6 @@
 # Accertamento tecnico preventivo obbligatorio (art. 445-bis)
 
-- ID: `ist-atpo-445bis` · materia: previdenza · revisione 8 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-atpo-445bis` · materia: previdenza · revisione 8 · ultimo controllo 25/11/2026 13:31
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo obbligatorio al tribunale (giudice del lavoro) del luogo di residenza.

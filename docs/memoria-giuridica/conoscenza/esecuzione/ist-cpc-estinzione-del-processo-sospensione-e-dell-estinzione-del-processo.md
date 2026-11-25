@@ -1,7 +1,7 @@
-# Estinzione del processo (sospensione e dell'estinzione del processo)
+# Estinzione del processo (sospensione e estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
 
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:ccii:43, norma:cpc:152, norma:cpc:615
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Estinzione del processo (sospensione e dell'estinzione del processo)» → «Estinzione del processo (sospensione e estinzione del processo)»); ID invariato

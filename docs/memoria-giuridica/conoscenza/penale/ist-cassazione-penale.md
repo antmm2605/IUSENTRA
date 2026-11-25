@@ -1,6 +1,6 @@
 # Ricorso per cassazione penale
 
-- ID: `ist-cassazione-penale` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-cassazione-penale` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da difensore iscritto nell'albo speciale.

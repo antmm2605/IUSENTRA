@@ -1,6 +1,6 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 12 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 12 · ultimo controllo 25/11/2026 13:31
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.

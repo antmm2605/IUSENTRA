@@ -1,7 +1,7 @@
-# Assicurazione: disposizioni generali
+# Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
 
-- ID: `ist-cc-assicurazione-disposizioni-generali` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-disposizioni-generali` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1882 c.c., art. 1883 c.c., art. 1884 c.c., art. 1885 c.c..
 
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|47/2008, pronuncia:Corte di Cassazione — civile|19282/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assicurazione: disposizioni generali» → «Assicurazione: disposizioni generali (c.c., artt. 1882-1903)»); ID invariato

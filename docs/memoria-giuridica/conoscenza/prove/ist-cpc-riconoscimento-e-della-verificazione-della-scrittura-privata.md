@@ -1,7 +1,7 @@
-# Riconoscimento e della verificazione della scrittura privata
+# Riconoscimento e verificazione della scrittura privata
 
-- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 214 c.p.c., art. 215 c.p.c., art. 216 c.p.c., art. 217 c.p.c..
 
@@ -79,3 +79,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15194/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2944, norma:cpc:152, norma:cpc:323
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Riconoscimento e della verificazione della scrittura privata» → «Riconoscimento e verificazione della scrittura privata»); ID invariato

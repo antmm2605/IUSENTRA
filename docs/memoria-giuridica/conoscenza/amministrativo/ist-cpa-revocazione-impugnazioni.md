@@ -1,7 +1,7 @@
 # Revocazione (impugnazioni)
 
-- ID: `ist-cpa-revocazione-impugnazioni` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-revocazione-impugnazioni` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 106 c.p.a., art. 107 c.p.a..
 

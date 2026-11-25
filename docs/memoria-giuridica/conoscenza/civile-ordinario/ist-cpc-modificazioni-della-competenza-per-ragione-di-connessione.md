@@ -1,7 +1,7 @@
 # Modificazioni della competenza per ragione di connessione
 
-- ID: `ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 31 c.p.c., art. 32 c.p.c., art. 33 c.p.c., art. 34 c.p.c..
 

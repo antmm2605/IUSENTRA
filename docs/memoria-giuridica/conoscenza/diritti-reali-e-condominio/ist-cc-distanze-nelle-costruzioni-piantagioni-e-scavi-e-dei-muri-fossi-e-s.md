@@ -1,7 +1,7 @@
-# Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi
+# Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi
 
-- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 36 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 873 c.c., art. 874 c.c., art. 875 c.c., art. 876 c.c..
 
@@ -111,3 +111,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi» → «Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi»); ID invariato

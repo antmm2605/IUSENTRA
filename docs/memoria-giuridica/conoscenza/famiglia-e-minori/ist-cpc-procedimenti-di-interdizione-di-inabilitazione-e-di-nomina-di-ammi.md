@@ -1,7 +1,7 @@
 # Procedimenti di interdizione, di inabilitazione e di nomina di amministratore di sostegno
 
-- ID: `ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.52 c.p.c., art. 473-bis.53 c.p.c., art. 473-bis.54 c.p.c., art. 473-bis.55 c.p.c..
 

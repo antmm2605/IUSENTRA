@@ -1,6 +1,6 @@
 # Opposizione di terzo
 
-- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione in opposizione di terzo davanti allo stesso giudice che ha pronunciato la sentenza.

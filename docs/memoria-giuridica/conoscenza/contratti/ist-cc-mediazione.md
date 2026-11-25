@@ -1,7 +1,7 @@
-# Mediazione
+# Mediazione (c.c., artt. 1754-1765)
 
-- ID: `ist-cc-mediazione` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-mediazione` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1754 c.c., art. 1755 c.c., art. 1756 c.c., art. 1757 c.c..
 
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33208/2024, pronuncia:Corte di Cassazione — civile|34633/2024, pronuncia:Corte di Cassazione — civile|22465/2026, pronuncia:Corte di Cassazione — civile|28929/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2950, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Mediazione» → «Mediazione (c.c., artt. 1754-1765)»); ID invariato

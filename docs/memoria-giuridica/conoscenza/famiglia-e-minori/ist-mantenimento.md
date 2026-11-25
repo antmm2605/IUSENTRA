@@ -1,6 +1,6 @@
 # Mantenimento dei figli e del coniuge
 
-- ID: `ist-mantenimento` · materia: famiglia e minori · revisione 11 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-mantenimento` · materia: famiglia e minori · revisione 11 · ultimo controllo 25/11/2026 13:31
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di determinazione del contributo; per l'inadempimento, ordine di pagamento diretto al terzo e titolo esecutivo; Tribunale.

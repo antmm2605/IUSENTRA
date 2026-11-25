@@ -1,7 +1,7 @@
 # Illeciti penali
 
-- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 d.lgs. 196/2003, art. 167-bis d.lgs. 196/2003, art. 167-ter d.lgs. 196/2003, art. 168 d.lgs. 196/2003.
 

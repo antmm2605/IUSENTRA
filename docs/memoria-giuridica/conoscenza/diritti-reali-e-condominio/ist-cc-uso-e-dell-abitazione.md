@@ -1,7 +1,7 @@
-# Uso e dell'abitazione
+# Uso e abitazione
 
-- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1021 c.c., art. 1022 c.c., art. 1023 c.c., art. 1024 c.c..
 
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Il locatore che abbia ottenuto la disponibilità dell'immobile per uno dei motivi previsti dall'articolo 29 e che, nel termine di sei mesi dall'avvenuta consegna, non abbia adibito l'immobile ad abitazione propria, del coniuge o dei parenti entro il secondo grado in linea retta, o non abbia adibito l'immobile ad esercizio in proprio di una delle attività indicate all'articolo 27, ovvero non abbia rispettato i termini della concessione o quelli del piano comunale di intervento per quanto attiene l'inizio dei lavori di demolizione, ricostruzione, ristrutturazione o restauro dell'immobile ovvero, in caso di immobili adibiti ad esercizio di albergo, pensione o locanda, non abbia completato i lavori di ricostruzione nel termine stabilito dal Ministero del turismo e dello spettacolo, è tenuto, se il conduttore lo richiede, al ripristino del contratto, salvi i diritti acquistati da terzi in buon — _art. 31 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -37,7 +37,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- sezionale 2962/2026 In secondo luogo, sempre secondo la corte di merito, il Giudicedi primo grado aveva errato nel ritenere tale diritto impignorabile,poiché secondo la giurisprudenza di legittimità:- il diritto di abitazione può talvolta essere pignorato, in quantol’incedibilità e la non ipotecabilità del diritto gli artt. 1024 e 2810 c.c.non rappresentano disposizioni inderogabili di ordine pubblico e,parimenti, in quanto l’incedibilità è stabilita nell’interesse del nudoproprietario al consolidamento della proprietà;- in casi concettualmente analoghi a quello di specie, èriconosciuta la pignorabilità dell’immobile di proprietà di un coniugeda parte dei creditori dell’altro coniuge — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Si osserva che in assenza della prova del diritto reale acquisito iure hereditatis, come la vicenda procedimentale sub iudice sembrerebbe suggerire, e, soprattutto, della sua datazione, onde verificare la legittimazione degli istanti all'epoca della presentazione della domanda, non assumerebbe rilievo neppure l'eventuale diritto di uso (ex art. 1021 cod.civ.) o il diritto di abitazione (ex art. — _Corte di Cassazione — penale, sez. 3, n. 33627/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -52,9 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 30619/2025, Corte di Cassazione — civile, sez. 1, n. 23615/2023, Corte di Cassazione — civile, sez. 5, n. 28424/2025, Corte di Cassazione — civile, sez. 2, n. 21125/2024.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28677/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,10 +63,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1024 c.c. (Divieto di cessione) — testo vigente, aggiornamento archivio n.d., versione `6d8befaff52a6b58` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1024
 - art. 1025 c.c. (Obblighi inerenti all'uso e all'abitazione) — testo vigente, aggiornamento archivio n.d., versione `2cd3353aa3fdf655` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1025
 - art. 1026 c.c. (Applicabilità delle norme sull'usufrutto) — testo vigente, aggiornamento archivio n.d., versione `b94c42513dac11a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1026
+- art. 31 l. 392/1978 (Sanzioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `6e80d801ea9917c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art31
+- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 33627/2026 (testo integrale) — versione `6c0591192273d1a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333627S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 21411/2026 (testo integrale) — versione `79068e4671407a66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221411S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 14810/2026 (testo integrale) — versione `d40c401297e99de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514810O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
 - Corte costituzionale, n. 310/1989 (testo integrale) — versione `cc1:a29522f697d9` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/310
 
 ## Cronologia delle revisioni
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|310/1989, pronuncia:Corte di Cassazione — civile|30619/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:31 · fonti cambiate: norma:l392:31

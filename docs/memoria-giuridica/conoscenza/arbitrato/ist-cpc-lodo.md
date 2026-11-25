@@ -1,7 +1,7 @@
-# Lodo
+# Lodo (c.p.c., artt. 820-826)
 
-- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 820 c.p.c., art. 821 c.p.c., art. 822 c.p.c., art. 823 c.p.c..
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31350/2022, pronuncia:Corte di Cassazione — civile|20307/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:31 · titolo o materia cambiati («Lodo» → «Lodo (c.p.c., artt. 820-826)»); ID invariato

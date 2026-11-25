@@ -1,7 +1,7 @@
-# Decadenza
+# Decadenza (c.c., artt. 2964-2969)
 
-- ID: `ist-cc-decadenza` · materia: prescrizione e decadenza · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-decadenza` · materia: prescrizione e decadenza · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2964 c.c., art. 2965 c.c., art. 2966 c.c., art. 2967 c.c..
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte costituzionale|275/2000, pronuncia:Corte di Cassazione — civile|26776/2026, pronuncia:Corte di Cassazione — civile|26777/2026, pronuncia:Corte di Cassazione — civile|28202/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Decadenza» → «Decadenza (c.c., artt. 2964-2969)»); ID invariato

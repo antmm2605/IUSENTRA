@@ -1,7 +1,7 @@
-# Confessione giudiziale e dell'interrogatorio formale
+# Confessione giudiziale e interrogatorio formale
 
-- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 228 c.p.c., art. 229 c.p.c., art. 230 c.p.c., art. 231 c.p.c..
 
@@ -23,8 +23,8 @@
 - Non possono farsi domande su fatti diversi da quelli formulati nei capitoli, a eccezione delle domande su cui le parti concordano e che il giudice ritiene utili; ma il giudice può sempre chiedere i chiarimenti opportuni sulle risposte date. — _art. 230 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- La prescrizione è interrotta dal riconoscimento del diritto da parte di colui contro il quale il diritto stesso può essere fatto valere. — _art. 2944 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -63,8 +63,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 230 c.p.c. (Modo dell'interrogatorio) — testo vigente, aggiornamento archivio n.d., versione `86f9d1f8436397f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art230
 - art. 231 c.p.c. (Risposta) — testo vigente, aggiornamento archivio n.d., versione `29387090b5eafeaf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art231
 - art. 232 c.p.c. (Mancata risposta) — testo vigente, aggiornamento archivio n.d., versione `3a7090e9be2111e1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art232
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — civile, sez. 1, n. 8376/2026 (testo integrale) — versione `be4d21dd2388e49c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108376O&rows=1&wt=json
@@ -78,3 +78,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|41/1983, pronuncia:Corte di Cassazione — civile|26585/2026, pronuncia:Corte di Cassazione — civile|27681/2026, pronuncia:Corte di Cassazione — civile|5681/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21, norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r5 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2944, norma:cc:2942

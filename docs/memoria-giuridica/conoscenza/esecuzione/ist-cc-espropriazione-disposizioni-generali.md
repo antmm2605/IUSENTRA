@@ -1,7 +1,7 @@
-# Espropriazione: disposizioni generali
+# Espropriazione: disposizioni generali (c.c., artt. 2910-2911)
 
-- ID: `ist-cc-espropriazione-disposizioni-generali` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-espropriazione-disposizioni-generali` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2910 c.c., art. 2911 c.c..
 
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9789/2024, pronuncia:Corte costituzionale|138/1981, pronuncia:Corte di Cassazione — civile|34692/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:tub:41, norma:cpc:152, norma:cpc:26
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Espropriazione: disposizioni generali» → «Espropriazione: disposizioni generali (c.c., artt. 2910-2911)»); ID invariato

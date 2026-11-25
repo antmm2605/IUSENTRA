@@ -1,7 +1,7 @@
 # Intimazione di sfratto per morosità e citazione per la convalida
 
-- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 15 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 16 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 42 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con contestuale citazione per la convalida e richiesta di ingiunzione per i canoni (art. 658 c.p.c.); nessun invito alla negoziazione assistita; Tribunale del luogo dell'immobile.
 
@@ -37,6 +37,8 @@
 
 ## Termini
 - Durata della locazione commerciale: sei anni rinnovabili. — _art. 27 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- Fra la notificazione dell'intimazione di licenza o di sfratto e l'udienza devono intercorrere termini liberi non minori di venti giorni. — _art. 660 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Opposizione tardiva alla convalida: non è più ammessa se sono decorsi dieci giorni dall'esecuzione. — _art. 668 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Intimazione di sfratto per morosità con contestuale citazione per la convalida davanti al Tribunale del luogo dell'immobile, con domanda di ingiunzione per i canoni scaduti. — _art. 658 c.p.c.; art. 661 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -68,8 +70,8 @@
 - 392, nella parte in cui, per costante interpretazione giurisprudenziale, prevede che la sanatoria giudiziale della morosità si applichi al solo procedimento per convalida di sfratto ex art. 658 del codice di procedura civile e non anche all'ordinario giudizio di risoluzione per inadempimento (nel qual caso non sarebbe dato al conduttore di adempiere l'obbligazione dopo la proposizione della domanda ai sensi del terzo comma dell'art. — _Corte costituzionale, n. 2/1992_ (passaggio letto nel testo integrale della pronuncia)
 - creditori “perché riguarda un diritto ed un credito rinvenuto nel patrimonio del fallito”, con la conseguenza che la competenza andava individuata secondo le regole ordinarie e, trattandosi di controversia di natura locatizia, il giudice competente era stato correttamente individuato in quello de luogo ove si trova l’immobile locato, ai sensi dell’art. 661 cod.proc.civ.; la tesi prospettata è che la curatela abbia - con domanda introdotta nel giudizio a cognizione piena conseguito al mutamento del rito dopo la definizione della fase sommaria del procedimento di convalida di sfratto e fra l’altro instando uno spostamento dell’udienza come se si trattasse di una domanda riconvenzionale - chiesto la condanna al paga — _Corte di Cassazione — civile, sez. 3, n. 22105/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 3 e 24 Cost., della legittimità costituzionale degli artt. 661, 38, terzo comma e 28 cod. proc. civ., assumendo che tali norme, in quanto statuiscono, per i procedimenti per convalida di sfratto, la competenza inderogabile del giudice del luogo in cui si trova la cosa locata, precludono al locatore di adire il giudice del foro convenzionalmente stabilito nel contratto, con ciò riservandogli un trattamento deteriore rispetto a quello fatto al cond — _Corte costituzionale, n. 639/1987_ (passaggio letto nel testo integrale della pronuncia)
+- civ.), sia sollevare eccezioni, quali esse siano (ex art. 665 cod. proc. civ.), le quali, se fondate su prova scritta, precludono al giudice di pronunciare, su istanza del locatore, ordinanza non impugnabile di rilascio dell'immobile locato, immediatamente esecutiva. — _Corte costituzionale, n. 205/2021_ (passaggio letto nel testo integrale della pronuncia)
 - 551 del 1988, da un lato sospende l'esecuzione dei provvedimenti (sentenze, convalide di licenza o di sfratto, ordinanze di rilascio di cui all'art. 665 c.p.c.), indicati dall'art. — _Corte costituzionale, n. 142/1990_ (passaggio letto nel testo integrale della pronuncia)
-- 665 c.p.c., ilSomazzi chiese disporsi ex art. 667 c.p.c. il mutamento del rito per il prosieguodel giudizio di merito, onde ottenere declaratoria di risoluzione del contratto perinadempimento del conduttore, con sua condanna al pagamento dei canoni edelle somme accessorie, oltre accessori e spese.Si costituì Annunziata Farro, contestando l’intimato sfratto e deducendo chesussisteva grave inadempimento d — _Corte di Cassazione — civile, sez. 3, n. 23217/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «sfratto_morosita»
@@ -81,7 +83,7 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 205/2021.
+- 33 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 79/2020.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -89,12 +91,22 @@
 - art. 663 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `fa21078be5b5ada1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art663!vig=2022-10-17
 - art. 663 c.p.c. (Mancata comparizione o mancata opposizione dell'intimato) — testo vigente, aggiornamento archivio 05/03/2026, versione `5d116dc8ca3a10ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art663
 - art. 5 l. 392/1978 (Inadempimento del conduttore) — testo vigente, aggiornamento archivio n.d., versione `707ef74e020da11a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art5
+- art. 657 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `16fe1e288baae6f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art657!vig=2022-10-17
+- art. 657 c.p.c. (Intimazione di licenza e di sfratto) — testo vigente, aggiornamento archivio 05/03/2026, versione `a4fa9dd73b8b85e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art657
+- art. 659 c.p.c. (Licenza per finita locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `47b04758fd8f16c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art659
+- art. 660 c.p.c. (Forma dell'intimazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5e9af12ccf5759bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art660
+- art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
+- art. 662 c.p.c. (Mancata comparizione del locatore) — testo vigente, aggiornamento archivio n.d., versione `6e9dd2ceb6c58b3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art662
+- art. 664 c.p.c. (Pagamento dei canoni) — testo vigente, aggiornamento archivio n.d., versione `43323470ac0f2a78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art664
+- art. 665 c.p.c. (Opposizione e provvedimenti del giudice) — testo vigente, aggiornamento archivio 05/03/2026, versione `9fbf736ad8a2171f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art665
+- art. 666 c.p.c. (Contestazione dell'ammontare del canone) — testo vigente, aggiornamento archivio 05/03/2026, versione `1ba522adb512ee32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art666
+- art. 667 c.p.c. (Mutamento del rito) — testo vigente, aggiornamento archivio 05/03/2026, versione `ebc221c05847cebe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art667
+- art. 668 c.p.c. (Opposizione dopo la convalida) — testo vigente, aggiornamento archivio n.d., versione `c11073a9138be28a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art668
+- art. 669 c.p.c. (Giudizio separato per il pagamento di canoni) — testo vigente, aggiornamento archivio n.d., versione `be8d291516e387a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669
 - art. 55 l. 392/1978 (Termine per il pagamento dei canoni scaduti) — testo vigente, aggiornamento archivio n.d., versione `f73bb6aabb2fee78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art55
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
-- art. 665 c.p.c. (Opposizione e provvedimenti del giudice) — testo vigente, aggiornamento archivio 05/03/2026, versione `9fbf736ad8a2171f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art665
-- art. 667 c.p.c. (Mutamento del rito) — testo vigente, aggiornamento archivio 05/03/2026, versione `ebc221c05847cebe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art667
 - art. 1575 c.c. (Obbligazioni principali del locatore) — testo vigente, aggiornamento archivio 29/04/2026, versione `80eeb27e66cbc67f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1575
 - art. 1578 c.c. (Vizi della cosa locata) — testo vigente, aggiornamento archivio 29/04/2026, versione `1480d3e41b44e190` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1578
 - art. 1460 c.c. (Eccezione d'inadempimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `4a69653223467c8c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1460
@@ -107,7 +119,6 @@
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 1455 c.c. (Importanza dell'inadempimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `d714691cc81f983a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1455
 - art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
-- art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
@@ -119,8 +130,8 @@
 - Corte costituzionale, n. 2/1992 (testo integrale) — versione `cc1:b6d6621394e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/2
 - Corte di Cassazione — civile, sez. 3, n. 22105/2023 (testo integrale) — versione `f9db5e0d5b2ef6ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023322105O&rows=1&wt=json
 - Corte costituzionale, n. 639/1987 (testo integrale) — versione `cc1:399e3bacaf5d` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/639
+- Corte costituzionale, n. 205/2021 (testo integrale) — versione `cc1:5651109f55f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/205
 - Corte costituzionale, n. 142/1990 (testo integrale) — versione `cc1:d859afabe4fd` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/142
-- Corte di Cassazione — civile, sez. 3, n. 23217/2026 (testo integrale) — versione `6b9dffcd07047a29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323217O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -138,3 +149,4 @@
 - r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|23217/2026, pronuncia:Corte di Cassazione — civile|25727/2026, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11802/2025, pronuncia:Corte di Cassazione — civile|32869/2025
 - r14 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|142/1990, pronuncia:Corte di Cassazione — civile|25727/2026
 - r15 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 25/11/2026 13:31 · fonti cambiate: norma:cpc:657, norma:cpc:659, norma:cpc:660, norma:cpc:662, norma:cpc:664, norma:cpc:666, norma:cpc:668, norma:cpc:669, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte di Cassazione — civile|23217/2026

@@ -1,7 +1,7 @@
-# Comunicazioni e delle notificazioni
+# Comunicazioni e notificazioni
 
-- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 c.p.c., art. 137 c.p.c., art. 138 c.p.c., art. 139 c.p.c..
 
@@ -104,3 +104,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r6 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:23, norma:cpc:473bis, norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r9 · 25/11/2026 13:31 · titolo o materia cambiati («Comunicazioni e delle notificazioni» → «Comunicazioni e notificazioni»); ID invariato

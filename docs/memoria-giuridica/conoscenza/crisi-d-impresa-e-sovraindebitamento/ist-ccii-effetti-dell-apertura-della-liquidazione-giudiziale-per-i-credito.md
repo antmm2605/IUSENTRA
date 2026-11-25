@@ -1,7 +1,7 @@
 # Effetti dell'apertura della liquidazione giudiziale per i creditori
 
-- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 d.lgs. 14/2019 (CCII), art. 151 d.lgs. 14/2019 (CCII), art. 152 d.lgs. 14/2019 (CCII), art. 153 d.lgs. 14/2019 (CCII).
 

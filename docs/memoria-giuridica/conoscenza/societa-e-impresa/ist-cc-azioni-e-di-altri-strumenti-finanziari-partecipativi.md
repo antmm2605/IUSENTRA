@@ -1,7 +1,7 @@
 # Azioni e di altri strumenti finanziari partecipativi
 
-- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2346 c.c., art. 2347 c.c., art. 2348 c.c., art. 2349 c.c..
 

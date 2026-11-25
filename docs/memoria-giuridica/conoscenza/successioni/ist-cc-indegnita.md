@@ -1,7 +1,7 @@
-# Indegnità
+# Indegnità (c.c., artt. 463-466)
 
-- ID: `ist-cc-indegnita` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-indegnita` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 463 c.c., art. 463-bis c.c., art. 464 c.c., art. 465 c.c..
 
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 13:31 · titolo o materia cambiati («Indegnità» → «Indegnità (c.c., artt. 463-466)»); ID invariato

@@ -1,7 +1,7 @@
-# Annullamento e della rescissione in materia di divisione
+# Annullamento e rescissione in materia di divisione
 
-- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 761 c.c., art. 762 c.c., art. 763 c.c., art. 764 c.c..
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12807/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:31 · titolo o materia cambiati («Annullamento e della rescissione in materia di divisione» → «Annullamento e rescissione in materia di divisione»); ID invariato

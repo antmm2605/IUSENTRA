@@ -1,6 +1,6 @@
 # Danno da attività pericolose (art. 2050 c.c.)
 
-- ID: `ist-attivita-pericolose` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-attivita-pericolose` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento contro chi esercita l'attività, con la presunzione di responsabilità dell'art. 2050 c.c.

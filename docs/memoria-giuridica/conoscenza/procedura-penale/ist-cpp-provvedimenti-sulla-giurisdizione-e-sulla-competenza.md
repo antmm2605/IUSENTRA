@@ -1,7 +1,7 @@
 # Provvedimenti sulla giurisdizione e sulla competenza
 
-- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 20 c.p.p., art. 21 c.p.p., art. 22 c.p.p., art. 23 c.p.p..
 

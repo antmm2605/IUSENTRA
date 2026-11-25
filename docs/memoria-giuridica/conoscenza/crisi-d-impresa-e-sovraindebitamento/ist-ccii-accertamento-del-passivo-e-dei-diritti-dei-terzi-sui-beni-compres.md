@@ -1,7 +1,7 @@
-# Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale
+# Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale
 
-- ID: `ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 200 d.lgs. 14/2019 (CCII), art. 201 d.lgs. 14/2019 (CCII), art. 202 d.lgs. 14/2019 (CCII), art. 203 d.lgs. 14/2019 (CCII).
 
@@ -85,3 +85,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22421/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale» → «Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale»); ID invariato

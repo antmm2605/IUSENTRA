@@ -1,7 +1,7 @@
-# Giudicato
+# Giudicato (c.p.p., artt. 648-654)
 
-- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648 c.p.p., art. 649 c.p.p., art. 650 c.p.p., art. 651 c.p.p..
 
@@ -93,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|36014/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:4
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Giudicato» → «Giudicato (c.p.p., artt. 648-654)»); ID invariato

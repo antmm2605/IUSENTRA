@@ -1,7 +1,7 @@
-# Assegnazione e della vendita (espropriazione presso terzi)
+# Assegnazione e vendita (espropriazione presso terzi)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 552 c.p.c., art. 553 c.p.c., art. 554 c.p.c..
 
@@ -67,3 +67,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28263/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|29962/2024
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assegnazione e della vendita (espropriazione presso terzi)» → «Assegnazione e vendita (espropriazione presso terzi)»); ID invariato

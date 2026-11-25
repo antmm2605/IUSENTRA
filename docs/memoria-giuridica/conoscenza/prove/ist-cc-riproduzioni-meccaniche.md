@@ -1,7 +1,7 @@
 # Riproduzioni meccaniche
 
-- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2712 c.c..
 

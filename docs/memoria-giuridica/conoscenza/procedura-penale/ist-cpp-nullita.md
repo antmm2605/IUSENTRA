@@ -1,7 +1,7 @@
-# Nullità
+# Nullità (c.p.p., artt. 177-186)
 
-- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.p.p., art. 178 c.p.p., art. 179 c.p.p., art. 180 c.p.p..
 
@@ -91,3 +91,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2025, pronuncia:Corte costituzionale|2/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Nullità» → «Nullità (c.p.p., artt. 177-186)»); ID invariato

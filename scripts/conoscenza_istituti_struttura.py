@@ -252,6 +252,27 @@ ESCLUDI_NOMI: dict[str, str] = {
     "privacy": r"^(Tutela amministrativa e giurisdizionale|Trattamento di dati riguardanti)",
 }
 
+# Doppioni segnalati dalla revisione giuridica (25/11/2026): la partizione si fonde nell'istituto vero, che ne riceve le
+# norme, e non diventa una scheda a sé.
+FONDI = {"privacy_tutela_dinanzi_al_garante": "reclamo_garante",
+         "cpc_procedimento_per_convalida_di_sfratto": "sfratto_morosita",
+         "dlgs206_vendita_di_beni": "garanzia_conformita",
+         "cpc_procedimenti_possessori": "manutenzione",
+         "cc_azioni_a_difesa_del_possesso": "reintegrazione"}
+
+
+def nome_leggibile(nome: str, atto: str, articoli: list[str]) -> str:
+    """Il nome si corregge solo nella forma: via le preposizioni rimaste dalla rubrica dopo «e» o la virgola («Luci e delle
+    vedute» → «Luci e vedute»); i nomi di una o due parole si qualificano con l'atto e gli articoli («Giurisdizione» →
+    «Giurisdizione (d.lgs. 165/2001, artt. 63-66)»)."""
+    n = re.sub(r"(\s+e|,)\s+(?:dell['’]|della|dello|delle|degli|dei|del)\s*", r"\1 ", nome)
+    n = re.sub(r"\s{2,}", " ", n).strip()
+    if len(re.findall(r"\w+", re.split(r"[(:]", n)[0])) <= 1 and "(" not in n:
+        da, a = (re.sub(r"^(\d+)([a-z]+)", r"\1-\2", x) for x in (articoli[0], articoli[-1]))
+        n = f"{n} ({ESTREMI[atto][1]}, {'art. ' + da if da == a else 'artt. ' + da + '-' + a})"
+    return n[:1].upper() + n[1:]
+
+
 # Rubriche dell'albero con un refuso evidente (lettera «l» al posto di «I»): si legge la parola giusta.
 REFUSI = {"RAPPORTO Dl LAVORO": "RAPPORTO DI LAVORO"}
 
@@ -487,7 +508,11 @@ def main() -> int:
         while ident in usati:
             ident += "_bis"
         usati.add(ident)
-        nuovi.append({"id": ident, "materia": c["materia"], "nome": c["nome"], "regole": [],
+        if ident in FONDI:
+            fusi.setdefault(FONDI[ident], []).append(c)
+            continue
+        nuovi.append({"id": ident, "materia": c["materia"], "nome": nome_leggibile(c["nome"], c["atto"], c["articoli"]),
+                      "regole": [],
                       "norme": [{"chiave": k, "citazione": registro[k]["citazione"], "rubrica": registro[k]["rubrica"],
                                  "stato_biblioteca": "vigente"} for k in c["norme"][:MASSIMO_NORME]],
                       "origine": "struttura", "fonte_struttura": c["fonte"]})

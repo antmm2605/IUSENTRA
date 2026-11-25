@@ -1,7 +1,7 @@
-# Iscrizione
+# Iscrizione (c.c., artt. 2827-2846)
 
-- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2827 c.c., art. 2828 c.c., art. 2829 c.c., art. 2830 c.c..
 
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6805/2026, pronuncia:Corte di Cassazione — civile|20614/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:19, norma:ccii:43, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Iscrizione» → «Iscrizione (c.c., artt. 2827-2846)»); ID invariato

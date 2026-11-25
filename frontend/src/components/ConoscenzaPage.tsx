@@ -35,6 +35,8 @@ function VoceCatalogo({ v, onApri }: { v: VoceIndice; onApri: (id: string) => vo
     </div>
     <div className="iu-cn-badges">
       <Badge tone={stato.tono}>{stato.etichetta}</Badge>
+      {v.tipo === 'pagina_di_norma' ? <Badge tone="neutral">Pagina di norma</Badge> : null}
+      {v.rilascio ? <Badge tone="warning">{v.rilascio.dicitura}</Badge> : null}
       <Badge tone="neutral">{v.fonti_dirette} fonti dirette</Badge>
       <Badge tone="neutral">{v.sezioni_compilate}/9 sezioni</Badge>
     </div>

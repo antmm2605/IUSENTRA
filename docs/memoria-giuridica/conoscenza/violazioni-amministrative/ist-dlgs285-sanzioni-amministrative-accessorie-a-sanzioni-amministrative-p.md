@@ -1,7 +1,7 @@
 # Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
 
-- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p` · materia: violazioni amministrative · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p` · materia: violazioni amministrative · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 210 d.lgs. 285/1992 (codice della strada), art. 211 d.lgs. 285/1992 (codice della strada), art. 212 d.lgs. 285/1992 (codice della strada), art. 213 d.lgs. 285/1992 (codice della strada).
 

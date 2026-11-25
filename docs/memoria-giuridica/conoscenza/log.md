@@ -34858,3 +34858,1143 @@ rinominate: 0
 invariate: 782
 ritirate: 0
 schede: 786
+
+## [2026-11-25T13:27:31+01:00] lint | controllo della wiki
+event_id: b60b42d0a1c04d148141
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Azione di reintegrazione (spoglio)
+event_id: a3729fe3293f6826a08e
+scheda: ist-reintegrazione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1169, norma:cc:1170, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|34540/2023
+fonti_aggiunte: norma:cc:1169, norma:cc:1170, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|34540/2023
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Azione di manutenzione
+event_id: 244f084cdd00f2caccfe
+scheda: ist-manutenzione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:704, norma:cpc:705, pronuncia:Corte di Cassazione — penale|25546/2026
+fonti_aggiunte: norma:cpc:704, norma:cpc:705, pronuncia:Corte di Cassazione — penale|25546/2026
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: 5ce7c2de0938b94c93d1
+scheda: ist-sfratto-morosita
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cpc:657, norma:cpc:659, norma:cpc:660, norma:cpc:662, norma:cpc:664, norma:cpc:666, norma:cpc:668, norma:cpc:669, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte di Cassazione — civile|23217/2026
+fonti_aggiunte: norma:cpc:657, norma:cpc:659, norma:cpc:660, norma:cpc:662, norma:cpc:664, norma:cpc:666, norma:cpc:668, norma:cpc:669, pronuncia:Corte costituzionale|205/2021
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23217/2026
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Garanzia legale di conformità
+event_id: 50cf60960e0a4ce2e2f0
+scheda: ist-garanzia-conformita
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:dlgs206:130, norma:dlgs206:131, norma:dlgs206:132, norma:dlgs206:135quinquies, norma:dlgs206:135septies, norma:dlgs206:135sexies, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|21935/2026
+fonti_aggiunte: norma:dlgs206:130, norma:dlgs206:131, norma:dlgs206:132, norma:dlgs206:135quinquies, norma:dlgs206:135septies, norma:dlgs206:135sexies, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|21935/2026
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Reclamo al Garante privacy
+event_id: 4898cc2afddc8069f3b9
+scheda: ist-reclamo-garante
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:privacy:144, norma:privacy:144bis, pronuncia:Corte di Cassazione — civile|12124/2025
+fonti_aggiunte: norma:privacy:144, norma:privacy:144bis, pronuncia:Corte di Cassazione — civile|12124/2025
+
+## [2026-11-25T13:31:30+01:00] rinomina | Associazioni e fondazioni
+event_id: e0c3b5f55ce6be7c94b3
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Associazioni e delle fondazioni» → «Associazioni e fondazioni»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Associazioni non riconosciute e comitati
+event_id: 7f7335a183788d365e30
+scheda: ist-cc-associazioni-non-riconosciute-e-dei-comitati
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Associazioni non riconosciute e dei comitati» → «Associazioni non riconosciute e comitati»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Domicilio e residenza
+event_id: d8249c22f9334cd5f25f
+scheda: ist-cc-domicilio-e-della-residenza
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Domicilio e della residenza» → «Domicilio e residenza»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Parentela e affinità
+event_id: bab25f117ee115d65e31
+scheda: ist-cc-parentela-e-dell-affinita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:l392:34
+fonti_aggiunte: norma:l392:34
+
+## [2026-11-25T13:31:30+01:00] rinomina | Diritti e doveri che nascono dal matrimonio
+event_id: 5e32e223f22ee306a4aa
+scheda: ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Diritti e dei doveri che nascono dal matrimonio» → «Diritti e doveri che nascono dal matrimonio»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Scioglimento del matrimonio e separazione dei coniugi
+event_id: 2ce09f882fe0531979b3
+scheda: ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Scioglimento del matrimonio e della separazione dei coniugi» → «Scioglimento del matrimonio e separazione dei coniugi»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
+event_id: 01fabdc5f3b38affbb22
+scheda: ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio» → «Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Dichiarazione giudiziale della paternità e maternità
+event_id: 25b26337a85083aa0aea
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 7 -> 8
+motivo: titolo o materia cambiati («Dichiarazione giudiziale della paternità e della maternità» → «Dichiarazione giudiziale della paternità e maternità»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Tutore e protutore
+event_id: ff6880dbe881270444de
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Tutore e del protutore» → «Tutore e protutore»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Affiliazione e affidamento
+event_id: 4a00e524e8949bbd4c0f
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Affiliazione e dell'affidamento» → «Affiliazione e affidamento»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Interdizione, inabilitazione e incapacità naturale
+event_id: 6e08ee5af657072c5fed
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Interdizione, della inabilitazione e della incapacità naturale» → «Interdizione, inabilitazione e incapacità naturale»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Alimenti (c.c., artt. 433-448-bis)
+event_id: 88d83e09d2414f25130a
+scheda: ist-cc-alimenti
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Alimenti» → «Alimenti (c.c., artt. 433-448-bis)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Apertura della successione, delazione e acquisto dell'eredità
+event_id: ede7c500f9e0e9738a5e
+scheda: ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Apertura della successione, della delazione e dell'acquisto dell'eredità» → «Apertura della successione, delazione e acquisto dell'eredità»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Indegnità (c.c., artt. 463-466)
+event_id: 88e630fb6217620be9a4
+scheda: ist-cc-indegnita
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Indegnità» → «Indegnità (c.c., artt. 463-466)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Rappresentazione (c.c., artt. 467-469)
+event_id: 837f5fe7f18ea21c7134
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Rappresentazione» → «Rappresentazione (c.c., artt. 467-469)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Pubblicazione dei testamenti olografi e testamenti segreti
+event_id: 37c35054cea61a53543c
+scheda: ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Pubblicazione dei testamenti olografi e dei testamenti segreti» → «Pubblicazione dei testamenti olografi e testamenti segreti»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Istituzione di erede e legati: disposizioni generali
+event_id: dc2a7d4437134ef51db2
+scheda: ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Istituzione di erede e dei legati: disposizioni generali» → «Istituzione di erede e legati: disposizioni generali»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Legati (c.c., artt. 649-673)
+event_id: 4089284b95b4e7e7d9ba
+scheda: ist-cc-legati
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Legati» → «Legati (c.c., artt. 649-673)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Divisione: disposizioni generali (c.c., artt. 713-736)
+event_id: dc1db353ddb852a75fba
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Divisione: disposizioni generali» → «Divisione: disposizioni generali (c.c., artt. 713-736)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Collazione (c.c., artt. 737-751)
+event_id: 826a0a08f55cea5938cf
+scheda: ist-cc-collazione
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Collazione» → «Collazione (c.c., artt. 737-751)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Effetti della divisione e garanzia delle quote
+event_id: 300f364e679f9c022f09
+scheda: ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Effetti della divisione e della garanzia delle quote» → «Effetti della divisione e garanzia delle quote»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Annullamento e rescissione in materia di divisione
+event_id: c9efcb9eaa22a9c75f9d
+scheda: ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Annullamento e della rescissione in materia di divisione» → «Annullamento e rescissione in materia di divisione»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Donazioni: disposizioni generali (c.c., artt. 769-773)
+event_id: fa18e001dc60afcae4f6
+scheda: ist-cc-donazioni-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Donazioni: disposizioni generali» → «Donazioni: disposizioni generali (c.c., artt. 769-773)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Forma e effetti della donazione
+event_id: 09db44b1265b161b9c99
+scheda: ist-cc-forma-e-degli-effetti-della-donazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Forma e degli effetti della donazione» → «Forma e effetti della donazione»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Proprietà: disposizioni generali (c.c., artt. 832-839)
+event_id: 22cd3bfa8c24a6eea5a7
+scheda: ist-cc-proprieta-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Proprietà: disposizioni generali» → «Proprietà: disposizioni generali (c.c., artt. 832-839)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi
+event_id: 1cce5ea3adec71dfb50e
+scheda: ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi» → «Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Luci e vedute
+event_id: 6bf9606cee6d94f42703
+scheda: ist-cc-luci-e-delle-vedute
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Luci e delle vedute» → «Luci e vedute»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Accessione, specificazione, unione e commistione
+event_id: f39344f4408da584ba4b
+scheda: ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:473bis, norma:dlgs168:3
+fonti_tolte: norma:cpc:473bis, norma:dlgs168:3
+
+## [2026-11-25T13:31:30+01:00] rinomina | Superficie (c.c., artt. 952-956)
+event_id: b0206f8adfa25f8e0364
+scheda: ist-cc-superficie
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Superficie» → «Superficie (c.c., artt. 952-956)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Usufrutto: disposizioni generali (c.c., artt. 978-980)
+event_id: 313fce85df429ba1f7fd
+scheda: ist-cc-usufrutto-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Usufrutto: disposizioni generali» → «Usufrutto: disposizioni generali (c.c., artt. 978-980)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Uso e abitazione
+event_id: a212714277e154fafdca
+scheda: ist-cc-uso-e-dell-abitazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:l392:31
+fonti_aggiunte: norma:l392:31
+
+## [2026-11-25T13:31:30+01:00] rinomina | Possesso: disposizioni generali (c.c., artt. 1140-1147)
+event_id: d77d4a40ad593fef11c2
+scheda: ist-cc-possesso-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Possesso: disposizioni generali» → «Possesso: disposizioni generali (c.c., artt. 1140-1147)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Diritti e obblighi del possessore nella restituzione della cosa
+event_id: 6f71b25bedad85457e85
+scheda: ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Diritti e degli obblighi del possessore nella restituzione della cosa» → «Diritti e obblighi del possessore nella restituzione della cosa»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Usucapione (c.c., artt. 1158-1167)
+event_id: a8a6611368a3c2e2a2bf
+scheda: ist-cc-usucapione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Usucapione» → «Usucapione (c.c., artt. 1158-1167)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Novazione (c.c., artt. 1230-1235)
+event_id: a6d3452814150f22cf5e
+scheda: ist-cc-novazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Novazione» → «Novazione (c.c., artt. 1230-1235)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Remissione (c.c., artt. 1236-1240)
+event_id: a8f1df0c653ba3b9073e
+scheda: ist-cc-remissione
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Remissione» → «Remissione (c.c., artt. 1236-1240)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Compensazione (c.c., artt. 1241-1252)
+event_id: f114c51d763219b73133
+scheda: ist-cc-compensazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Compensazione» → «Compensazione (c.c., artt. 1241-1252)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Delegazione, espromissione e accollo
+event_id: 0fbe7e46426a75938be5
+scheda: ist-cc-delegazione-dell-espromissione-e-dell-accollo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:ccii:25undecies, norma:ccii:35, norma:ccii:17, norma:dlgs206:119
+fonti_aggiunte: norma:ccii:25undecies, norma:ccii:35
+fonti_tolte: norma:ccii:17, norma:dlgs206:119
+
+## [2026-11-25T13:31:30+01:00] rinomina | Simulazione (c.c., artt. 1414-1417)
+event_id: 83cc35ebd7aa616831e6
+scheda: ist-cc-simulazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Simulazione» → «Simulazione (c.c., artt. 1414-1417)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Incapacità (c.c., artt. 1425-1426)
+event_id: e1ba9ea718d11e3c0f1e
+scheda: ist-cc-incapacita
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Incapacità» → «Incapacità (c.c., artt. 1425-1426)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 06f75a94efd8d739fa48
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Vendita: disposizioni generali» → «Vendita: disposizioni generali (c.c., artt. 1470-1475)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Permuta (c.c., artt. 1552-1555)
+event_id: fd568e78c1619e014ea1
+scheda: ist-cc-permuta
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Permuta» → «Permuta (c.c., artt. 1552-1555)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Somministrazione (c.c., artt. 1559-1570)
+event_id: 4d9bfca01963910f6211
+scheda: ist-cc-somministrazione
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Somministrazione» → «Somministrazione (c.c., artt. 1559-1570)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: fa87eeb8dce47e32eeec
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Locazione: disposizioni generali» → «Locazione: disposizioni generali (c.c., artt. 1571-1606)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Affitto: disposizioni generali (c.c., artt. 1615-1627)
+event_id: 7b4cd81f7f98036bb3e3
+scheda: ist-cc-affitto-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Affitto: disposizioni generali» → «Affitto: disposizioni generali (c.c., artt. 1615-1627)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Appalto (c.c., artt. 1655-1677-bis)
+event_id: bd5ca1d1a15c731152ff
+scheda: ist-cc-appalto
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Appalto» → «Appalto (c.c., artt. 1655-1677-bis)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: ad3e28c15dcee977fd7b
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Mandato: disposizioni generali» → «Mandato: disposizioni generali (c.c., artt. 1703-1709)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Mediazione (c.c., artt. 1754-1765)
+event_id: 5eb7f372afe5e4c9d87f
+scheda: ist-cc-mediazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Mediazione» → «Mediazione (c.c., artt. 1754-1765)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Comodato (c.c., artt. 1803-1812)
+event_id: a5566d06cca601430557
+scheda: ist-cc-comodato
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Comodato» → «Comodato (c.c., artt. 1803-1812)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Mutuo (c.c., artt. 1813-1822)
+event_id: b78a9e9db5b094d3ca7d
+scheda: ist-cc-mutuo
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Mutuo» → «Mutuo (c.c., artt. 1813-1822)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
+event_id: d247f1989168309dd39b
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Assicurazione: disposizioni generali» → «Assicurazione: disposizioni generali (c.c., artt. 1882-1903)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: a4d8aecfa6f82c6b75f2
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Fideiussione: disposizioni generali» → «Fideiussione: disposizioni generali (c.c., artt. 1936-1943)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Transazione (c.c., artt. 1965-1976)
+event_id: 7463803b0049b1cc4193
+scheda: ist-cc-transazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Transazione» → «Transazione (c.c., artt. 1965-1976)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Imprenditore (c.c., artt. 2082-2093)
+event_id: 22b09c5629f99fb2d0b9
+scheda: ist-cc-imprenditore
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Imprenditore» → «Imprenditore (c.c., artt. 2082-2093)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Diritti e obblighi delle parti
+event_id: 6478137a397336bd3dcc
+scheda: ist-cc-diritti-e-degli-obblighi-delle-parti
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Diritti e degli obblighi delle parti» → «Diritti e obblighi delle parti»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Previdenza e assistenza
+event_id: 55f5211d8ee49d01dc4a
+scheda: ist-cc-previdenza-e-dell-assistenza
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:dlgs206:141, norma:dlgs206:47, norma:ccii:25novies, norma:ccii:63
+fonti_aggiunte: norma:dlgs206:141, norma:dlgs206:47
+fonti_tolte: norma:ccii:25novies, norma:ccii:63
+
+## [2026-11-25T13:31:30+01:00] rinomina | Tirocinio (c.c., artt. 2130-2134)
+event_id: 1fca02519cfed62dc28e
+scheda: ist-cc-tirocinio
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Tirocinio» → «Tirocinio (c.c., artt. 2130-2134)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Conferimenti (c.c., artt. 2342-2345)
+event_id: d2b1ecbb83077da2bc8d
+scheda: ist-cc-conferimenti
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Conferimenti» → «Conferimenti (c.c., artt. 2342-2345)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Assemblea (c.c., artt. 2363-2379-ter)
+event_id: 91b1ff42f61ef590b377
+scheda: ist-cc-assemblea
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Assemblea» → «Assemblea (c.c., artt. 2363-2379-ter)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Amministrazione e controllo: disposizioni generali
+event_id: 5d26f276fbd6f578ec7c
+scheda: ist-cc-amministrazione-e-del-controllo-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Amministrazione e del controllo: disposizioni generali» → «Amministrazione e controllo: disposizioni generali»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Bilancio (c.c., artt. 2423-2435-ter)
+event_id: 88c63921a1265d2b8a58
+scheda: ist-cc-bilancio
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Bilancio» → «Bilancio (c.c., artt. 2423-2435-ter)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Conferimenti e quote
+event_id: 5f0e1a04a1db214ac981
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Conferimenti e delle quote» → «Conferimenti e quote»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Amministrazione della società e controlli
+event_id: 3bbd86de7d62f1dce8dd
+scheda: ist-cc-amministrazione-della-societa-e-dei-controlli
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Amministrazione della società e dei controlli» → «Amministrazione della società e controlli»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Trasformazione (c.c., artt. 2498-2500-novies)
+event_id: 62a8e8fd445a87dc92c6
+scheda: ist-cc-trasformazione
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Trasformazione» → «Trasformazione (c.c., artt. 2498-2500-novies)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Azienda: disposizioni generali (c.c., artt. 2555-2562)
+event_id: 0ea070b52e8fc9cb664d
+scheda: ist-cc-azienda-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Azienda: disposizioni generali» → «Azienda: disposizioni generali (c.c., artt. 2555-2562)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Ditta e insegna
+event_id: fa1da46814698dee2546
+scheda: ist-cc-ditta-e-dell-insegna
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2955, norma:cc:2956, norma:cc:2942, norma:cc:2945
+fonti_aggiunte: norma:cc:2955, norma:cc:2956
+fonti_tolte: norma:cc:2942, norma:cc:2945
+
+## [2026-11-25T13:31:30+01:00] rinomina | Marchio (c.c., artt. 2569-2574)
+event_id: a9b69b5ae02824fc5b2c
+scheda: ist-cc-marchio
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Marchio» → «Marchio (c.c., artt. 2569-2574)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Falsità (c.c., artt. 2621-2625)
+event_id: 7951402bb508e5538a25
+scheda: ist-cc-falsita
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Falsità» → «Falsità (c.c., artt. 2621-2625)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
+event_id: 7f07544fc688b9e90de0
+scheda: ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali» → «Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Prove: disposizioni generali (c.c., artt. 2697-2698)
+event_id: 95908a4a23ab5c399258
+scheda: ist-cc-prove-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Prove: disposizioni generali» → «Prove: disposizioni generali (c.c., artt. 2697-2698)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Presunzioni (c.c., artt. 2727-2729)
+event_id: 5643b868ba2566c73a3d
+scheda: ist-cc-presunzioni
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Presunzioni» → «Presunzioni (c.c., artt. 2727-2729)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Confessione (c.c., artt. 2730-2735)
+event_id: fbea2b42585e5d67f14f
+scheda: ist-cc-confessione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Confessione» → «Confessione (c.c., artt. 2730-2735)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Responsabilità patrimoniale, cause di prelazione e conservazione della garanzia patrimoniale: disposizioni generali
+event_id: 98030f186caa38187dc1
+scheda: ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali» → «Responsabilità patrimoniale, cause di prelazione e conservazione della garanzia patrimoniale: disposizioni generali»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Privilegi: disposizioni generali (c.c., artt. 2745-2750)
+event_id: c409fa7952f9889884c5
+scheda: ist-cc-privilegi-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Privilegi: disposizioni generali» → «Privilegi: disposizioni generali (c.c., artt. 2745-2750)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Pegno: disposizioni generali (c.c., artt. 2784-2785)
+event_id: 1bd9d813000c8493c466
+scheda: ist-cc-pegno-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Pegno: disposizioni generali» → «Pegno: disposizioni generali (c.c., artt. 2784-2785)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Ipoteche: disposizioni generali (c.c., artt. 2808-2816)
+event_id: bbedc694b279ec2f8591
+scheda: ist-cc-ipoteche-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Ipoteche: disposizioni generali» → «Ipoteche: disposizioni generali (c.c., artt. 2808-2816)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Iscrizione (c.c., artt. 2827-2846)
+event_id: 036104ffa84cd0815f6d
+scheda: ist-cc-iscrizione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Iscrizione» → «Iscrizione (c.c., artt. 2827-2846)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Espropriazione: disposizioni generali (c.c., artt. 2910-2911)
+event_id: 0791e8d50f25ef1a7ed5
+scheda: ist-cc-espropriazione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Espropriazione: disposizioni generali» → «Espropriazione: disposizioni generali (c.c., artt. 2910-2911)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Effetti della vendita forzata e assegnazione
+event_id: 178d005f07595a7c42dc
+scheda: ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:442
+fonti_aggiunte: norma:cpc:442
+
+## [2026-11-25T13:31:30+01:00] rinomina | Prescrizione: disposizioni generali (c.c., artt. 2934-2940)
+event_id: 0f46036b26715825eaa1
+scheda: ist-cc-prescrizione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Prescrizione: disposizioni generali» → «Prescrizione: disposizioni generali (c.c., artt. 2934-2940)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Decadenza (c.c., artt. 2964-2969)
+event_id: fc5df5d219b206d9c017
+scheda: ist-cc-decadenza
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Decadenza» → «Decadenza (c.c., artt. 2964-2969)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Giurisdizione e competenza in generale
+event_id: ec7749459a9615d9c1f2
+scheda: ist-cpc-giurisdizione-e-della-competenza-in-generale
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Giurisdizione e della competenza in generale» → «Giurisdizione e competenza in generale»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Difetto di giurisdizione, incompetenza e litispendenza
+event_id: d770bd0cea506fa70ec7
+scheda: ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza
+status: completato
+revision: 7 -> 8
+motivo: titolo o materia cambiati («Difetto di giurisdizione, della incompetenza e della litispendenza» → «Difetto di giurisdizione, incompetenza e litispendenza»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Astensione, ricusazione e responsabilità dei giudici
+event_id: b46a8186b922f120adc1
+scheda: ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Astensione, della ricusazione e della responsabilità dei giudici» → «Astensione, ricusazione e responsabilità dei giudici»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Consulente tecnico, custode e altri ausiliari del giudice
+event_id: cf90f0121b226d2c5d24
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Consulente tecnico, del custode e degli altri ausiliari del giudice» → «Consulente tecnico, custode e altri ausiliari del giudice»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Parti (c.p.c., artt. 75-81)
+event_id: 1c28555442b33c904b35
+scheda: ist-cpc-parti
+status: completato
+revision: 7 -> 8
+motivo: titolo o materia cambiati («Parti» → «Parti (c.p.c., artt. 75-81)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Difensori (c.p.c., artt. 82-87)
+event_id: 8b9ae4b08b415a41d416
+scheda: ist-cpc-difensori
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Difensori» → «Difensori (c.p.c., artt. 82-87)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Comunicazioni e notificazioni
+event_id: edca9635062b7606f41b
+scheda: ist-cpc-comunicazioni-e-delle-notificazioni
+status: completato
+revision: 8 -> 9
+motivo: titolo o materia cambiati («Comunicazioni e delle notificazioni» → «Comunicazioni e notificazioni»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Nomina e indagini del consulente tecnico
+event_id: ba88b2023ef2ade6868d
+scheda: ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Nomina e delle indagini del consulente tecnico» → «Nomina e indagini del consulente tecnico»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Riconoscimento e verificazione della scrittura privata
+event_id: 2b0a8d0958dbdff01a43
+scheda: ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Riconoscimento e della verificazione della scrittura privata» → «Riconoscimento e verificazione della scrittura privata»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Confessione giudiziale e interrogatorio formale
+event_id: 286d91a68633a38cd3d5
+scheda: ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2944, norma:cc:2942
+fonti_aggiunte: norma:cc:2944
+fonti_tolte: norma:cc:2942
+
+## [2026-11-25T13:31:30+01:00] rinomina | Ispezioni, riproduzioni meccaniche e esperimenti
+event_id: 2310359b92e8bc6fb5ce
+scheda: ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Ispezioni, delle riproduzioni meccaniche e degli esperimenti» → «Ispezioni, riproduzioni meccaniche e esperimenti»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Esecutorietà e notificazione delle sentenze
+event_id: b0b5b071e4bdc4975046
+scheda: ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Esecutorietà e della notificazione delle sentenze» → «Esecutorietà e notificazione delle sentenze»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Correzione delle sentenze e ordinanze
+event_id: eb526375266472132238
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Correzione delle sentenze e delle ordinanze» → «Correzione delle sentenze e ordinanze»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Provvedimenti impugnabili e ricorsi
+event_id: f84cd587cf1fd6737027
+scheda: ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi
+status: completato
+revision: 7 -> 8
+motivo: titolo o materia cambiati («Provvedimenti impugnabili e dei ricorsi» → «Provvedimenti impugnabili e ricorsi»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Procedimento e provvedimenti
+event_id: 3935d1edf41eef0e4c0a
+scheda: ist-cpc-procedimento-e-dei-provvedimenti
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Procedimento e dei provvedimenti» → «Procedimento e provvedimenti»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Procedimento: disposizioni comuni al giudizio di primo grado (c.p.c., artt. 473-bis.11-473-bis.29)
+event_id: 6509787974903da5f9a7
+scheda: ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Procedimento: disposizioni comuni al giudizio di primo grado» → «Procedimento: disposizioni comuni al giudizio di primo grado (c.p.c., artt. 473-bis.11-473-bis.29)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Modi e forme dell'espropriazione forzata in generale
+event_id: bfc70755b879526c7dff
+scheda: ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Modi e delle forme dell'espropriazione forzata in generale» → «Modi e forme dell'espropriazione forzata in generale»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Vendita e assegnazione
+event_id: e77b405d437f7680b30f
+scheda: ist-cpc-vendita-e-dell-assegnazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:442, norma:cpc:473bis
+fonti_aggiunte: norma:cpc:442, norma:cpc:473bis
+
+## [2026-11-25T13:31:30+01:00] rinomina | Assegnazione e vendita (espropriazione mobiliare presso il debitore)
+event_id: 908e1c4940f2a2224fd4
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Assegnazione e della vendita (espropriazione mobiliare presso il debitore)» → «Assegnazione e vendita (espropriazione mobiliare presso il debitore)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Assegnazione e vendita (espropriazione presso terzi)
+event_id: db6d209070951ef05148
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Assegnazione e della vendita (espropriazione presso terzi)» → «Assegnazione e vendita (espropriazione presso terzi)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Vendita e assegnazione: disposizioni generali
+event_id: 7337d1d9bf3563f01659
+scheda: ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Vendita e dell'assegnazione: disposizioni generali» → «Vendita e assegnazione: disposizioni generali»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Sospensione del processo (sospensione e estinzione del processo)
+event_id: c6445c541303dcaaa188
+scheda: ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Sospensione del processo (sospensione e dell'estinzione del processo)» → «Sospensione del processo (sospensione e estinzione del processo)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Estinzione del processo (sospensione e estinzione del processo)
+event_id: a1362d4c25967530c773
+scheda: ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Estinzione del processo (sospensione e dell'estinzione del processo)» → «Estinzione del processo (sospensione e estinzione del processo)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Sequestro (c.p.c., artt. 670-687)
+event_id: b94b6774088fd8c19d76
+scheda: ist-cpc-sequestro
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Sequestro» → «Sequestro (c.p.c., artt. 670-687)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Arbitri (c.p.c., artt. 809-815)
+event_id: 5bdc9730758834104aef
+scheda: ist-cpc-arbitri
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Arbitri» → «Arbitri (c.p.c., artt. 809-815)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Lodo (c.p.c., artt. 820-826)
+event_id: f6259b99516087b27903
+scheda: ist-cpc-lodo
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Lodo» → «Lodo (c.p.c., artt. 820-826)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Imputabilita (c.p., artt. 85-98)
+event_id: 8c9998552f4f3f63fceb
+scheda: ist-cp-imputabilita
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Imputabilita» → «Imputabilita (c.p., artt. 85-98)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
+event_id: e477b7633eaddfc5ff25
+scheda: ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39924/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39924/2026
+
+## [2026-11-25T13:31:30+01:00] rinomina | Persona offesa dal reato (reo e persona offesa dal reato)
+event_id: 7dae42b468ea77a42471
+scheda: ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Persona offesa dal reato (reo e della persona offesa dal reato)» → «Persona offesa dal reato (reo e persona offesa dal reato)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Peculato (c.p., art. 314)
+event_id: dad31a185fa5c8b1b5a6
+scheda: ist-cp-peculato
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Peculato» → «Peculato (c.p., art. 314)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Calunnia (c.p., art. 368)
+event_id: 4d43ef207eb901ec5715
+scheda: ist-cp-calunnia
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Calunnia» → «Calunnia (c.p., art. 368)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Evasione (c.p., art. 385)
+event_id: d93b07f455b986f95e4f
+scheda: ist-cp-evasione
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Evasione» → «Evasione (c.p., art. 385)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Omicidio (c.p., artt. 575-576)
+event_id: 76d4324cbc786068ebf4
+scheda: ist-cp-omicidio
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Omicidio» → «Omicidio (c.p., artt. 575-576)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Minaccia (c.p., art. 612)
+event_id: 640884b09bbc13c34c53
+scheda: ist-cp-minaccia
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Minaccia» → «Minaccia (c.p., art. 612)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Furto (c.p., art. 624)
+event_id: 032fb43ce1499d1da29b
+scheda: ist-cp-furto
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Furto» → «Furto (c.p., art. 624)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Rapina (c.p., art. 628)
+event_id: 84421a7f0020eb8442a3
+scheda: ist-cp-rapina
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Rapina» → «Rapina (c.p., art. 628)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Estorsione (c.p., art. 629)
+event_id: a3565cc17a5ba60be25a
+scheda: ist-cp-estorsione
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Estorsione» → «Estorsione (c.p., art. 629)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Danneggiamento (c.p., art. 635)
+event_id: 740fbfa91c0c7f5541c8
+scheda: ist-cp-danneggiamento
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Danneggiamento» → «Danneggiamento (c.p., art. 635)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Truffa (c.p., art. 640)
+event_id: 7301c85d38120219efb7
+scheda: ist-cp-truffa
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Truffa» → «Truffa (c.p., art. 640)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Ricettazione (c.p., art. 648)
+event_id: aabbf99310e1034ba987
+scheda: ist-cp-ricettazione
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Ricettazione» → «Ricettazione (c.p., art. 648)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Riciclaggio (c.p., art. 648-bis)
+event_id: 69e52713e2aa3010e525
+scheda: ist-cp-riciclaggio
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Riciclaggio» → «Riciclaggio (c.p., art. 648-bis)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Competenza: disposizione generale (c.p.p., art. 4)
+event_id: 614c0da473d6c7c3b0b3
+scheda: ist-cpp-competenza-disposizione-generale
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Competenza: disposizione generale» → «Competenza: disposizione generale (c.p.p., art. 4)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Imputato (c.p.p., artt. 60-73)
+event_id: 9bc37ee80f8568b555c8
+scheda: ist-cpp-imputato
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Imputato» → «Imputato (c.p.p., artt. 60-73)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Difensore (c.p.p., artt. 96-108)
+event_id: 75f4b9c159ab3ff5fa90
+scheda: ist-cpp-difensore
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Difensore» → «Difensore (c.p.p., artt. 96-108)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Atti: disposizioni generali (c.p.p., artt. 109-124)
+event_id: b39fc100916bff33caa9
+scheda: ist-cpp-atti-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Atti: disposizioni generali» → «Atti: disposizioni generali (c.p.p., artt. 109-124)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Notificazioni (c.p.p., artt. 148-171)
+event_id: e26614e2fa56c829956d
+scheda: ist-cpp-notificazioni
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Notificazioni» → «Notificazioni (c.p.p., artt. 148-171)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Nullità (c.p.p., artt. 177-186)
+event_id: 35a5b250ee4d714c8311
+scheda: ist-cpp-nullita
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Nullità» → «Nullità (c.p.p., artt. 177-186)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Testimonianza (c.p.p., artt. 194-207)
+event_id: 71cf21560bfbc313b22b
+scheda: ist-cpp-testimonianza
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Testimonianza» → «Testimonianza (c.p.p., artt. 194-207)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Perizia (c.p.p., artt. 220-233)
+event_id: 1e7712e2c1b8928db8b1
+scheda: ist-cpp-perizia
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Perizia» → «Perizia (c.p.p., artt. 220-233)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Documenti (c.p.p., artt. 234-243)
+event_id: a53c2314cf6a1fcf9dbb
+scheda: ist-cpp-documenti
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Documenti» → «Documenti (c.p.p., artt. 234-243)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Perquisizioni (c.p.p., artt. 247-252-bis)
+event_id: eb6f81e0e2223c4c1fe1
+scheda: ist-cpp-perquisizioni
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Perquisizioni» → «Perquisizioni (c.p.p., artt. 247-252-bis)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Sequestri (c.p.p., artt. 253-265)
+event_id: 073884121e69fd9e0496
+scheda: ist-cpp-sequestri
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Sequestri» → «Sequestri (c.p.p., artt. 253-265)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Dibattimento (c.p.p., artt. 559-567)
+event_id: 58ef25b22b9bdd3fd61a
+scheda: ist-cpp-dibattimento
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Dibattimento» → «Dibattimento (c.p.p., artt. 559-567)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)
+event_id: abcbdd730dd4d855ffc3
+scheda: ist-cpp-impugnazioni-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Impugnazioni: disposizioni generali» → «Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Revisione (c.p.p., artt. 629-647)
+event_id: 534e80d4c33cc39cee11
+scheda: ist-cpp-revisione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Revisione» → «Revisione (c.p.p., artt. 629-647)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Giudicato (c.p.p., artt. 648-654)
+event_id: ab512285c9ddf26761ef
+scheda: ist-cpp-giudicato
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Giudicato» → «Giudicato (c.p.p., artt. 648-654)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)
+event_id: 3dfaf4b2764490b43066
+scheda: ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)» → «Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] aggiornamento | Iniziativa per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
+event_id: 369a9e82ee71e69131a5
+scheda: ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2945, norma:cc:2942
+fonti_aggiunte: norma:cc:2945
+fonti_tolte: norma:cc:2942
+
+## [2026-11-25T13:31:30+01:00] rinomina | Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
+event_id: 52e0ad69bd609afd4dc9
+scheda: ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale» → «Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Strumenti di regolazione della crisi e insolvenza delle società
+event_id: 64b5a0c03bf230f46c12
+scheda: ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci
+status: completato
+revision: 3 -> 4
+motivo: titolo o materia cambiati («Strumenti di regolazione della crisi e dell'insolvenza delle società» → «Strumenti di regolazione della crisi e insolvenza delle società»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale
+event_id: ddc63073e9f69a25f0ca
+scheda: ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale» → «Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Svolgimento dei servizi e attività
+event_id: e61636eab57dbbeead5e
+scheda: ist-tuf-svolgimento-dei-servizi-e-delle-attivita
+status: completato
+revision: 6 -> 7
+motivo: titolo o materia cambiati («Svolgimento dei servizi e delle attività» → «Svolgimento dei servizi e attività»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Disciplina dell'offerta fuori sede e vigilanza sui consulenti finanziari
+event_id: 4b9b1e4c029008b71dcd
+scheda: ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Disciplina dell'offerta fuori sede e della vigilanza sui consulenti finanziari» → «Disciplina dell'offerta fuori sede e vigilanza sui consulenti finanziari»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)
+event_id: 2994b1684a4da9c179f2
+scheda: ist-privacy-principi
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Principi» → «Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Giurisdizione (d.lgs. 165/2001, artt. 63-66)
+event_id: a657b547328d60dced13
+scheda: ist-dlgs165-giurisdizione
+status: completato
+revision: 5 -> 6
+motivo: titolo o materia cambiati («Giurisdizione» → «Giurisdizione (d.lgs. 165/2001, artt. 63-66)»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] rinomina | Parti e loro rappresentanza e assistenza in giudizio
+event_id: 49f40483f32f993b4259
+scheda: ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio
+status: completato
+revision: 4 -> 5
+motivo: titolo o materia cambiati («Parti e della loro rappresentanza e assistenza in giudizio» → «Parti e loro rappresentanza e assistenza in giudizio»); ID invariato
+
+## [2026-11-25T13:31:30+01:00] ritiro | Azioni a difesa del possesso
+event_id: 871c3df4990366021b95
+scheda: ist-cc-azioni-a-difesa-del-possesso
+status: completato
+revision: 5
+motivo: istituto non più nel catalogo; scheda conservata
+
+## [2026-11-25T13:31:30+01:00] ritiro | Procedimenti possessori
+event_id: c7f2684e2934f6dad49c
+scheda: ist-cpc-procedimenti-possessori
+status: completato
+revision: 5
+motivo: istituto non più nel catalogo; scheda conservata
+
+## [2026-11-25T13:31:30+01:00] ritiro | Procedimento per convalida di sfratto
+event_id: a46ede598f3cf4435fdc
+scheda: ist-cpc-procedimento-per-convalida-di-sfratto
+status: completato
+revision: 5
+motivo: istituto non più nel catalogo; scheda conservata
+
+## [2026-11-25T13:31:30+01:00] ritiro | Vendita di beni
+event_id: 0f7faaaa2a02c3c45154
+scheda: ist-dlgs206-vendita-di-beni
+status: completato
+revision: 5
+motivo: istituto non più nel catalogo; scheda conservata
+
+## [2026-11-25T13:31:30+01:00] ritiro | Tutela dinanzi al garante
+event_id: 5d75ebd4748a118e3399
+scheda: ist-privacy-tutela-dinanzi-al-garante
+status: completato
+revision: 5
+motivo: istituto non più nel catalogo; scheda conservata
+
+## [2026-11-25T13:31:30+01:00] controllo | passaggio di controllo
+event_id: 255bb0b1d9fe2afa75b4
+status: completato
+generate: 0
+aggiornate: 16
+rinominate: 136
+invariate: 629
+ritirate: 5
+schede: 781

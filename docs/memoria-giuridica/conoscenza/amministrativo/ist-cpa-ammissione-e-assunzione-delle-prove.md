@@ -1,7 +1,7 @@
 # Ammissione e assunzione delle prove
 
-- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 c.p.a., art. 65 c.p.a., art. 66 c.p.a., art. 67 c.p.a..
 

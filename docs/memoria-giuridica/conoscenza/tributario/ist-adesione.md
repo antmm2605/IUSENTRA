@@ -1,6 +1,6 @@
 # Accertamento con adesione
 
-- ID: `ist-adesione` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-adesione` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di accertamento con adesione prima dell'impugnazione.

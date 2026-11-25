@@ -1,7 +1,7 @@
-# Bilancio
+# Bilancio (c.c., artt. 2423-2435-ter)
 
-- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2423 c.c., art. 2423-bis c.c., art. 2423-ter c.c., art. 2424 c.c..
 
@@ -101,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|3651/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Bilancio» → «Bilancio (c.c., artt. 2423-2435-ter)»); ID invariato

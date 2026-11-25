@@ -1,7 +1,7 @@
-# Ditta e dell'insegna
+# Ditta e insegna
 
-- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2563 c.c., art. 2564 c.c., art. 2565 c.c., art. 2566 c.c..
 
@@ -21,8 +21,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Per effetto dell'interruzione s'inizia un nuovo periodo di prescrizione. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
+- Si prescrive in un anno il diritto: 1) degli insegnanti, per la retribuzione delle lezioni che impartiscono a mesi o a giorni o a ore; 2) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi non superiori al mese; 9 3) di coloro che tengono convitto o casa di educazione e d'istruzione, per il prezzo della pensione e dell'istruzione; 4) degli ufficiali giudiziari, per il compenso degli atti compiuti nella loro qualità; 5) dei commercianti, per il prezzo delle merci vendute a chi non ne fa commercio; 6) dei farmacisti, per il prezzo dei medicinali. — _art. 2955 c.c._ (ancora letterale trovata nel testo vigente)
+- Si prescrive in tre anni il diritto: 1) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi superiori al mese; 9 2) dei professionisti, per il compenso dell'opera prestata e per il rimborso delle spese correlative; 3) dei notai, per gli atti del loro ministero; 4) degli insegnanti, per la retribuzione delle lezioni impartite a tempo più lungo di un mese. — _art. 2956 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'imprenditore ha diritto all'uso esclusivo della ditta da lui prescelta. — _art. 2563 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,8 +61,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2566 c.c. (Registrazione della ditta) — testo vigente, aggiornamento archivio n.d., versione `56612fa42f5676ce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2566
 - art. 2567 c.c. (Società) — testo vigente, aggiornamento archivio n.d., versione `7f66b133b12e0dec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2567
 - art. 2568 c.c. (Insegna) — testo vigente, aggiornamento archivio n.d., versione `3819533d82ade9fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2568
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
+- art. 2955 c.c. (Prescrizione di un anno) — testo vigente, aggiornamento archivio n.d., versione `819fcb54ad6bf317` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2955
+- art. 2956 c.c. (Prescrizione di tre anni) — testo vigente, aggiornamento archivio n.d., versione `012d272ba1d33faa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2956
 - Corte di Cassazione — civile, sez. 1, n. 11004/2023 (testo integrale) — versione `8f320fbde1e2a5fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023111004O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 6, n. 21265/2022 (testo integrale) — versione `e363b66e961bffd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022621265O&rows=1&wt=json
 - Corte costituzionale, n. 362/1998 (testo integrale) — versione `cc1:b632dd979eae` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/362
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24832/2024, pronuncia:Corte di Cassazione — civile|630/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2945, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2955, norma:cc:2956, norma:cc:2942, norma:cc:2945

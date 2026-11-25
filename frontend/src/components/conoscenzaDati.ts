@@ -26,10 +26,10 @@ export type Strumento = { tipo: string; id: string; titolo: string; collegamento
 export type Revisione = { revisione: number; data: string; motivo: string }
 export type Scheda = {
   id: string; titolo: string; materia: string; istituto: string; sintesi: string; revisione: number; ultimo_controllo: string; generata_il: string
-  stato_verifica: string; norme_abrogate?: { citazione: string; abrogata_da: string; decorrenza: string; sede_vigente: string }[]; sezioni: Record<string, Sezione>; strumenti: Strumento[]; lacune: string[]; fonti: Fonte[]; storia: Revisione[]; regole: string[]
+  stato_verifica: string; tipo?: string; rilascio?: { dicitura: string }; norme_abrogate?: { citazione: string; abrogata_da: string; decorrenza: string; sede_vigente: string }[]; sezioni: Record<string, Sezione>; strumenti: Strumento[]; lacune: string[]; fonti: Fonte[]; storia: Revisione[]; regole: string[]
   descrizione?: { natura: string; sinonimi: string[]; situazioni: string[] }
 }
-export type VoceIndice = { id: string; titolo: string; materia: string; sintesi: string; fonti_dirette: number; stato: string; sezioni_compilate: number; sezioni_mancanti: string[]; revisione: number; ultimo_controllo: string; frammento?: string }
+export type VoceIndice = { id: string; titolo: string; materia: string; sintesi: string; tipo?: string; rilascio?: { dicitura: string }; fonti_dirette: number; stato: string; sezioni_compilate: number; sezioni_mancanti: string[]; revisione: number; ultimo_controllo: string; frammento?: string }
 export type Catalogo = { materie: { materia: string; schede: VoceIndice[]; conteggi: Record<string, number> }[]; totale: number; conteggi: Record<string, number>; aggiornato_il: string; puo_annotare: boolean }
 export type StatoAttuale = { stato: string; motivi: string[] }
 export type Annotazione = { id: string; sezione: string; voce: string; testo: string; esito: string; attore: string; creato_il: string; revisione_scheda: number; voce_presente: boolean; scheda_cambiata_dopo: boolean }
@@ -44,7 +44,6 @@ export const SEZIONI: [string, string][] = [
 ]
 export const STATI: Record<string, { etichetta: string; tono: 'success' | 'warning' | 'danger' | 'neutral' }> = {
   verificata: { etichetta: 'Verificata', tono: 'success' },
-  verificata_norma_generale: { etichetta: 'Verificata (norma generale)', tono: 'success' },
   completa_norme_generali: { etichetta: 'Completa con norme generali', tono: 'neutral' },
   lacune: { etichetta: 'Con lacune', tono: 'warning' },
   da_riesaminare: { etichetta: 'Da riesaminare', tono: 'danger' },

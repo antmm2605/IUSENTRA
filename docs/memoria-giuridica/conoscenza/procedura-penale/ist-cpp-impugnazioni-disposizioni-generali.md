@@ -1,7 +1,7 @@
-# Impugnazioni: disposizioni generali
+# Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)
 
-- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 568 c.p.p., art. 569 c.p.p., art. 570 c.p.p., art. 571 c.p.p..
 
@@ -112,3 +112,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Impugnazioni: disposizioni generali» → «Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)»); ID invariato

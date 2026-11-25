@@ -115,7 +115,7 @@ def catalogo(percorso: Path | None = None) -> dict[str, Any]:
 
 
 def _conteggi(voci: list[dict[str, Any]]) -> dict[str, int]:
-    out = {"verificata": 0, "verificata_norma_generale": 0, "completa_norme_generali": 0, "lacune": 0, "da_riesaminare": 0}
+    out = {"verificata": 0, "completa_norme_generali": 0, "lacune": 0, "da_riesaminare": 0}
     for v in voci:
         out[v["stato"]] = out.get(v["stato"], 0) + 1
     return out
@@ -125,6 +125,7 @@ def voce_indice(s: dict[str, Any]) -> dict[str, Any]:
     return {"id": s["id"], "titolo": s["titolo"], "materia": s["materia"], "sintesi": s.get("sintesi", ""),
             "fonti_dirette": s.get("fonti_dirette", 0), "stato": s.get("stato_verifica", "lacune"),
             "sezioni_compilate": s.get("sezioni_compilate", 0), "sezioni_mancanti": s.get("sezioni_mancanti", []),
+            "tipo": s.get("tipo", "istituto"),
             "revisione": s.get("revisione", 0), "ultimo_controllo": s.get("ultimo_controllo", "")}
 
 
@@ -179,7 +180,7 @@ def _frammento(s: dict[str, Any], parole: list[str]) -> str:
 # --------------------------------------------------------------------------------------------- Lex e fonti
 def scheda_per_regola(regola: str, percorso: Path | None = None) -> dict[str, Any] | None:
     """La scheda dell'istituto trattato da una regola di Lex (prima quella con lo stesso nome)."""
-    candidate = [s for s in schede(percorso) if regola in (s.get("regole") or [])]
+    candidate = [s for s in schede(percorso) if regola in (s.get("regole") or []) and s.get("tipo") != "pagina_di_norma"]
     if not candidate:
         return None
     return next((s for s in candidate if s["istituto"] == regola), candidate[0])

@@ -1,7 +1,7 @@
-# Parti
+# Parti (c.p.c., artt. 75-81)
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27074/2026, pronuncia:Corte costituzionale|83/2011
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r8 · 25/11/2026 13:31 · titolo o materia cambiati («Parti» → «Parti (c.p.c., artt. 75-81)»); ID invariato

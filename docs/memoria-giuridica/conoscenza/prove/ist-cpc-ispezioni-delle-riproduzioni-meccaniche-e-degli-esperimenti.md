@@ -1,7 +1,7 @@
-# Ispezioni, delle riproduzioni meccaniche e degli esperimenti
+# Ispezioni, riproduzioni meccaniche e esperimenti
 
-- ID: `ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 258 c.p.c., art. 259 c.p.c., art. 260 c.p.c., art. 261 c.p.c..
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11232/2023, pronuncia:Corte di Cassazione — civile|3902/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:134, norma:dlgs206:135quindecies, norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Ispezioni, delle riproduzioni meccaniche e degli esperimenti» → «Ispezioni, riproduzioni meccaniche e esperimenti»); ID invariato

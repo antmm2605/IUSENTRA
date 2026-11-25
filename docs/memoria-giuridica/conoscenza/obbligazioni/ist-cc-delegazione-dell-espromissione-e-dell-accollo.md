@@ -1,7 +1,7 @@
-# Delegazione, dell'espromissione e dell'accollo
+# Delegazione, espromissione e accollo
 
-- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 6 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 7 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1268 c.c., art. 1269 c.c., art. 1270 c.c., art. 1271 c.c..
 
@@ -23,8 +23,8 @@
 - Se le parti non hanno diversamente pattuito, il delegato non può opporre al delegatario, benché questi ne fosse stato a conoscenza, le eccezioni che avrebbe potuto opporre al delegante, salvo che sia nullo il rapporto tra delegante e delegatario. — _art. 1271 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Entro tre giorni dalla comunicazione della convocazione le parti possono presentare osservazioni sull'indipendenza dell'esperto al segretario generale della camera di commercio il quale riferisce senza indugio alla commissione perché, valutate le circostanze esposte e sentito l'esperto, se lo ritiene opportuno provveda alla sua sostituzione entro i successivi cinque giorni lavorativi. Allo stesso modo la commissione procede se l'imprenditore e due o più parti interessate formulano osservazioni sull'operato dell'esperto. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- La responsabilità non è esclusa se la messa in circolazione dipende da vendita forzata, salvo che il debitore abbia segnalato specificamente il difetto con dichiarazione resa all'ufficiale giudiziario all'atto del pignoramento o con atto notificato al creditore procedente e depositato presso la cancelleria del giudice dell'esecuzione entro quindici giorni dal pignoramento stesso. — _art. 119 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Le informazioni e i dati da inserire nel programma informatico, le specifiche tecniche per il suo funzionamento e le modalità di calcolo del tasso di interesse applicabile ai crediti rateizzati sono definiti con decreto non regolamentare del Ministro dello sviluppo economico, di concerto con il Ministro della giustizia e con il Ministro delegato per l'innovazione tecnologica e la transizione digitale, da adottare entro sessanta giorni dalla data di entrata in vigore del presente decreto. — _art. 25-undecies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- In mancanza di accordo sulla designazione, entro quindici giorni dalla morte del debitore vi provvede il giudice delegato. — _art. 35 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il delegante può revocare la delegazione, fino a quando il delegato non abbia assunto l'obbligazione in confronto del delegatario o non abbia eseguito il pagamento a favore di questo. — _art. 1270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -69,8 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1274 c.c. (Insolvenza del nuovo debitore) — testo vigente, aggiornamento archivio n.d., versione `90ae3a1927d92378` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1274
 - art. 1275 c.c. (Estinzione delle garanzie) — testo vigente, aggiornamento archivio n.d., versione `6fcff9bdc0296250` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1275
 - art. 1276 c.c. (Invalidità della nuova obbligazione) — testo vigente, aggiornamento archivio n.d., versione `f4cf35439d42cac2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1276
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 119 d.lgs. 206/2005 (codice del consumo) (Messa in circolazione del prodotto) — testo vigente, aggiornamento archivio n.d., versione `28332663bf983490` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art119
+- art. 25-undecies d.lgs. 14/2019 (CCII) (Istituzione di programma informatico di verifica della sostenibilità del debito e per l'elaborazione di piani di rateizzazione automatici) — testo vigente, aggiornamento archivio 21/11/2026, versione `e4f112dc66bb8dd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25undecies
+- art. 35 d.lgs. 14/2019 (CCII) (Morte del debitore) — testo vigente, aggiornamento archivio 21/11/2026, versione `eeefc2b92f204a80` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art35
 - Corte di Cassazione — civile, sez. 2, n. 28666/2026 (testo integrale) — versione `bfce108fdc733905` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228666O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 26176/2026 (testo integrale) — versione `3c3aac0b10f68895` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326176O&rows=1&wt=json
 - Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|154/2021
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:dlgs206:119, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:31 · fonti cambiate: norma:ccii:25undecies, norma:ccii:35, norma:ccii:17, norma:dlgs206:119

@@ -1,7 +1,7 @@
-# Pegno: disposizioni generali
+# Pegno: disposizioni generali (c.c., artt. 2784-2785)
 
-- ID: `ist-cc-pegno-disposizioni-generali` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-pegno-disposizioni-generali` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2784 c.c., art. 2785 c.c..
 
@@ -57,3 +57,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13672/2026, pronuncia:Corte di Cassazione — civile|8742/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Pegno: disposizioni generali» → «Pegno: disposizioni generali (c.c., artt. 2784-2785)»); ID invariato

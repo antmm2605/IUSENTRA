@@ -1,6 +1,6 @@
 # Negoziazione assistita familiare
 
-- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 9 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 9 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** convenzione di negoziazione assistita da almeno un avvocato per parte e trasmissione dell'accordo al pubblico ministero.

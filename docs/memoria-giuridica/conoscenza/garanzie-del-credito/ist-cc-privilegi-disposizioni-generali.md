@@ -1,7 +1,7 @@
-# Privilegi: disposizioni generali
+# Privilegi: disposizioni generali (c.c., artt. 2745-2750)
 
-- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2745 c.c., art. 2746 c.c., art. 2747 c.c., art. 2748 c.c..
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|287/1991, pronuncia:Corte di Cassazione — civile|31585/2024, pronuncia:Corte di Cassazione — civile|1177/2026, pronuncia:Corte di Cassazione — civile|29595/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:64bis, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Privilegi: disposizioni generali» → «Privilegi: disposizioni generali (c.c., artt. 2745-2750)»); ID invariato

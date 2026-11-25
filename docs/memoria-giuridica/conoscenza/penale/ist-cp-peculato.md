@@ -1,7 +1,7 @@
-# Peculato
+# Peculato (c.p., art. 314)
 
-- ID: `ist-cp-peculato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-peculato` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p..
 
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|230/2021
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Peculato» → «Peculato (c.p., art. 314)»); ID invariato

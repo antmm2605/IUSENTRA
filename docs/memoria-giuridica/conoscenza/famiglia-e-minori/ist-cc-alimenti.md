@@ -1,7 +1,7 @@
-# Alimenti
+# Alimenti (c.c., artt. 433-448-bis)
 
-- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.c., art. 434 c.c., art. 436 c.c., art. 437 c.c..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|349/1989, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte costituzionale|191/2015, pronuncia:Corte costituzionale|197/2025, pronuncia:Corte costituzionale|2/2016, pronuncia:Corte di Cassazione — penale|46835/2023
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis
+- r5 · 25/11/2026 13:31 · titolo o materia cambiati («Alimenti» → «Alimenti (c.c., artt. 433-448-bis)»); ID invariato

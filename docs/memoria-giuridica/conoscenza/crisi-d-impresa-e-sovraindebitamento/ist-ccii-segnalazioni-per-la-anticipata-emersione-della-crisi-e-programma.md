@@ -1,7 +1,7 @@
 # Segnalazioni per la anticipata emersione della crisi e programma informatico di verifica della sostenibilità del debito e di elaborazione di piani di rateizzazione
 
-- ID: `ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 25-octies d.lgs. 14/2019 (CCII), art. 25-novies d.lgs. 14/2019 (CCII), art. 25-decies d.lgs. 14/2019 (CCII), art. 25-undecies d.lgs. 14/2019 (CCII).
 

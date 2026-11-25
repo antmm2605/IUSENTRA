@@ -1,7 +1,7 @@
-# Evasione
+# Evasione (c.p., art. 385)
 
-- ID: `ist-cp-evasione` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-evasione` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p..
 
@@ -57,3 +57,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte di Cassazione — penale|40015/2026, pronuncia:Corte di Cassazione — penale|40035/2026, pronuncia:Corte di Cassazione — penale|40442/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cp:157, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:31 · titolo o materia cambiati («Evasione» → «Evasione (c.p., art. 385)»); ID invariato

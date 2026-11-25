@@ -1,6 +1,6 @@
 # Ricorso per decreto ingiuntivo
 
-- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 17 · ultimo controllo 25/11/2026 13:22
+- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 17 · ultimo controllo 25/11/2026 13:31
 - Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.

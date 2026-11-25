@@ -1,7 +1,7 @@
-# Prescrizione: disposizioni generali
+# Prescrizione: disposizioni generali (c.c., artt. 2934-2940)
 
-- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 5 · ultimo controllo 25/11/2026 13:22
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 6 · ultimo controllo 25/11/2026 13:31
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2934 c.c., art. 2935 c.c., art. 2936 c.c., art. 2937 c.c..
 
@@ -81,3 +81,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Prescrizione: disposizioni generali» → «Prescrizione: disposizioni generali (c.c., artt. 2934-2940)»); ID invariato

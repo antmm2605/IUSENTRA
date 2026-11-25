@@ -1,6 +1,6 @@
 # Reato consumato e tentato
 
-- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 c.p., art. 40 c.p., art. 41 c.p., art. 42 c.p..
@@ -96,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte costituzionale|88/2019, pronuncia:Corte di Cassazione — penale|39361/2026, pronuncia:Corte costituzionale|141/2001, pronuncia:Corte costituzionale|322/2007, pronuncia:Corte di Cassazione — civile|29540/2026, pronuncia:Corte di Cassazione — penale|21640/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

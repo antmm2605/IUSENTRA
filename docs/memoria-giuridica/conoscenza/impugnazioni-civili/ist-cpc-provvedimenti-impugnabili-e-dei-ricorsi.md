@@ -1,6 +1,6 @@
 # Provvedimenti impugnabili e dei ricorsi
 
-- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 360 c.p.c., art. 360-bis c.p.c., art. 361 c.p.c., art. 362 c.p.c..
@@ -106,3 +106,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|206/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

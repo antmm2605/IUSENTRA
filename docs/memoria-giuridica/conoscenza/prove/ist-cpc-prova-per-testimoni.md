@@ -1,7 +1,7 @@
 # Prova per testimoni
 
-- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.p.c., art. 245 c.p.c., art. 246 c.p.c., art. 247 c.p.c..
 
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|182/2021, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|29283/2026, pronuncia:Corte di Cassazione — civile|32592/2025, pronuncia:Corte costituzionale|18/2000, pronuncia:Corte di Cassazione — civile|24305/2026, pronuncia:Corte di Cassazione — civile|29581/2026, pronuncia:Corte di Cassazione — civile|29676/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28739/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

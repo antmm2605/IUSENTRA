@@ -1,6 +1,6 @@
 # Impugnazione delle delibere societarie
 
-- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 9 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione davanti al tribunale delle imprese del luogo della sede, con eventuale istanza di sospensione.
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte di Cassazione — civile|32222/2025, pronuncia:Corte di Cassazione — civile|7162/2026, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|29240/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|32222/2025
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

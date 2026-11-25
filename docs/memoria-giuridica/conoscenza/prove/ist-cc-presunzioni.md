@@ -1,6 +1,6 @@
 # Presunzioni
 
-- ID: `ist-cc-presunzioni` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-presunzioni` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2727 c.c., art. 2728 c.c., art. 2729 c.c..

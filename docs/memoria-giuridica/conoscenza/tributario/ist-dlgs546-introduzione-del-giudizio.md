@@ -1,6 +1,6 @@
 # Introduzione del giudizio
 
-- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 19 d.lgs. 546/1992, art. 20 d.lgs. 546/1992, art. 21 d.lgs. 546/1992.
@@ -123,3 +123,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 1/2013, prassi:Agenzia delle Entrate|Circolare 12/2010, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|19827/2026, prassi:Agenzia delle Entrate|Circolare 23/2010, pronuncia:Corte costituzionale|189/2000, pronuncia:Corte di Cassazione — civile|28016/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|17/2011, pronuncia:Corte di Cassazione — civile|29410/2026, pronuncia:Corte di Cassazione — civile|19827/2026, pronuncia:Corte di Cassazione — civile|27119/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

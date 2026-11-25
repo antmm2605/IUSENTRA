@@ -1,7 +1,7 @@
 # Testimonianza
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..
 
@@ -94,3 +94,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|193/2006, pronuncia:Corte costituzionale|258/2003, pronuncia:Corte costituzionale|489/2002, pronuncia:Corte di Cassazione — penale|35316/2026, pronuncia:Corte di Cassazione — penale|39447/2026, pronuncia:Corte di Cassazione — penale|39667/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40683/2026, pronuncia:Corte di Cassazione — penale|39347/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

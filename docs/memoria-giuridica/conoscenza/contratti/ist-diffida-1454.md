@@ -1,7 +1,7 @@
 # Diffida ad adempiere (art. 1454)
 
-- ID: `ist-diffida-1454` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-diffida-1454` · materia: contratti · revisione 11 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida ad adempiere per iscritto con termine non inferiore a quindici giorni e dichiarazione che, decorso inutilmente, il contratto si intenderà risolto.
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26176/2026, pronuncia:Corte di Cassazione — civile|27719/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|8/1975, pronuncia:Corte di Cassazione — civile|26722/2026, pronuncia:Corte di Cassazione — civile|27061/2026
+- r11 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

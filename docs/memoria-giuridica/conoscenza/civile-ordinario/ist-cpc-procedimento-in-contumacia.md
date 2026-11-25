@@ -1,7 +1,7 @@
 # Procedimento in contumacia
 
-- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 290 c.p.c., art. 291 c.p.c., art. 292 c.p.c., art. 293 c.p.c..
 
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|29572/2026, pronuncia:Corte di Cassazione — civile|29600/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|353/1985
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

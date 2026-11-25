@@ -1,7 +1,7 @@
 # Proprietà: disposizioni generali
 
-- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 832 c.c., art. 833 c.c., art. 834 c.c., art. 835 c.c..
 
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|175/2019, pronuncia:Corte costituzionale|54/1994, pronuncia:Corte di Cassazione — civile|11403/2026, pronuncia:Corte di Cassazione — civile|19703/2026, pronuncia:Corte di Cassazione — civile|22603/2026, pronuncia:Corte di Cassazione — civile|25609/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

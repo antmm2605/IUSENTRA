@@ -1,6 +1,6 @@
 # La revocazione
 
-- ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 d.lgs. 546/1992, art. 65 d.lgs. 546/1992, art. 66 d.lgs. 546/1992, art. 67 d.lgs. 546/1992.
@@ -76,3 +76,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21169/2022, pronuncia:Corte di Cassazione — civile|1816/2026, pronuncia:Corte di Cassazione — civile|19776/2026, pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte di Cassazione — civile|29502/2026, pronuncia:Corte di Cassazione — civile|29628/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

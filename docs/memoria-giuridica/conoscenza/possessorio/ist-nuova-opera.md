@@ -1,7 +1,7 @@
 # Denuncia di nuova opera e di danno temuto
 
-- ID: `ist-nuova-opera` · materia: possessorio · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-nuova-opera` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per denuncia di nuova opera o di danno temuto al tribunale del luogo.
 
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, pronuncia:Corte costituzionale|380/2005, pronuncia:Corte costituzionale|81/1967, pronuncia:Corte di Cassazione — civile|10534/2026, pronuncia:Corte di Cassazione — civile|13532/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|16887/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1683/2026, pronuncia:Corte di Cassazione — civile|29706/2025, pronuncia:Corte costituzionale|380/2005, pronuncia:Corte costituzionale|81/1967, pronuncia:Corte di Cassazione — civile|10534/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|16887/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

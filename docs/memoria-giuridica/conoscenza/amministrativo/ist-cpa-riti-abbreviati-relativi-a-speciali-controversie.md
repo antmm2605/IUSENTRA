@@ -1,6 +1,6 @@
 # Riti abbreviati relativi a speciali controversie
 
-- ID: `ist-cpa-riti-abbreviati-relativi-a-speciali-controversie` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpa-riti-abbreviati-relativi-a-speciali-controversie` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 119 c.p.a., art. 120 c.p.a., art. 121 c.p.a., art. 122 c.p.a..
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|204/2021, pronuncia:Corte di Cassazione — civile|30388/2024, pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte di Cassazione — civile|15402/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte costituzionale|204/2021
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

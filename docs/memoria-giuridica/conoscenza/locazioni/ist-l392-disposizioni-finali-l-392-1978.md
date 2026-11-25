@@ -1,7 +1,7 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|287/2002, pronuncia:Corte costituzionale|463/2000, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte costituzionale|298/2003, pronuncia:Corte di Cassazione — civile|22689/2026, pronuncia:Corte di Cassazione — civile|29676/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|185/1988, pronuncia:Corte di Cassazione — civile|19369/2026, pronuncia:Corte di Cassazione — civile|9298/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

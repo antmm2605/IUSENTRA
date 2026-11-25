@@ -1,7 +1,7 @@
 # Fideiussione: disposizioni generali
 
-- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1936 c.c., art. 1937 c.c., art. 1938 c.c., art. 1939 c.c..
 
@@ -79,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|28810/2026, pronuncia:Corte di Cassazione — civile|21404/2026, pronuncia:Corte di Cassazione — civile|28744/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16263/2026, pronuncia:Corte di Cassazione — civile|28810/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

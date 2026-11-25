@@ -1,7 +1,7 @@
 # Responsabilità delle parti per le spese e per i danni processuali
 
-- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.c., art. 92 c.p.c., art. 93 c.p.c., art. 94 c.p.c..
 
@@ -83,3 +83,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|128/2022, pronuncia:Corte di Cassazione — civile|29177/2026, pronuncia:Corte di Cassazione — civile|29440/2026, pronuncia:Corte di Cassazione — civile|29536/2026, pronuncia:Corte costituzionale|268/2020, pronuncia:Corte costituzionale|87/2021, pronuncia:Corte di Cassazione — civile|29517/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29177/2026, pronuncia:Corte di Cassazione — civile|29440/2026, pronuncia:Corte di Cassazione — civile|29536/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

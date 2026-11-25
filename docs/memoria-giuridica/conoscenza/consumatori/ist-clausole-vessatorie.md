@@ -1,7 +1,7 @@
 # Clausole vessatorie
 
-- ID: `ist-clausole-vessatorie` · materia: consumatori · revisione 10 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-clausole-vessatorie` · materia: consumatori · revisione 11 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** eccezione o domanda di nullità della clausola (nullità di protezione), con il contratto che resta valido.
 
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|194/2014, pronuncia:Corte costituzionale|33/1995, pronuncia:Corte di Cassazione — civile|28331/2026, pronuncia:Corte di Cassazione — civile|28744/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27880/2026, pronuncia:Corte di Cassazione — civile|28286/2026
+- r11 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

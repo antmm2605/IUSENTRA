@@ -1,7 +1,7 @@
 # Ricorso avverso il silenzio della PA
 
-- ID: `ist-silenzio` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-silenzio` · materia: amministrativo · revisione 7 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR avverso il silenzio, per l'accertamento dell'obbligo di provvedere.
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29421/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606334/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606820/2026, pronuncia:Corte costituzionale|132/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606271/2026, pronuncia:Corte costituzionale|153/2020, pronuncia:Corte costituzionale|45/2019, pronuncia:Cor
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

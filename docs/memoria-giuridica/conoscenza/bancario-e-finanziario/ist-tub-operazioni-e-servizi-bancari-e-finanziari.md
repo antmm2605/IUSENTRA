@@ -1,7 +1,7 @@
 # Operazioni e servizi bancari e finanziari
 
-- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 385/1993 (TUB), art. 116 d.lgs. 385/1993 (TUB), art. 116-bis d.lgs. 385/1993 (TUB), art. 117 d.lgs. 385/1993 (TUB).
 
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|256/1999, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|18741/2026, pronuncia:Corte di Cassazione — civile|28503/2026, pronuncia:Corte di Cassazione — civile|28897/2026, pronuncia:Corte di Cassazione — civile|29225/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte di Cassazione — civile|28503/2026, pronuncia:Corte di Cassazione — civile|28897/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Difensore
 
-- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 96 c.p.p., art. 97 c.p.p., art. 98 c.p.p., art. 99 c.p.p..
 
@@ -91,3 +91,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2026, pronuncia:Corte costituzionale|419/2006, pronuncia:Corte di Cassazione — penale|34734/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38111/2026, pronuncia:Corte di Cassazione — penale|40612/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

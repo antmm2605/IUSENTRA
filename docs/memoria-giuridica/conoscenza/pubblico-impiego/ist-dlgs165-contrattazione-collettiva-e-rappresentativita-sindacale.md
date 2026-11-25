@@ -1,7 +1,7 @@
 # Contrattazione collettiva e rappresentatività sindacale
 
-- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 165/2001, art. 40-bis d.lgs. 165/2001, art. 41 d.lgs. 165/2001, art. 42 d.lgs. 165/2001.
 
@@ -55,14 +55,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - progressione interna) anche per il livello dirigenziale, ai sensi dei comma 7 e 2 della detta norma regolamentare; in ogni caso si era rilevato che il personale delle Autorità è “totalmente” privatizzato, perciò non soggetto nemmeno all’art. 40 del d.lgs. n. 165 del 2001, con “ piena plausibilità … di clausole che radichino una preferenza contrattuale verso il previo interpello interno ”; risulterebbe violato anche l’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 8082/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
+- 252; Visto l'Accordo quadro nazionale in materia di trattamento di fine rapporto e di previdenza complementare per i dipendenti pubblici, sottoscritto dall'ARAN e dalle organizzazioni sindacali il 29 luglio 1999; Visti gli atti di indirizzo emanati dall'Organismo di coordinamento dei comitati di settore ai sensi dell'art. 41, comma 6, del decreto legislativo n. 165/2001, per la definizione degli accordi collettivi in materia di trattamento di fine rapporto e di previdenza complementare per i pubblici dipendenti e, in particolare, gli atti di indirizzo del 27 ottobre 1999 e del 18 gennaio 2007, con i quali si da' mandato all'ARAN di procedere alla definizione degli accordi sui fondi pensione relativamente ad aggre — _INPS, delibera n. 0 del 29/10/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- ne individuale di anzianità ove acquisita, eventuali assegni ad personam e analoghe voci per il personale dirigenziale appartenente ad altre aree. Per la qualificazione delle voci retributive, le amministrazioni dovranno comunque far riferimento alle eventuali definizioni fornite dai contratti collettivi per ciascun comparto o area di riferimento (art. 45 del d.lgs. n. 165 del 2001: “ Il trattamento economico fondamentale ed accessorio è definito dai contratti collettivi ”). La disciplina in esame, a mente dell’ultimo comma dell’art. — _INPS, messaggio n. 16603 del 21/07/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 27186/2026, Corte di Cassazione — civile, sez. L, n. 21316/2022, Corte costituzionale, n. 260/2004, Corte costituzionale, n. 178/2015, CdS GIURISDIZIONALE - ROMA, sentenza n. 3741/2024.
 
 ## Fonti con versione
@@ -88,9 +89,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte costituzionale, n. 253/2022 (testo integrale) — versione `cc1:5edfbee70b4f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/253
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6869/2025 (testo integrale) — versione `5e4c941b4cd44d17` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202307042&nomeFile=202506869_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 8082/2024 (testo integrale) — versione `644fc39185d3e350` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202208383&nomeFile=202408082_11.html&subDir=Provvedimenti
+- INPS, delibera n. 0 del 29/10/2008 (documento di prassi) — versione `d21f976f47cd87f2` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2008.10.delibera-numero-0-del-29-10-2008_13153.html
+- INPS, messaggio n. 16603 del 21/07/2008 (documento di prassi) — versione `d7f02ed517292544` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2008.07.messaggio-numero-16603-del-21-07-2008_9269.html
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408082/2024, pronuncia:Corte di Cassazione — civile|27186/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:09 · fonti cambiate: prassi:INPS|Delibera 0/2008, prassi:INPS|Messaggio 16603/2008

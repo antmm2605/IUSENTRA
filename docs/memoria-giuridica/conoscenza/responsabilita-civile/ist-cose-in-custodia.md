@@ -1,7 +1,7 @@
 # Danno da cose in custodia (art. 2051) e insidia stradale
 
-- ID: `ist-cose-in-custodia` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cose-in-custodia` · materia: responsabilità civile · revisione 10 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento al custode (ente proprietario della strada, esercente, condominio) e azione ex art. 2051 c.c.
 
@@ -106,3 +106,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte di Cassazione — civile|28954/2026
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28542/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

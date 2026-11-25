@@ -1,6 +1,6 @@
 # Sospensione del processo (sospensione e dell'estinzione del processo)
 
-- ID: `ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 623 c.p.c., art. 624 c.p.c., art. 624-bis c.p.c., art. 625 c.p.c..
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -17,8 +17,8 @@ test('il passaggio citato della norma si evidenzia solo con un intervallo valido
   assert.deepEqual(divisioneAncora({ testo, inizio: 5, fine: 9999 }), [testo, '', ''])
 })
 
-test('dieci sezioni della scheda (con la prassi) e tre stati di verifica', () => {
+test('dieci sezioni della scheda (con la prassi) e quattro stati di verifica', () => {
   assert.equal(SEZIONI.length, 10)
   assert.equal(SEZIONI[9][0], 'prassi')
-  assert.deepEqual(Object.keys(STATI), ['verificata', 'lacune', 'da_riesaminare'])
+  assert.deepEqual(Object.keys(STATI), ['verificata', 'completa_norme_generali', 'lacune', 'da_riesaminare'])
 })

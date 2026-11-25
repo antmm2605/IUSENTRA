@@ -1,6 +1,6 @@
 # Pronunce giurisdizionali
 
-- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 c.p.a., art. 34 c.p.a., art. 35 c.p.a., art. 36 c.p.a..
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606188/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|28962/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607079/2026, pronuncia:Corte di Cassazione — civile|12328/2026, pronuncia:Corte di Cassazione — civ
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606188/2026
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

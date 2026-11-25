@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 339 c.p.c., art. 340 c.p.c., art. 341 c.p.c., art. 342 c.p.c..
@@ -116,3 +116,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|3687/2026, pronuncia:Corte di Cassazione — civile|28046/2026, pronuncia:Corte di Cassazione — civile|29542/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|77/2018, pronuncia:Corte di Cassazione — civile|29123/2026, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|3687/2026
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

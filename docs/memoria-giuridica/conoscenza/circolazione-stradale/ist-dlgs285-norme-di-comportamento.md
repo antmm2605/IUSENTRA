@@ -1,7 +1,7 @@
 # Norme di comportamento
 
-- ID: `ist-dlgs285-norme-di-comportamento` · materia: circolazione stradale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs285-norme-di-comportamento` · materia: circolazione stradale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 140 d.lgs. 285/1992 (codice della strada), art. 141 d.lgs. 285/1992 (codice della strada), art. 142 d.lgs. 285/1992 (codice della strada), art. 143 d.lgs. 285/1992 (codice della strada).
 
@@ -108,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|15209/2025, pronuncia:Corte di Cassazione — penale|1733/2024, pronuncia:Corte di Cassazione — penale|24910/2026, pronuncia:Corte di Cassazione — penale|35424/2025, pronuncia:Corte costituzionale|113/2015, pronuncia:Corte costituzionale|223/2010, pronuncia:Corte costituzionale|264/2007, pronuncia:Corte di Cassazione — civile|14285/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

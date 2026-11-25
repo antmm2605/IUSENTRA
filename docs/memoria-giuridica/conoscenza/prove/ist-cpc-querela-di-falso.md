@@ -1,7 +1,7 @@
 # Querela di falso
 
-- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
 
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|6474/2026, pronuncia:Corte di Cassazione — civile|11837/2026, pronuncia:Corte di Cassazione — civile|29502/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|24745/2026
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

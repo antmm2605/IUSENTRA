@@ -1,6 +1,6 @@
 # Difetto di giurisdizione, della incompetenza e della litispendenza
 
-- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 c.p.c., art. 38 c.p.c., art. 39 c.p.c., art. 40 c.p.c..
@@ -90,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:44 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|36734/2022, pronuncia:Corte di Cassazione — civile|38737/2021
 - r4 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|361/2002, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte costituzionale|110/2010, pronuncia:Corte costituzionale|257/2009, pronuncia:Corte costituzionale|37/2010, pronuncia:Corte di Cassazione — civile|27528/2026, pronuncia:Corte di Cassazione — civile|27960
 - r5 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|28134/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

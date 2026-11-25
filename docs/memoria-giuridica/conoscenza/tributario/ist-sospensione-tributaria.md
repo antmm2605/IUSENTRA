@@ -1,6 +1,6 @@
 # Sospensione dell'atto impugnato (art. 47)
 
-- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza motivata di sospensione dell'atto impugnato alla Corte di giustizia tributaria.
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|65/2018, pronuncia:Corte di Cassazione — civile|24571/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|65/2018
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

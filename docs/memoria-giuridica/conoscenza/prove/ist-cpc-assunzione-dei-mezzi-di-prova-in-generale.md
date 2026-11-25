@@ -1,6 +1,6 @@
 # Assunzione dei mezzi di prova in generale
 
-- ID: `ist-cpc-assunzione-dei-mezzi-di-prova-in-generale` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-assunzione-dei-mezzi-di-prova-in-generale` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 202 c.p.c., art. 203 c.p.c., art. 204 c.p.c., art. 205 c.p.c..
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16662/2024, pronuncia:Corte di Cassazione — civile|18007/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23621/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

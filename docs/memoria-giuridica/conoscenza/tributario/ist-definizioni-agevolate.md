@@ -1,7 +1,7 @@
 # Definizioni agevolate (rottamazione)
 
-- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 8 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di adesione all'agente della riscossione e pagamento in unica soluzione o a rate.
 
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs546:2, prassi:Agenzia delle Entrate|Circolare 13/E/2016, prassi:Agenzia delle Entrate|Circolare 17/E/2016, prassi:Agenzia delle Entrate|Circolare 2/E/2017, prassi:Agenzia delle Entrate|Circolare 27/E/2013, prassi:Agenzia delle Entrate|Circolare 5/2026, prassi:INPS|Circolare 140/2016, pronuncia:Corte di Cassazione — civile|27678/2026, pronuncia:Corte di Cassazione — civile|28044/2026, pro
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20157/2026, pronuncia:Corte di Cassazione — civile|28044/2026
+- r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

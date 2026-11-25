@@ -1,6 +1,6 @@
 # Esecuzione dei provvedimenti di rilascio degli immobili adibiti ad uso abitativo
 
-- ID: `ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 6 l. 431/1998, art. 7 l. 431/1998.

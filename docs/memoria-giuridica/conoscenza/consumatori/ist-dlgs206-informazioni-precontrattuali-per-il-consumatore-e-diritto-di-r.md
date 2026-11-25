@@ -1,7 +1,7 @@
 # Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali
 
-- ID: `ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r` · materia: consumatori · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 206/2005 (codice del consumo), art. 49-bis d.lgs. 206/2005 (codice del consumo), art. 50 d.lgs. 206/2005 (codice del consumo), art. 51 d.lgs. 206/2005 (codice del consumo).
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|2431/2022
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

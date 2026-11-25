@@ -1,6 +1,6 @@
 # Accordi di ristrutturazione, convenzione di moratoria e accordi su crediti tributari e contributivi
 
-- ID: `ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 57 d.lgs. 14/2019 (CCII), art. 58 d.lgs. 14/2019 (CCII), art. 59 d.lgs. 14/2019 (CCII), art. 60 d.lgs. 14/2019 (CCII).
@@ -78,3 +78,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6662/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6662/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

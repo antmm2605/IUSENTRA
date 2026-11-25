@@ -1,6 +1,6 @@
 # Esibizione delle prove
 
-- ID: `ist-cpc-esibizione-delle-prove` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-esibizione-delle-prove` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 210 c.p.c., art. 211 c.p.c., art. 212 c.p.c., art. 213 c.p.c..
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15142/2022, pronuncia:Corte di Cassazione — penale|7284/2022, pronuncia:Corte costituzionale|331/2008, pronuncia:Corte di Cassazione — civile|29137/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|15142/2022
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 41 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 41 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p., art. 577 c.p., art. 577-bis c.p..
 

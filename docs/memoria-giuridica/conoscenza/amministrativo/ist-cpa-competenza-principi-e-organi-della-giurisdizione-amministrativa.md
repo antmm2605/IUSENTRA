@@ -1,6 +1,6 @@
 # Competenza (principi e organi della giurisdizione amministrativa)
 
-- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 13 c.p.a., art. 14 c.p.a., art. 15 c.p.a., art. 16 c.p.a..
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408408/2024
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604542/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408408/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202504710/2025
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Procedimenti cautelari in generale
 
-- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 669-bis c.p.c., art. 669-ter c.p.c., art. 669-quater c.p.c., art. 669-quinquies c.p.c..
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|15129/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|424/1998, pronuncia:Corte di Cassazione — civile|25624/2024
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte costituzionale|424/1998
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

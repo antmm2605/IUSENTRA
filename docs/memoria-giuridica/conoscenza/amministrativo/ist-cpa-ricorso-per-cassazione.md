@@ -1,6 +1,6 @@
 # Ricorso per cassazione
 
-- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p.a., art. 111 c.p.a..
@@ -64,3 +64,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404109/2024
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509759/2025, pronuncia:Corte di Cassazione — civile|28663/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

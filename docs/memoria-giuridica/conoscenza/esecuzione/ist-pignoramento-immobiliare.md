@@ -1,7 +1,7 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 8 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
 
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28513/2025, pronuncia:Corte di Cassazione — civile|32817/2025, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|2679/2026
 - r7 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

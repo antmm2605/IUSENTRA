@@ -1,7 +1,7 @@
 # Azioni e di altri strumenti finanziari partecipativi
 
-- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2346 c.c., art. 2347 c.c., art. 2348 c.c., art. 2349 c.c..
 
@@ -108,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — penale|33297/2023, pronuncia:Corte di Cassazione — civile|14016/2025, pronuncia:Corte di Cassazione — civile|14210/2022, pronuncia:Corte di Cassazione — civile|15295/2025, pronuncia:Corte di Cassazione — civile|15300/2025
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

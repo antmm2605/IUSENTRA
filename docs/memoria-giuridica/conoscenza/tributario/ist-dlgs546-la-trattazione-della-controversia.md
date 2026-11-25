@@ -1,7 +1,7 @@
 # La trattazione della controversia
 
-- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 546/1992, art. 31 d.lgs. 546/1992, art. 32 d.lgs. 546/1992, art. 33 d.lgs. 546/1992.
 
@@ -96,3 +96,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|180/2025, pronuncia:Corte costituzionale|260/1998, pronuncia:Corte costituzionale|73/2022, pronuncia:Corte costituzionale|309/2007, pronuncia:Corte di Cassazione — civile|21582/2026, pronuncia:Corte di Cassazione — civile|27329/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2003
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

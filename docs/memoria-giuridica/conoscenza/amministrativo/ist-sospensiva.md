@@ -1,6 +1,6 @@
 # Sospensiva e misure cautelari al TAR
 
-- ID: `ist-sospensiva` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-sospensiva` · materia: amministrativo · revisione 9 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda cautelare collegiale nel ricorso o con atto separato; in estrema urgenza istanza di decreto monocratico.
@@ -90,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:Corte di Cassazione — civile|5839/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606269/2026, pronuncia:Corte di Cassazione — civile|20981/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:Corte di Cassazione — penale|7566/2026
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

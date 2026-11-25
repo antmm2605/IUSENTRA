@@ -1,7 +1,7 @@
 # Diritto di recesso del consumatore
 
-- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione esplicita di recesso (anche con il modulo tipo) entro il termine.
 
@@ -70,3 +70,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

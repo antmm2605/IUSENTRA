@@ -1,6 +1,6 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.
@@ -93,3 +93,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28118/2026, pronuncia:Corte costituzionale|206/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|28118/2026
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

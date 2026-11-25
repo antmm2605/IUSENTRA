@@ -1,7 +1,7 @@
 # Società in accomandita semplice
 
-- ID: `ist-cc-societa-in-accomandita-semplice` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-accomandita-semplice` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2313 c.c., art. 2314 c.c., art. 2315 c.c., art. 2316 c.c..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11190/2026, pronuncia:Corte di Cassazione — civile|25623/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

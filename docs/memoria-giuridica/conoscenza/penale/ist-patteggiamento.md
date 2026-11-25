@@ -1,7 +1,7 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-patteggiamento` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.
 
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|2072/2026, pronuncia:Corte costituzionale|166/2026, pronuncia:Corte di Cassazione — penale|40695/2026
 - r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

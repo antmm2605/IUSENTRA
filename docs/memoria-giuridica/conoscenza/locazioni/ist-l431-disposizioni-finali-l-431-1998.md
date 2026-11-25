@@ -1,7 +1,7 @@
 # Disposizioni finali (l. 431/1998)
 
-- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 l. 431/1998, art. 13 l. 431/1998, art. 14 l. 431/1998, art. 15 l. 431/1998.
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|29675/2026, pronuncia:Corte di Cass
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

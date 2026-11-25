@@ -45,6 +45,7 @@ SEZIONI: tuple[tuple[str, str], ...] = (
     ("prassi", "Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)"),
 )
 ESSENZIALI = ("presupposti", "rimedi", "giudice_rito", "termini")
+ETICHETTA_GENERALE = "Norma generale della materia"   # voce di lex/conoscenza/testo_norme.punti_generali
 # Materie in cui la scheda cerca la prassi dell'Agenzia delle Entrate e dell'INPS (scripts/conoscenza_altre_fonti.py).
 MATERIE_PRASSI = frozenset({"tributario", "previdenza", "lavoro", "pubblico impiego", "crisi d'impresa e sovraindebitamento"})
 
@@ -696,12 +697,18 @@ def _sintesi(ist: Istituto, rimedi: list[str], giudici: list[str], riferimento: 
 
 
 def stato_verifica(sezioni: dict[str, Any], lacune: list[str]) -> str:
-    """«lacune» se manca una sezione essenziale o un'affermazione è stata esclusa; altrimenti «verificata».
+    """Tre stati, detti da avvocato:
+    - «lacune»: manca una sezione essenziale o un'affermazione è stata esclusa dal controllore;
+    - «completa_norme_generali»: le sezioni essenziali ci sono, ma almeno una si regge solo sulla norma generale della
+      materia («salvo disciplina speciale»), non su una norma propria dell'istituto;
+    - «verificata»: ogni sezione essenziale ha almeno una voce fondata su una norma propria dell'istituto.
     «da_riesaminare» lo decide la riconvalida, quando cambia una fonte dopo la generazione."""
     if any(sezioni[k]["stato"] == "mancante" for k in ESSENZIALI):
         return "lacune"
     if any(x.startswith("Affermazione esclusa") for x in lacune):
         return "lacune"
+    if any(all(v.get("etichetta") == ETICHETTA_GENERALE for v in sezioni[k]["voci"]) for k in ESSENZIALI):
+        return "completa_norme_generali"
     return "verificata"
 
 

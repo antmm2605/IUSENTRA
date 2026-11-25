@@ -1,7 +1,7 @@
 # Estinzione del mandato
 
-- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1722 c.c., art. 1723 c.c., art. 1724 c.c., art. 1725 c.c..
 
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17760/2025, pronuncia:Corte di Cassazione — civile|3702/2026, pronuncia:Corte di Cassazione — civile|5744/2025, pronuncia:Corte di Cassazione — civile|7252/2026, pronuncia:Corte di Cassazione — civile|15899/2026, pronuncia:Corte di Cassazione — civile|17112/2026, pronuncia:Corte di Cassazione — civile|18197/2026, pronuncia:Corte di Cassazione — civile|28343/2
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|5744/2025
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

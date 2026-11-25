@@ -1,7 +1,7 @@
 # Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
 
-- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 337-bis c.c., art. 337-ter c.c., art. 337-quater c.c., art. 337-quinquies c.c..
 
@@ -79,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|30767/2025, pronuncia:Corte di Cassazione — civile|32211/2025
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

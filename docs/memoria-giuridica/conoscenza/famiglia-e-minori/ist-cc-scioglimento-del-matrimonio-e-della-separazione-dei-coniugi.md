@@ -1,7 +1,7 @@
 # Scioglimento del matrimonio e della separazione dei coniugi
 
-- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 149 c.c., art. 150 c.c., art. 151 c.c., art. 154 c.c..
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|104/1983, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte di Cassazione — civile|13550/2026, pronuncia:Corte di Cassazione — civile|34281/2025
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

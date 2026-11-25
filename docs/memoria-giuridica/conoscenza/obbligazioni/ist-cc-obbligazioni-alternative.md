@@ -1,7 +1,7 @@
 # Obbligazioni alternative
 
-- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1285 c.c., art. 1286 c.c., art. 1287 c.c., art. 1288 c.c..
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33778/2024, pronuncia:Corte di Cassazione — civile|22582/2026, pronuncia:Corte di Cassazione — civile|27861/2026, pronuncia:Corte di Cassazione — civile|33973/2021
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Legati
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-legati` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..
 
@@ -108,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|32593/2025, pronuncia:Corte di Cassazione — civile|16593/2026, pronuncia:Corte di Cassazione — civile|24584/2026, pronuncia:Corte di Cassazione — civile|8969/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

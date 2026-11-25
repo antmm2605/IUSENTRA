@@ -1,7 +1,7 @@
 # Privilegi sopra gli immobili
 
-- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2770 c.c., art. 2772 c.c., art. 2774 c.c., art. 2775 c.c..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22885/2026, pronuncia:Corte di Cassazione — civile|30640/2024, pronuncia:Corte costituzionale|344/2002, pronuncia:Corte di Cassazione — civile|19046/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24023/2026, pronuncia:Corte di Cassazione — civile|21203/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

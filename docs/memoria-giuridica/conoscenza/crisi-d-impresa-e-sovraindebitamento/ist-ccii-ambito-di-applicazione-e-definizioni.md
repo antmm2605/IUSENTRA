@@ -1,7 +1,7 @@
 # Ambito di applicazione e definizioni
 
-- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 14/2019 (CCII), art. 2 d.lgs. 14/2019 (CCII).
 
@@ -64,3 +64,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|133/2020
 - r3 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 5/2026, pronuncia:Corte costituzionale|103/2026, pronuncia:Corte costituzionale|118/2025, pronuncia:Corte costituzionale|133/2020
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

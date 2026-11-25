@@ -1,7 +1,7 @@
 # Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
 
-- ID: `ist-estratti-conto` · materia: bancario e finanziario · revisione 9 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-estratti-conto` · materia: bancario e finanziario · revisione 10 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta ex art. 119, comma 4, TUB; contestazione scritta degli estratti conto.
 
@@ -82,3 +82,4 @@
 - r7 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28503/2026
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|28503/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

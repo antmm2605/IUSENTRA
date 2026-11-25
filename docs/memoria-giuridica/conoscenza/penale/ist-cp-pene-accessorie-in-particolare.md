@@ -1,6 +1,6 @@
 # Pene accessorie, in particolare
 
-- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 28 c.p., art. 29 c.p., art. 30 c.p., art. 31 c.p..
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39342/2026, pronuncia:Corte costituzionale|232/2021
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

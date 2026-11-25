@@ -1,7 +1,7 @@
 # Costituzione di parte civile
 
-- ID: `ist-parte-civile` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-parte-civile` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di costituzione di parte civile depositata o presentata in udienza, con procura speciale.
 
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39447/2026, pronuncia:Corte di Cassazione — civile|29361/2026
 - r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

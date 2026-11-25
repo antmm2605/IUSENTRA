@@ -1,6 +1,6 @@
 # Concordato preventivo
 
-- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per concordato preventivo (anche con riserva) al tribunale del centro degli interessi principali.
@@ -68,3 +68,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27801/2026
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|27801/2026
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

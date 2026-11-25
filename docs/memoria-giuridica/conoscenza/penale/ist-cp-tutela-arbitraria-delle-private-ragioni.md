@@ -1,7 +1,7 @@
 # Tutela arbitraria delle private ragioni
 
-- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p., art. 393 c.p., art. 393-bis c.p..
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte costituzionale|82/2022, pronuncia:Corte di Cassazione — penale|39187/2026, pronuncia:Corte di Cassazione — penale|39834/2026, pronuncia:Corte costituzionale|127/2017, pronuncia:Corte costituzionale|216/2018, pronuncia:Corte di Cassazione — penale|36021/2026, pronuncia:Corte di Cassazione — penale|39808/2026, pronuncia:Corte di Cassazione — p
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

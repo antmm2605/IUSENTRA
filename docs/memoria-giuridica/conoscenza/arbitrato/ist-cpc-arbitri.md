@@ -1,6 +1,6 @@
 # Arbitri
 
-- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c..
@@ -91,3 +91,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|204/1982, pronuncia:Corte di Cassazione — civile|23444/2025, pronuncia:Corte di Cassazione — civile|15888/2026, pronuncia:Corte di Cassazione — civile|5198/2025
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12689/2022, pronuncia:Corte di Cassazione — civile|23444/2025
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

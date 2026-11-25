@@ -1,6 +1,6 @@
 # Giudizio di ottemperanza
 
-- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per l'ottemperanza al giudice amministrativo, con nomina eventuale di un commissario ad acta.
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202607136/2026, pronuncia:Corte costituzionale|173/2013, pronuncia:Corte costituzionale|186/2013, pronuncia:Corte costituzionale|24/2018, pronuncia:Corte di Cassazione — civile|12157/2026, pronuncia:Corte di Cassazione — civile|16392/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:Corte costituzionale|173/2013, pronuncia:Corte di Cassazione — civile|16392/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

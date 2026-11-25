@@ -1,6 +1,6 @@
 # Sentenza (ricorso per cassazione)
 
-- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 615 c.p.p., art. 616 c.p.p., art. 617 c.p.p., art. 618 c.p.p..
@@ -98,3 +98,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|16/2018, pronuncia:Corte costituzionale|78/2002, pronuncia:Corte di Cassazione — penale|21317/2025, pronuncia:Corte di Cassazione — penale|40683/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

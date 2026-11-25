@@ -1,7 +1,7 @@
 # Imputato
 
-- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 c.p.p., art. 61 c.p.p., art. 62 c.p.p., art. 63 c.p.p..
 
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39104/2026, pronuncia:Corte di Cassazione — penale|2235/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39104/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

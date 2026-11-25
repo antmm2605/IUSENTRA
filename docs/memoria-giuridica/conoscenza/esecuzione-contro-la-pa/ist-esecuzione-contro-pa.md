@@ -1,6 +1,6 @@
 # Esecuzione forzata contro la PA e ottemperanza del giudicato
 
-- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 8 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** notificare il titolo, attendere 120 giorni, poi precetto e pignoramento presso terzi; in alternativa, passata in giudicato la sentenza, ricorso per ottemperanza al TAR; giudice dell'esecuzione (pignoramento presso terzi: foro dell'Avvocatura dello Stato del distretto del creditore) oppure TAR per l'ottemperanza del giudicato.

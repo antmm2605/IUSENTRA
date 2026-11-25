@@ -156,6 +156,13 @@ def classifica(f: Frase) -> str | None:
     return None
 
 
+ETICHETTA_NON_SINTESI = "Testo della norma, non sintesi dei presupposti"
+# Frase che dà la nozione o i requisiti dell'istituto (definizione, fattispecie, oggetto, condizioni del diritto).
+_NOZIONE = re.compile(r"\b(?:è|e') (?:il|la|l'|un|una) (?:contratto|atto|negozio|diritto|potere|facoltà|obbligo|"
+                      r"procedimento|provvedimento|azione|domanda|ricorso)\b|\bsi intend\w+|\bsi consider\w+|\bconsiste\b|"
+                      r"\bchiunque\b|\bha (?:per oggetto|diritto)\b|\bhanno diritto\b|\bsono (?:oggetto|soggett\w+|ammess\w+)\b|"
+                      r"\bpu[oò]'? (?:chiedere|domandare|essere proposta|proporre)\b|\bsi applica(?:no)? (?:ai|alle|al|alla)\b|"
+                      r"\bpresupposto\b|\brequisit\w+", re.I)
 _ETICHETTE = {"presupposti": "Testo della norma", "termini": "Termine nel testo della norma",
               "giudice_rito": "Giudice e forma nel testo della norma", "prove_oneri": "Prova nel testo della norma",
               "rimedi": "Rimedio nel testo della norma", "eccezioni": "Limite o eccezione nel testo della norma"}
@@ -181,6 +188,9 @@ def voci_dal_testo(norme: list[str]) -> list[tuple[str, Punto, str, str]]:
             etichetta = _ETICHETTE[sezione]
             if sezione == "presupposti" and _PENALE.search(f.leggibile):
                 etichetta = "Fattispecie e pena nel testo della norma"
+            elif sezione == "presupposti" and not _NOZIONE.search(f.leggibile[:200]):
+                # Prima frase dell'articolo che non definisce l'istituto (tipico delle norme processuali).
+                etichetta = ETICHETTA_NON_SINTESI
             if _QUERELA.search(f.leggibile):
                 etichetta = "Condizione di procedibilità nel testo della norma"
             out.append((sezione, Punto(f.leggibile, [Rif(chiave, a)]), etichetta,
@@ -194,7 +204,7 @@ def voci_dal_testo(norme: list[str]) -> list[tuple[str, Punto, str, str]]:
                 continue
             f = next((f for f in frasi(chiave) if f.leggibile not in prese and ancora(f)), None)
             if f:
-                out.append(("presupposti", Punto(f.leggibile, [Rif(chiave, ancora(f))]), _ETICHETTE["presupposti"],
+                out.append(("presupposti", Punto(f.leggibile, [Rif(chiave, ancora(f))]), ETICHETTA_NON_SINTESI,
                             f"frase di {NORME[chiave].citazione} (norma di riferimento dell'istituto)"))
                 break
     return out

@@ -1,6 +1,6 @@
 # Revisione
 
-- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.p., art. 629-bis c.p.p., art. 630 c.p.p., art. 631 c.p.p..
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|192/2023, pronuncia:Corte di Cassazione — penale|39108/2026, pronuncia:Corte costituzionale|113/2011, pronuncia:Corte costituzionale|121/1995
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

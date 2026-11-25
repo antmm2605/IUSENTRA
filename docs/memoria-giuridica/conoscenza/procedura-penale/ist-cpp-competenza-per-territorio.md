@@ -1,7 +1,7 @@
 # Competenza per territorio
 
-- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 8 c.p.p., art. 9 c.p.p., art. 10 c.p.p., art. 11 c.p.p..
 
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte costituzionale|103/2023, pronuncia:Corte costituzionale|66/2025, pronuncia:Corte di Cassazione — penale|36696/2026, pronuncia:Corte di Cassazione — penale|39097/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Ricorso e costituzione delle parti
 
-- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 c.p.a., art. 41 c.p.a., art. 42 c.p.a., art. 43 c.p.a..
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604432/2026, pronuncia:Corte di Cassazione — civile|5839/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605914/2026, pronuncia:Corte di Cassazione — civile|1454/2022, pronuncia:Corte di Cassazione — civile|800/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604432/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607065/2026, pronuncia:Corte di Cassazione — civile|116/2023
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

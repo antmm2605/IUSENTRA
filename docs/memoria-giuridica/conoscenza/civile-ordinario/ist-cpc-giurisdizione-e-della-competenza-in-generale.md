@@ -1,7 +1,7 @@
 # Giurisdizione e della competenza in generale
 
-- ID: `ist-cpc-giurisdizione-e-della-competenza-in-generale` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-giurisdizione-e-della-competenza-in-generale` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p.c., art. 5 c.p.c., art. 6 c.p.c..
 
@@ -57,3 +57,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

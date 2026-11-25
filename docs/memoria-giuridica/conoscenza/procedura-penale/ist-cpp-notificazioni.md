@@ -1,6 +1,6 @@
 # Notificazioni
 
-- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 148 c.p.p., art. 149 c.p.p., art. 152 c.p.p., art. 153 c.p.p..
@@ -99,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|12141/2023, pronuncia:Corte di Cassazione — penale|27409/2024, pronuncia:Corte costituzionale|229/1975, pronuncia:Corte di Cassazione — penale|37087/2025
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

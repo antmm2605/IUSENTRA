@@ -1,6 +1,6 @@
 # Riconoscimento dei figli nati fuori dal matrimonio
 
-- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 250 c.c., art. 251 c.c., art. 252 c.c., art. 253 c.c..
@@ -92,3 +92,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|32/2021, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|18966/2025
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Parti e difensori
 
-- ID: `ist-cpa-parti-e-difensori` · materia: amministrativo · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-parti-e-difensori` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 22 c.p.a., art. 23 c.p.a., art. 24 c.p.a., art. 25 c.p.a..
 
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|316/2012, pronuncia:Corte di Cassazione — civile|2067/2022, pronuncia:CdS GIURISDIZIONALE - ROMA|202409911/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202508193/2025
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

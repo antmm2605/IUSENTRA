@@ -1,6 +1,6 @@
 # Azione di reintegrazione (spoglio)
 
-- ID: `ist-reintegrazione` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-reintegrazione` · materia: possessorio · revisione 7 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per reintegrazione nel possesso al tribunale del luogo.
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|28542/2026, pronuncia:Corte costituzionale|51/2003, pronuncia:Corte costituzionale|83/2001, pronuncia:Corte di Cassazione — civile|28294/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27611/2026, pronuncia:Corte di Cassazione — civile|28542/2026
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

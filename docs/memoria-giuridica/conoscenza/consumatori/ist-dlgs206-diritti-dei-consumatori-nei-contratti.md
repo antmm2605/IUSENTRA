@@ -1,7 +1,7 @@
 # Diritti dei consumatori nei contratti
 
-- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti` · materia: consumatori · revisione 2 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 45 d.lgs. 206/2005 (codice del consumo), art. 46 d.lgs. 206/2005 (codice del consumo), art. 47 d.lgs. 206/2005 (codice del consumo).
 
@@ -61,3 +61,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

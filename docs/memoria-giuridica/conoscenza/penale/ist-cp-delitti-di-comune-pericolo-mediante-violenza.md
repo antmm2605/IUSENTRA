@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
 
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|212/2024
 - r5 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

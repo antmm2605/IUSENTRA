@@ -1,7 +1,7 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
 

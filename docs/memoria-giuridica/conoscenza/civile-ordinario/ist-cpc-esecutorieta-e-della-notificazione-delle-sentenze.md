@@ -1,7 +1,7 @@
 # Esecutorietà e della notificazione delle sentenze
 
-- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 282 c.p.c., art. 283 c.p.c., art. 285 c.p.c., art. 286 c.p.c..
 
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|105/2004, pronuncia:Corte di Cassazione — civile|26037/2026, pronuncia:Corte di Cassazione — civile|28736/2026, pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte di Cassazione — civile|29312/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|57/1975, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26563/2026, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28736/2026
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

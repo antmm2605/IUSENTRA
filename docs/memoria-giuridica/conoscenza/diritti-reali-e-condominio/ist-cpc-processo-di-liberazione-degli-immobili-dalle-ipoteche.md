@@ -1,6 +1,6 @@
 # Processo di liberazione degli immobili dalle ipoteche
 
-- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 792 c.p.c., art. 793 c.p.c., art. 794 c.p.c., art. 795 c.p.c..
@@ -59,3 +59,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4958/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

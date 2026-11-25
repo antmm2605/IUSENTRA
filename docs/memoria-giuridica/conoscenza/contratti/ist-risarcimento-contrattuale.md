@@ -1,7 +1,7 @@
 # Risarcimento del danno da inadempimento
 
-- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 35 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 35 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento del danno contrattuale.
 
@@ -118,3 +118,4 @@
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|372/1994, pronuncia:Corte di Cassazione — civile|29101/2026, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|29540/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

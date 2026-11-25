@@ -1,6 +1,6 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 11 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 12 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|156/2013, pronuncia:Corte di Cassazione — civile|18248/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18248/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+- r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

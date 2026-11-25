@@ -1,7 +1,7 @@
 # Fondo patrimoniale
 
-- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 c.c., art. 168 c.c., art. 169 c.c., art. 170 c.c..
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|26690/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|22500/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16909/2025, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

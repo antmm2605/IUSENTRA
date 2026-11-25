@@ -1,7 +1,7 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
 
@@ -72,3 +72,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte di Cassazione — civile|27239/2026, pronuncia:Corte di Cassazione — civile|27079/2026, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29487/2026, pronuncia:Corte di Cassazione — civile|29496/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27239/2026, pronuncia:Corte di Cassazione — civile|27904/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

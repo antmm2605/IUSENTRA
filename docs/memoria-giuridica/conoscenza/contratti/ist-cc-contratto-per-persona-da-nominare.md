@@ -1,7 +1,7 @@
 # Contratto per persona da nominare
 
-- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1401 c.c., art. 1402 c.c., art. 1403 c.c., art. 1404 c.c..
 
@@ -82,3 +82,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|236/2025, pronuncia:Corte di Cassazione — civile|24226/2026, pronuncia:Corte di Cassazione — civile|17087/2026, pronuncia:Corte di Cassazione — civile|29412/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24226/2026
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29412/2026
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

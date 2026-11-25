@@ -1,7 +1,7 @@
 # Rapporti con i terzi
 
-- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2266 c.c., art. 2267 c.c., art. 2268 c.c., art. 2269 c.c..
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10620/2026, pronuncia:Corte di Cassazione — civile|1762/2026, pronuncia:Corte di Cassazione — civile|15657/2026, pronuncia:Corte di Cassazione — civile|17031/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

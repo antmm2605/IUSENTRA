@@ -1,7 +1,7 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
 
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24840/2026, pronuncia:Corte di Cassazione — penale|8099/2026, pronuncia:Corte costituzionale|130/1973, pronuncia:Corte di Cassazione — civile|29266/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|19820/2023, pronuncia:Corte di Cassazione — civile|24840/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

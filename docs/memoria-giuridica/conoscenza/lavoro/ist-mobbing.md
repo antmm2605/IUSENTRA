@@ -1,6 +1,6 @@
 # Mobbing, straining e demansionamento
 
-- ID: `ist-mobbing` · materia: lavoro · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-mobbing` · materia: lavoro · revisione 9 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. per la reintegra nelle mansioni e il risarcimento del danno alla salute e alla professionalità; Tribunale in funzione di giudice del lavoro.
@@ -108,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:Agenzia delle Entrate|Circolare 5/2025, prassi:INPS|Circolare 79/2017, prassi:INPS|Circolare 8/2023, prassi:INPS|Circolare 91/2022, pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|188/2024, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — civile|28296/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cass
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cassazione — civile|29131/2026
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

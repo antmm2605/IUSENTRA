@@ -1,7 +1,7 @@
 # Confessione giudiziale e dell'interrogatorio formale
 
-- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 228 c.p.c., art. 229 c.p.c., art. 230 c.p.c., art. 231 c.p.c..
 
@@ -72,3 +72,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|41/1983, pronuncia:Corte di Cassazione — civile|26585/2026, pronuncia:Corte di Cassazione — civile|27681/2026, pronuncia:Corte di Cassazione — civile|5681/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

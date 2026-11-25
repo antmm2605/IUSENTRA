@@ -1,7 +1,7 @@
 # Parti
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|310/2005, pronuncia:Corte di Cassazione — civile|22473/2026, pronuncia:Corte di Cassazione — civile|27039/2026, pronuncia:Corte costituzionale|24/2004, pronuncia:Corte di Cassazione — civile|20890/2026, pronuncia:Corte di Cassazione — civile|29299/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|83/2011, pronuncia:Corte di Cassazione — civile|22473/2026, pronuncia:Corte di Cassazione — civile|26959/2026, pronuncia:Corte di Cassazione — civile|27039/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27074/2026, pronuncia:Corte costituzionale|83/2011
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

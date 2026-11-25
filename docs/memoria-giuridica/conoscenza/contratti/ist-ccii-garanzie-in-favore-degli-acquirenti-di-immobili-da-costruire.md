@@ -1,7 +1,7 @@
 # Garanzie in favore degli acquirenti di immobili da costruire
 
-- ID: `ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 d.lgs. 14/2019 (CCII), art. 386 d.lgs. 14/2019 (CCII), art. 387 d.lgs. 14/2019 (CCII), art. 388 d.lgs. 14/2019 (CCII).
 
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Misure di sicurezza personali: disposizioni generali
 
-- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 199 c.p., art. 200 c.p., art. 201 c.p., art. 202 c.p..
@@ -90,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|178/2021, pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|35399/2026, pronuncia:Corte costituzionale|215/2017, pronuncia:Corte costituzionale|367/2001, pronuncia:Corte di Cassazione — penale|40434/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38283/2025, pronuncia:Corte costituzionale|178/2021
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Successioni testamentarie: disposizioni generali
 
-- ID: `ist-cc-successioni-testamentarie-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-successioni-testamentarie-disposizioni-generali` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 587 c.c., art. 588 c.c., art. 589 c.c., art. 590 c.c..
 
@@ -77,3 +77,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17356/2026, pronuncia:Corte di Cassazione — civile|19295/2026, pronuncia:Corte costituzionale|213/1985, pronuncia:Corte di Cassazione — civile|12325/2026, pronuncia:Corte di Cassazione — civile|18570/2024, pronuncia:Corte di Cassazione — civile|26568/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19295/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

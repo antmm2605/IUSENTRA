@@ -1,7 +1,7 @@
 # Uffici, piante organiche, mobilità e accessi
 
-- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29-bis d.lgs. 165/2001, art. 30 d.lgs. 165/2001, art. 31 d.lgs. 165/2001, art. 32 d.lgs. 165/2001.
 
@@ -117,3 +117,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:INPS|Circolare 8/2023, pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|255/2022, prassi:INPS|Circolare 27/2014, pronuncia:Corte costituzionale|267/2022, pronuncia:Corte di Cassazione — civile|11633/2025
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

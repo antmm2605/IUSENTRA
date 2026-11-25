@@ -1,7 +1,7 @@
 # Procedimento per convalida di sfratto
 
-- ID: `ist-cpc-procedimento-per-convalida-di-sfratto` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-per-convalida-di-sfratto` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 657 c.p.c., art. 658 c.p.c., art. 659 c.p.c., art. 660 c.p.c..
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte di Cassazione — penale|43896/2021, pronuncia:Corte costituzionale|192/1995, pronuncia:Corte costituzionale|286/1992, pronuncia:Corte di Cassazione — civile|11406/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

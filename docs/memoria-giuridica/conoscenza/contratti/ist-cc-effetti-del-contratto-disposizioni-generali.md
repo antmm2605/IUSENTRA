@@ -1,7 +1,7 @@
 # Effetti del contratto: disposizioni generali
 
-- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1372 c.c., art. 1373 c.c., art. 1374 c.c., art. 1375 c.c..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte di Cassazione — civile|27915/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|70/2000, pronuncia:Corte costituzionale|57/2017
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

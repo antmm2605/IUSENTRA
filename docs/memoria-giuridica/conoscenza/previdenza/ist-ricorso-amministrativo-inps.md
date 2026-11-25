@@ -1,6 +1,6 @@
 # Ricorso amministrativo INPS
 
-- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 6 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 7 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso amministrativo al comitato provinciale dell'INPS entro novanta giorni dalla comunicazione del provvedimento.
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: prassi:INPS|Circolare 48/2013, prassi:INPS|Messaggio 2272/2019, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte costituzionale|82/1992, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|19372/2026, pronuncia:Corte di Cassazione — civile|26366/2026, pronuncia:Co
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|82/1992
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

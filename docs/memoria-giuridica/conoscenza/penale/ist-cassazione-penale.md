@@ -1,6 +1,6 @@
 # Ricorso per cassazione penale
 
-- ID: `ist-cassazione-penale` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cassazione-penale` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da difensore iscritto nell'albo speciale.
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|113/2020, pronuncia:Corte costituzionale|88/2010, pronuncia:Corte di Cassazione — penale|39848/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40606/2026
+- r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

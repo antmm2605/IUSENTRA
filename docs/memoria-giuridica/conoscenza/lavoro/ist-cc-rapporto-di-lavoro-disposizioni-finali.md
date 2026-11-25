@@ -1,7 +1,7 @@
 # Rapporto di lavoro: disposizioni finali
 
-- ID: `ist-cc-rapporto-di-lavoro-disposizioni-finali` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rapporto-di-lavoro-disposizioni-finali` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2126 c.c., art. 2127 c.c., art. 2128 c.c., art. 2129 c.c..
 
@@ -88,3 +88,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|192/1983, pronuncia:Corte di Cassazione — civile|28843/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

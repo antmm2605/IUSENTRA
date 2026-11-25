@@ -1,7 +1,7 @@
 # Sentenza di condanna
 
-- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 533 c.p.p., art. 534 c.p.p., art. 535 c.p.p., art. 536 c.p.p..
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte costituzionale|451/1999
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # I procedimenti cautelare e conciliativo
 
-- ID: `ist-dlgs546-i-procedimenti-cautelare-e-conciliativo` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-dlgs546-i-procedimenti-cautelare-e-conciliativo` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 47 d.lgs. 546/1992, art. 47-bis d.lgs. 546/1992, art. 47-ter d.lgs. 546/1992, art. 48 d.lgs. 546/1992.
@@ -113,3 +113,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|264/2017, pronuncia:Corte costituzionale|65/2018, pronuncia:Corte di Cassazione — civile|28423/2026, pronuncia:Corte di Cassazione — civile|20173/2022, pronuncia:Corte di Cassazione — civile|24571/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|110/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|65/2018
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

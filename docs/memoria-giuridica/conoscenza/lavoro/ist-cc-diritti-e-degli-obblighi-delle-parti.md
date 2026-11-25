@@ -1,7 +1,7 @@
 # Diritti e degli obblighi delle parti
 
-- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2099 c.c., art. 2100 c.c., art. 2101 c.c., art. 2102 c.c..
 
@@ -104,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|25179/2026, pronuncia:Corte di Cassazione — civile|29439/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

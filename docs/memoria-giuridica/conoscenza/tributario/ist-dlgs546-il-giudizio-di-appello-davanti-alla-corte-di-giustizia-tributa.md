@@ -1,7 +1,7 @@
 # Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
 
-- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 d.lgs. 546/1992, art. 53 d.lgs. 546/1992, art. 54 d.lgs. 546/1992, art. 55 d.lgs. 546/1992.
 
@@ -112,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|121/2016, pronuncia:Corte costituzionale|141/2011, pronuncia:Corte costituzionale|17/2011, pronuncia:Corte di Cassazione — civile|17980/2026, pronuncia:Corte di Cassazione — civile|20167/2026, pronuncia:Corte di Cassazione — civile|29348/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

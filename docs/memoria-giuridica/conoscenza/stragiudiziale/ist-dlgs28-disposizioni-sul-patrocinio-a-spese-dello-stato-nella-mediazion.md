@@ -1,6 +1,6 @@
 # Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
 
-- ID: `ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion` · materia: stragiudiziale · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion` · materia: stragiudiziale · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 15-bis d.lgs. 28/2010, art. 15-ter d.lgs. 28/2010, art. 15-quater d.lgs. 28/2010, art. 15-quinquies d.lgs. 28/2010.
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|28/2026, pronuncia:Corte di Cassazione — civile|29115/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

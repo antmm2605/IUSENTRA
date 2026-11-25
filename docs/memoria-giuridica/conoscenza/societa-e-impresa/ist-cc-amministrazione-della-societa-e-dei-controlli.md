@@ -1,6 +1,6 @@
 # Amministrazione della società e dei controlli
 
-- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2475 c.c., art. 2475-bis c.c., art. 2475-ter c.c., art. 2476 c.c..
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|1390/2026, pronuncia:Corte di Cassazione — civile|12159/2026, pronuncia:Corte di Cassazione — civile|16782/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|116/2014, pronuncia:Corte di Cassazione — civile|15798/2026, pronuncia:Corte di Cassazione — civile|24244/2026, pronuncia:Corte di Cassazione — civile|7117/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

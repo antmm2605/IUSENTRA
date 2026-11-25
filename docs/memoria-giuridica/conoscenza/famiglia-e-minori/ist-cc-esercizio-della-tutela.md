@@ -1,6 +1,6 @@
 # Esercizio della tutela
 
-- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.c., art. 358 c.c., art. 360 c.c., art. 361 c.c..
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte costituzionale|1073/1988, pronuncia:Corte di Cassazione — civile|24868/2026, pronuncia:Corte di Cassazione — civile|25864/2026, pronuncia:Corte di Cassazione — civile|28850/2026
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|83/2011
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

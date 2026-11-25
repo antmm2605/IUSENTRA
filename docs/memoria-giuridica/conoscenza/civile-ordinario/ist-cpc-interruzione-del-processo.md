@@ -1,6 +1,6 @@
 # Interruzione del processo
 
-- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.c., art. 300 c.p.c., art. 301 c.p.c., art. 302 c.p.c..
@@ -76,3 +76,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|25636/2026, pronuncia:Corte di Cassazione — civile|28147/2026, pronuncia:Corte costituzionale|198/2013, pronuncia:Corte di Cassazione — civile|23839/2026, pronuncia:Corte di Cassazione — civile|26102/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

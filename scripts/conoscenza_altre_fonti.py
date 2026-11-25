@@ -1,6 +1,10 @@
 """Passaggi della giustizia amministrativa e della prassi (Agenzia delle Entrate, INPS) per le schede di istituto.
 
-Uso: python scripts/conoscenza_altre_fonti.py --ga ga_testi.sqlite --prassi prassi.sqlite
+Uso: python scripts/conoscenza_altre_fonti.py --ga ga_testi.sqlite --prassi prassi.sqlite [--copia DIR]
+
+Gli archivi sono scritti dallo scheduler mentre si leggono: si legge SOLO da una copia coerente fatta con l'API di
+backup di SQLite (``--copia``, cartella su D:). Se l'archivio appartiene a un altro utente e non si apre dall'esterno,
+la copia si fa dentro il container dello scheduler (``docker exec``, archivio montato in /data) e si porta fuori.
 
 Per le norme degli istituti delle materie amministrative, tributarie e previdenziali si cerca la CITAZIONE della norma
 come frase negli indici a testo pieno (stesse interrogazioni di ``scripts/sentenze_per_norma.py``) e si legge il testo
@@ -33,6 +37,38 @@ MATERIE_PRASSI = {"tributario", "previdenza", "crisi d'impresa e sovraindebitame
 
 def _apri(percorso: Path) -> sqlite3.Connection:
     return sqlite3.connect(f"file:{percorso}?mode=ro&immutable=1", uri=True)
+
+
+DATI_HOST, DATI_CONTAINER, SCHEDULER = "/home/antmm2605/iusentra-local-2440/data", "/data", "iusentra-scheduler"
+
+
+def copia_coerente(sorgente: Path, cartella: Path) -> Path:
+    """Copia coerente con l'API di backup di SQLite (mai la lettura diretta dell'archivio mentre lo scheduler scrive)."""
+    import subprocess
+
+    cartella.mkdir(parents=True, exist_ok=True)
+    dest = cartella / sorgente.name
+    dest.unlink(missing_ok=True)
+    try:
+        src = sqlite3.connect(f"file:{sorgente}?mode=ro", uri=True)
+        src.execute("SELECT count(*) FROM sqlite_master").fetchone()
+        with sqlite3.connect(dest) as d:
+            src.backup(d)
+        src.close()
+        return dest
+    except sqlite3.OperationalError:
+        pass
+    interno = str(sorgente).replace(DATI_HOST, DATI_CONTAINER, 1)
+    tmp = f"/tmp/copia-{sorgente.name}"
+    codice = (f"import sqlite3;s=sqlite3.connect('file:{interno}?mode=ro',uri=True);d=sqlite3.connect('{tmp}');"
+              f"s.backup(d);d.close();print(d)")
+    subprocess.run(["docker", "exec", SCHEDULER, "python", "-c", codice], check=True, capture_output=True)
+    subprocess.run(["docker", "cp", f"{SCHEDULER}:{tmp}", str(dest)], check=True, capture_output=True)
+    subprocess.run(["docker", "exec", SCHEDULER, "rm", "-f", tmp], check=False, capture_output=True)
+    with sqlite3.connect(dest) as c:
+        if c.execute("PRAGMA quick_check").fetchone()[0] != "ok":
+            raise RuntimeError(f"copia di {sorgente.name} non coerente")
+    return dest
 
 
 def _testo(blob) -> str:
@@ -142,7 +178,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--ga", type=Path, required=True)
     ap.add_argument("--prassi", type=Path, required=True)
+    ap.add_argument("--copia", type=Path, required=True, help="cartella delle copie coerenti (su D:)")
     a = ap.parse_args()
+    a.ga, a.prassi = copia_coerente(a.ga, a.copia), copia_coerente(a.prassi, a.copia)
     ga, prassi = norme_per_fonte()
     dati = {"metodo": __doc__.split("\n\n")[1].replace("\n", " "), "letto_il": date.today().isoformat(),
             "archivi": {"giustizia amministrativa": a.ga.name, "prassi": a.prassi.name},

@@ -1,6 +1,6 @@
 # Estinzione del processo (sospensione, interruzione ed estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 306 c.p.c., art. 307 c.p.c., art. 308 c.p.c., art. 309 c.p.c..
@@ -76,3 +76,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|88/2018, pronuncia:Corte costituzionale|211/2002
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|163/2010, pronuncia:Corte costituzionale|230/2009, pronuncia:Corte costituzionale|214/2009, pronuncia:Corte costituzionale|325/2009
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

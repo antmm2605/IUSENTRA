@@ -1,6 +1,6 @@
 # Titoli all'ordine
 
-- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2008 c.c., art. 2009 c.c., art. 2010 c.c., art. 2011 c.c..
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17726/2025, pronuncia:Corte di Cassazione — civile|22644/2026, pronuncia:Corte di Cassazione — civile|24668/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

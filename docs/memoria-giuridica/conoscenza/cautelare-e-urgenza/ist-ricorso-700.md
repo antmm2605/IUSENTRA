@@ -1,6 +1,6 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 700 c.p.c. al giudice competente per il merito.
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|44/1998, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|6152/2026, pronuncia:Corte costituzionale|101/2026, pronuncia:Corte costituzionale|132/2025, pronuncia:Corte costituzionale|40/2026, pronuncia:Corte di Cassazione — civile|28294/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27959/2026, pronuncia:Corte di Cassazione — civile|28907/2026
 - r8 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15129/2026
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

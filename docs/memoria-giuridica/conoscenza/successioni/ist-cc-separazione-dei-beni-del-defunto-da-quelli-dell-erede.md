@@ -1,6 +1,6 @@
 # Separazione dei beni del defunto da quelli dell'erede
 
-- ID: `ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede` · materia: successioni · revisione 2 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 512 c.c., art. 513 c.c., art. 514 c.c., art. 515 c.c..
@@ -62,3 +62,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

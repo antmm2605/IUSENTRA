@@ -1,6 +1,6 @@
 # Sanzioni civili
 
-- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 185 c.p., art. 186 c.p., art. 187 c.p., art. 188 c.p..
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|443/1990, pronuncia:Corte di Cassazione — civile|25082/2026, pronuncia:Corte costituzionale|188/1996, pronuncia:Corte di Cassazione — penale|38923/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

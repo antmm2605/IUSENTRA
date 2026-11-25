@@ -1,6 +1,6 @@
 # Atti: disposizioni generali
 
-- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 109 c.p.p., art. 110 c.p.p., art. 111 c.p.p., art. 111-bis c.p.p..
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28464/2026, pronuncia:Corte di Cassazione — penale|27500/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39122/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

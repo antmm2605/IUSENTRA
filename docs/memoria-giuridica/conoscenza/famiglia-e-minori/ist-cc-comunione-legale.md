@@ -1,7 +1,7 @@
 # Comunione legale
 
-- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.c., art. 178 c.c., art. 179 c.c., art. 180 c.c..
 
@@ -96,3 +96,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34323/2025, pronuncia:Corte costituzionale|795/1988, pronuncia:Corte di Cassazione — penale|26678/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|29302/2024, pronuncia:Corte di Cassazione — civile|34323/2025
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

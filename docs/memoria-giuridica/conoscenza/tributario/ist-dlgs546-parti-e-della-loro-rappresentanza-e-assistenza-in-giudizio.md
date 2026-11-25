@@ -1,7 +1,7 @@
 # Parti e della loro rappresentanza e assistenza in giudizio
 
-- ID: `ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio` · materia: tributario · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 546/1992, art. 11 d.lgs. 546/1992, art. 12 d.lgs. 546/1992, art. 14 d.lgs. 546/1992.
 
@@ -107,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 38/E/2015, pronuncia:Corte costituzionale|248/2017, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|28600/2026, pronuncia:Corte di Cassazione — civile|23044/2026, pronuncia:Corte di Cassazione — civile|26630/2026, pronuncia:Corte di Cassazione — civile|26963/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

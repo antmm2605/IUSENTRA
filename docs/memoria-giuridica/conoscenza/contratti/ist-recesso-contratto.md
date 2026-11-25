@@ -1,7 +1,7 @@
 # Recesso dal contratto
 
-- ID: `ist-recesso-contratto` · materia: contratti · revisione 8 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-contratto` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso alla controparte, nei limiti pattuiti.
 
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|27915/2026, pronuncia:Corte di Cassazione — civile|27922/2026, pronuncia:Corte costituzionale|248/2013, pronuncia:Corte costituzionale|77/2014
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte di Cassazione — civile|27915/2026, pronuncia:Corte di Cassazione — penale|40367/2026
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

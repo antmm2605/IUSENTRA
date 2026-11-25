@@ -1,6 +1,6 @@
 # Appello nel rito del lavoro (art. 434)
 
-- ID: `ist-appello-lavoro` · materia: lavoro · revisione 11 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-appello-lavoro` · materia: lavoro · revisione 12 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello in funzione di giudice del lavoro.
@@ -86,3 +86,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|18708/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29551/2026
+- r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

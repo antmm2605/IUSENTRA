@@ -1,6 +1,6 @@
 # Amministrazione di sostegno
 
-- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 404 c.c., art. 405 c.c., art. 406 c.c., art. 407 c.c..
@@ -90,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — civile|27406/2024
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

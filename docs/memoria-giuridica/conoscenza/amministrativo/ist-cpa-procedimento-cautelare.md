@@ -1,6 +1,6 @@
 # Procedimento cautelare
 
-- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 55 c.p.a., art. 56 c.p.a., art. 57 c.p.a., art. 58 c.p.a..
@@ -93,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604875/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606148/2026, pronuncia:Corte di Cassazione — civile|11615/2025, pronuncia:Corte di Cassazione — civile|24118/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604005/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606212/2026, pronuncia:Corte costituzionale|278/2016, pronuncia:CdS GIURISDIZIONALE - ROMA|202509757/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202603932/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606148/2026
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

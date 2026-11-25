@@ -1,7 +1,7 @@
 # Intercettazioni di conversazioni o comunicazioni
 
-- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 266 c.p.p., art. 266-bis c.p.p., art. 267 c.p.p., art. 268 c.p.p..
 
@@ -91,3 +91,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2009, pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|33138/2026, pronuncia:Corte di Cassazione — penale|37218/2026, pronuncia:Corte costituzionale|20/2017, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte di Cassazione — penale|27599/2026, pronuncia:Corte di Cassazione — penale|36755/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|1/2013, pronuncia:Corte di Cassazione — penale|33635/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

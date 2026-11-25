@@ -1,7 +1,7 @@
 # Disposizioni in materia di diritti dell'interessato
 
-- ID: `ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato` · materia: privacy · revisione 1 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato` · materia: privacy · revisione 2 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-undecies d.lgs. 196/2003, art. 2-duodecies d.lgs. 196/2003, art. 2-terdecies d.lgs. 196/2003.
 
@@ -58,3 +58,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

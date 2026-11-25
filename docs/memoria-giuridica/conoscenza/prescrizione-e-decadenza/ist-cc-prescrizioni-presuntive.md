@@ -1,7 +1,7 @@
 # Prescrizioni presuntive
 
-- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2954 c.c., art. 2955 c.c., art. 2956 c.c., art. 2957 c.c..
 
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14563/2026, pronuncia:Corte di Cassazione — civile|16984/2026, pronuncia:Corte di Cassazione — penale|33912/2026, pronuncia:Corte di Cassazione — civile|19152/2025, pronuncia:Corte di Cassazione — civile|25530/2025, pronuncia:Corte di Cassazione — civile|34710/2024
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29530/2026, pronuncia:Corte di Cassazione — penale|33912/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

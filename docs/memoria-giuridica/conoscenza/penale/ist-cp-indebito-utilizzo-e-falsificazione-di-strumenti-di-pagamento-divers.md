@@ -1,7 +1,7 @@
 # Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti
 
-- ID: `ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 493-ter c.p..
 

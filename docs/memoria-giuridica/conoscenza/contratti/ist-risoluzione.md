@@ -1,7 +1,7 @@
 # Risoluzione per inadempimento
 
-- ID: `ist-risoluzione` · materia: contratti · revisione 12 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-risoluzione` · materia: contratti · revisione 13 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda giudiziale di risoluzione per inadempimento con risarcimento del danno (o diffida ad adempiere prima).
 
@@ -122,3 +122,4 @@
 - r10 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|129/2024, pronuncia:Corte di Cassazione — civile|28983/2026, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte costituzionale|281/2004, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte di Cassazione — civile|29413/2026
 - r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29257/2026
+- r13 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

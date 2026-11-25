@@ -1,7 +1,7 @@
 # Nullità
 
-- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.p.p., art. 178 c.p.p., art. 179 c.p.p., art. 180 c.p.p..
 
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38549/2026, pronuncia:Corte di Cassazione — penale|40451/2026, pronuncia:Corte costituzionale|149/2014, pronuncia:Corte di Cassazione — penale|39116/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2025, pronuncia:Corte costituzionale|2/2022
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

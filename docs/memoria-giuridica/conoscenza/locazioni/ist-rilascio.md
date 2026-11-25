@@ -1,6 +1,6 @@
 # Esecuzione per rilascio dell'immobile
 
-- ID: `ist-rilascio` · materia: locazioni · revisione 10 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-rilascio` · materia: locazioni · revisione 11 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto per rilascio, poi avviso di sloggio dell'ufficiale giudiziario almeno dieci giorni prima dell'accesso.
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|607/1988, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte di Cassazione — civile|18832/2026
 - r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

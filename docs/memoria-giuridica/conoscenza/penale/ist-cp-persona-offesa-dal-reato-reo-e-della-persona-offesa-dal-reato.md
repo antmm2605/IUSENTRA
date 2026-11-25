@@ -1,6 +1,6 @@
 # Persona offesa dal reato (reo e della persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte costituzionale|901/1988, pronuncia:Corte di Cassazione — penale|22535/2026, pronuncia:Corte costituzionale|263/2000, pronuncia:Corte di Cassazione — civile|21230/2026, pronuncia:Corte di Cassazione — penale|37028/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7224/2026, pronuncia:Corte di Cassazione — penale|39509/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,5 +1,5 @@
 {
- "metodo": "Uso: python scripts/conoscenza_altre_fonti.py --ga ga_testi.sqlite --prassi prassi.sqlite",
+ "metodo": "Uso: python scripts/conoscenza_altre_fonti.py --ga ga_testi.sqlite --prassi prassi.sqlite [--copia DIR]",
  "letto_il": "2026-11-25",
  "archivi": {
   "giustizia amministrativa": "ga_testi.sqlite",
@@ -7600,6 +7600,40 @@
     "passaggio": "Prevenzione fenomeni corruttivi nella formazione di commissioni e nell’assegnazione agli uffici L’art. 35 bis del d.lgs. n. 165/2001 introduce un’articolata previsione volta a prevenire l’insorgenza di fenomeni corruttivi in particolari circostanze, ovvero all’atto della formazione delle commissioni di concorso o di gara, nonché all’atto dell’assegnazione di dipendenti agli uffici preposti alla gestione delle risorse finanziarie, all’acquisizione di beni, servizi e forniture, o",
     "tipo_testo": "documento di prassi",
     "versione": "8d86fb0066175ca4"
+   }
+  ],
+  "dlgs165:41": [
+   {
+    "fonte": "prassi",
+    "ente": "INPS",
+    "tipo": "Delibera",
+    "numero": "0",
+    "anno": "2008",
+    "data": "2008-10-29",
+    "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2008.10.delibera-numero-0-del-29-10-2008_13153.html",
+    "oggetto": "Individuazione dei soggetti competenti a designare, per la parte datoriale, i componenti dei primi organi collegiali dei fondi pensione per i pubblici dipendenti.",
+    "estremi": "INPS, delibera n. 0 del 29/10/2008",
+    "citazione_norma": "art. 41 d.lgs. 165/2001",
+    "passaggio": "252; Visto l'Accordo quadro nazionale in materia di trattamento di fine rapporto e di previdenza complementare per i dipendenti pubblici, sottoscritto dall'ARAN e dalle organizzazioni sindacali il 29 luglio 1999; Visti gli atti di indirizzo emanati dall'Organismo di coordinamento dei comitati di settore ai sensi dell'art. 41, comma 6, del decreto legislativo n. 165/2001, per la definizione degli accordi collettivi in materia di trattamento di fine rapporto e di previdenza complementare per i pubblici dipendenti e, in particolare, gli atti di indirizzo del 27 ottobre 1999 e del 18 gennaio 2007, con i quali si da' mandato all'ARAN di procedere alla definizione degli accordi sui fondi pensione relativamente ad aggre",
+    "tipo_testo": "documento di prassi",
+    "versione": "d21f976f47cd87f2"
+   }
+  ],
+  "dlgs165:45": [
+   {
+    "fonte": "prassi",
+    "ente": "INPS",
+    "tipo": "Messaggio",
+    "numero": "16603",
+    "anno": "2008",
+    "data": "2008-07-21",
+    "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2008.07.messaggio-numero-16603-del-21-07-2008_9269.html",
+    "oggetto": "Messaggio numero 16603 del 21-07-2008",
+    "estremi": "INPS, messaggio n. 16603 del 21/07/2008",
+    "citazione_norma": "art. 45 d.lgs. 165/2001",
+    "passaggio": "ne individuale di anzianità ove acquisita, eventuali assegni ad personam e analoghe voci per il personale dirigenziale appartenente ad altre aree. Per la qualificazione delle voci retributive, le amministrazioni dovranno comunque far riferimento alle eventuali definizioni fornite dai contratti collettivi per ciascun comparto o area di riferimento (art. 45 del d.lgs. n. 165 del 2001: “ Il trattamento economico fondamentale ed accessorio è definito dai contratti collettivi ”). La disciplina in esame, a mente dell’ultimo comma dell’art.",
+    "tipo_testo": "documento di prassi",
+    "versione": "d7f02ed517292544"
    }
   ],
   "dlgs165:53": [

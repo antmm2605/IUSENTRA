@@ -1,7 +1,7 @@
 # Dibattimento
 
-- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 559 c.p.p., art. 560 c.p.p., art. 561 c.p.p., art. 562 c.p.p..
 
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|101/1994, pronuncia:Corte costituzionale|118/2000, pronuncia:Corte costituzionale|265/1994, pronuncia:Corte di Cassazione — penale|38344/2025, pronuncia:Corte di Cassazione — penale|7651/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

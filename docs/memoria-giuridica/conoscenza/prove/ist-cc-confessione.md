@@ -1,7 +1,7 @@
 # Confessione
 
-- ID: `ist-cc-confessione` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-confessione` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2730 c.c., art. 2731 c.c., art. 2732 c.c., art. 2733 c.c..
 
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28200/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28277/2026, pronuncia:Corte di Cassazione — civile|22508/2026, pronuncia:Corte di Cassazione — civile|26569/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

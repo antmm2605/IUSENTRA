@@ -1,6 +1,6 @@
 # Ricorso straordinario al Capo dello Stato
 
-- ID: `ist-ricorso-straordinario` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ricorso-straordinario` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso straordinario al Presidente della Repubblica entro centoventi giorni, in alternativa al TAR.

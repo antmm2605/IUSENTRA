@@ -1,7 +1,7 @@
 # Concorrenza sleale
 
-- ID: `ist-cc-concorrenza-sleale` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-concorrenza-sleale` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2598 c.c., art. 2599 c.c., art. 2600 c.c., art. 2601 c.c..
 
@@ -81,3 +81,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22439/2026, pronuncia:Corte di Cassazione — civile|22603/2026, pronuncia:Corte di Cassazione — civile|29426/2026, pronuncia:Corte di Cassazione — civile|18268/2026, pronuncia:Corte di Cassazione — civile|21781/2026, pronuncia:Corte di Cassazione — civile|22567/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|477/2000, pronuncia:Corte costituzionale|59/1988, pronuncia:Corte di Cassazione — civile|9205/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

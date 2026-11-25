@@ -1,7 +1,7 @@
 # Vendita di cose mobili: disposizioni generali
 
-- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1510 c.c., art. 1511 c.c., art. 1512 c.c., art. 1513 c.c..
 
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — civile|23379/2023, pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024, pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|18165/2026, pronuncia:Corte di Cassazione — civile|18198/2026, pronuncia:Corte di Cassazione — civile|24013/2026, pronuncia:Cort
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — civile|23379/2023, pronuncia:Corte di Cassazione — civile|31720/2025
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

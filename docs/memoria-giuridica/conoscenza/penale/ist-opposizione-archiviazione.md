@@ -1,7 +1,7 @@
 # Opposizione alla richiesta di archiviazione
 
-- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova.
 
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|35196/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte costituzionale|179/2024, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte di Cassazione — penale|37542/2026, pronuncia:Corte di Cassazione — penale|39342/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|35196/2026
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

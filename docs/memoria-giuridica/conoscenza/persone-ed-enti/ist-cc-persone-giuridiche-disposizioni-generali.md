@@ -1,7 +1,7 @@
 # Persone giuridiche: disposizioni generali
 
-- ID: `ist-cc-persone-giuridiche-disposizioni-generali` · materia: persone ed enti · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-persone-giuridiche-disposizioni-generali` · materia: persone ed enti · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 11 c.c., art. 13 c.c..
 
@@ -64,3 +64,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|512/1988, pronuncia:Corte di Cassazione — civile|12416/2026, pronuncia:Corte di Cassazione — civile|17057/2026, pronuncia:Corte di Cassazione — civile|23327/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

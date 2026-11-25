@@ -116,3 +116,31 @@ def test_passaggi_giustizia_amministrativa_e_prassi_citano_la_norma():
         for chiave, elenco in list(dati[gruppo].items())[:40]:
             rx = modello_citazione(NORME[chiave].citazione)
             assert all(re.search(rx, p["passaggio"], re.I) and p["url"] for p in elenco), chiave
+
+
+def test_stato_dice_la_verita_sulle_norme_generali():
+    """Verificata solo se ogni sezione essenziale ha una norma propria; con le sole norme generali è «completa con
+    norme generali»; i presupposti presi dalla prima frase di una norma che non dà la nozione lo dichiarano."""
+    from lex.conoscenza import generatore
+    from lex.conoscenza.generatore import ESSENZIALI, ETICHETTA_GENERALE
+
+    for i in carica()[1]:
+        if i.id not in ("cc_comodato", "cp_furto", "cc_passaggio_coattivo"):
+            continue
+        s = generatore.genera_scheda(i)
+        generali = [k for k in ESSENZIALI if all(v.get("etichetta") == ETICHETTA_GENERALE for v in s["sezioni"][k]["voci"])]
+        attese = "lacune" if s["sezioni_mancanti"] and any(t in s["sezioni_mancanti"] for t in ("Presupposti", "Termini",
+                                                                                                "Rimedi e forme", "Giudice e rito")) \
+            else ("completa_norme_generali" if generali else "verificata")
+        assert s["stato_verifica"] == attese, i.id
+    sez = {"presupposti": {"stato": "compilata", "voci": [{"etichetta": "Testo della norma"}]},
+           "termini": {"stato": "compilata", "voci": [{"etichetta": ETICHETTA_GENERALE}]},
+           "rimedi": {"stato": "compilata", "voci": [{"etichetta": "Rimedio nel testo della norma"}]},
+           "giudice_rito": {"stato": "compilata", "voci": [{"etichetta": ETICHETTA_GENERALE}, {"etichetta": "x"}]}}
+    assert generatore.stato_verifica(sez, []) == "completa_norme_generali"
+    sez["termini"]["voci"].append({"etichetta": "Termine nel testo della norma"})
+    assert generatore.stato_verifica(sez, []) == "verificata"
+    voci = testo_norme.voci_dal_testo(["cpc:78"])
+    assert any(e == testo_norme.ETICHETTA_NON_SINTESI for sezione, _, e, _ in voci if sezione == "presupposti")
+    assert all(e != testo_norme.ETICHETTA_NON_SINTESI for sezione, _, e, _ in testo_norme.voci_dal_testo(["cc:1803"])
+               if sezione == "presupposti")

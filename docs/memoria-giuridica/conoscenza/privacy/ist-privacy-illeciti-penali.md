@@ -1,7 +1,7 @@
 # Illeciti penali
 
-- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 d.lgs. 196/2003, art. 167-bis d.lgs. 196/2003, art. 167-ter d.lgs. 196/2003, art. 168 d.lgs. 196/2003.
 
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026, pronuncia:Corte di Cassazione — penale|44012/2023
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|44012/2023
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

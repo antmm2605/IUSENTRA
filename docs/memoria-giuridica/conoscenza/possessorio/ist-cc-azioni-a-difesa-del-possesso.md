@@ -1,7 +1,7 @@
 # Azioni a difesa del possesso
 
-- ID: `ist-cc-azioni-a-difesa-del-possesso` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azioni-a-difesa-del-possesso` · materia: possessorio · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1168 c.c., art. 1169 c.c., art. 1170 c.c..
 
@@ -79,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16622/2026, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|34540/2023, pronuncia:Corte costituzionale|51/2003, pronuncia:Corte costituzionale|83/2001, pronuncia:Corte di Cassazione — civile|28294/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2011, pronuncia:Corte di Cassazione — civile|27611/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

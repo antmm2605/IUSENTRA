@@ -1,7 +1,7 @@
 # Esecuzione forzata in forma specifica
 
-- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2930 c.c., art. 2931 c.c., art. 2932 c.c., art. 2933 c.c..
 
@@ -63,3 +63,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|25/1992, pronuncia:Corte costituzionale|523/2002, pronuncia:Corte di Cassazione — civile|29165/2026, pronuncia:Corte di Cassazione — civile|29297/2026, pronuncia:Corte di Cassazione — civile|18396/2026, pronuncia:Corte di Cassazione — civile|18832/2026, pronuncia:Corte di Cassazione — civile|32996/2025, pronuncia:Corte di Cassazione — civile|4905/2026, pronuncia:Cort
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|523/2002, pronuncia:Corte di Cassazione — civile|29165/2026, pronuncia:Corte di Cassazione — civile|29297/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

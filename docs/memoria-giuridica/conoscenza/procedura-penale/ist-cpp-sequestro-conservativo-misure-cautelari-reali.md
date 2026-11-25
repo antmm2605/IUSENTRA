@@ -1,7 +1,7 @@
 # Sequestro conservativo (misure cautelari reali)
 
-- ID: `ist-cpp-sequestro-conservativo-misure-cautelari-reali` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sequestro-conservativo-misure-cautelari-reali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316 c.p.p., art. 317 c.p.p., art. 318 c.p.p., art. 319 c.p.p..
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — penale|16221/2026, pronuncia:Corte di Cassazione — penale|24904/2025, pronuncia:Corte costituzionale|426/1998, pronuncia:Corte di Cassazione — penale|34266/2026, pronuncia:Corte di Cassazione — penale|38856/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

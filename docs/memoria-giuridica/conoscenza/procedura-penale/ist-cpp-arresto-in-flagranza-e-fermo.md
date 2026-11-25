@@ -1,6 +1,6 @@
 # Arresto in flagranza e fermo
 
-- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 379 c.p.p., art. 380 c.p.p., art. 381 c.p.p., art. 382 c.p.p..
@@ -93,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|40695/2026, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte costituzionale|308/1992, pronuncia:Corte di Cassazione — penale|36701/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

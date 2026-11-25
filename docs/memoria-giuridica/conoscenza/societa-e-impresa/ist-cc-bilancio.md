@@ -1,7 +1,7 @@
 # Bilancio
 
-- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2423 c.c., art. 2423-bis c.c., art. 2423-ter c.c., art. 2424 c.c..
 
@@ -106,3 +106,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|28005/2026, pronuncia:Corte di Cassazione — civile|3651/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|18653/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|3651/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

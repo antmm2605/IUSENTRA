@@ -1,7 +1,7 @@
 # Caparra confirmatoria e preliminare
 
-- ID: `ist-caparra` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-caparra` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1385 c.c., art. 1386 c.c., art. 1382 c.c., art. 1383 c.c..
 
@@ -111,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:1382, norma:cc:1383, norma:cc:1384, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20435/2025, pronuncia:Corte di Cassazione — civile|29183/2026, pronuncia:Corte di Cassazione — civile|29190/2026, pronuncia:Corte di Cassazione — civile|5082/2026, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|248/2013, pronuncia:Corte costituzionale|77/2014, pronuncia:Corte di Cassazione — penale|40367/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-rateizzazione` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
 
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs546:2, prassi:Agenzia delle Entrate|Circolare 13/E/2016, prassi:Agenzia delle Entrate|Circolare 2/E/2017, prassi:Agenzia delle Entrate|Circolare 5/2026, pronuncia:Corte di Cassazione — civile|28044/2026, pronuncia:Corte di Cassazione — civile|28730/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28044/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

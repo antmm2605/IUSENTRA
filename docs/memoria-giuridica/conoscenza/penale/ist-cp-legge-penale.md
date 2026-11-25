@@ -1,6 +1,6 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2026, pronuncia:Corte costituzionale|73/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

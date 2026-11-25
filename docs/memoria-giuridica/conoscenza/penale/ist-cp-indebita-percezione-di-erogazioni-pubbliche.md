@@ -1,7 +1,7 @@
 # Indebita percezione di erogazioni pubbliche
 
-- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316-ter c.p..
 
@@ -65,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|136/2008, pronuncia:Corte costituzionale|35/2026, pronuncia:Corte di Cassazione — penale|39860/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39881/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

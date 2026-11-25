@@ -1,7 +1,7 @@
 # Controllo a distanza, lavoro agile e telelavoro
 
-- ID: `ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro` · materia: privacy · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro` · materia: privacy · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 114 d.lgs. 196/2003, art. 115 d.lgs. 196/2003.
 
@@ -62,3 +62,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — penale|44000/2023
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|44000/2023
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

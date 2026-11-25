@@ -1,7 +1,7 @@
 # Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 l. 392/1978, art. 28 l. 392/1978, art. 29 l. 392/1978, art. 30 l. 392/1978.
 
@@ -99,3 +99,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20768/2025, pronuncia:Corte costituzionale|562/1989
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24465/2025, pronuncia:Corte costituzionale|294/1994
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

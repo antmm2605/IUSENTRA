@@ -1,7 +1,7 @@
 # Contratti in generale: disposizioni preliminari
 
-- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1321 c.c., art. 1322 c.c., art. 1323 c.c., art. 1324 c.c..
 
@@ -77,3 +77,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2014, pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|27955/2026, pronuncia:Corte costituzionale|225/2022, pronuncia:Corte di Cassazione — civile|25696/2026, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26300/2026, pronuncia:Corte di Cassazione — civile|29297/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Rapporto di lavoro
 
-- ID: `ist-dlgs165-rapporto-di-lavoro` · materia: pubblico impiego · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs165-rapporto-di-lavoro` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 d.lgs. 165/2001, art. 52 d.lgs. 165/2001, art. 53 d.lgs. 165/2001, art. 54 d.lgs. 165/2001.
 
@@ -109,3 +109,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 2/E/2017, pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|71/2021, pronuncia:CdS GIURISDIZIONALE - ROMA|202508079/2025, pronuncia:Corte costituzionale|144/2025, pronuncia:Corte di Cassazione — civile|29099/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

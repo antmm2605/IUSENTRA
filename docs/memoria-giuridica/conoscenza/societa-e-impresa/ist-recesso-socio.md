@@ -1,6 +1,6 @@
 # Recesso del socio
 
-- ID: `ist-recesso-socio` · materia: società e impresa · revisione 8 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-recesso-socio` · materia: società e impresa · revisione 9 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso nelle forme e nei termini di legge o di statuto.
@@ -82,3 +82,4 @@
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|99/2018, pronuncia:Corte di Cassazione — civile|30133/2025
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

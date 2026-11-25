@@ -1,7 +1,7 @@
 # Promesse unilaterali
 
-- ID: `ist-cc-promesse-unilaterali` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-promesse-unilaterali` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1987 c.c., art. 1988 c.c., art. 1989 c.c., art. 1990 c.c..
 
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34226/2025, pronuncia:Corte di Cassazione — civile|3466/2026, pronuncia:Corte costituzionale|126/2026, pronuncia:Corte costituzionale|205/2019, pronuncia:Corte di Cassazione — civile|18144/2026, pronuncia:Corte di Cassazione — civile|29187/2026, pronuncia:Corte di Cassazione — civile|29307/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16207/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

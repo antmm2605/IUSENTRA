@@ -1,6 +1,6 @@
 # Motivi aggiunti
 
-- ID: `ist-motivi-aggiunti` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-motivi-aggiunti` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** motivi aggiunti nel giudizio pendente, notificati alle parti costituite, nel termine del ricorso.
@@ -59,3 +59,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606403/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606538/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607025/2026, pronuncia:Corte di Cassazione — civile|15264/2026, pronuncia:Corte di Cassazione — civile|22924/2026, pronuncia:Corte di Cassazione — civile|24253/2025
 - r4 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606538/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607025/2026, pronuncia:Corte di Cassazione — civile|24253/2025
 - r5 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15264/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

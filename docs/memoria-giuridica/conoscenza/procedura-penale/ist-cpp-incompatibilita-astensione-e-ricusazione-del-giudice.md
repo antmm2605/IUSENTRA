@@ -1,6 +1,6 @@
 # Incompatibilità, astensione e ricusazione del giudice
 
-- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 34 c.p.p., art. 35 c.p.p., art. 36 c.p.p., art. 37 c.p.p..
@@ -93,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37759/2026, pronuncia:Corte di Cassazione — penale|37967/2026, pronuncia:Corte di Cassazione — penale|38623/2026, pronuncia:Corte di Cassazione — penale|40213/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

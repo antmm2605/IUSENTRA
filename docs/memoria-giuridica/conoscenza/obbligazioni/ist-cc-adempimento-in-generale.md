@@ -1,7 +1,7 @@
 # Adempimento in generale
 
-- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 36 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 36 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1176 c.c., art. 1177 c.c., art. 1178 c.c., art. 1179 c.c..
 
@@ -108,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|290/1987, pronuncia:Corte di Cassazione — civile|29169/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

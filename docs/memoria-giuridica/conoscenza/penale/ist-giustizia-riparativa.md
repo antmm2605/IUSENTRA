@@ -1,7 +1,7 @@
 # Giustizia riparativa
 
-- ID: `ist-giustizia-riparativa` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-giustizia-riparativa` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'autorità giudiziaria di invio al Centro per la giustizia riparativa.
 
@@ -70,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:6, pronuncia:Corte di Cassazione — penale|37425/2026, pronuncia:Corte di Cassazione — penale|38774/2026, pronuncia:Corte di Cassazione — penale|38879/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40013/2026, pronuncia:Corte di Cassazione — penale|40471/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|38774/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40013/2026, pronuncia:Corte di Cassazione — penale|40471/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Accertamento con adesione
 
-- ID: `ist-adesione` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-adesione` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di accertamento con adesione prima dell'impugnazione.
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 1/2013, prassi:Agenzia delle Entrate|Circolare 4/2009, pronuncia:Corte costituzionale|140/2011, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|22574/2026, pronuncia:Corte di Cassazione — civile|24569/2026, pronuncia:Corte di Cassazione — civile|27182/2026, pronuncia:Corte di Cassazione — civile|29076/2025
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29076/2025
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

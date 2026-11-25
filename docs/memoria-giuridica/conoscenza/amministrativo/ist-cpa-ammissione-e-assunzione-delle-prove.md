@@ -1,7 +1,7 @@
 # Ammissione e assunzione delle prove
 
-- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 c.p.a., art. 65 c.p.a., art. 66 c.p.a., art. 67 c.p.a..
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603710/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604807/2026, pronuncia:Corte di Cassazione — civile|7049/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606442/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606452/2026, pronuncia:Corte di Cassazione — civile|4101/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606277/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607085/2026, pronuncia:Corte di Cassazione — civile|4800/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202603710/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604807/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605946/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Lesioni personali stradali o nautiche gravi o gravissime
 
-- ID: `ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 590-bis c.p..
 

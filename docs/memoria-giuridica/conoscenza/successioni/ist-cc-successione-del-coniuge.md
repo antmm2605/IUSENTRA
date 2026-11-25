@@ -1,7 +1,7 @@
 # Successione del coniuge
 
-- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 581 c.c., art. 582 c.c., art. 583 c.c., art. 584 c.c..
 
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15076/2023, pronuncia:Corte di Cassazione — civile|13857/2026, pronuncia:Corte di Cassazione — civile|27853/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|15076/2023
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

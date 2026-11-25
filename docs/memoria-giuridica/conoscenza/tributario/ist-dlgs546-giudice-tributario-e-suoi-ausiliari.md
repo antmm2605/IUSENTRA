@@ -1,6 +1,6 @@
 # Giudice tributario e suoi ausiliari
 
-- ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 546/1992, art. 2 d.lgs. 546/1992, art. 3 d.lgs. 546/1992, art. 4 d.lgs. 546/1992.
@@ -114,3 +114,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/2021, prassi:Agenzia delle Entrate|Circolare 38/E/2015, pronuncia:Corte costituzionale|188/2018, pronuncia:Corte costituzionale|91/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|273/2019, pronuncia:Corte di Cassazione — civile|28430/2026, pronuncia:Corte di Cassazione — civile|29488/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

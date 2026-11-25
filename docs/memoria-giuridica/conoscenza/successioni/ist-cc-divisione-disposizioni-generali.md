@@ -1,6 +1,6 @@
 # Divisione: disposizioni generali
 
-- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 713 c.c., art. 714 c.c., art. 715 c.c., art. 717 c.c..
@@ -96,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|191/1983, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte di Cassazione — civile|36401/2022, pronuncia:Corte di Cassazione — civile|9384/2025, pronuncia:Corte di Cassazione — civile|16794/2023, pronuncia:Corte di Cassazione — civile|26725/2026, pronuncia:Corte di Cassazione — civile|28159/2022, pronuncia:Corte di Cassazione — civile|30246/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte di Cassazione — civile|24842/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

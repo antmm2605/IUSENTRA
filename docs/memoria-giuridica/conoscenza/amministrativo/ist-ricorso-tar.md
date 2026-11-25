@@ -1,6 +1,6 @@
 # Ricorso al TAR (art. 29 c.p.a.)
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 7 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:Corte di Cassazione — civile|5839/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606269/2026, pronuncia:Corte di Cassazione — civile|20981/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:Corte di Cassazione — penale|7566/2026
+- r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

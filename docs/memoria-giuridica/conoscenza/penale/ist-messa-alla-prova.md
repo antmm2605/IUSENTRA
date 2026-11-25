@@ -1,7 +1,7 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-messa-alla-prova` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-messa-alla-prova` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE.
 
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cp:157, norma:cpp:4, norma:cpp:6, pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|34/2026, pronuncia:Corte di Cassazione — penale|37995/2026, pronuncia:Corte di Cassazione — penale|38057/2026, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|40567/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2020, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|37995/2026, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|40567/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

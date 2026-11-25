@@ -1,7 +1,7 @@
 # Sospensione, interruzione ed estinzione del processo
 
-- ID: `ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 d.lgs. 546/1992, art. 40 d.lgs. 546/1992, art. 41 d.lgs. 546/1992, art. 42 d.lgs. 546/1992.
 
@@ -112,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 41/2008, pronuncia:Corte costituzionale|141/2022, pronuncia:Corte costituzionale|304/2011, pronuncia:Corte di Cassazione — civile|28508/2026, pronuncia:Corte di Cassazione — civile|22745/2026, pronuncia:Corte di Cassazione — civile|26021/2026, pronuncia:Corte di Cassazione — civile|29312/2026, pronuncia:Corte di Cassazione — civile|29491/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

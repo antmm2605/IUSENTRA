@@ -1,7 +1,7 @@
 # Parentela e dell'affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
 
@@ -69,3 +69,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|20477/2026, pronuncia:Corte di Cassazione — civile|31760/2025, pronuncia:Corte di Cassazione — civile|8741/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

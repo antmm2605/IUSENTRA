@@ -1,6 +1,6 @@
 # Incidente probatorio
 
-- ID: `ist-cpp-incidente-probatorio` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpp-incidente-probatorio` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.p., art. 393 c.p.p., art. 394 c.p.p., art. 395 c.p.p..
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|153/1991, pronuncia:Corte costituzionale|565/1990, pronuncia:Corte di Cassazione — civile|1618/2024, pronuncia:Corte costituzionale|106/2009, pronuncia:Corte costituzionale|218/2020, pronuncia:Corte di Cassazione — penale|31844/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

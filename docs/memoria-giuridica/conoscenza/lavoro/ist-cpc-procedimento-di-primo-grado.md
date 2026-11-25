@@ -1,6 +1,6 @@
 # Procedimento di primo grado
 
-- ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 413 c.p.c., art. 414 c.p.c., art. 415 c.p.c., art. 416 c.p.c..
@@ -109,3 +109,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29147/2026, pronuncia:Corte di Cassazione — civile|29446/2026, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|28745/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

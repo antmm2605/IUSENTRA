@@ -1,6 +1,6 @@
 # Circostanze del reato
 
-- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59 c.p., art. 60 c.p., art. 61 c.p., art. 61-bis c.p..
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|17154/2024, pronuncia:Corte di Cassazione — penale|24701/2026, pronuncia:Corte costituzionale|197/2023, pronuncia:Corte costituzionale|203/1991
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte di Cassazione — penale|40233/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

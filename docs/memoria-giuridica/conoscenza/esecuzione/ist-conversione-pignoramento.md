@@ -1,6 +1,6 @@
 # Conversione del pignoramento (art. 495)
 
-- ID: `ist-conversione-pignoramento` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-conversione-pignoramento` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di conversione del pignoramento al giudice dell'esecuzione con il deposito di almeno un sesto.
@@ -61,3 +61,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|309/2008, pronuncia:Corte di Cassazione — civile|27036/2026, pronuncia:Corte di Cassazione — civile|6603/2026, pronuncia:Corte di Cassazione — penale|26776/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|309/2008, pronuncia:Corte di Cassazione — civile|27036/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

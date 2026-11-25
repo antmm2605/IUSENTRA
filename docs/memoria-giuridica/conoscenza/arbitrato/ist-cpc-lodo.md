@@ -1,6 +1,6 @@
 # Lodo
 
-- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 4 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 820 c.p.c., art. 821 c.p.c., art. 822 c.p.c., art. 823 c.p.c..
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|5951/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31350/2022, pronuncia:Corte di Cassazione — civile|20307/2025
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Esercizio dell'azione
 
-- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p.c., art. 100 c.p.c., art. 101 c.p.c., art. 102 c.p.c..
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte di Cassazione — civile|29297/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte costituzionale|125/2025, pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|27041/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte costituzionale|177/2022
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

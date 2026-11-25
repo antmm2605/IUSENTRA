@@ -1,6 +1,6 @@
 # Opposizione di terzo
 
-- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione in opposizione di terzo davanti allo stesso giudice che ha pronunciato la sentenza.
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1757/2026, pronuncia:Corte di Cassazione — civile|22364/2026, pronuncia:Corte costituzionale|98/2019, pronuncia:Corte di Cassazione — civile|30256/2025
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6785/2026, pronuncia:Corte di Cassazione — civile|29525/2026
 - r9 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|30256/2025, pronuncia:Corte di Cassazione — civile|6785/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

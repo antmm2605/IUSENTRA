@@ -1,7 +1,7 @@
 # Obbligazioni del compratore
 
-- ID: `ist-cc-obbligazioni-del-compratore` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-compratore` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1498 c.c., art. 1499 c.c..
 
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|75/1987, pronuncia:Corte di Cassazione — civile|16819/2026, pronuncia:Corte di Cassazione — civile|27059/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

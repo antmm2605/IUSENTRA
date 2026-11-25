@@ -1,6 +1,6 @@
 # Distribuzione della somma ricavata (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:09
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 541 c.p.c., art. 542 c.p.c..

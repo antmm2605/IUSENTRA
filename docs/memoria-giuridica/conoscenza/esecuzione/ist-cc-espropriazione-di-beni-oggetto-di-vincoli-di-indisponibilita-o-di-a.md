@@ -1,7 +1,7 @@
 # Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito
 
-- ID: `ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2929-bis c.c..
 
@@ -57,3 +57,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

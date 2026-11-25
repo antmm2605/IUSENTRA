@@ -23793,3 +23793,4574 @@ rinominate: 0
 invariate: 786
 ritirate: 0
 schede: 786
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Memorie integrative art. 171-ter c.p.c.
+event_id: 41cd802e6acb81e44295
+scheda: ist-memorie-171ter
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Atto di appello civile
+event_id: 692230e140ca44c539bf
+scheda: ist-appello-civile
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso per cassazione civile
+event_id: f691409cc3a86dbf5992
+scheda: ist-cassazione-civile
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Revocazione della sentenza
+event_id: 641148cdeca8ea3e5e53
+scheda: ist-revocazione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Opposizione di terzo
+event_id: b72a77379bad96bdb26b
+scheda: ist-opposizione-terzo
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Regolamento di competenza
+event_id: c91ff4f3d9a12bf16b94
+scheda: ist-regolamento-competenza
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento semplificato di cognizione (art. 281-decies)
+event_id: 3488c2d8ec2801d87e3b
+scheda: ist-rito-semplificato
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: 212f28090f9360b97361
+scheda: ist-ricorso-700
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Istruzione preventiva (testimoni a futura memoria, art. 692)
+event_id: 3a965a90921ee65faa9e
+scheda: ist-istruzione-preventiva
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azione di reintegrazione (spoglio)
+event_id: 257541a204252ee33262
+scheda: ist-reintegrazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azione di manutenzione
+event_id: b13bc9f6f15aa172b9e5
+scheda: ist-manutenzione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Denuncia di nuova opera e di danno temuto
+event_id: 2e6cef0352f42f7b6382
+scheda: ist-nuova-opera
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pignoramento immobiliare
+event_id: 53b21582041e1e3901d0
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Conversione del pignoramento (art. 495)
+event_id: ab19ab7a6f105ba94193
+scheda: ist-conversione-pignoramento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricerca telematica dei beni (art. 492-bis)
+event_id: f43c41cd1b45101ee9dc
+scheda: ist-ricerca-beni
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
+event_id: c5fc598bff04ce36b02d
+scheda: ist-obblighi-fare
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Modifica delle condizioni di separazione o divorzio
+event_id: c6ddc432a62378a991cd
+scheda: ist-modifica-condizioni
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
+event_id: 6824f05196769bbc985d
+scheda: ist-affidamento
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Negoziazione assistita familiare
+event_id: 8dc2abe0d2c25e1d74b6
+scheda: ist-negoziazione-familiare
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Revoca giudiziale dell'amministratore di condominio
+event_id: c33ef6184324870b71f1
+scheda: ist-revoca-amministratore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: ea37d8bbc649055a399b
+scheda: ist-risoluzione
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: 3a739b4dc8bbd4e249dc
+scheda: ist-caparra
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rescissione del contratto
+event_id: 38932289dfb0620c315f
+scheda: ist-rescissione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: f32be94967675e64964f
+scheda: ist-annullamento
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Nullità del contratto
+event_id: 3831f22036c9023a0a9d
+scheda: ist-nullita
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Recesso dal contratto
+event_id: 5d6eabdd88e4eef19dc1
+scheda: ist-recesso-contratto
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: a6f641580098b4342487
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: f6cc172c261a9a209a7b
+scheda: ist-diffida-1454
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Responsabilità sanitaria (l. 24/2017)
+event_id: b7cd885abbe597eda2a2
+scheda: ist-responsabilita-medica
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Danno da cose in custodia (art. 2051) e insidia stradale
+event_id: fc8c293b5a1dd6fd52a6
+scheda: ist-cose-in-custodia
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Mobbing, straining e demansionamento
+event_id: 5577d1f37c84d1308ff6
+scheda: ist-mobbing
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello nel rito del lavoro (art. 434)
+event_id: 69ef123a6400519d3a71
+scheda: ist-appello-lavoro
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso amministrativo INPS
+event_id: 6150887d2cf91c1b0ecb
+scheda: ist-ricorso-amministrativo-inps
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: 820d3f0bd71c298126e1
+scheda: ist-ricorso-442
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accertamento tecnico preventivo obbligatorio (art. 445-bis)
+event_id: 1ca0411e0e87bed4b0c8
+scheda: ist-atpo-445bis
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecuzione per rilascio dell'immobile
+event_id: 8a0bb3a779105e0c5520
+scheda: ist-rilascio
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Recesso del conduttore per gravi motivi
+event_id: c37e76331222432ae668
+scheda: ist-recesso-conduttore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritto di recesso del consumatore
+event_id: 1e5eceec18537e4f0f86
+scheda: ist-recesso-consumatore
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Clausole vessatorie
+event_id: 46e4f5a78848286328af
+scheda: ist-clausole-vessatorie
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: 10cb710a091f22eb66c7
+scheda: ist-pratiche-scorrette
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
+event_id: 49178b9e6aac5ab24a3f
+scheda: ist-estratti-conto
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Arbitro Bancario Finanziario (ABF)
+event_id: a106b9f35ebb1d5464d3
+scheda: ist-abf
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Arbitro per le Controversie Finanziarie (ACF)
+event_id: db473e81c2c350875258
+scheda: ist-acf
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Segnalazione illegittima in Centrale Rischi o CRIF
+event_id: 2d04dc644d084b3d061a
+scheda: ist-centrale-rischi
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazione delle delibere societarie
+event_id: 87dd821af8e665620485
+scheda: ist-impugnazione-delibere-societarie
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azione di responsabilità contro gli amministratori
+event_id: d3f216ebe82ad0e15c05
+scheda: ist-responsabilita-amministratori
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Recesso del socio
+event_id: 6a47b364c69175c6c554
+scheda: ist-recesso-socio
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Composizione negoziata della crisi
+event_id: 48137fafe4be200a7f90
+scheda: ist-composizione-negoziata
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Concordato preventivo
+event_id: d997ccd0bdfc55596166
+scheda: ist-concordato
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: 975f4e70b836076ba04c
+scheda: ist-liquidazione-controllata
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ristrutturazione dei debiti del consumatore
+event_id: d117881b56bd40c508a9
+scheda: ist-ristrutturazione-consumatore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esdebitazione (anche del debitore incapiente)
+event_id: 7ccc75966a5aeedea888
+scheda: ist-esdebitazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: a8ff05537627d25a34ee
+scheda: ist-ricorso-tar
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Motivi aggiunti
+event_id: a70d226b0db6b415e76f
+scheda: ist-motivi-aggiunti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensiva e misure cautelari al TAR
+event_id: f51b9c521d91857b1530
+scheda: ist-sospensiva
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudizio di ottemperanza
+event_id: 383a518bc4b7a1636428
+scheda: ist-ottemperanza
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accesso agli atti (l. 241/1990, art. 116 c.p.a.)
+event_id: 987bd6ac16990213bec2
+scheda: ist-accesso-atti
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso avverso il silenzio della PA
+event_id: 2457af918bcd810aba3d
+scheda: ist-silenzio
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso tributario di primo grado
+event_id: f6e2b0f2aedd9563e806
+scheda: ist-ricorso-tributario
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Autotutela tributaria
+event_id: 7b1d3383f83238d2f997
+scheda: ist-autotutela-tributaria
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accertamento con adesione
+event_id: d615dd0ab04ef8a76751
+scheda: ist-adesione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione dell'atto impugnato (art. 47)
+event_id: c2c4e795f99e41977333
+scheda: ist-sospensione-tributaria
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello tributario
+event_id: 6279480fe1df71d9985b
+scheda: ist-appello-tributario
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rateizzazione delle cartelle
+event_id: b38998a0d9bea301ee3e
+scheda: ist-rateizzazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Definizioni agevolate (rottamazione)
+event_id: b24f767f5f74dea66079
+scheda: ist-definizioni-agevolate
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Querela
+event_id: 61f9b6836ae5a1ac58cc
+scheda: ist-querela
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Opposizione alla richiesta di archiviazione
+event_id: 0a216bcbecb7af3a0498
+scheda: ist-opposizione-archiviazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Applicazione della pena su richiesta (patteggiamento)
+event_id: 1eb1b6424f3e89383ec0
+scheda: ist-patteggiamento
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudizio abbreviato
+event_id: 19d0c471b50190a36331
+scheda: ist-abbreviato
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: e3e45d5b3ca62ded9091
+scheda: ist-messa-alla-prova
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riesame e appello cautelare
+event_id: fe1bf132ae83df8ab094
+scheda: ist-riesame
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello penale
+event_id: adfc91f578983c3bc0f9
+scheda: ist-appello-penale
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso per cassazione penale
+event_id: 10c31c5506dc890f3f3f
+scheda: ist-cassazione-penale
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Costituzione di parte civile
+event_id: c01d2e9f250d4d6c60da
+scheda: ist-parte-civile
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giustizia riparativa
+event_id: 6e3b0a959d3c2d6af7e4
+scheda: ist-giustizia-riparativa
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecuzione penale e incidente di esecuzione
+event_id: 0e58acbf8662c0348dcd
+scheda: ist-esecuzione-penale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso contro il diniego di protezione internazionale
+event_id: fc326c304809e16cb660
+scheda: ist-protezione-internazionale
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Reclamo al Garante privacy
+event_id: 9d56165c92f00ce3e8c1
+scheda: ist-reclamo-garante
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso al giudice per violazione dei dati personali
+event_id: 1c2f355d6205022244f7
+scheda: ist-ricorso-giudice-privacy
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: 6c5f5e9a120484c91b34
+scheda: ist-mediazione
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Transazione
+event_id: 9e590da6f23acc75842d
+scheda: ist-transazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Parere legale scritto
+event_id: 3f7bd0709834ed2a8504
+scheda: ist-parere
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Violazione dei dati personali (data breach)
+event_id: 8317bfa5654cb12086fb
+scheda: ist-data-breach
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Persone fisiche
+event_id: 612cde9c168c047deee4
+scheda: ist-cc-persone-fisiche
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Persone giuridiche: disposizioni generali
+event_id: e77709a030f4977e4ad4
+scheda: ist-cc-persone-giuridiche-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Associazioni e delle fondazioni
+event_id: 89f8fc27b048ef8fb13f
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Associazioni non riconosciute e dei comitati
+event_id: e106c22fa2aac42e0cb8
+scheda: ist-cc-associazioni-non-riconosciute-e-dei-comitati
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Domicilio e della residenza
+event_id: 81165caabc246044a523
+scheda: ist-cc-domicilio-e-della-residenza
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Parentela e dell'affinità
+event_id: ce9e7f61242f7bc7fcd3
+scheda: ist-cc-parentela-e-dell-affinita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Promessa di matrimonio
+event_id: daf0562662c50a8a7607
+scheda: ist-cc-promessa-di-matrimonio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Condizioni necessarie per contrarre matrimonio
+event_id: 5f831fceee8b07438299
+scheda: ist-cc-condizioni-necessarie-per-contrarre-matrimonio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Nullità del matrimonio
+event_id: 8da2a4bbe8890c64a45b
+scheda: ist-cc-nullita-del-matrimonio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti e dei doveri che nascono dal matrimonio
+event_id: 6c0718c177e32c79e14b
+scheda: ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scioglimento del matrimonio e della separazione dei coniugi
+event_id: 424502747a053bd63bf8
+scheda: ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Regime patrimoniale della famiglia: disposizioni generali
+event_id: b786364d637c4e2650d4
+scheda: ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Fondo patrimoniale
+event_id: 9f70c634c1e41212e637
+scheda: ist-cc-fondo-patrimoniale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Comunione legale
+event_id: c41f6a18727da2919ce7
+scheda: ist-cc-comunione-legale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Regime di separazione dei beni
+event_id: 14e12e295e2d4f826151
+scheda: ist-cc-regime-di-separazione-dei-beni
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impresa familiare
+event_id: 4e5d0a2c32b1c11858a2
+scheda: ist-cc-impresa-familiare
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Presunzione di paternità
+event_id: 481bd8b29780055b8993
+scheda: ist-cc-presunzione-di-paternita
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Prove della filiazione
+event_id: bb699d81fe41599f14a6
+scheda: ist-cc-prove-della-filiazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio
+event_id: 473cb86cdc70b05bdc2a
+scheda: ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riconoscimento dei figli nati fuori dal matrimonio
+event_id: d45c0af5692292e177fb
+scheda: ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Dichiarazione giudiziale della paternità e della maternità
+event_id: 26cf7cb723ccb46644e5
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti e doveri del figlio
+event_id: 5aaec0eeaf00b8e828c8
+scheda: ist-cc-diritti-e-doveri-del-figlio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
+event_id: 8fe2bdc8fc2bc89147b4
+scheda: ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutore e del protutore
+event_id: 62a5ca646643fd4718d0
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esercizio della tutela
+event_id: a64f705f1a06aa4ec88b
+scheda: ist-cc-esercizio-della-tutela
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Affiliazione e dell'affidamento
+event_id: 85d9ed720c255aecf714
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Amministrazione di sostegno
+event_id: 73169e0f9cc10d674c0f
+scheda: ist-cc-amministrazione-di-sostegno
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Interdizione, della inabilitazione e della incapacità naturale
+event_id: 648795c159c88dbbffe2
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Alimenti
+event_id: af38664e551446552edd
+scheda: ist-cc-alimenti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Apertura della successione, della delazione e dell'acquisto dell'eredità
+event_id: 46dce19db7005f583a6b
+scheda: ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Indegnità
+event_id: 28ecde61fcc22c64ec57
+scheda: ist-cc-indegnita
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rappresentazione
+event_id: cccd44a6e94f7a0fb658
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accettazione dell'eredità: disposizioni generali
+event_id: 6304b6f281f73017e650
+scheda: ist-cc-accettazione-dell-eredita-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Beneficio d'inventario
+event_id: fb5d030ce4a0c13f9251
+scheda: ist-cc-beneficio-d-inventario
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Separazione dei beni del defunto da quelli dell'erede
+event_id: 29d5c10b928814f33a89
+scheda: ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rinunzia all'eredità
+event_id: e86ad8416de319d41dbf
+scheda: ist-cc-rinunzia-all-eredita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Eredità giacente
+event_id: e23e964e862736610df4
+scheda: ist-cc-eredita-giacente
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti riservati ai legittimari
+event_id: 762ccbd864272c5d9925
+scheda: ist-cc-diritti-riservati-ai-legittimari
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Successione dei parenti
+event_id: 0b6c508c170b39196e5b
+scheda: ist-cc-successione-dei-parenti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Successione del coniuge
+event_id: 195b5f1112b08e9ee9bf
+scheda: ist-cc-successione-del-coniuge
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Successioni testamentarie: disposizioni generali
+event_id: 249b4d84038d977256fb
+scheda: ist-cc-successioni-testamentarie-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Capacità di ricevere per testamento
+event_id: 066b490f5633beb8ea1b
+scheda: ist-cc-capacita-di-ricevere-per-testamento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Testamenti ordinari
+event_id: 43ff2514a4e293b686de
+scheda: ist-cc-testamenti-ordinari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pubblicazione dei testamenti olografi e dei testamenti segreti
+event_id: fb3bc39777be15b257c1
+scheda: ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Istituzione di erede e dei legati: disposizioni generali
+event_id: 417db5fb108110b13eab
+scheda: ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Legati
+event_id: f7d45e09c98e2ca698dd
+scheda: ist-cc-legati
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritto di accrescimento
+event_id: ce5dbaa8829bf12d2d37
+scheda: ist-cc-diritto-di-accrescimento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Revocazione delle disposizioni testamentarie
+event_id: 398720d9eccf4c63a1ae
+scheda: ist-cc-revocazione-delle-disposizioni-testamentarie
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecutori testamentari
+event_id: 2c5fd307a4c91bb980f1
+scheda: ist-cc-esecutori-testamentari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Divisione: disposizioni generali
+event_id: 834a24f37eb41a310ed9
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Collazione
+event_id: 9d153e9083fbcdde98e7
+scheda: ist-cc-collazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pagamento dei debiti
+event_id: 2d2393280c8cc2c6ce7f
+scheda: ist-cc-pagamento-dei-debiti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti della divisione e della garanzia delle quote
+event_id: 15c5a28c143d5c2dc8bc
+scheda: ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Annullamento e della rescissione in materia di divisione
+event_id: bd761b0a743a2f5b9de7
+scheda: ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Patto di famiglia
+event_id: 5d84907e57a55db56fea
+scheda: ist-cc-patto-di-famiglia
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Donazioni: disposizioni generali
+event_id: 485a4c92f6af37432a6c
+scheda: ist-cc-donazioni-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Capacità di disporre e di ricevere per donazione
+event_id: d71f6b07edc09318b905
+scheda: ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Forma e degli effetti della donazione
+event_id: f2250fdd1b318dc30189
+scheda: ist-cc-forma-e-degli-effetti-della-donazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Revocazione delle donazioni
+event_id: 64dc1c9cc331fe07bd45
+scheda: ist-cc-revocazione-delle-donazioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Beni immobili e mobili
+event_id: 219dd36a968aa7446fea
+scheda: ist-cc-beni-immobili-e-mobili
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Proprietà: disposizioni generali
+event_id: e4ddabbb6c2147099c99
+scheda: ist-cc-proprieta-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Proprietà edilizia
+event_id: 1224dbf44c0abe9d921f
+scheda: ist-cc-proprieta-edilizia
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi
+event_id: 997ffccf24e2eb8108e8
+scheda: ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Luci e delle vedute
+event_id: 718da3c97d5074d697f9
+scheda: ist-cc-luci-e-delle-vedute
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accessione, della specificazione, dell'unione e della commistione
+event_id: 6fc799c6ae732265dbb8
+scheda: ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azioni a difesa della proprietà
+event_id: 3e7b8322bf0aa6fb1e6f
+scheda: ist-cc-azioni-a-difesa-della-proprieta
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Superficie
+event_id: c5dfebd8852ca7504496
+scheda: ist-cc-superficie
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Usufrutto: disposizioni generali
+event_id: ec16c16246c56aa37b3a
+scheda: ist-cc-usufrutto-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti nascenti dall'usufrutto
+event_id: dff468f2464f625c0c49
+scheda: ist-cc-diritti-nascenti-dall-usufrutto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obblighi nascenti dall'usufrutto
+event_id: 6f7356939e7c8bd4fc25
+scheda: ist-cc-obblighi-nascenti-dall-usufrutto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione e modificazioni dell'usufrutto
+event_id: 136d40340fc44b69dbcf
+scheda: ist-cc-estinzione-e-modificazioni-dell-usufrutto
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Uso e dell'abitazione
+event_id: 2106f8c520cd36b6b515
+scheda: ist-cc-uso-e-dell-abitazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Servitù prediali: disposizioni generali
+event_id: eb1b7c4ae07ca71156f1
+scheda: ist-cc-servitu-prediali-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Passaggio coattivo
+event_id: d50f85e48c2bb5ea3439
+scheda: ist-cc-passaggio-coattivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Servitù volontarie
+event_id: 6e729302d1541731f6f7
+scheda: ist-cc-servitu-volontarie
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Servitù acquistate per usucapione e per destinazione del padre di famiglia
+event_id: 41048dd5e40f42bea13e
+scheda: ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esercizio delle servitù
+event_id: e51d84e075c56ca8d964
+scheda: ist-cc-esercizio-delle-servitu
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione delle servitù
+event_id: 4be95c4f96ac5364b9e6
+scheda: ist-cc-estinzione-delle-servitu
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Comunione in generale
+event_id: 6fb0fc019671ac606f89
+scheda: ist-cc-comunione-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Condominio negli edifici
+event_id: f2982f6a2eb7f527a830
+scheda: ist-cc-condominio-negli-edifici
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Possesso: disposizioni generali
+event_id: 32dece242a696212c689
+scheda: ist-cc-possesso-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti e degli obblighi del possessore nella restituzione della cosa
+event_id: 6d0652833f9cf27b8016
+scheda: ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Possesso di buona fede di beni mobili
+event_id: 174721c346f7eb08aa90
+scheda: ist-cc-possesso-di-buona-fede-di-beni-mobili
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Usucapione
+event_id: f94685594c2c9b622449
+scheda: ist-cc-usucapione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azioni a difesa del possesso
+event_id: 37c31d46393afa848166
+scheda: ist-cc-azioni-a-difesa-del-possesso
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni in generale: disposizioni preliminari
+event_id: f7750b060c350d865419
+scheda: ist-cc-obbligazioni-in-generale-disposizioni-preliminari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Adempimento in generale
+event_id: 73095722440b77e6106f
+scheda: ist-cc-adempimento-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pagamento con surrogazione
+event_id: 7d6eb076718dcac887ab
+scheda: ist-cc-pagamento-con-surrogazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Mora del creditore
+event_id: 18378d49b7a66f5dd5c9
+scheda: ist-cc-mora-del-creditore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Novazione
+event_id: 1addf7524cf9b3696ace
+scheda: ist-cc-novazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Remissione
+event_id: 032a3002175260e4b66a
+scheda: ist-cc-remissione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Compensazione
+event_id: b74fb7d8090c21c388db
+scheda: ist-cc-compensazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impossibilità sopravvenuta per causa non imputabile al debitore
+event_id: 53e2e89240294207f29e
+scheda: ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Cessione dei crediti
+event_id: d08b0967d86990b13509
+scheda: ist-cc-cessione-dei-crediti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delegazione, dell'espromissione e dell'accollo
+event_id: d52be2a174073bc7eda0
+scheda: ist-cc-delegazione-dell-espromissione-e-dell-accollo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni pecuniarie
+event_id: 55bb636e06e9daf7d292
+scheda: ist-cc-obbligazioni-pecuniarie
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni alternative
+event_id: 5ed7978ad01bcdd8d3a8
+scheda: ist-cc-obbligazioni-alternative
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni in solido
+event_id: f7ca1a46b0bf917c0db5
+scheda: ist-cc-obbligazioni-in-solido
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: d72d3b93e3d1202c30de
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accordo delle parti
+event_id: 23468319a9818789a922
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Causa del contratto
+event_id: 5437b2e3cfc599b5ea54
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Oggetto del contratto
+event_id: b1e300343a9535c6f8d4
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Forma del contratto
+event_id: bd3861307ce7b0681e41
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Condizione nel contratto
+event_id: 00cf5ac22b3b18792c5c
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Interpretazione del contratto
+event_id: 6a0c9478a72efa4f041f
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 95b0f1e1b60909a17b82
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: 9eda796fa4e2ddfa3577
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratto per persona da nominare
+event_id: 85a19b0ac04c2fbebedf
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Cessione del contratto
+event_id: 414a2ff36f51f71958ec
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratto a favore di terzi
+event_id: 8791b21f13bd7c0594e1
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Simulazione
+event_id: ad2394096dee89d8a143
+scheda: ist-cc-simulazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vizi del consenso
+event_id: 4edc676286f177b9f0bf
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: 3350ebbb5603abfd1028
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita: disposizioni generali
+event_id: e143a1843ba2fbed7297
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni del venditore
+event_id: d1daa33df101a63e751f
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni del compratore
+event_id: dd832e0e09eb777c25c6
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: 9807f164f3681d90a19c
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita con riserva della proprietà
+event_id: 049cb3138fe38304e7b7
+scheda: ist-cc-vendita-con-riserva-della-proprieta
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita di cose immobili
+event_id: ed7c6ebddad564c82137
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Permuta
+event_id: d454747d9fa150d6beff
+scheda: ist-cc-permuta
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Somministrazione
+event_id: 3e339a5cebaa58eab4f0
+scheda: ist-cc-somministrazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Locazione: disposizioni generali
+event_id: 33ab5d78c431b362d202
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Locazione di fondi urbani
+event_id: d97028fba97256ab33f7
+scheda: ist-cc-locazione-di-fondi-urbani
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Affitto: disposizioni generali
+event_id: 3305dcbd08f3791c4175
+scheda: ist-cc-affitto-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Affitto di fondi rustici
+event_id: 798f5c53c484cb6e9f97
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appalto
+event_id: f5853c29c1b3139881fd
+scheda: ist-cc-appalto
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Trasporto di cose
+event_id: f0fd388f046a710afd94
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Mandato: disposizioni generali
+event_id: 9d132043e20665e4deaa
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: 1bf41aec035c17796dcc
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Obbligazioni del mandante
+event_id: 4a56a4394ea3c39cdfa1
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione del mandato
+event_id: cd4c5834af46fb8b9fdf
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratto di agenzia
+event_id: 2f50447bda32bc8df358
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Mediazione
+event_id: 2ebb3381426be652c293
+scheda: ist-cc-mediazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Deposito in generale
+event_id: 9036d10e7811918ac63c
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Comodato
+event_id: b9de78a8b620429d3473
+scheda: ist-cc-comodato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Mutuo
+event_id: 104ae2d1496992227003
+scheda: ist-cc-mutuo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Conto corrente
+event_id: d13b0d7e6f37547b5b1b
+scheda: ist-cc-conto-corrente
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Depositi bancari
+event_id: 2ff776883fe2c511f96f
+scheda: ist-cc-depositi-bancari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Apertura di credito bancario
+event_id: e7944b4f4f024a2d0654
+scheda: ist-cc-apertura-di-credito-bancario
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Operazioni bancarie in conto corrente
+event_id: 87a04a0317cd52deae0a
+scheda: ist-cc-operazioni-bancarie-in-conto-corrente
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rendita vitalizia
+event_id: 25e6ecd6727cc83ff7f6
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assicurazione: disposizioni generali
+event_id: ecbbf58d159cad223205
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assicurazione contro i danni
+event_id: f614a31d52a07c85a18c
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assicurazione sulla vita
+event_id: ee5dacf09ba0a287803c
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Fideiussione: disposizioni generali
+event_id: 6ea09b625d273ff933b3
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: cfdf99f9506b27757ae7
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: 94ea66260bcb82f92653
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione della fideiussione
+event_id: fb114610d0246b0c0b8d
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Transazione
+event_id: 034dc64fcf7397d0ce9e
+scheda: ist-cc-transazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: 0b1d0627feebac95f13c
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Promesse unilaterali
+event_id: adffc249ea1c7d605ae4
+scheda: ist-cc-promesse-unilaterali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Titoli di credito: disposizioni generali
+event_id: adfb2d293ddb2c47ab92
+scheda: ist-cc-titoli-di-credito-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Titoli all'ordine
+event_id: f4bebcfd79036a92cac0
+scheda: ist-cc-titoli-all-ordine
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Gestione di affari
+event_id: 256429f315578372842b
+scheda: ist-cc-gestione-di-affari
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pagamento dell'indebito
+event_id: 48ecf20436713645d6d4
+scheda: ist-cc-pagamento-dell-indebito
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Arricchimento senza causa
+event_id: e86f87e74c1ece60348a
+scheda: ist-cc-arricchimento-senza-causa
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Fatti illeciti
+event_id: d8c2285a33dc9b7772d7
+scheda: ist-cc-fatti-illeciti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Imprenditore
+event_id: 748623b9c32bb81c00fc
+scheda: ist-cc-imprenditore
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Collaboratori dell'imprenditore
+event_id: 63772f02faf7db823ae5
+scheda: ist-cc-collaboratori-dell-imprenditore
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Costituzione del rapporto di lavoro
+event_id: 1c12bcd46673a6c78b68
+scheda: ist-cc-costituzione-del-rapporto-di-lavoro
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti e degli obblighi delle parti
+event_id: b450d3586b6c8c12d610
+scheda: ist-cc-diritti-e-degli-obblighi-delle-parti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Previdenza e dell'assistenza
+event_id: 8fe1b698aa33339c01b5
+scheda: ist-cc-previdenza-e-dell-assistenza
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione del rapporto di lavoro
+event_id: 6bac8b4f8d7fda1e71c8
+scheda: ist-cc-estinzione-del-rapporto-di-lavoro
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rapporto di lavoro: disposizioni finali
+event_id: 803bc669a1a71f472b3b
+scheda: ist-cc-rapporto-di-lavoro-disposizioni-finali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tirocinio
+event_id: def7d467fd8fcf72afb0
+scheda: ist-cc-tirocinio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Registro delle imprese
+event_id: e2ee9fcd68c77e119a19
+scheda: ist-cc-registro-delle-imprese
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rappresentanza (disposizioni particolari per le imprese commerciali)
+event_id: 441097ec5790e370ea42
+scheda: ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scritture contabili
+event_id: cb725f3709c004a0f033
+scheda: ist-cc-scritture-contabili
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Lavoro autonomo: disposizioni generali
+event_id: 630e088067c6341d575c
+scheda: ist-cc-lavoro-autonomo-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Professioni intellettuali
+event_id: 2716822540effeec71cd
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Lavoro subordinato in particolari rapporti: disposizioni generali
+event_id: 8b1f6fd2810156e447ca
+scheda: ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Lavoro domestico
+event_id: 6e7f8988906cb232b64d
+scheda: ist-cc-lavoro-domestico
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Società semplice: disposizioni generali
+event_id: e08e47a19d96f1900b24
+scheda: ist-cc-societa-semplice-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rapporti tra i soci
+event_id: 3b287da8a65477e110bc
+scheda: ist-cc-rapporti-tra-i-soci
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rapporti con i terzi
+event_id: c177f8224da4333ea394
+scheda: ist-cc-rapporti-con-i-terzi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scioglimento della società
+event_id: b8a48beec1c4bc6cb866
+scheda: ist-cc-scioglimento-della-societa
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scioglimento del rapporto sociale limitatamente a un socio
+event_id: 3ac236ac3aa7372f04a6
+scheda: ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Società in nome collettivo
+event_id: 3c884f4cce2ff8fc4538
+scheda: ist-cc-societa-in-nome-collettivo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Società in accomandita semplice
+event_id: 45165058729b74de0dfc
+scheda: ist-cc-societa-in-accomandita-semplice
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Società per azioni: disposizioni generali
+event_id: af8435ce1b8507fc4600
+scheda: ist-cc-societa-per-azioni-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Patti parasociali
+event_id: 48b5e96108b540767d4b
+scheda: ist-cc-patti-parasociali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Conferimenti
+event_id: 203df05c3bf809285337
+scheda: ist-cc-conferimenti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azioni e di altri strumenti finanziari partecipativi
+event_id: 0d6e2e91578bc5d069bc
+scheda: ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assemblea
+event_id: ca28118f0097f4fa9212
+scheda: ist-cc-assemblea
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Amministrazione e del controllo: disposizioni generali
+event_id: 4bbadf332637bee61b12
+scheda: ist-cc-amministrazione-e-del-controllo-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sistema con collegio sindacale
+event_id: 8e8cd6a6045315b8efe4
+scheda: ist-cc-sistema-con-collegio-sindacale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Bilancio
+event_id: 1e8ff55b163a1fc22e7b
+scheda: ist-cc-bilancio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Modificazioni dello statuto
+event_id: aedf2d570701a82ef0a4
+scheda: ist-cc-modificazioni-dello-statuto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Società in accomandita per azioni
+event_id: e415cde7468e764b47cc
+scheda: ist-cc-societa-in-accomandita-per-azioni
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Società a responsabilità limitata: disposizioni generali
+event_id: b34c9ab38e22d9681b60
+scheda: ist-cc-societa-a-responsabilita-limitata-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Conferimenti e delle quote
+event_id: 74ae33403ff6ac32842d
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Amministrazione della società e dei controlli
+event_id: 7e8e6265e244ff7238d3
+scheda: ist-cc-amministrazione-della-societa-e-dei-controlli
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Decisioni dei soci
+event_id: a291addbbbb3fae70103
+scheda: ist-cc-decisioni-dei-soci
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società a responsabilità limitata)
+event_id: 48c8be05a0d5265c8328
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scioglimento e liquidazione delle società di capitali
+event_id: 98a2fddf903aca187363
+scheda: ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Direzione e coordinamento di società
+event_id: 82412dd0f212de5e8af0
+scheda: ist-cc-direzione-e-coordinamento-di-societa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Trasformazione
+event_id: a6fada9b358367421bce
+scheda: ist-cc-trasformazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Fusione delle società
+event_id: e8cc66ef75ae1dc98840
+scheda: ist-cc-fusione-delle-societa
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scissione delle società
+event_id: 72f6f02fe3e34f8c5713
+scheda: ist-cc-scissione-delle-societa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni generali. Cooperative a mutualità prevalente
+event_id: 452d6e62daf1aa18b670
+scheda: ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società cooperative)
+event_id: e9ad8539adb26b360c72
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azienda: disposizioni generali
+event_id: 8fd09ddc3fae20e3ab5a
+scheda: ist-cc-azienda-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ditta e dell'insegna
+event_id: 29809b3bac3adb9f5086
+scheda: ist-cc-ditta-e-dell-insegna
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Marchio
+event_id: 421026bcfa90f1b91114
+scheda: ist-cc-marchio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritto di autore sulle opere dell'ingegno letterarie e artistiche
+event_id: 8cc887de371d9b9cacdb
+scheda: ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Concorrenza sleale
+event_id: b893a18a07733439b576
+scheda: ist-cc-concorrenza-sleale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Falsità
+event_id: ee45a8c0e68c7826fbc8
+scheda: ist-cc-falsita
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Illeciti commessi dagli amministratori
+event_id: 428ce4f5a534336804ce
+scheda: ist-cc-illeciti-commessi-dagli-amministratori
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali
+event_id: fd904d0a1b37f5b496cf
+scheda: ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Trascrizione degli atti relativi ai beni immobili
+event_id: eebec6c9b8c7f86404de
+scheda: ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Atto pubblico
+event_id: c3c64751151b3eb58789
+scheda: ist-cc-atto-pubblico
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scrittura privata
+event_id: c9d8aa52cb996e35f7bf
+scheda: ist-cc-scrittura-privata
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Prova testimoniale
+event_id: 6f9494f1b37269e0db6e
+scheda: ist-cc-prova-testimoniale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Confessione
+event_id: 26f36eebb0c6d7662630
+scheda: ist-cc-confessione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giuramento (prove)
+event_id: bc967c4ccbb9eea095d6
+scheda: ist-cc-giuramento-prove
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali
+event_id: bc213d7cf5845fc90549
+scheda: ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Privilegi: disposizioni generali
+event_id: 24d42a542f02c95b67fd
+scheda: ist-cc-privilegi-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Privilegi generali sui mobili
+event_id: 30f6822f6a6fb96e888f
+scheda: ist-cc-privilegi-generali-sui-mobili
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Privilegi sopra gli immobili
+event_id: f107ac3a6fe66b217f8b
+scheda: ist-cc-privilegi-sopra-gli-immobili
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ordine dei privilegi
+event_id: 4f34ac6aeda265ee13b7
+scheda: ist-cc-ordine-dei-privilegi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pegno: disposizioni generali
+event_id: 941587cda8d794eb6a40
+scheda: ist-cc-pegno-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pegno dei beni mobili
+event_id: 1b1ccb57c741b79c4114
+scheda: ist-cc-pegno-dei-beni-mobili
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ipoteche: disposizioni generali
+event_id: 7de75fe0524b8ae58c96
+scheda: ist-cc-ipoteche-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ipoteca giudiziale
+event_id: 562b38f2fe9238b13208
+scheda: ist-cc-ipoteca-giudiziale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ipoteca volontaria
+event_id: 25063c7f94ff2a420361
+scheda: ist-cc-ipoteca-volontaria
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Iscrizione
+event_id: d4cbc82799f31c4fdb66
+scheda: ist-cc-iscrizione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione delle ipoteche
+event_id: 9285f1124008506c1459
+scheda: ist-cc-estinzione-delle-ipoteche
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azione surrogatoria
+event_id: 4608a3d6ad05c98fbc2c
+scheda: ist-cc-azione-surrogatoria
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azione revocatoria
+event_id: 5c511615d1f7a98f9838
+scheda: ist-cc-azione-revocatoria
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
+event_id: 126ec84a037e909a5c19
+scheda: ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutela giurisdizionale dei diritti: disposizioni generali
+event_id: deda807e06b288762dc0
+scheda: ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Espropriazione: disposizioni generali
+event_id: e3c22ed2c7fda7c88e9d
+scheda: ist-cc-espropriazione-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti del pignoramento
+event_id: 05c5bc8419ba3cb120d5
+scheda: ist-cc-effetti-del-pignoramento
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti della vendita forzata e dell'assegnazione
+event_id: 1603a2aa4c4e6f0d475a
+scheda: ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito
+event_id: 9a0b0a435a2264f1e91e
+scheda: ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecuzione forzata in forma specifica
+event_id: f8d82706593c51ef9e44
+scheda: ist-cc-esecuzione-forzata-in-forma-specifica
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Prescrizione: disposizioni generali
+event_id: ffdc44b1b87defd13813
+scheda: ist-cc-prescrizione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Interruzione della prescrizione
+event_id: a0b0509f48eb21a7d14c
+scheda: ist-cc-interruzione-della-prescrizione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Prescrizioni brevi
+event_id: e82b62cd7b8d41958b4b
+scheda: ist-cc-prescrizioni-brevi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Prescrizioni presuntive
+event_id: 596d43bc09357559f6a2
+scheda: ist-cc-prescrizioni-presuntive
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Computo dei termini
+event_id: 079f68eaf13b2146f3c8
+scheda: ist-cc-computo-dei-termini
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Decadenza
+event_id: c85bc41276b15e7f3557
+scheda: ist-cc-decadenza
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giurisdizione e della competenza in generale
+event_id: 7726351173eed7b9e4f6
+scheda: ist-cpc-giurisdizione-e-della-competenza-in-generale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza per materia e valore
+event_id: 328dc894c13363ec5e79
+scheda: ist-cpc-competenza-per-materia-e-valore
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza per territorio (giudice)
+event_id: b4f0f549d2068846c15d
+scheda: ist-cpc-competenza-per-territorio-giudice
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Modificazioni della competenza per ragione di connessione
+event_id: e84f1a60bbad7011436b
+scheda: ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Difetto di giurisdizione, della incompetenza e della litispendenza
+event_id: dd95fc2a7162776d3867
+scheda: ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Astensione, della ricusazione e della responsabilità dei giudici
+event_id: 1e1b6cd828259c9a8100
+scheda: ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Consulente tecnico, del custode e degli altri ausiliari del giudice
+event_id: 4786da0604c48a83d4ac
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Parti
+event_id: ccbe396b308d82ccc2a1
+scheda: ist-cpc-parti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Difensori
+event_id: a5ef13d3a7ceb96eed7a
+scheda: ist-cpc-difensori
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Responsabilità delle parti per le spese e per i danni processuali
+event_id: 5aef78b7c7c8984d096a
+scheda: ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esercizio dell'azione
+event_id: 0d87698fc10bf792fd26
+scheda: ist-cpc-esercizio-dell-azione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Poteri del giudice
+event_id: 43094948b57c52d594b9
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Comunicazioni e delle notificazioni
+event_id: b08b190fea3e14fbf4eb
+scheda: ist-cpc-comunicazioni-e-delle-notificazioni
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Termini (atti processuali)
+event_id: 4cf947321a4f2f0a71e4
+scheda: ist-cpc-termini-atti-processuali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Nullità degli atti
+event_id: 3be3006f155cf1865dde
+scheda: ist-cpc-nullita-degli-atti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Trattazione della causa
+event_id: b7dc7aded2b8055a8a82
+scheda: ist-cpc-trattazione-della-causa
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Nomina e delle indagini del consulente tecnico
+event_id: 0618f0baec8c936a8038
+scheda: ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assunzione dei mezzi di prova in generale
+event_id: bed79d03e4b8d3a58b1b
+scheda: ist-cpc-assunzione-dei-mezzi-di-prova-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esibizione delle prove
+event_id: 2da1e9208417425b917e
+scheda: ist-cpc-esibizione-delle-prove
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riconoscimento e della verificazione della scrittura privata
+event_id: 75ec10c7cf7295d5d61d
+scheda: ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Querela di falso
+event_id: 2b7e1eb061a9cef833f4
+scheda: ist-cpc-querela-di-falso
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Confessione giudiziale e dell'interrogatorio formale
+event_id: 6e6e707e0325fc3cf53a
+scheda: ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giuramento (istruzione probatoria)
+event_id: 3d914fec3902bdfc38fc
+scheda: ist-cpc-giuramento-istruzione-probatoria
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Prova per testimoni
+event_id: f544faddcd62ad83115b
+scheda: ist-cpc-prova-per-testimoni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ispezioni, delle riproduzioni meccaniche e degli esperimenti
+event_id: 95f82bfc79deb856a43e
+scheda: ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Intervento di terzi
+event_id: a89386a94b1ed8156332
+scheda: ist-cpc-intervento-di-terzi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riunione dei procedimenti
+event_id: c66b220ede8c42d0cba4
+scheda: ist-cpc-riunione-dei-procedimenti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Decisione della causa
+event_id: d82861d92948bc96854a
+scheda: ist-cpc-decisione-della-causa
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento davanti al tribunale in composizione monocratica
+event_id: c2d7acafe0b1ff814be1
+scheda: ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecutorietà e della notificazione delle sentenze
+event_id: 649f69ba909fbb0f16ec
+scheda: ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Correzione delle sentenze e delle ordinanze
+event_id: 1e0b0b4aeaedc48606d8
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento in contumacia
+event_id: 32e397918772beda164e
+scheda: ist-cpc-procedimento-in-contumacia
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: b39b87d96bc0bc7fb1c2
+scheda: ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Interruzione del processo
+event_id: b1a448f1cde84ccf2de5
+scheda: ist-cpc-interruzione-del-processo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: b813fe166bbb0f8cf2b5
+scheda: ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento davanti al giudice di pace
+event_id: 30155e82e85f35dc7da6
+scheda: ist-cpc-procedimento-davanti-al-giudice-di-pace
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazioni in generale
+event_id: 30bce0ff8e92118319a1
+scheda: ist-cpc-impugnazioni-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 36b1b4ea53398f04a1b7
+scheda: ist-cpc-appello-impugnazioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Provvedimenti impugnabili e dei ricorsi
+event_id: b946ad59f6e2c056e2ff
+scheda: ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento e dei provvedimenti
+event_id: ec4435b13e7f8a80cfcf
+scheda: ist-cpc-procedimento-e-dei-provvedimenti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudizio di rinvio
+event_id: c1eff4e0d44aabf05baf
+scheda: ist-cpc-giudizio-di-rinvio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento di primo grado
+event_id: b01d5044b5e78b8b31b9
+scheda: ist-cpc-procedimento-di-primo-grado
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazioni (procedimento)
+event_id: a0e877459153359aeb4d
+scheda: ist-cpc-impugnazioni-procedimento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Controversie relative ai licenziamenti
+event_id: fd0f78fcf29b3934b8e9
+scheda: ist-cpc-controversie-relative-ai-licenziamenti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: cf3b020ce22f92bf9d0a
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
+event_id: 4942d4d597487cf15b87
+scheda: ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento: disposizioni comuni al giudizio di primo grado
+event_id: e45b70c6cb11a8e9f36c
+scheda: ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello (procedimento)
+event_id: c57ebff78a4d83bb8a24
+scheda: ist-cpc-appello-procedimento
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Attuazione dei provvedimenti
+event_id: cb519c7a348e7bc12d25
+scheda: ist-cpc-attuazione-dei-provvedimenti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Violenza domestica o di genere
+event_id: 72efbca8f6a34be47ed0
+scheda: ist-cpc-violenza-domestica-o-di-genere
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti di separazione, di scioglimento o cessazione degli effetti civili del matrimonio, di scioglimento dell'unione civile e di regolamentazione dell'esercizio della responsabilità genitoriale, nonchè di modifica delle relative condizioni
+event_id: 83f76722caa4a20fb7fa
+scheda: ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti di interdizione, di inabilitazione e di nomina di amministratore di sostegno
+event_id: 7d27d78570164423e19f
+scheda: ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assenza e morte presunta
+event_id: 95d92ca13308a6a242a3
+scheda: ist-cpc-assenza-e-morte-presunta
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni relative a minori interdetti e inabilitati
+event_id: e00b0450a63cdd499edf
+scheda: ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ordini di protezione contro gli abusi familiari
+event_id: 670750aaf3a0467805e9
+scheda: ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Modi e delle forme dell'espropriazione forzata in generale
+event_id: c6c90c0566aeff6cb01c
+scheda: ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pignoramento (espropriazione forzata in generale)
+event_id: 3882ff26031c656c0f68
+scheda: ist-cpc-pignoramento-espropriazione-forzata-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Intervento dei creditori (espropriazione forzata in generale)
+event_id: 669e2b7dccc73d105e4e
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita e dell'assegnazione
+event_id: 6b06c14c436311e9d71f
+scheda: ist-cpc-vendita-e-dell-assegnazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione forzata in generale)
+event_id: a8b8e64f4946a8a4863e
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pignoramento (espropriazione mobiliare presso il debitore)
+event_id: 9dd41b4a64a134304abd
+scheda: ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Intervento dei creditori (espropriazione mobiliare presso il debitore)
+event_id: 57a4b78a1dd6cf0ab350
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assegnazione e della vendita (espropriazione mobiliare presso il debitore)
+event_id: b1753d98491da750b9c4
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assegnazione e della vendita (espropriazione presso terzi)
+event_id: 0acae818cea448d8e761
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pignoramento (espropriazione immobiliare)
+event_id: 3b46c0f4c5b98dbe4579
+scheda: ist-cpc-pignoramento-espropriazione-immobiliare
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Intervento dei creditori (espropriazione immobiliare)
+event_id: 3b4300c7a8c27c01e485
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-immobiliare
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita e dell'assegnazione: disposizioni generali
+event_id: 55b6ecb05be9b5306a4e
+scheda: ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita senza incanto
+event_id: 59bb07161c961b74bee3
+scheda: ist-cpc-vendita-senza-incanto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita con incanto
+event_id: 482a91a8f49406bacddb
+scheda: ist-cpc-vendita-con-incanto
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delega delle operazioni di vendita
+event_id: 733af2f8ef4e6b018e3a
+scheda: ist-cpc-delega-delle-operazioni-di-vendita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione immobiliare)
+event_id: 7bd5270e3e8bbe65eea3
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Espropriazione di beni indivisi
+event_id: 1093b87bf14d3c6a33df
+scheda: ist-cpc-espropriazione-di-beni-indivisi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecuzione forzata di obblighi di fare e di non fare
+event_id: 5ec30e500da33eedc62a
+scheda: ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure di coercizione indiretta
+event_id: c13a4a883358b2ecb5ea
+scheda: ist-cpc-misure-di-coercizione-indiretta
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Opposizioni in materia di lavoro, di previdenza e di assistenza
+event_id: 58c51452e50adc5c9bf5
+scheda: ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione del processo (sospensione e dell'estinzione del processo)
+event_id: e2fd20de5d6f2f494541
+scheda: ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione del processo (sospensione e dell'estinzione del processo)
+event_id: d3add0b186e09f9d2b04
+scheda: ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento d'ingiunzione
+event_id: d853310b990478064966
+scheda: ist-cpc-procedimento-d-ingiunzione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento per convalida di sfratto
+event_id: 8dccd1c22418cd8bb698
+scheda: ist-cpc-procedimento-per-convalida-di-sfratto
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti cautelari in generale
+event_id: c8454441805b58f1daa5
+scheda: ist-cpc-procedimenti-cautelari-in-generale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sequestro
+event_id: dd744ddd07ad4b8c701c
+scheda: ist-cpc-sequestro
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti di denuncia di nuova opera e di danno temuto
+event_id: 029c17581960aeec95b0
+scheda: ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti possessori
+event_id: 2f31915c84063548a7d4
+scheda: ist-cpc-procedimenti-possessori
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
+event_id: 59ef69a842074617650f
+scheda: ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Scioglimento di comunioni
+event_id: 75937d2ad3bb1a201df3
+scheda: ist-cpc-scioglimento-di-comunioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Processo di liberazione degli immobili dalle ipoteche
+event_id: f67e02d7c25b74fc8a6b
+scheda: ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Convenzione d'arbitrato
+event_id: e159dbbaf575cb0fbac4
+scheda: ist-cpc-convenzione-d-arbitrato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Arbitri
+event_id: 8dc072a13c48ae5c6c3f
+scheda: ist-cpc-arbitri
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento (arbitrato)
+event_id: 04d5b84340e38043478c
+scheda: ist-cpc-procedimento-arbitrato
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Lodo
+event_id: 191e1833952f00def019
+scheda: ist-cpc-lodo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazioni (arbitrato)
+event_id: 81dcab4faa26e38c9622
+scheda: ist-cpc-impugnazioni-arbitrato
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Arbitrato societario
+event_id: 2fcfaf930f0c081e77f0
+scheda: ist-cpc-arbitrato-societario
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimenti collettivi
+event_id: eb1e3b98a2bbecb08bc8
+scheda: ist-cpc-procedimenti-collettivi
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Legge penale
+event_id: bb817e42881d6da358ca
+scheda: ist-cp-legge-penale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Specie di pene, in generale
+event_id: 64ecbad879111e34dc37
+scheda: ist-cp-specie-di-pene-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pene accessorie, in particolare
+event_id: 9dbf4a05ee980c21ffc1
+scheda: ist-cp-pene-accessorie-in-particolare
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Reato consumato e tentato
+event_id: 55aa8b83eac5361b7f38
+scheda: ist-cp-reato-consumato-e-tentato
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Circostanze del reato
+event_id: c7ffb2017b9a963c1cd5
+scheda: ist-cp-circostanze-del-reato
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Concorso di reati
+event_id: 66111f354ca8c687f9d5
+scheda: ist-cp-concorso-di-reati
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Imputabilita
+event_id: b80da5d21b3ac69afa14
+scheda: ist-cp-imputabilita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Recidiva, dell'abitualità e professionalità nel reato e della tendenza a delinquere
+event_id: 92494c93a10380c350ee
+scheda: ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Persona offesa dal reato (reo e della persona offesa dal reato)
+event_id: c3c1280fee0b2a32c47b
+scheda: ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
+event_id: 5096c80d6f015a0864ad
+scheda: ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione del reato
+event_id: 1de45d3be0f8b39f7c1f
+scheda: ist-cp-estinzione-del-reato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione della pena
+event_id: fba279a2bc79abe52aa0
+scheda: ist-cp-estinzione-della-pena
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sanzioni civili
+event_id: 454061567366472b2984
+scheda: ist-cp-sanzioni-civili
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure di sicurezza personali: disposizioni generali
+event_id: 44f334a34f94499459c2
+scheda: ist-cp-misure-di-sicurezza-personali-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure di sicurezza patrimoniali
+event_id: 72c5fdd63937f82a81e0
+scheda: ist-cp-misure-di-sicurezza-patrimoniali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Indebita percezione di erogazioni pubbliche
+event_id: e0a5752b29b02dece69a
+scheda: ist-cp-indebita-percezione-di-erogazioni-pubbliche
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Turbata libertà degli incanti
+event_id: ee9d93937d6287aacc61
+scheda: ist-cp-turbata-liberta-degli-incanti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
+event_id: a126623c03d3882619a9
+scheda: ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Favoreggiamento personale
+event_id: 438c649664c89e6d7fa5
+scheda: ist-cp-favoreggiamento-personale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutela arbitraria delle private ragioni
+event_id: 7510aa1b52746fa9fce3
+scheda: ist-cp-tutela-arbitraria-delle-private-ragioni
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Associazione per delinquere
+event_id: 156ae1dada613f75ee9a
+scheda: ist-cp-associazione-per-delinquere
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Associazioni di tipo mafioso anche straniere
+event_id: 82688e3ee29c22e0f836
+scheda: ist-cp-associazioni-di-tipo-mafioso-anche-straniere
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti di comune pericolo mediante violenza
+event_id: 0783006b37875a89eadb
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-violenza
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti colposi di comune pericolo
+event_id: 300d7bb812131f578525
+scheda: ist-cp-delitti-colposi-di-comune-pericolo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Attività organizzate per il traffico illecito di rifiuti
+event_id: 4d22a2f9883f82e24228
+scheda: ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Falsità in atti
+event_id: 1125da24e256d5d83f8c
+scheda: ist-cp-falsita-in-atti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Falsità ideologica commessa dal pubblico ufficiale in atti pubblici
+event_id: bd61b9596faade939ace
+scheda: ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Falsità materiale commessa dal privato
+event_id: 42488c04bd5dd0dee69d
+scheda: ist-cp-falsita-materiale-commessa-dal-privato
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Falsità ideologica commessa dal privato in atto pubblico
+event_id: 3fc7893d1f040d0d582e
+scheda: ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Falsità personale
+event_id: 4a78004ec05d2aa04485
+scheda: ist-cp-falsita-personale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Possesso e fabbricazione di documenti di identificazione falsi
+event_id: 152bd86fd8780cbe6366
+scheda: ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro l'economia pubblica
+event_id: dac1d5b4bfe3814a0761
+scheda: ist-cp-delitti-contro-l-economia-pubblica
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro l'industria e il commercio
+event_id: 6e7ea42c9fe2d90b7e8a
+scheda: ist-cp-delitti-contro-l-industria-e-il-commercio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Offese al pudore e all'onore sessuale
+event_id: 01ec1f5b5d1367205653
+scheda: ist-cp-offese-al-pudore-e-all-onore-sessuale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro il matrimonio
+event_id: 99c230aee50e37718937
+scheda: ist-cp-delitti-contro-il-matrimonio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Lesione personale
+event_id: 0f27076ee25602c6575a
+scheda: ist-cp-lesione-personale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Lesioni personali colpose
+event_id: ab3b1455c3239b5e9ed9
+scheda: ist-cp-lesioni-personali-colpose
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro l'onore
+event_id: 67d8e335dc634845f573
+scheda: ist-cp-delitti-contro-l-onore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro la personalità individuale
+event_id: 38a1e8214233d1c48fab
+scheda: ist-cp-delitti-contro-la-personalita-individuale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro la libertà morale
+event_id: 163535a65c20a739fd5c
+scheda: ist-cp-delitti-contro-la-liberta-morale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Violenza privata
+event_id: d49652716600718675a7
+scheda: ist-cp-violenza-privata
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Minaccia
+event_id: f1ab70f60bec7a2a75c6
+scheda: ist-cp-minaccia
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro la inviolabilità del domicilio
+event_id: 6ed7fabc152f55ab3a69
+scheda: ist-cp-delitti-contro-la-inviolabilita-del-domicilio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro la persona: disposizioni comuni
+event_id: 346db7547b961e36165b
+scheda: ist-cp-delitti-contro-la-persona-disposizioni-comuni
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Invasione di terreni o edifici
+event_id: 4513d4b0234f96cd64a0
+scheda: ist-cp-invasione-di-terreni-o-edifici
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
+event_id: 9628324adaaef81139bd
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza: disposizione generale
+event_id: 48bbf1a2cc313039528d
+scheda: ist-cpp-competenza-disposizione-generale
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza per territorio
+event_id: 579c352a56d81ec33274
+scheda: ist-cpp-competenza-per-territorio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza per connessione
+event_id: b74aa67601a1f1adf38f
+scheda: ist-cpp-competenza-per-connessione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: c702054a7f002b8b3c97
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Incompatibilità, astensione e ricusazione del giudice
+event_id: 62f4b45ba7e3898c5108
+scheda: ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Imputato
+event_id: f4dbcc365fe2f0cfd14b
+scheda: ist-cpp-imputato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
+event_id: d878502dc854d55a8523
+scheda: ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Persona offesa dal reato (soggetti)
+event_id: 309982dfeb08f8a89b11
+scheda: ist-cpp-persona-offesa-dal-reato-soggetti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Difensore
+event_id: 7c6ad215ba9cc86139eb
+scheda: ist-cpp-difensore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Atti: disposizioni generali
+event_id: 50cc813c3f2e5725145f
+scheda: ist-cpp-atti-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Notificazioni
+event_id: b9593006d7768f0531cf
+scheda: ist-cpp-notificazioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Termini (atti)
+event_id: 66b67c23e7cbe6ecc0c4
+scheda: ist-cpp-termini-atti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Nullità
+event_id: 074033703dc9b2a62060
+scheda: ist-cpp-nullita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Testimonianza
+event_id: 9e8c126006e086d6176d
+scheda: ist-cpp-testimonianza
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Perizia
+event_id: 61523ff0398e05e4a557
+scheda: ist-cpp-perizia
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Documenti
+event_id: 5615c50ee1fb39e378d5
+scheda: ist-cpp-documenti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Perquisizioni
+event_id: a7fe227cbffd378a5f46
+scheda: ist-cpp-perquisizioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sequestri
+event_id: dd367a339317a1eae906
+scheda: ist-cpp-sequestri
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Intercettazioni di conversazioni o comunicazioni
+event_id: b4d7e3653e6a3e97f0df
+scheda: ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure cautelari personali: disposizioni generali
+event_id: 3042f60dec9924d23ccc
+scheda: ist-cpp-misure-cautelari-personali-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure coercitive
+event_id: e1412bd29451c7ce1bac
+scheda: ist-cpp-misure-coercitive
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure interdittive
+event_id: 3bd87506cf291e36ec59
+scheda: ist-cpp-misure-interdittive
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Forma ed esecuzione dei provvedimenti
+event_id: 532b918ff7d366dc64f0
+scheda: ist-cpp-forma-ed-esecuzione-dei-provvedimenti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione delle misure
+event_id: 2808a483329b1637cbd5
+scheda: ist-cpp-estinzione-delle-misure
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riparazione per l'ingiusta detenzione
+event_id: 91f67b3be8ec856f516e
+scheda: ist-cpp-riparazione-per-l-ingiusta-detenzione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sequestro conservativo (misure cautelari reali)
+event_id: 0f141599e3a4c90f3bc5
+scheda: ist-cpp-sequestro-conservativo-misure-cautelari-reali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sequestro preventivo
+event_id: 3bf22c105760ec175e44
+scheda: ist-cpp-sequestro-preventivo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazioni (misure cautelari reali)
+event_id: 10bf8e6ce2413a4cd0bc
+scheda: ist-cpp-impugnazioni-misure-cautelari-reali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Notizia di reato
+event_id: 01e3faa119215716951e
+scheda: ist-cpp-notizia-di-reato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Condizioni di procedibilità
+event_id: 24fcf10ef7c521f66ae3
+scheda: ist-cpp-condizioni-di-procedibilita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Arresto in flagranza e fermo
+event_id: 43dcf1d4e5fb0e14864d
+scheda: ist-cpp-arresto-in-flagranza-e-fermo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Investigazioni difensive
+event_id: e8c013af3acd819b359f
+scheda: ist-cpp-investigazioni-difensive
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Incidente probatorio
+event_id: 5affa2cd0377ec60e55e
+scheda: ist-cpp-incidente-probatorio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Chiusura delle indagini preliminari
+event_id: 982f5e9a1bddb221853e
+scheda: ist-cpp-chiusura-delle-indagini-preliminari
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Udienza preliminare
+event_id: d21f412587de8abeb223
+scheda: ist-cpp-udienza-preliminare
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudizio direttissimo
+event_id: 44f56fb808834fb3879b
+scheda: ist-cpp-giudizio-direttissimo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudizio immediato
+event_id: 11f3094acfa6969b974d
+scheda: ist-cpp-giudizio-immediato
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento per decreto
+event_id: 1a03e656d7e7e9fcb622
+scheda: ist-cpp-procedimento-per-decreto
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: 17ba37d86d487269270b
+scheda: ist-cpp-sospensione-del-procedimento-con-messa-alla-prova
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Atti introduttivi
+event_id: 4d4c465fa0992f289248
+scheda: ist-cpp-atti-introduttivi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Istruzione dibattimentale
+event_id: 1364b7d8ed4a180d9338
+scheda: ist-cpp-istruzione-dibattimentale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Nuove contestazioni
+event_id: 4b8fc85661665de33722
+scheda: ist-cpp-nuove-contestazioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sentenza di proscioglimento
+event_id: 01bf12f03c63eb53d335
+scheda: ist-cpp-sentenza-di-proscioglimento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sentenza di condanna
+event_id: 6ded7e84b911db17556b
+scheda: ist-cpp-sentenza-di-condanna
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Decisione sulle questioni civili
+event_id: 3dc9f1fe6be5d6b49a89
+scheda: ist-cpp-decisione-sulle-questioni-civili
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Citazione diretta a giudizio
+event_id: ad244e7c6a114e5746b6
+scheda: ist-cpp-citazione-diretta-a-giudizio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Dibattimento
+event_id: c9f33322ccfe127ae061
+scheda: ist-cpp-dibattimento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazioni: disposizioni generali
+event_id: 06323a965b6be7ed05ec
+scheda: ist-cpp-impugnazioni-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello (impugnazioni)
+event_id: fd04cbab743299cf326d
+scheda: ist-cpp-appello-impugnazioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso per cassazione: disposizioni generali
+event_id: a729022986e1fa50fd02
+scheda: ist-cpp-ricorso-per-cassazione-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento (ricorso per cassazione)
+event_id: 502ff61ea855a29d125f
+scheda: ist-cpp-procedimento-ricorso-per-cassazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sentenza (ricorso per cassazione)
+event_id: bb6465d6e3bbff2778d8
+scheda: ist-cpp-sentenza-ricorso-per-cassazione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rimedi per l'esecuzione delle decisioni della Corte europea dei diritti dell'uomo
+event_id: ce6ffcb2edd6301ad08b
+scheda: ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Revisione
+event_id: d3818c50a5cd723f32ac
+scheda: ist-cpp-revisione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudicato
+event_id: bead7c33dce93a61cd5c
+scheda: ist-cpp-giudicato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Esecuzione dei provvedimenti giurisdizionali
+event_id: 9ad991bed519efbccbe5
+scheda: ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudice dell'esecuzione
+event_id: a67e40c683835f49455e
+scheda: ist-cpp-giudice-dell-esecuzione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Magistratura di sorveglianza
+event_id: ebac8a0f29019224ccc5
+scheda: ist-cpp-magistratura-di-sorveglianza
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento (estradizione per l'estero)
+event_id: f7623f8ad7b38ec060b1
+scheda: ist-cpp-procedimento-estradizione-per-l-estero
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giurisdizione amministrativa
+event_id: 9af40599a8b051c9ffc4
+scheda: ist-cpa-giurisdizione-amministrativa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza (principi e organi della giurisdizione amministrativa)
+event_id: 31313e291dbafbaf4f76
+scheda: ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Parti e difensori
+event_id: 36db48ba5f3ae63bb183
+scheda: ist-cpa-parti-e-difensori
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contraddittorio e intervento
+event_id: 07082b29152a197da95f
+scheda: ist-cpa-contraddittorio-e-intervento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Azioni di cognizione
+event_id: d592d34533bac981fcf7
+scheda: ist-cpa-azioni-di-cognizione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pronunce giurisdizionali
+event_id: a3dcd34d825365d1910b
+scheda: ist-cpa-pronunce-giurisdizionali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso e costituzione delle parti
+event_id: 19602eea83cbb6e0b2a9
+scheda: ist-cpa-ricorso-e-costituzione-delle-parti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Abbreviazione, proroga e sospensione dei termini
+event_id: ac9dfcef5a16235eb709
+scheda: ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento cautelare
+event_id: eb7c9d66ad9828131713
+scheda: ist-cpa-procedimento-cautelare
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ammissione e assunzione delle prove
+event_id: 832dc46fefa0cafeb422
+scheda: ist-cpa-ammissione-e-assunzione-delle-prove
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione e interruzione del processo
+event_id: 8b818fc00f595e828417
+scheda: ist-cpa-sospensione-e-interruzione-del-processo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Estinzione e improcedibilità
+event_id: 606b9364dabe18476fd2
+scheda: ist-cpa-estinzione-e-improcedibilita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sentenza (processo amministrativo di primo grado)
+event_id: e11ad758de7a0f33f771
+scheda: ist-cpa-sentenza-processo-amministrativo-di-primo-grado
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Impugnazioni in generale
+event_id: eaa3cb0a373c2ed20aaa
+scheda: ist-cpa-impugnazioni-in-generale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Appello (impugnazioni)
+event_id: c59da7721760831620ac
+scheda: ist-cpa-appello-impugnazioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Opposizione di terzo (impugnazioni)
+event_id: 66c04879cdf15ee2b674
+scheda: ist-cpa-opposizione-di-terzo-impugnazioni
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ricorso per cassazione
+event_id: a2893c91faf780330db7
+scheda: ist-cpa-ricorso-per-cassazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rito in materia di accesso ai documenti amministrativi
+event_id: 505d3583bf4e41948041
+scheda: ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutela contro l'inerzia della pubblica amministrazione
+event_id: aa7f5184ce36922bf98b
+scheda: ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riti abbreviati relativi a speciali controversie
+event_id: a01bee84d62e7efabf8a
+scheda: ist-cpa-riti-abbreviati-relativi-a-speciali-controversie
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: b4e5df2cf605575c2a23
+scheda: ist-dlgs206-pratiche-commerciali-scorrette
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pratiche commerciali ingannevoli
+event_id: b40a945d321ef2424f0f
+scheda: ist-dlgs206-pratiche-commerciali-ingannevoli
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Pratiche commerciali aggressive
+event_id: 72200624740f09ff7fc2
+scheda: ist-dlgs206-pratiche-commerciali-aggressive
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratti del consumatore in generale
+event_id: b62bf3e99e7a02c21dda
+scheda: ist-dlgs206-contratti-del-consumatore-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti dei consumatori nei contratti
+event_id: 8897a02d8efeb7c01294
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali
+event_id: f8b8c1274666349b9311
+scheda: ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Commercializzazione a distanza di servizi finanziari ai consumatori
+event_id: 416f01641d2438015915
+scheda: ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Altri diritti del consumatore
+event_id: 39d9ad2d85c50400e80b
+scheda: ist-dlgs206-altri-diritti-del-consumatore
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti dei consumatori nei contratti: disposizioni generali
+event_id: 4d6dccafcf61e6469474
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratti di multiproprietà, contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio
+event_id: 5d17e0ff8a7373381167
+scheda: ist-dlgs206-contratti-di-multiproprieta-contratti-relativi-ai-prodotti-per
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sicurezza dei prodotti
+event_id: 96c2184f72063c304db3
+scheda: ist-dlgs206-sicurezza-dei-prodotti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Responsabilità per danno da prodotti difettosi
+event_id: f33aac341d34f47c99d2
+scheda: ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Riparazione dei beni
+event_id: ad626209973fef0340d4
+scheda: ist-dlgs206-riparazione-dei-beni
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Vendita di beni
+event_id: 59a602e45e56d65b69a6
+scheda: ist-dlgs206-vendita-di-beni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratti di fornitura di contenuto digitale e di servizi digitali
+event_id: 6f2a6765971303c8a483
+scheda: ist-dlgs206-contratti-di-fornitura-di-contenuto-digitale-e-di-servizi-digi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Risoluzione extragiudiziale delle controversie
+event_id: a251fcea926c32d76f6b
+scheda: ist-dlgs206-risoluzione-extragiudiziale-delle-controversie
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ambito di applicazione e definizioni
+event_id: bc144cb23148a46d095f
+scheda: ist-ccii-ambito-di-applicazione-e-definizioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Principi di carattere processuale
+event_id: a4c4a38cf033ffd3b7ec
+scheda: ist-ccii-principi-di-carattere-processuale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Composizione negoziata della crisi
+event_id: 236b6325b688c633b127
+scheda: ist-ccii-composizione-negoziata-della-crisi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Concordato semplificato per la liquidazione del patrimonio all'esito della composizione negoziata
+event_id: e8caf4fa3141142aa3a5
+scheda: ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Segnalazioni per la anticipata emersione della crisi e programma informatico di verifica della sostenibilità del debito e di elaborazione di piani di rateizzazione
+event_id: d1c121f123f7aa9e999c
+scheda: ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)
+event_id: 508ddd38cc5e912a685e
+scheda: ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
+event_id: 7b74f455c87fc4c51422
+scheda: ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
+event_id: 61b69735105adfe66d95
+scheda: ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Misure cautelari e protettive
+event_id: ccc5ba00f0654a644afa
+scheda: ist-ccii-misure-cautelari-e-protettive
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Piano attestato di risanamento
+event_id: 0d94047bdab063652f77
+scheda: ist-ccii-piano-attestato-di-risanamento
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accordi di ristrutturazione, convenzione di moratoria e accordi su crediti tributari e contributivi
+event_id: 81bd3d964a153779ed1e
+scheda: ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Piano di ristrutturazione soggetto a omologazione
+event_id: 5abb3252740de1101c1c
+scheda: ist-ccii-piano-di-ristrutturazione-soggetto-a-omologazione
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
+event_id: 92f699d7a652f669628d
+scheda: ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Concordato minore
+event_id: 8261f2c59bff0d196e6b
+scheda: ist-ccii-concordato-minore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Finalità e contenuti del concordato preventivo
+event_id: c216c90f24f72b3d6763
+scheda: ist-ccii-finalita-e-contenuti-del-concordato-preventivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti del concordato preventivo
+event_id: 6172403745594ff33955
+scheda: ist-ccii-effetti-del-concordato-preventivo
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Voto nel concordato preventivo
+event_id: 4f1b9e34455074118010
+scheda: ist-ccii-voto-nel-concordato-preventivo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Omologazione del concordato preventivo
+event_id: bb6dc10c5229b50913bd
+scheda: ist-ccii-omologazione-del-concordato-preventivo
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Strumenti di regolazione della crisi e dell'insolvenza delle società
+event_id: c109637a8e032036acc7
+scheda: ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Presupposti della liquidazione giudiziale e organi preposti
+event_id: e464ba7488257d5148b4
+scheda: ist-ccii-presupposti-della-liquidazione-giudiziale-e-organi-preposti
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per il debitore
+event_id: bc1ce1d7fe724f8b7fd0
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per i creditori
+event_id: 0d0e919be685c14da284
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori
+event_id: 700ebadee97df393f381
+scheda: ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
+event_id: 8ef8fb2a0d19e879c1ea
+scheda: ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale
+event_id: 294d5cf2536a79d7e09b
+scheda: ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Ripartizione dell'attivo
+event_id: 529e05322f4b13c4cdc6
+scheda: ist-ccii-ripartizione-dell-attivo
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Cessazione della procedura di liquidazione giudiziale
+event_id: 81b25d4ea0509b4f4e45
+scheda: ist-ccii-cessazione-della-procedura-di-liquidazione-giudiziale
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: 60ce4a542a41dff390b8
+scheda: ist-ccii-liquidazione-controllata-del-sovraindebitato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni generali in materia di esdebitazione
+event_id: 000d77472c5a6222c971
+scheda: ist-ccii-disposizioni-generali-in-materia-di-esdebitazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni in materia di esdebitazione nella liquidazione giudiziale
+event_id: 624f14690d52ecdbd025
+scheda: ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento (liquidazione coatta amministrativa)
+event_id: 5af140aecc620ad8c3c7
+scheda: ist-ccii-procedimento-liquidazione-coatta-amministrativa
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
+event_id: 956f2f8805c392510edb
+scheda: ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
+event_id: d276332563d8027e37df
+scheda: ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Garanzie in favore degli acquirenti di immobili da costruire
+event_id: 9b2c7ee31e8799918c69
+scheda: ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Credito fondiario e alle opere pubbliche
+event_id: 7794ba4522f1cc9f36d4
+scheda: ist-tub-credito-fondiario-e-alle-opere-pubbliche
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Assegni circolari e decreto ingiuntivo
+event_id: 9713e2405826a3c67a42
+scheda: ist-tub-assegni-circolari-e-decreto-ingiuntivo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Operazioni e servizi bancari e finanziari
+event_id: cc98c68123ee6a60aa97
+scheda: ist-tub-operazioni-e-servizi-bancari-e-finanziari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Credito immobiliare ai consumatori
+event_id: f5c3d15f312c248c4f73
+scheda: ist-tub-credito-immobiliare-ai-consumatori
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Credito ai consumatori
+event_id: 1fc4dc7969f3852a047f
+scheda: ist-tub-credito-ai-consumatori
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Servizi di pagamento
+event_id: 8fedf0e7a80605b9fcb4
+scheda: ist-tub-servizi-di-pagamento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Svolgimento dei servizi e delle attività
+event_id: d17717696b7f9d7dfb50
+scheda: ist-tuf-svolgimento-dei-servizi-e-delle-attivita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disciplina dell'offerta fuori sede e della vigilanza sui consulenti finanziari
+event_id: 2618b5c858d0e61980cd
+scheda: ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutela degli investitori
+event_id: 0b730992887d102f5563
+scheda: ist-tuf-tutela-degli-investitori
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritti dei soci
+event_id: 3f185925dc715299e1e1
+scheda: ist-tuf-diritti-dei-soci
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Principi
+event_id: 5dfa5500ab084aa58b79
+scheda: ist-privacy-principi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni in materia di diritti dell'interessato
+event_id: 67a82e8688669f985a07
+scheda: ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Controllo a distanza, lavoro agile e telelavoro
+event_id: 4cc15c9c408809ea52f3
+scheda: ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Servizi di comunicazione elettronica
+event_id: aa4c94569cae2df596c9
+scheda: ist-privacy-servizi-di-comunicazione-elettronica
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giornalismo, libertà di informazione e di espressione: profili generali
+event_id: 975e2be128380e5e8ca4
+scheda: ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutela dinanzi al garante
+event_id: ee46fdb5ef42cd201204
+scheda: ist-privacy-tutela-dinanzi-al-garante
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Tutela giurisdizionale
+event_id: 6e360209a17e491e9a7e
+scheda: ist-privacy-tutela-giurisdizionale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Illeciti penali
+event_id: 79876b31caab2bce993b
+scheda: ist-privacy-illeciti-penali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Guida dei veicoli e conduzione degli animali
+event_id: c9ca0af49490b22e6a30
+scheda: ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Norme di comportamento
+event_id: 7e199980de0d68f8f042
+scheda: ist-dlgs285-norme-di-comportamento
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Guida sotto l'influenza dell'alcool
+event_id: 8def09b2b9e3868f56a7
+scheda: ist-dlgs285-guida-sotto-l-influenza-dell-alcool
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
+event_id: 32c1e37511f5b4b6026a
+scheda: ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
+event_id: 54f5813eb57ed5e2a2c9
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni penali
+event_id: 400fa643dea4ac913bf7
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni sull'ingresso e il soggiorno
+event_id: fe278409f4daadaca34c
+scheda: ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Controllo delle frontiere, respingimento ed espulsione
+event_id: 7b047d51351396b5b8f0
+scheda: ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni di carattere umanitario
+event_id: 385d98772b113b5abcb5
+scheda: ist-dlgs286-disposizioni-di-carattere-umanitario
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disciplina del lavoro
+event_id: de46ea2dd35b7ab9b164
+scheda: ist-dlgs286-disciplina-del-lavoro
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Diritto all'unità familiare e tutela dei minori
+event_id: 4acfb072798f64ba2798
+scheda: ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni sull'integrazione sociale, sulle discriminazioni e istituzione del fondo per le politiche migratorie
+event_id: 029926520a3d565f5f3a
+scheda: ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Uffici, piante organiche, mobilità e accessi
+event_id: b348e929bfcd336ca4b2
+scheda: ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contrattazione collettiva e rappresentatività sindacale
+event_id: 42c2efa5bc7d4add2ba2
+scheda: ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Rapporto di lavoro
+event_id: 76f7b8c6d659460b0483
+scheda: ist-dlgs165-rapporto-di-lavoro
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giurisdizione
+event_id: 95f2fcc2d6805efe455c
+scheda: ist-dlgs165-giurisdizione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Giudice tributario e suoi ausiliari
+event_id: 54dce9ce819fe7c6d8e8
+scheda: ist-dlgs546-giudice-tributario-e-suoi-ausiliari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Parti e della loro rappresentanza e assistenza in giudizio
+event_id: a5a140520113cc80fac0
+scheda: ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Forma degli atti
+event_id: 308e6ea00b30fb6e551e
+scheda: ist-dlgs546-forma-degli-atti
+status: completato
+revision: 1 -> 2
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Introduzione del giudizio
+event_id: d18561563497c509b12e
+scheda: ist-dlgs546-introduzione-del-giudizio
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | L'esame preliminare del ricorso
+event_id: 134555758c17f84b7a4a
+scheda: ist-dlgs546-l-esame-preliminare-del-ricorso
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | La trattazione della controversia
+event_id: 345dae3e14bef4fcb6dd
+scheda: ist-dlgs546-la-trattazione-della-controversia
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | La decisione della controversia
+event_id: a2f9e44f2bdc53447deb
+scheda: ist-dlgs546-la-decisione-della-controversia
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Sospensione, interruzione ed estinzione del processo
+event_id: bd06320396daa19eab5e
+scheda: ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | I procedimenti cautelare e conciliativo
+event_id: d9d950741868b7cb3987
+scheda: ist-dlgs546-i-procedimenti-cautelare-e-conciliativo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
+event_id: 314397b5b41f6c8c57f0
+scheda: ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Il ricorso per cassazione
+event_id: 24ab7b7190ec799a708d
+scheda: ist-dlgs546-il-ricorso-per-cassazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | La revocazione
+event_id: 476474d34e67ffb0fa1b
+scheda: ist-dlgs546-la-revocazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
+event_id: add13a6609404e81fef8
+scheda: ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Procedimento di mediazione
+event_id: e84e30ebc8263eb5e197
+scheda: ist-dlgs28-procedimento-di-mediazione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
+event_id: 4b6711520d1a4ad7cc84
+scheda: ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso di abitazione
+event_id: a79900cbcadd8d6c55da
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
+event_id: 80ad7d44d28fffcc99aa
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni processuali
+event_id: 8b50314840c27488125b
+scheda: ist-l392-disposizioni-processuali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni finali (l. 392/1978)
+event_id: 546978692f348469a53b
+scheda: ist-l392-disposizioni-finali-l-392-1978
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Locazione di immobili adibiti ad uso abitativo
+event_id: 6f33778d2e58240c1b30
+scheda: ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Contratti di locazione stipulati in base ad accordi definiti in sede locale
+event_id: 8ac8e816c834289daf83
+scheda: ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] aggiornamento | Disposizioni finali (l. 431/1998)
+event_id: b60a0a9b21f366aae9a9
+scheda: ist-l431-disposizioni-finali-l-431-1998
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:04:09+01:00] controllo | passaggio di controllo
+event_id: 91e13175bfa850844fa2
+status: completato
+generate: 0
+aggiornate: 649
+rinominate: 0
+invariate: 137
+ritirate: 0
+schede: 786
+
+## [2026-11-25T13:09:16+01:00] aggiornamento | Contrattazione collettiva e rappresentatività sindacale
+event_id: 9e1a0e86c3d7973b4848
+scheda: ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: prassi:INPS|Delibera 0/2008, prassi:INPS|Messaggio 16603/2008
+fonti_aggiunte: prassi:INPS|Delibera 0/2008, prassi:INPS|Messaggio 16603/2008
+
+## [2026-11-25T13:09:16+01:00] controllo | passaggio di controllo
+event_id: a205aa02f183d4dd591e
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 785
+ritirate: 0
+schede: 786

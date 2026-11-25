@@ -1,7 +1,7 @@
 # Annullamento del contratto (vizi del consenso, incapacità)
 
-- ID: `ist-annullamento` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-annullamento` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di annullamento del contratto.
 
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|26479/2026, pronuncia:Corte di Cassazione — civile|29299/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

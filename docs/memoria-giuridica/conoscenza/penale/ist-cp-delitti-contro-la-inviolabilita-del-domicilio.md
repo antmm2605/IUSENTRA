@@ -1,7 +1,7 @@
 # Delitti contro la inviolabilità del domicilio
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-del-domicilio` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-inviolabilita-del-domicilio` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 614 c.p., art. 615 c.p., art. 615-bis c.p., art. 615-ter c.p..
 
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|248/2020, pronuncia:Corte di Cassazione — penale|10995/2026, pronuncia:Corte di Cassazione — penale|37806/2026, pronuncia:Corte costituzionale|91/2018, pronuncia:Corte di Cassazione — penale|38001/2026, pronuncia:Corte di Cassazione — penale|38769/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Ricorso tributario di primo grado
 
-- ID: `ist-ricorso-tributario` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ricorso-tributario` · materia: tributario · revisione 8 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 21 d.lgs. 546/1992, art. 67 d.lgs. 175/2024 (TU giustizia tributaria).
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · fonti cambiate: norma:dlgs175:131, norma:dlgs175:64, norma:dlgs175:67
 - r6 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 1/2013, pronuncia:Corte di Cassazione — civile|27119/2026, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|29055/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27119/2026
+- r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

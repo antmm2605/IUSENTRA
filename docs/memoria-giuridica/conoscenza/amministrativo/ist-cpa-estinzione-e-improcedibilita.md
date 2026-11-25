@@ -1,7 +1,7 @@
 # Estinzione e improcedibilità
 
-- ID: `ist-cpa-estinzione-e-improcedibilita` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-estinzione-e-improcedibilita` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 81 c.p.a., art. 82 c.p.a., art. 83 c.p.a., art. 84 c.p.a..
 
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507248/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202503892/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202407404/2024, pronuncia:Corte di Cassazione — civile|688/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507248/2025, pronuncia:Corte di Cassazione — civile|11450/2025, pronuncia:Corte di Cassazione — civile|9952/2024
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

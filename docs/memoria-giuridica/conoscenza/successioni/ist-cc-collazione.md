@@ -1,7 +1,7 @@
 # Collazione
 
-- ID: `ist-cc-collazione` · materia: successioni · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-collazione` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.c., art. 738 c.c., art. 739 c.c., art. 740 c.c..
 
@@ -93,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12813/2023, pronuncia:Corte di Cassazione — civile|6231/2023
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

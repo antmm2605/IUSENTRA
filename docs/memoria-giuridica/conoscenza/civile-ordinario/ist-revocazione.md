@@ -1,7 +1,7 @@
 # Revocazione della sentenza
 
-- ID: `ist-revocazione` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-revocazione` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per revocazione davanti allo stesso giudice che ha pronunciato la sentenza.
 
@@ -90,3 +90,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24516/2026, pronuncia:Corte di Cassazione — civile|27733/2026, pronuncia:Corte di Cassazione — civile|28650/2026, pronuncia:Corte costituzionale|89/2021, pronuncia:Corte costituzionale|93/2018, pronuncia:Corte di Cassazione — civile|28911/2026
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19456/2026, pronuncia:Corte di Cassazione — civile|27733/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

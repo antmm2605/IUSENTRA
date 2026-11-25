@@ -1,7 +1,7 @@
 # Comunicazioni e delle notificazioni
 
-- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 c.p.c., art. 137 c.p.c., art. 138 c.p.c., art. 139 c.p.c..
 
@@ -98,3 +98,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|130/2011, pronuncia:Corte di Cassazione — civile|24182/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28828/2026, pronuncia:Corte costituzionale|130/2011
 - r6 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

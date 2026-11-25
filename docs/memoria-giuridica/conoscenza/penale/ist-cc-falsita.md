@@ -1,7 +1,7 @@
 # Falsità
 
-- ID: `ist-cc-falsita` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-falsita` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2621 c.c., art. 2621-bis c.c., art. 2621-ter c.c., art. 2622 c.c..
 
@@ -83,3 +83,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|17833/2022, pronuncia:Corte di Cassazione — penale|32898/2026, pronuncia:Corte di Cassazione — penale|33942/2026, pronuncia:Corte costituzionale|196/2007, pronuncia:Corte costituzionale|45/2015, pronuncia:Corte di Cassazione — penale|11141/2024, pronuncia:Corte di Cassazione — penale|39361/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

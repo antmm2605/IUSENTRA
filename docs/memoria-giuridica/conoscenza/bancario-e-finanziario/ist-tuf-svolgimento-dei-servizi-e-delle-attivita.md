@@ -1,7 +1,7 @@
 # Svolgimento dei servizi e delle attività
 
-- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 58/1998 (TUF), art. 21-bis d.lgs. 58/1998 (TUF), art. 22 d.lgs. 58/1998 (TUF), art. 23 d.lgs. 58/1998 (TUF).
 
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|225/2022, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|26477/2026, pronuncia:Corte di Cassazione — civile|26546/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|32/2024
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|225/2022, pronuncia:Corte di Cassazione — civile|26477/2026
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

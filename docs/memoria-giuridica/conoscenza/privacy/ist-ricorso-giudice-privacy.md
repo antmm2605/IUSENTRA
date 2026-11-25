@@ -1,6 +1,6 @@
 # Ricorso al giudice per violazione dei dati personali
 
-- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 6 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 7 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale (rito del lavoro) del luogo del titolare o dell'interessato.
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte di Cassazione — civile|13531/2026, pronuncia:Corte di Cassazione — civile|14385/2024, pronuncia:Corte di Cassazione — civile|23566/2025
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|13531/2026, pronuncia:Corte di Cassazione — civile|14385/2024
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

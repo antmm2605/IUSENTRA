@@ -1,7 +1,7 @@
 # Vendita di beni
 
-- ID: `ist-dlgs206-vendita-di-beni` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-vendita-di-beni` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 128 d.lgs. 206/2005 (codice del consumo), art. 129 d.lgs. 206/2005 (codice del consumo), art. 130 d.lgs. 206/2005 (codice del consumo), art. 131 d.lgs. 206/2005 (codice del consumo).
 
@@ -98,3 +98,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|14390/2024, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|4098/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|342/2026, pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|30727/2025, pronuncia:Corte di Cassazione — civile|9352/2025
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

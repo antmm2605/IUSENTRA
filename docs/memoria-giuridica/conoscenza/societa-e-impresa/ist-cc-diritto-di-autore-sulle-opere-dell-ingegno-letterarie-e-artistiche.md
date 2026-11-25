@@ -1,7 +1,7 @@
 # Diritto di autore sulle opere dell'ingegno letterarie e artistiche
 
-- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2575 c.c., art. 2576 c.c., art. 2577 c.c., art. 2578 c.c..
 
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1015/2023, pronuncia:Corte di Cassazione — civile|11065/2025, pronuncia:Corte di Cassazione — civile|21851/2025, pronuncia:Corte di Cassazione — civile|32926/2022
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32926/2022
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

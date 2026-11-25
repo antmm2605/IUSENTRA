@@ -1,7 +1,7 @@
 # Contraddittorio e intervento
 
-- ID: `ist-cpa-contraddittorio-e-intervento` · materia: amministrativo · revisione 2 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-contraddittorio-e-intervento` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 c.p.a., art. 28 c.p.a..
 
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600006/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605658/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604079/2026, pronuncia:Corte di Cassazione — civile|18602/2023
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

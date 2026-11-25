@@ -1,7 +1,7 @@
 # Azioni a difesa della proprietà
 
-- ID: `ist-cc-azioni-a-difesa-della-proprieta` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azioni-a-difesa-della-proprieta` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:09
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 948 c.c., art. 949 c.c., art. 950 c.c., art. 951 c.c..
 
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|247/1974, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte costituzionale|188/1995, pronuncia:Corte di Cassazione — civile|26801/2026, pronuncia:Corte di Cassazione — civile|28235/2026, pronuncia:Corte di Cassazione — civile|28909/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29538/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

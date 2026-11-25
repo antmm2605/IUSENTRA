@@ -1,6 +1,6 @@
 # Impugnazioni (procedimento)
 
-- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:01
+- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 6 · ultimo controllo 25/11/2026 13:09
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.p.c., art. 434 c.p.c., art. 435 c.p.c., art. 436 c.p.c..
@@ -91,3 +91,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|60/2010, pronuncia:Corte di Cassazione — civile|18708/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|82/1988, pronuncia:Corte di Cassazione — civile|25529/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte costituzionale|82/1988
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti

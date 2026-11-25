@@ -1,7 +1,7 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-abbreviato` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).
 
@@ -12,12 +12,18 @@
 - «Vorrei un rito più rapido ma chiedendo che venga sentito un testimone.»
 
 ## Presupposti
+- L'imputato può chiedere che il processo sia definito all'udienza preliminare allo stato degli atti, salve le disposizioni di cui al comma 5 del presente articolo e all'articolo 441, comma 5. — _art. 438 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il giudice dispone il giudizio abbreviato se, tenuto conto degli atti già acquisiti ed utilizzabili, l'integrazione probatoria richiesta risulta necessaria ai fini della decisione e il giudizio abbreviato realizza comunque una economia processuale, in relazione all'istruzione dibattimentale. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Qualora la richiesta di giudizio abbreviato proposta nell'udienza preliminare sia stata dichiarata inammissibile ai sensi del comma 1-bis, il giudice, se all'esito del dibattimento ritiene che per il fatto accertato sia ammissibile il giudizio abbreviato, applica la riduzione della pena ai sensi dell'articolo 442, comma. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Nel giudizio abbreviato si osservano, in quanto applicabili, le disposizioni previste per l'udienza preliminare, fatta eccezione per quelle di cui agli articoli 422 e 423. — _art. 441 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la parte civile non accetta il rito abbreviato non si applica la disposizione di cui all'articolo 75, comma 3. — _art. 441 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 438 c.p.p.: Corte cost. n. 169/2003 ha dichiarato «l'illegittimita' costituzionale dell' art. 438, comma 6, del codice di procedura penale , nella parte in cui non prevede che, in caso di rigetto della richiesta di giudizio abbreviato subordinata ad una integrazione probatoria, l'imputato possa rinnovare la richiesta prima della dichiarazione di apertura del dibattimento di primo grado e il giudice possa disporre il giudizio abbreviato». Il testo si legge con questa regola. — _art. 438 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 442 c.p.p.: Corte cost. n. 176/1991 ha dichiarato «l'illegittimita' costituzionale dell'art. 442, comma 2, ultimo periodo ("Alla pena dell'ergastolo e' sostituita quella della reclusione di anni trenta"), del codice di procedura penale». Il testo si legge con questa regola. — _art. 442 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 442 c.p.p.: Corte cost. n. 208/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 442, comma 2-bis, del codice di procedura penale , nella parte in cui non prevede che il giudice dell'esecuzione puo' concedere altresi' la sospensione della pena e la non menzione della condanna nel certificato del casellario giudiziale, quando il giudice della cognizione non abbia potuto provvedervi perche' la pena allora determinata era superiore ai limiti di legge che consentono la concessione di tali benefici». Il testo si legge con questa regola. — _art. 442 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 443 c.p.p.: Corte cost. n. 320/2007 ha dichiarato «l'illegittimita' costituzionale dell' art. 2 della L. 20 febbraio 2006, n. 46 , nella parte in cui, modificando l' art. 443, comma 1, del codice di procedura penale , esclude che il pubblico ministero possa appellare contro le sentenze di proscioglimento emesse a seguito di giudizio abbreviato». Il testo si legge con questa regola. — _art. 443 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 443 c.p.p.: Corte cost. n. 274/2009 ha dichiarato «l'illegittimita' costituzionale dell' art. 443, comma 1, nella parte in cui esclude che l'imputato possa proporre appello contro le sentenze di assoluzione per difetto di imputabilita', derivante da vizio totale di mente». Il testo si legge con questa regola. — _art. 443 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Richiesta di abbreviato entro 15 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
@@ -28,8 +34,7 @@
 - Dopo il decreto di giudizio immediato la richiesta si deposita, a pena di decadenza, entro quindici giorni dalla notificazione. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - In tal caso il pubblico ministero può chiedere l'ammissione di prova contraria. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,6 +62,7 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Sezioni senza fonte: Giudice e rito.
 - art. 438 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 169/2003); il testo va letto con le pronunce della Corte.
 - art. 442 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 210/2013); il testo va letto con le pronunce della Corte.
 - art. 443 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 320/2007, Corte cost. n. 274/2009); il testo va letto con le pronunce della Corte.
@@ -69,8 +75,6 @@
 - art. 441-bis c.p.p. (Provvedimenti del giudice a seguito di nuove contestazioni sul giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `c2dac1b874129dcf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art441bis
 - art. 443 c.p.p. (Limiti all'appello) — testo vigente, aggiornamento archivio n.d., versione `f03af12092c3458d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art443
 - art. 458 c.p.p. (Richiesta di giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `066b96c1e8dd6643` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art458
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte costituzionale, n. 127/2021 (testo integrale) — versione `cc1:84e1a69eeb27` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/127
 - Corte di Cassazione — penale, sez. 1, n. 35000/2026 (testo integrale) — versione `fe23a395a4917a1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026135000S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 36365/2026 (testo integrale) — versione `24e626a748eb405e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536365S&rows=1&wt=json
@@ -88,3 +92,4 @@
 - r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6

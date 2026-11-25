@@ -1,7 +1,7 @@
 # Procedimento di ingiunzione
 
-- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 118 c.p.a..
 
@@ -11,19 +11,20 @@
 - «L'amministrazione non mi versa le somme dovute per una concessione: posso chiedere un decreto ingiuntivo al TAR?»
 
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Davanti al giudice amministrativo il decreto ingiuntivo si chiede nelle controversie di giurisdizione esclusiva su diritti soggettivi di natura patrimoniale, con le norme del codice di procedura civile. — _art. 118 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'azione di annullamento per violazione di legge, incompetenza ed eccesso di potere si propone nel termine di decadenza di sessanta giorni. — _art. 29 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'opposizione al decreto si propone con ricorso nel termine di quaranta giorni dalla notificazione del decreto indicato nell'ingiunzione (non il termine di sessanta giorni dell'azione di annullamento). — _art. 118 c.p.a.; art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'opposizione si propone con ricorso. — _art. 118 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Nelle controversie devolute alla giurisdizione esclusiva del giudice amministrativo, aventi ad oggetto diritti soggettivi di natura patrimoniale, si applica il Capo I del Titolo I del Libro IV del codice di procedura civile . Per l'ingiunzione è competente il presidente o un magistrato da lui delegato. — _art. 118 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per l'ingiunzione è competente il presidente o un magistrato da lui delegato. — _art. 118 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -45,12 +46,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 3774/2026.
 
 ## Fonti con versione
 - art. 118 c.p.a. (Decreto ingiuntivo) — testo vigente, aggiornamento archivio 23/11/2026, versione `7116b7eb5ed61fd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art118
-- art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
+- art. 641 c.p.c. (Accoglimento della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `257353832d5720c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art641
 - Corte di Cassazione — civile, sez. U, n. 32026/2022 (testo integrale) — versione `ba20c90cff2b971a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022U32026O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 11252/2022 (testo integrale) — versione `c15ed6b5c2f49951` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022U11252O&rows=1&wt=json
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6268/2026 (testo integrale) — versione `940530cff85f9883` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202509201&nomeFile=202606268_11.html&subDir=Provvedimenti
@@ -59,3 +60,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603774/2026
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29
+- r4 · 25/11/2026 13:22 · fonti cambiate: norma:cpc:641

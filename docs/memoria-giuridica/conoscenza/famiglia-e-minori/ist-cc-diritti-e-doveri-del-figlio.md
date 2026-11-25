@@ -1,7 +1,7 @@
 # Diritti e doveri del figlio
 
-- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 315 c.c., art. 315-bis c.c., art. 316 c.c., art. 316-bis c.c..
 
@@ -12,6 +12,7 @@
 - «I nonni chiedono di poter vedere i nipoti che i genitori tengono lontani.»
 
 ## Presupposti
+- Gli ascendenti hanno diritto di mantenere rapporti significativi con i nipoti minorenni. — _art. 317-bis c.c._ (ancora letterale trovata nel testo vigente)
 - Tutti i figli hanno lo stesso stato giuridico . — _art. 315 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Responsabilità genitoriale. — _art. 316 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il riconoscimento del figlio, nato fuori del matrimonio, è fatto dai genitori, l'esercizio della responsabilità genitoriale spetta ad entrambi. — _art. 316 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +37,7 @@
 - L'opposizione è regolata dalle norme che disciplinano il procedimento relativo allo stato delle persone, ai minorenni e alle famiglie. 322 Le parti ed il terzo debitore possono sempre chiedere, con le medesime forme, la modificazione e la revoca del provvedimento. — _art. 316-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -108,3 +109,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

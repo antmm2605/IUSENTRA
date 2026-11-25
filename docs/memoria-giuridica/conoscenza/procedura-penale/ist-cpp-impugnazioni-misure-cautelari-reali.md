@@ -1,7 +1,7 @@
 # Impugnazioni (misure cautelari reali)
 
-- ID: `ist-cpp-impugnazioni-misure-cautelari-reali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-impugnazioni-misure-cautelari-reali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 324 c.p.p., art. 325 c.p.p..
 
@@ -54,6 +54,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
 - art. 324 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 140/2021); il testo va letto con le pronunce della Corte.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40426/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 324 c.p.p. (Procedimento di riesame) — testo vigente, aggiornamento archivio n.d., versione `811c91160be3c5ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art324
@@ -71,3 +72,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|40426/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

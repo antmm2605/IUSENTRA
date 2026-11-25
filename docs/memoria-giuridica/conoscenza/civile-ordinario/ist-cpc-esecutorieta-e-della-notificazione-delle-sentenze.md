@@ -1,7 +1,7 @@
 # Esecutorietà e della notificazione delle sentenze
 
-- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 282 c.p.c., art. 283 c.p.c., art. 285 c.p.c., art. 286 c.p.c..
 
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'ordinanza è revocabile con la sentenza che definisce il giudizio. 173 173. — _art. 283 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le sentenze di condanna di primo grado sono provvisoriamente esecutive. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -40,7 +40,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - festa infondatezza della questione, in riferimento ai richiamati parametri costituzionali, sotto il duplice profilo sia della ingiustificata privazione del diritto delle parti di ottenere una sentenza di primo grado automaticamente esecutiva, con disparità di trattamento rispetto a coloro che adiscono i tribunali ordinari per i quali, a norma dell'art. 282 del codice di procedura civile, l'esecutività si ha ope legis, sia della irragionevolezza di tale impedimento, nulla ostando a che le sentenze del tribunale regionale delle acque pubbliche al pari di quelle del giudice ordinario di primo grado siano soggette ad inibitoria, per effetto del rinvio operato dal successivo art. — _Corte costituzionale, n. 101/2006_ (passaggio letto nel testo integrale della pronuncia)
-- il minor importo di € 75.592,00 -oltreaccessori-.La Corte d’Appello di Roma, adita in sede di impugnazione dalCondominio, aveva riformato la sentenza di primo grado (nel frattempoportata ad esecuzione per il minor importo di € 40.000,00, a seguito delparziale accoglimento dell’inibitoria richiesta ex art.283 c.p.c. dalCondominio), condannando la società Technoarc s.r.l. — _Corte di Cassazione — civile, sez. 2, n. 26037/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli articoli 283, 373, 623 e 630 del codice di procedura civile, promosso con ordinanza del 31 marzo 2003 dal Tribunale di Bari, sezione distaccata di Altamura, nel procedimento di esecuzione proposto da Colonna Michele ed altro c/ Papangelo Matteo ed altra, iscritta al n. — _Corte costituzionale, n. 105/2004_ (passaggio letto nel testo integrale della pronuncia)
 - 326 c.p.c., dalla notificazione della sentenza.L’art. 285 c.p.c. dispone che la notificazione della sentenza, alfine della decorrenza del termine per l’impugnazione, si fa suistanza di parte, a norma dell’art. — _Corte di Cassazione — civile, sez. L, n. 26563/2026_ (passaggio letto nel testo integrale della pronuncia)
 - procuratore, dallo stesso non dichiarate in udienza o notificate alle altre parti, comportano, giusta la regoladell'ultrattività del mandato alla lite, che: a) la notificazione della sentenzafatta a detto procuratore; ex art. 285 c.p.c., è idonea a far decorrere iltermine per l'impugnazione nei confronti della parte deceduta o delrappresentante legale di quella divenuta incapace; b) il medesimoprocuratore, qualora originariamente munito di procura alla lite valida pergli ulteriori gradi del processo, è legittimato a proporre impugnazione -adeccezione del ricorso per cassazione, p — _Corte di Cassazione — civile, sez. 1, n. 26102/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -53,6 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29312/2026, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte costituzionale, n. 159/2023, Corte costituzionale, n. 241/2010, Corte di Cassazione — civile, sez. 3, n. 28736/2026.
+- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 282 c.p.c. (Esecuzione provvisoria) — testo vigente, aggiornamento archivio n.d., versione `9281f451cf4f5bd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art282
@@ -60,9 +61,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 283 c.p.c. (Provvedimenti sull'esecuzione provvisoria in appello) — testo vigente, aggiornamento archivio n.d., versione `d613ab1793ed18f5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art283
 - art. 285 c.p.c. (Modo di notificazione della sentenza) — testo vigente, aggiornamento archivio n.d., versione `73ed26092d10b143` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art285
 - art. 286 c.p.c. (Notificazione nel caso d'interruzione) — testo vigente, aggiornamento archivio n.d., versione `b1b3449ed4deeb95` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art286
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 101/2006 (testo integrale) — versione `cc1:4aacfb1dba5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/101
-- Corte di Cassazione — civile, sez. 2, n. 26037/2026 (testo integrale) — versione `a78ea1050db013fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226037O&rows=1&wt=json
 - Corte costituzionale, n. 105/2004 (testo integrale) — versione `cc1:b7ce14b0da83` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/105
 - Corte di Cassazione — civile, sez. L, n. 26563/2026 (testo integrale) — versione `8fc1c4c8e56b1034` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26563O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|105/2004, pronuncia:Corte di Cassazione — civile|26037/2026, pronuncia:Corte di Cassazione — civile|28736/2026, pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte di Cassazione — civile|29312/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|57/1975, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26563/2026, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28736/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:9, pronuncia:Corte di Cassazione — civile|26037/2026

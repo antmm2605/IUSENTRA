@@ -1,7 +1,7 @@
 # Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
 
-- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso diretto alla Corte di giustizia tributaria di primo grado, senza reclamo-mediazione.
 
@@ -17,7 +17,8 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Il ricorso deve essere proposto a pena di inammissibilità entro sessanta giorni dalla data di notificazione dell'atto impugnato. — _art. 21 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Dal momento in cui la comunicazione di cui al comma 1 perviene a conoscenza delle parti, la domanda di mediazione produce sulla prescrizione gli effetti della domanda giudiziale e impedisce la decadenza per una sola volta. — _art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
+- Le disposizioni di cui al presente titolo non si applicano: a) alle procedure presso sistemi di trattamento dei reclami dei consumatori gestiti dal professionista; b) ai servizi non economici d'interesse generale; c) alle controversie fra professionisti; d) alla negoziazione diretta tra consumatore e professionista; e) ai tentativi di conciliazione giudiziale per la composizione della controversia nel corso di un procedimento giudiziario riguardante la controversia stessa; f) alle procedure avviate da un professionista nei confronti di un consumatore; g) ai servizi di assistenza sanitaria, prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici; h) agli organismi pubblici di istruzione superiore o di formazione continua. — _art. 141 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il reclamo e la mediazione tributaria non esistono più: l'art. 17-bis d.lgs. 546/1992 è stato abrogato dal d.lgs. 30 dicembre 2023, n. 220, per i ricorsi notificati dopo la sua entrata in vigore. Oggi il ricorso, anche di piccolo valore, non produce effetti di reclamo e va proposto direttamente alla Corte di giustizia tributaria. — _art. 17-bis d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
@@ -25,7 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La mediazione civile del d.lgs. 28/2010 non riguarda le liti tributarie: le sue materie obbligatorie sono elencate tassativamente e non comprendono i tributi. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,11 +56,14 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 17-bis d.lgs. 546/1992 è citato come norma abrogata (Articolo abrogato dal d.lgs. 30 dicembre 2023, n. 220): vale per i fatti e i giudizi anteriori secondo la disciplina transitoria, non come diritto vigente.
 
 ## Fonti con versione
-- art. 21 d.lgs. 546/1992 (Termine per la proposizione del ricorso) — testo vigente, aggiornamento archivio 12/05/2026, versione `0e3a2c96f7e731ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art21
+- art. 8 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `6df9d7666472a6e6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art8!vig=2022-10-17
+- art. 8 d.lgs. 28/2010 (Procedimento) — testo vigente, aggiornamento archivio 19/06/2025, versione `5e15fd9c44cea6e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art8
+- art. 141 d.lgs. 206/2005 (codice del consumo) (Risoluzione extragiudiziale delle controversie) — testo vigente, aggiornamento archivio n.d., versione `dd16a321402a92c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141
 - art. 17-bis d.lgs. 546/1992 — NORMA ABROGATA (Articolo abrogato dal d.lgs. 30 dicembre 2023, n. 220), versione `ec908f64a3e7523e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art17bis
+- art. 21 d.lgs. 546/1992 (Termine per la proposizione del ricorso) — testo vigente, aggiornamento archivio 12/05/2026, versione `0e3a2c96f7e731ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art21
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
-- art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — civile, sez. 5, n. 29410/2026 (testo integrale) — versione `e8731db2aed82a06` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529410O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28817/2026 (testo integrale) — versione `81b9826d54527c9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528817O&rows=1&wt=json
 - Corte costituzionale, n. 55/2013 (testo integrale) — versione `cc1:e33f511e8921` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/55
@@ -76,3 +80,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs546:2
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|29055/2026
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:dlgs206:141, norma:dlgs28:8, norma:dlgs546:2

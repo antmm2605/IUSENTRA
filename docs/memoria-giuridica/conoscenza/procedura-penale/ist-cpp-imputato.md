@@ -1,7 +1,7 @@
 # Imputato
 
-- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 c.p.p., art. 61 c.p.p., art. 62 c.p.p., art. 63 c.p.p..
 
@@ -22,9 +22,14 @@
 - Alla stessa persona si estende ogni altra disposizione relativa all'imputato, salvo che sia diversamente stabilito. — _art. 61 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La persona sottoposta alle indagini, anche se in stato di custodia cautelare o se detenuta per altra causa, interviene libera all'interrogatorio, salve le cautele necessarie per prevenire il pericolo di fuga o di violenze. — _art. 64 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di sospensione, non si applica la disposizione dell'articolo 75 comma 3. — _art. 71 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 64 c.p.p.: Corte cost. n. 111/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 64, comma 3, del codice di procedura penale , nella parte in cui non prevede che gli avvertimenti ivi indicati siano rivolti alla persona sottoposta alle indagini o all'imputato prima che vengano loro richieste le informazioni di cui all'art. 21 delle Norme di attuazione del codice di procedura penale». Il testo si legge con questa regola. — _art. 64 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 70 c.p.p.: Corte cost. n. 65/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 70, comma 1, cod. proc. pen. , nella parte in cui si riferisce all'infermita' «mentale», anziche' a quella «psicofisica»». Il testo si legge con questa regola. — _art. 70 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 71 c.p.p.: Corte cost. n. 65/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 71, comma 1, cod. proc. pen. , nella parte in cui si riferisce allo stato «mentale», anziche' a quello «psicofisico»». Il testo si legge con questa regola. — _art. 71 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 72 c.p.p.: Corte cost. n. 65/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 72, comma 1, cod. proc. pen. , nella parte in cui si riferisce allo stato «di mente», anziche' a quello «psicofisico», e, nel comma 2, nella parte in cui si riferisce allo stato «mentale», anziche' a quello «psicofisico»». Il testo si legge con questa regola. — _art. 72 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 72-bis c.p.p.: Corte cost. n. 65/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 72-bis, comma 1, del codice di procedura penale , nella parte in cui si riferisce allo stato «mentale», anziche' a quello «psicofisico»». Il testo si legge con questa regola. — _art. 72-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - La qualità di imputato si conserva in ogni stato e grado del processo, sino a che non sia più soggetta a impugnazione la sentenza di non luogo a procedere, sia divenuta irrevocabile la sentenza di proscioglimento o di condanna o sia divenuto esecutivo il decreto penale di condanna. — _art. 60 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +39,7 @@
 - Contro l'ordinanza possono ricorrere per cassazione il pubblico ministero, l'imputato e il suo difensore nonché il curatore speciale nominato all'imputato. — _art. 71 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,8 +63,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 2235/2026, Corte di Cassazione — penale, sez. 2, n. 39104/2026, Corte di Cassazione — penale, sez. 6, n. 33526/2026, Corte costituzionale, n. 136/1995, Corte costituzionale, n. 473/1993, Corte costituzionale, n. 148/2022.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 60 c.p.p. (Assunzione della qualità di imputato) — testo vigente, aggiornamento archivio n.d., versione `43f2597a90850c10` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art60
@@ -78,8 +84,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 72 c.p.p. (Revoca dell'ordinanza di sospensione) — testo vigente, aggiornamento archivio n.d., versione `bca0dd892f847501` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art72
 - art. 72-bis c.p.p. (Definizione del procedimento per incapacità irreversibile dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `6ab6d38f70446855` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art72bis
 - art. 73 c.p.p. (Provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `c9ea8e5b4d474b3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art73
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 2, n. 16932/2025 (testo integrale) — versione `e85ba91094391890` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025216932S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 39710/2024 (testo integrale) — versione `05d0b01a45b20bc6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024139710S&rows=1&wt=json
 - Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
@@ -92,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39104/2026, pronuncia:Corte di Cassazione — penale|2235/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39104/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:173, norma:cpp:4

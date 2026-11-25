@@ -1,6 +1,6 @@
 # Forma ed esecuzione dei provvedimenti
 
-- ID: `ist-cpp-forma-ed-esecuzione-dei-provvedimenti` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-forma-ed-esecuzione-dei-provvedimenti` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 291 c.p.p., art. 292 c.p.p., art. 293 c.p.p., art. 294 c.p.p..
@@ -12,6 +12,7 @@
 - «Al momento dell'arresto non gli hanno consegnato copia del provvedimento.»
 
 ## Presupposti
+- Ai soli effetti del computo dei termini di durata massima, la custodia cautelare si considera compatibile con lo stato di detenzione per esecuzione di pena o di internamento per misura di sicurezza. — _art. 297 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il giudice provvede comunque sulla richiesta del pubblico ministero quando la persona sottoposta alle indagini preliminari non compare senza addurre un legittimo impedimento, oppure quando la persona sottoposta alle indagini preliminari non è stata rintracciata e il giudice ritiene le ricerche esaurienti, anche con riferimento ai luoghi di cui all'articolo 159, comma 1. 1-septies. — _art. 291 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se riconosce la propria incompetenza per qualsiasi causa, il giudice, quando ne ricorrono le condizioni e sussiste l'urgenza di soddisfare taluna delle esigenze cautelari previste dall'articolo 274, dispone la misura richiesta con lo stesso provvedimento con il quale dichiara la propria incompetenza. — _art. 291 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sulla richiesta del pubblico ministero il giudice provvede con ordinanza. — _art. 292 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,6 +25,11 @@
 - Quando è necessario per l'esposizione delle esigenze cautelari e degli indizi, delle comunicazioni e conversazioni intercettate sono riprodotti soltanto i brani essenziali, in ogni caso senza indicare i dati personali dei soggetti diversi dalle parti, salvo che ciò sia indispensabile per la compiuta esposizione degli elementi rilevanti. — _art. 292 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La disposizione non si applica relativamente alle ordinanze per fatti non desumibili dagli atti prima del rinvio a giudizio disposto per il fatto con il quale sussiste connessione ai sensi del presente comma. — _art. 297 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'esecuzione di un ordine con cui si dispone la carcerazione nei confronti di un imputato al quale sia stata applicata una misura cautelare personale per un altro reato ne sospende l'esecuzione, salvo che gli effetti della misura disposta siano compatibili con la espiazione della pena. — _art. 298 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 293 c.p.p.: Corte cost. n. 192/1997 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo "nella parte in cui non prevede la facolta' per il difensore di estrarre copia, insieme all'ordinanza che ha disposto la misura cautelare, della richiesta del pubblico ministero e degli atti presentati con la stessa». Il testo si legge con questa regola. — _art. 293 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 294 c.p.p.: Corte cost. n. 77/1997 ha dichiarato «l'illegittimita' costituzionale del comma 1 del presente articolo "nella parte in cui non prevede che, fino alla trasmissione degli atti al giudice del dibattimento, il giudice proceda all'interrogatorio della persona in stato di custodia cautelare in carcere immediatamente e comunque non oltre cinque giorni dall'inizio di esecuzione della custodia». Il testo si legge con questa regola. — _art. 294 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 294 c.p.p.: Corte cost. n. 32/1999 ha dichiarato «l'illegittimita' costituzionale del comma 1 del presente articolo "nella parte in cui non prevede che fino all'apertura del dibattimento il giudice proceda all'interrogatorio della persona in stato di custodia cautelare in carcere». Il testo si legge con questa regola. — _art. 294 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 297 c.p.p.: Corte cost. n. 408/2005 ha dichiarato «l'illegittimita' costituzionale dell' art. 297, comma 3, del codice di procedura penale , nella parte in cui non si applica anche a fatti diversi non connessi, quando risulti che gli elementi per emettere la nuova ordinanza erano gia' desumibili dagli atti al momento della emissione della precedente ordinanza». Il testo si legge con questa regola. — _art. 297 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 297 c.p.p.: Corte cost. n. 233/2011 ha dichiarato «l'illegittimita' costituzionale dell' art. 297, comma 3, del codice di procedura penale , nella parte in cui - con riferimento alle ordinanze che dispongono misure cautelari per fatti diversi - non prevede che la regola in tema di decorrenza dei termini in esso stabilita si applichi anche quando, per i fatti contestati con la prima ordinanza, l'imputato sia stato condannato con sentenza passata in giudicato anteriormente all'adozione della seconda misura». Il testo si legge con questa regola. — _art. 297 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Fino alla dichiarazione di apertura del dibattimento, il giudice che ha deciso in ordine all'applicazione della misura cautelare se non vi ha proceduto ai sensi dell'articolo 291, comma 1-quater, oppure nel corso dell'udienza di convalida dell'arresto o del fermo di indiziato di delitto procede all'interrogatorio della persona in stato di custodia cautelare in carcere immediatamente e comunque non oltre cinque giorni dall'inizio dell'esecuzione della custodia, salvo il caso in cui essa sia assolutamente impedita. — _art. 294 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -95,3 +101,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

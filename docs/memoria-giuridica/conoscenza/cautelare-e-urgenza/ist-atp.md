@@ -1,6 +1,6 @@
 # Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
 
-- ID: `ist-atp` · materia: cautelare e urgenza · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-atp` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo o per consulenza tecnica preventiva ai fini della composizione della lite.
@@ -18,7 +18,8 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nei casi indicati dagli articoli 2954, 2955 e 2956, colui al quale la prescrizione è stata opposta può deferire all'altra parte il giuramento per accertare se si è verificata l'estinzione del debito. — _art. 2960 c.c._ (ancora letterale trovata nel testo vigente)
+- I finanziatori informano preventivamente il consumatore la prima volta che segnalano a una banca dati le informazioni negative previste dalla relativa disciplina. I finanziatori informano inoltre il consumatore della registrazione di informazioni negative previste dalla relativa disciplina e dei suoi diritti in conformità del regolamento (UE) 2016/679 entro trenta giorni dalla medesima registrazione. L'informativa è resa unitamente all'invio di solleciti, altre comunicazioni, o in via autonoma. — _art. 125 d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Chi ha urgenza di far verificare prima del giudizio lo stato di luoghi o la qualità o condizione di cose può chiedere un accertamento tecnico o un'ispezione giudiziale. — _art. 696 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -26,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il ricorso si propone al giudice che sarebbe competente per il merito. — _art. 693 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,15 +52,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «cau_atp»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 1, n. 27925/2026, Corte costituzionale, n. 170/2025, Corte costituzionale, n. 202/2023, Corte costituzionale, n. 243/2014.
 
 ## Fonti con versione
 - art. 696 c.p.c. (Accertamento tecnico e ispezione giudiziale) — testo vigente, aggiornamento archivio n.d., versione `cc6080ba28d25012` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art696
 - art. 696-bis c.p.c. (Consulenza tecnica preventiva ai fini della composizione della lite) — testo vigente, aggiornamento archivio n.d., versione `5844a312565fba53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art696bis
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 2960 c.c. (Delazione di giuramento) — testo vigente, aggiornamento archivio n.d., versione `8244ef293502b268` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2960
+- art. 125 d.lgs. 385/1993 (TUB) (Banche dati) — testo vigente, aggiornamento archivio n.d., versione `cdfa7c60cdb66914` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125
 - art. 693 c.p.c. (Istanza di istruzione preventiva) — testo vigente, aggiornamento archivio n.d., versione `d184d9e3f8204bdd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art693
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 3, n. 28988/2026 (testo integrale) — versione `1d84fdd08329a330` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328988O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27464/2026 (testo integrale) — versione `e1514b369f5cc208` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227464O&rows=1&wt=json
 - Corte costituzionale, n. 222/2023 (testo integrale) — versione `cc1:55f585203088` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/222
@@ -71,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:152, norma:cpc:9, pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|27464/2026, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28988/2026
 - r4 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27731/2026, pronuncia:Corte di Cassazione — civile|28246/2026
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2960, norma:tub:125, norma:cpc:152, norma:cpc:9

@@ -1,7 +1,7 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 13 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-canone-nero` · materia: locazioni · revisione 14 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.
 
@@ -37,7 +37,7 @@
 - La decadenza non può essere rilevata d'ufficio dal giudice: va eccepita dal locatore. — _art. 2969 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -69,7 +69,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «locatore_canone_nero»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 87/2017, Corte di Cassazione — civile, sez. L, n. 29520/2026, Corte di Cassazione — civile, sez. 1, n. 27019/2026, Corte di Cassazione — civile, sez. L, n. 24388/2026.
 
 ## Fonti con versione
@@ -87,7 +87,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2969 c.c. (Rilievo d'ufficio) — testo vigente, aggiornamento archivio 29/04/2026, versione `e37c9a7a4052dc35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2969
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -113,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 12:44 · fonti cambiate: norma:cc:2969, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29675/2026
+- r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis

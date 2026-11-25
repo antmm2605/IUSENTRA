@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
 
@@ -16,6 +16,7 @@
 - La disposizione precedente si applica anche nel caso d'incendio della cosa propria, se dal fatto deriva pericolo per la incolumità pubblica. 48 56. — _art. 423 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, al di fuori dei casi di uso legittimo delle tecniche di controfuoco e di fuoco prescritto, cagiona un incendio su boschi, selve , foreste o zone di interfaccia urbano-rurale ovvero su vivai forestali destinati al rimboschimento, propri o altrui, è punito con la reclusione da sei a dieci anni. — _art. 423-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'incendio di cui al primo comma è cagionato per colpa, la pena è della reclusione da due a cinque anni. — _art. 423-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 422 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La condanna per il reato di cui all'articolo 423-bis, primo comma, importa altresì l'interdizione da cinque a dieci anni dall'assunzione di incarichi o dallo svolgimento di servizi nell'ambito della lotta attiva contro gli incedi boschivi nonché l'interdizione dai pubblici uffici e l'incapacità di contrattare con la pubblica amministrazione, salvo che per ottenere prestazioni di un pubblico servizio, per la durata di cinque anni . — _art. 423-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -23,15 +24,15 @@
 - La confisca non si applica nel caso in cui l'imputato abbia efficacemente provveduto al ripristino dello stato dei luoghi. — _art. 423-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Se l'interruzione è avvenuta mediante uno degli atti indicati dai primi due commi dell'art. 2943, la prescrizione non corre fino al momento in cui passa in giudicato la sentenza che definisce il giudizio. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
+- Quando si tratta di edifici o di altre cose immobili destinate per loro natura a lunga durata, se, nel corso di dieci anni dal compimento, l'opera, per vizio del suolo o per difetto della costruzione, rovina in tutto o in parte, ovvero presenta evidente pericolo di rovina o gravi difetti, l'appaltatore è responsabile nei confronti del committente e dei suoi aventi causa, purché sia fatta la denunzia entro un anno dalla scoperta. — _art. 1669 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 422 c.p.: pena dell'ergastolo o della reclusione non inferiore nel massimo a ventiquattro anni, o delitto elencato: competente la corte di assise (art. 5 c.p.p.). — _art. 5 c.p.p.; art. 422 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -82,11 +83,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 436 c.p. (Sottrazione, occultamento o guasto di apparecchi a pubblica difesa da infortuni) — testo vigente, aggiornamento archivio n.d., versione `48c553db5463d31f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art436
 - art. 437 c.p. (Rimozione od omissione dolosa di cautele contro infortuni sul lavoro) — testo vigente, aggiornamento archivio n.d., versione `0ffac8fde6c6cd27` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art437
 - art. 437-bis c.p. (Omessa adozione di misure di sicurezza nei sistemi di intelligenza artificiale e alterazione illecita dei sistemi) — testo vigente, aggiornamento archivio n.d., versione `29bf23860afc9771` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art437bis
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
+- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
+- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
+- art. 1669 c.c. (Rovina e difetti di cose immobili) — testo vigente, aggiornamento archivio 29/04/2026, versione `3ae095d70c721fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1669
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
 - Corte di Cassazione — penale, sez. 5, n. 29601/2025 (testo integrale) — versione `226450a01b8b3737` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025529601S&rows=1&wt=json
 - Corte costituzionale, n. 2/2025 (testo integrale) — versione `cc1:360cb49395c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/2
 - Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
@@ -101,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|212/2024
 - r5 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6

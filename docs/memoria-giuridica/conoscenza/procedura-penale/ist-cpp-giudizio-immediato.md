@@ -1,6 +1,6 @@
 # Giudizio immediato
 
-- ID: `ist-cpp-giudizio-immediato` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-giudizio-immediato` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 453 c.p.p., art. 454 c.p.p., art. 455 c.p.p., art. 456 c.p.p..
@@ -11,6 +11,7 @@
 - «Sono in custodia cautelare e il pubblico ministero ha chiesto di andare subito a processo.»
 
 ## Presupposti
+- Se il giudice rigetta la richiesta di giudizio abbreviato di cui all'articolo 438, comma 5, l'imputato, alla stessa udienza, può chiedere il giudizio abbreviato ai sensi dell'articolo 438, comma 1, l'applicazione della pena ai sensi dell'articolo 444 oppure la sospensione del procedimento con messa alla prova. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Se la riunione risulta indispensabile, prevale in ogni caso il rito ordinario. — _art. 453 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Al decreto che dispone il giudizio immediato si applicano le disposizioni dell'articolo 429 commi 1 e 2. — _art. 456 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non è accolta alcuna richiesta di cui al comma precedente, il giudice rimette le parti al giudice del dibattimento, dandone comunicazione in udienza alle parti presenti o rappresentate. — _art. 458 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -20,6 +21,9 @@
 ## Eccezioni e tranelli
 - Quando il reato per cui è richiesto il giudizio immediato risulta connesso con altri reati per i quali mancano le condizioni che giustificano la scelta di tale rito, si procede separatamente per gli altri reati e nei confronti degli altri imputati, salvo che ciò pregiudichi gravemente le indagini. — _art. 453 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del presente articolo non si applicano quando il giudizio immediato è stato richiesto dall'imputato a norma dell'articolo 419 comma. — _art. 458 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 456 c.p.p.: Corte cost. n. 19/2020 ha dichiarato «l'illegittimita' costituzionale dell' art. 456, comma 2, del codice di procedura penale , nella parte in cui non prevede che il decreto che dispone il giudizio immediato contenga l'avviso della facolta' dell'imputato di chiedere la sospensione del procedimento con messa alla prova». Il testo si legge con questa regola. — _art. 456 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 458 c.p.p.: Corte cost. n. 169/2003 ha dichiarato «l'illegittimita' costituzionale dell' art. 458, comma 2, del codice di procedura penale , nella parte in cui non prevede che, in caso di rigetto della richiesta di giudizio abbreviato subordinata ad una integrazione probatoria, l'imputato possa rinnovare la richiesta prima della dichiarazione di apertura del dibattimento di primo grado e il giudice possa disporre il giudizio abbreviato». Il testo si legge con questa regola. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 458 c.p.p.: Corte cost. n. 1/2015 ha dichiarato «l'illegittimita' costituzionale dell' art. 458 del codice di procedura penale e dell' art. 1, comma 1, del decreto del Presidente della Repubblica 22 settembre 1988, n. 448 (Approvazione delle disposizioni sul processo penale a carico di imputati minorenni), nella parte in cui prevedono che, nel processo minorile, nel caso di giudizio abbreviato richiesto dall'imputato in seguito a un decreto di giudizio immediato, la composizione dell'organo giudicante sia quella monocratica del giudice per le indagini preliminari e non quella collegiale prevista dall' art. 50-bis, comma 2, del regio decreto ». Il testo si legge con questa regola. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il pubblico ministero richiede il giudizio immediato, anche fuori dai termini di cui all'articolo 454, comma 1, e comunque entro centottanta giorni dall'esecuzione della misura, per il reato in relazione al quale la persona sottoposta alle indagini si trova in stato di custodia cautelare, salvo che la richiesta pregiudichi gravemente le indagini. — _art. 453 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

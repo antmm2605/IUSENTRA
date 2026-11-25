@@ -1,7 +1,7 @@
 # Abbreviazione, proroga e sospensione dei termini
 
-- ID: `ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 c.p.a., art. 53 c.p.a., art. 54 c.p.a..
 
@@ -23,7 +23,7 @@
 - Il decreto di abbreviazione del termine, redatto in calce alla domanda, è notificato, a cura della parte che lo ha richiesto, all'amministrazione intimata e ai controinteressati; il termine abbreviato comincia a decorrere dall'avvenuta notificazione del decreto. — _art. 53 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- L'azione di annullamento per violazione di legge, incompetenza ed eccesso di potere si propone nel termine di decadenza di sessanta giorni. — _art. 29 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Nei casi d'urgenza, il presidente del tribunale può, su istanza di parte, abbreviare fino alla metà i termini previsti dal presente codice per la fissazione di udienze o di camere di consiglio. — _art. 53 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,14 +48,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 712/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4235/2024, Corte di Cassazione — civile, sez. 2, n. 25844/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 1358/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 22/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7119/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 52 c.p.a. (Termini e forme speciali di notificazione) — testo vigente, aggiornamento archivio 23/11/2026, versione `81f6565e8a5ec727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art52
 - art. 53 c.p.a. (Abbreviazione dei termini) — testo vigente, aggiornamento archivio 23/11/2026, versione `b5a2131915583f2b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art53
 - art. 54 c.p.a. (Deposito tardivo di memorie e documenti e sospensione dei termini) — testo vigente, aggiornamento archivio 23/11/2026, versione `f33feb754f85abae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art54
-- art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
 - Corte di Cassazione — civile, sez. U, n. 4637/2023 (testo integrale) — versione `7eb467844deb3c46` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U04637O&rows=1&wt=json
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 5854/2025 (testo integrale) — versione `73dec94f5c8c4216` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202303715&nomeFile=202505854_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 9101/2025 (testo integrale) — versione `9737a39583bde29a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202505732&nomeFile=202509101_11.html&subDir=Provvedimenti
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202601358/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202500712/2025
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404235/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202601358/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29

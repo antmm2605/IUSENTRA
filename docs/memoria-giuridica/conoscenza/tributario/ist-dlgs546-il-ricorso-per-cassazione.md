@@ -1,7 +1,7 @@
 # Il ricorso per cassazione
 
-- ID: `ist-dlgs546-il-ricorso-per-cassazione` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-il-ricorso-per-cassazione` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 62 d.lgs. 546/1992, art. 62-bis d.lgs. 546/1992, art. 63 d.lgs. 546/1992.
 
@@ -23,7 +23,7 @@
 - Quando la Corte di cassazione rinvia la causa alla commissione tributaria provinciale o regionale la riassunzione deve essere fatta nei confronti di tutte le parti personalmente entro il termine perentorio di sei mesi dalla pubblicazione della sentenza nelle forme rispettivamente previste per i giudizi di primo e di secondo grado in quanto applicabili. — _art. 63 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il ricorso può essere proposto avverso. — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Avverso la sentenza della corte di giustizia tributaria di secondo grado può essere proposto ricorso per cassazione per i motivi di cui ai numeri da 1 a 5 dell'art. 360, primo comma, del codice di procedura civile . — _art. 62 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,8 +54,9 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28688/2026, Corte di Cassazione — civile, sez. 5, n. 28473/2026, Corte di Cassazione — civile, sez. 5, n. 27994/2026, Corte di Cassazione — civile, sez. 5, n. 8367/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 62 d.lgs. 546/1992 (Norme applicabili) — testo vigente, aggiornamento archivio 21/11/2026, versione `771aeec751272a0e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art62
@@ -65,7 +66,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 116 d.lgs. 175/2024 (TU giustizia tributaria) (Norme applicabili) — testo vigente, aggiornamento archivio 24/11/2026, versione `a65aeaed63bff94a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art116
 - art. 117 d.lgs. 175/2024 (TU giustizia tributaria) (Provvedimenti sull'esecuzione provvisoria della sentenza impugnata per cassazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `bb8fed89793659c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art117
 - art. 118 d.lgs. 175/2024 (TU giustizia tributaria) (Giudizio di rinvio) — testo vigente, aggiornamento archivio 24/11/2026, versione `6499d295417064dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art118
-- art. 19 d.lgs. 546/1992 (Atti impugnabili e oggetto del ricorso) — testo vigente, aggiornamento archivio 21/11/2026, versione `96a6e88003c62a98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art19
 - Corte di Cassazione — civile, sez. 5, n. 33408/2025 (testo integrale) — versione `41fd0a293a5ffcd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025533408O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 23068/2025 (testo integrale) — versione `bc61fb5d047f2a37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025523068O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 29668/2026 (testo integrale) — versione `ea1d6241e9f875c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529668O&rows=1&wt=json
@@ -76,3 +76,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28434/2026, pronuncia:Corte di Cassazione — civile|28507/2026, pronuncia:Corte di Cassazione — civile|27994/2026, pronuncia:Corte di Cassazione — civile|28473/2026, pronuncia:Corte di Cassazione — civile|8367/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19

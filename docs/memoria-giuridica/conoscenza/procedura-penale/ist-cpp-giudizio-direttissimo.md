@@ -1,6 +1,6 @@
 # Giudizio direttissimo
 
-- ID: `ist-cpp-giudizio-direttissimo` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-giudizio-direttissimo` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p.p., art. 450 c.p.p., art. 451 c.p.p., art. 452 c.p.p..
@@ -11,6 +11,7 @@
 - «Ho confessato dopo l'arresto e mi hanno detto che ci sarà subito il processo.»
 
 ## Presupposti
+- Si applicano al giudizio di convalida le disposizioni dell'articolo 391, in quanto compatibili. — _art. 449 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Se l'arresto non è convalidato, il giudice restituisce gli atti al pubblico ministero. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice procede tuttavia a giudizio direttissimo quando l'imputato e il pubblico ministero vi consentono. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'arresto è convalidato, si procede immediatamente al giudizio. Nel caso di arresto effettuato ai sensi dell'articolo 380, comma 3, il giudice, se l'arresto è convalidato, quando manca la querela e questa può ancora sopravvenire, sospende il processo. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -79,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|243/2022, pronuncia:Corte costituzionale|98/2005, pronuncia:Corte di Cassazione — penale|10071/2025, pronuncia:Corte di Cassazione — penale|18374/2024, pronuncia:Corte costituzionale|199/2007, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|31588/2026, pronuncia:Corte di Cassazione — penale|39820/2025
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte costituzionale|243/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

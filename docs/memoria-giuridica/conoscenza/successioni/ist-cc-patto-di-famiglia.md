@@ -1,7 +1,7 @@
 # Patto di famiglia
 
-- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 768-bis c.c., art. 768-ter c.c., art. 768-quater c.c., art. 768-quinquies c.c..
 
@@ -30,9 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'inosservanza delle disposizioni del primo comma costituisce motivo di impugnazione ai sensi dell'articolo 768-quinquies. — _art. 768-sexies c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12268/2025, Corte di Cassazione — civile, sez. 2, n. 4376/2026, Corte di Cassazione — civile, sez. 2, n. 21796/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 768-bis c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `5b95a96eb2d2edb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768bis
@@ -67,11 +66,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 768-sexies c.c. (Rapporti con i terzi) — testo vigente, aggiornamento archivio n.d., versione `798b77ed2ee1fafc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768sexies
 - art. 768-septies c.c. (Scioglimento) — testo vigente, aggiornamento archivio n.d., versione `33e5bc74aea33566` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768septies
 - art. 768-octies c.c. (Controversie) — testo vigente, aggiornamento archivio n.d., versione `4072d36cdc4bd95e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768octies
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 5, n. 7965/2026 (testo integrale) — versione `d418276ceaba75f5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026507965O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29036/2025 (testo integrale) — versione `2099ad682bcf6361` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025229036S&rows=1&wt=json
 - Corte costituzionale, n. 120/2020 (testo integrale) — versione `cc1:9d4edfb8d45c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/120
@@ -84,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21796/2024
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10536/2025, pronuncia:Corte di Cassazione — civile|6612/2026, pronuncia:Corte di Cassazione — civile|21796/2024, pronuncia:Corte di Cassazione — civile|4376/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9

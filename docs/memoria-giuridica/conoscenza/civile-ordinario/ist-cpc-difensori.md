@@ -1,7 +1,7 @@
 # Difensori
 
-- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 82 c.p.c., art. 83 c.p.c., art. 84 c.p.c., art. 85 c.p.c..
 
@@ -22,7 +22,7 @@
 - Salvi i casi in cui la legge dispone altrimenti, davanti al tribunale e alla corte d'appello le parti debbono stare in giudizio col ministero di un procuratore legalmente esercente; e davanti alla Corte di cassazione col ministero di un avvocato iscritto nell'apposito albo. — _art. 82 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La costituzione si effettua mediante deposito di una memoria difensiva contenente, a pena di decadenza, le eccezioni processuali e di merito non rilevabili d'ufficio, nonché l'indicazione specifica dei mezzi di prova e dei documenti contestualmente prodotti. — _art. 207 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La procura può essere sempre revocata e il difensore può sempre rinunciarvi, ma la revoca e la rinuncia non hanno effetto nei confronti dell'altra parte finchè non sia avvenuta la sostituzione del difensore. — _art. 85 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,6 +54,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 6329/2026, Corte costituzionale, n. 26/2012, Corte di Cassazione — civile, sez. 2, n. 29539/2026, Corte di Cassazione — civile, sez. 3, n. 29581/2026, Corte di Cassazione — civile, sez. L, n. 29428/2026, Corte di Cassazione — civile, sez. 5, n. 29290/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 82 c.p.c. (Patrocinio) — testo vigente, aggiornamento archivio n.d., versione `fa85e82a43fc49d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art82
@@ -62,7 +63,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 85 c.p.c. (Revoca e rinuncia alla procura) — testo vigente, aggiornamento archivio n.d., versione `7f8486716f060985` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art85
 - art. 86 c.p.c. (Difesa personale della parte) — testo vigente, aggiornamento archivio 05/03/2026, versione `a3312334473d4bc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art86
 - art. 87 c.p.c. (Assistenza degli avvocati e del consulente tecnico) — testo vigente, aggiornamento archivio n.d., versione `b079963bd570ed9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art87
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
 - Corte di Cassazione — civile, sez. 5, n. 26602/2026 (testo integrale) — versione `a13051e1cd5f6869` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526602O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 33921/2025 (testo integrale) — versione `7bc2ab51f842a5c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333921O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 32073/2025 (testo integrale) — versione `44653f2761e23ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025532073O&rows=1&wt=json
@@ -76,3 +77,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte costituzionale|26/2012
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|82/1996, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|6329/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:207, norma:cpc:152

@@ -1,7 +1,7 @@
 # Garanzie in favore degli acquirenti di immobili da costruire
 
-- ID: `ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 d.lgs. 14/2019 (CCII), art. 386 d.lgs. 14/2019 (CCII), art. 387 d.lgs. 14/2019 (CCII), art. 388 d.lgs. 14/2019 (CCII).
 
@@ -36,9 +36,8 @@
 - Il costruttore è obbligato a contrarre ed a consegnare all'acquirente all'atto del trasferimento della proprietà a pena di nullità del contratto che può essere fatta valere solo dall'acquirente, una polizza assicurativa indennitaria decennale a beneficio dell'acquirente e con effetto dalla data di ultimazione dei lavori a copertura dei danni materiali e diretti all'immobile, compresi i danni ai terzi, cui sia tenuto ai sensi dell' articolo 1669 del codice civile , derivanti da rovina totale o parziale oppure da gravi difetti costruttivi delle opere, per vizio del suolo o per difetto della costruzione, e comunque manifestatisi successivamente alla stipula del contratto definitivo di compravendita o di assegnazione. — _art. 386 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -64,12 +63,10 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 386 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 4 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `f2b395f9a76698eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art386
 - art. 387 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 5 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `db83d88d0066a090` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art387
 - art. 388 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 6 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `6f124b68af6341b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art388
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9

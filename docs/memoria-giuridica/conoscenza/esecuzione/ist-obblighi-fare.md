@@ -1,7 +1,7 @@
 # Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
 
-- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 8 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 9 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto e ricorso al giudice dell'esecuzione per le modalità dell'esecuzione; misura coercitiva per ogni giorno di ritardo.
 
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 18396/2026, Corte di Cassazione — civile, sez. 2, n. 4905/2026, Corte di Cassazione — civile, sez. 2, n. 32996/2025, Corte costituzionale, n. 336/2002, Corte di Cassazione — civile, sez. 3, n. 25859/2026, Corte di Cassazione — civile, sez. L, n. 23818/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 612 c.p.c. (Esecuzione degli obblighi di fare e non fare: provvedimento) — testo vigente, aggiornamento archivio n.d., versione `b1dfc092176839dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art612
@@ -76,3 +77,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|25859/2026, pronuncia:Corte di Cassazione — civile|29656/2026, pronuncia:Corte costituzionale|336/2002, pronuncia:Corte di Cassazione — civile|18396/2026, pronuncia:Corte di Cassazione — civile|32996/2025, pronuncia:Corte di Cassazione — civile|4905/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25859/2026
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

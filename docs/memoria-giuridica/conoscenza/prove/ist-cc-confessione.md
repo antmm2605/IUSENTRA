@@ -1,7 +1,7 @@
 # Confessione
 
-- ID: `ist-cc-confessione` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-confessione` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2730 c.c., art. 2731 c.c., art. 2732 c.c., art. 2733 c.c..
 
@@ -21,13 +21,13 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La confessione non può essere revocata se non si prova che è stata determinata da errore di fatto o da violenza. — _art. 2732 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,8 +50,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28200/2026, Corte di Cassazione — civile, sez. 1, n. 26569/2026, Corte di Cassazione — civile, sez. 1, n. 26571/2026, Corte di Cassazione — civile, sez. 2, n. 22508/2026, Corte costituzionale, n. 158/1991, Corte di Cassazione — civile, sez. 1, n. 29237/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2730 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `cb8dabc6a7420c09` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2730
@@ -60,9 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2733 c.c. (Confessione giudiziale) — testo vigente, aggiornamento archivio n.d., versione `37af390abfdd1452` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2733
 - art. 2734 c.c. (Dichiarazioni aggiunte alla confessione) — testo vigente, aggiornamento archivio n.d., versione `0819223462737086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2734
 - art. 2735 c.c. (Confessione stragiudiziale) — testo vigente, aggiornamento archivio n.d., versione `1bf50708983a2977` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2735
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 1, n. 23778/2026 (testo integrale) — versione `cfd38cd2f1eb7f72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123778O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 21435/2026 (testo integrale) — versione `55c50639bc667fd7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21435O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 21267/2026 (testo integrale) — versione `9b5b14325a22bf60` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21267O&rows=1&wt=json
@@ -73,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28200/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28277/2026, pronuncia:Corte di Cassazione — civile|22508/2026, pronuncia:Corte di Cassazione — civile|26569/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9

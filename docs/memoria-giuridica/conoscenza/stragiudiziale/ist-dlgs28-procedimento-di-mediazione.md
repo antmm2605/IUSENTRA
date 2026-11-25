@@ -1,6 +1,6 @@
 # Procedimento di mediazione
 
-- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 3 d.lgs. 28/2010, art. 4 d.lgs. 28/2010, art. 5 d.lgs. 28/2010, art. 5-bis d.lgs. 28/2010.
@@ -22,6 +22,7 @@
 - Se il tentativo di conciliazione non risulta esperito, il giudice o l'arbitro, su eccezione di parte entro la prima udienza, provvede ai sensi dell'articolo 5, comma. — _art. 5-sexies d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al momento della nomina dell'esperto, le parti possono convenire la producibilità in giudizio della sua relazione, anche in deroga all'articolo. — _art. 8 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al mediatore e ai suoi ausiliari è fatto divieto di assumere diritti o obblighi connessi, direttamente o indirettamente, con gli affari trattati, fatta eccezione per quelli strettamente inerenti alla prestazione dell'opera o del servizio; è fatto loro divieto di percepire compensi direttamente dalle parti. — _art. 14 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 ha dichiarato «l'illegittimita' costituzionale dell'articolo 5, comma 1, del decreto legislativo 4 marzo 2010, n. 28 (Attuazione dell'articolo 60 della legge 18 giugno 2009, n. 69, in materia di mediazione finalizzata alla conciliazione delle controversie civili e commerciali)". Ha inoltre dichiarato "in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimita' costituzionale: [...] b) dell'art. 5, comma 2, primo periodo, del detto decreto legislativo, limitatamente alle parole «Fermo quanto previsto ». Il testo si legge con questa regola. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -121,3 +122,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

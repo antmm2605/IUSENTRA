@@ -1,7 +1,7 @@
 # Istruzione dibattimentale
 
-- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p.p., art. 497 c.p.p., art. 498 c.p.p., art. 499 c.p.p..
 
@@ -23,6 +23,7 @@
 - Salvo che la legge disponga diversamente, sulle opposizioni formulate nel corso dell'esame dei testimoni, dei periti, dei consulenti tecnici e delle parti private il presidente decide immediatamente e senza formalità. — _art. 504 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Resta salvo il diritto delle parti di concludere l'esame secondo l'ordine indicato negli articoli 498, commi 1 e 2, e 503, comma 2. — _art. 506 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, se l'imputato è assente ovvero rifiuta di sottoporsi all'esame, dispone, a richiesta di parte, che sia data lettura dei verbali delle dichiarazioni rese dall'imputato al pubblico ministero o alla polizia giudiziaria su delega del pubblico ministero o al giudice nel corso delle indagini preliminari o nell'udienza preliminare, ma tali dichiarazioni non possono essere utilizzate nei confronti di altri senza il loro consenso salvo che ricorrano i presupposti di cui all'articolo 500, comma. — _art. 513 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 512 c.p.p.: Corte cost. n. 218/2020 ha dichiarato «l'illegittimita' costituzionale dell' art. 512, comma 1, del codice di procedura penale , nella parte in cui non prevede che, alle condizioni ivi stabilite, sia data lettura delle dichiarazioni rese al giudice per le indagini preliminari in sede di interrogatorio di garanzia dall'imputato di un reato collegato a norma dell'art. 371, comma 2, lettera b), che, avendo ricevuto l'avvertimento di cui all'art. 64, comma 3, lettera c), sia stato citato per essere sentito come testimone». Il testo si legge con questa regola. — _art. 512 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Quando non è possibile provvedere in tale modo, il giudice pronuncia ordinanza con la quale, se è necessario, sospende il dibattimento e fissa la data della nuova udienza nel termine massimo di sessanta giorni. — _art. 508 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,7 +34,7 @@
 - Gli enti e le associazioni intervenuti nel processo a norma dell'articolo 93 possono chiedere al presidente di rivolgere domande ai testimoni, ai periti, ai consulenti tecnici e alle parti private che si sono sottoposte a esame. — _art. 505 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Possono altresì chiedere al giudice l'ammissione di nuovi mezzi di prova utili all'accertamento dei fatti. — _art. 505 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,9 +59,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 26887/2024, Corte costituzionale, n. 92/2006, Corte di Cassazione — penale, sez. U, n. 9788/2025, Corte costituzionale, n. 330/1994, Corte di Cassazione — penale, sez. 2, n. 17639/2026, Corte di Cassazione — penale, sez. 2, n. 39557/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 29378/2026, Corte costituzionale, n. 182/2021.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 496 c.p.p. (Ordine e modalità dell'assunzione delle prove) — testo vigente, aggiornamento archivio n.d., versione `0d0c18a3e30fcf11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art496
@@ -85,7 +87,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 513 c.p.p. (Lettura delle dichiarazioni rese dall'imputato nel corso delle indagini preliminari o nell'udienza preliminare) — testo vigente, aggiornamento archivio n.d., versione `b85129dd2cd441e4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art513
 - art. 514 c.p.p. (Letture vietate) — testo vigente, aggiornamento archivio n.d., versione `6828a3e8570bacdd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art514
 - art. 515 c.p.p. (Allegazione di atti al fascicolo per il dibattimento) — testo vigente, aggiornamento archivio n.d., versione `7c57c808c12daa5e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art515
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 7, n. 33310/2025 (testo integrale) — versione `67b9f91b95ece5f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025733310O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 41198/2024 (testo integrale) — versione `ca3b6d73b7b8fb33` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024441198S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. U, n. 30016/2024 (testo integrale) — versione `315f6550e1bcd956` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024U30016S&rows=1&wt=json
@@ -97,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/1995, pronuncia:Corte costituzionale|500/2002, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte costituzionale|92/2006, pronuncia:Corte di Cassazione — penale|26887/2024, pronuncia:Corte di Cassazione — penale|9788/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

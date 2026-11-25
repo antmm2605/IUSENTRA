@@ -1,7 +1,7 @@
 # Accertamento con adesione
 
-- ID: `ist-adesione` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-adesione` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di accertamento con adesione prima dell'impugnazione.
 
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 140/2011, Corte di Cassazione — civile, sez. 5, n. 29076/2025, Corte di Cassazione — civile, sez. 5, n. 29078/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 6 d.lgs. 218/1997 (Istanza del contribuente) — testo vigente, aggiornamento archivio n.d., versione `b55ab17f7c5abc36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-06-19;218~art6
@@ -76,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29076/2025
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Fondo patrimoniale
 
-- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 c.c., art. 168 c.c., art. 169 c.c., art. 170 c.c..
 
@@ -22,13 +22,14 @@
 - La proprietà dei beni costituenti il fondo patrimoniale spetta ad entrambi i coniugi, salvo che sia diversamente stabilito nell'atto di costituzione. — _art. 168 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Non sono soggetti alla prescrizione i diritti indisponibili e gli altri diritti indicati dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Con la medesima periodicità, il debitore deposita una relazione sulla situazione economico-patrimoniale e finanziaria che, entro il giorno successivo, è iscritta nel registro delle imprese su richiesta del cancelliere; d) ordina al debitore il versamento, entro un termine perentorio non superiore a dieci giorni, di una somma per le spese della procedura, nella misura necessaria fino alla scadenza del termine fissato ai sensi del comma 1, lettera a). — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Salvo che sia stata pronunciata l'esdebitazione nei casi preveduti dall'articolo 233, comma 1, lettere c) e d), il tribunale, entro cinque anni dal decreto di chiusura, su istanza del debitore o di qualunque creditore, può ordinare che la liquidazione giudiziale già chiusa sia riaperta, quando risulta che nel patrimonio del debitore esistono attività in misura tale da rendere utile il provvedimento. — _art. 237 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,9 +52,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 25112/2026, Corte di Cassazione — civile, sez. 5, n. 25114/2026, Corte di Cassazione — civile, sez. 2, n. 22500/2026, Corte costituzionale, n. 73/1958, Corte di Cassazione — civile, sez. 5, n. 25112/2026, Corte di Cassazione — civile, sez. 5, n. 25114/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 1950/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 167 c.c. (Costituzione del fondo patrimoniale) — testo vigente, aggiornamento archivio n.d., versione `67d719988a00eaca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art167
@@ -61,11 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 169 c.c. (Alienazione dei beni del fondo) — testo vigente, aggiornamento archivio n.d., versione `b181f2771b58d084` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art169
 - art. 170 c.c. (Esecuzione sui beni e sui frutti) — testo vigente, aggiornamento archivio n.d., versione `6097dfb803969b19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art170
 - art. 171 c.c. (Cessazione del fondo) — testo vigente, aggiornamento archivio n.d., versione `8bcc288ffb7d2e20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art171
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
+- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
+- art. 237 d.lgs. 14/2019 (CCII) (Casi di riapertura della procedura di liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `22a35afe67daacda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art237
 - Corte di Cassazione — civile, sez. 1, n. 11600/2025 (testo integrale) — versione `18fb91d8790e0bcd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111600O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 10672/2025 (testo integrale) — versione `46ee49b748e98c3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025310672O&rows=1&wt=json
 - Corte costituzionale, n. 18/1992 (testo integrale) — versione `cc1:c9588d632c5c` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/18
@@ -77,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|26690/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|22500/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16909/2025, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29089/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:237, norma:ccii:44, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12

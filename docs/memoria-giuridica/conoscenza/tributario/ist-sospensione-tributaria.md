@@ -1,6 +1,6 @@
 # Sospensione dell'atto impugnato (art. 47)
 
-- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza motivata di sospensione dell'atto impugnato alla Corte di giustizia tributaria.
@@ -12,6 +12,7 @@
 - «L'accertamento è palesemente sbagliato e il pagamento immediato mi metterebbe in ginocchio.»
 
 ## Presupposti
+- Il ricorrente, se dall'atto impugnato può derivargli un danno grave ed irreparabile, può chiedere alla corte di giustizia tributaria di primo o di secondo grado presso la quale è pendente il giudizio, ovvero adita ai sensi dell'articolo 117 la sospensione dell'esecuzione dell'atto stesso con istanza motivata proposta nel ricorso o con atto separato notificata alle altre parti e depositato in segreteria sempre che siano osservate le disposizioni di cui all'articolo 68. — _art. 96 d.lgs. 175/2024 (TU giustizia tributaria)_ (ancora letterale trovata nel testo vigente)
 - L'udienza di trattazione dell'istanza di sospensione non può, in ogni caso, coincidere con l'udienza di trattazione del merito della controversia. — _art. 47 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -72,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|65/2018, pronuncia:Corte di Cassazione — civile|24571/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|65/2018
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

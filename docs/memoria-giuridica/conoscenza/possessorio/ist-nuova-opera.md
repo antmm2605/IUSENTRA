@@ -1,7 +1,7 @@
 # Denuncia di nuova opera e di danno temuto
 
-- ID: `ist-nuova-opera` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-nuova-opera` · materia: possessorio · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per denuncia di nuova opera o di danno temuto al tribunale del luogo.
 
@@ -19,8 +19,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il proprietario, il titolare di un diritto reale di godimento o il possessore può denunciare la nuova opera da cui teme danno, purché non sia terminata e non sia trascorso un anno dal suo inizio; il giudice può vietarne la continuazione o permetterla con cautele. — _art. 1171 c.c._ (ancora letterale trovata nel testo vigente)
@@ -50,15 +49,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pos_nuova_opera_danno_temuto»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 16887/2026, Corte costituzionale, n. 380/2005, Corte costituzionale, n. 81/1967, Corte di Cassazione — civile, sez. 2, n. 15129/2026, Corte di Cassazione — civile, sez. 2, n. 10534/2026, Corte di Cassazione — civile, sez. 3, n. 28542/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1171 c.c. (Denunzia di nuova opera) — testo vigente, aggiornamento archivio n.d., versione `985830b5714f2083` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1171
 - art. 1172 c.c. (Denunzia di danno temuto) — testo vigente, aggiornamento archivio n.d., versione `1428de81abc0b0b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1172
 - art. 688 c.p.c. (Forma dell'istanza di denuncia) — testo vigente, aggiornamento archivio n.d., versione `319d88992b4f4549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art688
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - Corte di Cassazione — civile, sez. 3, n. 13532/2026 (testo integrale) — versione `acc17d8ff81222eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313532O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 1683/2026 (testo integrale) — versione `a6602bb8cb07f2df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026301683O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29706/2025 (testo integrale) — versione `ec3f69077b885f8f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025229706S&rows=1&wt=json
@@ -70,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1683/2026, pronuncia:Corte di Cassazione — civile|29706/2025, pronuncia:Corte costituzionale|380/2005, pronuncia:Corte costituzionale|81/1967, pronuncia:Corte di Cassazione — civile|10534/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|16887/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946

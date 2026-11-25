@@ -1,6 +1,6 @@
 # Imputabilita
 
-- ID: `ist-cp-imputabilita` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-imputabilita` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 85 c.p., art. 86 c.p., art. 87 c.p., art. 88 c.p..
@@ -21,14 +21,14 @@
 - La disposizione della prima parte dell'articolo 85 non si applica a chi si è messo in stato d'incapacità d'intendere o di volere al fine di commettere il reato, o di prepararsi una scusa. — _art. 87 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Le disposizioni dei due articoli precedenti si applicano anche quando il fatto è stato commesso sotto l'azione di sostanze stupefacenti. — _art. 93 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'aggravamento di pena stabilito nella prima parte di questo articolo si applica anche quando il reato è commesso sotto l'azione di sostanze stupefacenti da chi è dedito all'uso di tali sostanze. — _art. 94 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|208/2009, pronuncia:Corte costituzionale|274/2009, pronuncia:Corte di Cassazione — penale|28856/2026, pronuncia:Corte di Cassazione — penale|39772/2026, pronuncia:Corte di Cassazione — penale|586/2025, pronuncia:Corte costituzionale|114/1998, pronuncia:Corte costituzionale|374/2004, pronuncia:Corte di Cassazione — penale|18932/2026, pronuncia:Corte di Cassazione — pe
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|586/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

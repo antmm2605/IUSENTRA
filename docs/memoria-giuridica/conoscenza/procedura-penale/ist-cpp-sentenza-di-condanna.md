@@ -1,7 +1,7 @@
 # Sentenza di condanna
 
-- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 533 c.p.p., art. 534 c.p.p., art. 535 c.p.p., art. 536 c.p.p..
 
@@ -25,10 +25,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Con lo stesso dispositivo è ordinata la cancellazione totale o parziale, secondo le circostanze e, se è il caso, la ripristinazione, la rinnovazione o la riforma dell'atto o del documento, con la prescrizione del modo con cui deve essere eseguita. — _art. 537 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La legge stabilisce i casi nei quali i provvedimenti del giudice sono soggetti a impugnazione e determina il mezzo con cui possono essere impugnati. — _art. 568 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le sentenze di condanna di primo grado sono provvisoriamente esecutive. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,8 +52,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 3/2019, Corte costituzionale, n. 451/1999, Corte di Cassazione — penale, sez. 7, n. 40731/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 533 c.p.p. (Condanna dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `bd73613d4cf07403` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art533
@@ -63,8 +64,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 536-bis c.p.p. (Disposizioni in materia di confisca per equivalente) — testo vigente, aggiornamento archivio n.d., versione `c2d9068ba33a14c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art536bis
 - art. 537 c.p.p. (Pronuncia sulla falsità di documenti) — testo vigente, aggiornamento archivio n.d., versione `2a8abc0824a4d1f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art537
 - art. 537-bis c.p.p. (Indegnità a succedere) — testo vigente, aggiornamento archivio n.d., versione `fef3b290b28f9f0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art537bis
-- art. 568 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `72d3484b28515b94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art568
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — penale, sez. 7, n. 37634/2026 (testo integrale) — versione `adf1e305f246ac52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737634O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 40287/2026 (testo integrale) — versione `c5c911f18b73b296` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740287O&rows=1&wt=json
 - Corte costituzionale, n. 123/2023 (testo integrale) — versione `cc1:a40bacc22e51` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/123
@@ -77,3 +77,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte costituzionale|451/1999
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpp:4, norma:cpp:568

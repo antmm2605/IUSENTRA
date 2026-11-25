@@ -1,7 +1,7 @@
 # Oggetto del contratto
 
-- ID: `ist-cc-oggetto-del-contratto` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-oggetto-del-contratto` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1346 c.c., art. 1347 c.c., art. 1348 c.c., art. 1349 c.c..
 
@@ -21,17 +21,15 @@
 - La prestazione di cose future può essere dedotta in contratto, salvi i particolari divieti della legge. — _art. 1348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Al fine di favorire la realizzazione degli accordi di cui al comma 3 dell'articolo 2, il Ministro dei lavori pubblici convoca le organizzazioni della proprietà edilizia e dei conduttori maggiormente rappresentative a livello nazionale entro sessanta giorni dalla data di entrata in vigore della presente legge e, successivamente, ogni tre anni a decorrere dalla medesima data, al fine di promuovere una convenzione, di seguito denominata "convenzione nazionale", che individui i criteri generali per la definizione dei canoni, anche in relazione alla durata dei contratti, alla rendita catastale dell'immobile e ad altri parametri oggettivi, nonché delle modalità per garantire particolari esigenze delle parti. — _art. 4 l. 431/1998_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La determinazione rimessa al mero arbitrio del terzo non si può impugnare se non provando la sua mala fede. — _art. 1349 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se manca la determinazione del terzo e le parti non si accordano per sostituirlo, il contratto è nullo. — _art. 1349 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,19 +55,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 15986/2024, Corte di Cassazione — civile, sez. 1, n. 16561/2023, Corte di Cassazione — civile, sez. 2, n. 36542/2022, Corte di Cassazione — civile, sez. 3, n. 28202/2026, Corte di Cassazione — civile, sez. 1, n. 21512/2026, Corte di Cassazione — civile, sez. 2, n. 27247/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1346 c.c. (Requisiti) — testo vigente, aggiornamento archivio n.d., versione `f5c330d77bef0ca2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1346
 - art. 1347 c.c. (Possibilità sopravvenuta dell'oggetto) — testo vigente, aggiornamento archivio n.d., versione `94011bafa9006542` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1347
 - art. 1348 c.c. (Cose future) — testo vigente, aggiornamento archivio n.d., versione `961ed3d5d4e006fa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1348
 - art. 1349 c.c. (Determinazione dell'oggetto) — testo vigente, aggiornamento archivio n.d., versione `3d2b9c6b16286589` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1349
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 4 l. 431/1998 (Convenzione nazionale) — testo vigente, aggiornamento archivio n.d., versione `19992c03bc85447d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art4
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 1, n. 28832/2026 (testo integrale) — versione `1276ffe12f6ce8cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128832O&rows=1&wt=json
 - Corte costituzionale, n. 204/1997 (testo integrale) — versione `cc1:6683ec97f33a` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/204
 - Corte di Cassazione — civile, sez. 1, n. 29186/2026 (testo integrale) — versione `8b75a5b4a0e9df2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129186O&rows=1&wt=json
@@ -82,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|32/2018, pronuncia:Corte di Cassazione — civile|19729/2026, pronuncia:Corte di Cassazione — civile|16561/2023, pronuncia:Corte di Cassazione — civile|36542/2022
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2000, pronuncia:Corte di Cassazione — civile|15986/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:25, norma:dlgs206:33, norma:l431:4, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

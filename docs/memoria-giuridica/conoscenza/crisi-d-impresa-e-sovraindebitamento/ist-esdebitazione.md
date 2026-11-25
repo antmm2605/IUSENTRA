@@ -1,6 +1,6 @@
 # Esdebitazione (anche del debitore incapiente)
 
-- ID: `ist-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di esdebitazione al tribunale (per l'incapiente tramite l'OCC).
@@ -12,6 +12,7 @@
 - «Ho perso il lavoro e ho debiti accumulati da anni che non potrò mai saldare.»
 
 ## Presupposti
+- Ricorre il presupposto di cui al comma 1, primo periodo, anche quando il debitore è in possesso di un reddito che, su base annua e dedotte le spese di produzione del reddito e quanto occorrente al mantenimento suo e della sua famiglia, sia non superiore all'assegno sociale aumentato della metà moltiplicato per un parametro corrispondente al numero dei componenti il nucleo familiare della scala di equivalenza dell'ISEE di cui al decreto del Presidente del Consiglio dei ministri del 5 dicembre 2013, n. 159 . — _art. 283 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Se il debitore è una società o altro ente, le condizioni stabilite nell'articolo 280 devono sussistere nei confronti dei soci illimitatamente responsabili e dei legali rappresentanti. — _art. 278 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'esdebitazione opera anteriormente alla chiusura, nella segnalazione si dà atto dei fatti rilevanti per la concessione o il diniego del beneficio. — _art. 282 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -67,3 +68,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|104/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

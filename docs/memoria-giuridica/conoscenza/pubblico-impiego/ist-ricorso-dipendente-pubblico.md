@@ -1,6 +1,6 @@
 # Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
 
-- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 16 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 17 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 44 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per la condanna dell'amministrazione al pagamento delle differenze; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -174,3 +174,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r14 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202403741/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202603418/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026
 - r16 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202403741/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202603418/2026
+- r17 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

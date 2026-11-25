@@ -1,6 +1,6 @@
 # Procedimento (liquidazione coatta amministrativa)
 
-- ID: `ist-ccii-procedimento-liquidazione-coatta-amministrativa` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-procedimento-liquidazione-coatta-amministrativa` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 295 d.lgs. 14/2019 (CCII), art. 296 d.lgs. 14/2019 (CCII), art. 297 d.lgs. 14/2019 (CCII), art. 298 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Una società sotto liquidazione coatta vuole proporre un concordato ai creditori.»
 
 ## Presupposti
+- Si applicano al commissario liquidatore le disposizioni degli articoli 129, 134, 135 e 136, comma 1, intendendosi sostituiti nei poteri del tribunale e del giudice delegato quelli dell'autorità che vigila sulla liquidazione. — _art. 302 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Quando la legge ammette la procedura di liquidazione coatta amministrativa e quella di liquidazione giudiziale, la dichiarazione di apertura della liquidazione giudiziale preclude la liquidazione coatta amministrativa e il provvedimento che ordina la liquidazione coatta amministrativa preclude l'apertura della liquidazione giudiziale. — _art. 295 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la legge non dispone diversamente, le imprese soggette a liquidazione coatta amministrativa possono essere sempre ammesse alla procedura di concordato preventivo, osservato, per le imprese non assoggettabili a liquidazione giudiziale, l'articolo 297, comma 8. — _art. 296 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Accertato giudizialmente lo stato d'insolvenza a norma degli articoli 297 e 298, sono applicabili, con effetto dalla data del provvedimento che ha accertato lo stato di insolvenza, le disposizioni del titolo V, capo I, sezione IV, anche nei riguardi dei soci a responsabilità illimitata, sostituito al deposito della domanda di apertura della liquidazione giudiziale il deposito della domanda per l'accertamento dello stato di insolvenza. — _art. 299 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -93,3 +94,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

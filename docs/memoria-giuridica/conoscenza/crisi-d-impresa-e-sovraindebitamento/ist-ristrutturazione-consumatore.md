@@ -1,6 +1,6 @@
 # Ristrutturazione dei debiti del consumatore
 
-- ID: `ist-ristrutturazione-consumatore` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ristrutturazione-consumatore` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di ristrutturazione dei debiti tramite l'OCC al tribunale.
@@ -12,6 +12,7 @@
 - «I creditori non accettano di ridurre le rate: posso chiedere al giudice di approvare un piano lo stesso?»
 
 ## Presupposti
+- Il consumatore sovraindebitato, con l'ausilio dell'OCC, può proporre ai creditori un piano di ristrutturazione dei debiti che indichi in modo specifico tempi e modalità per superare la crisi da sovraindebitamento. — _art. 67 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - L'OCC, nella sua relazione, deve indicare anche se il soggetto finanziatore, ai fini della concessione del finanziamento, abbia tenuto conto del merito creditizio del debitore, valutato in relazione al suo reddito disponibile, dedotto l'importo necessario a mantenere un dignitoso tenore di vita. — _art. 68 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il consumatore non può accedere alla procedura disciplinata in questa sezione se è già stato esdebitato nei cinque anni precedenti la domanda o ha già beneficiato dell'esdebitazione per due volte, ovvero ha determinato la situazione di sovraindebitamento con colpa grave, malafede o frode. — _art. 69 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -75,3 +76,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11676/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Specie di pene, in generale
 
-- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 17 c.p., art. 18 c.p., art. 19 c.p., art. 20 c.p..
@@ -18,7 +18,7 @@
 - Salvo quanto previsto da particolari disposizioni di legge, le pene sostitutive della reclusione e dell'arresto sono disciplinate dal Capo III della legge 24 novembre 1981, n. 689, e sono le seguenti: 1) la semilibertà sostitutiva; 2) la detenzione domiciliare sostitutiva; 3) il lavoro di pubblica utilità sostitutivo; 4) la pena pecuniaria sostitutiva. — _art. 20-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 17 c.p.: Corte cost. n. 168/1994 ha dichiarato «l'illegittimita' costituzionale degli artt. 17 e 22 del codice penale nella parte in cui non escludono l'applicazione della pena dell'ergastolo al minore imputabile». Il testo si legge con questa regola. — _art. 17 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Le pene accessorie per i delitti sono: 1) l'interdizione dai pubblici uffici; 2) l'interdizione da una professione o da un'arte; 3) l'interdizione legale; 4) l'interdizione dagli uffici direttivi delle persone giuridiche e delle imprese; 5) l'incapacità di contrattare con la pubblica amministrazione; 5-bis) l'estinzione del rapporto di impiego o di lavoro; 6) la decadenza o la sospensione dall'esercizio della responsabilità genitoriale . Le pene accessorie per le contravvenzioni sono: 1) la sospensione dall'esercizio di una professione o di un'arte; 2) la sospensione dagli uffici direttivi delle persone giuridiche e delle imprese. — _art. 19 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,9 +51,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 260/2020, Corte di Cassazione — civile, sez. 1, n. 20068/2025, Corte costituzionale, n. 402/2008, Corte di Cassazione — civile, sez. 1, n. 12233/2026, Corte di Cassazione — penale, sez. 5, n. 40669/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 40569/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 17 c.p. (Pene principali: specie) — testo vigente, aggiornamento archivio n.d., versione `3b80f113d1b64b29` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art17
@@ -73,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|274/1983, pronuncia:Corte di Cassazione — civile|12239/2026, pronuncia:Corte costituzionale|260/2020, pronuncia:Corte di Cassazione — penale|21640/2026
 - r3 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

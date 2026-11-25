@@ -1,7 +1,7 @@
 # Sequestri
 
-- ID: `ist-cpp-sequestri` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sequestri` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 253 c.p.p., art. 254 c.p.p., art. 254-bis c.p.p., art. 255 c.p.p..
 
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40002/2026, Corte di Cassazione — penale, sez. 5, n. 37806/2026, Corte di Cassazione — penale, sez. 3, n. 31433/2026, Corte costituzionale, n. 209/1987, Corte di Cassazione — penale, sez. 3, n. 25366/2026, Corte di Cassazione — penale, sez. 5, n. 12265/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 253 c.p.p. (Oggetto e formalità del sequestro) — testo vigente, aggiornamento archivio n.d., versione `139dd63438793abb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art253
@@ -92,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|36847/2026, pronuncia:Corte di Cassazione — penale|37806/2026, pronuncia:Corte di Cassazione — penale|40002/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

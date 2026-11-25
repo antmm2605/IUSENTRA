@@ -1,6 +1,6 @@
 # Azione di manutenzione
 
-- ID: `ist-manutenzione` · materia: possessorio · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-manutenzione` · materia: possessorio · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per manutenzione nel possesso al tribunale del luogo.
@@ -12,6 +12,7 @@
 - «Qualcuno continua a disturbare il mio uso del cortile anche se non me lo ha tolto.»
 
 ## Presupposti
+- Anche colui che ha subito uno spoglio non violento o clandestino può chiedere di essere rimesso nel possesso, se ricorrono le condizioni indicate dal comma precedente. — _art. 1170 c.c._ (ancora letterale trovata nel testo vigente)
 - Si applica l'articolo 669-novies, terzo comma . 113a 115 116. — _art. 703 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -70,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|419/1996, pronuncia:Corte di Cassazione — civile|28542/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

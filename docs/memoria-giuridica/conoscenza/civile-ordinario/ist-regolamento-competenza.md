@@ -1,6 +1,6 @@
 # Regolamento di competenza
 
-- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla Corte di cassazione per regolamento di competenza (in alternativa: riassunzione davanti al giudice indicato).
@@ -12,6 +12,7 @@
 - «Collega, non siamo sicuri che la causa spetti al giudice ordinario.»
 
 ## Presupposti
+- La pubblica amministrazione che non è parte in causa può chiedere in ogni stato e grado del processo che sia dichiarato dalle sezioni unite della Corte di cassazione il difetto di giurisdizione del giudice ordinario a causa dei poteri attribuiti dalla legge all'amministrazione stessa, finchè la giurisdizione non sia stata affermata con sentenza passata in giudicato. — _art. 41 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La ordinanza che, pronunciando sulla competenza anche ai sensi degli articoli 39 e 40, non decide il merito della causa e i provvedimenti che dichiarano la sospensione del processo ai sensi dell'articolo 295 possono essere impugnati soltanto con istanza di regolamento di competenza. — _art. 42 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando, in seguito alla ordinanza che dichiara l'incompetenza del giudice adito per ragione di materia o per territorio nei casi di cui all'articolo 28, la causa nei termini di cui all'articolo 50 è riassunta davanti ad altro giudice, questi, se ritiene di essere a sua volta incompetente, richiede d'ufficio il regolamento di competenza. — _art. 45 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -97,3 +98,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|460/2005, pronuncia:Corte di Cassazione — civile|28410/2026, pronuncia:Corte di Cassazione — civile|29491/2026, pronuncia:Corte di Cassazione — civile|29649/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte costituzionale|50/2010, pronuncia:Corte di Cassazione — civile|28410/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

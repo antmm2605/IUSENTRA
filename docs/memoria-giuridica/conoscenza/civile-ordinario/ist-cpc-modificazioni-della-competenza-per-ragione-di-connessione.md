@@ -1,7 +1,7 @@
 # Modificazioni della competenza per ragione di connessione
 
-- ID: `ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 31 c.p.c., art. 32 c.p.c., art. 33 c.p.c., art. 34 c.p.c..
 
@@ -22,7 +22,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il giudice, se per legge o per esplicita domanda di una delle parti è necessario decidere con efficacia di giudicato una questione pregiudiziale che appartiene per materia o valore alla competenza di un giudice superiore, rimette tutta la causa a quest'ultimo, assegnando alle parti un termine perentorio per la riassunzione della causa davanti a lui. — _art. 34 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - La domanda di garanzia può essere proposta al giudice competente per la causa principale affinchè sia decisa nello stesso processo. — _art. 32 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,8 +51,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 17984/2026, Corte di Cassazione — civile, sez. 1, n. 30536/2025, Corte di Cassazione — civile, sez. 2, n. 27024/2026, Corte di Cassazione — civile, sez. 3, n. 8353/2026, Corte costituzionale, n. 75/2026, Corte di Cassazione — civile, sez. 2, n. 29577/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 31 c.p.c. (Cause accessorie) — testo vigente, aggiornamento archivio n.d., versione `a5bac5b64d3ee3eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art31
@@ -61,7 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 34 c.p.c. (Accertamenti incidentali) — testo vigente, aggiornamento archivio n.d., versione `5705e63f719598d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art34
 - art. 35 c.p.c. (Eccezione di compensazione) — testo vigente, aggiornamento archivio n.d., versione `5f1c35c7b0645883` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art35
 - art. 36 c.p.c. (Cause riconvenzionali) — testo vigente, aggiornamento archivio n.d., versione `d61c5a2e4db4df64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art36
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte di Cassazione — civile, sez. 2, n. 29087/2026 (testo integrale) — versione `9c369123d8e4f4d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229087O&rows=1&wt=json
 - Corte costituzionale, n. 232/2004 (testo integrale) — versione `cc1:f7b0afadb810` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/232
 - Corte costituzionale, n. 67/2023 (testo integrale) — versione `cc1:8b337f2b8297` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/67
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|112/1998, pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|25429/2026, pronuncia:Corte di Cassazione — civile|17984/2026, pronuncia:Corte di Cassazione — civile|27024/2026, pronuncia:Corte di Cassazione — civile|30536/2025, pronuncia:Corte di Cassazione — civile|8353/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323

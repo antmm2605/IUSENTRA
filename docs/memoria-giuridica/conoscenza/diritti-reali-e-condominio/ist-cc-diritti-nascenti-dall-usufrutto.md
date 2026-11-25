@@ -1,7 +1,7 @@
 # Diritti nascenti dall'usufrutto
 
-- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 981 c.c., art. 982 c.c., art. 983 c.c., art. 984 c.c..
 
@@ -12,6 +12,7 @@
 - «Ho fatto migliorie nella casa in usufrutto: mi spetta qualcosa alla fine?»
 
 ## Presupposti
+- Se l'usufrutto comprende cose consumabili, l'usufruttuario ha diritto di servirsene e ha l'obbligo di pagarne il valore al termine dell'usufrutto secondo la stima convenuta. — _art. 995 c.c._ (ancora letterale trovata nel testo vigente)
 - L'usufruttuario ha il diritto di conseguire il possesso della cosa di cui ha l'usufrutto, salvo quanto è disposto dall'art. 1002. — _art. 982 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'usufrutto si estende a tutte le accessioni della cosa. — _art. 983 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il proprietario dopo l'inizio dell'usufrutto, con il consenso dell'usufruttuario, ha fatto nel fondo costruzioni o piantagioni, l'usufruttuario è tenuto a corrispondere gli interessi sulle somme impiegate. — _art. 983 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,9 +33,7 @@
 - Egli ha diritto di toglierle alla fine dell'usufrutto, qualora ciò possa farsi senza nocumento della cosa, salvo che il proprietario preferisca ritenere le addizioni stesse. — _art. 986 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 33396/2025, Corte di Cassazione — civile, sez. 2, n. 9476/2022, Corte di Cassazione — civile, sez. 2, n. 31398/2025, Corte di Cassazione — civile, sez. 2, n. 31400/2025, Corte di Cassazione — civile, sez. 2, n. 31669/2025, Corte di Cassazione — civile, sez. 2, n. 28202/2023.
 
 ## Fonti con versione
@@ -80,11 +79,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 998 c.c. (Scorte vive e morte) — testo vigente, aggiornamento archivio n.d., versione `b67be104121ac9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art998
 - art. 999 c.c. (Locazioni concluse dall'usufruttuario) — testo vigente, aggiornamento archivio n.d., versione `f531af4a1113a18a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art999
 - art. 1000 c.c. (Riscossione di capitali) — testo vigente, aggiornamento archivio n.d., versione `56947a3e83ae94bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1000
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 28426/2025 (testo integrale) — versione `7ecf60aca41b3be5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025528426O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1314/2024 (testo integrale) — versione `ee4533d8165aa475` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201314O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 33108/2021 (testo integrale) — versione `b71c244ce35e46f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021233108O&rows=1&wt=json
@@ -95,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20635/2025, pronuncia:Corte di Cassazione — civile|28202/2023, pronuncia:Corte di Cassazione — civile|31398/2025, pronuncia:Corte di Cassazione — civile|33396/2025, pronuncia:Corte di Cassazione — civile|9476/2022
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28202/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

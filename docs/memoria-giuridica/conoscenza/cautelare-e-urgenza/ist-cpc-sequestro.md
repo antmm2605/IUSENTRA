@@ -1,7 +1,7 @@
 # Sequestro
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..
 
@@ -17,18 +17,22 @@
 - Nel disporre il sequestro giudiziario, il giudice nomina il custode, stabilisce i criteri e i limiti dell'amministrazione delle cose sequestrate e le particolari cautele idonee a render più sicura la custodia e a impedire la divulgazione dei segreti. — _art. 676 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il sequestro giudiziario si esegue a norma degli articoli 605 e seguenti, in quanto applicabili, omessa la notificazione del precetto per consegna o rilascio nonché la comunicazione di cui all'art. 608, primo comma. L'art. 608, primo comma, è applicabile se il custode sia persona diversa dal detentore . Il giudice, col provvedimento di autorizzazione del sequestro o successivamente, può ordinare al terzo detentore del bene sequestrato di esibirlo o di consentire l'immediata immissione in possesso del custode. — _art. 677 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il sequestro conservativo sui mobili e sui crediti si esegue secondo le norme stabilite per il pignoramento presso il debitore o presso terzi. — _art. 678 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il sequestro conservativo si autorizza su istanza del creditore che ha fondato timore di perdere la garanzia del proprio credito. — _art. 671 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - Il provvedimento che autorizza il sequestro perde efficacia, se non è eseguito entro il termine di trenta giorni dalla pronuncia. — _art. 675 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il provvedimento è concesso prima della causa, il giudizio di merito va iniziato nel termine perentorio fissato dal giudice, non superiore a sessanta giorni, o in mancanza entro sessanta giorni, a pena di inefficacia. — _art. 669-octies c.p.c._ (ancora letterale trovata nel testo vigente)
+- Il provvedimento che autorizza il sequestro perde efficacia se non è eseguito entro trenta giorni dalla pronuncia. — _art. 675 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Contro l'ordinanza che concede o nega il provvedimento cautelare si propone reclamo al collegio nel termine perentorio di quindici giorni dalla pronuncia in udienza o dalla comunicazione o notificazione, se anteriore; non si appella e non si applicano i mezzi di impugnazione delle sentenze. — _art. 669-terdecies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Il debitore può ottenere dal giudice istruttore, con ordinanza non impugnabile, la revoca del sequestro conservativo, prestando idonea cauzione per l'ammontare del credito che ha dato causa al sequestro e per le spese, in ragione del valore delle cose sequestrate. — _art. 684 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda cautelare si propone con ricorso al giudice competente, non con citazione. — _art. 669-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -67,7 +71,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 685 c.p.c. (Vendita delle cose deteriorabili) — testo vigente, aggiornamento archivio n.d., versione `481b908024dbb0d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art685
 - art. 686 c.p.c. (Conversione del sequestro conservativo in pignoramento) — testo vigente, aggiornamento archivio n.d., versione `b1a93f40d78697b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art686
 - art. 687 c.p.c. (Casi speciali di sequestro) — testo vigente, aggiornamento archivio n.d., versione `0629783afb173e68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art687
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
+- art. 669-octies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4de89fa541ef9aa8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies!vig=2022-10-17
+- art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
+- art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
+- art. 669-bis c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `3a6217845747074c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669bis
 - Corte di Cassazione — penale, sez. 5, n. 43389/2023 (testo integrale) — versione `a3fcb999398085ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023543389S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25967/2026 (testo integrale) — versione `29eb80fada079c39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325967O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 11417/2026 (testo integrale) — versione `11a0e38af9317e02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U11417S&rows=1&wt=json
@@ -81,3 +88,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|8579/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte costituzionale|25/1992
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:323

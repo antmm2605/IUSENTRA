@@ -1,7 +1,7 @@
 # Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
 
-- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.p.c., art. 738 c.p.c., art. 739 c.p.c., art. 740 c.p.c..
 
@@ -53,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4925/2026, Corte costituzionale, n. 157/1989, Corte costituzionale, n. 138/2010, Corte costituzionale, n. 223/1976, Corte di Cassazione — civile, sez. 1, n. 19607/2025, Corte di Cassazione — civile, sez. 2, n. 32637/2023.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 126/2012.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 737 c.p.c. (Forma della domanda e del provvedimento) — testo vigente, aggiornamento archivio n.d., versione `a0d09b87e0a12a1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art737
@@ -77,3 +78,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|59/1990, pronuncia:Corte di Cassazione — civile|4925/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

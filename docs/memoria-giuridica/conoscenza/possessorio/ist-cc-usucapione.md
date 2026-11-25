@@ -1,7 +1,7 @@
 # Usucapione
 
-- ID: `ist-cc-usucapione` · materia: possessorio · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-usucapione` · materia: possessorio · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1158 c.c., art. 1159 c.c., art. 1159-bis c.c., art. 1160 c.c..
 
@@ -33,9 +33,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'interruzione si ha come non avvenuta se è stata proposta l'azione diretta a ricuperare il possesso e questo è stato ricuperato. — _art. 1167 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -59,8 +57,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28284/2026, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — civile, sez. 2, n. 22038/2026, Corte di Cassazione — civile, sez. 2, n. 16959/2026, Corte di Cassazione — civile, sez. 2, n. 31397/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1158 c.c. (Usucapione dei beni immobili) — testo vigente, aggiornamento archivio n.d., versione `5f4798dbc5e6ae18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1158
@@ -74,11 +73,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1165 c.c. (Applicazione di norme sulla prescrizione) — testo vigente, aggiornamento archivio n.d., versione `0e5b49d9ac744425` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1165
 - art. 1166 c.c. (Inefficacia delle cause d'impedimento e di sospensione rispetto al terzo possessore) — testo vigente, aggiornamento archivio n.d., versione `5bb727b4dda29e6c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1166
 - art. 1167 c.c. (Interruzione dell'usucapione per perdita di possesso) — testo vigente, aggiornamento archivio n.d., versione `b498b0e88bb77ae6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1167
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 160/2024 (testo integrale) — versione `cc1:6977d3a5dae7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/160
 - Corte costituzionale, n. 103/1969 (testo integrale) — versione `cc1:65fd04f46b8c` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/103
 - Corte di Cassazione — civile, sez. 2, n. 24684/2026 (testo integrale) — versione `63c5d4dfafee1f83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224684S&rows=1&wt=json
@@ -90,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26073/2026, pronuncia:Corte di Cassazione — civile|28284/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33969/2021, pronuncia:Corte di Cassazione — penale|34560/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

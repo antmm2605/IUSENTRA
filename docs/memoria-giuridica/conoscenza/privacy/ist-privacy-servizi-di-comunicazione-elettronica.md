@@ -1,6 +1,6 @@
 # Servizi di comunicazione elettronica
 
-- ID: `ist-privacy-servizi-di-comunicazione-elettronica` · materia: privacy · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-privacy-servizi-di-comunicazione-elettronica` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 196/2003, art. 122 d.lgs. 196/2003, art. 123 d.lgs. 196/2003, art. 124 d.lgs. 196/2003.
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|158/2015, pronuncia:Corte costituzionale|64/2015, pronuncia:Corte di Cassazione — penale|14487/2023, pronuncia:Corte di Cassazione — penale|22107/2022
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|158/2015, pronuncia:Corte costituzionale|64/2015, pronuncia:Corte di Cassazione — penale|14487/2023, pronuncia:Corte di Cassazione — penale|22107/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

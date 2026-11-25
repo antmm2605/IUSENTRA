@@ -1,7 +1,7 @@
 # Sistema con collegio sindacale
 
-- ID: `ist-cc-sistema-con-collegio-sindacale` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-sistema-con-collegio-sindacale` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2396-decies c.c., art. 2396-undecies c.c., art. 2396-duodecies c.c., art. 2396-terdecies c.c..
 
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 32030/2024, Corte di Cassazione — civile, sez. 1, n. 15181/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2396-decies c.c. (Amministratori) — testo vigente, aggiornamento archivio n.d., versione `c33b71842180d7d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2396decies
@@ -81,3 +82,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15181/2024, pronuncia:Corte di Cassazione — civile|32030/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Società in nome collettivo
 
-- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2291 c.c., art. 2292 c.c., art. 2293 c.c., art. 2294 c.c..
 
@@ -11,6 +11,7 @@
 - «Il mio socio è uscito dalla società ma il suo nome è ancora nella ragione sociale.»
 
 ## Presupposti
+- In caso d'impugnazione del bilancio e del piano di riparto, il liquidatore può chiedere che le questioni relative alla liquidazione siano esaminate separatamente da quelle relative alla divisione, alle quali il liquidatore può restare estraneo. — _art. 2311 c.c._ (ancora letterale trovata nel testo vigente)
 - Nella società in nome collettivo tutti i soci rispondono solidalmente e illimitatamente per le obbligazioni sociali. — _art. 2291 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La società in nome collettivo agisce sotto una ragione sociale costituita dal nome di uno o più soci con l'indicazione del rapporto sociale. — _art. 2292 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La società può conservare nella ragione sociale il nome del socio receduto o defunto, se il socio receduto o gli eredi del socio defunto vi consentono. — _art. 2292 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,9 +37,8 @@
 - In caso di proroga tacita ciascun socio può sempre recedere dalla società, dando preavviso a norma dell'art. 2285, e il creditore particolare del socio può chiedere la liquidazione della quota del suo debitore a norma dell'art. 2270. — _art. 2307 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Anche per le controversie relative alla inosservanza degli obblighi di assistenza e di previdenza derivanti da contratti e accordi collettivi si osservano le disposizioni di cui al capo primo di questo titolo. Per le controversie di cui all'articolo 7, terzo comma, numero 3-bis), non si osservano le disposizioni di questo capo, né quelle di cui al capo primo di questo titolo . — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Tuttavia si presume che ciascun socio che agisce per la società abbia la rappresentanza sociale, anche in giudizio. — _art. 2297 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -88,11 +88,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2310 c.c. (Rappresentanza della società in liquidazione) — testo vigente, aggiornamento archivio n.d., versione `a01072b7dc7f68ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2310
 - art. 2311 c.c. (Bilancio finale di liquidazione e piano di riparto) — testo vigente, aggiornamento archivio n.d., versione `c6e2d3b801ef9cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2311
 - art. 2312 c.c. (Cancellazione della società) — testo vigente, aggiornamento archivio n.d., versione `456b10ed41b0ab46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2312
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — civile, sez. 5, n. 28912/2026 (testo integrale) — versione `9e7c1cce2ac5f472` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528912O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27889/2026 (testo integrale) — versione `98a379849b9ac5a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127889O&rows=1&wt=json
 - Corte costituzionale, n. 125/1998 (testo integrale) — versione `cc1:09516b9fab71` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/125
@@ -103,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|31690/2024, pronuncia:Corte costituzionale|86/2025, pronuncia:Corte di Cassazione — civile|27997/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9

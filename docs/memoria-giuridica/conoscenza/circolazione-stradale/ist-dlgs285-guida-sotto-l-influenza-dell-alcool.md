@@ -1,6 +1,6 @@
 # Guida sotto l'influenza dell'alcool
 
-- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 186 d.lgs. 285/1992 (codice della strada).
@@ -13,7 +13,6 @@
 
 ## Presupposti
 - È vietato guidare in stato di ebbrezza in conseguenza dell'uso di bevande alcoliche. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque guida in stato di ebbrezza è punito, ove il fatto non costituisca più grave reato: a) con la sanzione amministrativa del pagamento di una somma da € 543 a € 2.170, qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 0,5 e non superiore a 0,8 grammi per litro (g/l). — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - All'accertamento della violazione consegue la sanzione amministrativa accessoria della sospensione della patente di guida da tre a sei mesi; b) con l'ammenda da euro 800 a euro 3.200 e l'arresto fino a sei mesi, qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 0,8 e non superiore a 1,5 grammi per litro (g/l). — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - All'accertamento del reato consegue in ogni caso la sanzione amministrativa accessoria della sospensione della patente di guida da sei mesi ad un anno; c) con l'ammenda da euro 1.500 a euro 6.000, l'arresto da sei mesi ad un anno, qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 1,5 grammi per litro (g/l). — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il veicolo appartiene a persona estranea al reato, la durata della sospensione della patente di guida è raddoppiata. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,6 +23,7 @@
 - Salvo che non sia disposto il sequestro ai sensi del comma 2, il veicolo, qualora non possa essere guidato da altra persona idonea, può essere fatto trasportare fino al luogo indicato dall'interessato o fino alla più vicina autorimessa e lasciato in consegna al proprietario o al gestore di essa con le normali garanzie per la custodia. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - La condanna per il reato di cui al periodo che precede comporta la sanzione amministrativa accessoria della sospensione della patente di guida per un periodo da sei mesi a due anni e della confisca del veicolo con le stesse modalità e procedure previste dal comma 2, lettera c), salvo che il veicolo appartenga a persona estranea alla violazione. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In deroga a quanto previsto dall' articolo 54 del decreto legislativo n. 274 del 2000 , il lavoro di pubblica utilità ha una durata corrispondente a quella della sanzione detentiva irrogata e della conversione della pena pecuniaria ragguagliando 250 euro ad un giorno di lavoro di pubblica utilità. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 186 d.lgs. 285/1992 (codice della strada): Corte cost. n. 196/2010 ha dichiarato «l'illegittimita' costituzionale, limitatamente alle parole «ai sensi dell' articolo 240, secondo comma, del codice penale », dell' articolo 186, comma 2, lettera c), del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada ), come modificato dell' art. 4, comma 1, lettera b), del decreto-legge 23 maggio 2008, n. 92 (Misure urgenti in materia di sicurezza pubblica), convertito, con modificazioni, dall' art. 1, comma 1, della legge 24 luglio 2008, n. 125». Il testo si legge con questa regola. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'ammenda prevista dal comma 2 è aumentata da un terzo alla metà quando il reato è commesso dopo le ore 22 e prima delle ore 7. 2-septies. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 38293/2026, Corte di Cassazione — penale, sez. 7, n. 38301/2026, Corte costituzionale, n. 166/2025, Corte costituzionale, n. 16/2022.
+- Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 186 d.lgs. 285/1992 (codice della strada) (Guida sotto l'influenza dell'alcool) — testo vigente, aggiornamento archivio 21/11/2026, versione `1e8ee0ded6b77839` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art186
@@ -69,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|173/2022, pronuncia:Corte di Cassazione — penale|40268/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

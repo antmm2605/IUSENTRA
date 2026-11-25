@@ -1,7 +1,7 @@
 # Processo di liberazione degli immobili dalle ipoteche
 
-- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 792 c.p.c., art. 793 c.p.c., art. 794 c.p.c., art. 795 c.p.c..
 
@@ -48,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4958/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 792 c.p.c. (Deposito del prezzo) — testo vigente, aggiornamento archivio n.d., versione `91469b00c61f0875` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art792
@@ -60,3 +61,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4958/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

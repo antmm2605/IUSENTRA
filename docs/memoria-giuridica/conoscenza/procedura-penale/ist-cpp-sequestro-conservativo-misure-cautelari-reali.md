@@ -1,7 +1,7 @@
 # Sequestro conservativo (misure cautelari reali)
 
-- ID: `ist-cpp-sequestro-conservativo-misure-cautelari-reali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sequestro-conservativo-misure-cautelari-reali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316 c.p.p., art. 317 c.p.p., art. 318 c.p.p., art. 319 c.p.p..
 
@@ -21,7 +21,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- L'iscrizione è eseguita entro il giorno seguente e quando la domanda contiene la richiesta di misure protettive il conservatore, nell'eseguire l'iscrizione, ne fa espressa menzione. — _art. 40 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Quando procede per il delitto di omicidio commesso contro il coniuge, anche legalmente separato o divorziato, contro l'altra parte dell'unione civile, anche se l'unione civile è cessata, o contro la persona che è o è stata legata da relazione affettiva anche senza stabile convivenza , il pubblico ministero rileva la presenza di figli della vittima minorenni o maggiorenni economicamente non autosufficienti e, in ogni stato e grado del procedimento, chiede il sequestro conservativo dei beni di cui al comma 1, a garanzia del risarcimento dei danni civili subiti dai figli delle vittime. — _art. 316 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -64,7 +65,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 318 c.p.p. (Riesame dell'ordinanza di sequestro conservativo) — testo vigente, aggiornamento archivio n.d., versione `894d54dcf707fde4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art318
 - art. 319 c.p.p. (Offerta di cauzione) — testo vigente, aggiornamento archivio n.d., versione `1fa60873b35d9771` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art319
 - art. 320 c.p.p. (Esecuzione sui beni sequestrati) — testo vigente, aggiornamento archivio n.d., versione `ea95de6ee3dc6ada` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art320
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
+- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
 - Corte di Cassazione — penale, sez. 1, n. 31544/2026 (testo integrale) — versione `c7e25a411dc6dee6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026131544S&rows=1&wt=json
 - Corte costituzionale, n. 48/1998 (testo integrale) — versione `cc1:52c6c6f45906` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/48
 - Corte costituzionale, n. 214/1992 (testo integrale) — versione `cc1:6d90010707db` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/214
@@ -76,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — penale|16221/2026, pronuncia:Corte di Cassazione — penale|24904/2025, pronuncia:Corte costituzionale|426/1998, pronuncia:Corte di Cassazione — penale|34266/2026, pronuncia:Corte di Cassazione — penale|38856/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:40, norma:cpp:173

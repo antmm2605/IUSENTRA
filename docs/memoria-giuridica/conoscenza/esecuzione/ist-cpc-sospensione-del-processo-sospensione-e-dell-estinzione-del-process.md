@@ -1,6 +1,6 @@
 # Sospensione del processo (sospensione e dell'estinzione del processo)
 
-- ID: `ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 623 c.p.c., art. 624 c.p.c., art. 624-bis c.p.c., art. 625 c.p.c..
@@ -12,6 +12,7 @@
 - «Il giudice ha respinto la mia richiesta di sospendere l'esecuzione.»
 
 ## Presupposti
+- L'istanza può essere proposta fino a venti giorni prima della scadenza del termine per il deposito delle offerte di acquisto o, nel caso in cui la vendita senza incanto non abbia luogo, fino a quindici giorni prima dell'incanto. — _art. 624-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Sull'istanza, il giudice provvede nei dieci giorni successivi al deposito e, se l'accoglie, dispone, nei casi di cui al secondo comma dell'articolo 490, che, nei cinque giorni successivi al deposito del provvedimento di sospensione, lo stesso sia comunicato al custode e pubblicato sul sito Internet sul quale è pubblicata la relazione di stima. — _art. 624-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il processo è sospeso, nessun atto esecutivo può essere compiuto, salvo diversa disposizione del giudice dell'esecuzione. — _art. 626 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -76,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

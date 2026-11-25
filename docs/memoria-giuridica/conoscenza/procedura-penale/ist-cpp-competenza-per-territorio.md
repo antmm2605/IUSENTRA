@@ -1,7 +1,7 @@
 # Competenza per territorio
 
-- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 8 c.p.p., art. 9 c.p.p., art. 10 c.p.p., art. 11 c.p.p..
 
@@ -22,7 +22,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
+- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se si tratta di fatto dal quale è derivata la morte di una o più persone, è competente il giudice del luogo in cui è avvenuta l'azione o l'omissione. — _art. 8 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39097/2026, Corte costituzionale, n. 66/2025, Corte di Cassazione — penale, sez. 6, n. 36696/2026, Corte costituzionale, n. 103/2023, Corte costituzionale, n. 91/2014.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 8 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `ac569745b57e3167` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art8
@@ -63,7 +65,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 10 c.p.p. (Competenza per reati commessi all'estero) — testo vigente, aggiornamento archivio n.d., versione `119ecbede914b149` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art10
 - art. 11 c.p.p. (Competenza per i procedimenti riguardanti i magistrati) — testo vigente, aggiornamento archivio n.d., versione `50ad386d89686275` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11
 - art. 11-bis c.p.p. (Competenza per i procedimenti riguardanti i magistrati della Direzione nazionale antimafia) — testo vigente, aggiornamento archivio n.d., versione `feb6d86a6554921b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11bis
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
+- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - Corte di Cassazione — penale, sez. 6, n. 35702/2026 (testo integrale) — versione `ac7f52f81e2b22c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026635702O&rows=1&wt=json
 - Corte costituzionale, n. 58/2022 (testo integrale) — versione `cc1:7579dbde0c9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/58
 - Corte di Cassazione — penale, sez. 5, n. 14851/2026 (testo integrale) — versione `70f6cbacd41c8001` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026514851S&rows=1&wt=json
@@ -74,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte costituzionale|103/2023, pronuncia:Corte costituzionale|66/2025, pronuncia:Corte di Cassazione — penale|36696/2026, pronuncia:Corte di Cassazione — penale|39097/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173

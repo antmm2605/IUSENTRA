@@ -24,6 +24,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
+from lex.harness.modello import Punto, Rif
+
 from .istituti import DATI, Istituto
 from .trasversali import e_motivazione, pertinente, questioni_per, termini_istituto, voci_per
 
@@ -46,6 +48,35 @@ SEZIONI: tuple[tuple[str, str], ...] = (
 )
 ESSENZIALI = ("presupposti", "rimedi", "giudice_rito", "termini")
 ETICHETTA_GENERALE = "Norma generale della materia"   # voce di lex/conoscenza/testo_norme.punti_generali
+# Importi e dati di un caso (regole nate da casi di collaudo): non entrano nelle schede generali.
+_CASO_CONCRETO = re.compile(r"€\s?\d|\bper una causa di\b|\bla causa \(|\bsomma ingiunta\b|\bCALC=", re.I)
+# Termini perentori noti (revisione giuridica, §5.3): se la norma è fra quelle dell'istituto, il termine si riporta.
+TERMINI_PERENTORI_NOTI: tuple[tuple[str, str, str], ...] = (
+    ("cpc:305", "deve essere proseguito o riassunto entro il termine perentorio di",
+     "Il processo interrotto deve essere proseguito o riassunto entro il termine perentorio di tre mesi dall'interruzione, "
+     "altrimenti si estingue."),
+    ("cpc:435", "nei dieci giorni successivi al deposito del decreto, provvede alla notifica",
+     "Appello nel rito del lavoro: l'appellante notifica ricorso e decreto nei dieci giorni successivi al deposito del decreto."),
+    ("cpc:660", "debbono intercorrere termini liberi non minori di venti giorni",
+     "Fra la notificazione dell'intimazione di licenza o di sfratto e l'udienza devono intercorrere termini liberi non minori "
+     "di venti giorni."),
+    ("cpc:668", "Se sono decorsi dieci giorni dall'esecuzione, l'opposizione non è più ammessa",
+     "Opposizione tardiva alla convalida: non è più ammessa se sono decorsi dieci giorni dall'esecuzione."),
+    ("cc:2847", "L'iscrizione conserva il suo effetto per venti anni dalla sua data",
+     "L'iscrizione ipotecaria conserva il suo effetto per venti anni e cessa se non è rinnovata prima della scadenza."),
+    ("cpc:828", "L'impugnazione per nullità si propone, nel termine di novanta giorni dalla notificazione del lodo",
+     "Impugnazione per nullità del lodo: novanta giorni dalla notificazione, davanti alla corte d'appello del distretto della "
+     "sede dell'arbitrato."),
+    ("cpc:617", "con atto di citazione da notificarsi nel termine perentorio di",
+     "Opposizione agli atti esecutivi prima dell'esecuzione: citazione da notificare nel termine perentorio di venti giorni "
+     "dalla notificazione del titolo esecutivo o del precetto."),
+    ("l24:8", "entro novanta giorni dal deposito della relazione",
+     "Responsabilità sanitaria: dopo la consulenza tecnica preventiva gli effetti della domanda sono salvi se il giudizio è "
+     "promosso entro novanta giorni dal deposito della relazione o dalla scadenza del termine perentorio."),
+    ("dl269:42", "La domanda giudiziale e' proposta, a pena di decadenza",
+     "Invalidità civile: la domanda giudiziale si propone, a pena di decadenza, entro sei mesi dalla comunicazione del "
+     "provvedimento amministrativo."),
+)
 # Materie in cui la scheda cerca la prassi dell'Agenzia delle Entrate e dell'INPS (scripts/conoscenza_altre_fonti.py).
 MATERIE_PRASSI = frozenset({"tributario", "previdenza", "lavoro", "pubblico impiego", "crisi d'impresa e sovraindebitamento"})
 
@@ -538,17 +569,102 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             v["etichetta"] = etichetta
             v["verifica"] = "frase esatta del testo vigente (ancora letterale controllata)"
         _aggiungi(sez[sezione], v, sez)
-    vuote = {k for k in ESSENZIALI if not sez[k]}
-    for sezione, punto, etichetta, provenienza in punti_generali(ist.materia, chiavi_rif, vuote):
+    # Reati: competenza, rito, prescrizione e procedibilità calcolati dal testo dell'articolo (lex/conoscenza/speciali.py).
+    from .speciali import ETICHETTA_SPECIALE, cerca_speciale, nozione, punti_reato
+
+    if ist.materia == "penale" and chiavi_rif:
+        for sezione, punto, etichetta in punti_reato(chiavi_rif[0]):
+            _verifica_punto(punto)
+            if not punto.verificato:
+                lacune.append(f"Calcolo dal testo escluso dal controllore: {punto.motivo}")
+                continue
+            v = _voce_punto(punto, "calcolo dal testo vigente dell'articolo e dalle norme sulla competenza e sulla prescrizione")
+            if v:
+                v["etichetta"] = etichetta
+            _aggiungi(sez[sezione], v, sez)
+    # Correzioni della revisione giuridica (lex/conoscenza/correzioni.py) e regola risultante dalle sentenze della Corte
+    # costituzionale riportate nelle note del testo vigente.
+    from .correzioni import correzione as _correzione, punti as _punti_corr, punti_costituzionali
+
+    corr = _correzione(ist.id)
+    da_aggiungere = list(_punti_corr(corr)) if corr else []
+    for chiave in chiavi_rif:
+        da_aggiungere += punti_costituzionali(chiave)
+    # Termini perentori noti delle norme dell'istituto: si riportano sempre (lista chiusa, frase della norma).
+    for chiave, ancora_t, testo_t in TERMINI_PERENTORI_NOTI:
+        if chiave in chiavi_rif:
+            da_aggiungere.append(("termini", Punto(testo_t, [Rif(chiave, ancora_t)]), "Termine perentorio dell'istituto"))
+    if corr:
+        for sezione, rx in corr.togli:
+            for k in ([sezione] if sezione != "*" else list(sez)):
+                prima = len(sez[k])
+                sez[k][:] = [v for v in sez[k] if not re.search(rx, v["testo"], re.I)]
+                if len(sez[k]) < prima:
+                    lacune.append(f"Voci tolte da «{k}» dopo la revisione giuridica ({corr.motivo}): non pertinenti o errate.")
+    for sezione, punto, etichetta in da_aggiungere:
         _verifica_punto(punto)
         if not punto.verificato:
-            lacune.append(f"Norma generale esclusa dal controllore: {punto.motivo}")
+            lacune.append(f"Voce esclusa dal controllore: {punto.motivo}")
+            if etichetta == "Termine perentorio dell'istituto":
+                lacune.append("Affermazione esclusa dal controllore: termine perentorio noto non riportato")
             continue
-        v = _voce_punto(punto, provenienza)
+        v = _voce_punto(punto, "regola dell'istituto con le parole della norma vigente")
         if v:
             v["etichetta"] = etichetta
-            v["verifica"] = "frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto"
         _aggiungi(sez[sezione], v, sez)
+    # Dati di un caso concreto (importi, «la causa (€ …)») non entrano in una scheda generale.
+    for k in list(sez):
+        prima = len(sez[k])
+        sez[k][:] = [v for v in sez[k] if not _CASO_CONCRETO.search(v["testo"])]
+        if len(sez[k]) < prima:
+            lacune.append(f"Voci di «{k}» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.")
+
+    # Disciplina speciale: le sezioni essenziali senza voce propria si cercano fra le norme speciali che nominano
+    # l'istituto; se non c'è nulla la sezione resta «da completare» (mai la sola norma generale della materia).
+    from lex.harness.norme import NORME as _NORME
+
+    from .speciali import DOVE
+
+    ricerca: dict[str, dict[str, Any]] = {}
+    vuote = [k for k in ESSENZIALI if not sez[k]]
+    # Reati: il rimedio civile (restituzioni e risarcimento, parte civile) è quello generale ed è corretto.
+    if ist.materia == "penale" and "rimedi" in vuote:
+        for sezione, punto, etichetta, provenienza in punti_generali(ist.materia, chiavi_rif, {"rimedi"}):
+            _verifica_punto(punto)
+            v = _voce_punto(punto, provenienza) if punto.verificato else None
+            if v:
+                v["etichetta"] = etichetta
+                _aggiungi(sez["rimedi"], v, sez)
+        vuote = [k for k in vuote if k != "rimedi" or not sez["rimedi"]]
+    for k in vuote:
+        trovate = []
+        for punto, chiave in cerca_speciale(ist.nome, list(ist.extra.get("sinonimi", [])), k, set(chiavi_rif)):
+            _verifica_punto(punto)
+            v = _voce_punto(punto, f"disciplina speciale: {_NORME[chiave].citazione} nomina l'istituto") if punto.verificato else None
+            if v:
+                v["etichetta"] = ETICHETTA_SPECIALE
+                trovate.append(v)
+        cercato = DOVE.get(k, "norme dell'istituto") + " che nominano l'istituto con una parola del suo nome"
+        for v in trovate:
+            _aggiungi(sez[k], v, sez)
+        ricerca[k] = {"esito": "trovata" if trovate else "nessuna",
+                      "norme": [v["fonti"][0]["citazione"] for v in trovate], "cercato": cercato}
+    # Presupposti: se nessuna voce dà la nozione o la fattispecie, la si cerca fra le frasi delle norme dell'istituto.
+    from .testo_norme import ETICHETTA_NON_SINTESI
+
+    senza_nozione = bool(sez["presupposti"]) and all(v.get("etichetta") == ETICHETTA_NON_SINTESI for v in sez["presupposti"])
+    if senza_nozione:
+        punto = nozione(chiavi_rif, {v["testo"] for lst in sez.values() for v in lst})
+        if punto is not None:
+            _verifica_punto(punto)
+            v = _voce_punto(punto, f"nozione nel testo di {_NORME[punto.rif[0].chiave].citazione}") if punto.verificato else None
+            if v:
+                v["etichetta"] = "Nozione o fattispecie nel testo della norma"
+                sez["presupposti"].insert(0, v)
+                senza_nozione = False
+        if senza_nozione:
+            lacune.append("Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; "
+                          "le voci riportano il testo della norma, non la sintesi dei presupposti.")
 
     # Questioni mirate su una norma (es. giudicato implicito sulla giurisdizione, art. 37 c.p.c.): passaggi letti che
     # contengono il tema e la motivazione della Corte; nessuna prevalenza automatica.
@@ -586,9 +702,10 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     motivi = {
         "presupposti": "nessuna regola con inquadramento ancorato al testo vigente",
         "eccezioni": "nessuna avvertenza della regola con norma citata verificata",
-        "termini": "nessun termine ancorato al testo vigente nelle regole dell'istituto",
+        "termini": "da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)",
         "rimedi": "nessuna conclusione verificata nelle regole dell'istituto",
-        "giudice_rito": "nessun punto su competenza o rito verificato",
+        "giudice_rito": "da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della "
+                        "materia non basta)",
         "prove_oneri": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto",
         "documenti": "nessun dato da raccogliere indicato dalle regole",
         "questioni": "nessuna questione interpretativa con norma citata verificata",
@@ -616,19 +733,23 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             lacune.append(f"{f['citazione']} è citato come norma abrogata ({f['nota_abrogazione']}): vale per i fatti e i "
                           f"giudizi anteriori secondo la disciplina transitoria, non come diritto vigente.")
     contenuto = {"sezioni": sezioni, "fonti": list(fonti.values()), "strumenti": strumenti, "lacune": lacune,
-                 "sintesi": sintesi, "norme_abrogate": abrogate}
+                 "sintesi": sintesi, "norme_abrogate": abrogate, "ricerca_speciale": ricerca}
     if ist.extra.get("sinonimi") or ist.extra.get("situazioni"):
         # Descrizioni per trovare la scheda: non sono affermazioni giuridiche (dati/descrizioni_istituti.json).
+        tolti_s = corr.togli_sinonimi if corr else ()
+        tolte_sit = corr.togli_situazioni if corr else ()
         contenuto["descrizione"] = {"natura": "descrizione, non affermazione giuridica",
-                                    "sinonimi": list(ist.extra.get("sinonimi", [])),
-                                    "situazioni": list(ist.extra.get("situazioni", []))}
+                                    "sinonimi": [x for x in ist.extra.get("sinonimi", []) if x not in tolti_s],
+                                    "situazioni": [x for x in ist.extra.get("situazioni", [])
+                                                   if not any(re.search(r, x, re.I) for r in tolte_sit)]}
     if ist.extra.get("fonte_struttura"):
         contenuto["struttura"] = ist.extra["fonte_struttura"]
     return {
         "id": ist.id_scheda, "istituto": ist.id, "materia": ist.materia, "titolo": ist.nome,
         "regole": list(ist.regole), "pipeline": PIPELINE, **contenuto,
         "fonti_dirette": len(fonti), "sezioni_compilate": len(sezioni) - len(mancanti),
-        "sezioni_mancanti": mancanti, "stato_verifica": stato_verifica(sezioni, lacune),
+        "sezioni_mancanti": mancanti, "stato_verifica": stato_verifica(sezioni, lacune, ricerca, senza_nozione,
+                                                                         _illegittimita_senza_regola(chiavi_rif)),
         "dipendenze": {k: v.get("versione", "") for k, v in fonti.items()},
         "impronta": impronta(contenuto),
     }
@@ -696,20 +817,30 @@ def _sintesi(ist: Istituto, rimedi: list[str], giudici: list[str], riferimento: 
     return "Scheda in attesa di fonti."
 
 
-def stato_verifica(sezioni: dict[str, Any], lacune: list[str]) -> str:
-    """Tre stati, detti da avvocato:
-    - «lacune»: manca una sezione essenziale o un'affermazione è stata esclusa dal controllore;
-    - «completa_norme_generali»: le sezioni essenziali ci sono, ma almeno una si regge solo sulla norma generale della
-      materia («salvo disciplina speciale»), non su una norma propria dell'istituto;
-    - «verificata»: ogni sezione essenziale ha almeno una voce fondata su una norma propria dell'istituto.
+def stato_verifica(sezioni: dict[str, Any], lacune: list[str], ricerca: dict[str, Any] | None = None,
+                   senza_nozione: bool = False, illegittimita: bool = False) -> str:
+    """Tre stati, detti da avvocato (regola di blocco della revisione giuridica):
+    - «lacune»: manca una sezione essenziale (giudice e termini non si reggono mai sulla sola norma generale: senza norma
+      propria o speciale la sezione è «da completare»), un'affermazione è stata esclusa (anche un termine perentorio noto),
+      i presupposti non danno la nozione, oppure un articolo dell'istituto è stato dichiarato incostituzionale e la regola
+      risultante non è stata scritta;
+    - «completa_norme_generali»: tutto presente, ma il rimedio si regge solo sulla norma generale (es. art. 185 c.p.);
+    - «verificata»: ogni sezione essenziale ha una norma propria o speciale dell'istituto.
     «da_riesaminare» lo decide la riconvalida, quando cambia una fonte dopo la generazione."""
     if any(sezioni[k]["stato"] == "mancante" for k in ESSENZIALI):
         return "lacune"
-    if any(x.startswith("Affermazione esclusa") for x in lacune):
+    if any(x.startswith("Affermazione esclusa") for x in lacune) or senza_nozione or illegittimita:
         return "lacune"
     if any(all(v.get("etichetta") == ETICHETTA_GENERALE for v in sezioni[k]["voci"]) for k in ESSENZIALI):
         return "completa_norme_generali"
     return "verificata"
+
+
+def _illegittimita_senza_regola(chiavi: list[str]) -> bool:
+    """Un articolo dell'istituto ha nelle note una dichiarazione di illegittimità di cui non si è letto il dispositivo."""
+    from .correzioni import pronunce_costituzionali
+
+    return any(_illegittimita_nelle_note(k) and not pronunce_costituzionali(k) for k in chiavi)
 
 
 def testi_ricerca(scheda: dict[str, Any]) -> str:

@@ -1,7 +1,7 @@
 # Scioglimento del matrimonio e della separazione dei coniugi
 
-- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 149 c.c., art. 150 c.c., art. 151 c.c., art. 154 c.c..
 
@@ -19,16 +19,20 @@
 - Effetti della separazione sui rapporti patrimoniali tra i coniugi. — _art. 156 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 151 c.c.: Corte cost. n. 127/1968 ha dichiarato «l'illegittimita' costituzionale dell'art. 151, secondo comma, del Codice civile». Il testo si legge con questa regola. — _art. 151 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 156 c.c.: Corte cost. n. 46/1966 ha dichiarato «l'illegittimita' costituzionale dell' art. 156, primo comma, del Codice civile , nella parte in cui pone a carico del marito, in regime di separazione consensuale senza colpa di nessuno dei coniugi, l'obbligo di somministrare alla moglie tutto cio' che e' necessario ai bisogni della vita, indipendentemente dalle condizioni economiche di costei». Il testo si legge con questa regola. — _art. 156 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 156 c.c.: Corte cost. n. 99/1974 ha dichiarato «l'illegittimita' costituzionale dell' art. 156, primo comma, del codice civile nella parte in cui, disponendo che per i coniugi consensualmente separati perduri l'obbligo reciproco di fedelta', non limita quest'ultimo al dovere di astenersi da quei comportamenti che, per il concorso di determinate circostanze, siano idonei a costituire ingiuria grave all'altro coniuge». Il testo si legge con questa regola. — _art. 156 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Non sono soggetti alla prescrizione i diritti indisponibili e gli altri diritti indicati dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
+- Se il formulario separato di recesso previsto all'articolo 72, comma 4, è stato compilato dall'operatore e consegnato al consumatore per iscritto, su carta o altro supporto durevole, entro un anno dalla data di cui al comma 2 del presente articolo, il periodo di recesso inizia a decorrere dal giorno in cui il consumatore riceve tale formulario. — _art. 73 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Tale norma si applica anche dopo lo scioglimento della società o del condominio, purché la domanda sia proposta entro un biennio dalla divisione. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. 178 Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. 178 . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda  — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,10 +56,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - art. 151 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 127/1968); il testo va letto con le pronunce della Corte.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 5, n. 34281/2025, Corte di Cassazione — civile, sez. 3, n. 32521/2025, Corte costituzionale, n. 62/1995, Corte di Cassazione — civile, sez. 1, n. 27890/2026, Corte costituzionale, n. 266/2014.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 16280/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 149 c.c. (Scioglimento del matrimonio) — testo vigente, aggiornamento archivio n.d., versione `bdaff1e1f7bff107` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art149
@@ -69,9 +74,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 157 c.c. (Cessazione degli effetti della separazione) — testo vigente, aggiornamento archivio n.d., versione `2ea8811eeeff4125` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art157
 - art. 158 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `accf3bc155b84e84` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art158!vig=2022-10-17
 - art. 158 c.c. (Separazione consensuale) — testo vigente, aggiornamento archivio 29/04/2026, versione `24f5b8b5b911472b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art158
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
+- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
+- art. 73 d.lgs. 206/2005 (codice del consumo) (Diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `c6fa67b5c447d9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art73
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 1009/1988 (testo integrale) — versione `cc1:d5612a73a93f` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/1009
@@ -88,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|104/1983, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte di Cassazione — civile|13550/2026, pronuncia:Corte di Cassazione — civile|34281/2025
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cpc:23, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis12

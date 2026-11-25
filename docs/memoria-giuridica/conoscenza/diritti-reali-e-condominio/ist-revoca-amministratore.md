@@ -1,6 +1,6 @@
 # Revoca giudiziale dell'amministratore di condominio
 
-- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per revoca giudiziale dell'amministratore (procedimento in camera di consiglio).
@@ -12,6 +12,7 @@
 - «L'assemblea non riesce a revocare l'amministratore che gestisce male i soldi.»
 
 ## Presupposti
+- L'incarico di amministratore ha durata di un anno e si intende rinnovato per eguale durata. — _art. 1129 c.c._ (ancora letterale trovata nel testo vigente)
 - Quando i condomini sono più di otto, se l'assemblea non vi provvede, la nomina di un amministratore è fatta dall'autorità giudiziaria su ricorso di uno o più condomini o dell'amministratore dimissionario. — _art. 1129 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'amministratore è tenuto altresì ad adeguare i massimali della polizza se nel periodo del suo incarico l'assemblea deliberi lavori straordinari. — _art. 1129 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -68,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14738/2026, pronuncia:Corte di Cassazione — civile|25615/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

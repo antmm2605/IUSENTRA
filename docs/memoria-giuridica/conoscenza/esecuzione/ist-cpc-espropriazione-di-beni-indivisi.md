@@ -1,7 +1,7 @@
 # Espropriazione di beni indivisi
 
-- ID: `ist-cpc-espropriazione-di-beni-indivisi` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-espropriazione-di-beni-indivisi` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 599 c.p.c., art. 600 c.p.c., art. 601 c.p.c..
 
@@ -19,10 +19,11 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Quando il produttore non sia individuato, è sottoposto alla stessa responsabilità il fornitore che abbia distribuito il prodotto nell'esercizio di un'attività commerciale, se ha omesso di comunicare al danneggiato, entro il termine di tre mesi dalla richiesta, l'identità e il domicilio del produttore o della persona che gli ha fornito il prodotto. — _art. 116 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Entro trenta giorni dalla comunicazione può essere proposta opposizione avanti al tribunale individuato ai sensi dell'articolo 27 . Se sono proposte più opposizioni il tribunale procede alla loro riunione. — _art. 62 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Il giudice dell'esecuzione, su istanza del creditore pignorante o dei comproprietari e sentiti tutti gli interessati, provvede, quando è possibile, alla separazione della quota in natura spettante al debitore. Se la separazione in natura non è chiesta o non è possibile, il giudice dispone che si proceda alla divisione a norma del codice civile, salvo che ritenga probabile la vendita della quota indivisa ad un prezzo pari o superiore al valore della stessa, determinato a norma dell'articolo 568 . 113a 115 116. — _art. 600 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,15 +50,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 21439/2025, Corte di Cassazione — penale, sez. 3, n. 15475/2026.
 
 ## Fonti con versione
 - art. 599 c.p.c. (Pignoramento) — testo vigente, aggiornamento archivio n.d., versione `8f34fd266bc53bba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art599
 - art. 600 c.p.c. (Convocazione dei comproprietari) — testo vigente, aggiornamento archivio n.d., versione `2766d6ea6df6fb44` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art600
 - art. 601 c.p.c. (Divisione) — testo vigente, aggiornamento archivio n.d., versione `40bfa1f71ae3a65c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art601
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
+- art. 116 d.lgs. 206/2005 (codice del consumo) (Responsabilità del fornitore) — testo vigente, aggiornamento archivio n.d., versione `477dac6544264057` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art116
+- art. 62 d.lgs. 14/2019 (CCII) (Convenzione di moratoria) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cadb6a95ae37a6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art62
 - Corte di Cassazione — civile, sez. 3, n. 4523/2026 (testo integrale) — versione `aa24a252547a92a0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026304523O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 4525/2026 (testo integrale) — versione `e62230e7ae76148e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026304525O&rows=1&wt=json
 - Corte costituzionale, n. 436/2001 (testo integrale) — versione `cc1:fc6fd1aa319c` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/436
@@ -70,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|21439/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:62, norma:dlgs206:116, norma:cpc:152, norma:cpc:615

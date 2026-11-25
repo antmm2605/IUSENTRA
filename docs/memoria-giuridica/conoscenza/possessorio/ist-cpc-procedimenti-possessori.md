@@ -1,7 +1,7 @@
 # Procedimenti possessori
 
-- ID: `ist-cpc-procedimenti-possessori` · materia: possessorio · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-possessori` · materia: possessorio · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 703 c.p.c., art. 704 c.p.c., art. 705 c.p.c..
 
@@ -21,7 +21,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il giudice provvede ai sensi degli articoli 669-bis e seguenti, in quanto compatibili . 113a 115 116 L'ordinanza che accoglie o respinge la domanda è reclamabile ai sensi dell'articolo 669-terdecies. 113a 116 Se richiesto da una delle parti, entro il termine perentorio di sessanta giorni decorrente dalla comunicazione del provvedimento che ha deciso sul reclamo ovvero, in difetto, del provvedimento di cui al terzo comma, il giudice fissa dinanzi a sé l'udienza per la prosecuzione del giudizio di merito. — _art. 703 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Le domande di reintegrazione e di manutenzione nel possesso si propongono con ricorso al giudice competente a norma dell'articolo. — _art. 703 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,14 +49,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — civile, sez. 2, n. 6806/2025, Corte di Cassazione — civile, sez. 2, n. 26053/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 703 c.p.c. (Domande di reintegrazione e di manutenzione nel possesso) — testo vigente, aggiornamento archivio n.d., versione `378a4a687e8cd9cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art703
 - art. 704 c.p.c. (Domande di provvedimento possessorio nel corso di giudizio petitorio) — testo vigente, aggiornamento archivio n.d., versione `1a4cac683d4c38e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art704
 - art. 705 c.p.c. (Divieto di proporre giudizio petitorio) — testo vigente, aggiornamento archivio n.d., versione `d0f804941f9399b2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art705
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
 - Corte di Cassazione — civile, sez. U, n. 27292/2026 (testo integrale) — versione `97b68244398d9e72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27292O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 25546/2026 (testo integrale) — versione `0f8a89968c05eb0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026625546S&rows=1&wt=json
 - Corte costituzionale, n. 202/2023 (testo integrale) — versione `cc1:caa417a20a55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/202
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26053/2026, pronuncia:Corte di Cassazione — civile|6806/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|290/2004, pronuncia:Corte di Cassazione — civile|34222/2025, pronuncia:Corte di Cassazione — civile|26053/2026, pronuncia:Corte di Cassazione — civile|28542/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907

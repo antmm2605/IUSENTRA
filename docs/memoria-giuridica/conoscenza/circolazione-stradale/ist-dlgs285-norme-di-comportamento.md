@@ -1,7 +1,7 @@
 # Norme di comportamento
 
-- ID: `ist-dlgs285-norme-di-comportamento` · materia: circolazione stradale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs285-norme-di-comportamento` · materia: circolazione stradale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 36 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 140 d.lgs. 285/1992 (codice della strada), art. 141 d.lgs. 285/1992 (codice della strada), art. 142 d.lgs. 285/1992 (codice della strada), art. 143 d.lgs. 285/1992 (codice della strada).
 
@@ -12,11 +12,10 @@
 - «Mi hanno contestato un sorpasso in curva.»
 
 ## Presupposti
+- Chiunque viola le disposizioni del comma 3 è soggetto alla sanzione amministrativa del pagamento di una somma da € 87 a € 344 . — _art. 141 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 - Gli utenti della strada devono comportarsi in modo da non costituire pericolo o intralcio per la circolazione ed in modo che sia in ogni caso salvaguardata la sicurezza stradale. — _art. 140 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - È obbligo del conducente regolare la velocità del veicolo in modo che, avuto riguardo alle caratteristiche, allo stato ed al carico del veicolo stesso, alle caratteristiche e alle condizioni della strada e del traffico e ad ogni altra circostanza di qualsiasi natura, sia evitato ogni pericolo per la sicurezza delle persone e delle cose ed ogni altra causa di disordine per la circolazione. — _art. 141 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il conducente deve, altresì, ridurre la velocità e, occorrendo, anche fermarsi quando riesce malagevole l'incrocio con altri veicoli, in prossimità degli attraversamenti pedonali e, in ogni caso, quando i pedoni che si trovino sul percorso tardino a scansarsi o diano segni di incertezza e quando, al suo avvicinarsi, gli animali che si trovino sulla strada diano segni di spavento. — _art. 141 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque viola le disposizioni del comma 3 è soggetto alla sanzione amministrativa del pagamento di una somma da € 87 a € 344 . — _art. 141 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Se si tratta di violazioni commesse dal conducente di cui al comma 7 la sanzione amministrativa è del pagamento di una somma da € 26 a € 102. — _art. 141 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Nella parte posteriore dei veicoli di cui al comma 3, ad eccezione di quelli di cui alle lettere a) e b), devono essere indicate le velocità massime consentite. — _art. 142 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -38,7 +37,7 @@
 - Le modalità della restituzione sono fissate dal regolamento. — _art. 164 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- possono proporre opposizione davanti all'autorità giudiziaria ordinaria. — _art. 204-bis d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Costituiscono fonti di prova per il controllo del carico le risultanze degli strumenti di pesa di tipo statico in regola con le verifiche di legge e di quelli in dotazione agli organi di polizia, nonché i documenti di accompagnamento previsti da disposizioni di legge. — _art. 167 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,8 +62,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 16347/2026, Corte costituzionale, n. 113/2015, Corte di Cassazione — penale, sez. 4, n. 1945/2024.
+- Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 140 d.lgs. 285/1992 (codice della strada) (Principio informatore della circolazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `09637cebdd50f469` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art140
@@ -97,7 +97,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 167 d.lgs. 285/1992 (codice della strada) (Trasporti di cose su veicoli a motore e sui rimorchi) — testo vigente, aggiornamento archivio 21/11/2026, versione `570ab330590e005a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art167
 - art. 168 d.lgs. 285/1992 (codice della strada) (Disciplina del trasporto su strada dei materiali pericolosi) — testo vigente, aggiornamento archivio 21/11/2026, versione `a5d65f170823cd4f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art168
 - art. 169 d.lgs. 285/1992 (codice della strada) (Trasporto di persone, animali e oggetti sui veicoli a motore) — testo vigente, aggiornamento archivio 21/11/2026, versione `b03a5455621a7699` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art169
-- art. 204-bis d.lgs. 285/1992 (codice della strada) (Ricorso al giudice di pace) — testo vigente, aggiornamento archivio 16/05/2026, versione `f280bca71a2c21d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art204bis
 - Corte di Cassazione — penale, sez. 4, n. 35424/2025 (testo integrale) — versione `3c6b171d9d7e7dd1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025435424S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 15209/2025 (testo integrale) — versione `25e294befc7a316f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025415209S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 1733/2024 (testo integrale) — versione `8ca13c251204153d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024401733S&rows=1&wt=json
@@ -109,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|15209/2025, pronuncia:Corte di Cassazione — penale|1733/2024, pronuncia:Corte di Cassazione — penale|24910/2026, pronuncia:Corte di Cassazione — penale|35424/2025, pronuncia:Corte costituzionale|113/2015, pronuncia:Corte costituzionale|223/2010, pronuncia:Corte costituzionale|264/2007, pronuncia:Corte di Cassazione — civile|14285/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs285:204bis

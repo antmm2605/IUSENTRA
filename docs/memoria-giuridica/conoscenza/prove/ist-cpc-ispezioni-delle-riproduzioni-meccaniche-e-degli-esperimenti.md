@@ -1,7 +1,7 @@
 # Ispezioni, delle riproduzioni meccaniche e degli esperimenti
 
-- ID: `ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 258 c.p.c., art. 259 c.p.c., art. 260 c.p.c., art. 261 c.p.c..
 
@@ -22,13 +22,14 @@
 - All'ispezione procede personalmente il giudice istruttore, assistito, quando occorre, da un consulente tecnico, anche se l'ispezione deve eseguirsi fuori della circoscrizione del tribunale, tranne che esigenze di servizio gli impediscano di allontanarsi dalla sede. — _art. 259 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il venditore finale che abbia ottemperato ai rimedi esperiti dal consumatore può agire in regresso, entro un anno dall'esecuzione della prestazione, nei confronti del soggetto o dei soggetti responsabili per ottenere la reintegrazione di quanto prestato. — _art. 134 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Il professionista che abbia ottemperato ai rimedi esperiti dal consumatore può agire, entro un anno dall'esecuzione della prestazione, in regresso nei confronti del soggetto o dei soggetti responsabili per ottenere la reintegrazione di quanto prestato. — _art. 135-quindecies d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,8 +52,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 20526/2025, Corte di Cassazione — civile, sez. 1, n. 3902/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 258 c.p.c. (Ordinanza d'ispezione) — testo vigente, aggiornamento archivio n.d., versione `0e484db640e44bc4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art258
@@ -60,9 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 260 c.p.c. (Ispezione corporale) — testo vigente, aggiornamento archivio n.d., versione `420fcf2116eed327` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art260
 - art. 261 c.p.c. (Riproduzioni, copie ed esperimenti) — testo vigente, aggiornamento archivio n.d., versione `8517ab7ca5a926a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art261
 - art. 262 c.p.c. (Poteri del giudice istruttore) — testo vigente, aggiornamento archivio n.d., versione `b0fb41d584f748d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art262
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 134 d.lgs. 206/2005 (codice del consumo) (Diritto di regresso) — testo vigente, aggiornamento archivio 11/11/2026, versione `c01023f1b0332ecb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art134
+- art. 135-quindecies d.lgs. 206/2005 (codice del consumo) (Diritto di regresso) — testo vigente, aggiornamento archivio n.d., versione `6da84bc7096cb801` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135quindecies
 - Corte di Cassazione — civile, sez. 2, n. 27040/2024 (testo integrale) — versione `f7ae8552f383885b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024227040S&rows=1&wt=json
 - Corte costituzionale, n. 471/2000 (testo integrale) — versione `cc1:2f46e4fe90b2` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/471
 - Corte di Cassazione — civile, sez. 3, n. 20526/2025 (testo integrale) — versione `2bfc64604a1eb9a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320526O&rows=1&wt=json
@@ -73,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11232/2023, pronuncia:Corte di Cassazione — civile|3902/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:134, norma:dlgs206:135quindecies, norma:cpc:152, norma:cpc:323, norma:cpc:9

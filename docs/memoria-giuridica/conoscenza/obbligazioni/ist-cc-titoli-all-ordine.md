@@ -1,6 +1,6 @@
 # Titoli all'ordine
 
-- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2008 c.c., art. 2009 c.c., art. 2010 c.c., art. 2011 c.c..
@@ -11,6 +11,7 @@
 - «Ho ricevuto un titolo girato in bianco: posso girarlo a mia volta a un fornitore?»
 
 ## Presupposti
+- Il ricorso deve indicare i requisiti essenziali del titolo e, se si tratta di titolo in bianco, quelli sufficienti a identificarlo. — _art. 2016 c.c._ (ancora letterale trovata nel testo vigente)
 - Il possessore di un titolo all'ordine è legittimato all'esercizio del diritto in esso menzionato in base a una serie continua di girate. — _art. 2008 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La girata deve essere scritta sul titolo e sottoscritta dal girante. — _art. 2009 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - È valida la girata anche se non contiene l'indicazione del giratario. — _art. 2009 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17726/2025, pronuncia:Corte di Cassazione — civile|22644/2026, pronuncia:Corte di Cassazione — civile|24668/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

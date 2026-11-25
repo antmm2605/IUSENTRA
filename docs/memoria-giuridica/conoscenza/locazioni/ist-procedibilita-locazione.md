@@ -1,7 +1,7 @@
 # Condizioni di procedibilità nelle cause di locazione
 
-- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 8 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 9 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con citazione per la convalida, senza mediazione preventiva; mediazione da avviare dopo il mutamento del rito, se il giudizio prosegue nel merito; Tribunale del luogo dell'immobile.
 
@@ -28,7 +28,8 @@
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Per la morosità non serve alcun passaggio preventivo: si notifica l'intimazione di sfratto con citazione per la convalida davanti al Tribunale del luogo dell'immobile, chiedendo anche l'ingiunzione per i canoni. La mediazione andrà avviata solo se, dopo l'opposizione del conduttore, il giudizio prosegue con il mutamento del rito. — _art. 658 c.p.c.; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -71,6 +72,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
+- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
@@ -90,3 +92,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2948
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11802/2025, pronuncia:Corte di Cassazione — civile|29672/2026, pronuncia:Corte di Cassazione — civile|32869/2025
+- r9 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943

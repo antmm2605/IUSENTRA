@@ -1,7 +1,7 @@
 # L'esame preliminare del ricorso
 
-- ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 546/1992, art. 28 d.lgs. 546/1992, art. 29 d.lgs. 546/1992.
 
@@ -11,6 +11,7 @@
 - «Ho fatto più ricorsi contro avvisi collegati: possono essere decisi insieme?»
 
 ## Presupposti
+- I provvedimenti di cui ai commi precedenti hanno forma di decreto e sono soggetti a reclamo innanzi alla commissione. — _art. 27 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
 - Il presidente della sezione, scaduti i termini per la costituzione in giudizio delle parti, esamina preliminarmente il ricorso e ne dichiara l'inammissibilità nei casi espressamente previsti, se manifesta. — _art. 27 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - La commissione pronuncia sentenza se dichiara l'inammissibilità del ricorso o l'estinzione del processo; negli altri casi pronuncia ordinanza non impugnabile nella quale sono dati i provvedimenti per la prosecuzione del processo. — _art. 28 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - In qualunque momento il presidente della sezione dispone con decreto la riunione dei ricorsi assegnati alla sezione da lui presieduta che hanno lo stesso oggetto o sono fra loro connessi. — _art. 29 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -27,10 +28,10 @@
 - Il reclamante, nel termine perentorio di quindici giorni dall'ultima notificazione, a pena d'inammissibilità rilevabile d'ufficio, effettua il deposito secondo quanto disposto dall'art. 22, comma 1, osservato anche il comma 3 dell'articolo richiamato. — _art. 28 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il ricorso può essere proposto avverso. — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 273/2019, Corte costituzionale, n. 435/2000, Corte di Cassazione — civile, sez. 5, n. 28181/2026, Corte di Cassazione — civile, sez. 5, n. 28185/2026.
 
 ## Fonti con versione
@@ -69,8 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 75 d.lgs. 175/2024 (TU giustizia tributaria) (Esame preliminare del ricorso) — testo vigente, aggiornamento archivio 24/11/2026, versione `4f510c448f5bb810` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art75
 - art. 76 d.lgs. 175/2024 (TU giustizia tributaria) (Reclamo contro i provvedimenti presidenziali) — testo vigente, aggiornamento archivio 24/11/2026, versione `9f5f71d8f0ed22e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art76
 - art. 77 d.lgs. 175/2024 (TU giustizia tributaria) (Riunione dei ricorsi) — testo vigente, aggiornamento archivio 24/11/2026, versione `0e1e9b985168829e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art77
-- art. 19 d.lgs. 546/1992 (Atti impugnabili e oggetto del ricorso) — testo vigente, aggiornamento archivio 21/11/2026, versione `96a6e88003c62a98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art19
-- art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
 - Corte di Cassazione — civile, sez. 5, n. 28504/2026 (testo integrale) — versione `d4c306b39ce032c9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528504O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28508/2026 (testo integrale) — versione `1c9495c83c4789e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528508O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 2642/2026 (testo integrale) — versione `bb5da3036fc9faa0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026502642O&rows=1&wt=json
@@ -84,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24373/2026, pronuncia:Corte costituzionale|273/2019, pronuncia:Corte costituzionale|435/2000
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19, norma:dlgs546:2

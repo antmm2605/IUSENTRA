@@ -1,7 +1,7 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
 
@@ -19,19 +19,20 @@
 - Hanno pure privilegio generale sui mobili del datore di lavoro i crediti per i contributi dovuti a istituti ed enti per forme di tutela previdenziale e assistenziale diverse da quelle indicate dal precedente articolo, nonché gli accessori, limitatamente al cinquanta per cento del loro ammontare, relativi a tali crediti ed a quelli indicati dal precedente articolo . — _art. 2754 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 2751-bis c.c.: Corte cost. n. 326/1983 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751 bis n. 1 c.c. (sub art. 2 l. 29 luglio 1975, n. 426 ) nella parte in cui non munisce del privilegio generale istituito dall' art. 2 l. 426/1975 il credito del lavoratore subordinato per danni conseguenti ad infortunio sul lavoro, del quale sia responsabile il datore di lavoro, se e nei limiti in cui il creditore non sia soddisfatto dalla percezione delle indennita' previdenziali e assistenziali obbligatorie dovute al lavoratore subordinato in dipendenza dello stesso infortunio». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2751-bis c.c.: Corte cost. n. 1/1998 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, n. 2, del codice civile limitatamente alla parola "intellettuale». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2751-bis c.c.: Corte cost. n. 220/2002 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, numero 1, del codice civile nella parte in cui non munisce del privilegio generale sui mobili il credito del lavoratore subordinato per danni conseguenti a malattia professionale, della quale sia responsabile il datore di lavoro». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2751-bis c.c.: Corte cost. n. 113/2004 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, numero 1, del codice civile , nella parte in cui non munisce del privilegio generale sui mobili il credito del lavoratore subordinato per danni da demansionamento subiti a causa dell'illegittimo comportamento del datore di lavoro». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2751-bis c.c.: Corte cost. n. 167/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, numero 3 ), e dell' art. 1, comma 474, della legge 27 dicembre 2017, n. 205 (che ha modificato il comma 1, numero 2) del presenete articolo) "nella parte in cui non prevedono, in favore dell'agente che svolga una prestazione di opera continuativa e coordinata, prevalentemente personale, il privilegio generale sui mobili esteso al credito di rivalsa per l'imposta sul valore aggiunto (IVA) sulle provvigioni dovute per l'ultimo anno di prestazione». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- In ogni caso i crediti assistiti dal privilegio di cui all' articolo 2751-bis, n. 1, del codice civile , sono soddisfatti in denaro integralmente entro trenta giorni dall'omologazione. — _art. 64-bis d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Hanno privilegio generale sui mobili i crediti riguardanti: 1) le retribuzioni dovute, sotto qualsiasi forma, ai prestatori di lavoro subordinato e tutte le indennità dovute per effetto della cessazione del rapporto di lavoro, nonché il credito del lavoratore per i danni conseguenti alla mancata corresponsione, da parte del datore di lavoro, dei contributi previdenziali ed assicurativi obbligatori ed il credito per il risarcimento del danno subito per effetto di un licenziamento inefficace, nullo o annullabile; 2) le retribuzioni dei professionisti, compresi il contributo integrativo da versare alla rispettiva cassa di previdenza ed assistenza e il credito di rivalsa per l'imposta sul valore aggiunto, e di ogni altro prestatore d'opera intellettuale dovute per gli ultimi due anni di prestazione; 3) le provvigioni derivanti dal rapporto di agenzia dovute per l'ultimo anno di prestazione e — _art. 2751-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,10 +56,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 2751-bis c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 167/2022); il testo va letto con le pronunce della Corte.
 - art. 2752 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 170/2013); il testo va letto con le pronunce della Corte.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 19820/2023, Corte costituzionale, n. 130/1973, Corte di Cassazione — civile, sez. 3, n. 29266/2026, Corte di Cassazione — civile, sez. 1, n. 24405/2026, Corte costituzionale, n. 167/2022, Corte costituzionale, n. 1/2020.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2751 c.c. (Crediti per spese funebri, d'infermità, alimenti) — testo vigente, aggiornamento archivio n.d., versione `b935b06e15f10598` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2751
@@ -66,13 +68,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2752 c.c. () — testo vigente, aggiornamento archivio n.d., versione `dc0ca58c434a52a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2752
 - art. 2753 c.c. (Crediti per contributi di assicurazione obbligatoria per l'invalidità, la vecchiaia e i superstiti) — testo vigente, aggiornamento archivio n.d., versione `ca3fcdea3106f2d6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2753
 - art. 2754 c.c. (Crediti per contributi relativi ad altre forme di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `d5b1e3067686ded0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2754
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 1, n. 35314/2023 (testo integrale) — versione `b6a437cad1d3a973` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023135314O&rows=1&wt=json
 - Corte costituzionale, n. 55/1996 (testo integrale) — versione `cc1:63d783b775e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/55
 - Corte di Cassazione — civile, sez. U, n. 26356/2026 (testo integrale) — versione `77658eb45e06b335` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U26356S&rows=1&wt=json
@@ -86,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|19820/2023, pronuncia:Corte di Cassazione — civile|24840/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:64bis, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

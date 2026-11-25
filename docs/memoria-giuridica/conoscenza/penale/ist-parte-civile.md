@@ -1,7 +1,7 @@
 # Costituzione di parte civile
 
-- ID: `ist-parte-civile` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-parte-civile` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di costituzione di parte civile depositata o presentata in udienza, con procura speciale.
 
@@ -27,8 +27,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La costituzione è possibile per l'udienza preliminare, prima che siano ultimati gli accertamenti sulla costituzione delle parti, o fino agli adempimenti dell'art. 484 o dell'udienza predibattimentale, a pena di decadenza. — _art. 79 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le sezioni specializzate sono altresì competenti, relativamente alle società di cui al libro V, titolo V, capi V, VI e VII, e titolo VI, del codice civile, alle società di cui al regolamento (CE) n. 2157/2001 del Consiglio, dell'8 ottobre 2001, e di cui al regolamento (CE) n. 1435/2003 del Consiglio, del 22 luglio 2003, nonché alle stabili organizzazioni nel territorio dello Stato delle società costituite all'estero, ovvero alle società che rispetto alle stesse esercitano o sono sottoposte a direzione e coordinamento, per le cause e i procedimenti: a) relativi a rapporti societari ivi compresi quelli concernenti l'accertamento, la costituzione, la modificazione o l'estinzione di un rapporto societario, le azioni di responsabilità da chiunque promosse contro i componenti degli organi amministrativi o di controllo, il liquidatore, il direttore generale ovvero il dirigente preposto alla red — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
+- È fatto salvo il disposto dell'articolo 1355 del codice civile; v-bis) imporre al consumatore che voglia accedere ad una procedura di risoluzione extragiudiziale delle controversie prevista dal titolo II-bis della parte V, di rivolgersi esclusivamente ad un'unica tipologia di organismi ADR o ad un unico organismo ADR; 25 v-ter) rendere eccessivamente difficile per il consumatore l'esperimento della procedura di risoluzione extragiudiziale delle controversie prevista dal titolo II-bis della parte V. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,14 +56,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — penale, sez. 2, n. 36186/2026, Corte di Cassazione — penale, sez. 5, n. 20677/2026, Corte di Cassazione — penale, sez. 3, n. 17088/2026, Corte costituzionale, n. 371/2006.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 76 c.p.p. (Costituzione di parte civile) — testo vigente, aggiornamento archivio n.d., versione `5bcc9cc23d7485a6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art76
 - art. 78 c.p.p. (Formalità della costituzione di parte civile) — testo vigente, aggiornamento archivio n.d., versione `5cd8979eeb4e19a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art78
 - art. 79 c.p.p. (Termine per la costituzione di parte civile) — testo vigente, aggiornamento archivio n.d., versione `1458feb1e7fec86f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art79
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — penale, sez. 5, n. 36695/2026 (testo integrale) — versione `ab90c965fc27ac37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536695S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 35590/2026 (testo integrale) — versione `8fc2130e925a31af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026535590S&rows=1&wt=json
 - Corte costituzionale, n. 249/2020 (testo integrale) — versione `cc1:72234554c206` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/249
@@ -79,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39447/2026, pronuncia:Corte di Cassazione — civile|29361/2026
 - r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cpp:4, norma:cpp:6

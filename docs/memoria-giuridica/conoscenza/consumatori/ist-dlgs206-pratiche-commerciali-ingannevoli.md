@@ -1,7 +1,7 @@
 # Pratiche commerciali ingannevoli
 
-- ID: `ist-dlgs206-pratiche-commerciali-ingannevoli` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-pratiche-commerciali-ingannevoli` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 206/2005 (codice del consumo), art. 22 d.lgs. 206/2005 (codice del consumo), art. 22-bis d.lgs. 206/2005 (codice del consumo), art. 23 d.lgs. 206/2005 (codice del consumo).
 
@@ -22,16 +22,15 @@
 - Il presente comma non si applica ai fornitori di motori di ricerca online definiti ai sensi dell'articolo 2, punto 6, del regolamento (UE) 2019/1150 del Parlamento europeo e del Consiglio. — _art. 22 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si prescrive in un anno il diritto: 1) degli insegnanti, per la retribuzione delle lezioni che impartiscono a mesi o a giorni o a ore; 2) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi non superiori al mese; 9 3) di coloro che tengono convitto o casa di educazione e d'istruzione, per il prezzo della pensione e dell'istruzione; 4) degli ufficiali giudiziari, per il compenso degli atti compiuti nella loro qualità; 5) dei commercianti, per il prezzo delle merci vendute a chi non ne fa commercio; 6) dei farmacisti, per il prezzo dei medicinali. — _art. 2955 c.c._ (ancora letterale trovata nel testo vigente)
+- Se non ravvisa concrete prospettive di risanamento, all'esito della convocazione o in un momento successivo, l'esperto ne dà notizia all'imprenditore e al segretario generale della camera di commercio che dispone l'archiviazione dell'istanza di composizione negoziata entro i successivi cinque giorni lavorativi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Il debitore che non esegue esattamente la prestazione dovuta è tenuto al risarcimento del danno. — _art. 1218 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Competente per territorio per le controversie previste dal numero 3) dell'articolo 409 è il giudice nella cui circoscrizione si trova il domicilio dell'agente, del rappresentante di commercio ovvero del titolare degli altri rapporti di collaborazione di cui al predetto numero 3) dell'articolo 409. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,23 +49,21 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 21 d.lgs. 206/2005 (codice del consumo) (Azioni ingannevoli) — testo vigente, aggiornamento archivio n.d., versione `2812d49eed09f401` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art21
 - art. 22 d.lgs. 206/2005 (codice del consumo) (Omissioni ingannevoli) — testo vigente, aggiornamento archivio n.d., versione `a4ea2aaf9f1995df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22
 - art. 22-bis d.lgs. 206/2005 (codice del consumo) (Pubblicità ingannevole delle tariffe marittime) — testo vigente, aggiornamento archivio n.d., versione `82574feac94250f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22bis
 - art. 23 d.lgs. 206/2005 (codice del consumo) (Pratiche commerciali considerate in ogni caso ingannevoli) — testo vigente, aggiornamento archivio n.d., versione `229a4327141cfef0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2955 c.c. (Prescrizione di un anno) — testo vigente, aggiornamento archivio n.d., versione `819fcb54ad6bf317` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2955
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|21478/2023
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

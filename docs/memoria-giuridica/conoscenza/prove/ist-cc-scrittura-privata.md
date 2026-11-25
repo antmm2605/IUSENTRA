@@ -1,7 +1,7 @@
 # Scrittura privata
 
-- ID: `ist-cc-scrittura-privata` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-scrittura-privata` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2702 c.c., art. 2703 c.c., art. 2704 c.c., art. 2705 c.c..
 
@@ -12,6 +12,7 @@
 - «Ho solo un telegramma per provare l'accordo: vale come prova?»
 
 ## Presupposti
+- L'autenticazione consiste nell'attestazione da parte del pubblico ufficiale che la sottoscrizione è stata apposta in sua presenza. — _art. 2703 c.c._ (ancora letterale trovata nel testo vigente)
 - Si ha per riconosciuta la sottoscrizione autenticata dal notaio o da altro pubblico ufficiale a ciò autorizzato. — _art. 2703 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il telegramma ha l'efficacia probatoria della scrittura privata, se l'originale consegnato all'ufficio di partenza è sottoscritto dal mittente, ovvero se è state consegnato o fatto consegnare dal mittente medesimo, anche senza sottoscriverlo. — _art. 2705 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il mittente può fare indicare nel telegramma se l'originale è stato firmato con o senza autenticazione. — _art. 2705 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -25,10 +26,11 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La data della scrittura privata della quale non è autenticata la sottoscrizione non è certa e computabile riguardo ai terzi, se non dal giorno in cui la scrittura è stata registrata o dal giorno della morte o della sopravvenuta impossibilità fisica di colui o di uno di coloro che l'hanno sottoscritta o dal giorno in cui il contenuto della scrittura è riprodotto in atti pubblici o, infine, dal giorno in cui si verifica un altro fatto che stabilisca in modo egualmente certo l'anteriorità della formazione del documento. — _art. 2704 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - La scrittura privata fa piena prova, fino a querela di falso, della provenienza delle dichiarazioni da chi l'ha sottoscritta, se colui contro il quale la scrittura è prodotta ne riconosce la sottoscrizione, ovvero se questa è legalmente considerata come riconosciuta. — _art. 2702 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 19017/2026, Corte di Cassazione — civile, sez. 3, n. 33202/2023.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 7, n. 39427/2026, Corte costituzionale, n. 101/2015.
 
@@ -67,8 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2706 c.c. (Conformità tra originale e riproduzione del telegramma) — testo vigente, aggiornamento archivio n.d., versione `baf1c8ae35d318f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2706
 - art. 2707 c.c. (Carte e registri domestici) — testo vigente, aggiornamento archivio n.d., versione `75b2443c12b9387c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2707
 - art. 2708 c.c. (Annotazione in calce, in margine o a tergo di un documento) — testo vigente, aggiornamento archivio n.d., versione `853786f2bbdf9aa3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2708
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — civile, sez. 2, n. 29106/2026 (testo integrale) — versione `12b7a22e3e461321` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229106O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28561/2026 (testo integrale) — versione `63cbbbc6d74300bc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528561O&rows=1&wt=json
 - Corte costituzionale, n. 16/1957 (testo integrale) — versione `cc1:84b1bc8be295` — https://www.cortecostituzionale.it/scheda-pronuncia/1957/16
@@ -80,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:447bis, norma:cpc:323, norma:cpc:9

@@ -1,6 +1,6 @@
 # Delitti contro il matrimonio
 
-- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 556 c.p., art. 557 c.p., art. 558 c.p., art. 558-bis c.p..
@@ -18,20 +18,20 @@
 - Chiunque, con violenza o minaccia, costringe una persona a contrarre matrimonio o unione civile è punito con la reclusione da uno a cinque anni. — _art. 558-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 559 c.p.: Corte cost. n. 126/1968 ha dichiarato «l'illegittimita' costituzionale del primo e del secondo comma del presente articolo». Il testo si legge con questa regola. — _art. 559 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il termine della prescrizione per il delitto preveduto dall'articolo precedente decorre dal giorno in cui è sciolto uno dei due matrimoni o è dichiarato nullo il secondo per bigamia. — _art. 557 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La condanna per alcuno dei delitti preveduti dagli articoli 556 e 560 importa la perdita dell'autorità maritale. 46 Con la sentenza di condanna per adulterio o per concubinato il giudice può, sull'istanza del coniuge offeso, ordinare i provvedimenti temporanei di indole civile, che ritenga urgenti nell'interesse del coniuge offeso e della prole. 46 Tali provvedimenti sono immediatamente eseguibili, ma cessano di aver effetto se, entro tre mesi dalla sentenza di condanna, divenuta irrevocabile, non è presentata dinanzi al giudice civile domanda di separazione personale. — _art. 562 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 559 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 126/1968); il testo va letto con le pronunce della Corte.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 463/1987, Corte di Cassazione — penale, sez. 5, n. 32192/2024, Corte costituzionale, n. 147/1969, Corte costituzionale, n. 122/1969, Corte costituzionale, n. 59/1969.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 103/1970.
@@ -68,8 +68,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte costituzionale, n. 148/2024 (testo integrale) — versione `cc1:a58a39f3bb30` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/148
 
 ## Cronologia delle revisioni
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|122/1969, pronuncia:Corte costituzionale|147/1969, pronuncia:Corte costituzionale|463/1987, pronuncia:Corte costituzionale|59/1969, pronuncia:Corte di Cassazione — penale|32192/2024
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpp:4, norma:cpp:6

@@ -1,7 +1,7 @@
 # Azione di riduzione (lesione di legittima)
 
-- ID: `ist-riduzione` · materia: successioni · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-riduzione` · materia: successioni · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per riduzione delle disposizioni testamentarie e delle donazioni.
 
@@ -20,17 +20,14 @@
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Eventuali rimborsi dovuti al consumatore dal professionista a norma dell'articolo 135-octiesdecies, commi 4 e 5, o dell'articolo 135-noviesdecies, comma 2, dovuti alla riduzione del prezzo o alla risoluzione del contratto sono effettuati senza ritardo ingiustificato e, in ogni caso, entro quattordici giorni dal giorno in cui il professionista è informato della decisione del consumatore di esercitare il diritto del consumatore a una riduzione di prezzo o il suo diritto alla risoluzione dal contratto. — _art. 135-vicies d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le disposizioni testamentarie eccedenti la quota disponibile sono soggette a riduzione; la riduzione può essere chiesta solo dai legittimari, dai loro eredi o aventi causa, che non possono rinunciarvi finché vive il donante. — _art. 554 c.c.; art. 557 c.c._ (ancora letterale trovata nel testo vigente)
 - Il legittimario che non ha accettato con beneficio d'inventario non può chiedere la riduzione di donazioni e legati fatti a non coeredi. — _art. 564 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -59,6 +56,7 @@
 - Regola di Lex «suc_riduzione»
 
 ## Limiti e lacune dichiarate
+- Sezioni senza fonte: Giudice e rito.
 - Avvertenza della regola suc_riduzione non riportata (senza norma citata): «Giurisprudenza letta — Cass., sez. II, n. 8517/2025 (dep. 01/04/2025): l'azione di riduzione si prescrive in dieci anni; se la qualità di le»
 - Questione della regola suc_riduzione non riportata (senza norma citata): «Da verificare: la decorrenza ordinaria della prescrizione (Cass. SU n. 20644/2004, citata da Cass. n. 17749/2023) non ha un testo ufficiale »
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 32592/2025, Corte di Cassazione — civile, sez. 3, n. 18058/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026.
@@ -81,13 +79,7 @@
 - art. 38 c.p.c. (Incompetenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `72001d1a46f88212` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art38
 - art. 167 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bd6d7602771dbd96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167!vig=2022-10-17
 - art. 167 c.p.c. (Comparsa di risposta) — testo vigente, aggiornamento archivio 05/03/2026, versione `7257d32f84e2c086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 135-vicies d.lgs. 206/2005 (codice del consumo) (Rimborso al consumatore) — testo vigente, aggiornamento archivio n.d., versione `f5b397f3d0ec0cc9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135vicies
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -110,3 +102,4 @@
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|18058/2026, pronuncia:Corte di Cassazione — civile|25955/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33894/2025, pronuncia:Corte di Cassazione — civile|32592/2025
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:135vicies, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Fusione delle società
 
-- ID: `ist-cc-fusione-delle-societa` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-fusione-delle-societa` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2501 c.c., art. 2501-bis c.c., art. 2501-ter c.c., art. 2501-quater c.c..
 
@@ -39,9 +39,8 @@
 - Resta salvo il diritto al risarcimento del danno eventualmente spettante ai soci o ai terzi danneggiati dalla fusione. — _art. 2504-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le sezioni specializzate sono altresì competenti, relativamente alle società di cui al libro V, titolo V, capi V, VI e VII, e titolo VI, del codice civile, alle società di cui al regolamento (CE) n. 2157/2001 del Consiglio, dell'8 ottobre 2001, e di cui al regolamento (CE) n. 1435/2003 del Consiglio, del 22 luglio 2003, nonché alle stabili organizzazioni nel territorio dello Stato delle società costituite all'estero, ovvero alle società che rispetto alle stesse esercitano o sono sottoposte a direzione e coordinamento, per le cause e i procedimenti: a) relativi a rapporti societari ivi compresi quelli concernenti l'accertamento, la costituzione, la modificazione o l'estinzione di un rapporto societario, le azioni di responsabilità da chiunque promosse contro i componenti degli organi amministrativi o di controllo, il liquidatore, il direttore generale ovvero il dirigente preposto alla red — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -64,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 1239/2025, Corte di Cassazione — civile, sez. 1, n. 14414/2024, Corte di Cassazione — civile, sez. 1, n. 22585/2026, Corte di Cassazione — civile, sez. 5, n. 15106/2026, Corte di Cassazione — penale, sez. 5, n. 28131/2025, Corte di Cassazione — civile, sez. 5, n. 5419/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2501 c.c. (Forme di fusione) — testo vigente, aggiornamento archivio n.d., versione `2ecddf547616a0bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2501
@@ -91,11 +91,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2505-bis c.c. (Incorporazione di società possedute al novanta per cento) — testo vigente, aggiornamento archivio n.d., versione `2962c3fb9999c043` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2505bis
 - art. 2505-ter c.c. (Effetti della pubblicazione degli atti del procedimento di fusione nel registro delle imprese) — testo vigente, aggiornamento archivio n.d., versione `ab596a3a71c1548e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2505ter
 - art. 2505-quater c.c. (Fusioni cui non partecipano società con capitale rappresentato da azioni) — testo vigente, aggiornamento archivio n.d., versione `2d77a8dcd095d046` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2505quater
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — civile, sez. 5, n. 2033/2026 (testo integrale) — versione `019006231166c9c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026502033I&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 27942/2026 (testo integrale) — versione `38b5bd2e09b48e12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026527942S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 18451/2026 (testo integrale) — versione `56a478e1cb2baf3e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118451D&rows=1&wt=json
@@ -104,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18451/2026, pronuncia:Corte di Cassazione — civile|1239/2025, pronuncia:Corte di Cassazione — civile|14414/2024, pronuncia:Corte di Cassazione — civile|15106/2026, pronuncia:Corte di Cassazione — civile|22585/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9

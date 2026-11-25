@@ -1,7 +1,7 @@
 # Somministrazione
 
-- ID: `ist-cc-somministrazione` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-somministrazione` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1559 c.c., art. 1560 c.c., art. 1561 c.c., art. 1562 c.c..
 
@@ -31,9 +31,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se la durata della somministrazione non è stabilita, ciascuna delle parti può recedere dal contratto, dando preavviso nel termine pattuito o in quello stabilito dagli usi o, in mancanza, in un termine congruo avuto riguardo alla natura della somministrazione. — _art. 1569 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il termine stabilito per le singole prestazioni si presume pattuito nell'interesse di entrambe le parti. — _art. 1563 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 12272/2026, Corte costituzionale, n. 262/2006, Corte di Cassazione — civile, sez. 3, n. 25865/2026, Corte di Cassazione — civile, sez. 1, n. 22961/2025, Corte di Cassazione — civile, sez. 3, n. 20187/2025.
 
 ## Fonti con versione
@@ -73,11 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1568 c.c. (Esclusiva a favore dell'avente diritto alla somministrazione) — testo vigente, aggiornamento archivio n.d., versione `1dabd1c567af810d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1568
 - art. 1569 c.c. (Contratto a tempo indeterminato) — testo vigente, aggiornamento archivio n.d., versione `62e2cc51cf8ccc43` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1569
 - art. 1570 c.c. (Rinvio) — testo vigente, aggiornamento archivio n.d., versione `35c4cec50b5dd00c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1570
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. L, n. 17880/2026 (testo integrale) — versione `f8f15a80a30fc32f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17880O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 30511/2025 (testo integrale) — versione `86de0703ea11f841` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025530511O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 33412/2024 (testo integrale) — versione `2ae4740c9c8511c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024333412O&rows=1&wt=json
@@ -88,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24343/2025, pronuncia:Corte di Cassazione — civile|33412/2024, pronuncia:Corte di Cassazione — civile|4524/2022, pronuncia:Corte costituzionale|262/2006, pronuncia:Corte di Cassazione — civile|12272/2026, pronuncia:Corte di Cassazione — civile|22961/2025, pronuncia:Corte di Cassazione — civile|25865/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

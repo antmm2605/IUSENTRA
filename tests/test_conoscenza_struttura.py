@@ -144,3 +144,40 @@ def test_stato_dice_la_verita_sulle_norme_generali():
     assert any(e == testo_norme.ETICHETTA_NON_SINTESI for sezione, _, e, _ in voci if sezione == "presupposti")
     assert all(e != testo_norme.ETICHETTA_NON_SINTESI for sezione, _, e, _ in testo_norme.voci_dal_testo(["cc:1803"])
                if sezione == "presupposti")
+
+
+@pytest.mark.parametrize("ident,sezione,deve,non_deve", [
+    ("cc_mediazione", "termini", "art. 2950 c.c.", "art. 2946 c.c."),
+    ("opposizione_di", "giudice_rito", "art. 645 c.p.c.", "art. 9 c.p.c."),
+    ("cpc_sequestro", "rimedi", "art. 669-terdecies c.p.c.", "art. 323 c.p.c."),
+    ("cpa_procedimento_di_ingiunzione", "termini", "art. 641 c.p.c.", "art. 29 c.p.a."),
+    ("reclamo_garante", "rimedi", "art. 10 d.lgs. 150/2011", ""),
+    ("dlgs286_controllo_delle_frontiere_respingimento_ed_espulsione", "giudice_rito", "art. 18 d.lgs. 150/2011", ""),
+])
+def test_correzioni_della_revisione_giuridica(ident, sezione, deve, non_deve):
+    from lex.conoscenza import generatore
+
+    ist = next(i for i in carica()[1] if i.id == ident)
+    s = generatore.genera_scheda(ist)
+    citate = {f["citazione"] for v in s["sezioni"][sezione]["voci"] for f in v["fonti"]}
+    assert deve in citate
+    assert not non_deve or non_deve not in citate
+
+
+def test_blocchi_norma_generale_incostituzionale_caso_concreto():
+    from lex.conoscenza import correzioni, generatore
+
+    # Art. 274 c.c. dichiarato illegittimo per intero: nessuna sua frase entra nelle voci, la sentenza sì.
+    assert correzioni.illegittimo_per_intero("cc:274").startswith("Corte cost. n. 50")
+    assert testo_norme.frasi("cc:274") == []
+    assert len(correzioni.pronunce_costituzionali("cc:2941")) >= 4
+    for i in carica()[1]:
+        if i.id == "foro_consumatore":
+            s = generatore.genera_scheda(i)
+            assert not any(re.search(r"€\s?\d", v["testo"]) for sez in s["sezioni"].values() for v in sez["voci"])
+    # Mai «verificata» con giudice o termini coperti solo dalla norma generale della materia.
+    for i in carica()[1][:120]:
+        s = generatore.genera_scheda(i)
+        if s["stato_verifica"] == "verificata":
+            for k in ("termini", "giudice_rito"):
+                assert any(v.get("etichetta") != generatore.ETICHETTA_GENERALE for v in s["sezioni"][k]["voci"]), (i.id, k)

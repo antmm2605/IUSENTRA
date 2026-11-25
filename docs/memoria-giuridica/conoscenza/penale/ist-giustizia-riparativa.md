@@ -1,7 +1,7 @@
 # Giustizia riparativa
 
-- ID: `ist-giustizia-riparativa` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-giustizia-riparativa` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'autorità giudiziaria di invio al Centro per la giustizia riparativa.
 
@@ -12,6 +12,7 @@
 - «Mio figlio ha commesso un reato e vorremmo un percorso che ripari il danno alla comunità.»
 
 ## Presupposti
+- Ai fini del presente decreto si intende per: a) giustizia riparativa: ogni programma che consente alla vittima del reato, alla persona indicata come autore dell'offesa e ad altri soggetti appartenenti alla comunità di partecipare liberamente, in modo consensuale, attivo e volontario, alla risoluzione delle questioni derivanti dal reato, con l'aiuto di un terzo imparziale, adeguatamente formato, denominato mediatore; b) vittima del reato: la persona fisica che ha subito direttamente dal reato qualunque danno patrimoniale o non patrimoniale, nonché il familiare della persona fisica la cui morte è stata causata dal reato e che ha subito un danno in conseguenza della morte di tale persona; c) persona indicata come autore dell'offesa: 1) la persona indicata come tale dalla vittima, anche prima della proposizione della querela; 2) la persona sottoposta alle indagini; 3) l'imputato; 4) la perso — _art. 42 d.lgs. 150/2022_ (ancora letterale trovata nel testo vigente)
 - In ogni stato e grado del procedimento l'autorità giudiziaria può disporre, anche d'ufficio, l'invio dell'imputato e della vittima del reato di cui all'articolo 42, comma 1, lettera b), del decreto legislativo 10 ottobre 2022, n. 150 , al Centro per la giustizia riparativa di riferimento, per l'avvio di un programma di giustizia riparativa. — _art. 129-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I programmi di giustizia riparativa disciplinati dal presente decreto sono accessibili senza preclusioni in relazione alla fattispecie di reato o alla sua gravità. — _art. 44 d.lgs. 150/2022_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -27,8 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'esito riparativo nei reati a querela vale come remissione tacita. — _art. 152 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Se il contratto ha ad oggetto la prestazione di servizi finanziari a tempo indeterminato il professionista può, in deroga alle lettere h) e m) del comma 2: a) recedere, qualora vi sia un giustificato motivo, senza preavviso, dandone immediata comunicazione al consumatore; b) modificare, qualora sussista un giustificato motivo, le condizioni del contratto, preavvisando entro un congruo termine il consumatore, che ha diritto di recedere dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,8 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 42 d.lgs. 150/2022 (Definizioni) — testo vigente, aggiornamento archivio n.d., versione `090c72608fe07013` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-10-10;150~art42
 - art. 44 d.lgs. 150/2022 (Principi sull'accesso) — testo vigente, aggiornamento archivio n.d., versione `db264f0e511a6727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-10-10;150~art44
 - art. 152 c.p. (Remissione della querela) — testo vigente, aggiornamento archivio n.d., versione `e1776bcb6189d67a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — penale, sez. 7, n. 38879/2026 (testo integrale) — versione `bfc1c60852364cd4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738879O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 37425/2026 (testo integrale) — versione `8597f03ce2a811e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137425S&rows=1&wt=json
 - Corte costituzionale, n. 151/2023 (testo integrale) — versione `cc1:d2fd5b80773a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/151
@@ -71,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|38774/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40013/2026, pronuncia:Corte di Cassazione — penale|40471/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpp:4, norma:cpp:6

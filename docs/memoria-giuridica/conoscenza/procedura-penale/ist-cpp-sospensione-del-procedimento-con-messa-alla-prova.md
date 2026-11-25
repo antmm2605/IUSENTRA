@@ -1,7 +1,7 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-cpp-sospensione-del-procedimento-con-messa-alla-prova` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sospensione-del-procedimento-con-messa-alla-prova` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 464-bis c.p.p., art. 464-ter c.p.p., art. 464-ter.1 c.p.p., art. 464-quater c.p.p..
 
@@ -12,6 +12,7 @@
 - «Voglio chiedere di svolgere lavori di pubblica utilità al posto del processo.»
 
 ## Presupposti
+- La richiesta può essere proposta, oralmente o per iscritto, fino a che non siano formulate le conclusioni a norma degli articoli 421 e 422 o fino alla dichiarazione di apertura del dibattimento di primo grado nel giudizio direttissimo oppure, nel procedimento di citazione diretta a giudizio, fino alla conclusione dell'udienza predibattimentale prevista dall'articolo 554-bis . Se è stato notificato il decreto di giudizio immediato, la richiesta è formulata entro il termine e con le forme stabiliti dall'articolo 458, comma. — _art. 464-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 - Se il pubblico ministero presta il consenso, il giudice provvede ai sensi dell'articolo 464-quater. — _art. 464-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di rigetto, l'imputato può rinnovare la richiesta prima dell'apertura del dibattimento di primo grado e il giudice, se ritiene la richiesta fondata, provvede ai sensi dell'articolo 464-quater. — _art. 464-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso previsto dal comma 3, il giudice per le indagini preliminari, se non deve pronunciare sentenza di proscioglimento a norma dell'articolo 129 e quando ritiene che la proposta del pubblico ministero cui ha aderito l'imputato sia conforme ai requisiti indicati dall'articolo 464-quater, comma 3, primo periodo, richiede all'ufficio di esecuzione penale esterna di elaborare il programma di trattamento d'intesa con l'imputato. — _art. 464-ter.1 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +37,7 @@
 - Contro l'ordinanza che decide sull'istanza di messa alla prova possono ricorrere per cassazione l'imputato e il pubblico ministero, anche su istanza della persona offesa. — _art. 464-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40567/2026, Corte costituzionale, n. 139/2020, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 48/2026, Corte costituzionale, n. 190/2025, Corte di Cassazione — penale, sez. 3, n. 31911/2026.
 
 ## Fonti con versione
@@ -73,7 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 464-septies c.p.p. (Esito della messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `e2d53d7f3a69c0cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464septies
 - art. 464-octies c.p.p. (Revoca dell'ordinanza) — testo vigente, aggiornamento archivio n.d., versione `2678f7594ef167f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464octies
 - art. 464-novies c.p.p. (Divieto di riproposizione della richiesta di messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `e20d0727a92ea5da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464novies
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 6, n. 38057/2026 (testo integrale) — versione `43ac7de252592ba2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638057S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 37308/2026 (testo integrale) — versione `2620d77cb359fc3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026437308S&rows=1&wt=json
 - Corte costituzionale, n. 139/2020 (testo integrale) — versione `cc1:343a3c7c552a` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/139
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|8/2025, pronuncia:Corte di Cassazione — penale|40567/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

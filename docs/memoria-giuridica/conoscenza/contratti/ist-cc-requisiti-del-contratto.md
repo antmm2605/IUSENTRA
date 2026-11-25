@@ -1,7 +1,7 @@
 # Requisiti del contratto
 
-- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1325 c.c..
 
@@ -18,16 +18,14 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Con regolamento del Ministro della giustizia, da adottare ai sensi dell' articolo 17, comma 3, della legge 23 agosto 1988, n. 400 , entro il termine di sei mesi dalla data di entrata in vigore del presente decreto, sono stabiliti requisiti di onorabilità e professionalità dei soggetti specializzati dei quali il curatore può avvalersi ai sensi del comma 2. — _art. 216 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Il debitore che non esegue esattamente la prestazione dovuta è tenuto al risarcimento del danno. — _art. 1218 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -46,22 +44,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 420/2007.
 
 ## Fonti con versione
 - art. 1325 c.c. (Indicazione dei requisiti) — testo vigente, aggiornamento archivio n.d., versione `81bc442867e08ebf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1325
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
+- art. 216 d.lgs. 14/2019 (CCII) (Modalità della liquidazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `a0c358de3aafca68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art216
 - Corte costituzionale, n. 26/2003 (testo integrale) — versione `cc1:6e273019ab68` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/26
 - Corte di Cassazione — civile, sez. 2, n. 29167/2026 (testo integrale) — versione `4853ab1c550b7e0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229167O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|420/2007
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:ccii:216, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Amministrazione di sostegno
 
-- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 404 c.c., art. 405 c.c., art. 406 c.c., art. 407 c.c..
 
@@ -65,6 +65,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 27406/2024, Corte costituzionale, n. 57/1970, Corte costituzionale, n. 262/2016, Corte costituzionale, n. 150/1977, Corte costituzionale, n. 66/1977.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 111/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 404 c.c. (Amministrazione di sostegno) — testo vigente, aggiornamento archivio n.d., versione `c710ef9711f569b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art404
@@ -91,3 +92,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — civile|27406/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

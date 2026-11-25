@@ -1,6 +1,6 @@
 # Credito immobiliare ai consumatori
 
-- ID: `ist-tub-credito-immobiliare-ai-consumatori` · materia: bancario e finanziario · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-tub-credito-immobiliare-ai-consumatori` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120-quinquies d.lgs. 385/1993 (TUB), art. 120-sexies d.lgs. 385/1993 (TUB), art. 120-septies d.lgs. 385/1993 (TUB), art. 120-octies d.lgs. 385/1993 (TUB).
@@ -11,6 +11,7 @@
 - «La pubblicità del mutuo indicava un tasso diverso da quello del contratto che mi hanno proposto.»
 
 ## Presupposti
+- Ai fini dell'applicazione dell'articolo 117, comma 6, si ha riguardo alla difformità tra le clausole contrattuali e i tassi, i prezzi e le condizioni forniti al consumatore ai sensi dell'articolo 120-novies, commi 2 e 4. — _art. 120-noviesdecies d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
 - Nel presente capo, l'espressione: a) « Codice del consumo » indica il decreto legislativo 6 settembre 2005, n. 206 ; b) «consumatore» indica una persona fisica che agisce per scopi estranei all'attività imprenditoriale, commerciale, artigianale o professionale eventualmente svolta; c) «contratto di credito» indica un contratto di credito con cui un finanziatore concede o si impegna a concedere a un consumatore un credito sotto forma di dilazione di pagamento, di prestito o di altra facilitazione finanziaria, quando il credito è garantito da un'ipoteca sul diritto di proprietà o su altro diritto reale avente a oggetto beni immobili residenziali o è finalizzato all'acquisto o alla conservazione del diritto di proprietà su un terreno o su un immobile edificato o progettato; d) «costo totale del credito» indica gli interessi e tutti gli altri costi, incluse le commissioni, le imposte e le al — _art. 120-quinquies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel costo totale del credito sono inclusi anche i costi relativi a servizi accessori connessi con il contratto di credito, compresi i premi assicurativi, se la conclusione di un contratto avente ad oggetto tali servizi è un requisito per ottenere il credito, o per ottenerlo alle condizioni offerte. — _art. 120-quinquies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono inoltre inclusi i costi della valutazione dei beni se essa è necessaria per ottenere il credito. — _art. 120-quinquies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

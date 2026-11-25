@@ -1,7 +1,7 @@
 # Associazioni e delle fondazioni
 
-- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 14 c.c., art. 15 c.c., art. 16 c.c., art. 18 c.c..
 
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 19690/2026, Corte di Cassazione — civile, sez. L, n. 21657/2026, Corte di Cassazione — civile, sez. L, n. 21658/2026, Corte di Cassazione — civile, sez. L, n. 21475/2026, Corte di Cassazione — civile, sez. 1, n. 9372/2026, Corte di Cassazione — civile, sez. 3, n. 24181/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 14 c.c. (Atto costitutivo) — testo vigente, aggiornamento archivio n.d., versione `4ca57e70172d6c3a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art14
@@ -81,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19690/2026, pronuncia:Corte di Cassazione — civile|21475/2026, pronuncia:Corte di Cassazione — civile|21657/2026, pronuncia:Corte di Cassazione — civile|21658/2026, pronuncia:Corte di Cassazione — civile|9372/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

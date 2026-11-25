@@ -1,7 +1,7 @@
 # Diritto all'unità familiare e tutela dei minori
 
-- ID: `ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori` · materia: immigrazione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 28 d.lgs. 286/1998, art. 29 d.lgs. 286/1998, art. 29-bis d.lgs. 286/1998, art. 30 d.lgs. 286/1998.
 
@@ -37,7 +37,8 @@
 - Contro il diniego del nulla osta al ricongiungimento familiare e del permesso di soggiorno per motivi familiari, nonché contro gli altri provvedimenti dell'autorità amministrativa in materia di diritto all'unità familiare, l'interessato può proporre opposizione all'autorità giudiziaria ordinaria. — _art. 30 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Avverso il decreto di espulsione può essere presentato ricorso all'autorità giudiziaria ordinaria. — _art. 13 d.lgs. 286/1998_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Salvo quanto previsto dall'articolo 29-bis, lo straniero che richiede il ricongiungimento deve dimostrare la disponibilità: a) di un alloggio conforme ai requisiti igienico-sanitari, nonché di idoneità abitativa, accertati dai competenti uffici comunali, previa verifica del numero degli occupanti dell'alloggio e degli altri requisiti previsti dal decreto del Ministro della sanità 5 luglio 1975, pubblicato nella Gazzetta Ufficiale n. 190 del 18 luglio 1975. — _art. 29 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -73,7 +74,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 31 d.lgs. 286/1998 (Disposizioni a favore dei minori) — testo vigente, aggiornamento archivio n.d., versione `dea35fa1386af164` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art31
 - art. 32 d.lgs. 286/1998 (Disposizioni concernenti minori affidati al compimento della maggiore età (Legge 6 marzo 1998, n. 40, art. 30) — testo vigente, aggiornamento archivio n.d., versione `5be29cf484308f89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art32
 - art. 33 d.lgs. 286/1998 (Comitato per i minori stranieri) — testo vigente, aggiornamento archivio n.d., versione `fa43edff49ffd835` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art33
-- art. 13 d.lgs. 286/1998 (Espulsione amministrativa) — testo vigente, aggiornamento archivio n.d., versione `5406f2feadc56a99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art13
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
+- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 2/2013 (testo integrale) — versione `cc1:7cea19064b9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/2
 - Corte costituzionale, n. 156/2009 (testo integrale) — versione `cc1:29f58e1435e8` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/156
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026 (testo integrale) — versione `f3cbb59e545c5a3f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202402552&nomeFile=202603819_11.html&subDir=Provvedimenti
@@ -86,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202508318/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:Corte di Cassazione — civile|20412/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600134/2026, pronuncia:Corte costituzionale|187/2004, pronuncia:Corte di Cassazione — civile|20020/2025
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:473bis, norma:dlgs286:13

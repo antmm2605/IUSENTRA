@@ -1,7 +1,7 @@
 # Riconoscimento e della verificazione della scrittura privata
 
-- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 214 c.p.c., art. 215 c.p.c., art. 216 c.p.c., art. 217 c.p.c..
 
@@ -22,10 +22,11 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- La prescrizione è interrotta dal riconoscimento del diritto da parte di colui contro il quale il diritto stesso può essere fatto valere. — _art. 2944 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Quando nei casi ammessi dalla legge la scrittura è prodotta in copia autentica, il giudice istruttore può concedere un termine per deliberare alla parte che ne fa istanza nei modi di cui al numero 2. — _art. 215 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,8 +53,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 15194/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 214 c.p.c. (Disconoscimento della scrittura privata) — testo vigente, aggiornamento archivio n.d., versione `7a47a8441ea82f08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art214
@@ -63,8 +65,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 218 c.p.c. (Scritture di comparazione presso depositari) — testo vigente, aggiornamento archivio n.d., versione `8ea22571174d95f6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art218
 - art. 219 c.p.c. (Redazione di scritture di comparazione) — testo vigente, aggiornamento archivio n.d., versione `ec5819db01d8747c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art219
 - art. 220 c.p.c. (Pronuncia del collegio) — testo vigente, aggiornamento archivio n.d., versione `590cdc26cec7565e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art220
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
+- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
 - Corte di Cassazione — civile, sez. 3, n. 32670/2024 (testo integrale) — versione `9fb44f5d1fb82270` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024332670O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29577/2026 (testo integrale) — versione `40aaf6d37fe27b79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229577S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 29094/2026 (testo integrale) — versione `b90fc752426cbd04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329094O&rows=1&wt=json
@@ -76,3 +78,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15194/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2944, norma:cpc:152, norma:cpc:323

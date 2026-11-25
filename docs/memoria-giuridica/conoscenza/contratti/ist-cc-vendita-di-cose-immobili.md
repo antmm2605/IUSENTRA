@@ -1,7 +1,7 @@
 # Vendita di cose immobili
 
-- ID: `ist-cc-vendita-di-cose-immobili` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-vendita-di-cose-immobili` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1537 c.c., art. 1538 c.c., art. 1539 c.c., art. 1540 c.c..
 
@@ -26,9 +26,8 @@
 - Se la misura risulta superiore a quella indicata nel contratto, il compratore deve corrispondere il supplemento del prezzo, ma ha facoltà di recedere dal contratto qualora l'eccedenza oltrepassi la ventesima parte della misura dichiarata. — _art. 1537 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29165/2026, Corte di Cassazione — civile, sez. 2, n. 7960/2026, Corte di Cassazione — civile, sez. 2, n. 27056/2026, Corte di Cassazione — civile, sez. 2, n. 23500/2026, Corte di Cassazione — civile, sez. 6, n. 37767/2021.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1537 c.c. (Vendita a misura) — testo vigente, aggiornamento archivio n.d., versione `9067dec146e47a49` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1537
@@ -58,11 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1539 c.c. (Recesso dal contratto) — testo vigente, aggiornamento archivio n.d., versione `f71179b4c5856747` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1539
 - art. 1540 c.c. (Vendita cumulativa di più immobili) — testo vigente, aggiornamento archivio n.d., versione `4a7968bfd6f4a02b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1540
 - art. 1541 c.c. (Prescrizione) — testo vigente, aggiornamento archivio n.d., versione `d4665819ee918fdf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1541
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 2, n. 22652/2025 (testo integrale) — versione `426fef4b423c437b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025222652O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 23428/2026 (testo integrale) — versione `ced3dc1fd9669407` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026223428O&rows=1&wt=json
 - Corte costituzionale, n. 60/1960 (testo integrale) — versione `cc1:6c2203663851` — https://www.cortecostituzionale.it/scheda-pronuncia/1960/60
@@ -72,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|60/1960, pronuncia:Corte di Cassazione — civile|27056/2026, pronuncia:Corte di Cassazione — civile|7960/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23500/2026, pronuncia:Corte di Cassazione — civile|29165/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9

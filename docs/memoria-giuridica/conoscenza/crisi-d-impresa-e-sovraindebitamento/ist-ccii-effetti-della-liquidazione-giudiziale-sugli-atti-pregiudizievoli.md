@@ -1,6 +1,6 @@
 # Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori
 
-- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 163 d.lgs. 14/2019 (CCII), art. 164 d.lgs. 14/2019 (CCII), art. 165 d.lgs. 14/2019 (CCII), art. 166 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Prima del fallimento l'imprenditore ha donato un immobile al figlio: il curatore può recuperarlo?»
 
 ## Presupposti
+- Il presupposto soggettivo dell'azione è costituito dalla conoscenza dello stato d'insolvenza della società. — _art. 167 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - L'esclusione non opera in caso di dolo o colpa grave dell'attestatore o di dolo o colpa grave del debitore, quando il creditore ne era a conoscenza al momento del compimento dell'atto, del pagamento o della costituzione della garanzia. — _art. 166 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -70,3 +71,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

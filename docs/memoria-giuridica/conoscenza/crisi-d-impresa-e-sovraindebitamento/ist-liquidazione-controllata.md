@@ -1,7 +1,7 @@
 # Liquidazione controllata del sovraindebitato
 
-- ID: `ist-liquidazione-controllata` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-liquidazione-controllata` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale per l'apertura della liquidazione controllata, con la relazione dell'OCC.
 
@@ -52,6 +52,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20178/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 268 d.lgs. 14/2019 (CCII) (Liquidazione controllata) — testo vigente, aggiornamento archivio 21/11/2026, versione `5749dfedba26a261` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art268
@@ -67,3 +68,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20178/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

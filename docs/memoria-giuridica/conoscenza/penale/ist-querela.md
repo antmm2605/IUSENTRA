@@ -1,7 +1,7 @@
 # Querela
 
-- ID: `ist-querela` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-querela` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.
 
@@ -12,6 +12,7 @@
 - «Mi hanno rubato in casa e voglio presentare querela contro chi ho riconosciuto.»
 
 ## Presupposti
+- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 - Il diritto di querela non può essere esercitato se vi è stata rinuncia espressa o tacita da parte di colui al quale ne spetta l'esercizio. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La querela è proposta mediante dichiarazione nella quale, personalmente o a mezzo di procuratore speciale, si manifesta la volontà che si proceda in ordine a un fatto previsto dalla legge come reato. — _art. 336 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -27,8 +28,7 @@
 - La querela si propone con dichiarazione, personalmente o con procuratore speciale, che manifesta la volontà che si proceda; il termine è di tre mesi dalla notizia del fatto. — _art. 336 c.p.p.; art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,15 +53,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pen_querela»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39664/2026, Corte di Cassazione — penale, sez. 2, n. 39483/2026, Corte di Cassazione — penale, sez. 2, n. 39535/2026, Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte costituzionale, n. 263/2000.
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 336 c.p.p. (Querela) — testo vigente, aggiornamento archivio 11/11/2026, versione `6077f31820720cd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art336
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte costituzionale, n. 244/2021 (testo integrale) — versione `cc1:ee083d28b684` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/244
 - Corte costituzionale, n. 236/2011 (testo integrale) — versione `cc1:ef08db54f092` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/236
 - Corte costituzionale, n. 146/2010 (testo integrale) — versione `cc1:dadbb0d18911` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/146
@@ -76,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38104/2026, pronuncia:Corte di Cassazione — penale|39509/2026, pronuncia:Corte di Cassazione — penale|39483/2026, pronuncia:Corte di Cassazione — penale|39535/2026, pronuncia:Corte di Cassazione — penale|39664/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39509/2026
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6

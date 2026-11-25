@@ -1,7 +1,7 @@
 # Effetti dell'apertura della liquidazione giudiziale per i creditori
 
-- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 d.lgs. 14/2019 (CCII), art. 151 d.lgs. 14/2019 (CCII), art. 152 d.lgs. 14/2019 (CCII), art. 153 d.lgs. 14/2019 (CCII).
 
@@ -11,6 +11,7 @@
 - «Ho un credito garantito da pegno verso una società in liquidazione giudiziale: come vengo pagato?»
 
 ## Presupposti
+- I crediti pecuniari si considerano scaduti, agli effetti del concorso, alla data della dichiarazione di apertura della liquidazione giudiziale. — _art. 154 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - La liquidazione giudiziale apre il concorso dei creditori sul patrimonio del debitore. — _art. 151 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Ogni credito, anche se munito di diritto di prelazione o prededucibile, nonché ogni diritto reale o personale, mobiliare o immobiliare, deve essere accertato secondo le norme stabilite dal capo III del presente titolo, salvo diverse disposizioni della legge. — _art. 151 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - I crediti garantiti da pegno o assistiti da privilegio a norma degli articoli 2756 e 2761 del codice civile possono essere realizzati al di fuori della liquidazione giudiziale anche durante la procedura, dopo che sono stati ammessi al passivo con prelazione. — _art. 152 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,7 +33,8 @@
 - Il creditore che, prima dell'apertura della liquidazione giudiziale, ha ricevuto da un coobbligato in solido con il debitore il cui patrimonio è sottoposto alla procedura concorsuale, o da un fideiussore, una parte del proprio credito, ha diritto di concorrere nella liquidazione giudiziale per la parte non riscossa. — _art. 161 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- è competente il tribunale nel cui circondario il debitore ha il centro degli interessi principali. — _art. 27 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -72,7 +74,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 160 d.lgs. 14/2019 (CCII) (Creditore di più coobbligati solidali) — testo vigente, aggiornamento archivio 21/11/2026, versione `b496340a89ce050d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art160
 - art. 161 d.lgs. 14/2019 (CCII) (Creditore di più coobbligati solidali parzialmente soddisfatto) — testo vigente, aggiornamento archivio 21/11/2026, versione `9b943cc2cbc67228` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art161
 - art. 162 d.lgs. 14/2019 (CCII) (Coobbligato o fideiussore con diritto di garanzia) — testo vigente, aggiornamento archivio 21/11/2026, versione `da849bcf5b8be575` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art162
-- art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — civile, sez. 1, n. 19189/2026 (testo integrale) — versione `286d1e351e192c30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026119189O&rows=1&wt=json
 - Corte costituzionale, n. 219/2022 (testo integrale) — versione `cc1:545c50f7fc91` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/219
 
@@ -81,3 +84,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|219/2022, pronuncia:Corte di Cassazione — civile|19189/2026
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27

@@ -1,6 +1,6 @@
 # Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
 
-- ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 15 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 16 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per il risarcimento del danno da abuso (non per la conversione); Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -135,3 +135,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r13 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509194/2025, pronuncia:Corte di Cassazione — civile|29573/2026
 - r15 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7556/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202509194/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202600914/2026
+- r16 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

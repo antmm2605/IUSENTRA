@@ -1,7 +1,7 @@
 # Pronunce giurisdizionali
 
-- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 c.p.a., art. 34 c.p.a., art. 35 c.p.a., art. 36 c.p.a..
 
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 12328/2026, Corte di Cassazione — civile, sez. 1, n. 27686/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 7079/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6897/2026, Corte di Cassazione — civile, sez. U, n. 16615/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 6893/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 33 c.p.a. (Provvedimenti) — testo vigente, aggiornamento archivio 23/11/2026, versione `d967ece19ccabf3e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art33
@@ -76,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606188/2026
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Concordato semplificato per la liquidazione del patrimonio all'esito della composizione negoziata
 
-- ID: `ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 25-sexies d.lgs. 14/2019 (CCII), art. 25-septies d.lgs. 14/2019 (CCII).
 
@@ -56,6 +56,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 25-sexies d.lgs. 14/2019 (CCII) (Concordato semplificato per la liquidazione del patrimonio) — testo vigente, aggiornamento archivio 21/11/2026, versione `14e28c6b5d0e4e18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25sexies
@@ -64,3 +65,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

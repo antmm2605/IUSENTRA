@@ -1,6 +1,6 @@
 # Notificazioni
 
-- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 148 c.p.p., art. 149 c.p.p., art. 152 c.p.p., art. 153 c.p.p..
@@ -12,6 +12,7 @@
 - «Ho saputo del processo solo dal mio avvocato: a me non è mai arrivato nulla.»
 
 ## Presupposti
+- La notificazione si ha per avvenuta quando l'ufficiale giudiziario deposita una copia dell'atto, con la relazione e i documenti giustificativi dell'attività svolta, nella cancelleria o segreteria dell'autorità procedente. — _art. 155 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Quando nei casi previsti dall'articolo 148, comma 4, ricorre una situazione di urgenza, il giudice o il pubblico ministero dispongono, anche su richiesta di parte, che le persone diverse dall'imputato siano avvisate o convocate a mezzo del telefono a cura, rispettivamente, della cancelleria o della segreteria. — _art. 149 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando non è possibile procedere nel modo indicato nei commi precedenti, la notificazione è eseguita, per estratto, mediante telegramma. — _art. 149 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le notificazioni al pubblico ministero sono eseguite, con le modalità previste dall'articolo 148, comma 1, e, nei casi indicati dall'articolo 148, comma 4, direttamente dalle parti o dai difensori, mediante consegna di copia dell'atto in forma di documento analogico nella segreteria. In tale ultimo caso, il pubblico ufficiale addetto annota sull'originale e sulla copia dell'atto le generalità di chi ha eseguito la consegna e la data in cui questa è avvenuta. — _art. 153 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -100,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|12141/2023, pronuncia:Corte di Cassazione — penale|27409/2024, pronuncia:Corte costituzionale|229/1975, pronuncia:Corte di Cassazione — penale|37087/2025
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

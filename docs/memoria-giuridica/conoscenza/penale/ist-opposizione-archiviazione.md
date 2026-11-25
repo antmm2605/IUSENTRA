@@ -1,7 +1,7 @@
 # Opposizione alla richiesta di archiviazione
 
-- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova.
 
@@ -26,8 +26,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'opposizione indica, a pena di inammissibilità, l'oggetto dell'investigazione suppletiva e i relativi elementi di prova. — _art. 410 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,13 +55,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 39342/2026, Corte di Cassazione — penale, sez. 2, n. 37542/2026, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 249/2020, Corte di Cassazione — penale, sez. 1, n. 35196/2026, Corte di Cassazione — penale, sez. 5, n. 34289/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 408 c.p.p. (Richiesta di archiviazione per infondatezza della notizia di reato) — testo vigente, aggiornamento archivio n.d., versione `0dac6e79eddbc0bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art408
 - art. 410 c.p.p. (Opposizione alla richiesta di archiviazione) — testo vigente, aggiornamento archivio n.d., versione `ddfb13faac61b549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art410
 - art. 409 c.p.p. (Provvedimenti del giudice sulla richiesta di archiviazione) — testo vigente, aggiornamento archivio n.d., versione `fa90a084e93c6183` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art409
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 93/2024 (testo integrale) — versione `cc1:70803e4a8c39` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/93
 - Corte costituzionale, n. 116/2023 (testo integrale) — versione `cc1:9bee451ca9b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/116
 - Corte di Cassazione — penale, sez. 6, n. 40560/2026 (testo integrale) — versione `242ea5b009958b1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640560S&rows=1&wt=json
@@ -77,3 +78,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|35196/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte costituzionale|179/2024, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte di Cassazione — penale|37542/2026, pronuncia:Corte di Cassazione — penale|39342/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|35196/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:cpc:447bis, norma:cpp:4, norma:cpp:6

@@ -1,7 +1,7 @@
 # Giudicato
 
-- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648 c.p.p., art. 649 c.p.p., art. 650 c.p.p., art. 651 c.p.p..
 
@@ -22,9 +22,12 @@
 - Salvo che sia diversamente disposto, le sentenze e i decreti penali hanno forza esecutiva quando sono divenuti irrevocabili. — _art. 650 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La stessa efficacia ha la sentenza irrevocabile di condanna pronunciata a norma dell'articolo 442, salvo che vi si opponga la parte civile che non abbia accettato il rito abbreviato. — _art. 651 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La stessa efficacia ha la sentenza irrevocabile di proscioglimento pronunciata per particolare tenuità del fatto a norma dell'articolo 442, salvo che vi si opponga la parte civile che non abbia accettato il rito abbreviato. — _art. 651-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 649 c.p.p.: Corte cost. n. 200/2016 ha dichiarato «l'illegittimita' costituzionale dell' art. 649 del codice di procedura penale , nella parte in cui esclude che il fatto sia il medesimo per la sola circostanza che sussiste un concorso formale tra il reato gia' giudicato con sentenza divenuta irrevocabile e il reato per cui e' iniziato il nuovo procedimento penale». Il testo si legge con questa regola. — _art. 649 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 649 c.p.p.: Corte cost. n. 149/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 649 del codice di procedura penale , nella parte in cui non prevede che il giudice pronunci sentenza di proscioglimento o di non luogo a procedere nei confronti di un imputato per uno dei delitti previsti dall' art. 171-ter della legge 22 aprile 1941, n. 633 (Protezione del diritto d'autore e di altri diritti connessi al suo esercizio), che, in relazione al medesimo fatto, sia gia' stato sottoposto a procedimento, definitivamente conclusosi, per l'illecito amministrativo di cui all'art. 174-bis della medesima legge». Il testo si legge con questa regola. — _art. 649 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice non può rilevare d'ufficio la prescrizione non opposta. — _art. 2938 c.c._ (ancora letterale trovata nel testo vigente)
+- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Sono irrevocabili le sentenze pronunciate in giudizio contro le quali non è ammessa impugnazione diversa dalla revisione. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +37,8 @@
 - La sentenza penale irrevocabile di condanna pronunciata in seguito a dibattimento ha efficacia di giudicato, quanto all'accertamento della sussistenza del fatto, della sua illiceità penale e all'affermazione che l'imputato lo ha commesso, nel giudizio civile o amministrativo per le restituzioni e il risarcimento del danno promosso nei confronti del condannato e del responsabile civile che sia stato citato ovvero sia intervenuto nel processo penale. — _art. 651 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Nei confronti dell'imputato, della parte civile e del responsabile civile che si sia costituito o che sia intervenuto nel processo penale, la sentenza penale irrevocabile di condanna o di assoluzione pronunciata in seguito a dibattimento ha efficacia di giudicato nel giudizio civile o amministrativo, quando in questo si controverte intorno a un diritto o a un interesse legittimo il cui riconoscimento dipende dall'accertamento degli stessi fatti materiali che furono oggetto del giudizio penale, purché i fatti accertati siano stati ritenuti rilevanti ai fini della decisione penale e purché la legge civile non ponga limitazioni alla prova della posizione soggettiva controversa. — _art. 654 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,6 +64,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 37205/2026, Corte di Cassazione — penale, sez. 1, n. 36014/2026, Corte costituzionale, n. 432/1990, Corte di Cassazione — penale, sez. 1, n. 39123/2026, Corte di Cassazione — civile, sez. 1, n. 22605/2026, Corte di Cassazione — civile, sez. 3, n. 19337/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 648 c.p.p. (Irrevocabilità delle sentenze e dei decreti penali) — testo vigente, aggiornamento archivio n.d., versione `61783682f20a5a32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art648
@@ -70,8 +75,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 652 c.p.p. (Efficacia della sentenza penale di assoluzione nel giudizio civile o amministrativo di danno) — testo vigente, aggiornamento archivio n.d., versione `b94c4755e7bab106` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art652
 - art. 653 c.p.p. (Efficacia della sentenza penale  . . .  nel giudizio disciplinare) — testo vigente, aggiornamento archivio n.d., versione `954869637de820ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art653
 - art. 654 c.p.p. (Efficacia della sentenza penale di condanna o di assoluzione in altri giudizi civili o amministrativi) — testo vigente, aggiornamento archivio n.d., versione `16f430977de34973` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art654
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
+- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — penale, sez. 6, n. 27100/2026 (testo integrale) — versione `a90cd4b662e937b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026627100S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 38861/2026 (testo integrale) — versione `7addf6a1d3ec0092` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538861S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40619/2026 (testo integrale) — versione `b1a4af1d50d9b980` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140619S&rows=1&wt=json
@@ -85,3 +92,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|432/1990, pronuncia:Corte di Cassazione — penale|37205/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|36014/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:4

@@ -1,7 +1,7 @@
 # Aggiornamento ISTAT del canone
 
-- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta del locatore; contestazione delle somme non dovute.
 
@@ -23,13 +23,13 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il liquidatore entro trenta giorni dalla comunicazione della sentenza aggiorna l'elenco dei creditori, ai quali notifica la sentenza ai sensi dell'articolo 270, comma. — _art. 272 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le parti possono convenire l'aggiornamento annuale del canone su richiesta del locatore: è dovuto dalla richiesta scritta in poi, non per gli anni in cui non è stato chiesto; per i contratti di durata non superiore a quella legale l'aumento non può superare il 75 per cento della variazione ISTAT. — _art. 32 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -53,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «loc_aggiornamento_istat»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28152/2026, Corte di Cassazione — civile, sez. 3, n. 19550/2026, Corte costituzionale, n. 420/2007.
 
 ## Fonti con versione
@@ -67,7 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
+- art. 272 d.lgs. 14/2019 (CCII) (Elenco dei creditori, inventario dei beni e programma di liquidazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `76edaed3fcb32514` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art272
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19550/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28152/2026
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:272, norma:cpc:447bis

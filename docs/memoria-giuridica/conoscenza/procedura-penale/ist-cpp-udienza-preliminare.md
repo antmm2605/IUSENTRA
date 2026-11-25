@@ -1,6 +1,6 @@
 # Udienza preliminare
 
-- ID: `ist-cpp-udienza-preliminare` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-udienza-preliminare` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416 c.p.p., art. 417 c.p.p., art. 418 c.p.p., art. 419 c.p.p..
@@ -12,6 +12,7 @@
 - «Sono la vittima e mi hanno notificato l'avviso dell'udienza davanti al gup.»
 
 ## Presupposti
+- In ogni caso l'imputato può chiedere di essere sottoposto all'interrogatorio, per il quale si applicano le disposizioni degli articoli 64 e. — _art. 422 c.p.p._ (ancora letterale trovata nel testo vigente)
 - La richiesta di rinvio a giudizio è depositata dal pubblico ministero nella cancelleria del giudice. — _art. 416 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La richiesta di rinvio a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità della persona offesa dal reato qualora ne sia possibile l'identificazione; c) l'indicazione delle fonti di prova acquisite; d) la domanda al giudice di emissione del decreto che dispone il giudizio; e) la data e la sottoscrizione. — _art. 417 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice fa notificare all'imputato e alla persona offesa, della quale risulti agli atti l'identità e il domicilio, l'avviso del giorno, dell'ora e del luogo dell'udienza, con la richiesta di rinvio a giudizio formulata dal pubblico ministero e con l'avvertimento all'imputato che, qualora non compaia, si applicheranno le disposizioni di cui agli articoli 420-bis, 420-ter, 420-quater, 420-quinquies e 420-sexies e potranno essere disposte, ove ne ricorrano le condizioni, le sanzioni e le misure, anche di confisca, previste dalla legge in relazione al reato per cui si procede . — _art. 419 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -23,6 +24,7 @@
 - Salvo che la legge disponga altrimenti, l'imputato dichiarato assente è rappresentato dal difensore. — _art. 420-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tale disposizione non si applica se l'imputato è assistito da due difensori e l'impedimento riguarda uno dei medesimi ovvero quando il difensore impedito ha designato un sostituto o quando l'imputato chiede che si proceda in assenza del difensore impedito. — _art. 420-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Successivamente all'emissione del decreto che dispone il giudizio, il pubblico ministero e il difensore possono, ai fini delle proprie richieste al giudice del dibattimento, compiere attività integrativa di indagine, fatta eccezione degli atti pe ri quali è prevista la partecipazione dell'imputato o del difensore di questo. — _art. 430 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 420 c.p.p.: Corte cost. n. 529/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 420, comma 5, del codice di procedura penale (approvato con d.P.R. 22 ottobre 1988, n. 247 ), nella parte in cui dopo la parola "redatto" prevede "soltanto" anziche' "di regola";». Il testo si legge con questa regola. — _art. 420 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Entro cinque giorni dal deposito della richiesta, il giudice fissa con decreto il giorno, l'ora e il luogo dell'udienza in camera di consiglio, provvedendo a norma dell'articolo 97 quando l'imputato è privo di difensore di fiducia. — _art. 418 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,6 +49,7 @@
 ## Prove e oneri
 - L'imputato è restituito nel termine per esercitare le facoltà dalle quali è decaduto: a) se fornisce la prova che, per caso fortuito, forza maggiore o altro legittimo impedimento, si è trovato nell'assoluta impossibilità di comparire in tempo utile per esercitare le facoltà dalle quali è decaduto e che non ha potuto trasmettere tempestivamente la prova dell'impedimento senza sua colpa; b) se, nei casi previsti dai commi 2 e 3, fornisce la prova di non aver avuto effettiva conoscenza della pendenza del processo e di non essere potuto intervenire senza sua colpa in tempo utile per esercitare le facoltà dalle quali è decaduto; c) se comunque risulta che le condizioni per procedere in sua assenza non erano soddisfatte. — _art. 420-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non dispone la restituzione degli atti al pubblico ministero, il giudice dichiara aperta la discussione. Il pubblico ministero espone sinteticamente i risultati delle indagini preliminari e gli elementi di prova che giustificano la richiesta di rinvio a giudizio. — _art. 421 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 420-bis c.p.p.: Corte cost. n. 192/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 420-bis, comma 3, del codice di procedura penale , nella parte in cui non prevede che il giudice procede in assenza per i delitti commessi mediante gli atti di tortura definiti dall'art. 1, comma 1, della Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti, adottata a New York il 10 dicembre 1984, ratificata e resa esecutiva con legge 3 novembre 1988, n. 498 , quando, a causa della mancata assistenza dello Stato di appartenenza dell'imputato, e' impossibile avere la prova che quest'ultimo, pur consapevole del proced». Il testo si legge con questa regola. — _art. 420-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -108,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16542/2026, pronuncia:Corte di Cassazione — penale|28817/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

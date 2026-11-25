@@ -1,7 +1,7 @@
 # Azioni a difesa della proprietà
 
-- ID: `ist-cc-azioni-a-difesa-della-proprieta` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azioni-a-difesa-della-proprieta` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 948 c.c., art. 949 c.c., art. 950 c.c., art. 951 c.c..
 
@@ -12,6 +12,7 @@
 - «Il confine tra i due terreni non è chiaro e i paletti sono spariti.»
 
 ## Presupposti
+- Se i termini tra fondi contigui mancano o sono diventati irriconoscibili, ciascuno dei proprietari ha diritto di chiedere che essi siano apposti o ristabiliti a spese comuni. — _art. 951 c.c._ (ancora letterale trovata nel testo vigente)
 - In tal caso il convenuto è obbligato a ricuperarla per l'attore a proprie spese, o, in mancanza, a corrispondergliene il valore, oltre a risarcirgli il danno. — _art. 948 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -28,9 +29,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Quando il confine tra due fondi è incerto, ciascuno dei proprietari può chiedere che sia stabilito giudizialmente. — _art. 950 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -62,11 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 949 c.c. (Azione negatoria) — testo vigente, aggiornamento archivio n.d., versione `13b8fcbdc83e3806` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art949
 - art. 950 c.c. (Azione di regolamento di confini) — testo vigente, aggiornamento archivio n.d., versione `3543f04343c434ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art950
 - art. 951 c.c. (Azione per apposizione di termini) — testo vigente, aggiornamento archivio n.d., versione `28a249e7da43a827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art951
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 2, n. 27620/2026 (testo integrale) — versione `1491d1039b41ac3a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227620O&rows=1&wt=json
 - Corte costituzionale, n. 247/1974 (testo integrale) — versione `cc1:700bb53b8e36` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/247
 - Corte di Cassazione — civile, sez. 2, n. 27619/2026 (testo integrale) — versione `831741a105e7ca44` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227619O&rows=1&wt=json
@@ -78,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|247/1974, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte costituzionale|188/1995, pronuncia:Corte di Cassazione — civile|26801/2026, pronuncia:Corte di Cassazione — civile|28235/2026, pronuncia:Corte di Cassazione — civile|28909/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29538/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9

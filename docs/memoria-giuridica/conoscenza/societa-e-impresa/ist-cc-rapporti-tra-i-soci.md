@@ -1,7 +1,7 @@
 # Rapporti tra i soci
 
-- ID: `ist-cc-rapporti-tra-i-soci` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-tra-i-soci` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2253 c.c., art. 2254 c.c., art. 2255 c.c., art. 2256 c.c..
 
@@ -12,6 +12,7 @@
 - «Il socio amministratore prende decisioni da solo senza consultarci.»
 
 ## Presupposti
+- I soci che non partecipano all'amministrazione hanno diritto di avere dagli amministratori notizia dello svolgimento degli affari sociali, di consultare i documenti relativi all'amministrazione e di ottenere il rendiconto quando gli affari per cui fu costituita la società sono stati compiuti. — _art. 2261 c.c._ (ancora letterale trovata nel testo vigente)
 - Il socio è obbligato a eseguire i conferimenti determinati nel contratto sociale. — _art. 2253 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Per le cose conferite in proprietà la garanzia dovuta dal socio e il passaggio dei rischi sono regolati dalle norme sulla vendita. — _art. 2254 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il socio che ha conferito un credito risponde della insolvenza del debitore, nei limiti indicati dall'art. 1267 per il caso di assunzione convenzionale della garanzia. — _art. 2255 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,9 +33,7 @@
 - La revoca per giusta causa può in ogni caso essere chiesta giudizialmente da ciascun socio. — _art. 2259 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Se i conferimenti non sono determinati, si presume che i soci siano obbligati a conferire, in parti eguali tra loro, quanto è necessario per il conseguimento dell'oggetto sociale. — _art. 2253 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4454/2026, Corte di Cassazione — civile, sez. 1, n. 10480/2026, Corte di Cassazione — penale, sez. 5, n. 35866/2025.
 
 ## Fonti con versione
@@ -75,11 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2263 c.c. (Ripartizione dei guadagni e delle perdite) — testo vigente, aggiornamento archivio n.d., versione `6260e8a68f610069` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2263
 - art. 2264 c.c. (Partecipazione ai guadagni e alle perdite rimessa alla determinazione di un terzo) — testo vigente, aggiornamento archivio n.d., versione `849171ba5a352dce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2264
 - art. 2265 c.c. (Patto leonino) — testo vigente, aggiornamento archivio n.d., versione `a9d2905c18e9c63b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2265
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 7105/2025 (testo integrale) — versione `345f644ff9ffd94b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025107105O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 8779/2026 (testo integrale) — versione `59912b1556b2139e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508779S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 15479/2026 (testo integrale) — versione `f634d9e1a244c067` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115479I&rows=1&wt=json
@@ -89,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4454/2026, pronuncia:Corte di Cassazione — penale|35866/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10480/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Eredità giacente
 
-- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 528 c.c., art. 529 c.c., art. 530 c.c., art. 531 c.c..
 
@@ -20,11 +20,10 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Quando il chiamato non ha accettato l'eredità e non è nel possesso di beni ereditari, il tribunale del circondario in cui si è aperta la successione, su istanza delle persone interessate o anche d'ufficio, nomina un curatore dell'eredità. 112a Il decreto di nomina del curatore, a cura del cancelliere, è pubblicato per estratto nel foglio degli annunzi legali della provincia e iscritto nel registro delle successioni. — _art. 528 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,8 +51,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 26118/2026, Corte di Cassazione — civile, sez. 2, n. 20400/2026, Corte costituzionale, n. 446/2007.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 528 c.c. (Nomina del curatore) — testo vigente, aggiornamento archivio n.d., versione `25f79cead813db83` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art528
@@ -61,9 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 530 c.c. (Pagamento dei debiti ereditari) — testo vigente, aggiornamento archivio n.d., versione `b3cf7468ebfba6ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art530
 - art. 531 c.c. (Inventario, amministrazione e rendimento dei conti) — testo vigente, aggiornamento archivio n.d., versione `feb69486c8dd9a13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art531
 - art. 532 c.c. (Cessazione della curatela per accettazione dell'eredità) — testo vigente, aggiornamento archivio n.d., versione `2195c5bc3c4ffd35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art532
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
 - Corte di Cassazione — civile, sez. 5, n. 27768/2026 (testo integrale) — versione `67646b2d9168e096` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527768O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 5781/2026 (testo integrale) — versione `8828cd188fa37230` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026205781O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 11487/2023 (testo integrale) — versione `4dfc070005de8fc5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023511487O&rows=1&wt=json
@@ -76,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte costituzionale|446/2007
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27081/2024, pronuncia:Corte di Cassazione — civile|28869/2024, pronuncia:Corte di Cassazione — civile|20400/2026, pronuncia:Corte di Cassazione — civile|26118/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946

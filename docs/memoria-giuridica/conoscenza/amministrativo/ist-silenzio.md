@@ -1,7 +1,7 @@
 # Ricorso avverso il silenzio della PA
 
-- ID: `ist-silenzio` · materia: amministrativo · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-silenzio` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR avverso il silenzio, per l'accertamento dell'obbligo di provvedere.
 
@@ -12,6 +12,7 @@
 - «Ho sollecitato più volte l'ente ma la pratica resta bloccata senza alcun provvedimento.»
 
 ## Presupposti
+- Decorsi i termini per la conclusione del procedimento amministrativo e negli altri casi previsti dalla legge , chi vi ha interesse può chiedere l'accertamento dell'obbligo dell'amministrazione di provvedere. — _art. 31 c.p.a._ (ancora letterale trovata nel testo vigente)
 - Il ricorso avverso il silenzio è proposto, anche senza previa diffida, con atto notificato all'amministrazione e ad almeno un controinteressato nel termine di cui all'articolo 31, comma 2. — _art. 117 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può pronunciare sulla fondatezza della pretesa dedotta in giudizio solo quando si tratta di attività vincolata o quando risulta che non residuano ulteriori margini di esercizio della discrezionalità e non sono necessari adempimenti istruttori che debbano essere compiuti dall'amministrazione. — _art. 31 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -30,7 +31,7 @@
 - Se nel giudizio sopravviene il provvedimento espresso, lo si impugna con motivi aggiunti nei termini e con il rito del nuovo provvedimento. — _art. 117 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Sono devolute alla giurisdizione amministrativa le controversie, nelle quali si faccia questione di interessi legittimi e, nelle particolari materie indicate dalla legge, di diritti soggettivi. — _art. 7 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,14 +54,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «silenzio»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 10074/2025, Corte costituzionale, n. 153/2020, Corte costituzionale, n. 45/2019, CdS GIURISDIZIONALE - ROMA, sentenza n. 6334/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6271/2026, Corte di Cassazione — civile, sez. 3, n. 29421/2026.
 
 ## Fonti con versione
 - art. 117 c.p.a. (Ricorsi avverso il silenzio) — testo vigente, aggiornamento archivio 12/12/2025, versione `dc80bdd430b87b9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art117
 - art. 31 c.p.a. (Azione avverso il silenzio e declaratoria di nullità) — testo vigente, aggiornamento archivio 12/12/2025, versione `e524ff92f123c5ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art31
 - art. 2 l. 241/1990 (Conclusione del procedimento) — testo vigente, aggiornamento archivio n.d., versione `564f700a143de7d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2
-- art. 7 c.p.a. (Giurisdizione amministrativa) — testo vigente, aggiornamento archivio 23/11/2026, versione `ab0e0ba2de3c8e65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art7
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6299/2026 (testo integrale) — versione `9f36778e73bb3406` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508299&nomeFile=202606299_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6774/2026 (testo integrale) — versione `5b2904f26c64349a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603434&nomeFile=202606774_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026 (testo integrale) — versione `9df43a17859f3b94` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501392&nomeFile=202606541_11.html&subDir=Provvedimenti
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29421/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606334/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606820/2026, pronuncia:Corte costituzionale|132/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606271/2026, pronuncia:Corte costituzionale|153/2020, pronuncia:Corte costituzionale|45/2019, pronuncia:Cor
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:7

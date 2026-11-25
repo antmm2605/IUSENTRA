@@ -1,7 +1,7 @@
 # Impossibilità sopravvenuta
 
-- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1463 c.c., art. 1464 c.c., art. 1465 c.c., art. 1466 c.c..
 
@@ -20,17 +20,14 @@
 - Nei contratti indicati dall'art. 1420 l'impossibilità della prestazione di una delle parti non importa scioglimento del contratto rispetto alle altre, salvo che la prestazione mancata debba, secondo le circostanze, considerarsi essenziale. — _art. 1466 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Resta ferma l'esigibilità del debito, nei limiti e alle condizioni di cui al comma 9, se entro tre anni dal decreto del giudice sopravvengano utilità ulteriori rispetto a quanto indicato nel comma 2, che consentano l'utile soddisfacimento dei creditori. — _art. 283 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nei contratti con prestazioni corrispettive, la parte liberata per la sopravvenuta impossibilità della prestazione dovuta non può chiedere la controprestazione, e deve restituire quella che abbia già ricevuta, secondo le norme relative alla ripetizione dell'indebito. — _art. 1463 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la prestazione di una parte è divenuta solo parzialmente impossibile, l'altra parte ha diritto a una corrispondente riduzione della prestazione da essa dovuta, e può anche recedere dal contratto qualora non abbia un interesse apprezzabile all'adempimento parziale. — _art. 1464 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,21 +49,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 160/2013, Corte costituzionale, n. 262/2006, Corte costituzionale, n. 90/1984, Corte di Cassazione — civile, sez. 3, n. 690/2025, Corte di Cassazione — civile, sez. 5, n. 31488/2023, Corte di Cassazione — civile, sez. 5, n. 31477/2023.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1463 c.c. (Impossibilità totale) — testo vigente, aggiornamento archivio n.d., versione `3829f3215cc4c38a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1463
 - art. 1464 c.c. (Impossibilità parziale) — testo vigente, aggiornamento archivio n.d., versione `10553de65c1ae91f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1464
 - art. 1465 c.c. (Contratto con effetti traslativi o costitutivi) — testo vigente, aggiornamento archivio n.d., versione `33fde402e2b379a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1465
 - art. 1466 c.c. (Impossibilità nel contratto plurilaterale) — testo vigente, aggiornamento archivio n.d., versione `631ca23a8db82d1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1466
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 283 d.lgs. 14/2019 (CCII) (Esdebitazione del sovraindebitato incapiente) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6ac5baf2b5f991f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283
 - Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29223/2026 (testo integrale) — versione `c716287c200309b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29223O&rows=1&wt=json
 - Corte costituzionale, n. 152/2022 (testo integrale) — versione `cc1:c8fb48025d60` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/152
@@ -77,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24691/2022, pronuncia:Corte costituzionale|160/2013, pronuncia:Corte costituzionale|262/2006
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24691/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:283, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

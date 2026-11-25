@@ -1,7 +1,7 @@
 # Vendita e dell'assegnazione
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 501 c.p.c., art. 502 c.p.c., art. 503 c.p.c., art. 504 c.p.c..
 
@@ -29,7 +29,7 @@
 - Il creditore pignorante può chiedere l'assegnazione dei beni pignorati, nei limiti e secondo le regole contenute nei capi seguenti. — _art. 505 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,8 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 21859/2024, Corte di Cassazione — civile, sez. 3, n. 4046/2023, Corte di Cassazione — civile, sez. 3, n. 35004/2022, Corte di Cassazione — civile, sez. 3, n. 21860/2024, Corte di Cassazione — civile, sez. 2, n. 9539/2026, Corte di Cassazione — civile, sez. 5, n. 9197/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 501 c.p.c. (Termine dilatorio del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `4808d458e0af7063` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art501
@@ -65,7 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 506 c.p.c. (Valore minimo per l'assegnazione) — testo vigente, aggiornamento archivio n.d., versione `bb62cd3cb180207c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art506
 - art. 507 c.p.c. (Forma dell'assegnazione) — testo vigente, aggiornamento archivio n.d., versione `88eb8fbe5524efcc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art507
 - art. 508 c.p.c. (Assunzione di debiti da parte dell'aggiudicatario o dell'assegnatario) — testo vigente, aggiornamento archivio n.d., versione `efeed28cdccc9416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art508
-- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
 - Corte di Cassazione — civile, sez. 3, n. 18421/2022 (testo integrale) — versione `2d1e2c4e53ec79b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022318421S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 13090/2026 (testo integrale) — versione `cd98fc68382e1f79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313090O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 12985/2026 (testo integrale) — versione `7998b317960664b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026312985O&rows=1&wt=json
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12985/2026, pronuncia:Corte di Cassazione — civile|25076/2024, pronuncia:Corte di Cassazione — civile|9195/2026, pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|35004/2022, pronuncia:Corte di Cassazione — civile|4046/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|21859/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:26

@@ -1,7 +1,7 @@
 # Revocazione delle donazioni
 
-- ID: `ist-cc-revocazione-delle-donazioni` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-revocazione-delle-donazioni` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 800 c.c., art. 801 c.c., art. 802 c.c., art. 803 c.c..
 
@@ -12,10 +12,12 @@
 - «Dopo la donazione mio nipote si rifiuta di aiutarmi anche se sono in difficoltà.»
 
 ## Presupposti
+- Le liberalità, anche se risultano da atti diversi da quelli previsti dall'art. 769, sono soggette alle stesse norme che regolano la revocazione delle donazioni per causa d'ingratitudine e per sopravvenienza di figli, nonché a quelle sulla riduzione delle donazioni per integrare la quota dovuta ai legittimari. — _art. 809 c.c._ (ancora letterale trovata nel testo vigente)
 - Se il donatario ha alienato i beni, deve restituirne il valore, avuto riguardo al tempo della domanda, e i frutti relativi, a partire dal giorno della domanda stessa. — _art. 807 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Questa disposizione non si applica alle liberalità previste dal secondo comma dell'art. 770 e a quelle che a norma dell'art. 742 non sono soggette a collazione. — _art. 809 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 803 c.c.: Corte cost. n. 250/2000 ha dichiarato «l'illegittimita' costituzionale dell' art. 803, primo comma, del codice civile , nella parte in cui prevede che - in caso di sopravvenienza di un figlio naturale - la donazione possa essere revocata solo se il riconoscimento del figlio sia intervenuto entro due anni dalla donazione». Il testo si legge con questa regola. — _art. 803 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La domanda di revocazione per causa d'ingratitudine deve essere proposta dal donante o dai suoi eredi, contro il donatario o i suoi eredi, entro l'anno dal giorno in cui il donante è venuto a conoscenza del fatto che consente la revocazione. — _art. 802 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -29,9 +31,7 @@
 - Possono inoltre essere revocate per il riconoscimento di un figlio, salvo che si provi che al tempo della donazione il donante aveva notizia dell'esistenza del figlio. — _art. 803 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24534/2026, Corte di Cassazione — civile, sez. 2, n. 24913/2026, Corte di Cassazione — civile, sez. 2, n. 9332/2026, Corte di Cassazione — civile, sez. 2, n. 10635/2025, Corte di Cassazione — civile, sez. 2, n. 32692/2024, Corte di Cassazione — civile, sez. 2, n. 27477/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 18192/2026.
 
@@ -70,11 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 807 c.c. (Effetti della revocazione) — testo vigente, aggiornamento archivio n.d., versione `8c900fee4c843b76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art807
 - art. 808 c.c. (Effetti nei riguardi dei terzi) — testo vigente, aggiornamento archivio n.d., versione `a1ec8301e692b8ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art808
 - art. 809 c.c. (Norme sulle donazioni applicabili ad altri atti di liberalità) — testo vigente, aggiornamento archivio n.d., versione `c7c14378f7669c5d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art809
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 24913/2026 (testo integrale) — versione `671b1e09da122565` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224913O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16213/2026 (testo integrale) — versione `caf441d4c61f32a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216213O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 32672/2024 (testo integrale) — versione `94e381528f3d5d75` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024232672O&rows=1&wt=json
@@ -87,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|250/2000, pronuncia:Corte di Cassazione — civile|32672/2024, pronuncia:Corte di Cassazione — civile|32692/2024, pronuncia:Corte di Cassazione — civile|10635/2025, pronuncia:Corte di Cassazione — civile|9332/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|7301/2023, pronuncia:Corte di Cassazione — civile|24534/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

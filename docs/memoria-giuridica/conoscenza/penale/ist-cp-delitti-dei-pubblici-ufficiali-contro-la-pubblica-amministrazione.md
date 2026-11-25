@@ -1,7 +1,7 @@
 # Delitti dei pubblici ufficiali contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 38 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p., art. 314-bis c.p., art. 316 c.p., art. 316-bis c.p..
 
@@ -16,22 +16,24 @@
 - Fuori dei casi previsti dall'articolo 314, il pubblico ufficiale o l'incaricato di un pubblico servizio, che, avendo per ragione del suo ufficio o servizio il possesso o comunque la disponibilità di denaro o di altra cosa mobile altrui, li destina ad un uso diverso da quello previsto da specifiche disposizioni di legge o da atti aventi forza di legge dai quali non residuano margini di discrezionalità e intenzionalmente procura a sé o ad altri un ingiusto vantaggio patrimoniale o ad altri un danno ingiusto, è punito con la reclusione da sei mesi a tre anni. La pena è della reclusione da sei mesi a quattro anni quando il fatto offende gli interessi finanziari dell'Unione europea e l'ingiusto vantaggio patrimoniale o il danno ingiusto sono superiori ad euro 100.000. — _art. 314-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il pubblico ufficiale o l'incaricato di un pubblico servzio, il quale, nell'esercizio delle funzioni o del servizio, giovandosi dell'errore altrui, riceve o ritiene indebitamente, per sé o per un terzo, denaro od altra utilità, è punito con la reclusione da sei mesi a tre anni. La pena è della reclusione da sei mesi a quattro anni quando il fatto offende gli interessi finanziari dell'Unione europea e il danno o il profitto sono superiori a euro 100.000. — _art. 316 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, estraneo alla pubblica amministrazione, avendo ottenuto dallo Stato o da altro ente pubblico o dalle Comunità europee contributi, sovvenzioni , finanziamenti, mutui agevolati o altre erogazioni dello stesso tipo, comunque denominate, destinati alla realizzazione di una o più finalità, non li destina alle finalità previste , è punito con la reclusione da sei mesi a quattro anni. — _art. 316-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 314 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La condanna per i reati di cui agli articoli 314, 317, 318, 319, 319-bis, 319-ter, 319-quater, primo comma, 320, 321, 322, 322-bis e 346-bis importa l'interdizione perpetua dai pubblici uffici e l'incapacità in perpetuo di contrattare con la pubblica amministrazione, salvo che per ottenere le prestazioni di un pubblico servizio. — _art. 317-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di condanna, o di applicazione della pena su richiesta delle parti a norma dell' articolo 444 del codice di procedura penale , per uno dei delitti previsti dagli articoli da 314 a 320, anche se commessi dai soggetti indicati nell'articolo 322-bis, primo comma, è sempre ordinata la confisca dei beni che ne costituiscono il profitto o il prezzo, salvo che appartengano a persona estranea al reato, ovvero, quando essa non è possibile, la confisca di beni, di cui il reo ha la disponibilità, per un valore corrispondente a tale prezzo o profitto . Nel caso di condanna, o di applicazione della pena a norma dell' articolo 444 del codice di procedura penale , per il delitto previsto dall'articolo 321, anche se commesso ai sensi dell'articolo 322-bis, secondo comma, è sempre ordinata la confisca dei beni che ne costituiscono il profitto salvo che appartengano a persona estranea al reato, o — _art. 322-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La causa di non punibilità non si applica quando la denuncia di cui al primo comma è preordinata rispetto alla commissione del reato denunciato. — _art. 323-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La causa di non punibilità non si applica in favore dell'agente sotto copertura che ha agito in violazione delle disposizioni dell' articolo 9 della legge 16 marzo 2006, n. 146 . — _art. 323-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 322-quater c.p.: Corte cost. n. 108/2026 ha dichiarato «l'illegittimita' costituzionale dell' art. 322-quater del codice penale , nel testo introdotto dall' art. 4, comma 1, della legge 27 maggio 2015, n. 69 (Disposizioni in materia di delitti contro la pubblica amministrazione, di associazioni di tipo mafioso e di falso in bilancio)". Inoltre, ha dichiarato "in via consequenziale, ai sensi dell' art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimita' costituzionale dell' art. 322-quater cod. pen. , nel testo modificato dall' art. 1, comma 1, lettera q), della legge 9 genn». Il testo si legge con questa regola. — _art. 322-quater c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Tale richiesta deve essere redatta in forma scritta ed il termine di trenta giorni decorrere dalla ricezione della richiesta stessa . — _art. 328 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 314 c.p.: pena massima di 10.5 anni (delitto): tempo necessario a prescrivere 10.5 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 314 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Con la sentenza di condanna per i reati previsti dagli articoli 314, 317, 318, 319, 319-ter, 319-quater, 320, 321 e 322-bis, è sempre ordinato il pagamento di una somma equivalente al prezzo o al profitto del reato a titolo di riparazione pecuniaria in favore dell'amministrazione lesa dalla condotta del pubblico ufficiale o dell'incaricato di un pubblico servizio, restando impregiudicato il diritto al risarcimento del danno. — _art. 322-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 314 c.p.: tribunale in composizione collegiale — delitto dei pubblici ufficiali contro la pubblica amministrazione (art. 33-bis, comma 1, lett. b) c.p.p. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -90,8 +92,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 334 c.p. (Sottrazione o danneggiamento di cose sottoposte a sequestro disposto nel corso di un procedimento penale o dalla autorità amministrativa) — testo vigente, aggiornamento archivio n.d., versione `9d598676e9b0e8b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art334
 - art. 335 c.p. (Violazione colposa di doveri inerenti alla custodia di cose sottoposte a sequestro disposto nel corso di un procedimento penale o dall'autorità amministrativa) — testo vigente, aggiornamento archivio n.d., versione `5875fccb27f12afb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art335
 - art. 335-bis c.p. (Disposizioni patrimoniali) — testo vigente, aggiornamento archivio n.d., versione `d7b992d6e2f473e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art335bis
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
+- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
+- art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - Corte di Cassazione — penale, sez. 6, n. 40020/2026 (testo integrale) — versione `8091a0cd28916c77` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640020S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 39530/2026 (testo integrale) — versione `2188640f0fa3175b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239530S&rows=1&wt=json
 - Corte costituzionale, n. 190/2026 (testo integrale) — versione `cc1:b6b03eccd47c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/190
@@ -104,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|19923/2026, pronuncia:Corte costituzionale|230/2021
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cp:157, norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6

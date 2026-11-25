@@ -175,9 +175,11 @@ def analizza_delibera(c: Comprensione, f: Fatti) -> Analisi:
                                    + (f". Per prudenza conviene agire entro {data_breve(senza)}, la scadenza senza sospensione"
                                       if tocca_agosto(d, senza) else "") + ".",
                                    [Rif("cc:1137", "termine perentorio di trenta giorni"), Rif("l742:1", "sospeso di diritto")]))
-    a.avvertenze.append(Punto("La domanda di mediazione, dal momento in cui la comunicazione perviene alle altre parti, "
-                              "impedisce la decadenza per una sola volta: va depositata entro i trenta giorni.",
-                              [Rif("dlgs28:8", "impedisce la decadenza per una sola volta")]))
+    a.avvertenze.append(Punto("La domanda di mediazione impedisce la decadenza per una sola volta e solo dal momento in cui "
+                              "la comunicazione perviene a conoscenza delle altre parti: deve pervenire al condominio entro i "
+                              "trenta giorni, non basta depositarla.",
+                              [Rif("dlgs28:8", "impedisce la decadenza per una sola volta"),
+                               Rif("dlgs28:8", "perviene a conoscenza delle parti")]))
     return a
 
 

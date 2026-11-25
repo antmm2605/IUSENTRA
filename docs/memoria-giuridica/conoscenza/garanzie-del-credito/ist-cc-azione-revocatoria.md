@@ -1,7 +1,7 @@
 # Azione revocatoria
 
-- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2901 c.c., art. 2902 c.c., art. 2903 c.c., art. 2904 c.c..
 
@@ -28,9 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il terzo contraente, che abbia verso il debitore ragioni di credito dipendenti dall'esercizio dell'azione revocatoria, non può concorrere sul ricavato dei beni che sono stati oggetto dell'atto dichiarato inefficace, se non dopo che il creditore è stato soddisfatto. — _art. 2902 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,19 +51,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte di Cassazione — civile, sez. 3, n. 29678/2026, Corte di Cassazione — civile, sez. 2, n. 29523/2026, Corte di Cassazione — civile, sez. 1, n. 24669/2026, Corte di Cassazione — civile, sez. L, n. 32941/2025, Corte di Cassazione — civile, sez. L, n. 16153/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2901 c.c. (Condizioni) — testo vigente, aggiornamento archivio n.d., versione `8e35dda4dd404162` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2901
 - art. 2902 c.c. (Effetti) — testo vigente, aggiornamento archivio n.d., versione `c0f137ca4a09b928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2902
 - art. 2903 c.c. (Prescrizione dell'azione) — testo vigente, aggiornamento archivio n.d., versione `4c4fc9825a6ec21f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2903
 - art. 2904 c.c. (Rinvio) — testo vigente, aggiornamento archivio n.d., versione `f28c01890a0263b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2904
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 90/2018 (testo integrale) — versione `cc1:3529a99c4f7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/90
 - Corte costituzionale, n. 258/2006 (testo integrale) — versione `cc1:5b0df8720ea9` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/258
 - Corte costituzionale, n. 227/2001 (testo integrale) — versione `cc1:97b01e3c07f3` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/227
@@ -78,3 +72,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26006/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte di Cassazione — civile|29523/2026, pronuncia:Corte di Cassazione — civile|29647/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29678/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

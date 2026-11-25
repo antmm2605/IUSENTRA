@@ -1,7 +1,7 @@
 # Poteri del giudice
 
-- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 c.p.c., art. 113 c.p.c., art. 114 c.p.c., art. 115 c.p.c..
 
@@ -22,13 +22,13 @@
 - Il giudice deve valutare le prove secondo il suo prudente apprezzamento, salvo che la legge disponga altrimenti. — _art. 116 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il giudice, in qualunque stato e grado del processo, ha facoltà di ordinare la comparizione personale delle parti in contraddittorio tra loro per interrogarle liberamente sui fatti della causa. — _art. 117 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,8 +52,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte costituzionale, n. 9/2005, Corte di Cassazione — civile, sez. 2, n. 29087/2026, Corte costituzionale, n. 114/2006, Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte di Cassazione — civile, sez. 3, n. 29678/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
@@ -66,8 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 118 c.p.c. (Ordine d'ispezione di persone e di cose) — testo vigente, aggiornamento archivio n.d., versione `5c044aaada0a38be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art118
 - art. 119 c.p.c. (Imposizione di cauzione) — testo vigente, aggiornamento archivio n.d., versione `ba37d3748e35b2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art119
 - art. 120 c.p.c. (Pubblicità della sentenza) — testo vigente, aggiornamento archivio n.d., versione `228f2f15823976de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art120
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - Corte di Cassazione — civile, sez. 3, n. 29645/2026 (testo integrale) — versione `5f058b07f7533e68` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329645O&rows=1&wt=json
 - Corte costituzionale, n. 280/2012 (testo integrale) — versione `cc1:060fe3847199` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/280
 - Corte costituzionale, n. 139/2019 (testo integrale) — versione `cc1:6cbb3e5a87ca` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/139
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2014, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte costituzionale|9/2005, pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|29656/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cpc:152, norma:cpc:9

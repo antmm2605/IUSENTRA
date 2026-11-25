@@ -1,6 +1,6 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 13 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 14 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
@@ -28,7 +28,6 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Rimedi e forme
 - Ricorso per decreto ingiuntivo al giudice competente per valore, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Somma ingiunta € 0; non dovuti € 0; somma effettivamente dovuta in linea capitale € 0. Chiedere la revoca del decreto e l'accertamento della minor somma, senza contestare le forniture non contestabili. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Con il decreto il giudice autorizza l'esecuzione provvisoria se il credito è fondato su cambiale, assegno o atto notarile, se vi è pericolo di grave pregiudizio nel ritardo o se il ricorrente produce documentazione sottoscritta dal debitore comprovante il diritto. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nel giudizio di opposizione il giudice può concederla in prima udienza se l'opposizione non è fondata su prova scritta o di pronta soluzione e deve concederla per le somme non contestate. — _art. 648 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Su istanza dell'opponente, per gravi motivi, il giudice può sospendere l'esecuzione provvisoria concessa con il decreto. — _art. 649 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -70,6 +69,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte costituzionale, n. 50/2010, Corte costituzionale, n. 410/2005, Corte costituzionale, n. 137/1975, Corte di Cassazione — civile, sez. 3, n. 29404/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 78/2012, Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 642 c.p.c. (Esecuzione provvisoria) — testo vigente, aggiornamento archivio 05/03/2026, versione `736050f30d4d71ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art642
@@ -105,3 +105,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte costituzionale|299/2003, pronuncia:Corte costituzionale|65/1996
 - r13 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

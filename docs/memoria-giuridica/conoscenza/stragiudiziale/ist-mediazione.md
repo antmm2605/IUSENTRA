@@ -1,6 +1,6 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 12 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 13 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.
@@ -12,11 +12,13 @@
 - «Mi è arrivato l'invito a un incontro davanti a un mediatore per una lite con la banca.»
 
 ## Presupposti
+- Quando l'esperimento del procedimento di mediazione è condizione di procedibilità della domanda giudiziale, la condizione si considera avverata se il primo incontro dinanzi al mediatore si conclude senza l'accordo di conciliazione. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - Il giudice, quando rileva che la mediazione non è stata esperita o è già iniziata, ma non si è conclusa, fissa la successiva udienza dopo la scadenza del termine di cui all'articolo. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - A tale udienza, il giudice accerta se la condizione di procedibilità è stata soddisfatta e, in mancanza, dichiara l'improcedibilità della domanda giudiziale. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Al momento della nomina dell'esperto, le parti possono convenire la producibilità in giudizio della sua relazione, anche in deroga all'articolo. — _art. 8 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 ha dichiarato «l'illegittimita' costituzionale dell'articolo 5, comma 1, del decreto legislativo 4 marzo 2010, n. 28 (Attuazione dell'articolo 60 della legge 18 giugno 2009, n. 69, in materia di mediazione finalizzata alla conciliazione delle controversie civili e commerciali)". Ha inoltre dichiarato "in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimita' costituzionale: [...] b) dell'art. 5, comma 2, primo periodo, del detto decreto legislativo, limitatamente alle parole «Fermo quanto previsto ». Il testo si legge con questa regola. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -84,3 +86,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|156/2013, pronuncia:Corte di Cassazione — civile|18248/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18248/2026, pronuncia:Corte di Cassazione — civile|29656/2026
 - r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

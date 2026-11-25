@@ -1,6 +1,6 @@
 # Induzione indebita a dare o promettere utilità
 
-- ID: `ist-cp-induzione-indebita-a-dare-o-promettere-utilita` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-induzione-indebita-a-dare-o-promettere-utilita` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 319-quater c.p..
@@ -13,20 +13,20 @@
 ## Presupposti
 - Salvo che il fatto costituisca più grave reato, il pubblico ufficiale o l'incaricato di pubblico servizio che, abusando della sua qualità o dei suoi poteri, induce taluno a dare o a promettere indebitamente, a lui o a un terzo, denaro o altra utilità è punito con la reclusione da sei anni a dieci anni e sei mesi. — _art. 319-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi previsti dal primo comma, chi dà o promette denaro o altra utilità è punito con la reclusione fino a tre anni ovvero con la reclusione fino a quattro anni quando il fatto offende gli interessi finanziari dell'Unione europea e il danno o il profitto sono superiori a euro 100.000 . — _art. 319-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 319-quater c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 319-quater c.p.: pena massima di 10.5 anni (delitto): tempo necessario a prescrivere 10.5 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 319-quater c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 319-quater c.p.: tribunale in composizione collegiale — delitto dei pubblici ufficiali contro la pubblica amministrazione (art. 33-bis, comma 1, lett. b) c.p.p. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,14 +51,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Fonti con versione
 - art. 319-quater c.p. (Induzione indebita a dare o promettere utilità) — testo vigente, aggiornamento archivio n.d., versione `a6af1294d6b70fb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art319quater
+- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - Corte di Cassazione — penale, sez. 2, n. 39558/2026 (testo integrale) — versione `d4c4b8ad2db4bd6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239558S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 37985/2026 (testo integrale) — versione `921f4b7eb356b0ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637985S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|197/2018, pronuncia:Corte di Cassazione — penale|39448/2026
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6

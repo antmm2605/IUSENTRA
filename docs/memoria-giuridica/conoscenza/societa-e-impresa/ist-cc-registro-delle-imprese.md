@@ -1,7 +1,7 @@
 # Registro delle imprese
 
-- ID: `ist-cc-registro-delle-imprese` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-registro-delle-imprese` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2188 c.c., art. 2189 c.c., art. 2190 c.c., art. 2191 c.c..
 
@@ -11,6 +11,7 @@
 - «Il fornitore sostiene di non sapere che il mio ex socio era uscito, ma la modifica era iscritta nel registro.»
 
 ## Presupposti
+- Salvo quanto disposto dagli articoli 2626 e 2634, chiunque omette di richiedere l'iscrizione nei modi e nel termine stabiliti dalla legge, è punito con l'ammenda da lire cento a lire cinquemila. — _art. 2194 c.c._ (ancora letterale trovata nel testo vigente)
 - È istituito il registro delle imprese per le iscrizioni previste dalla legge. — _art. 2188 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le iscrizioni nel registro sono eseguite su domanda sottoscritta dall'interessato. — _art. 2189 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se un'iscrizione obbligatoria non è stata richiesta, l'ufficio del registro invita mediante raccomandata l'imprenditore a richiederla entro un congruo termine. — _art. 2190 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -26,12 +27,10 @@
 - Contro il decreto del giudice del registro emesso a norma degli articoli precedenti, l'interessato, entro quindici giorni dalla comunicazione, può ricorrere al tribunale dal quale dipende l'ufficio del registro. — _art. 2192 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 28669/2026, Corte di Cassazione — civile, sez. 2, n. 23464/2026, Corte di Cassazione — civile, sez. 1, n. 29227/2026, Corte di Cassazione — civile, sez. 2, n. 28293/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 14008/2025.
 
@@ -67,12 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2192 c.c. (Ricorso contro il decreto del giudice del registro) — testo vigente, aggiornamento archivio n.d., versione `12f816bf89ea7345` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2192
 - art. 2193 c.c. (Efficacia dell'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `1c57270f9a2496bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2193
 - art. 2194 c.c. (Inosservanza dell'obbligo d'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `2f1241af690dcd39` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2194
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. U, n. 28669/2026 (testo integrale) — versione `1bde2afc54d93ecc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28669S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 27541/2026 (testo integrale) — versione `94282d26fb6e7f5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L27541S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 22470/2026 (testo integrale) — versione `f9be6692ce5392d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522470O&rows=1&wt=json
@@ -85,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9

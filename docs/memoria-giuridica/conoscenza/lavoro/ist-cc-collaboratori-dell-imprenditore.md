@@ -1,7 +1,7 @@
 # Collaboratori dell'imprenditore
 
-- ID: `ist-cc-collaboratori-dell-imprenditore` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-collaboratori-dell-imprenditore` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2094 c.c., art. 2095 c.c..
 
@@ -18,13 +18,15 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'azione diretta che spetta al danneggiato nei confronti dell'impresa di assicurazione è soggetta al termine di prescrizione cui sarebbe soggetta l'azione verso il responsabile. — _art. 144 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
+- Ai fini di cui ai commi precedenti il locatore, a pena di decadenza, deve dichiarare la propria volontà di conseguire, alla scadenza del contratto, la disponibilità dell'immobile locato; tale dichiarazione deve essere effettuata, con lettera raccomandata, almeno 12 o 18 mesi prima della scadenza, rispettivamente per le attività indicate nei commi primo e secondo dell'articolo 27 e per le attività alberghiere. — _art. 29 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 414 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,15 +56,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 96/2019, Corte di Cassazione — civile, sez. L, n. 28753/2026, Corte di Cassazione — civile, sez. L, n. 25683/2026, Corte costituzionale, n. 253/2022.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2094 c.c. (Prestatore di lavoro subordinato) — testo vigente, aggiornamento archivio n.d., versione `c0d9f0ff1587e059` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2094
 - art. 2095 c.c. (Categorie dei prestatori di lavoro) — testo vigente, aggiornamento archivio n.d., versione `8f5411bd69688c5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2095
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
-- art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- art. 144 d.lgs. 209/2005 (Azione diretta del danneggiato) — testo vigente, aggiornamento archivio 11/11/2026, versione `1a7286ed4f2f318f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art144
+- art. 29 l. 392/1978 (Diniego di rinnovazione alla prima scadenza) — testo vigente, aggiornamento archivio 21/11/2026, versione `e9cf9ab3d2032cfb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art29
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. L, n. 29392/2026 (testo integrale) — versione `8a3ca170181801dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29392O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29246/2026 (testo integrale) — versione `1f439151d72e13c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29246O&rows=1&wt=json
 - Corte costituzionale, n. 460/2006 (testo integrale) — versione `cc1:73ffa534eb68` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/460
@@ -78,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|141/2025, pronuncia:Corte costituzionale|174/2019, pronuncia:Corte costituzionale|96/2019, pronuncia:Corte di Cassazione — civile|28753/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:409, norma:dlgs209:144, norma:l392:29, norma:cc:2948, norma:cpc:413, norma:cpc:414

@@ -1,7 +1,7 @@
 # Reclamo cautelare (art. 669-terdecies)
 
-- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al collegio del tribunale (o ad altra sezione della corte d'appello).
 
@@ -25,7 +25,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Contro l'ordinanza che concede o nega il provvedimento cautelare è ammesso reclamo entro quindici giorni dalla pronuncia in udienza o dalla comunicazione o notificazione se anteriore; il reclamo contro il giudice singolo si propone al collegio. — _art. 669-terdecies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le sezioni specializzate sono competenti in materia di: a) controversie di cui all' articolo 134 del decreto legislativo 10 febbraio 2005, n. 30, e successive modificazioni, ad esclusione delle azioni di merito e cautelari per le quali l'Accordo su un tribunale unificato dei brevetti, fatto a Bruxelles il 19 febbraio 2013, pubblicato nella Gazzetta Ufficiale dell'Unione europea C 175 del 20 giugno 2013, prevede la competenza esclusiva del tribunale unificato dei brevetti, fatto salvo il regime transitorio di cui all'articolo 83 del medesimo Accordo; b) controversie in materia di diritto d'autore e di diritti connessi al diritto d'autore; c) controversie di cui all' articolo 33, comma 2, della legge 10 ottobre 1990, n. 287; d) controversie relative alla violazione della normativa antitrust dell'Unione europea. d-bis) controversie di cui al titolo VIII-bis del libro quarto del codice di pr — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,10 +53,12 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 92 r.d. 12/1941 (ordinamento giudiziario) (Affari civili nel periodo feriale) — testo vigente, aggiornamento archivio 21/04/1941, versione `37af6252bc51f586` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1941-01-30;12:1~art92
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:24 · fonti cambiate: norma:l742:3, norma:rd12:92
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:dlgs168:3, norma:cpc:9

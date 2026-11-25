@@ -1,7 +1,7 @@
 # Diritti e degli obblighi delle parti
 
-- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2099 c.c., art. 2100 c.c., art. 2101 c.c., art. 2102 c.c..
 
@@ -12,6 +12,7 @@
 - «Mi hanno contestato di lavorare nel fine settimana per un concorrente.»
 
 ## Presupposti
+- Ai fini e per gli effetti di cui al presente articolo si intende per trasferimento d'azienda qualsiasi operazione che, in seguito a cessione contrattuale o fusione, comporti il mutamento nella titolarità di un'attività economica organizzata, con o senza scopo di lucro, preesistente al trasferimento e che conserva nel trasferimento la propria identità a prescindere dalla tipologia negoziale o dal provvedimento sulla base del quale il trasferimento è attuato ivi compresi l'usufrutto o l'affitto di azienda. — _art. 2112 c.c._ (ancora letterale trovata nel testo vigente)
 - La retribuzione del prestatore di lavoro può essere stabilita a tempo o a cottimo e deve essere corrisposta nella misura determinata dalle norme corporative, con le modalità e nei termini in uso nel luogo in cui il lavoro viene eseguito. — _art. 2099 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il prestatore di lavoro deve essere retribuito secondo il sistema del cottimo quando, in conseguenza dell'organizzazione del lavoro, è vincolato all'osservanza di un determinato ritmo produttivo, o quando la valutazione della sua prestazione è fatta in base al risultato delle misurazioni dei tempi di lavorazione. — _art. 2100 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le norme corporative possono stabilire che le tariffe di cottimo non divengano definitive se non dopo un periodo di esperimento. — _art. 2101 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,6 +22,7 @@
 ## Eccezioni e tranelli
 - Il cessionario è tenuto ad applicare i trattamenti economici e normativi previsti dai contratti collettivi nazionali, territoriali ed aziendali vigenti alla data del trasferimento, fino alla loro scadenza, salvo che siano sostituiti da altri contratti collettivi applicabili all'impresa del cessionario. — _art. 2112 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del presente articolo non si applicano alla conciliazione intervenuta ai sensi degli articoli 185, 410, 411, 412-ter e 412-quater del codice di procedura civile . — _art. 2113 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 2109 c.c.: Corte cost. n. 189/1980 ha dichiarato «l'illegittimita' costituzionale dell' art. 2109 cod. civ. nella parte in cui non prevede il diritto a ferie retribuite anche per il lavoratore assunto in prova in caso di recesso dal contratto durante il periodo di prova medesimo». Il testo si legge con questa regola. — _art. 2109 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Nel caso di assegnazione a mansioni superiori il lavoratore ha diritto al trattamento corrispondente all'attività svolta e l'assegnazione diviene definitiva, salvo diversa volontà del lavoratore, ove la medesima non abbia avuto luogo per ragioni sostitutive di altro lavoratore in servizio, dopo il periodo fissato dai contratti collettivi o, in mancanza, dopo sei mesi continuativi. — _art. 2103 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -35,7 +37,8 @@
 - Nei casi indicati nel comma precedente, l'imprenditore ha diritto di recedere dal contratto a norma dell'art. 2118, decorso il periodo stabilito dalla legge, dalle norme corporative, dagli usi o secondo equità. — _art. 2110 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -87,7 +90,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2111 c.c. (Servizio militare) — testo vigente, aggiornamento archivio n.d., versione `e2e21af828dbb694` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2111
 - art. 2112 c.c. (Mantenimento dei diritti dei lavoratori in caso di trasferimento d'azienda) — testo vigente, aggiornamento archivio n.d., versione `12f9a3f77d327c06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2112
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte costituzionale, n. 51/2015 (testo integrale) — versione `cc1:b53888e306c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/51
 - Corte costituzionale, n. 156/1971 (testo integrale) — versione `cc1:3d6367676494` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/156
 - Corte costituzionale, n. 54/1967 (testo integrale) — versione `cc1:a6fbf9a80a18` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/54
@@ -105,3 +109,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|25179/2026, pronuncia:Corte di Cassazione — civile|29439/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:442, norma:cpc:413

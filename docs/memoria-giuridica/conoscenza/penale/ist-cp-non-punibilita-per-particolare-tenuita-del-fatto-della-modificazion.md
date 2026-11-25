@@ -1,7 +1,7 @@
 # Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
 
-- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 131-bis c.p., art. 132 c.p., art. 133 c.p., art. 133-bis c.p..
 
@@ -20,15 +20,23 @@
 ## Eccezioni e tranelli
 - Ai fini della determinazione della pena detentiva prevista nel primo comma non si tiene conto delle circostanze, ad eccezione di quelle per le quali la legge stabilisce una pena di specie diversa da quella ordinaria del reato e di quelle ad effetto speciale. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nell'aumento o nella diminuzione della pena non si possono oltrepassare i limiti stabiliti per ciascuna specie di pena, salvi i casi espressamente determinati dalla legge. — _art. 132 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 131-bis c.p.: Corte cost. n. 156/2020 ha dichiarato «l'illegittimita' costituzionale dell' art. 131-bis del codice penale , inserito dall' art. 1, comma 2, del decreto legislativo 16 marzo 2015, n. 28 , recante «Disposizioni in materia di non punibilita' per particolare tenuita' del fatto, a norma dell' articolo 1, comma 1, lettera m), della legge 28 aprile 2014, n. 67 », nellaparte in cui non consente l'applicazione della causa di non punibilita' per particolare tenuita' del fatto ai reati per i quali non e' previsto un minimo edittale di pena detentiva». Il testo si legge con questa regola. — _art. 131-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 131-bis c.p.: Corte cost. n. 172/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 131-bis, terzo comma, del codice penale , nella parte in cui si riferisce agli artt. 336 e 337 dello stesso codice». Il testo si legge con questa regola. — _art. 131-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 131-bis c.p.: Corte cost. n. 5/2026 ha dichiarato «l'illegittimita' costituzionale dell' art. 131-bis, terzo comma, numero 3), del codice penale , nella parte in cui prevede che l'offesa non puo' essere ritenuta di particolare tenuita' quando si procede per il delitto previsto dall' art. 423-bis, secondo comma, cod. pen». Il testo si legge con questa regola. — _art. 131-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 131-bis c.p.: Corte cost. n. 44/2026 ha dichiarato «l'illegittimita' costituzionale dell' art. 131-bis, terzo comma, numero 3), del codice penale , nella parte in cui prevede che l'offesa non puo' essere ritenuta di particolare tenuita' quando si procede per il delitto tentato previsto dall' art. 629, primo comma, cod. pen». Il testo si legge con questa regola. — _art. 131-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 136 c.p.: Corte cost. n. 149/1971 ha dichiarato «l'illegittimita' costituzionale dell' art. 136, primo comma, del codice penale , nella parte in cui ammette, per i reati commessi dal fallito in epoca anteriore alla dichiarazione di fallimento, la conversione della pena pecuniaria in pena detentiva, prima della chiusura della procedura fallimentare». Il testo si legge con questa regola. — _art. 136 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 136 c.p.: Corte cost. n. 131/1979 ha dichiarato «l'illegittimita' costituzionale dell' art. 136 del codice penale». Il testo si legge con questa regola. — _art. 136 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- È nullo ogni patto diretto a modificare la disciplina legale della prescrizione. — _art. 2936 c.c._ (ancora letterale trovata nel testo vigente)
+- In ogni caso, se il fatto è considerato dalla legge come reato e per il reato è stabilita una prescrizione più lunga, questa si applica anche all'azione civile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nell'esercizio del potere discrezionale indicato nell'articolo precedente, il giudice deve tener conto della gravità del reato, desunta: 1° dalla natura, dalla specie, dai mezzi, dall'oggetto, dal tempo, dal luogo e da ogni altra modalità dell'azione; 2° dalla gravità del danno o del pericolo cagionato alla persona offesa dal reato; 3° dalla intensità del dolo o dal grado della colpa. — _art. 133 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Tale norma si applica anche dopo lo scioglimento della società o del condominio, purché la domanda sia proposta entro un biennio dalla divisione. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Nelle controversie nelle quali è parte una Amministrazione dello Stato non si applicano le disposizioni dell'articolo 6 del regio decreto 30 ottobre 1933, n. 1611. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,9 +60,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40651/2026, Corte di Cassazione — penale, sez. 7, n. 40718/2026, Corte costituzionale, n. 186/2026, Corte di Cassazione — penale, sez. 6, n. 40663/2026, Corte di Cassazione — penale, sez. 6, n. 40666/2026, Corte costituzionale, n. 181/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 120/2026, Corte costituzionale, n. 7/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 131-bis c.p. (Esclusione della punibilità per particolare tenuità del fatto) — testo vigente, aggiornamento archivio n.d., versione `19673a5484cc6a2a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131bis
@@ -68,6 +77,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 137 c.p. (Carcerazione preventiva) — testo vigente, aggiornamento archivio n.d., versione `12ce7cd4f40bc7ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art137
 - art. 138 c.p. (Pena e carcerazione preventiva per reati commessi all'estero) — testo vigente, aggiornamento archivio n.d., versione `04d18d02b3fd06a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art138
 - art. 139 c.p. (Computo delle pene accessorie) — testo vigente, aggiornamento archivio n.d., versione `e69e8b40c21898a4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art139
+- art. 2936 c.c. (Inderogabilità delle norme sulla prescrizione) — testo vigente, aggiornamento archivio n.d., versione `7daab61ab13cec29` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2936
+- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
+- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — penale, sez. 5, n. 40669/2026 (testo integrale) — versione `05dab21570f40a69` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540669S&rows=1&wt=json
 - Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
 - Corte costituzionale, n. 96/2026 (testo integrale) — versione `cc1:3008cd5a7cc9` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/96
@@ -79,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|214/2014, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte costituzionale|186/2026, pronuncia:Corte di Cassazione — penale|40651/2026, pronuncia:Corte di Cassazione — penale|40718/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413

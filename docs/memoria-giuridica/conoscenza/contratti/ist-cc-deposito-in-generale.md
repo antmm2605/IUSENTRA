@@ -1,7 +1,7 @@
 # Deposito in generale
 
-- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1766 c.c., art. 1767 c.c., art. 1768 c.c., art. 1769 c.c..
 
@@ -32,9 +32,7 @@
 - Se più sono i depositari, il depositante ha facoltà di chiedere la restituzione a quello tra essi che detiene la cosa. — _art. 1772 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- All'esecuzione si può procedere con la sola copia del dispositivo in pendenza del termine per il deposito della sentenza. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Il deposito si presume gratuito, salvo che dalla qualità professionale del depositario o da altre circostanze si debba desumere una diversa volontà delle parti. — _art. 1767 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -79,11 +77,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1780 c.c. (Perdita non imputabile della detenzione della cosa) — testo vigente, aggiornamento archivio n.d., versione `a974c9bf83b26e0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1780
 - art. 1781 c.c. (Diritti del depositario) — testo vigente, aggiornamento archivio n.d., versione `e98666d6b5154437` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1781
 - art. 1782 c.c. (Deposito irregolare) — testo vigente, aggiornamento archivio n.d., versione `d97467efccb94e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1782
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — civile, sez. 2, n. 21340/2026 (testo integrale) — versione `9478963acd2c1e09` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221340O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 7078/2026 (testo integrale) — versione `37d9e03cb1dd21d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026207078O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 14294/2026 (testo integrale) — versione `474ee82dbeb8a701` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214294O&rows=1&wt=json
@@ -95,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18254/2026, pronuncia:Corte di Cassazione — civile|7084/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 8 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 9 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
 
@@ -28,7 +28,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Con l'istanza di vendita il creditore deposita, entro il termine di efficacia del pignoramento, l'estratto del catasto e i certificati delle iscrizioni e trascrizioni dei venti anni anteriori, o il certificato notarile. — _art. 567 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12863/2026, Corte di Cassazione — civile, sez. 3, n. 2679/2026, Corte di Cassazione — civile, sez. 3, n. 15153/2025, Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte costituzionale, n. 191/2016.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 555 c.p.c. (Forma del pignoramento immobiliare) — testo vigente, aggiornamento archivio n.d., versione `c9fd4f7925e6b374` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art555
@@ -65,7 +67,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 567 c.p.c. (Istanza di vendita) — testo vigente, aggiornamento archivio n.d., versione `0382d2ce9338c49c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art567
 - art. 481 c.p.c. (Cessazione dell'efficacia del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `b51670fb94010269` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art481
 - art. 497 c.p.c. (Cessazione dell'efficacia del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0243d50b16d61f1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art497
-- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 3, n. 13093/2026 (testo integrale) — versione `7c8ed46de39c5638` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313093O&rows=1&wt=json
 - Corte costituzionale, n. 87/2022 (testo integrale) — versione `cc1:2bb00af69685` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/87
 - Corte costituzionale, n. 213/2021 (testo integrale) — versione `cc1:6b1ccac4afa5` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/213
@@ -82,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28513/2025, pronuncia:Corte di Cassazione — civile|32817/2025, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|2679/2026
 - r7 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:26

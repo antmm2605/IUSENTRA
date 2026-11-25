@@ -1,6 +1,6 @@
 # Controversie in materia di previdenza e di assistenza obbligatorie
 
-- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 40 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 442 c.p.c., art. 443 c.p.c., art. 444 c.p.c., art. 445 c.p.c..
@@ -12,6 +12,7 @@
 - «Mi hanno revocato l'indennità di accompagnamento dopo la visita.»
 
 ## Presupposti
+- Il decreto, non impugnabile né modificabile, è notificato agli enti competenti, che provvedono, subordinatamente alla verifica di tutti gli ulteriori requisiti previsti dalla normativa vigente, al pagamento delle relative prestazioni, entro 120 giorni. — _art. 445-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le controversie in materia di previdenza e di assistenza obbligatorie indicate nell'articolo 442 sono di competenza del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione ha la residenza l'attore. Se l'attore è residente all'estero la competenza è del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione l'attore aveva l'ultima residenza prima del trasferimento all'estero ovvero, quando la prestazione è chiesta dagli eredi, nella cui circoscrizione il defunto aveva la sua ultima residenza. — _art. 444 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei processi regolati nel presente capo, relativi a domande di prestazioni previdenziali o assistenziali che richiedano accertamenti tecnici, il giudice nomina uno o più consulenti tecnici scelti in appositi albi, ai sensi dell'articolo 424. — _art. 445 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -19,7 +20,8 @@
 - Gli istituti di patronato e di assistenza sociale legalmente riconosciuti, possono, su istanza dell'assistito, in ogni grado del giudizio, rendere informazioni e osservazioni orali o scritte nella forma di cui all'articolo 425. — _art. 446 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 442 c.p.c.: Corte cost. n. 156/1991 ha dichiarato «l'illegittimita' costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede che il giudice, quando pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di previdenza sociale, deve determinare, oltre gli interessi nella misura legale, il maggior danno eventualmente subito dal titolare per la diminuzione del valore del suo credito, applicando l'indice dei prezzi calcolato dall'ISTAT per la scala mo- bile nel settore dell'industria e condannando al pagamento della somma relativa con decorrenza dal giorno in cui si sono verificate le co». Il testo si legge con questa regola. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 442 c.p.c.: Corte cost. n. 196/1993 ha dichiarato «l'illegittimita' costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede, quando il giudice pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di assistenza sociale obbligatoria, il medesimo trattamento dei crediti relativi a prestazioni di previdenza sociale in ordine agli interessi legali e al risarcimento del maggior danno sofferto dal titolare per la diminuzione di valore del suo credito». Il testo si legge con questa regola. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non è procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi o siano, comunque, decorsi 180 giorni dalla data in cui è stato proposto il ricorso amministrativo. — _art. 443 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -64,7 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 158/2023, Corte di Cassazione — civile, sez. L, n. 29306/2026, Corte costituzionale, n. 82/1992, Corte di Cassazione — civile, sez. L, n. 20059/2026, Corte costituzionale, n. 66/2002, Corte di Cassazione — civile, sez. L, n. 31215/2024.
 
 ## Fonti con versione
@@ -114,3 +116,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte costituzionale|158/2023, pronuncia:Corte di Cassazione — civile|29306/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

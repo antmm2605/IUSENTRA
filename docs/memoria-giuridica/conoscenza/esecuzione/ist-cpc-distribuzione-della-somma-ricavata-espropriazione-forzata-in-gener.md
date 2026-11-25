@@ -1,7 +1,7 @@
 # Distribuzione della somma ricavata (espropriazione forzata in generale)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 509 c.p.c., art. 510 c.p.c., art. 511 c.p.c., art. 512 c.p.c..
 
@@ -19,7 +19,7 @@
 - Decorso il termine fissato, su istanza di una delle parti o anche d'ufficio, il giudice dispone la comparizione davanti a sé del debitore, del creditore procedente e dei creditori intervenuti, con l'eccezione di coloro che siano già stati integralmente soddisfatti, e dà luogo alla distribuzione della somma accantonata tenuto conto anche dei creditori intervenuti che si siano nel frattempo muniti di titolo esecutivo. — _art. 510 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Quando il produttore non sia individuato, è sottoposto alla stessa responsabilità il fornitore che abbia distribuito il prodotto nell'esercizio di un'attività commerciale, se ha omesso di comunicare al danneggiato, entro il termine di tre mesi dalla richiesta, l'identità e il domicilio del produttore o della persona che gli ha fornito il prodotto. — _art. 116 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La somma da distribuire è formata da quanto proviene a titolo di prezzo o conguaglio delle cose vendute o assegnate, di rendita o provento delle cose pignorate, di multa e risarcimento di danno da parte dell'aggiudicatario. — _art. 509 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,13 +53,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 2309/2026, Corte costituzionale, n. 202/2011, Corte di Cassazione — civile, sez. 3, n. 25665/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 509 c.p.c. (Composizione della somma ricavata) — testo vigente, aggiornamento archivio n.d., versione `d7284162d8b8a9fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art509
 - art. 510 c.p.c. (Distribuzione della somma ricavata) — testo vigente, aggiornamento archivio n.d., versione `53134b8523bc3b00` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art510
 - art. 511 c.p.c. (Domanda di sostituzione) — testo vigente, aggiornamento archivio n.d., versione `52a1515f53c0749d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art511
 - art. 512 c.p.c. (Risoluzione delle controversie) — testo vigente, aggiornamento archivio n.d., versione `e87cfa7ac6f89626` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art512
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 116 d.lgs. 206/2005 (codice del consumo) (Responsabilità del fornitore) — testo vigente, aggiornamento archivio n.d., versione `477dac6544264057` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art116
 - Corte di Cassazione — civile, sez. 3, n. 22105/2025 (testo integrale) — versione `8cc9590e4df68baa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025322105S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 17195/2025 (testo integrale) — versione `061733aa8c4a5d59` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025317195S&rows=1&wt=json
 - Corte costituzionale, n. 37/2012 (testo integrale) — versione `cc1:08b30660586b` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/37
@@ -71,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21835/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:116, norma:cpc:152

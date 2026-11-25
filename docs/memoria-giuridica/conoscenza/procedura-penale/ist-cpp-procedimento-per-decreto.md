@@ -1,7 +1,7 @@
 # Procedimento per decreto
 
-- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 459 c.p.p., art. 460 c.p.p., art. 461 c.p.p., art. 462 c.p.p..
 
@@ -12,6 +12,7 @@
 - «Il decreto penale è stato notificato quando ero all'estero e ora i termini sono passati.»
 
 ## Presupposti
+- Con l'atto di opposizione l'imputato può chiedere al giudice che ha emesso il decreto di condanna il giudizio immediato ovvero il giudizio abbreviato o l'applicazione della pena a norma dell'articolo 444. — _art. 461 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il giudice, quando non accoglie la richiesta, se non deve pronunciare sentenza di proscioglimento a norma dell'articolo 129, restituisce gli atti al pubblico ministero. — _art. 459 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il procedimento per decreto non è ammesso quando risulta la necessità di applicare una misura di sicurezza personale. — _art. 459 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il decreto, anche se divenuto esecutivo non ha efficacia di giudicato nel giudizio civile o amministrativo. — _art. 460 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -19,7 +20,9 @@
 - Se l'opponente ha chiesto l'applicazione della pena a norma dell'articolo 444, il giudice fissa con decreto un termine entro il quale il pubblico ministero deve esprimere il consenso, disponendo che la richiesta e il decreto siano notificati al pubblico ministero a cura dell'opponente. — _art. 464 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 459 c.p.p.: Corte cost. n. 23/2015 ha dichiarato «l'illegittimita' costituzionale dell' art. 459, comma 1, cod. proc. pen. (come sostituito dall' art. 37, comma 1, della legge 16 dicembre 1999, n. 479 - Modifiche alle disposizioni sul procedimento davanti al tribunale in composizione monocratica e altre modifiche al codice di procedura penale . Modifiche al codice penale e all'ordinamento giudiziario. Disposizioni in materia di contenzioso civile pendente, di indennita' spettanti al giudice di pace e di esercizio della professione forense), nella parte in cui prevede la facolta' del querelante di opporsi, in caso di reati perseguibili a quere». Il testo si legge con questa regola. — _art. 459 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 460 c.p.p.: Corte cost. n. 504/2000 ha dichiarato «l'illegittimita' costituzionale dell' art. 460, comma 4, del codice di procedura penale , nella parte in cui non prevede la revoca del decreto penale di condanna e la restituzione degli atti al pubblico ministero anche nel caso in cui non sia possibile la notificazione nel domicilio dichiarato a norma dell' art. 161 del codice di procedura penale». Il testo si legge con questa regola. — _art. 460 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 460 c.p.p.: Corte cost. n. 201/2016 ha dichiarato «l'illegittimita' costituzionale dell' art. 460, comma 1, lettera e), del codice di procedura penale , nella parte in cui non prevede che il decreto penale di condanna contenga l'avviso della facolta' dell'imputato di chiedere mediante l'opposizione la sospensione del procedimento con messa alla prova». Il testo si legge con questa regola. — _art. 460 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Nei procedimenti per reati perseguibili di ufficio ed in quelli perseguibili a querela se questa è stata validamente presentata e se il querelante non ha nella stessa dichiarato di opporvisi, il pubblico ministero, quando ritiene che si debba applicare soltanto una pena pecuniaria, anche se inflitta in sostituzione di una pena detentiva, può presentare al giudice per le indagini preliminari, entro un anno dalla data in cui il nome della persona alla quale il reato è attribuito è iscritto nel registro delle notizie di reato e previa trasmissione del fascicolo, richiesta motivata di emissione del decreto penale di condanna, indicando la misura della pena. 1-bis Nel caso di irrogazione di una pena pecuniaria in sostituzione di una pena detentiva, il giudice, per determinare l'ammontare della pena pecuniaria, individua il valore giornaliero al quale può essere assoggettato l'imputato e lo mo — _art. 459 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +39,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Con il decreto di condanna il giudice applica la pena nella misura richiesta dal pubblico ministero indicando l'entità dell'eventuale diminuzione della pena stessa al di sotto del minimo edittale; ordina la confisca, nei casi previsti dall' articolo 240, secondo comma del codice penale , o la restituzione delle cose sequestrate; concede la sospensione condizionale della pena. — _art. 460 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nelle controversie nelle quali è parte una Amministrazione dello Stato non si applicano le disposizioni dell'articolo 6 del regio decreto 30 ottobre 1933, n. 1611. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le sezioni specializzate sono competenti in materia di: a) controversie di cui all' articolo 134 del decreto legislativo 10 febbraio 2005, n. 30, e successive modificazioni, ad esclusione delle azioni di merito e cautelari per le quali l'Accordo su un tribunale unificato dei brevetti, fatto a Bruxelles il 19 febbraio 2013, pubblicato nella Gazzetta Ufficiale dell'Unione europea C 175 del 20 giugno 2013, prevede la competenza esclusiva del tribunale unificato dei brevetti, fatto salvo il regime transitorio di cui all'articolo 83 del medesimo Accordo; b) controversie in materia di diritto d'autore e di diritti connessi al diritto d'autore; c) controversie di cui all' articolo 33, comma 2, della legge 10 ottobre 1990, n. 287; d) controversie relative alla violazione della normativa antitrust dell'Unione europea. d-bis) controversie di cui al titolo VIII-bis del libro quarto del codice di pr — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,7 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 36537/2026, Corte di Cassazione — penale, sez. 4, n. 36540/2026, Corte costituzionale, n. 127/2001, Corte costituzionale, n. 225/1993, Corte di Cassazione — penale, sez. 3, n. 14594/2023, Corte di Cassazione — penale, sez. 5, n. 17793/2022.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 38564/2025.
 
@@ -71,7 +75,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 462 c.p.p. (Restituzione nel termine per proporre opposizione) — testo vigente, aggiornamento archivio n.d., versione `c6b6bce1ab82b4fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art462
 - art. 463 c.p.p. (Opposizione proposta soltanto da alcuni interessati) — testo vigente, aggiornamento archivio n.d., versione `45007c76323044d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art463
 - art. 464 c.p.p. (Giudizio conseguente all'opposizione) — testo vigente, aggiornamento archivio n.d., versione `af6de9386d011e55` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — penale, sez. 4, n. 39713/2026 (testo integrale) — versione `e3d6115aef67e96d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439713S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 28842/2026 (testo integrale) — versione `756be65987cc41b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026328842S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 26847/2026 (testo integrale) — versione `0cd70cbf93d3f20d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026526847S&rows=1&wt=json
@@ -85,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:413, norma:dlgs168:3, norma:cpp:4

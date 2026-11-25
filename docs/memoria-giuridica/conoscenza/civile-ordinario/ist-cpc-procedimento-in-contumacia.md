@@ -1,7 +1,7 @@
 # Procedimento in contumacia
 
-- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 290 c.p.c., art. 291 c.p.c., art. 292 c.p.c., art. 293 c.p.c..
 
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La rinnovazione impedisce ogni decadenza. — _art. 291 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Il contumace che si costituisce può chiedere al giudice istruttore di essere ammesso a compiere attività che gli sarebbero precluse, se dimostra che la nullità della citazione o della sua notificazione gli ha impedito di avere conoscenza del processo o che la costituzione è stata impedita da causa a lui non imputabile. — _art. 294 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,9 +51,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 353/1985, Corte di Cassazione — civile, sez. 1, n. 29600/2026, Corte di Cassazione — civile, sez. L, n. 29572/2026, Corte costituzionale, n. 148/2021, Corte di Cassazione — civile, sez. 2, n. 26977/2026, Corte costituzionale, n. 130/2002.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 130/2004, Corte di Cassazione — civile, sez. L, n. 29512/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 290 c.p.c. (Contumacia dell'attore) — testo vigente, aggiornamento archivio n.d., versione `ebf287a1269789ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art290
@@ -62,7 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 292 c.p.c. (Notificazione e comunicazione di atti al contumace) — testo vigente, aggiornamento archivio n.d., versione `8e5a9b7d4c3aba59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art292
 - art. 293 c.p.c. (Costituzione del contumace) — testo vigente, aggiornamento archivio n.d., versione `18474a3a318b309d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art293
 - art. 294 c.p.c. (Rimessione in termini) — testo vigente, aggiornamento archivio n.d., versione `c795e8a508cecab7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art294
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte costituzionale, n. 96/2024 (testo integrale) — versione `cc1:03e12edce9ff` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/96
 - Corte costituzionale, n. 132/2018 (testo integrale) — versione `cc1:ce0c261ed401` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/132
 - Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|29572/2026, pronuncia:Corte di Cassazione — civile|29600/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|353/1985
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323

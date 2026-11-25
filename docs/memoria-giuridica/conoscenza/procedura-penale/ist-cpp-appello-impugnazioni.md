@@ -1,7 +1,7 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..
 
@@ -12,6 +12,7 @@
 - «Ho preso solo una pena pecuniaria: si può comunque fare appello?»
 
 ## Presupposti
+- Il decreto di citazione per il giudizio di appello contiene i requisiti previsti dall'articolo 429, comma 1, lettere a), d-bis), f), g) , l'avvertimento all'imputato che non comparendo sarà giudicato in assenza nonché l'indicazione del giudice competente e, fuori dal caso previsto dal comma 2, l'avviso che si procederà con udienza in camera di consiglio senza la partecipazione delle parti, salvo che l'appellante o, in ogni caso, l'imputato o il suo difensore chiedano di partecipare nel termine perentorio di quindici giorni dalla notifica del decreto. — _art. 601 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Salvo quanto previsto dagli articoli 443, comma 3, 448, comma 2, 579 e 680, l'imputato può appellare contro le sentenze di condanna mentre il pubblico ministero può appellare contro le medesime sentenze solo quando modificano il titolo del reato o escludono la sussistenza di una circostanza aggravante ad effetto speciale o stabiliscono una pena di specie diversa da quella ordinaria del reato. — _art. 593 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi consentiti, contro le sentenze del giudice per le indagini preliminari, della corte d'assise e del tribunale può appellare il procuratore della Repubblica presso il tribunale. — _art. 593-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'appello attribuisce al giudice di secondo grado la cognizione del procedimento limitatamente ai punti della decisione ai quali si riferiscono i motivi proposti. — _art. 597 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,6 +25,7 @@
 - Salvo che la corte disponga altrimenti, l'udienza si svolge senza la partecipazione delle parti. — _art. 598-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il provvedimento è comunicato al procuratore generale e notificato ai difensori, salvo che ne sia stato dato avviso con il decreto di citazione di cui all'articolo 601. — _art. 598-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si applicano le ulteriori disposizioni di cui all'articolo 420-quater, nonché gli articoli 420-quinquies e 420-sexies. — _art. 598-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 602 c.p.p.: Corte cost. n. 435/1990 ha dichiarato «l'illegittimita' costituzionale degli artt. 599, quarto e quinto comma , e 602, secondo comma, del codice di procedura penale , nella parte in cui consentono la definizione del procedimento nei modi ivi previsti anche al di fuori dei casi elencati nel primo comma dello stesso art. 599». Il testo si legge con questa regola. — _art. 602 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'imputato che non ha proposto impugnazione può proporre appello incidentale entro quindici giorni da quello in cui ha ricevuto la notificazione prevista dall'articolo 584. — _art. 595 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -102,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

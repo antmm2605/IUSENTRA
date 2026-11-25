@@ -1,7 +1,7 @@
 # Assegnazione e della vendita (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.c., art. 530 c.p.c., art. 531 c.p.c., art. 532 c.p.c..
 
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30533/2025, Corte di Cassazione — civile, sez. 5, n. 5340/2024, Corte di Cassazione — civile, sez. 1, n. 30203/2025, Corte di Cassazione — civile, sez. 2, n. 16517/2024, Corte di Cassazione — civile, sez. 2, n. 15832/2024, Corte costituzionale, n. 118/1967.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 529 c.p.c. (Istanza di assegnazione o di vendita) — testo vigente, aggiornamento archivio n.d., versione `8bbacb94c6e98073` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art529
@@ -92,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29059/2025, pronuncia:Corte di Cassazione — civile|30203/2025, pronuncia:Corte di Cassazione — civile|30533/2025, pronuncia:Corte di Cassazione — civile|5340/2024
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15678/2024, pronuncia:Corte di Cassazione — civile|30203/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

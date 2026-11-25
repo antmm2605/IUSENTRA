@@ -1,7 +1,7 @@
 # Contratti di locazione stipulati in base ad accordi definiti in sede locale
 
-- ID: `ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 l. 431/1998, art. 4-bis l. 431/1998, art. 5 l. 431/1998.
 
@@ -24,10 +24,11 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Entro quattro mesi dalla data di emanazione del decreto di cui al comma 2, il Ministro dei lavori pubblici, di concerto con il Ministro delle finanze, fissa con apposito decreto le condizioni alle quali possono essere stipulati i contratti di cui al comma 3 dell'articolo 2 nonché dell'art. 5 , nel caso in cui non vengano convocate da parte dei comuni le organizzazioni della proprietà edilizia e dei conduttori ovvero non siano definiti gli accordi di cui al medesimo comma 3 dell'articolo 2. — _art. 4 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,15 +51,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte di Cassazione — civile, sez. 3, n. 32696/2024, Corte di Cassazione — civile, sez. 3, n. 21051/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 4 l. 431/1998 (Convenzione nazionale) — testo vigente, aggiornamento archivio n.d., versione `19992c03bc85447d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art4
 - art. 4-bis l. 431/1998 (Tipi di contratto) — testo vigente, aggiornamento archivio n.d., versione `ac89c67b2ed6afa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art4bis
 - art. 5 l. 431/1998 (Contratti di locazione di natura transitoria) — testo vigente, aggiornamento archivio n.d., versione `f4b78d91d6855fc8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art5
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 - Corte costituzionale, n. 374/1999 (testo integrale) — versione `cc1:bfd73a637325` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/374
 - Corte di Cassazione — civile, sez. 3, n. 23655/2025 (testo integrale) — versione `1bc684186c4d6d9a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025323655S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 21045/2024 (testo integrale) — versione `74f0966ba2be9ce1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321045O&rows=1&wt=json
@@ -70,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|373/2003, pronuncia:Corte costituzionale|374/1999, pronuncia:Corte di Cassazione — civile|32696/2024, pronuncia:Corte di Cassazione — civile|24182/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32696/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:28, norma:cc:2907, norma:cpc:447bis

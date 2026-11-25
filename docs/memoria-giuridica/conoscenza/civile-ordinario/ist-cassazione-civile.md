@@ -1,6 +1,6 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.
@@ -12,6 +12,7 @@
 - «Abbiamo perso in appello: si può andare ancora avanti?»
 
 ## Presupposti
+- Entro quaranta giorni dalla comunicazione la parte ricorrente, con istanza sottoscritta dal difensore ... , può chiedere la decisione. — _art. 380-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Quando la pronuncia di appello conferma la decisione di primo grado per le stesse ragioni, inerenti ai medesimi fatti, poste a base della decisione impugnata, il ricorso per cassazione può essere proposto esclusivamente per i motivi di cui al primo comma, numeri 1), 2), 3) e 4). — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso è diretto alla corte e sottoscritto, a pena d'inammissibilità, da un avvocato iscritto nell'apposito albo, munito di procura speciale. — _art. 365 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -94,3 +95,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28118/2026, pronuncia:Corte costituzionale|206/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|28118/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

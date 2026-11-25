@@ -1,7 +1,7 @@
 # Intercettazioni di conversazioni o comunicazioni
 
-- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 266 c.p.p., art. 266-bis c.p.p., art. 267 c.p.p., art. 268 c.p.p..
 
@@ -39,7 +39,8 @@
 - L'opposizione del segreto di Stato inibisce all'autorità giudiziaria l'utilizzazione delle notizie coperte dal segreto. — _art. 270-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. 178 Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. 178 . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda  — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -67,6 +68,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 33635/2026, Corte costituzionale, n. 47/2026, Corte costituzionale, n. 20/2017, Corte di Cassazione — penale, sez. 4, n. 36755/2026, Corte di Cassazione — penale, sez. 4, n. 27599/2026, Corte di Cassazione — penale, sez. 4, n. 21097/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 107/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 266 c.p.p. (Limiti di ammissibilità) — testo vigente, aggiornamento archivio n.d., versione `75160a25fcbcf246` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art266
@@ -77,7 +79,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 270 c.p.p. (Utilizzazione in altri procedimenti) — testo vigente, aggiornamento archivio n.d., versione `12eaa13f39caec83` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art270
 - art. 270-bis c.p.p. (Comunicazioni di servizio di appartenenti al Dipartimento delle informazioni per la sicurezza e ai servizi di informazione per la sicurezza) — testo vigente, aggiornamento archivio n.d., versione `f3982483ee9390b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art270bis
 - art. 271 c.p.p. (Divieti di utilizzazione) — testo vigente, aggiornamento archivio n.d., versione `c7cd97ca8130ebc4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art271
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
+- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — penale, sez. 6, n. 39681/2026 (testo integrale) — versione `b610196f1152b310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639681S&rows=1&wt=json
 - Corte costituzionale, n. 157/2023 (testo integrale) — versione `cc1:b2e9f2f83d9e` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/157
 - Corte costituzionale, n. 149/2008 (testo integrale) — versione `cc1:5c01b1626fbb` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/149
@@ -92,3 +96,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2009, pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|33138/2026, pronuncia:Corte di Cassazione — penale|37218/2026, pronuncia:Corte costituzionale|20/2017, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte di Cassazione — penale|27599/2026, pronuncia:Corte di Cassazione — penale|36755/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|1/2013, pronuncia:Corte di Cassazione — penale|33635/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:473bis, norma:cpp:4

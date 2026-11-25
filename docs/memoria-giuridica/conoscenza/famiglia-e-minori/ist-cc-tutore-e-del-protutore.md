@@ -1,7 +1,7 @@
 # Tutore e del protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
 
@@ -30,7 +30,7 @@
 - La designazione può essere fatta per testamento, per atto pubblico o per scrittura privata autenticata. 223 Se manca la designazione ovvero se gravi motivi si oppongono alla nomina della persona designata, la scelta del tutore avviene preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore, i quali, in quanto sia opportuno, devono essere sentiti. Il giudice, prima di procedere alla nomina del tutore, dispone l'ascolto del minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento . In ogni caso la scelta deve cadere su persona idonea all'ufficio, di ineccepibile condotta, la quale dia affidamento di educare e istruire il minore conformemente a quanto è prescritto nell'art. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - La domanda di dispensa per le cause indicate nell'articolo precedente deve essere presentata al giudice tutelare prima della prestazione del giuramento, salvo che la causa di dispensa sia sopravvenuta. — _art. 353 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,8 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 41751/2025, Corte di Cassazione — civile, sez. 2, n. 34532/2024, Corte di Cassazione — civile, sez. 3, n. 29006/2024, Corte di Cassazione — civile, sez. 3, n. 32521/2025, Corte di Cassazione — civile, sez. 2, n. 28284/2023.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 345 c.c. (Denunzie al giudice tutelare) — testo vigente, aggiornamento archivio n.d., versione `db599bd9f8418a52` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art345
@@ -71,8 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 354 c.c. (Tutela affidata a enti di assistenza) — testo vigente, aggiornamento archivio n.d., versione `ac4ba87c781aac48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art354
 - art. 355 c.c. (Protutore) — testo vigente, aggiornamento archivio n.d., versione `5925f235fdd2e676` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art355
 - art. 356 c.c. (Donazione o disposizione testamentaria a favore del minore) — testo vigente, aggiornamento archivio n.d., versione `ce3eaedfea81b014` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art356
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
 - Corte di Cassazione — civile, sez. 2, n. 24027/2026 (testo integrale) — versione `68a02042fd4ca445` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224027O&rows=1&wt=json
 - Corte costituzionale, n. 182/1988 (testo integrale) — versione `cc1:5a8a7a27020d` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/182
 - Corte di Cassazione — civile, sez. 1, n. 28483/2025 (testo integrale) — versione `3d7e9a22add3c32f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128483O&rows=1&wt=json
@@ -82,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28483/2025, pronuncia:Corte di Cassazione — civile|29006/2024, pronuncia:Corte di Cassazione — civile|32521/2025, pronuncia:Corte di Cassazione — civile|34532/2024, pronuncia:Corte di Cassazione — penale|41751/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis12

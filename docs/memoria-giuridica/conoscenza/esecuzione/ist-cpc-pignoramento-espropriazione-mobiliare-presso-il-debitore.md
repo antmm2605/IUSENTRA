@@ -1,7 +1,7 @@
 # Pignoramento (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 513 c.p.c., art. 514 c.p.c., art. 515 c.p.c., art. 516 c.p.c..
 
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 14384/2025, Corte di Cassazione — civile, sez. 5, n. 34131/2025, Corte costituzionale, n. 189/2004, Corte di Cassazione — civile, sez. 1, n. 14384/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 513 c.p.c. (Ricerca delle cose da pignorare) — testo vigente, aggiornamento archivio n.d., versione `d6b2fd7db533d88a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art513
@@ -86,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14536/2024, pronuncia:Corte di Cassazione — civile|14384/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

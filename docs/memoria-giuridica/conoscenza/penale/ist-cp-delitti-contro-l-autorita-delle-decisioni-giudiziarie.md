@@ -1,6 +1,6 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..
@@ -24,13 +24,13 @@
 - La pena di cui al settimo comma si applica al debitore o all'amministratore, direttore generale o liquidatore della società debitrice che, invitato dall'ufficiale giudiziario a indicare le cose o i crediti pignorabili, omette di rispondere nel termine di quindici giorni o effettua una falsa dichiarazione. — _art. 388 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -74,8 +74,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte costituzionale, n. 149/2026 (testo integrale) — versione `cc1:2f482dffeb2a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/149
 - Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
 - Corte di Cassazione — penale, sez. 5, n. 40186/2026 (testo integrale) — versione `0a194cc2f5ffa33a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540186S&rows=1&wt=json
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|116/1974, pronuncia:Corte di Cassazione — penale|39477/2026, pronuncia:Corte di Cassazione — penale|41327/2025, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte di Cassazione — penale|40015/2026, pronuncia:Corte di Cassazione — penale|40035/2026, pronuncia:Corte di Cassazione — penale|40442/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40186/2026, pronuncia:Corte costituzionale|116/1974
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:cpp:4, norma:cpp:6

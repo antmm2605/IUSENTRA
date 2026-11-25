@@ -1,7 +1,7 @@
 # Imprenditore
 
-- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2082 c.c., art. 2083 c.c., art. 2084 c.c., art. 2085 c.c..
 
@@ -22,9 +22,7 @@
 - Sono salve le diverse disposizioni della legge. — _art. 2093 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Contro la sentenza della magistratura del lavoro l'imprenditore e il pubblico ministero possono proporre ricorso per cassazione a norma dell' art. 426 del codice di procedura civile . — _art. 2090 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,9 +55,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29131/2026, Corte di Cassazione — civile, sez. L, n. 28827/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 26054/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2082 c.c. (Imprenditore) — testo vigente, aggiornamento archivio n.d., versione `20276367ffe3f724` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2082
@@ -74,9 +73,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2091 c.c. (Sanzioni) — testo vigente, aggiornamento archivio n.d., versione `2ffe58e1e627beb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2091
 - art. 2092 c.c. (Sanzioni previste da leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `b1ef3f8d4aac90c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2092
 - art. 2093 c.c. (Imprese esercitate da enti pubblici) — testo vigente, aggiornamento archivio n.d., versione `d1f8d3fef69cb25e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2093
-- art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - Corte di Cassazione — penale, sez. 5, n. 40360/2026 (testo integrale) — versione `ea72f999c760ec6f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540360S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 39746/2026 (testo integrale) — versione `0db18bdc9adf87f9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739746O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 28458/2026 (testo integrale) — versione `a4c7e2b747933381` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128458O&rows=1&wt=json
@@ -89,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949

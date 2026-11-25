@@ -1,7 +1,7 @@
 # Segnalazioni per la anticipata emersione della crisi e programma informatico di verifica della sostenibilità del debito e di elaborazione di piani di rateizzazione
 
-- ID: `ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 25-octies d.lgs. 14/2019 (CCII), art. 25-novies d.lgs. 14/2019 (CCII), art. 25-decies d.lgs. 14/2019 (CCII), art. 25-undecies d.lgs. 14/2019 (CCII).
 
@@ -29,10 +29,11 @@
 - Le informazioni e i dati da inserire nel programma informatico, le specifiche tecniche per il suo funzionamento e le modalità di calcolo del tasso di interesse applicabile ai crediti rateizzati sono definiti con decreto non regolamentare del Ministro dello sviluppo economico, di concerto con il Ministro della giustizia e con il Ministro delegato per l'innovazione tecnologica e la transizione digitale, da adottare entro sessanta giorni dalla data di entrata in vigore del presente decreto. — _art. 25-undecies d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Contro la sentenza del tribunale che pronuncia sull'omologazione del concordato preventivo, del piano di ristrutturazione soggetto a omologazione o degli accordi di ristrutturazione oppure dispone l'apertura della liquidazione giudiziale le parti possono proporre reclamo. — _art. 51 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- è competente il tribunale nel cui circondario il debitore ha il centro degli interessi principali. — _art. 27 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - L'organo di controllo societario e il soggetto incaricato della revisione legale, nell'esercizio delle rispettive funzioni, segnalano, per iscritto, all'organo amministrativo la sussistenza dei presupposti di cui all'articolo 2, comma 1, lettere a) e b), per la presentazione dell'istanza di cui all'articolo 17. La segnalazione è motivata, è trasmessa con mezzi che assicurano la prova dell'avvenuta ricezione e contiene la fissazione di un congruo termine, non superiore a trenta giorni, entro il quale l'organo amministrativo deve riferire in ordine alle iniziative intraprese. — _art. 25-octies d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,16 +55,18 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 25-octies d.lgs. 14/2019 (CCII) (Segnalazione dell'organo di controllo e del soggetto incaricato della revisione legale) — testo vigente, aggiornamento archivio 21/11/2026, versione `7413f1a4c4c9fc81` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25octies
 - art. 25-novies d.lgs. 14/2019 (CCII) (Segnalazioni dei creditori pubblici qualificati) — testo vigente, aggiornamento archivio 21/11/2026, versione `3ab71d78d0282db6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25novies
 - art. 25-decies d.lgs. 14/2019 (CCII) (Obblighi di comunicazione per banche e intermediari finanziari) — testo vigente, aggiornamento archivio 21/11/2026, versione `7fe35eed3b59a15e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25decies
 - art. 25-undecies d.lgs. 14/2019 (CCII) (Istituzione di programma informatico di verifica della sostenibilità del debito e per l'elaborazione di piani di rateizzazione automatici) — testo vigente, aggiornamento archivio 21/11/2026, versione `e4f112dc66bb8dd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25undecies
-- art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
-- art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:dlgs206:33, norma:ccii:27, norma:ccii:51

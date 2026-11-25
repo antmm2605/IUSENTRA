@@ -1,6 +1,6 @@
 # Arresto in flagranza e fermo
 
-- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 379 c.p.p., art. 380 c.p.p., art. 381 c.p.p., art. 382 c.p.p..
@@ -21,6 +21,7 @@
 ## Eccezioni e tranelli
 - Entro il medesimo termine trasmettono il relativo verbale, anche per via telematica, salvo che il pubblico ministero autorizzi una dilazione maggiore. — _art. 386 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice procede quindi all'interrogatorio dell'arrestato o del fermato, salvo che questi non abbia potuto o si sia rifiutato di comparire; sente in ogni caso il suo difensore. — _art. 391 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 380 c.p.p.: Corte cost. n. 54/1993 ha dichiarato «l'illegittimita' costituzionale della lettera e) del secondo comma del presente articolo "nella parte in cui prevede l'arresto obbligatorio in flagranza per il delitto di furto aggravato ai sensi dell'art. 625, primo comma, numero 2, prima ipotesi, nel caso in cui ricorra la circostanza attenuante prevista dall'art. 62, numero 4 dello stesso codice». Il testo si legge con questa regola. — _art. 380 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - In questo caso, se la querela non è proposta nel termine di quarantotto ore dall'arresto oppure se l'avente diritto dichiara di rinunciarvi o rimette la querela proposta, l'arrestato è posto immediatamente in libertà. — _art. 380 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -94,3 +95,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|40695/2026, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte costituzionale|308/1992, pronuncia:Corte di Cassazione — penale|36701/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Riti abbreviati relativi a speciali controversie
 
-- ID: `ist-cpa-riti-abbreviati-relativi-a-speciali-controversie` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-riti-abbreviati-relativi-a-speciali-controversie` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 119 c.p.a., art. 120 c.p.a., art. 121 c.p.a., art. 122 c.p.a..
 
@@ -63,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 15402/2026, Corte di Cassazione — civile, sez. 1, n. 3776/2026, Corte di Cassazione — civile, sez. U, n. 29142/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7899/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 6834/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6153/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 119 c.p.a. (Materie di rito abbreviato) — testo vigente, aggiornamento archivio 12/12/2025, versione `64b3dfd3e7b8701c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art119
@@ -85,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte costituzionale|204/2021
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

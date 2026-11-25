@@ -1,7 +1,7 @@
 # Diritti riservati ai legittimari
 
-- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 536 c.c., art. 537 c.c., art. 538 c.c., art. 540 c.c..
 
@@ -22,18 +22,17 @@
 - A favore del coniuge è riservata la metà del patrimonio dell'altro coniuge, salve le disposizioni dell'articolo 542 per il caso di concorso con i figli. — _art. 540 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa disposizione non si applica quando il testatore ha espressamente attribuito al legittimario la facoltà di chiedere il supplemento. — _art. 551 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il legittimario che rinunzia all'eredità, quando non si ha rappresentazione, può sulla disponibile ritenere le donazioni o conseguire i legati a lui fatti; ma quando non vi è stata espressa dispensa dall'imputazione, se per integrare la legittima spettante agli eredi è necessario ridurre le disposizioni testamentarie o le donazioni, restano salve le assegnazioni, fatte dal testatore sulla disponibile, che non sarebbero soggette a riduzione se il legittimario accettasse l'eredità, e si riducono le donazioni e i legati fatti a quest'ultimo. — _art. 552 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 538 c.c.: Corte cost. n. 50/1973 ha dichiarato «l'illegittimita' costituzionale, "in applicazione dell' art. 27 della legge 11 marzo 1953, n. 87 , degli artt. 545 e 546 del codice civile e, conseguentemente, degli artt. 538, 539 e 540 dello stesso codice nelle parti in cui fanno richiamo ai predetti artt. 545 e 546». Il testo si legge con questa regola. — _art. 538 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 540 c.c.: Corte cost. n. 50/1973 ha dichiarato «l'illegittimita' costituzionale, "in applicazione dell' art. 27 della legge 11 marzo 1953, n. 87 , degli artt. 545 e 546 del codice civile e, conseguentemente, degli artt. 538, 539 e 540 dello stesso codice nelle parti in cui fanno richiamo ai predetti artt. 545 e 546». Il testo si legge con questa regola. — _art. 540 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il coniuge cui è stata addebitata la separazione con sentenza passata in giudicato ha diritto soltanto ad un assegno vitalizio se al momento dell'apertura della successione godeva degli alimenti a carico del coniuge deceduto. — _art. 548 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,10 +56,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 538 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/1973); il testo va letto con le pronunce della Corte.
 - art. 540 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/1973); il testo va letto con le pronunce della Corte.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte costituzionale, n. 15/2006, Corte di Cassazione — civile, sez. 2, n. 27778/2023, Corte di Cassazione — civile, sez. 2, n. 8554/2023, Corte di Cassazione — civile, sez. 2, n. 17995/2026, Corte costituzionale, n. 310/1989.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 536 c.c. (Legittimari) — testo vigente, aggiornamento archivio n.d., versione `3678776274f0071b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art536
@@ -74,13 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 550 c.c. (Lascito eccedente la porzione disponibile) — testo vigente, aggiornamento archivio n.d., versione `f3a69a8f5f803fcc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art550
 - art. 551 c.c. (Legato in sostituzione di legittima) — testo vigente, aggiornamento archivio n.d., versione `a26370d7b843e7d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art551
 - art. 552 c.c. (Donazioni e legati in conto di legittima) — testo vigente, aggiornamento archivio n.d., versione `775da386ab8e7eef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art552
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 6612/2026 (testo integrale) — versione `c565d9147634f9ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026506612O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16283/2026 (testo integrale) — versione `a3ba59cee462ef51` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216283O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 5108/2026 (testo integrale) — versione `2e6169ff65045e1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026205108O&rows=1&wt=json
@@ -94,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Affiliazione e dell'affidamento
 
-- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 400 c.c., art. 401 c.c., art. 402 c.c., art. 403 c.c..
 
@@ -27,10 +27,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il decreto è immediatamente comunicato alle parti a cura della cancelleria. 313 Entro il termine perentorio di dieci giorni dalla comunicazione del decreto il pubblico ministero, gli esercenti la responsabilità genitoriale e il curatore speciale possono proporre reclamo alla corte d'appello ai sensi dell'articolo 739 del codice di procedura civile. — _art. 403 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,17 +51,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 400 c.c. (Norme regolatrici dell'assistenza dei minori) — testo vigente, aggiornamento archivio n.d., versione `8b76a258da931483` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art400
 - art. 401 c.c. (Limiti di applicazione delle norme) — testo vigente, aggiornamento archivio n.d., versione `34020860368f876b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art401
 - art. 402 c.c. (Poteri tutelali spettanti agli istituti di assistenza) — testo vigente, aggiornamento archivio n.d., versione `6644843af3ba2de9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art402
 - art. 403 c.c. (Intervento della pubblica autorità a favore dei minori) — testo vigente, aggiornamento archivio n.d., versione `dc5afead3f7505be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art403
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 1, n. 32004/2025 (testo integrale) — versione `33232906106e0560` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132004S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 31036/2023 (testo integrale) — versione `df975b6b799c722d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023131036O&rows=1&wt=json
 - Corte costituzionale, n. 179/2009 (testo integrale) — versione `cc1:e52ccca496b3` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/179
@@ -69,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12

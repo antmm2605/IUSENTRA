@@ -1,6 +1,6 @@
 # Atti: disposizioni generali
 
-- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 109 c.p.p., art. 110 c.p.p., art. 111 c.p.p., art. 111-bis c.p.p..
@@ -12,6 +12,7 @@
 - «L'atto del pubblico ministero che ho ricevuto non riporta la data: è valido?»
 
 ## Presupposti
+- Le disposizioni del comma 1 si applicano alle denunce, impugnazioni, dichiarazioni e richieste presentate dalle altre parti private o dalla persona offesa. — _art. 123 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Gli atti del procedimento penale sono compiuti in lingua italiana. — _art. 109 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando è richiesta la forma scritta, gli atti del procedimento penale sono redatti e conservati in forma di documento informatico, tale da assicurarne l'autenticità, l'integrità, la leggibilità, la reperibilità, l'interoperabilità e, ove previsto dalla legge, la segretezza. — _art. 110 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la legge richiede la data di un atto, informatico o analogico, sono indicati il giorno, il mese, l'anno e il luogo in cui l'atto è compiuto. — _art. 111 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -98,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28464/2026, pronuncia:Corte di Cassazione — penale|27500/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39122/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

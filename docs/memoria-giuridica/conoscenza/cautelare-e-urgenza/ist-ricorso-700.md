@@ -1,7 +1,7 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 700 c.p.c. al giudice competente per il merito.
 
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 700 c.p.c. (Condizioni per la concessione) — testo vigente, aggiornamento archivio n.d., versione `549462a0e0d6206d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art700
@@ -77,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27959/2026, pronuncia:Corte di Cassazione — civile|28907/2026
 - r8 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15129/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

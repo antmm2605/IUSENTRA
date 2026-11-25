@@ -1,7 +1,7 @@
 # Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
 
-- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65 d.lgs. 14/2019 (CCII), art. 66 d.lgs. 14/2019 (CCII).
 
@@ -20,7 +20,8 @@
 - Quando uno dei debitori non è un consumatore, non si applicano le disposizioni della sezione II del presente capo, ad eccezione dell'articolo 67, comma. — _art. 66 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Il reclamo è proposto con ricorso da depositare nella cancelleria della corte di appello nel termine di trenta giorni. — _art. 51 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- Se non ravvisa concrete prospettive di risanamento, all'esito della convocazione o in un momento successivo, l'esperto ne dà notizia all'imprenditore e al segretario generale della camera di commercio che dispone l'archiviazione dell'istanza di composizione negoziata entro i successivi cinque giorni lavorativi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - I debitori di cui all'articolo 2, comma 1, lettera c) possono proporre soluzioni della crisi da sovraindebitamento secondo le norme del presente capo o del titolo V, capo IX. — _art. 65 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,10 +56,12 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Fonti con versione
 - art. 65 d.lgs. 14/2019 (CCII) (Ambito di applicazione delle procedure di composizione delle crisi da sovraindebitamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `902eed830190e6e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art65
 - art. 66 d.lgs. 14/2019 (CCII) (Procedure familiari) — testo vigente, aggiornamento archivio 21/11/2026, versione `b84713c8dcf08550` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art66
-- art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
+- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025, pronuncia:Corte di Cassazione — civile|22074/2025
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025, pronuncia:Corte di Cassazione — civile|22074/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:17, norma:ccii:51

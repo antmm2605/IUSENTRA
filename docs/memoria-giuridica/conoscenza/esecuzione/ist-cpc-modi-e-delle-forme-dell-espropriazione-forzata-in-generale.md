@@ -1,7 +1,7 @@
 # Modi e delle forme dell'espropriazione forzata in generale
 
-- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p.c., art. 484 c.p.c., art. 485 c.p.c., art. 486 c.p.c..
 
@@ -22,10 +22,11 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Entro tre giorni dalla comunicazione della convocazione le parti possono presentare osservazioni sull'indipendenza dell'esperto al segretario generale della camera di commercio il quale riferisce senza indugio alla commissione perché, valutate le circostanze esposte e sentito l'esperto, se lo ritiene opportuno provveda alla sua sostituzione entro i successivi cinque giorni lavorativi. Allo stesso modo la commissione procede se l'imprenditore e due o più parti interessate formulano osservazioni sull'operato dell'esperto. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- La responsabilità non è esclusa se la messa in circolazione dipende da vendita forzata, salvo che il debitore abbia segnalato specificamente il difetto con dichiarazione resa all'ufficiale giudiziario all'atto del pignoramento o con atto notificato al creditore procedente e depositato presso la cancelleria del giudice dell'esecuzione entro quindici giorni dal pignoramento stesso. — _art. 119 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Il creditore può valersi cumulativamente dei diversi mezzi di espropriazione forzata previsti dalla legge, ma, su opposizione del debitore, il giudice dell'esecuzione, con ordinanza non impugnabile, può limitare l'espropriazione al mezzo che il creditore sceglie o, in mancanza, a quello che il giudice stesso determina. — _art. 483 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,8 +55,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27921/2026, Corte di Cassazione — civile, sez. 5, n. 22398/2026, Corte di Cassazione — civile, sez. 2, n. 18056/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 483 c.p.c. (Cumulo dei mezzi di espropriazione) — testo vigente, aggiornamento archivio n.d., versione `c4c453087eb941bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art483
@@ -66,8 +68,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 488 c.p.c. (Fascicolo dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `193d72cc56e79067` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art488
 - art. 489 c.p.c. (Notificazioni e comunicazioni) — testo vigente, aggiornamento archivio n.d., versione `1e784ba5f7f75863` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art489
 - art. 490 c.p.c. (Pubblicità degli avvisi) — testo vigente, aggiornamento archivio n.d., versione `bc2f67d0cf4f70c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art490
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
+- art. 119 d.lgs. 206/2005 (codice del consumo) (Messa in circolazione del prodotto) — testo vigente, aggiornamento archivio n.d., versione `28332663bf983490` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art119
 - Corte di Cassazione — civile, sez. 3, n. 26779/2026 (testo integrale) — versione `f8b88000b9919522` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326779O&rows=1&wt=json
 - Corte costituzionale, n. 138/1981 (testo integrale) — versione `cc1:8b93177f4755` — https://www.cortecostituzionale.it/scheda-pronuncia/1981/138
 - Corte costituzionale, n. 128/2021 (testo integrale) — versione `cc1:272770722cfd` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/128
@@ -79,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|9228/2026, pronuncia:Corte di Cassazione — civile|22398/2026, pronuncia:Corte di Cassazione — civile|27921/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:dlgs206:119, norma:cpc:152, norma:cpc:615

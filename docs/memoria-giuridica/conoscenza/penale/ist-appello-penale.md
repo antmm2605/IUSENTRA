@@ -1,7 +1,7 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-penale` · materia: penale · revisione 10 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.
 
@@ -27,8 +27,7 @@
 - Il termine è di quindici giorni (motivazione contestuale o camera di consiglio), trenta o quarantacinque se la motivazione è depositata dopo; aumentato di quindici giorni per il difensore dell'imputato giudicato in assenza. — _art. 585 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,16 +53,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Regola di Lex «pen_appello»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri.
 - art. 593 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 26/2007); il testo va letto con le pronunce della Corte.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 88/2010, Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
 - art. 585 c.p.p. (Termini per l'impugnazione) — testo vigente, aggiornamento archivio 11/11/2026, versione `1d00080d59bf8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art585
 - art. 581 c.p.p. ((Forma dell'impugnazione)) — testo vigente, aggiornamento archivio n.d., versione `f683c8914a5364a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art581
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte costituzionale, n. 136/2026 (testo integrale) — versione `cc1:b4ad9af34f86` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/136
 - Corte costituzionale, n. 113/2020 (testo integrale) — versione `cc1:7ef3b0f39598` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/113
 - Corte di Cassazione — penale, sez. 7, n. 40378/2026 (testo integrale) — versione `f2e3d34fd4a0e2b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740378O&rows=1&wt=json
@@ -81,3 +79,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|34/2020, pronuncia:Corte di Cassazione — penale|40606/2026
 - r8 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6

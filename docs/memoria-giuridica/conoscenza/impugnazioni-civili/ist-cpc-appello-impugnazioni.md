@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 339 c.p.c., art. 340 c.p.c., art. 341 c.p.c., art. 342 c.p.c..
@@ -12,6 +12,7 @@
 - «È uscita una sentenza non definitiva sulla responsabilità: devo impugnarla subito?»
 
 ## Presupposti
+- Le domande e le eccezioni non accolte nella sentenza di primo grado, che non sono espressamente riproposte in appello, si intendono rinunciate. — _art. 346 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Possono essere impugnate con appello le sentenze pronunciate in primo grado, purché l'appello non sia escluso dalla legge o dall'accordo delle parti a norma dell'art. 360, secondo comma. — _art. 339 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando sia stata fatta la riserva di cui al precedente comma, l'appello deve essere proposto unitamente a quello contro la sentenza che definisce il giudizio o con quello che venga proposto, dalla stessa o da altra parte, contro altra sentenza successiva che non definisca il giudizio. — _art. 340 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La riserva non può più farsi, e se già fatta rimane priva di effetto, quando contro la stessa sentenza da alcuna delle altre parti sia proposto immediatamente appello . — _art. 340 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -117,3 +118,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|3687/2026, pronuncia:Corte di Cassazione — civile|28046/2026, pronuncia:Corte di Cassazione — civile|29542/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|77/2018, pronuncia:Corte di Cassazione — civile|29123/2026, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|3687/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

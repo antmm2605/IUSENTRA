@@ -1,7 +1,7 @@
 # Estinzione del processo (sospensione e dell'estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
 
@@ -21,10 +21,11 @@
 - La disposizione di cui al presente articolo non si applica quando la pubblicità sul portale non è stata effettuata perché i sistemi informatici del dominio giustizia non sono funzionanti, a condizione che tale circostanza sia attestata a norma dell'articolo 161-quater delle disposizioni per l'attuazione del presente codice . — _art. 631-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Tuttavia, se il reato è estinto per causa diversa dalla prescrizione o è intervenuta sentenza irrevocabile nel giudizio penale, il diritto al risarcimento del danno si prescrive nei termini indicati dai primi due commi, con decorrenza dalla data di estinzione del reato o dalla data in cui la sentenza è divenuta irrevocabile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
+- Quando la domanda è stata iscritta nel registro delle imprese, il cancelliere comunica immediatamente il decreto di estinzione al medesimo registro per la sua iscrizione da effettuarsi entro il giorno successivo. — _art. 43 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Se nel corso del processo esecutivo nessuna delle parti si presenta all'udienza , fatta eccezione per quella in cui ha luogo la vendita, , il giudice dell'esecuzione fissa una udienza successiva di cui il cancelliere dà comunicazione alle parti. 115 116 Se nessuna delle parti si presenta alla nuova udienza, il giudice dichiara con ordinanza l'estinzione del processo esecutivo. — _art. 631 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,8 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 195/1981, Corte costituzionale, n. 45/2023, Corte costituzionale, n. 55/2007, Corte di Cassazione — civile, sez. 2, n. 27406/2025, Corte di Cassazione — civile, sez. 3, n. 24264/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 629 c.p.c. (Rinuncia) — testo vigente, aggiornamento archivio n.d., versione `aec6c7069e55d954` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art629
@@ -61,8 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 631 c.p.c. (Mancata comparizione all'udienza) — testo vigente, aggiornamento archivio n.d., versione `e9cdb5f004e92727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art631
 - art. 631-bis c.p.c. (Omessa pubblicità sul portale delle vendite pubbliche) — testo vigente, aggiornamento archivio n.d., versione `5f45a7a84aa313a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art631bis
 - art. 632 c.p.c. (Effetti dell'estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `319980441931ab19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art632
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
+- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
+- art. 43 d.lgs. 14/2019 (CCII) (Rinuncia alla domanda) — testo vigente, aggiornamento archivio 21/11/2026, versione `7de00c1bc2ca410f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art43
 - Corte di Cassazione — civile, sez. 3, n. 27675/2026 (testo integrale) — versione `b0c2d1b20cb2c25b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327675S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 17397/2026 (testo integrale) — versione `9d712c518254e403` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317397O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 9319/2026 (testo integrale) — versione `8c24cb6005ce3f31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309319O&rows=1&wt=json
@@ -74,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|195/1981
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:ccii:43, norma:cpc:152, norma:cpc:615

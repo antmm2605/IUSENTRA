@@ -1,6 +1,6 @@
 # Licenza e sfratto per finita locazione
 
-- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 11 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di licenza (prima della scadenza) o di sfratto (dopo la scadenza) per finita locazione, con citazione per la convalida; Tribunale del luogo dell'immobile.
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|10834/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte costituzionale|192/1995, pronuncia:Corte costituzionale|286/1992, pronuncia:Corte di Cassazione — civile|11406/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4346/2026, pronuncia:Corte di Cassazione — civile|10834/2026
+- r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

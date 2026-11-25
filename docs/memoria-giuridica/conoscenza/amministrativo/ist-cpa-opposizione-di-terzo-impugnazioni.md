@@ -1,7 +1,7 @@
 # Opposizione di terzo (impugnazioni)
 
-- ID: `ist-cpa-opposizione-di-terzo-impugnazioni` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-opposizione-di-terzo-impugnazioni` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 108 c.p.a., art. 109 c.p.a..
 
@@ -17,7 +17,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'azione di annullamento per violazione di legge, incompetenza ed eccesso di potere si propone nel termine di decadenza di sessanta giorni. — _art. 29 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Quando è depositata una domanda di omologazione di accordi di ristrutturazione, i creditori e ogni altro interessato possono proporre opposizione con memoria depositata entro trenta giorni dall'iscrizione della domanda nel registro delle imprese. — _art. 48 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Entro trenta giorni dalla ricezione dell'avviso è ammessa opposizione con ricorso al tribunale. — _art. 58 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Gli aventi causa e i creditori di una delle parti possono fare opposizione alla sentenza, quando questa sia effetto di dolo o collusione a loro danno. — _art. 108 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -46,14 +47,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 4107/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7376/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 9432/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 108 c.p.a. (Casi di opposizione di terzo) — testo vigente, aggiornamento archivio 23/11/2026, versione `94ad7062f18f84e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art108
 - art. 109 c.p.a. (Competenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `15e8d28f90cdfcce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art109
-- art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
+- art. 48 d.lgs. 14/2019 (CCII) (Procedimento di omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `379a1a3c29fb19e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art48
+- art. 58 d.lgs. 14/2019 (CCII) (Rinegoziazione degli accordi o modifiche del piano) — testo vigente, aggiornamento archivio 21/11/2026, versione `f943d3c0a571e9b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art58
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 8569/2025 (testo integrale) — versione `d5f6041131d4fee9` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501717&nomeFile=202508569_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202409432/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202507376/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202604107/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:48, norma:ccii:58, norma:cpa:29

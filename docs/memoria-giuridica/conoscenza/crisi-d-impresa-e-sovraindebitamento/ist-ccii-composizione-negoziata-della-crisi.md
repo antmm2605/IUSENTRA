@@ -1,6 +1,6 @@
 # Composizione negoziata della crisi
 
-- ID: `ist-ccii-composizione-negoziata-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-composizione-negoziata-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 d.lgs. 14/2019 (CCII), art. 13 d.lgs. 14/2019 (CCII), art. 14 d.lgs. 14/2019 (CCII), art. 15 d.lgs. 14/2019 (CCII).
@@ -92,3 +92,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

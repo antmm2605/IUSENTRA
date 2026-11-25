@@ -1,7 +1,7 @@
 # Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
 
-- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 172 d.lgs. 14/2019 (CCII), art. 173 d.lgs. 14/2019 (CCII), art. 174 d.lgs. 14/2019 (CCII), art. 175 d.lgs. 14/2019 (CCII).
 
@@ -11,6 +11,7 @@
 - «Il curatore mi ha comunicato che si scioglie dal contratto di fornitura che avevo con la società fallita.»
 
 ## Presupposti
+- Il contraente può mettere in mora il curatore, facendogli assegnare dal giudice delegato un termine non superiore a sessanta giorni, decorso il quale il contratto si intende sciolto. — _art. 172 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Il curatore può sciogliersi dal contratto preliminare di vendita immobiliare anche quando il promissario acquirente abbia proposto e trascritto prima dell'apertura della liquidazione giudiziale domanda di esecuzione in forma specifica ai sensi dell' articolo 2932 del codice civile , ma lo scioglimento non è opponibile al promissario acquirente se la domanda viene successivamente accolta. — _art. 173 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la non congruità del prezzo è accertata, il contratto si scioglie e si procede alla liquidazione del bene. — _art. 173 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Ai fini di cui al comma 1, i contratti sono di carattere personale quando la considerazione della qualità soggettiva della parte nei cui confronti è aperta la liquidazione giudiziale è stata motivo determinante del consenso. — _art. 175 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -39,7 +40,8 @@
 - Nell'ipotesi di cui al comma 3, il creditore ipotecario può contestare, con l'impugnazione di cui all'articolo 206, comma 3, la congruità del prezzo pattuito dimostrando che, al momento della stipula del contratto, il valore di mercato del bene era superiore a quello pattuito di almeno un quarto. — _art. 173 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- è competente il tribunale nel cui circondario il debitore ha il centro degli interessi principali. — _art. 27 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -85,8 +87,10 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 190 d.lgs. 14/2019 (CCII) (Trattamento NASpI) — testo vigente, aggiornamento archivio 21/11/2026, versione `9e26c01f57ebc718` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art190
 - art. 191 d.lgs. 14/2019 (CCII) (Effetti del trasferimento di azienda sui rapporti di lavoro) — testo vigente, aggiornamento archivio 21/11/2026, versione `8533d7ac0f490ca4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art191
 - art. 192 d.lgs. 14/2019 (CCII) (Clausola arbitrale) — testo vigente, aggiornamento archivio 21/11/2026, versione `c8d65fbfe3c595e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art192
-- art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27

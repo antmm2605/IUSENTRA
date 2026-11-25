@@ -1,7 +1,7 @@
 # Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
 
-- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 337-bis c.c., art. 337-ter c.c., art. 337-quater c.c., art. 337-quinquies c.c..
 
@@ -31,7 +31,8 @@
 - La mancata comunicazione obbliga al risarcimento del danno eventualmente verificatosi a carico del coniuge o dei figli per la difficoltà di reperire il soggetto. — _art. 337-sexies c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30767/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte di Cassazione — civile, sez. 1, n. 298/2026, Corte di Cassazione — civile, sez. 1, n. 14458/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 337-bis c.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `bc8c39411bb34613` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337bis
@@ -67,8 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 337-sexies c.c. (Assegnazione della casa familiare e prescrizioni in tema di residenza) — testo vigente, aggiornamento archivio n.d., versione `f44e0474508141e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337sexies
 - art. 337-septies c.c. (Figli maggiorenni) — testo vigente, aggiornamento archivio 29/04/2026, versione `7b7aff1298802c8c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337septies
 - art. 342 c.c. (IL D.LGS. LUOGOTENENZIALE 14 SETTEMBRE 1944, N. 287 HA CONFERMATO) — testo vigente, aggiornamento archivio n.d., versione `2d552d21cc58c03b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art342
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
+- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 - Corte di Cassazione — civile, sez. 1, n. 25446/2023 (testo integrale) — versione `93722fb8fa8aabec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023125446O&rows=1&wt=json
 - Corte costituzionale, n. 194/2015 (testo integrale) — versione `cc1:38e1e64ce331` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/194
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
@@ -80,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|30767/2025, pronuncia:Corte di Cassazione — civile|32211/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:28, norma:cpc:473bis

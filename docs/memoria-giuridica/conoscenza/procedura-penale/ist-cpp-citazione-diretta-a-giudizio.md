@@ -1,6 +1,6 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..
@@ -18,7 +18,8 @@
 - Il pubblico ministero forma il fascicolo per il dibattimento e lo trasmette al giudice , unitamente al fascicolo del pubblico ministero e al decreto di citazione immediatamente dopo la notificazione. — _art. 553 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 554 c.p.p.: Corte cost. n. 445/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 554, secondo comma, del codice di procedura penale , nella parte in cui non prevede che, di fronte ad una richiesta di archiviazione presentata per infondatezza della notizia di reato, il giudice per le indagini preliminari presso la pretura circondariale, se ritiene necessarie ulteriori indagini, le indichi con ordinanza al pubblico ministero, fissando il termine indispensabile per il loro compimento». Il testo si legge con questa regola. — _art. 554 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 555 c.p.p.: Corte cost. n. 497/1995 ha dichiarato «l'illegittimita' costituzionale dell' art. 555, comma 2, del codice di procedura penale , nella parte in cui non prevede la nullita' del decreto di citazione a giudizio per mancanza o insufficiente indicazione del requisito previsto dal comma 1, lettera e)». Il testo si legge con questa regola. — _art. 555 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Qualora si proceda per taluni dei reati previsti dall' articolo 590, terzo comma, del codice penale e per i reati previsti dall'articolo 590-bis del medesimo codice, la data di comparizione di cui al comma 1, lettera d), è fissata non oltre novanta giorni dalla emissione del decreto. — _art. 552 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- Sezioni senza fonte: Documenti e dati da verificare.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 48/2026, Corte costituzionale, n. 141/1997, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 221/2017, Corte costituzionale, n. 77/2003, Corte costituzionale, n. 33/2026.
 
 ## Fonti con versione
@@ -87,3 +88,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte costituzionale|48/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

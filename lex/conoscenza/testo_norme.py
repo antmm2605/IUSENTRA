@@ -78,6 +78,10 @@ def frasi(chiave: str) -> list[Frase]:
     t = testo_norma(chiave)
     if t is None or not t.vigente or abrogazione_nelle_note(chiave):
         return []
+    from .correzioni import illegittimo_per_intero
+
+    if illegittimo_per_intero(chiave):
+        return []
     corpo = _corpo(t.testo)
     # Commi numerati («1. … 2. …») e, dentro il comma, frasi chiuse dal punto seguito da maiuscola.
     pezzi = re.split(r"\s(?=\d{1,2}(?:-(?:bis|ter|quater|quinquies))?\.\s+[A-ZÈ(])", corpo)

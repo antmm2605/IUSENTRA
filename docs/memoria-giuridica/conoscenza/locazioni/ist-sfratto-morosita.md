@@ -1,6 +1,6 @@
 # Intimazione di sfratto per morosità e citazione per la convalida
 
-- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 14 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 15 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con contestuale citazione per la convalida e richiesta di ingiunzione per i canoni (art. 658 c.p.c.); nessun invito alla negoziazione assistita; Tribunale del luogo dell'immobile.
@@ -137,3 +137,4 @@
 - r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|23217/2026, pronuncia:Corte di Cassazione — civile|25727/2026, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11802/2025, pronuncia:Corte di Cassazione — civile|32869/2025
 - r14 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|142/1990, pronuncia:Corte di Cassazione — civile|25727/2026
+- r15 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

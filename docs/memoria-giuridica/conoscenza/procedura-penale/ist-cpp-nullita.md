@@ -1,7 +1,7 @@
 # Nullità
 
-- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.p.p., art. 178 c.p.p., art. 179 c.p.p., art. 180 c.p.p..
 
@@ -36,7 +36,7 @@
 - La parte la quale dichiari che la comparizione è determinata dal solo intento di far rilevare l'irregolarità ha diritto a un termine per la difesa non inferiore a cinque giorni. — _art. 184 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -61,8 +61,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 2/2022, Corte costituzionale, n. 149/2014, Corte di Cassazione — penale, sez. 1, n. 39116/2026, Corte costituzionale, n. 142/2009, Corte costituzionale, n. 256/2003, Corte costituzionale, n. 2/2022.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 177 c.p.p. (Tassativà) — testo vigente, aggiornamento archivio n.d., versione `4bb4e00279a5baad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art177
@@ -75,7 +76,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 184 c.p.p. (Sanatoria delle nullità delle citazioni, degli avvisi e delle notificazioni) — testo vigente, aggiornamento archivio n.d., versione `e1b18e8e7d491f2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art184
 - art. 185 c.p.p. (Effetti della dichiarazione di nullità) — testo vigente, aggiornamento archivio n.d., versione `e0ce85449456ee60` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art185
 - art. 186 c.p.p. (Inosservanza di norme tributarie) — testo vigente, aggiornamento archivio n.d., versione `212887c72b08d66b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art186
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 1, n. 39893/2026 (testo integrale) — versione `943420c2fec01270` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139893S&rows=1&wt=json
 - Corte costituzionale, n. 419/1998 (testo integrale) — versione `cc1:d58ab2d2b656` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/419
 - Corte di Cassazione — penale, sez. 5, n. 37820/2026 (testo integrale) — versione `6b57f91fd667f8be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537820S&rows=1&wt=json
@@ -90,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38549/2026, pronuncia:Corte di Cassazione — penale|40451/2026, pronuncia:Corte costituzionale|149/2014, pronuncia:Corte di Cassazione — penale|39116/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2025, pronuncia:Corte costituzionale|2/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

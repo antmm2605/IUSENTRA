@@ -1,7 +1,7 @@
 # Reclamo al Garante privacy
 
-- ID: `ist-reclamo-garante` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reclamo-garante` · materia: privacy · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al Garante (in alternativa al ricorso al giudice per lo stesso oggetto).
 
@@ -18,16 +18,17 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il Garante decide il reclamo entro nove mesi dalla presentazione (dodici con motivate esigenze istruttorie comunicate all'interessato). — _art. 143 d.lgs. 196/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'interessato che ritenga violati i propri diritti può proporre reclamo al Garante o ricorso all'autorità giudiziaria: il reclamo non si propone se per lo stesso oggetto e fra le stesse parti è già adito il giudice, e lo rende poi improponibile. — _art. 140-bis d.lgs. 196/2003_ (ancora letterale trovata nel testo vigente)
 - Il reclamo indica in modo dettagliato fatti, disposizioni violate, misure richieste e titolare del trattamento, ed è sottoscritto dall'interessato o da un ente del terzo settore su suo mandato. — _art. 142 d.lgs. 196/2003; art. 141 d.lgs. 196/2003_ (ancora letterale trovata nel testo vigente)
+- Contro il provvedimento del Garante si ricorre al tribunale, a pena di inammissibilità, entro trenta giorni dalla comunicazione (sessanta se il ricorrente risiede all'estero); scaduto il termine per la decisione senza provvedimento, entro trenta giorni dalla scadenza. — _art. 10 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Qualora ritenga che i diritti di cui gode sulla base della normativa in materia di protezione dei dati personali siano stati violati, l'interessato può proporre reclamo al Garante o ricorso dinanzi all'autorità giudiziaria. — _art. 140-bis d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il reclamo al Garante non può essere proposto se, per il medesimo oggetto e tra le stesse parti, è stata già adita l'autorità giudiziaria. — _art. 140-bis d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il ricorso segue il rito del lavoro davanti al tribunale del luogo del titolare del trattamento o della residenza dell'interessato, in via alternativa. — _art. 10 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,14 +49,15 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 77 Reg. UE 2016/679 (Diritto di proporre reclamo all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `0a909aa17489905f` — 
 - art. 140-bis d.lgs. 196/2003 (Forme alternative di tutela) — testo vigente, aggiornamento archivio 21/11/2026, versione `f7e80cf5e516308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art140bis
 - art. 141 d.lgs. 196/2003 (Reclamo al Garante) — testo vigente, aggiornamento archivio 21/11/2026, versione `4573b9be7ff869a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art141
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
+- art. 143 d.lgs. 196/2003 (Decisione del reclamo) — testo vigente, aggiornamento archivio 21/11/2026, versione `9be2babab35df160` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art143
 - art. 142 d.lgs. 196/2003 (Proposizione del reclamo) — testo vigente, aggiornamento archivio 21/11/2026, versione `4d5254e2a4f7f810` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art142
+- art. 10 d.lgs. 150/2011 ((Delle controversie in materia di applicazione delle disposizioni in materia di protezione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `8f7b677c2be2c8fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art10
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -63,3 +65,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs150_11:10, norma:privacy:143, norma:cc:2934, norma:cc:2946

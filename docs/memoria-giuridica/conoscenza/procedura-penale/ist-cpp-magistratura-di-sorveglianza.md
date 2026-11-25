@@ -1,7 +1,7 @@
 # Magistratura di sorveglianza
 
-- ID: `ist-cpp-magistratura-di-sorveglianza` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-magistratura-di-sorveglianza` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 677 c.p.p., art. 678 c.p.p., art. 679 c.p.p., art. 680 c.p.p..
 
@@ -19,7 +19,10 @@
 - Quando ne fa richiesta l'interessato l'udienza si svolge in forma pubblica. — _art. 678 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 678 c.p.p.: Corte cost. n. 135/2014 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , 678 , comma 1 , e 679, comma 1, cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento per l'applicazione delle misure di sicurezza si svolga, davanti al magistrato di sorveglianza e al tribunale di sorveglianza, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 678 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 678 c.p.p.: Corte cost. n. 97/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , e 678, comma 1, del codice di procedura penale , nella parte in cui non consentono che, su istanza degli interessati, il procedimento davanti al tribunale di sorveglianza nelle materie di sua competenza si svolga nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 678 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 679 c.p.p.: Corte cost. n. 135/2014 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , 678 , comma 1 , e 679, comma 1, cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento per l'applicazione delle misure di sicurezza si svolga, davanti al magistrato di sorveglianza e al tribunale di sorveglianza, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 679 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 684 c.p.p.: Corte cost. n. 274/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 684 del codice di procedura penale del 1988 nella parte in cui attribuisce al Ministro di Grazia e Giustizia e non al Tribunale di sorveglianza di provvedere al differimento della pena ai sensi dell' art. 147, comma 1, n. 1, del codice penale». Il testo si legge con questa regola. — _art. 684 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'ordinanza di applicazione della misura è comunicata al pubblico ministero e notificata all'interessato e al difensore, i quali possono proporre opposizione al tribunale di sorveglianza entro il termine di dieci giorni. — _art. 678 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,9 +66,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 341/2006, Corte di Cassazione — penale, sez. 1, n. 38696/2026, Corte di Cassazione — penale, sez. 1, n. 35845/2026, Corte di Cassazione — penale, sez. 1, n. 35739/2026, Corte di Cassazione — penale, sez. 3, n. 30530/2024, Corte costituzionale, n. 382/1991.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 185/2020.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 677 c.p.p. (Competenza per territorio) — testo vigente, aggiornamento archivio n.d., versione `c0371d03f31319de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art677
@@ -87,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2024, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|341/2006, pronuncia:Corte di Cassazione — penale|38696/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

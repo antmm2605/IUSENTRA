@@ -1,7 +1,7 @@
 # Beni immobili e mobili
 
-- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 812 c.c., art. 813 c.c., art. 814 c.c., art. 815 c.c..
 
@@ -22,16 +22,15 @@
 - Salvo che dalla legge risulti diversamente, le disposizioni concernenti i beni immobili si applicano anche ai diritti reali che hanno per oggetto beni immobili e alle azioni relative; le disposizioni concernenti i beni mobili si applicano a tutti gli altri diritti. — _art. 813 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Quando si tratta di edifici o di altre cose immobili destinate per loro natura a lunga durata, se, nel corso di dieci anni dal compimento, l'opera, per vizio del suolo o per difetto della costruzione, rovina in tutto o in parte, ovvero presenta evidente pericolo di rovina o gravi difetti, l'appaltatore è responsabile nei confronti del committente e dei suoi aventi causa, purché sia fatta la denunzia entro un anno dalla scoperta. — _art. 1669 c.c._ (ancora letterale trovata nel testo vigente)
+- Con decreto del Ministro della giustizia, di concerto con il Ministro dell'economia e delle finanze, da adottarsi entro novanta giorni dalla data di entrata in vigore della presente disposizione, è determinato il modello standard della fideiussione.». Note all'art. 385: - Si riporta il testo dell' articolo 3 del decreto legislativo 20 giugno 2005, n. 122 (Disposizioni per la tutela dei diritti patrimoniali degli acquirenti di immobili da costruire, a norma della L. 2 agosto 2004, n. 210 ), così come modificato dal presente decreto legislativo: "Art. — _art. 385 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 27159/2026, Corte di Cassazione — civile, sez. 1, n. 23498/2023, Corte di Cassazione — civile, sez. 3, n. 27406/2024, Corte di Cassazione — civile, sez. 2, n. 38804/2021, Corte di Cassazione — civile, sez. 6, n. 33345/2021, Corte di Cassazione — civile, sez. 5, n. 27305/2026.
 - 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 11479/2026, Corte di Cassazione — civile, sez. 1, n. 23444/2025, Corte di Cassazione — civile, sez. 5, n. 26770/2026.
 
@@ -68,14 +67,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 817 c.c. (Pertinenze) — testo vigente, aggiornamento archivio n.d., versione `afa16e132807cdfa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art817
 - art. 818 c.c. (Regime delle pertinenze) — testo vigente, aggiornamento archivio n.d., versione `fc644043c35580cc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art818
 - art. 819 c.c. (Diritti dei terzi sulle pertinenze) — testo vigente, aggiornamento archivio n.d., versione `8868f4fbc78aff09` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art819
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 1669 c.c. (Rovina e difetti di cose immobili) — testo vigente, aggiornamento archivio 29/04/2026, versione `3ae095d70c721fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1669
+- art. 385 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 3 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `4a97c803ab51da13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art385
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 5, n. 22189/2026 (testo integrale) — versione `c87613503b3990c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522189O&rows=1&wt=json
 - Corte costituzionale, n. 59/2024 (testo integrale) — versione `cc1:df645d17f8a7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/59
 - Corte costituzionale, n. 162/2008 (testo integrale) — versione `cc1:20da81680cee` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/162
@@ -87,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|35013/2023, pronuncia:Corte di Cassazione — civile|4189/2024, pronuncia:Corte di Cassazione — civile|23498/2023, pronuncia:Corte di Cassazione — civile|27159/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:ccii:385, norma:cpc:21, norma:cpc:25, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

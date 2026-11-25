@@ -1,7 +1,7 @@
 # Opposizione di terzo
 
-- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione in opposizione di terzo davanti allo stesso giudice che ha pronunciato la sentenza.
 
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29525/2026, Corte costituzionale, n. 98/2019, Corte di Cassazione — civile, sez. 3, n. 20880/2025, Corte di Cassazione — civile, sez. 2, n. 20930/2026, Corte di Cassazione — civile, sez. 5, n. 27055/2025, Corte di Cassazione — civile, sez. 5, n. 25617/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 404 c.p.c. (Casi di opposizione di terzo) — testo vigente, aggiornamento archivio n.d., versione `962fa36d4148632e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art404
@@ -81,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6785/2026, pronuncia:Corte di Cassazione — civile|29525/2026
 - r9 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|30256/2025, pronuncia:Corte di Cassazione — civile|6785/2026
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

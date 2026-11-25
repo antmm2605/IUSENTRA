@@ -1,7 +1,7 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-messa-alla-prova` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-messa-alla-prova` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE.
 
@@ -12,21 +12,23 @@
 - «Sono disposto a fare volontariato e a risarcire il danno per chiudere il processo.»
 
 ## Presupposti
+- Il lavoro di pubblica utilità consiste in una prestazione non retribuita, affidata tenendo conto anche delle specifiche professionalità ed attitudini lavorative dell'imputato, di durata non inferiore a dieci giorni, anche non continuativi, in favore della collettività, da svolgere presso lo Stato, le regioni, le province, i comuni, le aziende sanitarie o presso enti o organizzazioni, anche internazionali, che operano in Italia, di assistenza sociale, sanitaria e di volontariato. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
 - Comporta altresì l'affidamento dell'imputato al servizio sociale, per lo svolgimento di un programma che può implicare, tra l'altro, attività di volontariato di rilievo sociale, ovvero l'osservanza di prescrizioni relative ai rapporti con il servizio sociale o con una struttura sanitaria, alla dimora, alla libertà di movimento, al divieto di frequentare determinati locali. — _art. 168-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 168-bis c.p.: Corte cost. n. 174/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 168-bis, quarto comma, del codice penale , nella parte in cui non prevede che l'imputato possa essere ammesso alla sospensione del procedimento con messa alla prova nell'ipotesi in cui si proceda per reati connessi, ai sensi dell' art. 12, comma 1, lettera b), del codice di procedura penale , con altri reati per i quali tale beneficio sia gia' stato concesso». Il testo si legge con questa regola. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 168-bis c.p.: Corte cost. n. 90/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 168-bis, primo comma, del codice penale , nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall' art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)». Il testo si legge con questa regola. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La comunicazione all'assicuratore della richiesta del terzo danneggiato o dell'azione da questo proposta sospende il corso della prescrizione finché il credito del danneggiato non sia divenuto liquido ed esigibile oppure il diritto del terzo danneggiato non sia prescritto. — _art. 2952 c.c._ (ancora letterale trovata nel testo vigente)
+- Il giudice delegato, su istanza del debitore, del comitato dei creditori o di altri interessati, previo parere dello stesso comitato dei creditori, può sospendere, con decreto motivato, le operazioni di vendita, qualora ricorrano gravi e giustificati motivi ovvero, su istanza presentata dagli stessi soggetti entro dieci giorni dal deposito di cui all'articolo 216, comma 9, impedire il perfezionamento della vendita quando il prezzo offerto risulti notevolmente inferiore a quello ritenuto congruo. — _art. 217 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - È ammessa per i reati puniti con la sola pena pecuniaria o con pena detentiva non superiore nel massimo a quattro anni e per alcuni delitti a citazione diretta; comporta condotte riparatorie, il risarcimento ove possibile, l'affidamento al servizio sociale e il lavoro di pubblica utilità. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
 - La richiesta si propone fino alle conclusioni dell'udienza preliminare, o fino all'apertura del dibattimento nel direttissimo, o fino alla conclusione dell'udienza predibattimentale nella citazione diretta. — _art. 464-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La sospensione del procedimento con messa alla prova dell'imputato non può essere concessa più di una volta. La sospensione del procedimento con messa alla prova non si applica nei casi previsti dagli articoli 102, 103, 104, 105 e 108. — _art. 168-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,15 +52,14 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Regola di Lex «pen_messa_alla_prova»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli.
+- Sezioni senza fonte: Giudice e rito.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39538/2026, Corte di Cassazione — penale, sez. 4, n. 37995/2026, Corte di Cassazione — penale, sez. 6, n. 38057/2026, Corte costituzionale, n. 180/2026, Corte di Cassazione — penale, sez. 6, n. 40567/2026.
 
 ## Fonti con versione
 - art. 168-bis c.p. (Sospensione del procedimento con messa alla prova dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `56ae2df1bd300225` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art168bis
 - art. 464-bis c.p.p. (Sospensione del procedimento con messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `c012dd78236e9be4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464bis
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 2952 c.c. (Prescrizione in materia di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `79a6f968628af3ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2952
+- art. 217 d.lgs. 14/2019 (CCII) (Poteri del giudice delegato) — testo vigente, aggiornamento archivio 21/11/2026, versione `468b873fb939fc00` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art217
 - Corte costituzionale, n. 146/2026 (testo integrale) — versione `cc1:dba04475bb6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/146
 - Corte costituzionale, n. 34/2026 (testo integrale) — versione `cc1:93e4ff75c66a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/34
 - Corte di Cassazione — penale, sez. 6, n. 38057/2026 (testo integrale) — versione `43ac7de252592ba2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638057S&rows=1&wt=json
@@ -72,3 +73,4 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2020, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|37995/2026, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|40567/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2952, norma:ccii:217, norma:cp:157, norma:cpp:4, norma:cpp:6

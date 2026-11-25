@@ -1,7 +1,7 @@
 # Esercizio delle servitù
 
-- ID: `ist-cc-esercizio-delle-servitu` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-delle-servitu` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1063 c.c., art. 1064 c.c., art. 1065 c.c., art. 1066 c.c..
 
@@ -22,16 +22,14 @@
 - Egli deve fare le opere a sue spese, salvo che sia diversamente stabilito dal titolo o dalla legge. — _art. 1069 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
+- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le sezioni specializzate sono altresì competenti, relativamente alle società di cui al libro V, titolo V, capi V, VI e VII, e titolo VI, del codice civile, alle società di cui al regolamento (CE) n. 2157/2001 del Consiglio, dell'8 ottobre 2001, e di cui al regolamento (CE) n. 1435/2003 del Consiglio, del 22 luglio 2003, nonché alle stabili organizzazioni nel territorio dello Stato delle società costituite all'estero, ovvero alle società che rispetto alle stesse esercitano o sono sottoposte a direzione e coordinamento, per le cause e i procedimenti: a) relativi a rapporti societari ivi compresi quelli concernenti l'accertamento, la costituzione, la modificazione o l'estinzione di un rapporto societario, le azioni di responsabilità da chiunque promosse contro i componenti degli organi amministrativi o di controllo, il liquidatore, il direttore generale ovvero il dirigente preposto alla red — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Il cambiamento di luogo per l'esercizio della servitù si può del pari concedere su istanza del proprietario del fondo dominante, se questi prova che il cambiamento riesce per lui di notevole vantaggio e non reca danno al fondo servente. — _art. 1068 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,9 +53,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 1462/2026, Corte di Cassazione — civile, sez. 2, n. 27787/2025, Corte di Cassazione — civile, sez. 2, n. 7675/2026, Corte di Cassazione — civile, sez. 2, n. 31567/2022, Corte di Cassazione — civile, sez. 2, n. 6629/2026, Corte di Cassazione — civile, sez. 2, n. 26045/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 14308/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1063 c.c. (Norme regolatrici) — testo vigente, aggiornamento archivio n.d., versione `8f3588949410d6ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1063
@@ -70,13 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1070 c.c. (Abbandono del fondo servente) — testo vigente, aggiornamento archivio n.d., versione `3e100003cf1118dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1070
 - art. 1071 c.c. (Divisione del fondo dominante o del fondo servente) — testo vigente, aggiornamento archivio n.d., versione `dd2adc0fba239465` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1071
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — civile, sez. 2, n. 27557/2026 (testo integrale) — versione `9bb27b49e44362b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227557O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1462/2026 (testo integrale) — versione `adfcf6d0ded3b13a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201462O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 9247/2026 (testo integrale) — versione `9226727dc3b04e52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026209247O&rows=1&wt=json
@@ -89,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12386/2025, pronuncia:Corte di Cassazione — civile|26411/2026, pronuncia:Corte di Cassazione — civile|33074/2025, pronuncia:Corte di Cassazione — civile|27787/2025, pronuncia:Corte di Cassazione — civile|7675/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:dlgs168:3, norma:cc:2907, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

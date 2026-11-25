@@ -1,7 +1,7 @@
 # Espropriazione: disposizioni generali
 
-- ID: `ist-cc-espropriazione-disposizioni-generali` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-espropriazione-disposizioni-generali` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2910 c.c., art. 2911 c.c..
 
@@ -19,13 +19,13 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'aggiudicatario o l'assegnatario possono subentrare, senza autorizzazione del giudice dell'esecuzione, nel contratto di finanziamento stipulato dal debitore espropriato, assumendosi gli obblighi relativi, purché entro quindici giorni dal decreto previsto dall' art. 574 del codice di procedura civile ovvero dalla data dell'aggiudicazione o dell'assegnazione paghino alla banca le rate scadute, gli accessori e le spese. — _art. 41 d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il creditore, per conseguire quanto gli è dovuto, può fare espropriare i beni del debitore, secondo le regole stabilite dal codice di procedura civile . Possono essere espropriati anche i beni di un terzo quando sono vincolati a garanzia del credito o quando sono oggetto di un atto che è stato revocato perché compiuto in pregiudizio del creditore. — _art. 2910 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,14 +48,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 34692/2025, Corte costituzionale, n. 138/1981.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2910 c.c. (Oggetto dell'espropriazione) — testo vigente, aggiornamento archivio n.d., versione `7ffda574e25693e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2910
 - art. 2911 c.c. (Beni gravati da pegno o ipoteca) — testo vigente, aggiornamento archivio n.d., versione `c441e54759e1a125` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2911
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
+- art. 41 d.lgs. 385/1993 (TUB) (Procedimento esecutivo) — testo vigente, aggiornamento archivio n.d., versione `b2d23e938e9c0795` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art41
 - Corte di Cassazione — civile, sez. 1, n. 11676/2026 (testo integrale) — versione `678606744bbe00c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026111676O&rows=1&wt=json
 - Corte costituzionale, n. 237/2021 (testo integrale) — versione `cc1:76719a7f1ebb` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/237
 - Corte costituzionale, n. 622/1988 (testo integrale) — versione `cc1:bd6ab240ab30` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/622
@@ -66,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9789/2024, pronuncia:Corte costituzionale|138/1981, pronuncia:Corte di Cassazione — civile|34692/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:tub:41, norma:cpc:152, norma:cpc:26

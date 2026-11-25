@@ -1,6 +1,6 @@
 # Revisione
 
-- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.p., art. 629-bis c.p.p., art. 630 c.p.p., art. 631 c.p.p..
@@ -19,7 +19,7 @@
 - In caso di rigetto della richiesta, il giudice condanna la parte privata che l'ha proposta al pagamento delle spese processuali e, se è stata disposta la sospensione, dispone che riprenda l'esecuzione della pena o della misura di sicurezza. — _art. 637 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 630 c.p.p.: Corte cost. n. 113/2011 ha dichiarato «l'illegittimita' costituzionale dell' art. 630 del codice di procedura penale , nella parte in cui non prevede un diverso caso di revisione della sentenza o del decreto penale di condanna al fine di conseguire la riapertura del processo, quando cio' sia necessario, ai sensi dell'art. 46, paragrafo 1, della Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta' fondamentali, per conformarsi ad una sentenza definitiva della Corte europea dei diritti dell'uomo». Il testo si legge con questa regola. — _art. 630 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La richiesta è presentata alla corte di appello nel cui distretto ha sede il giudice che ha emesso il provvedimento, a pena di inammissibilità, personalmente dall'interessato o da un difensore munito di procura speciale entro trenta giorni dal momento dell'avvenuta conoscenza della sentenza. — _art. 629-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 113/2011, Corte costituzionale, n. 121/1995, Corte di Cassazione — penale, sez. 2, n. 39143/2026, Corte costituzionale, n. 102/2019, Corte di Cassazione — penale, sez. 2, n. 39559/2026, Corte di Cassazione — penale, sez. 5, n. 16125/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 12002/2026.
 
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|192/2023, pronuncia:Corte di Cassazione — penale|39108/2026, pronuncia:Corte costituzionale|113/2011, pronuncia:Corte costituzionale|121/1995
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

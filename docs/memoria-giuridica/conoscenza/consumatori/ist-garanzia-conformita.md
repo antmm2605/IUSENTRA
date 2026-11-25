@@ -1,6 +1,6 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 12 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 13 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
@@ -109,3 +109,4 @@
 - r10 · 25/11/2026 12:44 · fonti cambiate: norma:dlgs206:134
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|7911/2024, pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|26202/2024, pronuncia:Corte di Cassazione — civile|26412/2026, pronuncia:Corte di Cassazione — civile|9352/2025
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

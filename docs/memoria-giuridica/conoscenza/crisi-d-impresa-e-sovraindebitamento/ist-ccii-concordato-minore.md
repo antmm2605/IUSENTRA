@@ -1,6 +1,6 @@
 # Concordato minore
 
-- ID: `ist-ccii-concordato-minore` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-concordato-minore` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 d.lgs. 14/2019 (CCII), art. 75 d.lgs. 14/2019 (CCII), art. 76 d.lgs. 14/2019 (CCII), art. 77 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Sono un professionista sovraindebitato e voglio continuare a lavorare pagando i creditori in parte.»
 
 ## Presupposti
+- La domanda di concordato minore è inammissibile se mancano i documenti di cui agli articoli 75 e 76, se il debitore presenta requisiti dimensionali che eccedono i limiti di cui all'articolo 2, comma 1, lettera d), numeri 1), 2) e 3), se è già stato esdebitato nei cinque anni precedenti la domanda o ha già beneficiato dell'esdebitazione per due volte o se risultano commessi atti diretti a frodare le ragioni dei creditori. — _art. 77 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - I debitori di cui all'articolo 2, comma 1, lettera c), in stato di sovraindebitamento, escluso il consumatore, possono formulare ai creditori una proposta di concordato minore, quando consente di proseguire l'attività imprenditoriale o professionale. — _art. 74 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Fuori dai casi previsti dal comma 1, il concordato minore può essere proposto esclusivamente quando è previsto l'apporto di risorse esterne che incrementino in misura apprezzabile l'attivo disponibile al momento della presentazione della domanda . — _art. 74 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il debitore deve allegare alla domanda: a) il piano con i bilanci, le scritture contabili e fiscali obbligatorie, le dichiarazioni dei redditi, le dichiarazioni IRAP e le dichiarazioni annuali IVA concernenti i tre anni anteriori o gli ultimi esercizi precedenti se l'attività ha avuto minor durata; b) una relazione aggiornata sulla situazione economico-patrimoniale e finanziaria ; c) l'elenco di tutti i creditori, con le rispettive cause di prelazione e l'indicazione delle somme dovute. — _art. 75 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -82,3 +83,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14555/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14555/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

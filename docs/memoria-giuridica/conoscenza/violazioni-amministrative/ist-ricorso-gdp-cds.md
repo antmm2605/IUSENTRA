@@ -1,6 +1,6 @@
 # Opposizione al verbale davanti al giudice di pace (art. 204-bis cod. strada, art. 7 d.lgs. 150/2011)
 
-- ID: `ist-ricorso-gdp-cds` · materia: violazioni amministrative · revisione 8 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ricorso-gdp-cds` · materia: violazioni amministrative · revisione 9 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 204-bis d.lgs. 285/1992 (cod. strada), art. 7 d.lgs. 150/2011.
@@ -18,6 +18,7 @@
 
 ## Eccezioni e tranelli
 - Non pagare e non proporre ricorso al prefetto: l'opposizione al giudice di pace è ammessa se non è stato effettuato il pagamento in misura ridotta, ed è inammissibile se è stato presentato prima ricorso al prefetto. — _art. 204-bis d.lgs. 285/1992 (codice della strada); art. 7 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
+- art. 204-bis d.lgs. 285/1992 (cod. strada): Corte cost. n. 114/2004 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo». Il testo si legge con questa regola. — _art. 204-bis d.lgs. 285/1992 (cod. strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il ricorso è proposto, a pena di inammissibilità, entro trenta giorni dalla data di contestazione della violazione o di notificazione del verbale di accertamento, ovvero entro sessanta giorni se il ricorrente risiede all'estero e può essere depositato anche a mezzo del servizio postale. — _art. 7 d.lgs. 150/2011_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|15992/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|462/2006
 - r8 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

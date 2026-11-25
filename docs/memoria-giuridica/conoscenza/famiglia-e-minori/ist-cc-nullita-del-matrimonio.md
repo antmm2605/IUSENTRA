@@ -1,6 +1,6 @@
 # Nullità del matrimonio
 
-- ID: `ist-cc-nullita-del-matrimonio` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-nullita-del-matrimonio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 117 c.c., art. 119 c.c., art. 120 c.c., art. 122 c.c..
@@ -12,6 +12,7 @@
 - «Mia moglie mi ha nascosto prima del matrimonio una grave malattia.»
 
 ## Presupposti
+- L'azione non può essere proposta se vi è stata coabitazione per un anno dopo che il coniuge incapace ha recuperato la pienezza delle facoltà mentali . — _art. 120 c.c._ (ancora letterale trovata nel testo vigente)
 - Il coniuge può in qualunque tempo impugnare il matrimonio o l'unione civile tra persone dello stesso sesso dell'altro coniuge; se si oppone la nullità del primo matrimonio, tale questione deve essere preventivamente giudicata. — _art. 124 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il matrimonio è dichiarato nullo, gli effetti del matrimonio valido si producono, in favore dei coniugi, fino alla sentenza che pronunzia la nullità, quando i coniugi stessi lo hanno contratto in buona fede, oppure quando il loro consenso è stato estorto con violenza o determinato da timore di eccezionale gravità derivante da cause esterne agli sposi. Il matrimonio dichiarato nullo ha gli effetti del matrimonio valido rispetto ai figli. Se le condizioni indicate nel primo comma si verificano per uno solo dei coniugi, gli effetti valgono soltanto in favore di lui e dei figli. — _art. 128 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando le condizioni del matrimonio putativo si verificano rispetto ad ambedue i coniugi, il giudice può disporre a carico di uno di essi e per un periodo non superiore a tre anni l'obbligo di corrispondere somme periodiche di denaro, in proporzione alle sue sostanze, a favore dell'altro, ove questi non abbia adeguati redditi propri e non sia passato a nuove nozze. — _art. 129 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -86,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|329/2001, pronuncia:Corte di Cassazione — civile|12968/2025, pronuncia:Corte di Cassazione — civile|28955/2025
 - r3 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

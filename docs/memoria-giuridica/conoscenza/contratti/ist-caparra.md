@@ -1,7 +1,7 @@
 # Caparra confirmatoria e preliminare
 
-- ID: `ist-caparra` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-caparra` · materia: contratti · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1385 c.c., art. 1386 c.c., art. 1382 c.c., art. 1383 c.c..
 
@@ -12,6 +12,7 @@
 - «Nel contratto c'è una penale per il ritardo e il fornitore è in ritardo.»
 
 ## Presupposti
+- Il creditore non può domandare insieme la prestazione principale e la penale, se questa non è stata stipulata per il semplice ritardo. — _art. 1383 c.c._ (ancora letterale trovata nel testo vigente)
 - Se al momento della conclusione del contratto una parte dà all'altra, a titolo di caparra, una somma di danaro o una quantità di altre cose fungibili, la caparra, in caso di adempimento, deve essere restituita o imputata alla prestazione dovuta. — _art. 1385 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se nel contratto è stipulato il diritto di recesso per una o per entrambe le parti, la caparra ha la sola funzione di corrispettivo del recesso. — _art. 1386 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -26,17 +27,15 @@
 - Eccezione di inadempimento: nei contratti a prestazioni corrispettive ciascuno può rifiutarsi di adempiere se l'altro non adempie, ma non se il rifiuto è contrario alla buona fede. — _art. 1460 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il curatore, entro sessanta giorni dal deposito del decreto di esecutività dello stato passivo, presenta al giudice delegato una relazione particolareggiata in ordine al tempo e alle cause dell'insorgere della crisi e del manifestarsi dell'insolvenza del debitore, sulla diligenza spiegata dal debitore nell'esercizio dell'impresa, sulla responsabilità del debitore o di altri e su quanto può interessare anche ai fini delle indagini preliminari in sede penale. Il curatore allega alla relazione il bilancio dell'ultimo esercizio formato ai sensi dell'articolo 198, comma 2, nonché il rendiconto di gestione di cui all'articolo 2487-bis del codice civile, evidenziando le rettifiche apportate. — _art. 130 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Il conduttore deve esercitare il diritto di prelazione entro il termine di sessanta giorni dalla ricezione della comunicazione, con atto notificato al proprietario a mezzo di ufficiale giudiziario, offrendo condizioni uguali a quelle comunicategli. 21 Ove il diritto di prelazione sia esercitato, il versamento del prezzo di acquisto, salvo diversa condizione indicata nella comunicazione del locatore, deve essere effettuato entro il termine di trenta giorni decorrenti dal sessantesimo giorno successivo a quello dell'avvenuta notificazione della comunicazione da parte del proprietario, contestualmente alla stipulazione del contratto di compravendita o del contratto preliminare. — _art. 38 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se la parte che ha dato la caparra è inadempiente, l'altra può recedere dal contratto, ritenendo la caparra; se inadempiente è invece la parte che l'ha ricevuta, l'altra può recedere dal contratto ed esigere il doppio della caparra. — _art. 1385 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se però la parte che non è inadempiente preferisce domandare l'esecuzione o la risoluzione del contratto, il risarcimento del danno è regolato dalle norme generali. — _art. 1385 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -54,7 +53,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - la caparra confirmatoria. Nessun ricorso incidentale è stato spiegato dall’odiernacontroricorrente avverso le statuizioni con cui la Corte d’appelloha: A) escluso che vi fossero le condizioni per esercitare ilrecesso ex art. 1385 c.c., a cura dell’avente causa delpromissario acquirente (recte l’inadempimento grave imputabilea colpa del promittente alienante: Cass. — _Corte di Cassazione — civile, sez. 2, n. 29148/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il promissario acquirente versò unacaparra confirmatoria di euro 5.000,00 e, in seguito, due acconti percomplessivi euro 15.000,00; con lettera del 22 maggio 2013 esercitò ilrecesso ai sensi dell’art. 1385 c.c.Con ricorso ex art. — _Corte di Cassazione — civile, sez. 2, n. 27237/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Peraltro, la Corte distrettuale ha ritenuto anche che la somma di € 1.100,00 corrisposta dalla Turco nel maggio 2012 ha operato di fatto nel rapporto contrattuale come una caparra penitenziale ai sensi dell'art.1386 c.c., costituendo il corrispettivo del diritto di recedere dal contratto. — _Corte di Cassazione — civile, sez. 2, n. 5082/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In particolare, per quanto qui interessa, il Tribunale rilevava che il contratto preliminare stipulato dalle due società il 14.12.2011 prevedeva una caparra che, benché denominata “penitenziale”, era da considerarsi confirmatoria alla luce dell’assenza dei requisiti previsti dall'art. 1386 cod. civ., per cui la parte inadempiente, ossia la Città del Guercino s.r.l., era tenuta a corrispondere, in solido col suo socio accomandatario, Bonzagni Giancarlo, il doppio della stessa a favore della Global Solutions s.r.l., che era receduta dal preliminare dopo averla invano convocata davanti al notaio per la firma del rogito di compravendita. — _Corte di Cassazione — civile, sez. 2, n. 20435/2025_ (passaggio letto nel testo integrale della pronuncia)
 - dito che non rientravanel thema decidendum: al contrario, il giudice del merito ha ritenuto certoil controcredito risarcitorio opposto in compensazione in assenza dicontestazioni che non fossero pretestuose o infondate, sicché nonrisultava necessario «un accertamento che impedisse un simultaneusprocessus».Va peraltro considerato che, ai sensi dell’art. 1382 c.c., la funzione dellaclausola penale è proprio quella di predeterminare la prestazione dovuta incaso di inadempimento, e dunque di liquidare preventivamente la misuradel risarcimento, indipendentemente dalla prova del danno, il che induce aritenere irrilevante la natura risarcitoria del credito al fine di escludere icaratteri della liquidità dell’obb — _Corte di Cassazione — civile, sez. 2, n. 29183/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Haritenuto che l’art. 1383 c.c. vieti il solo cumulo fra la domanda dellaprestazione principale e la penale per l’inadempimento, non quello fra ladomanda di risoluzione e la penale per il ritardo. — _Corte di Cassazione — civile, sez. 2, n. 29190/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -64,9 +62,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Atto di citazione ordinario — `/template-atti?scheda=CIV_ORD_001`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Questione della regola caparra_confirmatoria non riportata (senza norma citata): «Manca l'importo della caparra: senza di esso non si calcolano domanda, valore e procedibilità.»
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 40367/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013, Corte di Cassazione — civile, sez. 2, n. 29190/2026, Corte di Cassazione — civile, sez. 3, n. 28146/2026.
+- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 1385 c.c. (Caparra confirmatoria) — testo vigente, aggiornamento archivio 29/04/2026, versione `3e763c13b54d075f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1385
@@ -84,11 +83,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 1460 c.c. (Eccezione d'inadempimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `4a69653223467c8c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1460
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
+- art. 38 l. 392/1978 (Diritto di prelazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `c76ddb6e6fa95ad4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art38
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
@@ -96,7 +92,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte di Cassazione — civile, sez. 2, n. 29148/2026 (testo integrale) — versione `ca593440a87857e7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229148O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27237/2026 (testo integrale) — versione `a6f22713cf9e86ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227237O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 5082/2026 (testo integrale) — versione `19f30448d074c830` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026205082S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 20435/2025 (testo integrale) — versione `994ae35b7244d514` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025220435O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29183/2026 (testo integrale) — versione `2f4ce2992fee2701` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229183O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29190/2026 (testo integrale) — versione `6b21e74a3141d02a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229190O&rows=1&wt=json
@@ -112,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20435/2025, pronuncia:Corte di Cassazione — civile|29183/2026, pronuncia:Corte di Cassazione — civile|29190/2026, pronuncia:Corte di Cassazione — civile|5082/2026, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|248/2013, pronuncia:Corte costituzionale|77/2014, pronuncia:Corte di Cassazione — penale|40367/2026
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:130, norma:l392:38, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|5082/2026

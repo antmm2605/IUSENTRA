@@ -1,7 +1,7 @@
 # Credito ai consumatori
 
-- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 385/1993 (TUB), art. 122 d.lgs. 385/1993 (TUB), art. 122-bis d.lgs. 385/1993 (TUB), art. 123 d.lgs. 385/1993 (TUB).
 
@@ -40,9 +40,8 @@
 - Il contratto è nullo se non contiene le informazioni essenziali ai sensi del comma 1 su: a) il tipo di contratto; b) le parti del contratto; c) l'importo totale del finanziamento e le condizioni di prelievo e di rimborso. — _art. 125-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - È ammessa, da parte del terzo, la prova contraria. — _art. 125-ter d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -91,11 +90,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 125-duodecies d.lgs. 385/1993 (TUB) (Educazione finanziaria) — testo vigente, aggiornamento archivio n.d., versione `c01771d48a8e45f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125duodecies
 - art. 125-terdecies d.lgs. 385/1993 (TUB) (Servizi di consulenza al debito) — testo vigente, aggiornamento archivio n.d., versione `d15e8e770dba363f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125terdecies
 - art. 126 d.lgs. 385/1993 (TUB) (Riservatezza delle informazioni) — testo vigente, aggiornamento archivio n.d., versione `1141bcedf0630ed2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art126
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
+- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - Corte di Cassazione — civile, sez. 1, n. 9543/2025 (testo integrale) — versione `55256bcf16be0600` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025109543O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 13328/2026 (testo integrale) — versione `e38f759dd8f8559c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113328O&rows=1&wt=json
 - Corte costituzionale, n. 263/2022 (testo integrale) — versione `cc1:b244529f1bc1` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/263
@@ -106,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13328/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9

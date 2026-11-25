@@ -1,7 +1,7 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..
 
@@ -26,7 +26,7 @@
 - Nell'ipotesi prevista dal terzo comma restano ferme per le parti le preclusioni maturate anteriormente alla chiamata in causa del terzo e i termini indicati dall'articolo 171-ter decorrono nuovamente rispetto all'udienza fissata per la citazione del terzo. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Alla chiamata di un terzo nel processo a norma dell'articolo 106, la parte provvede mediante citazione a comparire nell'udienza fissata dal giudice istruttore ai sensi del presente articolo, osservati i termini dell'articolo 163-bis. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,8 +56,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 25054/2026, Corte di Cassazione — civile, sez. 5, n. 24267/2026, Corte di Cassazione — civile, sez. 1, n. 22232/2026, Corte costituzionale, n. 67/2023, Corte di Cassazione — civile, sez. 2, n. 14117/2026, Corte costituzionale, n. 230/1998.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 267 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1cbdcbeadda51779` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art267!vig=2022-10-17
@@ -70,7 +71,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 271 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `ed2506effe638e0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art271!vig=2022-10-17
 - art. 271 c.p.c. (Costituzione del terzo chiamato) — testo vigente, aggiornamento archivio n.d., versione `7cd6dc703579e6a6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art271
 - art. 272 c.p.c. (Decisione delle questioni relative all'intervento) — testo vigente, aggiornamento archivio n.d., versione `33140eae26b1b6fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art272
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte costituzionale, n. 193/1983 (testo integrale) — versione `cc1:8e227ff428c9` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/193
 - Corte di Cassazione — civile, sez. 2, n. 14896/2026 (testo integrale) — versione `048485607f8ee1a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214896S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28017/2026 (testo integrale) — versione `02824f48feb0c25d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328017O&rows=1&wt=json
@@ -85,3 +85,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|117/2003, pronuncia:Corte di Cassazione — civile|25054/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323

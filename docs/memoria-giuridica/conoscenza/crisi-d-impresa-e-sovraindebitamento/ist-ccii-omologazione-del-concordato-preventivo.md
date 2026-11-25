@@ -1,6 +1,6 @@
 # Omologazione del concordato preventivo
 
-- ID: `ist-ccii-omologazione-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-omologazione-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 d.lgs. 14/2019 (CCII), art. 113 d.lgs. 14/2019 (CCII), art. 114 d.lgs. 14/2019 (CCII), art. 114-bis d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Dopo l'omologa la società non sta rispettando i pagamenti promessi ai creditori.»
 
 ## Presupposti
+- Si applicano ai liquidatori gli articoli 125, 126, 134, 135, 136, 137 e 231 in quanto compatibili e l'articolo 358. — _art. 114 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Il tribunale omologa il concordato verificati: a) la regolarità della procedura; b) l'esito della votazione; c) l'ammissibilità della proposta; d) la corretta formazione delle classi; e) la parità di trattamento dei creditori all'interno di ciascuna classe; f) in caso di concordato in continuità aziendale, che tutte le classi abbiano votato favorevolmente, che il piano non sia privo di ragionevoli prospettive di impedire o superare l'insolvenza e che eventuali nuovi finanziamenti siano necessari per l'attuazione del piano e non pregiudichino ingiustamente gli interessi dei creditori; g) in ogni altro caso, la fattibilità del piano, intesa come non manifesta inattitudine a raggiungere gli obiettivi prefissati. — _art. 112 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel concordato in continuità aziendale, se una o più classi sono dissenzienti il tribunale, su richiesta del debitore o, in caso di proposte concorrenti, con il suo consenso quando l'impresa non supera i requisiti di cui all'articolo 85, comma 3, secondo periodo, omologa altresì se ricorrono congiuntamente le seguenti condizioni: a) il valore di liquidazione, come definito dall'articolo 87, comma 1, lettera c), è distribuito nel rispetto della graduazione delle cause legittime di prelazione; b) il valore eccedente quello di liquidazione è distribuito in modo tale che i crediti inclusi nelle classi dissenzienti ricevano complessivamente un trattamento almeno pari a quello delle classi dello stesso grado e più favorevole rispetto a quello delle classi di grado inferiore fermo restando quanto previsto dall'articolo 84, comma 7; c) nessun creditore riceve più dell'importo del proprio credito — _art. 112 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - La procedura di concordato preventivo si chiude con la sentenza di omologazione ai sensi dell'articolo. — _art. 113 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -81,3 +82,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

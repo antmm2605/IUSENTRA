@@ -1,7 +1,7 @@
 # Condizione nel contratto
 
-- ID: `ist-cc-condizione-nel-contratto` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-condizione-nel-contratto` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1353 c.c., art. 1354 c.c., art. 1355 c.c., art. 1356 c.c..
 
@@ -12,6 +12,7 @@
 - «Il contratto dice che pagherò solo se lo vorrò io: è valido?»
 
 ## Presupposti
+- La condizione si considera avverata qualora sia mancata per causa imputabile alla parte che aveva interesse contrario all'avveramento di essa. — _art. 1359 c.c._ (ancora letterale trovata nel testo vigente)
 - La condizione impossibile rende nullo il contratto se è sospensiva; se è risolutiva, si ha come non apposta. — _art. 1354 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la condizione illecita o impossibile è apposta a un patto singolo del contratto, si osservano, riguardo all'efficacia del patto, le disposizioni dei commi precedenti, fermo quanto è disposto dall'art. 1419. — _art. 1354 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In pendenza della condizione sospensiva l'acquirente di un diritto può compiere atti conservativi. — _art. 1356 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -22,8 +23,7 @@
 - Se però la condizione risolutiva è apposta a un contratto ad esecuzione continuata o periodica, l'avveramento di essa, in mancanza di patto contrario, non ha effetto riguardo alle prestazioni già eseguite. — _art. 1360 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Le parti possono subordinare l'efficacia o la risoluzione del contratto o di un singolo patto a un avvenimento futuro e incerto. — _art. 1353 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,9 +32,7 @@
 - Gli effetti dell'avveramento della condizione retroagiscono al tempo in cui è stato concluso il contratto, salvo che, per volontà delle parti o per la natura del rapporto, gli effetti del contratto o della risoluzione debbano essere riportati a un momento diverso. — _art. 1360 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,7 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28859/2026, Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 3, n. 28400/2026, Corte di Cassazione — civile, sez. L, n. 29294/2026, Corte di Cassazione — civile, sez. L, n. 24072/2026.
 
 ## Fonti con versione
@@ -71,13 +69,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1359 c.c. (Avveramento della condizione) — testo vigente, aggiornamento archivio n.d., versione `7b66fb7b36df92e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1359
 - art. 1360 c.c. (Retroattività della condizione) — testo vigente, aggiornamento archivio n.d., versione `21e7232195a12052` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1360
 - art. 1361 c.c. (Atti di amministrazione) — testo vigente, aggiornamento archivio n.d., versione `c12e73110a1dcce9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1361
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 226/1984 (testo integrale) — versione `cc1:15ea8b42b620` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/226
 - Corte di Cassazione — civile, sez. 2, n. 20987/2026 (testo integrale) — versione `b806a22931eec698` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220987O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 11285/2026 (testo integrale) — versione `f7daf16279d26e78` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L11285O&rows=1&wt=json
@@ -90,3 +81,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28259/2026, pronuncia:Corte di Cassazione — civile|28666/2026, pronuncia:Corte di Cassazione — civile|28400/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|28859/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

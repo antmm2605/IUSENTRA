@@ -1,7 +1,7 @@
 # Azione di reintegrazione (spoglio)
 
-- ID: `ist-reintegrazione` · materia: possessorio · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reintegrazione` · materia: possessorio · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per reintegrazione nel possesso al tribunale del luogo.
 
@@ -51,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 2, n. 27611/2026, Corte costituzionale, n. 51/2003, Corte costituzionale, n. 83/2001, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — penale, sez. 6, n. 25546/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1168 c.c. (Azione di reintegrazione) — testo vigente, aggiornamento archivio n.d., versione `860ba041b499fa91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1168
@@ -68,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|28542/2026, pronuncia:Corte costituzionale|51/2003, pronuncia:Corte costituzionale|83/2001, pronuncia:Corte di Cassazione — civile|28294/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27611/2026, pronuncia:Corte di Cassazione — civile|28542/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

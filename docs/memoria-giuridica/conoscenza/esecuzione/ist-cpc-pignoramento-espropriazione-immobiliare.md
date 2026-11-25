@@ -1,7 +1,7 @@
 # Pignoramento (espropriazione immobiliare)
 
-- ID: `ist-cpc-pignoramento-espropriazione-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-pignoramento-espropriazione-immobiliare` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 555 c.p.c., art. 556 c.p.c., art. 557 c.p.c., art. 558 c.p.c..
 
@@ -26,7 +26,7 @@
 - Salvo che la sostituzione nella custodia non abbia alcuna utilità ai fini della conservazione o della amministrazione del bene o per la vendita, il giudice dell'esecuzione, con provvedimento non impugnabile emesso entro quindici giorni dal deposito della documentazione di cui all'articolo 567, secondo comma, contestualmente alla nomina dell'esperto di cui all'articolo 569, nomina custode giudiziario dei beni pignorati una persona inserita nell'elenco di cui all'articolo 179-ter delle disposizioni di attuazione del presente codice o l'istituto di cui al primo comma dell'articolo 534. — _art. 559 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Nell'ipotesi di cui al terzo comma, il custode giudiziario ha il dovere di vigilare affinchè il debitore e il nucleo familiare conservino il bene pignorato con la diligenza del buon padre di famiglia e ne mantengano e tutelino l'integrità. Il custode giudiziario provvede altresì, previa autorizzazione del giudice dell'esecuzione, alla amministrazione e alla gestione dell'immobile pignorato ed esercita le azioni previste dalla legge e occorrenti per conseguirne la disponibilità. Il debitore deve consentire, in accordo con il custode, che l'immobile sia visitato da potenziali acquirenti, secondo le modalità stabilite con ordinanza del giudice dell'esecuzione. — _art. 560 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,8 +55,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12863/2026, Corte di Cassazione — civile, sez. 3, n. 2679/2026, Corte di Cassazione — civile, sez. 3, n. 15153/2025, Corte di Cassazione — civile, sez. 3, n. 24819/2023, Corte di Cassazione — civile, sez. 3, n. 25905/2026, Corte di Cassazione — civile, sez. 3, n. 25966/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 555 c.p.c. (Forma del pignoramento immobiliare) — testo vigente, aggiornamento archivio n.d., versione `c9fd4f7925e6b374` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art555
@@ -69,7 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 560 c.p.c. (Modo della custodia) — testo vigente, aggiornamento archivio n.d., versione `6dff4d8af39483ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art560
 - art. 561 c.p.c. (Pignoramento successivo) — testo vigente, aggiornamento archivio n.d., versione `9addfb048664f53a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art561
 - art. 562 c.p.c. (Inefficacia del pignoramento e cancellazione della trascrizione) — testo vigente, aggiornamento archivio n.d., versione `550310c489972d3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art562
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte di Cassazione — civile, sez. 3, n. 13093/2026 (testo integrale) — versione `7c8ed46de39c5638` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313093O&rows=1&wt=json
 - Corte costituzionale, n. 87/2022 (testo integrale) — versione `cc1:2bb00af69685` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/87
 - Corte costituzionale, n. 213/2021 (testo integrale) — versione `cc1:6b1ccac4afa5` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/213
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14200/2026, pronuncia:Corte di Cassazione — civile|32817/2025, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|2679/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615

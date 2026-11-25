@@ -1,6 +1,6 @@
 # Pignoramento mobiliare presso il debitore
 
-- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'ufficiale giudiziario di pignoramento mobiliare, poi iscrizione a ruolo e istanza di vendita.
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14384/2025, pronuncia:Corte di Cassazione — civile|27069/2026, pronuncia:Corte di Cassazione — penale|25015/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte di Cassazione — civile|14384/2025, pronuncia:Corte di Cassazione — penale|25015/2026
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

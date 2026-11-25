@@ -1,7 +1,7 @@
 # Revocazione delle disposizioni testamentarie
 
-- ID: `ist-cc-revocazione-delle-disposizioni-testamentarie` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-revocazione-delle-disposizioni-testamentarie` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 679 c.c., art. 680 c.c., art. 681 c.c., art. 682 c.c..
 
@@ -12,6 +12,7 @@
 - «Il testamento è stato trovato strappato: significa che la nonna l'aveva revocato?»
 
 ## Presupposti
+- Il testamento olografo distrutto, lacerato o cancellato, in tutto o in parte, si considera in tutto o in parte revocato, a meno che si provi che fu distrutto, lacerato o cancellato da persona diversa dal testatore, ovvero si provi che il testatore non ebbe l'intenzione di revocarlo. — _art. 684 c.c._ (ancora letterale trovata nel testo vigente)
 - Lo stesso avviene se il testatore ha trasformato la cosa legata in un'altra, in guisa che quella abbia perduto la precedente forma e la primitiva denominazione. — _art. 686 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se i figli o discendenti non vengono alla successione e non si fa luogo a rappresentazione, la disposizione ha il suo effetto. — _art. 687 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -19,8 +20,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
+- In caso di eccezionale e motivata urgenza, il presidente del tribunale, omessa la convocazione della società convenuta, provvede sull'istanza con decreto motivato, che deve altresì contenere la designazione del giudice per la trattazione della causa di merito e la fissazione, davanti al giudice designato, entro quindici giorni, dell'udienza per la conferma, modifica o revoca dei provvedimenti emanati con il decreto, nonché la fissazione del termine per la notificazione alla controparte del ricorso e del decreto. — _art. 2378 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Non si può in alcun modo rinunziare alla facoltà di revocare o mutare le disposizioni testamentarie: ogni clausola o condizione contraria non ha effetto. — _art. 679 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -30,9 +31,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il testamento posteriore, che non revoca in modo espresso i precedenti, annulla in questi soltanto le disposizioni che sono con esso incompatibili. — _art. 682 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -69,13 +68,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 685 c.c. (Effetti del ritiro del testamento segreto) — testo vigente, aggiornamento archivio n.d., versione `df54b77917863f83` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art685
 - art. 686 c.c. (Alienazione e trasformazione della cosa legata) — testo vigente, aggiornamento archivio n.d., versione `2cb46f049935a1e6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art686
 - art. 687 c.c. (Revocazione per sopravvenienza di figli) — testo vigente, aggiornamento archivio n.d., versione `6e155164915cd462` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art687
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
+- art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - Corte di Cassazione — civile, sez. 2, n. 32855/2022 (testo integrale) — versione `825d29ebb6d0d436` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022232855S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 14063/2025 (testo integrale) — versione `195dd7b4540525eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025514063S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 18007/2026 (testo integrale) — versione `517993e6fd7ae88f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218007S&rows=1&wt=json
@@ -86,3 +81,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15785/2026, pronuncia:Corte di Cassazione — civile|16916/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cc:2957, norma:cpc:22, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

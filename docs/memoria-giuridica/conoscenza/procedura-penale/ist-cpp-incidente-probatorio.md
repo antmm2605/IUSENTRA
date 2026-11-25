@@ -1,6 +1,6 @@
 # Incidente probatorio
 
-- ID: `ist-cpp-incidente-probatorio` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-incidente-probatorio` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.p., art. 393 c.p.p., art. 394 c.p.p., art. 395 c.p.p..
@@ -12,6 +12,7 @@
 - «Sono la persona offesa e voglio chiedere che la prova venga assunta subito.»
 
 ## Presupposti
+- Il pubblico ministero può chiedere che il giudice disponga il differimento dell'incidente probatorio richiesto dalla persona sottoposta alle indagini quando la sua esecuzione pregiudicherebbe uno o più atti di indagine preliminare. — _art. 397 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il pubblico ministero e la persona sottoposta alle indagini possono altresì chiedere una perizia che, se fosse disposta nel dibattimento, ne potrebbe determinare una sospensione superiore a sessanta giorni ovvero che comporti l'esecuzione di accertamenti o prelievi su persona vivente previsti dall'articolo 224-bis. — _art. 392 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La richiesta è presentata entro i termini per la conclusione delle indagini preliminari e comunque in tempo sufficiente per l'assunzione della prova prima della scadenza dei medesimi termini e indica: a) la prova da assumere, i fatti che ne costituiscono l'oggetto e le ragioni della sua rilevanza per la decisione dibattimentale; b) le persone nei confronti delle quali si procede per i fatti oggetto della prova; c) le circostanze che, a norma dell'articolo 392, rendono la prova non rinviabile al dibattimento. — _art. 393 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice provvede con decreto motivato, concedendo la proroga per il tempo indispensabile all'assunzione della prova quando risulta che la richiesta di incidente probatorio non avrebbe potuto essere formulata anteriormente. — _art. 393 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -90,3 +91,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|153/1991, pronuncia:Corte costituzionale|565/1990, pronuncia:Corte di Cassazione — civile|1618/2024, pronuncia:Corte costituzionale|106/2009, pronuncia:Corte costituzionale|218/2020, pronuncia:Corte di Cassazione — penale|31844/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

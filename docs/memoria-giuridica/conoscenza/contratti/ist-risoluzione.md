@@ -1,7 +1,7 @@
 # Risoluzione per inadempimento
 
-- ID: `ist-risoluzione` · materia: contratti · revisione 13 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-risoluzione` · materia: contratti · revisione 14 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda giudiziale di risoluzione per inadempimento con risarcimento del danno (o diffida ad adempiere prima).
 
@@ -35,9 +35,7 @@
 - La risoluzione ha effetto retroattivo (salvo i contratti a esecuzione continuata o periodica per le prestazioni già eseguite) e non pregiudica i diritti acquistati dai terzi. — _art. 1458 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -59,7 +57,6 @@
 - il rigetto della domanda espiegando domanda riconvenzionale per ottenere, a sua volta, larisoluzione del contratto per inadempimento del Calabrò.Il Tribunale respinse entrambe le domande; tuttavia, poiché lascelta risolutoria di entrambi i contraenti rendeva impossibile dareesecuzione al contratto, ne pronunziò comunque la risoluzione aisensi dell’art. 1453, secondo comma, c.c.Condannò quindi Francesco Mudanò a restituire al promissarioacquirente la somma ricevuta a titolo di caparra e a rimborsargli unaparte della somma che questi aveva anticipato per l’acquisto e laposa in opera di materiali.2. — _Corte di Cassazione — civile, sez. 2, n. 29536/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Tuttavia, poiché la legge lo prevede anche per fatti suscettibili di evidenziare inadempimenti della stazione appaltante e questi ultimi, ove di non scarsa importanza, giustificherebbero comunque pretese anche risarcitorie, ex art. 1453 del codice civile, a prescindere dall'apposizione di riserve (ex multis, Corte di cassazione, terza sezione civile, ordinanza 6 maggio 2020, n. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia)
 - 148/1931, ma non lalesione dell’interesse del datore di lavoro ad avere collaboratoridi cui fidarsi, lesione che può integrare un grave inadempimentoai sensi dell’art. 1455 c.c. e giustificare così il recesso per giustacausa ex art. — _Corte di Cassazione — civile, sez. L, n. 29435/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pettasse alla conduttrice, essendo ilrapporto cessato per effetto della disdetta intimata dalla locatrice.Rigettò le domande relative ai canoni, risultati pagati, e alrisarcimento dei danni; accolse invece quella relativa agli onericondominiali per € 23.418,92 e, reputando il relativo inadempimentograve, dichiarò risolto il contratto ai sensi dell'art. 1455 c.c.,condannando Vuerre al pagamento di detta somma.3. — _Corte di Cassazione — civile, sez. 3, n. 28983/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 46 del 2024), e che trova un riscontro positivo anche nella disciplina civilistica dell'inadempimento, il quale, per essere rilevante al fine della risoluzione del rapporto, non deve essere di scarsa importanza, come previsto in generale dall'art. 1455 cod. civ. Nella fattispecie in esame, non è in discussione l'applicazione di tale principio, né è dubbio che la sua violazione comporti che la causa del recesso datoriale non sia "giusta" (art. — _Corte costituzionale, n. 129/2024_ (passaggio letto nel testo integrale della pronuncia)
 - All'interno del generale sistema delineato dal codice civile, la parte adempiente può ottenere la risoluzione del contratto solo ove l'inadempimento dell'altra parte sia grave, ossia non abbia scarsa importanza, secondo quanto disposto dall'art. 1455 cod. civ. L'azione, infatti, può essere accolta dal giudice con la pronuncia (di natura costitutiva, non dichiarativa) di risoluzione del contratto, sempre che l'inadempimento non abbia «scarsa importanza, avuto riguardo all'interesse dell'altra». — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
 
@@ -70,6 +67,8 @@
 ## Limiti e lacune dichiarate
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29257/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 281/2004, Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29311/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013.
+- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1453 c.c. (Risolubilità del contratto per inadempimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `8e702835c384a338` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1453
@@ -91,11 +90,7 @@
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
@@ -105,7 +100,6 @@
 - Corte di Cassazione — civile, sez. 2, n. 29536/2026 (testo integrale) — versione `08fbbe15bd85f305` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229536O&rows=1&wt=json
 - Corte costituzionale, n. 109/2021 (testo integrale) — versione `cc1:b07a53fc6d07` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/109
 - Corte di Cassazione — civile, sez. L, n. 29435/2026 (testo integrale) — versione `dbe2eb1730d4436f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29435O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28983/2026 (testo integrale) — versione `dd7fa92931680ca5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328983O&rows=1&wt=json
 - Corte costituzionale, n. 129/2024 (testo integrale) — versione `cc1:69168f5f05f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/129
 - Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
 
@@ -123,3 +117,4 @@
 - r11 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|129/2024, pronuncia:Corte di Cassazione — civile|28983/2026, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte costituzionale|281/2004, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte di Cassazione — civile|29413/2026
 - r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29257/2026
 - r13 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|28983/2026

@@ -150,7 +150,8 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
 
 
 # --------------------------------------------------------------------------------------------- viste Markdown
-_STATI = {"verificata": "verificata", "completa_norme_generali": "completa con norme generali", "lacune": "lacune",
+_STATI = {"verificata": "verificata", "verificata_norma_generale": "verificata (norma generale)",
+          "completa_norme_generali": "completa con norme generali", "lacune": "lacune",
           "da_riesaminare": "da riesaminare"}
 
 

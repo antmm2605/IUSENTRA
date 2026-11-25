@@ -1,7 +1,7 @@
 # Querela di falso
 
-- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
 
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- All'esito degli approfondimenti condotti ai sensi del primo periodo, l'impresa può non formulare offerta di risarcimento, qualora, entro il termine di cui al terzo periodo, presenti querela, nelle ipotesi in cui e` prevista, informandone contestualmente l'assicurato nella comunicazione concernente le determinazioni conclusive in merito alla richiesta di risarcimento di cui al medesimo terzo periodo; in tal caso i termini di cui ai commi 1 e 2 sono sospesi e il termine per la presentazione della querela, di cui all'articolo 124, primo comma, del codice penale, decorre dallo spirare del termine di trenta giorni entro il quale l'impresa comunica al danneggiato le sue determinazioni conclusive. — _art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. 173 Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 24745/2026, Corte di Cassazione — civile, sez. 2, n. 11837/2026, Corte di Cassazione — civile, sez. 1, n. 25713/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 221 c.p.c. (Modo di proposizione e contenuto della querela) — testo vigente, aggiornamento archivio n.d., versione `55a4546d7a92e54e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art221
@@ -65,7 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 226 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `6b481c746b2b7416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226!vig=2022-10-17
 - art. 226 c.p.c. (Contenuto della sentenza) — testo vigente, aggiornamento archivio n.d., versione `9dd55fb5d5a62a3f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226
 - art. 227 c.p.c. (Esecuzione della sentenza che ha pronunciato sulla querela) — testo vigente, aggiornamento archivio n.d., versione `4de98b6d2ee8b47f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art227
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
 - Corte di Cassazione — civile, sez. 2, n. 25658/2026 (testo integrale) — versione `8937838e8f44ec72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225658O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 20134/2026 (testo integrale) — versione `48380ec4e50d41cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20134O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 12254/2026 (testo integrale) — versione `159d8519dc7fd8d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212254I&rows=1&wt=json
@@ -79,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|6474/2026, pronuncia:Corte di Cassazione — civile|11837/2026, pronuncia:Corte di Cassazione — civile|29502/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|24745/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs209:148, norma:cpc:152

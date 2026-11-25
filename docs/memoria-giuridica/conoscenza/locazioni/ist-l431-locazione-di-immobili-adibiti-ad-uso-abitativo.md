@@ -1,7 +1,7 @@
 # Locazione di immobili adibiti ad uso abitativo
 
-- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 431/1998, art. 2 l. 431/1998, art. 3 l. 431/1998.
 
@@ -12,6 +12,7 @@
 - «Voglio rientrare nell'appartamento che ho affittato per farci vivere mia figlia.»
 
 ## Presupposti
+- In mancanza di risposta o di accordo il contratto si intenderà scaduto alla data di cessazione della locazione. — _art. 2 l. 431/1998_ (ancora letterale trovata nel testo vigente)
 - I contratti di locazione di immobili adibiti ad uso abitativo, di seguito denominati "contratti di locazione", sono stipulati o rinnovati, successivamente alla data di entrata in vigore della presente legge, ai sensi dei commi 1 e 3 dell'articolo 2. — _art. 1 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Alla prima scadenza dei contratti stipulati ai sensi del comma 1 dell'articolo 2 e alla prima scadenza dei contratti stipulati ai sensi del comma 3 del medesimo articolo, il locatore può avvalersi della facoltà di diniego del rinnovo del contratto, dandone comunicazione al conduttore con preavviso di almeno sei mesi, per i seguenti motivi: a) quando il locatore intenda destinare l'immobile ad uso abitativo, commerciale, artigianale o professionale proprio, del coniuge, dei genitori, dei figli o dei parenti entro il secondo grado; b) quando il locatore, persona giuridica, società o ente pubblico o comunque con finalità pubbliche, sociali, mutualistiche, cooper- ative, assistenziali, culturali o di culto intenda destinare l'immobile all'esercizio delle attività dirette a perseguire le predette finalità ed offra al conduttore altro immobile idoneo e di cui il locatore abbia la piena disponi — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -36,7 +37,8 @@
 - Qualora il locatore abbia riacquistato la disponibilità dell'alloggio a seguito di illegittimo esercizio della facoltà di disdetta ai sensi del presente articolo, il locatore stesso è tenuto a corrispondere un risarcimento al conduttore da determinare in misura non inferiore a trentasei mensilità dell'ultimo canone di locazione percepito. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -67,7 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1 l. 431/1998 (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `ba0c3f7ca5647850` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art1
 - art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
 - art. 3 l. 431/1998 (Disdetta del contratto da parte del locatore e recesso del conduttore) — testo vigente, aggiornamento archivio n.d., versione `388fb1babc9cbc46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art3
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 3, n. 9749/2026 (testo integrale) — versione `e733c4ed4fc0e253` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309749O&rows=1&wt=json
 - Corte costituzionale, n. 186/2025 (testo integrale) — versione `cc1:2c7d7a312eaf` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/186
 - Corte costituzionale, n. 87/2017 (testo integrale) — versione `cc1:d03476b10f12` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/87
@@ -80,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte costituzionale|166/2018, pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|10834/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|166/2018, pronuncia:Corte di Cassazione — civile|28961/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis

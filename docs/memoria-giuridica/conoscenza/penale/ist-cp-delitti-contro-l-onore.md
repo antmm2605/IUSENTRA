@@ -1,7 +1,7 @@
 # Delitti contro l'onore
 
-- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 595 c.p., art. 596 c.p., art. 596-bis c.p., art. 597 c.p..
 
@@ -16,21 +16,21 @@
 - Se l'offesa è recata col mezzo della stampa o con qualsiasi altro mezzo di pubblicità, ovvero in atto pubblico, la pena è della reclusione da sei mesi a tre anni o della multa non inferiore a lire cinquemila. — _art. 595 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'offesa è recata a un Corpo politico, amministrativo o giudiziario, o ad una sua rappresentanza, o ad una Autorità costituita in collegio, le pene sono aumentate. — _art. 595 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il colpevole dal delitto previsto dall'articolo precedente non è ammesso a provare, a sua discolpa, la verità o la notorietà del fatto attribuito alla persona offesa. — _art. 596 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 595 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- il diritto di querela non può essere esercitato, decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 595 c.p.: pena massima di 2 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 595 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se la persona offesa muore prima che sia decorso il termine per proporre la querela, o se si tratta di offesa alla memoria di un defunto, possono proporre querela i prossimi congiunti, l'adottante e l'adottato. — _art. 597 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, pronunciando nella causa, può, oltre ai provvedimenti disciplinari, ordinare la soppressione o la cancellazione, in tutto o in parte, delle scritture offensive, e assegnare alla persona offesa una somma a titolo di risarcimento del danno non patrimoniale. — _art. 598 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 595 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 2 anni. — _art. 33-ter c.p.p.; art. 595 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 595 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p.; art. 595 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -65,10 +65,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 597 c.p. (Querela della persona offesa) — testo vigente, aggiornamento archivio 16/07/2026, versione `c8e2739b3a033149` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art597
 - art. 598 c.p. (Offese in scritti e discorsi pronunciati dinanzi alle Autorità giudiziarie o amministrative) — testo vigente, aggiornamento archivio n.d., versione `1cb1b57d97b43be7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art598
 - art. 599 c.p. (Provocazione) — testo vigente, aggiornamento archivio n.d., versione `298479d3a2bea934` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art599
+- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 5, n. 40463/2026 (testo integrale) — versione `4765295fa446964c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540463S&rows=1&wt=json
 - Corte costituzionale, n. 37/2024 (testo integrale) — versione `cc1:960d13168532` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/37
 - Corte di Cassazione — penale, sez. 5, n. 4263/2026 (testo integrale) — versione `a9a949cf44886021` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026504263S&rows=1&wt=json
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|273/2009, pronuncia:Corte costituzionale|824/1988, pronuncia:Corte costituzionale|86/1974, pronuncia:Corte di Cassazione — penale|27260/2025, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|181/2026, pronuncia:Corte di Cassazione — penale|38953/2026, pronuncia:Corte di Cassazione — penale|39419/2026
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|4263/2026, pronuncia:Corte costituzionale|824/1988
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6

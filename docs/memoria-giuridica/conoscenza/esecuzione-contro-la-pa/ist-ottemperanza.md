@@ -1,6 +1,6 @@
 # Giudizio di ottemperanza
 
-- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 6 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 7 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per l'ottemperanza al giudice amministrativo, con nomina eventuale di un commissario ad acta.
@@ -12,6 +12,7 @@
 - «L'ente ha emesso un nuovo atto che di fatto ignora quello che ha deciso il giudice.»
 
 ## Presupposti
+- L'azione di ottemperanza può essere proposta per conseguire l'attuazione: a) delle sentenze del giudice amministrativo passate in giudicato; b) delle sentenze esecutive e degli altri provvedimenti esecutivi del giudice amministrativo; c) delle sentenze passate in giudicato e degli altri provvedimenti ad esse equiparati del giudice ordinario, al fine di ottenere l'adempimento dell'obbligo della pubblica amministrazione di conformarsi, per quanto riguarda il caso deciso, al giudicato; d) delle sentenze passate in giudicato e degli altri provvedimenti ad esse equiparati per i quali non sia previsto il rimedio dell'ottemperanza, al fine di ottenere l'adempimento dell'obbligo della pubblica amministrazione di conformarsi alla decisione; e) dei lodi arbitrali esecutivi divenuti inoppugnabili al fine di ottenere l'adempimento dell'obbligo della pubblica amministrazione di conformarsi, per quant — _art. 112 c.p.a._ (ancora letterale trovata nel testo vigente)
 - I provvedimenti del giudice amministrativo devono essere eseguiti dalla pubblica amministrazione e dalle altre parti. — _art. 112 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se è chiesta l'esecuzione di un'ordinanza il giudice provvede con ordinanza. — _art. 114 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -26,7 +27,7 @@
 - L'ottemperanza si può chiedere per le sentenze del giudice amministrativo passate in giudicato o esecutive e per le sentenze del giudice ordinario passate in giudicato e i provvedimenti equiparati, per ottenere che l'amministrazione si conformi. — _art. 112 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il ricorso si notifica all'amministrazione e alle altre parti del giudizio, anche senza diffida; con esso si deposita il provvedimento con la prova del passaggio in giudicato. L'azione si prescrive in dieci anni dal giudicato. — _art. 114 c.p.a._ (ancora letterale trovata nel testo vigente)
@@ -70,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:Corte costituzionale|173/2013, pronuncia:Corte di Cassazione — civile|16392/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

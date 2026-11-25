@@ -1,6 +1,6 @@
 # Ricorso al giudice per violazione dei dati personali
 
-- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale (rito del lavoro) del luogo del titolare o dell'interessato.
@@ -12,6 +12,7 @@
 - «Il Garante ha deciso sul mio reclamo e non sono d'accordo con la decisione.»
 
 ## Presupposti
+- Chiunque subisca un danno materiale o immateriale causato da una violazione del presente regolamento ha il diritto di ottenere il risarcimento del danno dal titolare del trattamento o dal responsabile del trattamento. — _art. 82 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
 - Fatto salvo ogni altro ricorso amministrativo o extragiudiziale disponibile, compreso il diritto di proporre reclamo a un'autorità di controllo ai sensi dell'articolo 77, ogni interessato ha il diritto di proporre un ricorso giurisdizionale effettivo qualora ritenga che i diritti di cui gode a norma del presente regolamento siano stati violati a seguito di un trattamento. — _art. 79 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
 - Un responsabile del trattamento risponde per il danno causato dal trattamento solo se non ha adempiuto gli obblighi del presente regolamento specificatamente diretti ai responsabili del trattamento o ha agito in modo difforme o contrario rispetto alle legittime istruzioni del titolare del trattamento. — _art. 82 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -70,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|13531/2026, pronuncia:Corte di Cassazione — civile|14385/2024
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

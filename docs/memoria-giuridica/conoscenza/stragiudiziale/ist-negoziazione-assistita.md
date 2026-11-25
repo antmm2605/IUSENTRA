@@ -1,7 +1,7 @@
 # Negoziazione assistita (d.l. 132/2014)
 
-- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** invito a stipulare la convenzione di negoziazione assistita firmato dall'avvocato.
 
@@ -24,14 +24,11 @@
 - Quando l'esperimento del procedimento di negoziazione assistita è condizione di procedibilità della domanda giudiziale la condizione si considera avverata se l'invito non è seguito da adesione o è seguito da rifiuto entro trenta giorni dalla sua ricezione ovvero quando è decorso il periodo di tempo di cui all'articolo 2, comma 2, lettera a). — _art. 3 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Negoziazione assistita obbligatoria: è una domanda di pagamento a qualsiasi titolo di somme non eccedenti € 50.000. Prima della causa va inviato l'invito alla convenzione di negoziazione assistita; la condizione si considera avverata se l'invito non è seguito da adesione o è seguito da rifiuto entro trenta giorni dalla ricezione. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 - L'invito indica l'oggetto e avverte che la mancata risposta entro trenta giorni o il rifiuto possono essere valutati dal giudice ai fini delle spese e della provvisoria esecuzione. — _art. 4 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 - Nelle controversie di lavoro la negoziazione assistita è possibile ma non è condizione di procedibilità. — _art. 2-ter d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte di Cassazione — civile, sez. 3, n. 3268/2026, Corte di Cassazione — civile, sez. 2, n. 12531/2023, Corte di Cassazione — civile, sez. 3, n. 29672/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 2 d.l. 132/2014 (Convenzione di negoziazione assistita) — testo vigente, aggiornamento archivio n.d., versione `b36262dd59e294b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art2
@@ -69,11 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 d.l. 132/2014 (Non accettazione dell'invito) — testo vigente, aggiornamento archivio n.d., versione `18d82d2c7a37c0a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art4
 - art. 2-ter d.l. 132/2014 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 2-ter d.l. 132/2014 (Negoziazione assistita nelle controversie di lavoro) — testo vigente, aggiornamento archivio n.d., versione `7db2b670f7d4ff6f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art2ter
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
 - Corte di Cassazione — civile, sez. 3, n. 2345/2026 (testo integrale) — versione `e3491765214c5396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302345O&rows=1&wt=json
 - Corte costituzionale, n. 133/2016 (testo integrale) — versione `cc1:1f14282c367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/133
@@ -90,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte di Cassazione — civile|3888/2023, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26412/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3268/2026
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9

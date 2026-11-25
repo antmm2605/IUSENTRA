@@ -1,7 +1,7 @@
 # Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)
 
-- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 14/2019 (CCII), art. 28 d.lgs. 14/2019 (CCII), art. 29 d.lgs. 14/2019 (CCII), art. 30 d.lgs. 14/2019 (CCII).
 
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Nei giudizi che derivano dall'apertura delle procedure di liquidazione promossi innanzi al tribunale incompetente, il giudice, anche d'ufficio, assegna alle parti un termine di non oltre trenta giorni per la riassunzione della causa davanti al giudice competente ai sensi dell' articolo 50 del codice di procedura civile e ordina la cancellazione della causa dal ruolo. — _art. 32 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Contro la sentenza del tribunale che pronuncia sull'omologazione del concordato preventivo, del piano di ristrutturazione soggetto a omologazione o degli accordi di ristrutturazione oppure dispone l'apertura della liquidazione giudiziale le parti possono proporre reclamo. — _art. 51 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Per i procedimenti di accesso a uno strumento di regolazione della crisi e dell'insolvenza o a una procedura di insolvenza e le controversie che ne derivano relativi alle imprese assoggettabili ad amministrazione straordinaria e ai gruppi di imprese di rilevante dimensione è competente il tribunale sede delle sezioni specializzate in materia di imprese di cui all' articolo 1 del decreto legislativo 27 giugno 2003, n. 168 . Il tribunale sede della sezione specializzata in materia di imprese è individuato a norma dell' articolo 4 del decreto legislativo 27 giugno 2003, n. 168 , avuto riguardo al luogo in cui il debitore ha il centro degli interessi principali. — _art. 27 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,8 +54,9 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21731/2025, Corte di Cassazione — civile, sez. 3, n. 21833/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
@@ -64,10 +65,10 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 30 d.lgs. 14/2019 (CCII) (Conflitto positivo di competenza) — testo vigente, aggiornamento archivio 21/11/2026, versione `bc65bc5c83c71f23` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art30
 - art. 31 d.lgs. 14/2019 (CCII) (Salvezza degli effetti) — testo vigente, aggiornamento archivio 21/11/2026, versione `508efd2336894150` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art31
 - art. 32 d.lgs. 14/2019 (CCII) (Competenza sulle azioni che derivano dall'apertura delle procedure di liquidazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `fd2cbbd6e78868b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art32
-- art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:51

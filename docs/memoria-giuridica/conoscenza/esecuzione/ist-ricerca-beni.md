@@ -1,6 +1,6 @@
 # Ricerca telematica dei beni (art. 492-bis)
 
-- ID: `ist-ricerca-beni` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ricerca-beni` · materia: esecuzione · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di ricerca telematica dei beni all'ufficiale giudiziario (o al presidente del tribunale se c'è pericolo nel ritardo).
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19294/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Giudice tributario e suoi ausiliari
 
-- ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 546/1992, art. 2 d.lgs. 546/1992, art. 3 d.lgs. 546/1992, art. 4 d.lgs. 546/1992.
@@ -11,6 +11,7 @@
 - «Ho fatto ricorso contro una cartella ma mi dicono che la questione non spetta al giudice tributario.»
 
 ## Presupposti
+- Per valore della lite si intende quello determinato ai sensi dell'articolo 12, comma. — _art. 4-bis d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
 - Gli organi della giurisdizione tributaria. — _art. 1 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati, compresi quelli regionali, provinciali e comunali e il contributo per il Servizio sanitario nazionale, le sovrimposte e le addizionali, le relative sanzioni nonché gli interessi e ogni altro accessorio . Restano escluse dalla giurisdizione tributaria soltanto le controversie riguardanti gli atti della esecuzione forzata tributaria successivi alla notifica della cartella di pagamento e, ove previsto, dell'avviso di cui all' articolo 50 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602 , per le quali continuano ad applicarsi le disposizioni del medesimo decreto del Presidente della Repubblica. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il difetto di giurisdizione delle corti di giustizia tributaria di primo e secondo grado è rilevato, anche d'ufficio, in ogni stato e grado del processo. — _art. 3 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -30,6 +31,8 @@
 - Dal 1° gennaio 2027 la disciplina dell'art. 7 d.lgs. 546/1992 è ripresa dall'art. 52 d.lgs. 175/2024 (TU giustizia tributaria) («Poteri delle corti di giustizia tributaria di primo e secondo grado»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 52 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 8 d.lgs. 546/1992 è ripresa dall'art. 53 d.lgs. 175/2024 (TU giustizia tributaria) («Errore sulla norma tributaria»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 53 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 9 d.lgs. 546/1992 è ripresa dall'art. 54 d.lgs. 175/2024 (TU giustizia tributaria) («Organi di assistenza alle corti di giustizia tributaria di primo e secondo grado»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 54 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 2 d.lgs. 546/1992: Corte cost. n. 64/2008 ha dichiarato «l'illegittimita' costituzionale del comma 2, secondo periodo, del presente articolo "nella parte in cui stabilisce che "Appartengono alla giurisdizione tributaria anche le controversie relative alla debenza del canone per l'occupazione di spazi ed aree pubbliche previsto dall' articolo 63 del decreto legislativo 15 dicembre 1997, n. 446 , e successive modificazioni». Il testo si legge con questa regola. — _art. 2 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
+- art. 2 d.lgs. 546/1992: Corte cost. n. 130/2008 ha dichiarato «l'illegittimita' costituzionale del comma 1 del presente articolo "nella parte in cui attribuisce alla giurisdizione tributaria le controversie relative alle sanzioni comunque irrogate da uffici finanziari, anche laddove esse conseguano alla violazione di disposizioni non aventi natura tributaria». Il testo si legge con questa regola. — _art. 2 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La riassunzione del processo davanti alla corte di giustizia tributaria di primo e secondo grado dichiarata competente deve essere effettuata a istanza di parte nel termine fissato nella sentenza o in mancanza nel termine di sei mesi dalla comunicazione della sentenza stessa. — _art. 5 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -115,3 +118,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/2021, prassi:Agenzia delle Entrate|Circolare 38/E/2015, pronuncia:Corte costituzionale|188/2018, pronuncia:Corte costituzionale|91/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|273/2019, pronuncia:Corte di Cassazione — civile|28430/2026, pronuncia:Corte di Cassazione — civile|29488/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

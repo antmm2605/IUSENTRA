@@ -1,6 +1,6 @@
 # Opposizione all'esecuzione (art. 615)
 
-- ID: `ist-opposizione-esecuzione` · materia: esecuzione · revisione 12 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-opposizione-esecuzione` · materia: esecuzione · revisione 13 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a precetto (art. 615, comma 1, c.p.c.) con istanza di sospensione dell'efficacia esecutiva del titolo per gravi motivi; giudice del luogo dell'esecuzione.
@@ -101,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14206/2026, pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|81/2024, pronuncia:Corte di Cassazione — civile|29522/2026
 - r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|23935/2026
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

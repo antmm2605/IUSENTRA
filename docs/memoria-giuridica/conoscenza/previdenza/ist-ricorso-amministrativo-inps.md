@@ -1,7 +1,7 @@
 # Ricorso amministrativo INPS
 
-- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso amministrativo al comitato provinciale dell'INPS entro novanta giorni dalla comunicazione del provvedimento.
 
@@ -12,6 +12,7 @@
 - «Ho fatto domanda di disoccupazione e non ho avuto risposta.»
 
 ## Presupposti
+- Esauriti i ricorsi in via amministrativa, può essere proposta l'azione dinanzi l'autorità giudiziaria ai sensi degli articoli 459 e seguenti del codice di procedura civile. — _art. 47 d.P.R. 639/1970_ (ancora letterale trovata nel testo vigente)
 - Il comitato provinciale decide in via definitiva i ricorsi avverso i provvedimenti dell'Istituto concernenti: a) le prestazioni dell'assicurazione obbligatoria per l'invalidità, la vecchiaia ed i superstiti dei lavoratori dipendenti e le prestazioni del Fondo di garanzia per il trattamento di fine rapporto; b) le prestazioni delle gestioni dei lavoratori autonomi, ivi comprese quelle relative ai trattamenti familiari di loro competenza; c) le prestazioni della gestione speciale di previdenza a favore dei dipendenti da imprese esercenti miniere, cave e torbiere con lavorazione, ancorchè parziale, in sotteraneo; d) le prestazioni dell'assicurazione obbligatoria contro la disoccupazione involontaria; e) la pensione sociale; f) le prestazioni economiche di malattia, ivi comprese quelle dell'assicurazione obbligatoria contro la tubercolosi, e per la maternità; g) i trattamenti familiari; h) l — _art. 46 l. 88/1989_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -26,7 +27,8 @@
 - La domanda giudiziale non è procedibile finché il procedimento amministrativo non è esaurito o non sono decorsi i termini, e comunque 180 giorni dal ricorso amministrativo. — _art. 443 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Competente per territorio per le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni è il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le sezioni specializzate sono altresì competenti, relativamente alle società di cui al libro V, titolo V, capi V, VI e VII, e titolo VI, del codice civile, alle società di cui al regolamento (CE) n. 2157/2001 del Consiglio, dell'8 ottobre 2001, e di cui al regolamento (CE) n. 1435/2003 del Consiglio, del 22 luglio 2003, nonché alle stabili organizzazioni nel territorio dello Stato delle società costituite all'estero, ovvero alle società che rispetto alle stesse esercitano o sono sottoposte a direzione e coordinamento, per le cause e i procedimenti: a) relativi a rapporti societari ivi compresi quelli concernenti l'accertamento, la costituzione, la modificazione o l'estinzione di un rapporto societario, le azioni di responsabilità da chiunque promosse contro i componenti degli organi amministrativi o di controllo, il liquidatore, il direttore generale ovvero il dirigente preposto alla red — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,7 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 19372/2026, Corte di Cassazione — civile, sez. L, n. 19379/2026, Corte di Cassazione — civile, sez. L, n. 29306/2026, Corte costituzionale, n. 45/2021, Corte costituzionale, n. 82/1992.
 
 ## Fonti con versione
@@ -68,6 +70,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 47 d.P.R. 639/1970 (Azione giudiziaria e decadenza) — testo vigente, aggiornamento archivio n.d., versione `5ac0253f553aca1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1970-04-30;639~art47
 - art. 46 l. 88/1989 (Contenzioso in materia di prestazioni) — testo vigente, aggiornamento archivio 23/11/2026, versione `c6ad30f10e30682f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1989-03-09;88~art46
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
+- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — civile, sez. L, n. 17415/2026 (testo integrale) — versione `d00cefec4cf19547` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17415O&rows=1&wt=json
 - Corte costituzionale, n. 40/1993 (testo integrale) — versione `cc1:c92730f561e1` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/40
 - Corte di Cassazione — civile, sez. L, n. 29553/2026 (testo integrale) — versione `04f3974ae8389392` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29553O&rows=1&wt=json
@@ -89,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: prassi:INPS|Circolare 48/2013, prassi:INPS|Messaggio 2272/2019, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte costituzionale|82/1992, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|19372/2026, pronuncia:Corte di Cassazione — civile|26366/2026, pronuncia:Co
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|82/1992
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:413, norma:dlgs168:3

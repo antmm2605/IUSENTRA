@@ -1,7 +1,7 @@
 # Impugnazioni (arbitrato)
 
-- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 827 c.p.c., art. 828 c.p.c., art. 829 c.p.c., art. 830 c.p.c..
 
@@ -19,6 +19,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 ## Termini
 - L'impugnazione per nullità si propone, nel termine di novanta giorni dalla notificazione del lodo, davanti alla corte d'appello nel cui distretto è la sede dell'arbitrato. — _art. 828 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'impugnazione non è più proponibile decorsi sei mesi dalla data dell'ultima sottoscrizione. 173 L'istanza per la correzione del lodo non sospende il termine per l'impugnazione; tuttavia il lodo può essere impugnato relativamente alle parti corrette nei termini ordinari, a decorrere dalla comunicazione dell'atto di correzione. — _art. 828 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Impugnazione per nullità del lodo: novanta giorni dalla notificazione, davanti alla corte d'appello del distretto della sede dell'arbitrato. — _art. 828 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il lodo è soggetto all'impugnazione per nullità, per revocazione e per opposizione di terzo. — _art. 827 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20038/2026, Corte costituzionale, n. 80/1992, Corte di Cassazione — civile, sez. 2, n. 21771/2026, Corte di Cassazione — civile, sez. 1, n. 16763/2026, Corte di Cassazione — civile, sez. 1, n. 27875/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 25448/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 827 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `d27f98f0a69c61e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art827
@@ -80,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|49/2011, pronuncia:Corte di Cassazione — civile|21867/2026, pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|20038/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|21771/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

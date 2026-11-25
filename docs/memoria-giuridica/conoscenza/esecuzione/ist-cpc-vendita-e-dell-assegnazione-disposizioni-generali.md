@@ -1,7 +1,7 @@
 # Vendita e dell'assegnazione: disposizioni generali
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 567 c.p.c., art. 568 c.p.c., art. 568-bis c.p.c., art. 569 c.p.c..
 
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte di Cassazione — civile, sez. 3, n. 12964/2026, Corte costituzionale, n. 191/2016, Corte costituzionale, n. 16/2001, Corte di Cassazione — civile, sez. 2, n. 5358/2026, Corte di Cassazione — civile, sez. 3, n. 2191/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 567 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1dc530f90543b36f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art567!vig=2022-10-17
@@ -82,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|25306/2026, pronuncia:Corte costituzionale|16/2001, pronuncia:Corte costituzionale|191/2016, pronuncia:Corte di Cassazione — civile|12964/2026, pronuncia:Corte di Cassazione — civile|26764/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

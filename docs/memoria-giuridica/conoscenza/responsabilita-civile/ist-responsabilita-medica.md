@@ -1,6 +1,6 @@
 # Responsabilità sanitaria (l. 24/2017)
 
-- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 12 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 13 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per consulenza tecnica preventiva ex art. 696-bis c.p.c. (o mediazione), poi giudizio di merito.
@@ -12,6 +12,7 @@
 - «In pronto soccorso hanno sottovalutato i miei sintomi e ho avuto danni permanenti.»
 
 ## Presupposti
+- Fatte salve le disposizioni dell'articolo 8, il soggetto danneggiato ha diritto di agire direttamente, entro i limiti delle somme per le quali è stato stipulato il contratto di assicurazione, nei confronti dell'impresa di assicurazione che presta la copertura assicurativa alle strutture sanitarie o sociosanitarie pubbliche o private di cui al comma 1 dell'articolo 10 e all'esercente la professione sanitaria di cui al comma 2 del medesimo articolo 10. — _art. 12 l. 24/2017_ (ancora letterale trovata nel testo vigente)
 - La struttura sanitaria o sociosanitaria pubblica o privata che, nell'adempimento della propria obbligazione, si avvalga dell'opera di esercenti la professione sanitaria, anche se scelti dal paziente e ancorché non dipendenti della struttura stessa, risponde, ai sensi degli articoli 1218 e 1228 del codice civile, delle loro condotte dolose o colpose. — _art. 7 l. 24/2017_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -26,6 +27,7 @@
 
 ## Termini
 - Prescrizione: dieci anni verso la struttura (responsabilità contrattuale); cinque anni verso il medico che risponde da fatto illecito. — _art. 2946 c.c.; art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
+- Responsabilità sanitaria: dopo la consulenza tecnica preventiva gli effetti della domanda sono salvi se il giudizio è promosso entro novanta giorni dal deposito della relazione o dalla scadenza del termine perentorio. — _art. 8 l. 24/2017_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La struttura sanitaria risponde contrattualmente delle condotte dei sanitari di cui si avvale; il medico risponde ai sensi dell'art. 2043 c.c., salvo obbligazione contrattuale assunta con il paziente. — _art. 7 l. 24/2017_ (ancora letterale trovata nel testo vigente)
@@ -109,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|87/2021, pronuncia:Corte di Cassazione — civile|31999/2025
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33249/2025
 - r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

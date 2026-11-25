@@ -1,7 +1,7 @@
 # Vendita con incanto
 
-- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 576 c.p.c., art. 577 c.p.c., art. 578 c.p.c., art. 579 c.p.c..
 
@@ -30,7 +30,7 @@
 - La disposizione di cui al periodo precedente si applica altresì nei confronti dell'aggiudicatario che non ha versato anche una sola rata entro dieci giorni dalla scadenza del termine; il giudice dell'esecuzione dispone la perdita a titolo di multa anche delle rate già versate. — _art. 587 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Se non vi sono domande di assegnazione o se decide di non accoglierle, il giudice dell'esecuzione dispone l'amministrazione giudiziaria a norma degli articoli 592 e seguenti, oppure pronuncia nuova ordinanza ai sensi dell'articolo 576 perché si proceda a incanto , sempre che ritenga che la vendita con tale modalità possa aver luogo ad un prezzo superiore della metà rispetto al valore del bene, determinato a norma dell'articolo 568. Il giudice può altresì stabilire diverse condizioni di vendita e diverse forme di pubblicità, fissando un prezzo base inferiore al precedente fino al limite di un quarto (e, dopo il quarto tentativo di vendita andato deserto, fino al limite della metà . Il giudice, se stabilisce nuove condizioni di vendita o fissa un nuovo prezzo, assegna altresì un nuovo termine non inferiore a sessanta giorni, e non superiore a novanta, entro il quale possono essere proposte — _art. 591 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,8 +57,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26427/2026, Corte di Cassazione — penale, sez. 7, n. 14004/2025, Corte di Cassazione — civile, sez. 3, n. 14194/2026, Corte costituzionale, n. 335/2004.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 576 c.p.c. (Contenuto del provvedimento che dispone la vendita) — testo vigente, aggiornamento archivio n.d., versione `2fa13f4f1a06fb4a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art576
@@ -80,7 +81,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 590 c.p.c. (Provvedimento di assegnazione) — testo vigente, aggiornamento archivio n.d., versione `7942e9dd25323168` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art590
 - art. 590-bis c.p.c. (Assegnazione a favore di un terzo) — testo vigente, aggiornamento archivio n.d., versione `fe5e0e3ed4d71dc8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art590bis
 - art. 591 c.p.c. (Provvedimento di amministrazione giudiziaria o di incanto) — testo vigente, aggiornamento archivio n.d., versione `3e8fedaa360694b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art591
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte di Cassazione — civile, sez. 2, n. 24678/2026 (testo integrale) — versione `86f6a11eac8af4fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224678S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 30159/2023 (testo integrale) — versione `ccb420a48889fc25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023130159O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 1466/2026 (testo integrale) — versione `d5157f2b473c2f5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026101466O&rows=1&wt=json
@@ -94,3 +94,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21982/2026, pronuncia:Corte di Cassazione — civile|32808/2025, pronuncia:Corte di Cassazione — civile|14194/2026, pronuncia:Corte di Cassazione — penale|14004/2025
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|30016/2024, pronuncia:Corte di Cassazione — civile|26427/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615

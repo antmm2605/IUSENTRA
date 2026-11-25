@@ -1,6 +1,6 @@
 # Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
 
-- ID: `ist-ricorso-prefetto` · materia: violazioni amministrative · revisione 8 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ricorso-prefetto` · materia: violazioni amministrative · revisione 9 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al Prefetto entro sessanta giorni (in alternativa al giudice di pace entro trenta).
@@ -82,3 +82,4 @@
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|16210/2026, pronuncia:Corte di Cassazione — civile|15992/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|462/2006
+- r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

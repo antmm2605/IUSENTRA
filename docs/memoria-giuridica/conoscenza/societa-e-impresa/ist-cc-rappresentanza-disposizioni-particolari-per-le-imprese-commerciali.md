@@ -1,7 +1,7 @@
 # Rappresentanza (disposizioni particolari per le imprese commerciali)
 
-- ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2203 c.c., art. 2204 c.c., art. 2205 c.c., art. 2206 c.c..
 
@@ -23,9 +23,8 @@
 - Non possono tuttavia esigere il prezzo delle merci delle quali non facciano la consegna, né concedere dilazioni o sconti che non sono d'uso, salvo che siano a ciò espressamente autorizzati. — _art. 2210 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
+- Le procedure ADR devono rispettare le seguenti prescrizioni: a) essere disponibili e facilmente accessibili online e offline per entrambe le parti, a prescindere dalla loro ubicazione; b) consentire la partecipazione alle parti senza obbligo di assistenza legale; è fatto sempre salvo il diritto delle parti di ricorrere al parere di un soggetto indipendente o di essere rappresentate o assistite da terzi in qualsiasi fase della procedura; c) essere gratuite o disponibili a costi minimi per i consumatori; d) l'organismo ADR che ha ricevuto una domanda dà alle parti comunicazione dell'avvio della procedura relativa alla controversia non appena riceve il fascicolo completo della domanda; e) concludersi entro il termine di novanta giorni dalla data di ricevimento del fascicolo completo della domanda da parte dell'organismo ADR; in caso di controversie particolarmente complesse, l'organismo ADR — _art. 141-quater d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se sono preposti più institori, questi possono agire disgiuntamente, salvo che nella procura sia diversamente disposto. — _art. 2203 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -35,9 +34,8 @@
 - Fuori dei locali dell'impresa non possono esigere il prezzo, se non sono autorizzati o se non consegnano quietanza firmata dall'imprenditore. — _art. 2213 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - In mancanza dell'iscrizione, la rappresentanza si reputa generale e le limitazioni di essa non sono opponibili ai terzi, se non si prova che questi le conoscevano al momento della conclusione dell'affare. — _art. 2206 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -64,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 68/1988.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2203 c.c. (Preposizione institoria) — testo vigente, aggiornamento archivio n.d., versione `1f1a1db7ae650455` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2203
@@ -77,14 +76,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2211 c.c. (Poteri di deroga alle condizioni generali di contratto) — testo vigente, aggiornamento archivio n.d., versione `24275581f95adbfe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2211
 - art. 2212 c.c. (Poteri dei commessi relativi agli affari conclusi) — testo vigente, aggiornamento archivio n.d., versione `3429cf5c5baa7bff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2212
 - art. 2213 c.c. (Poteri dei commessi preposti alla vendita) — testo vigente, aggiornamento archivio n.d., versione `eb77a4c9988a9b62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2213
-- art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
+- art. 141-quater d.lgs. 206/2005 (codice del consumo) (Trasparenza, efficacia, equità e libertà) — testo vigente, aggiornamento archivio n.d., versione `1fcd20d5af3eb5b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quater
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — penale, sez. 5, n. 28869/2026 (testo integrale) — versione `f1d911236961470b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026528869S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 26328/2026 (testo integrale) — versione `816f505bf59a144b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026526328S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 20190/2025 (testo integrale) — versione `14e1af2b467f537b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025120190O&rows=1&wt=json
@@ -94,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9

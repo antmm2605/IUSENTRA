@@ -1,7 +1,7 @@
 # Distribuzione della somma ricavata (espropriazione immobiliare)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 596 c.p.c., art. 597 c.p.c., art. 598 c.p.c..
 
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se il progetto è approvato o si raggiunge l'accordo tra tutte le parti, se ne dà atto nel processo verbale e il professionista delegato a norma dell'articolo 591-bis o il giudice dell'esecuzione nell'ipotesi di cui all'articolo 596, quarto comma, ordina il pagamento agli aventi diritto delle singole quote entro sette giorni. — _art. 598 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Nell'ipotesi di cui all'articolo 591-bis, secondo comma, il giudice dell'esecuzione provvede alla formazione del progetto di distribuzione, al suo deposito in cancelleria e alla fissazione dell'udienza di audizione delle parti nel rispetto del termine di cui al secondo comma. — _art. 596 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -42,7 +42,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - i) per la proposizione del reclamo avverso gli atti del professionista delegato; ha attribui to al professionista delegato non solo il potere di predisporre il progetto di distribuzione ma anche (almeno secondo una certa lettura) di approvarlo, previa audizione delle parti dinanzi allo stesso (e non dinanzi al giudice), così come già previsto dall’art. 596 c.p.c.; ha previsto un potere/dovere del giudice dell’esecuzione di «vigilare sul regolare e tempestivo svolgimento delle attività delegate e sull'operato del professionista delegato,al quale può in ogni momento richiedere informazioni sulleoperazioni di vendita», disponendo altresì che, «sentito l'interessato, il giudice dell'esecuzione provvede alla so — _Corte di Cassazione — civile, sez. 3, n. 31423/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Predisposta dal professionista delegato la bozza del progetto di distribuzione, il giudice dell’esecuzionela fece propria, riconoscendo al Condominio, al privilegio ex art.2770 c.c., le sole spese e compensi di procedura, nonché - all ’ udienza ex art.596 c.p.c., tenutasi in forma cartolare -l’ulteriore somma di € 900,00 per spese straordinarie [così dal verbale d ’ udienza: “ le uniche somme per spese N. — _Corte di Cassazione — civile, sez. 3, n. 22105/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Inoltre, e soprattutto, il principio di non contestazione è configurabile nella fase distributiva del processo di espropriazione forzata solo nel caso in cui non vengano poste questioni in ordine all’ammontare dei crediti o alla collocazione dei creditori nel riparto; in tal caso, il progetto viene approvato col consenso (anche tacito ex art.597 cod. proc. civ.) delle parti. — _Corte di Cassazione — civile, sez. 3, n. 15996/2022_ (passaggio letto nel testo integrale della pronuncia)
 - vanno avanzate all’udienza fissata per la discussione del piano di riparto ai sensi dell'art. 598 cod. proc. civ.», con la conseguenza che «se non proposte a detta udienza, le contestazioni avverso il progetto di distribuzione restano precluse»: ciò perché le facoltà attribuite alle parti dall’art. — _Corte di Cassazione — civile, sez. 3, n. 11481/2025_ (passaggio letto nel testo integrale della pronuncia)
 
@@ -51,8 +50,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 37/2012, Corte costituzionale, n. 281/2011, Corte di Cassazione — civile, sez. 3, n. 31423/2025, Corte di Cassazione — civile, sez. 3, n. 23240/2024.
+- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 596 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `a6709ebe5a4f2456` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art596!vig=2022-10-17
@@ -61,9 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 597 c.p.c. (Mancata comparizione) — testo vigente, aggiornamento archivio n.d., versione `3110612966177fc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art597
 - art. 598 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d482021370d9b653` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art598!vig=2022-10-17
 - art. 598 c.p.c. (Approvazione del progetto) — testo vigente, aggiornamento archivio n.d., versione `4facf14429b3b39a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art598
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte di Cassazione — civile, sez. 3, n. 31423/2025 (testo integrale) — versione `8496ec2a32712951` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025331423S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 22105/2025 (testo integrale) — versione `8cc9590e4df68baa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025322105S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 15996/2022 (testo integrale) — versione `e3786f95219f471f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022315996S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 11481/2025 (testo integrale) — versione `1eb790b7ab194fd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025311481S&rows=1&wt=json
 
@@ -72,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11481/2025, pronuncia:Corte costituzionale|281/2011, pronuncia:Corte costituzionale|37/2012
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|22105/2025

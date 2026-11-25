@@ -1,7 +1,7 @@
 # Riesame e appello cautelare
 
-- ID: `ist-riesame` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-riesame` · materia: penale · revisione 10 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di riesame al tribunale distrettuale (o appello cautelare ex art. 310 c.p.p.).
 
@@ -12,11 +12,13 @@
 - «Il giudice ha respinto la richiesta di revocare gli arresti domiciliari.»
 
 ## Presupposti
+- Entro dieci giorni dalla esecuzione o notificazione del provvedimento, l'imputato può proporre richiesta di riesame, anche nel merito, della ordinanza che dispone una misura coercitiva, salvo che si tratti di ordinanza emessa a seguito di appello del pubblico ministero. — _art. 309 c.p.p._ (ancora letterale trovata nel testo vigente)
 - L'avviso della data fissata per l'udienza è comunicato, almeno tre giorni prima, al pubblico ministero presso il tribunale indicato nel comma 7 e, se diverso, a quello che ha richiesto l'applicazione della misura; esso è notificato, altresì, entro lo stesso termine, all'imputato ed al suo difensore. — _art. 309 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tribunale annulla il provvedimento impugnato se la motivazione manca o non contiene l'autonoma valutazione, a norma dell'articolo 292, delle esigenze cautelari, degli indizi e degli elementi forniti dalla difesa. — _art. 309 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Se la decisione ovvero il deposito dell'ordinanza non intervengono entro i termini prescritti, l'ordinanza che ha disposto la misura coercitiva perde efficacia, salvo che l'esecuzione sia sospesa ai sensi dell'articolo 310, comma 3, e, salve eccezionali esigenze cautelari specificamente motivate, non può essere rinnovata. — _art. 311 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 309 c.p.p.: Corte cost. n. 293/2013 ha dichiarato «l'illegittimita' costituzionale dell' art. 309 del codice di procedura penale , in quanto interpretato nel senso che la deducibilita', nel procedimento di riesame, della retrodatazione della decorrenza dei termini di durata massima delle misure cautelari, prevista dall'art. 297, comma 3, del medesimo codice, sia subordinata - oltre che alla condizione che, per effetto della retrodatazione, il termine sia gia' scaduto al momento dell'emissione dell'ordinanza cautelare impugnata - anche a quella che tutti gli elementi per la retrodatazione risultino da detta ordinanza». Il testo si legge con questa regola. — _art. 309 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Nei procedimenti relativi a imputati in custodia cautelare la sospensione feriale dei termini non opera se l'imputato o il difensore vi rinunciano. — _art. 2 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -86,3 +88,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

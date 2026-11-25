@@ -1,7 +1,7 @@
 # Provvedimenti sulla giurisdizione e sulla competenza
 
-- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 20 c.p.p., art. 21 c.p.p., art. 22 c.p.p., art. 23 c.p.p..
 
@@ -65,6 +65,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 36695/2026, Corte di Cassazione — penale, sez. 6, n. 33633/2026, Corte costituzionale, n. 536/1988, Corte costituzionale, n. 349/2000, Corte costituzionale, n. 280/1994, Corte di Cassazione — penale, sez. U, n. 19652/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 370/1988, Corte di Cassazione — penale, sez. 1, n. 26199/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 20 c.p.p. (Difetto di giurisdizione) — testo vigente, aggiornamento archivio n.d., versione `9bd239a0a5083031` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art20
@@ -89,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|19641/2026, pronuncia:Corte costituzionale|536/1988, pronuncia:Corte di Cassazione — penale|33633/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|36808/2026, pronuncia:Corte di Cassazione — penale|36695/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

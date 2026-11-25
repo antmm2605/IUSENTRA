@@ -1,7 +1,7 @@
 # Prova testimoniale
 
-- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2721 c.c., art. 2722 c.c., art. 2723 c.c., art. 2724 c.c..
 
@@ -18,13 +18,13 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La prova per testimoni dei contratti non è ammessa quando il valore dell'oggetto eccede le lire cinquemila. — _art. 2721 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,10 +52,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 115/1997: disponibile solo la massima; fatti e motivazione non letti.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29185/2026, Corte di Cassazione — civile, sez. 3, n. 28018/2026, Corte di Cassazione — civile, sez. 3, n. 28018/2026, Corte di Cassazione — civile, sez. 3, n. 26406/2026, Corte di Cassazione — civile, sez. 2, n. 24233/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 26556/2026, Corte costituzionale, n. 36/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2721 c.c. (Ammissibilità: limiti di valore) — testo vigente, aggiornamento archivio n.d., versione `cd478c1ec43356fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2721
@@ -64,9 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2724 c.c. (Eccezioni al divieto della prova testimoniale) — testo vigente, aggiornamento archivio n.d., versione `2ab98b214ca17cab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2724
 - art. 2725 c.c. (Atti per i quali è richiesta la prova per iscritto o la forma scritta) — testo vigente, aggiornamento archivio n.d., versione `f8277da5078d4c84` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2725
 - art. 2726 c.c. (Prova del pagamento e della remissione) — testo vigente, aggiornamento archivio n.d., versione `dff224f8902adec6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2726
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 2, n. 29167/2026 (testo integrale) — versione `4853ab1c550b7e0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229167O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 22424/2026 (testo integrale) — versione `2399f7af16bde1ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122424O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29185/2026 (testo integrale) — versione `1d2648e3b7efb6a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229185O&rows=1&wt=json
@@ -79,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|103/1983, pronuncia:Corte costituzionale|115/1997, pronuncia:Corte di Cassazione — civile|28018/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28018/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9

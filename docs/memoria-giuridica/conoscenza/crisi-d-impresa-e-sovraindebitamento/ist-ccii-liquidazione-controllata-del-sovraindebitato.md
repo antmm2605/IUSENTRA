@@ -1,6 +1,6 @@
 # Liquidazione controllata del sovraindebitato
 
-- ID: `ist-ccii-liquidazione-controllata-del-sovraindebitato` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-liquidazione-controllata-del-sovraindebitato` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 268 d.lgs. 14/2019 (CCII), art. 269 d.lgs. 14/2019 (CCII), art. 270 d.lgs. 14/2019 (CCII), art. 271 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Un creditore ha chiesto la liquidazione controllata contro di me: posso proporre io un'altra soluzione?»
 
 ## Presupposti
+- Il contraente può mettere in mora il liquidatore, facendogli assegnare dal giudice delegato un termine non superiore a sessanta giorni, decorso il quale il contratto si intende sciolto. — _art. 270 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Quando il debitore è in stato di insolvenza, la domanda può essere presentata da un creditore anche in pendenza di procedure esecutive individuali. — _art. 268 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi di cui al primo periodo non si fa luogo all'apertura della liquidazione controllata se l'ammontare dei debiti scaduti e non pagati risultanti dagli atti dell'istruttoria è inferiore a euro cinquantamila. — _art. 268 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la domanda è proposta da un creditore nei confronti di un debitore persona fisica non si fa luogo all'apertura della liquidazione controllata se l'OCC, su richiesta del debitore, attesta che non è possibile acquisire attivo da distribuire ai creditori neppure mediante l'esercizio di azioni giudiziarie. Il debitore eccepisce l'impossibilità di acquisire attivo entro la prima udienza allegando all'attestazione i documenti di cui all'articolo 283, comma. — _art. 268 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -82,3 +83,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20178/2026, pronuncia:Corte di Cassazione — civile|20965/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20178/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

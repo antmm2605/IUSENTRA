@@ -1,6 +1,6 @@
 # Provvedimenti impugnabili e dei ricorsi
 
-- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 7 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 360 c.p.c., art. 360-bis c.p.c., art. 361 c.p.c., art. 362 c.p.c..
@@ -12,6 +12,7 @@
 - «Il collega teme che il ricorso sia dichiarato inammissibile.»
 
 ## Presupposti
+- La Corte, sia a sezioni unite che a sezione semplice, pronuncia in pubblica udienza, con la requisitoria scritta del pubblico ministero e con facoltà per le parti costituite di depositare brevi memorie, nei termini di cui all'articolo 378. — _art. 363-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Quando la pronuncia di appello conferma la decisione di primo grado per le stesse ragioni, inerenti ai medesimi fatti, poste a base della decisione impugnata, il ricorso per cassazione può essere proposto esclusivamente per i motivi di cui al primo comma, numeri 1), 2), 3) e 4). — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso è inammissibile: 1) quando il provvedimento impugnato ha deciso le questioni di diritto in modo conforme alla giurisprudenza della Corte e l'esame dei motivi non offre elementi per confermare o mutare l'orientamento della stessa; 2) quando è manifestamente infondata la censura relativa alla violazione dei principi regolatori del giusto processo . — _art. 360-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La riserva non può farsi, e se già fatta rimane priva di effetto, quando contro la stessa sentenza da alcune delle altre parti sia proposto immediatamente ricorso. — _art. 361 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -107,3 +108,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

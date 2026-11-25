@@ -1,6 +1,6 @@
 # Procedimento (arbitrato)
 
-- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c..
@@ -11,6 +11,7 @@
 - «Gli arbitri hanno chiesto di sentire testimoni: chi decide le regole del procedimento?»
 
 ## Presupposti
+- L'intervento volontario o la chiamata in arbitrato di un terzo sono ammessi solo con l'accordo del terzo e delle parti e con il consenso degli arbitri. — _art. 816-quinquies c.p.c._ (ancora letterale trovata nel testo vigente)
 - Le parti determinano la sede dell'arbitrato nel territorio della Repubblica; altrimenti provvedono gli arbitri. — _art. 816 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se le parti e gli arbitri non hanno determinato la sede dell'arbitrato, questa è nel luogo in cui è stata stipulata la convenzione di arbitrato. — _art. 816 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se tale luogo non si trova nel territorio nazionale, la sede è a Roma. — _art. 816 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -101,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|29163/2026, pronuncia:Corte di Cassazione — civile|26107/2024, pronuncia:Corte di Cassazione — civile|8767/2023, pronuncia:Corte di Cassazione — civile|9719/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|29163/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

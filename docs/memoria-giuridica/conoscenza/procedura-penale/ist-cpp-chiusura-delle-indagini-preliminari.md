@@ -1,6 +1,6 @@
 # Chiusura delle indagini preliminari
 
-- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 405 c.p.p., art. 406 c.p.p., art. 407 c.p.p., art. 407-bis c.p.p..
@@ -12,6 +12,7 @@
 - «Ho ricevuto l'avviso di chiusura indagini: cosa succede ora?»
 
 ## Presupposti
+- Nei casi di nullità previsti dai commi 1 e 2, l'interessato, entro quindici giorni dalla conoscenza del provvedimento, può proporre reclamo innanzi al tribunale in composizione monocratica, che provvede con ordinanza non impugnabile, senza intervento delle parti interessate, previo avviso, almeno dieci giorni prima, dell'udienza fissata per la decisione alle parti medesime, che possono presentare memorie non oltre il quinto giorno precedente l'udienza. — _art. 410-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il termine è di sei mesi, se si procede per una contravvenzione, e di un anno e sei mesi, se si procede per taluno dei delitti indicati nell'articolo 407, comma 2. — _art. 405 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se è necessaria l'autorizzazione a procedere, il decorso del termine è sospeso dal momento della richiesta a quello in cui l'autorizzazione perviene al pubblico ministero. — _art. 405 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non ritiene di respingere la richiesta di proroga, il giudice autorizza con ordinanza il pubblico ministero a proseguire le indagini. — _art. 406 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -20,6 +21,7 @@
 
 ## Eccezioni e tranelli
 - La disposizione di cui al primo periodo non si applica quando: a) il pubblico ministero ha formulato richiesta di differimento del deposito ai sensi del comma 2 e la stessa non è stata rigettata; b) è stata già presentata l'istanza di cui al comma 4. — _art. 415-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 405 c.p.p.: Corte cost. n. 121/2009 ha dichiarato «l'illegittimita' costituzionale dell' art. 405, comma 1-bis, del codice di procedura penale , aggiunto dall' art. 3 della legge 20 febbraio 2006, n. 46 (Modifiche al codice di procedura penale , in materia di inappellabilita' delle sentenze di proscioglimento)». Il testo si legge con questa regola. — _art. 405 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Salvo quanto previsto dagli articoli 406 e 415- bis, il pubblico ministero conclude le indagini preliminari entro il termine di un anno dalla data in cui il nome della persona alla quale è attribuito il reato è iscritto nel registro delle notizie di reato. — _art. 405 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -99,3 +101,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

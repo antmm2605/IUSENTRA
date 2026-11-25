@@ -1,6 +1,6 @@
 # Disposizioni sull'integrazione sociale, sulle discriminazioni e istituzione del fondo per le politiche migratorie
 
-- ID: `ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e` · materia: immigrazione · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 42 d.lgs. 286/1998, art. 42-bis d.lgs. 286/1998, art. 43 d.lgs. 286/1998, art. 44 d.lgs. 286/1998.
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:Corte costituzionale|40/2025, pronuncia:Corte costituzionale|50/2008, pronuncia:Corte di Cassazione — civile|23818/2026, pronuncia:Corte costituzionale|300/2005, pronuncia:Corte costituzionale|44/2020, pronuncia:Corte di Cassazione — civile|12971/2025, pronuncia:Corte di Cassazione — civile|24686/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23818/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

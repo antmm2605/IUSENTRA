@@ -1,7 +1,7 @@
 # Parentela e dell'affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
 
@@ -23,13 +23,13 @@
 - L'affinità non cessa per la morte, anche senza prole, del coniuge da cui deriva, salvo che per alcuni effetti specialmente determinati. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Non sono soggetti alla prescrizione i diritti indisponibili e gli altri diritti indicati dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il locatore che abbia ottenuto la disponibilità dell'immobile per uno dei motivi previsti dall'articolo 29 e che, nel termine di sei mesi dall'avvenuta consegna, non abbia adibito l'immobile ad abitazione propria, del coniuge o dei parenti entro il secondo grado in linea retta, o non abbia adibito l'immobile ad esercizio in proprio di una delle attività indicate all'articolo 27, ovvero non abbia rispettato i termini della concessione o quelli del piano comunale di intervento per quanto attiene l'inizio dei lavori di demolizione, ricostruzione, ristrutturazione o restauro dell'immobile ovvero, in caso di immobili adibiti ad esercizio di albergo, pensione o locanda, non abbia completato i lavori di ricostruzione nel termine stabilito dal Ministero del turismo e dello spettacolo, è tenuto, se il conduttore lo richiede, al ripristino del contratto, salvi i diritti acquistati da terzi in buon — _art. 31 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,8 +48,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20477/2026, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte di Cassazione — civile, sez. 5, n. 31760/2025, Corte costituzionale, n. 68/2025, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte di Cassazione — civile, sez. L, n. 26963/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 74 c.c. (Parentela) — testo vigente, aggiornamento archivio n.d., versione `20ab291550dc69e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art74
@@ -57,11 +58,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 76 c.c. (Computo dei gradi) — testo vigente, aggiornamento archivio n.d., versione `b08ae3747678bde6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art76
 - art. 77 c.c. (Limite della parentela) — testo vigente, aggiornamento archivio n.d., versione `9f529368fdcd407e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art77
 - art. 78 c.c. (Affinità) — testo vigente, aggiornamento archivio n.d., versione `fd9808b19d0037f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art78
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
+- art. 31 l. 392/1978 (Sanzioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `6e80d801ea9917c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art31
 - Corte costituzionale, n. 183/2023 (testo integrale) — versione `cc1:70abaf7053d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/183
 - Corte costituzionale, n. 16/2026 (testo integrale) — versione `cc1:fd9ba27d5208` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/16
 
@@ -70,3 +67,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|20477/2026, pronuncia:Corte di Cassazione — civile|31760/2025, pronuncia:Corte di Cassazione — civile|8741/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:l392:31, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12

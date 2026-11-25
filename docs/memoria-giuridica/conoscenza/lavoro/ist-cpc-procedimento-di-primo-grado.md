@@ -1,6 +1,6 @@
 # Procedimento di primo grado
 
-- ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 413 c.p.c., art. 414 c.p.c., art. 415 c.p.c., art. 416 c.p.c..
@@ -12,6 +12,7 @@
 - «Voglio chiedere le differenze retributive al giudice del lavoro.»
 
 ## Presupposti
+- Le sentenze che pronunciano condanna a favore del datore di lavoro sono provvisoriamente esecutive e sono soggette alla disciplina degli articoli 282 e 283. Il giudice di appello può disporre con ordinanza non impugnabile che l'esecuzione sia sospesa in tutto o in parte quando ricorrono gravi motivi. Se l'istanza per la sospensione di cui al terzo ed al sesto comma è inammissibile o manifestamente infondata il giudice, con ordinanza non impugnabile, può condannare la parte che l'ha proposta ad una pena pecuniaria non inferiore ad euro 250 e non superiore ad euro 10.000. — _art. 431 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Competente per territorio per le controversie previste dal numero 3) dell'articolo 409 è il giudice nella cui circoscrizione si trova il domicilio dell'agente, del rappresentante di commercio ovvero del titolare degli altri rapporti di collaborazione di cui al predetto numero 3) dell'articolo 409. — _art. 413 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Competente per territorio per le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni è il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto. — _art. 413 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In primo grado la parte può stare in giudizio personalmente quando il valore della causa non eccede le lire 250 mila. — _art. 417 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -110,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29147/2026, pronuncia:Corte di Cassazione — civile|29446/2026, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|28745/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

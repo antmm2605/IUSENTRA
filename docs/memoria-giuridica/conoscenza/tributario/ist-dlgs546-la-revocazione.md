@@ -1,7 +1,7 @@
 # La revocazione
 
-- ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 d.lgs. 546/1992, art. 65 d.lgs. 546/1992, art. 66 d.lgs. 546/1992, art. 67 d.lgs. 546/1992.
 
@@ -57,6 +57,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29628/2026, Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 28911/2026, Corte di Cassazione — civile, sez. 5, n. 19776/2026, Corte di Cassazione — civile, sez. 5, n. 1816/2026, Corte di Cassazione — civile, sez. 5, n. 27385/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 64 d.lgs. 546/1992 (Sentenze revocabili e motivi di revocazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `28f53366a311ccef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art64
@@ -77,3 +78,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21169/2022, pronuncia:Corte di Cassazione — civile|1816/2026, pronuncia:Corte di Cassazione — civile|19776/2026, pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte di Cassazione — civile|29502/2026, pronuncia:Corte di Cassazione — civile|29628/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

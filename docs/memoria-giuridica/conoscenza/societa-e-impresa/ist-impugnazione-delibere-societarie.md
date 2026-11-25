@@ -1,6 +1,6 @@
 # Impugnazione delle delibere societarie
 
-- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 9 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 10 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione davanti al tribunale delle imprese del luogo della sede, con eventuale istanza di sospensione.
@@ -12,6 +12,7 @@
 - «Ho votato contro la delibera della srl e voglio farla annullare.»
 
 ## Presupposti
+- L'impugnazione può essere proposta dai soci quando possiedono tante azioni aventi diritto di voto con riferimento alla deliberazione che rappresentino, anche congiuntamente, l'uno per mille del capitale sociale nelle società che fanno ricorso al mercato del capitale di rischio e il cinque per cento nelle altre; lo statuto può ridurre o escludere questo requisito. — _art. 2377 c.c._ (ancora letterale trovata nel testo vigente)
 - Le deliberazioni dell'assemblea, prese in conformità della legge e dell'atto sostitutivo, vincolano tutti i soci, ancorchè non intervenuti o dissenzienti . Le deliberazioni che non sono prese in conformità della legge o dello statuto possono essere impugnate dai soci assenti, dissenzienti od astenuti, dagli amministratori, dal consiglio di sorveglianza e dal collegio sindacale. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'annullamento della deliberazione non può aver luogo, se la deliberazione impugnata è sostituita con altra presa in conformità della legge e dello statuto. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -88,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte di Cassazione — civile|32222/2025, pronuncia:Corte di Cassazione — civile|7162/2026, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|29240/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|32222/2025
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

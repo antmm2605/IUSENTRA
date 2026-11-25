@@ -1,7 +1,7 @@
 # Procedimento davanti al tribunale in composizione monocratica
 
-- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-bis c.p.c., art. 281-ter c.p.c., art. 281-quater c.p.c., art. 281-quinquies c.p.c..
 
@@ -12,6 +12,7 @@
 - «Il giudice ha fissato l'udienza di rimessione in decisione e ci ha dato i termini per le note.»
 
 ## Presupposti
+- In tal caso, la sentenza si intende pubblicata con la sottoscrizione da parte del giudice del verbale che la contiene ed è immediatamente depositata ... . 178 Al termine della discussione orale il giudice, se non provvede ai sensi del primo comma, deposita la sentenza nei successivi trenta giorni. — _art. 281-sexies c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nel procedimento davanti al tribunale in composizione monocratica si osservano, in quanto applicabili, le disposizioni dei capi precedenti, ove non derogate dalle disposizioni del presente capo. — _art. 281-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può disporre d'ufficio la prova testimoniale formulandone i capitoli, quando le parti nella esposizione dei fatti si sono riferite a persone che appaiono in grado di conoscere la verità. — _art. 281-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le cause nelle quali il tribunale giudica in composizione monocratica sono decise, con tutti i poteri del collegio, dal giudice designato a norma dell'articolo 168-bis o dell'articolo 484, secondo comma. — _art. 281-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -26,10 +27,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se una delle parti lo richiede, il giudice, disposto lo scambio dei soli scritti difensivi a norma dell'articolo 189 numeri 1) e 2), fissa l'udienza di discussione orale non oltre trenta giorni dalla scadenza del termine per il deposito delle comparse conclusionali e la sentenza è depositata entro trenta giorni. — _art. 281-quinquies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 35018/2022, Corte costituzionale, n. 275/1998, Corte di Cassazione — civile, sez. 3, n. 29266/2026, Corte di Cassazione — civile, sez. 3, n. 28247/2026, Corte costituzionale, n. 78/2012.
 
 ## Fonti con versione
@@ -64,8 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 281-quinquies c.p.c. (Decisione a seguito di trattazione scritta o mista) — testo vigente, aggiornamento archivio n.d., versione `a458513f3696a154` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281quinquies
 - art. 281-sexies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `7f48abd9ea8726f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281sexies!vig=2022-10-17
 - art. 281-sexies c.p.c. (Decisione a seguito di trattazione orale) — testo vigente, aggiornamento archivio n.d., versione `616a98f5c7b83b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281sexies
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 3, n. 28660/2025 (testo integrale) — versione `91f475379c0d7d7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025328660O&rows=1&wt=json
 - Corte costituzionale, n. 69/2003 (testo integrale) — versione `cc1:5724adf91d8d` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/69
 - Corte di Cassazione — civile, sez. 1, n. 18151/2024 (testo integrale) — versione `b467454be078cb0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024118151O&rows=1&wt=json
@@ -78,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22140/2025, pronuncia:Corte di Cassazione — civile|35018/2022
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323, norma:cpc:9

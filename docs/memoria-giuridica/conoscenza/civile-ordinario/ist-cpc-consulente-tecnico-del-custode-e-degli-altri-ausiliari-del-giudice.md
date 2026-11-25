@@ -1,7 +1,7 @@
 # Consulente tecnico, del custode e degli altri ausiliari del giudice
 
-- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 61 c.p.c., art. 62 c.p.c., art. 63 c.p.c., art. 64 c.p.c..
 
@@ -22,7 +22,8 @@
 - Il consulente scelto tra gli iscritti in un albo ha l'obbligo di prestare il suo ufficio, tranne che il giudice riconosca che ricorre un giusto motivo di astensione. — _art. 63 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La conseguente consultazione deve avere inizio entro cinque giorni dal ricevimento dell'istanza e, salvo diverso accordo tra i partecipanti, si intende esaurita decorsi dieci giorni dal suo inizio. — _art. 4 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Le informazioni e i dati da inserire nel programma informatico, le specifiche tecniche per il suo funzionamento e le modalità di calcolo del tasso di interesse applicabile ai crediti rateizzati sono definiti con decreto non regolamentare del Ministro dello sviluppo economico, di concerto con il Ministro della giustizia e con il Ministro delegato per l'innovazione tecnologica e la transizione digitale, da adottare entro sessanta giorni dalla data di entrata in vigore del presente decreto. — _art. 25-undecies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - In ogni caso è dovuto il risarcimento dei danni causati alle parti . — _art. 64 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -65,7 +66,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 66 c.p.c. (Sostituzione del custode) — testo vigente, aggiornamento archivio n.d., versione `a56a7ff739c1b4aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art66
 - art. 67 c.p.c. (Responsabilità del custode) — testo vigente, aggiornamento archivio n.d., versione `616ba1aa6fa2fad5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art67
 - art. 68 c.p.c. (Altri ausiliari) — testo vigente, aggiornamento archivio n.d., versione `cfc4ba291525c7f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art68
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 4 d.lgs. 14/2019 (CCII) (Doveri delle parti) — testo vigente, aggiornamento archivio 21/11/2026, versione `d41bf498c6e1eb6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art4
+- art. 25-undecies d.lgs. 14/2019 (CCII) (Istituzione di programma informatico di verifica della sostenibilità del debito e per l'elaborazione di piani di rateizzazione automatici) — testo vigente, aggiornamento archivio 21/11/2026, versione `e4f112dc66bb8dd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25undecies
 - Corte di Cassazione — civile, sez. 2, n. 21298/2026 (testo integrale) — versione `2a6124ea2c4545dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221298O&rows=1&wt=json
 - Corte costituzionale, n. 128/1979 (testo integrale) — versione `cc1:f9f3cba9e081` — https://www.cortecostituzionale.it/scheda-pronuncia/1979/128
 - Corte costituzionale, n. 32/1974 (testo integrale) — versione `cc1:7e4c4aeef0e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/32
@@ -79,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34959/2025, pronuncia:Corte di Cassazione — civile|22105/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:25undecies, norma:ccii:4, norma:cpc:152

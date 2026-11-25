@@ -1,6 +1,6 @@
 # Sospensiva e misure cautelari al TAR
 
-- ID: `ist-sospensiva` · materia: amministrativo · revisione 9 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-sospensiva` · materia: amministrativo · revisione 10 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda cautelare collegiale nel ricorso o con atto separato; in estrema urgenza istanza di decreto monocratico.
@@ -12,6 +12,7 @@
 - «Sono stato escluso da una graduatoria e senza un intervento immediato perdo il posto.»
 
 ## Presupposti
+- La domanda cautelare può essere proposta con il ricorso di merito o con distinto ricorso notificato alle altre parti. — _art. 55 c.p.a._ (ancora letterale trovata nel testo vigente)
 - Se il ricorrente, allegando di subire un pregiudizio grave e irreparabile durante il tempo necessario a giungere alla decisione sul ricorso, chiede l'emanazione di misure cautelari, compresa l'ingiunzione a pagare una somma in via provvisoria, che appaiono, secondo le circostanze, più idonee ad assicurare interinalmente gli effetti della decisione sul ricorso, il collegio si pronuncia con ordinanza emessa in camera di consiglio. — _art. 55 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - La concessione o il diniego della misura cautelare non può essere subordinata a cauzione quando la domanda cautelare attenga a diritti fondamentali della persona o ad altri beni di primario rilievo costituzionale. — _art. 55 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -91,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:Corte di Cassazione — civile|5839/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606269/2026, pronuncia:Corte di Cassazione — civile|20981/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:Corte di Cassazione — penale|7566/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

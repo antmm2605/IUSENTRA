@@ -1,7 +1,7 @@
 # Depositi bancari
 
-- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1834 c.c., art. 1835 c.c., art. 1836 c.c., art. 1838 c.c..
 
@@ -22,17 +22,15 @@
 - Sono salve le disposizioni delle leggi speciali. — _art. 1836 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Se l'archiviazione è richiesta dall'imprenditore con istanza depositata con le modalità previste nel comma 1 entro due mesi dall'accettazione dell'esperto, il termine di cui al primo periodo è ridotto, per una sola volta, a quattro mesi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- In tale caso il tribunale pronuncia decreto con il quale: a) fissa un termine, decorrente dall'iscrizione di cui all'articolo 45, comma 2, compreso tra trenta e sessanta giorni e prorogabile su istanza del debitore in presenza di giustificati motivi comprovati dalla predisposizione di un progetto di regolazione della crisi e dell'insolvenza, fino a ulteriori sessanta giorni, entro il quale il debitore deposita la proposta di concordato preventivo con il piano, l'attestazione di veridicità dei dati e di fattibilità e la documentazione di cui all'articolo 39, commi 1 e 2, oppure chiede l'omologazione degli accordi di ristrutturazione dei debiti, con la documentazione di cui all'articolo 39, comma 1, oppure l'omologazione del piano di ristrutturazione di cui all'articolo 64-bis, con la documentazione di cui all'articolo 39, commi 1 e 2; b) nomina un commissario giudiziale, disponendo che qu — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - È nullo ogni patto contrario. — _art. 1835 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - È nullo il patto col quale si esonera la banca dall'osservare, nell'amministrazione dei titoli, l'ordinaria diligenza. — _art. 1838 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- All'esecuzione si può procedere con la sola copia del dispositivo in pendenza del termine per il deposito della sentenza. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,19 +55,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — civile, sez. 1, n. 18691/2026, Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 6, n. 31605/2024, Corte di Cassazione — civile, sez. 3, n. 24801/2023, Corte di Cassazione — civile, sez. 1, n. 15665/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1834 c.c. (Depositi di danaro) — testo vigente, aggiornamento archivio n.d., versione `bf643b05ec776fd3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1834
 - art. 1835 c.c. (Libretto di deposito a risparmio) — testo vigente, aggiornamento archivio n.d., versione `5652613f8d7caa71` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1835
 - art. 1836 c.c. (Legittimazione del possessore) — testo vigente, aggiornamento archivio n.d., versione `f18fc3067d338971` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1836
 - art. 1838 c.c. (Deposito di titoli in amministrazione) — testo vigente, aggiornamento archivio n.d., versione `474c35ee601b7448` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1838
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
+- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — penale, sez. 5, n. 22675/2026 (testo integrale) — versione `790592e67a6ade21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026522675S&rows=1&wt=json
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
 - Corte costituzionale, n. 85/2015 (testo integrale) — versione `cc1:a7487770b21b` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/85
@@ -81,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32631/2025, pronuncia:Corte di Cassazione — penale|34036/2025, pronuncia:Corte di Cassazione — civile|18691/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21334/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:ccii:44, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Testamenti ordinari
 
-- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 601 c.c., art. 602 c.c., art. 603 c.c., art. 604 c.c..
 
@@ -12,6 +12,7 @@
 - «Il testamento di mia zia è battuto al computer e firmato solo in fondo: i miei cugini dicono che non conta.»
 
 ## Presupposti
+- Il testamento segreto, che manca di qualche requisito suo proprio, ha effetto come testamento olografo, qualora di questo abbia i requisiti. — _art. 607 c.c._ (ancora letterale trovata nel testo vigente)
 - Le forme ordinarie di testamento sono il testamento olografo e il testamento per atto di notaio. — _art. 601 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il testamento olografo deve essere scritto per intero, datato e sottoscritto di mano del testatore. — _art. 602 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se anche non è fatta indicando nome e cognome, è tuttavia valida quando designa con certezza la persona del testatore. — _art. 602 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,9 +32,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Della restituzione del testamento si prende nota in margine o in calce all'atto di consegna o di deposito. — _art. 608 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - La prova della non verità della data è ammessa soltanto quando si tratta di giudicare della capacità del testatore, della priorità di data tra più testamenti o di altra questione da decidersi in base al tempo del testamento. — _art. 602 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -69,11 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 606 c.c. (Nullità del testamento per difetto di forma) — testo vigente, aggiornamento archivio n.d., versione `b5ca821894e7e117` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art606
 - art. 607 c.c. (Validità del testamento segreto come olografo) — testo vigente, aggiornamento archivio n.d., versione `bb6124fad48582f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art607
 - art. 608 c.c. (Ritiro di testamento segreto od olografo) — testo vigente, aggiornamento archivio n.d., versione `aae8f744215e023d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art608
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 2, n. 12981/2026 (testo integrale) — versione `f47d8159a57fa2da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212981O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 9763/2025 (testo integrale) — versione `2cd03239ed624fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209763S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1431/2024 (testo integrale) — versione `a68d78211a21eccc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201431O&rows=1&wt=json
@@ -86,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24375/2025, pronuncia:Corte di Cassazione — penale|38220/2022, pronuncia:Corte di Cassazione — civile|12793/2026, pronuncia:Corte di Cassazione — civile|27585/2024
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|20524/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9

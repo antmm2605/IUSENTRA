@@ -1,6 +1,6 @@
 # Procedimento semplificato di cognizione (art. 281-decies)
 
-- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-decies c.p.c., art. 281-undecies c.p.c., art. 281-duodecies c.p.c., art. 281-terdecies c.p.c..
@@ -12,6 +12,7 @@
 - «Collega, la controparte ha chiesto di passare dal rito semplificato a quello ordinario.»
 
 ## Presupposti
+- Entro la stessa udienza l'attore può chiedere di essere autorizzato a chiamare in causa un terzo, se l'esigenza è sorta dalle difese del convenuto. — _art. 281-duodecies c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nello stesso modo procede quando, valutata la complessità della lite e dell'istruzione probatoria, ritiene che la causa debba essere trattata con il rito ordinario. — _art. 281-duodecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se procede ai sensi del primo comma il giudice provvede altresì sulla autorizzazione alla chiamata del terzo. — _art. 281-duodecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -74,3 +75,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

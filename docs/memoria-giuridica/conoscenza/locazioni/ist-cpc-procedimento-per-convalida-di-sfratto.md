@@ -1,7 +1,7 @@
 # Procedimento per convalida di sfratto
 
-- ID: `ist-cpc-procedimento-per-convalida-di-sfratto` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-per-convalida-di-sfratto` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 657 c.p.c., art. 658 c.p.c., art. 659 c.p.c., art. 660 c.p.c..
 
@@ -22,7 +22,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Fra la notificazione dell'intimazione di licenza o di sfratto e l'udienza devono intercorrere termini liberi non minori di venti giorni. — _art. 660 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Opposizione tardiva alla convalida: non è più ammessa se sono decorsi dieci giorni dall'esecuzione. — _art. 668 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le intimazioni di licenza o di sfratto indicate negli articoli precedenti debbono essere notificate a norma degli articoli 137 e seguenti, esclusa la notificazione al domicilio eletto. Il locatore può indicare nell'atto un indirizzo di posta elettronica certificata risultante da pubblici elenchi o eleggere un domicilio digitale speciale, altrimenti l'opposizione prevista nell'articolo 668 e qualsiasi altro atto del giudizio gli sono notificati presso il procuratore costituito. 178 La citazione per la convalida, redatta a norma dell'articolo 125, in luogo dell'invito e dell'avvertimento al convenuto previsti nell'articolo 163, terzo comma, numero 7), deve contenere, con l'invito a comparire nell'udienza indicata, l'avvertimento che se non comparisce o, comparendo, non si oppone, il giudice convalida la licenza o lo sfratto ai sensi dell'articolo 663 e che sussistendo i presupposti di legg — _art. 660 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,6 +58,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte costituzionale, n. 192/1995, Corte costituzionale, n. 286/1992, Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 657 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `16fe1e288baae6f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art657!vig=2022-10-17
@@ -74,7 +76,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 667 c.p.c. (Mutamento del rito) — testo vigente, aggiornamento archivio 05/03/2026, versione `ebc221c05847cebe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art667
 - art. 668 c.p.c. (Opposizione dopo la convalida) — testo vigente, aggiornamento archivio n.d., versione `c11073a9138be28a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art668
 - art. 669 c.p.c. (Giudizio separato per il pagamento di canoni) — testo vigente, aggiornamento archivio n.d., versione `be8d291516e387a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
 - Corte di Cassazione — civile, sez. 3, n. 29253/2024 (testo integrale) — versione `84a43c2b77894d4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329253S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25286/2024 (testo integrale) — versione `a9bfc3ae2af13df3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024325286O&rows=1&wt=json
@@ -88,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte di Cassazione — penale|43896/2021, pronuncia:Corte costituzionale|192/1995, pronuncia:Corte costituzionale|286/1992, pronuncia:Corte di Cassazione — civile|11406/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2948

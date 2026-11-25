@@ -1,6 +1,6 @@
 # Distribuzione della somma ricavata (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 541 c.p.c., art. 542 c.p.c..
@@ -17,7 +17,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Quando il produttore non sia individuato, è sottoposto alla stessa responsabilità il fornitore che abbia distribuito il prodotto nell'esercizio di un'attività commerciale, se ha omesso di comunicare al danneggiato, entro il termine di tre mesi dalla richiesta, l'identità e il domicilio del produttore o della persona che gli ha fornito il prodotto. — _art. 116 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se i creditori non raggiungono l'accordo di cui all'articolo precedente o il giudice dell'esecuzione non l'approva, ognuno di essi può chiedere che si proceda alla distribuzione della somma ricavata. 90 Il giudice dell'esecuzione, sentite le parti, distribuisce la somma ricavata a norma degli articoli 510 e seguenti e ordina il pagamento delle singole quote. — _art. 542 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,8 +48,9 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Fonti con versione
 - art. 541 c.p.c. (Distribuzione amichevole) — testo vigente, aggiornamento archivio n.d., versione `2cb7acd65ab8fd3b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art541
 - art. 542 c.p.c. (Distribuzione giudiziale) — testo vigente, aggiornamento archivio n.d., versione `a43281fcf5499174` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art542
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 116 d.lgs. 206/2005 (codice del consumo) (Responsabilità del fornitore) — testo vigente, aggiornamento archivio n.d., versione `477dac6544264057` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art116
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26130/2023
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:116, norma:cpc:152

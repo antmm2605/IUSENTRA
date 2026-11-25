@@ -1,7 +1,7 @@
 # Assenza e morte presunta
 
-- ID: `ist-cpc-assenza-e-morte-presunta` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-assenza-e-morte-presunta` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.59 c.p.c., art. 473-bis.60 c.p.c., art. 473-bis.61 c.p.c., art. 473-bis.62 c.p.c..
 
@@ -26,7 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il presidente del tribunale può anche disporre altri mezzi di pubblicità. Decorsi sei mesi dalla data dell'ultima pubblicazione, il giudice, su istanza del ricorrente, fissa con decreto l'udienza di comparizione davanti a sé del ricorrente e delle persone indicate nel ricorso a norma del primo comma, nonché il termine per la notificazione del ricorso e del decreto a cura del ricorrente. — _art. 473-bis.62 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - I provvedimenti indicati nell'articolo 48 del codice civile sono pronunciati dal tribunale in camera di consiglio su ricorso degli interessati, sentito il pubblico ministero. — _art. 473-bis.59 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,7 +51,8 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 473-bis.59 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
@@ -64,11 +65,10 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 473-bis.62 c.p.c. (Procedimento per la dichiarazione di morte presunta) — testo vigente, aggiornamento archivio n.d., versione `2c9624163b8bb932` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis62
 - art. 473-bis.63 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.63 c.p.c. (Pubblicazione della sentenza e sua esecuzione) — testo vigente, aggiornamento archivio n.d., versione `dadaf2563faae744` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis63
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis12

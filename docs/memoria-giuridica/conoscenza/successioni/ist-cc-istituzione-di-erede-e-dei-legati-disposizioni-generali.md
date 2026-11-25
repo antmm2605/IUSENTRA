@@ -1,6 +1,6 @@
 # Istituzione di erede e dei legati: disposizioni generali
 
-- ID: `ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.c., art. 625 c.c., art. 626 c.c., art. 627 c.c..
@@ -12,6 +12,7 @@
 - «Mio zio ha lasciato la casa a un amico, ma in realtà doveva girarla a una persona di sua fiducia.»
 
 ## Presupposti
+- Esse si considerano come un onere a carico dell'erede o del legatario, e si applica l'art. — _art. 629 c.c._ (ancora letterale trovata nel testo vigente)
 - L'errore sul motivo, sia esso di fatto o di diritto, è causa di annullamento della disposizione testamentaria, quando il motivo risulta dal testamento ed è il solo che ha determinato il testatore a disporre. — _art. 624 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la persona dell'erede o del legatario è stata erroneamente indicata, la disposizione ha effetto, quando dal contesto del testamento o altrimenti risulta in modo non equivoco quale persona il testatore voleva nominare. — _art. 625 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La disposizione ha effetto anche quando la cosa che forma oggetto della disposizione è stata erroneamente indicata o descritta, ma è certo a quale cosa il testatore intendeva riferirsi. — _art. 625 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25116/2024, pronuncia:Corte di Cassazione — civile|12268/2025, pronuncia:Corte di Cassazione — civile|706/2024, pronuncia:Corte di Cassazione — civile|8641/2024
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5045/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

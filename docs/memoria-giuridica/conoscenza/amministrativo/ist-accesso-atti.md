@@ -1,6 +1,6 @@
 # Accesso agli atti (l. 241/1990, art. 116 c.p.a.)
 
-- ID: `ist-accesso-atti` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-accesso-atti` · materia: amministrativo · revisione 9 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR nel rito dell'accesso, oppure richiesta di riesame al difensore civico o alla Commissione per l'accesso; TAR competente.
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14535/2026, pronuncia:Corte di Cassazione — civile|6272/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606896/2026, pronuncia:Corte di Cassazione — penale|6873/2026
 - r7 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

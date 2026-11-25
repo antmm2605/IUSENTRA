@@ -1,7 +1,7 @@
 # Ricorso per decreto ingiuntivo
 
-- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 16 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 17 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.
 
@@ -116,3 +116,4 @@
 - r14 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|299/2003, pronuncia:Corte costituzionale|65/1996
 - r15 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

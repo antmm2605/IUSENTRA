@@ -1,7 +1,7 @@
 # Divisione: disposizioni generali
 
-- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 713 c.c., art. 714 c.c., art. 715 c.c., art. 717 c.c..
 
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 26725/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 30246/2023, Corte di Cassazione — civile, sez. 2, n. 16794/2023, Corte di Cassazione — civile, sez. 2, n. 28159/2022, Corte costituzionale, n. 32/1990.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 713 c.c. (Facoltà di domandare la divisione) — testo vigente, aggiornamento archivio n.d., versione `ae7e2d500f88de1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art713
@@ -97,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|191/1983, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte di Cassazione — civile|36401/2022, pronuncia:Corte di Cassazione — civile|9384/2025, pronuncia:Corte di Cassazione — civile|16794/2023, pronuncia:Corte di Cassazione — civile|26725/2026, pronuncia:Corte di Cassazione — civile|28159/2022, pronuncia:Corte di Cassazione — civile|30246/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte di Cassazione — civile|24842/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

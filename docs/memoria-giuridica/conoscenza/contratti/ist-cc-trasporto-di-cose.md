@@ -1,7 +1,7 @@
 # Trasporto di cose
 
-- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1683 c.c., art. 1684 c.c., art. 1685 c.c., art. 1686 c.c..
 
@@ -12,6 +12,7 @@
 - «Ho chiesto al vettore di consegnare la merce a un altro destinatario.»
 
 ## Presupposti
+- Se le circostanze rendono impossibile la richiesta di istruzioni al mittente o se le istruzioni non sono attuabili, il vettore può depositare le cose a norma dell'art. 1514, o, se sono soggette a rapido deterioramento, può farle vendere a norma dell'art. 1515. — _art. 1686 c.c._ (ancora letterale trovata nel testo vigente)
 - Il mittente deve indicare con esattezza al vettore il nome del destinatario e il luogo di destinazione, la natura, il peso, la quantità e il numero delle cose da trasportare e gli altri estremi necessari per eseguire il trasporto. — _art. 1683 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se per l'esecuzione del trasporto occorrono particolari documenti, il mittente deve rimetterli al vettore all'atto in cui consegna le cose da trasportare. — _art. 1683 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Su richiesta del vettore, il mittente deve rilasciare una lettera di vettura con la propria sottoscrizione, contenente le indicazioni enunciate nell'articolo precedente e le condizioni convenute per il trasporto. — _art. 1684 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,9 +33,7 @@
 - Il vettore che esegue la riconsegna al destinatario senza riscuotere i propri crediti o gli assegni da cui è gravata la cosa, o senza esigere il deposito della somma controversa, è responsabile verso il mittente dell'importo degli assegni dovuti al medesimo e non può rivolgersi a quest'ultimo per il pagamento dei propri crediti, salva l'azione verso il destinatario. — _art. 1692 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il vettore è responsabile della perdita e dell'avaria delle cose consegnategli per il trasporto, dal momento in cui le riceve a quello in cui le riconsegna al destinatario, se non prova che la perdita o l'avaria è derivata da caso fortuito, dalla natura o dai vizi delle cose stesse o del loro imballaggio, o dal fatto del mittente o da quello del destinatario. — _art. 1693 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +56,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 17107/2026, Corte di Cassazione — civile, sez. L, n. 13920/2026, Corte di Cassazione — civile, sez. 3, n. 25348/2025, Corte di Cassazione — civile, sez. 2, n. 29331/2024.
 
 ## Fonti con versione
@@ -81,13 +80,9 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 1700 c.c. (Trasporto cumulativo) — testo vigente, aggiornamento archivio n.d., versione `5f0692bbdbd94621` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1700
 - art. 1701 c.c. (Diritto di accertamento dei vettori successivi) — testo vigente, aggiornamento archivio n.d., versione `bdca551512de7083` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1701
 - art. 1702 c.c. (Riscossione dei crediti da parte dell'ultimo vettore) — testo vigente, aggiornamento archivio n.d., versione `d754badceeb73adb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1702
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13920/2026, pronuncia:Corte di Cassazione — civile|17107/2026, pronuncia:Corte di Cassazione — civile|25348/2025, pronuncia:Corte di Cassazione — civile|29331/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

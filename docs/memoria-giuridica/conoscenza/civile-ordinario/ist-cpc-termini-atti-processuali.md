@@ -1,7 +1,7 @@
 # Termini (atti processuali)
 
-- ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 152 c.p.c., art. 153 c.p.c., art. 154 c.p.c., art. 155 c.p.c..
 
@@ -27,7 +27,7 @@
 - I termini perentori non possono essere abbreviati o prorogati, nemmeno sull'accordo delle parti. La parte che dimostra di essere incorsa in decadenze per causa ad essa non imputabile può chiedere al giudice di essere rimessa in termini. — _art. 153 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,16 +51,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 117/2003, Corte costituzionale, n. 99/2000, Corte costituzionale, n. 74/2026, Corte costituzionale, n. 127/2004, Corte costituzionale, n. 117/2000, Corte costituzionale, n. 174/2013.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 3/2015, Corte costituzionale, n. 117/2003.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 153 c.p.c. (Improrogabilità dei termini perentori) — testo vigente, aggiornamento archivio n.d., versione `4246adfe0e97b15f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art153
 - art. 154 c.p.c. (Prorogabilità del termine ordinatorio) — testo vigente, aggiornamento archivio n.d., versione `cc8abf6bf299e27d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art154
 - art. 155 c.p.c. (Computo dei termini) — testo vigente, aggiornamento archivio 05/03/2026, versione `977c41c096aa7888` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art155
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 1, n. 28034/2026 (testo integrale) — versione `4d5f71b281f0df0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128034O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27604/2026 (testo integrale) — versione `b6bb712560bc9c4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127604O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25137/2026 (testo integrale) — versione `23374e47c0a6c70d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125137O&rows=1&wt=json
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29677/2026, pronuncia:Corte costituzionale|99/2000
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte costituzionale|117/2003
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:9

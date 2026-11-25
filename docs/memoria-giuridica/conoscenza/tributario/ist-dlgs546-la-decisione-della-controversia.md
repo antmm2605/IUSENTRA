@@ -1,7 +1,7 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
 
@@ -28,7 +28,8 @@
 - La sentenza deve contenere: 1) l'indicazione della composizione del collegio, delle parti e dei loro difensori se vi sono; 2) la concisa esposizione dello svolgimento del processo; 3) le richieste delle parti; 4) la succinta esposizione dei motivi in fatto e diritto di accoglimento o di rigetto, relativi alle questioni di merito ed alle questioni attinenti ai vizi di annullabilità o di nullità dell'atto ; 52 5) il dispositivo. — _art. 36 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,6 +55,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - art. 38 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 525/2000); il testo va letto con le pronunce della Corte.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29487/2026, Corte di Cassazione — civile, sez. 5, n. 29496/2026, Corte di Cassazione — civile, sez. 5, n. 27079/2026, Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 27904/2026, Corte di Cassazione — civile, sez. 5, n. 27239/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 36 d.lgs. 546/1992 (Contenuto della sentenza) — testo vigente, aggiornamento archivio 21/11/2026, versione `a8bf201378dcb76f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art36
@@ -63,7 +65,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 85 d.lgs. 175/2024 (TU giustizia tributaria) (Contenuto della sentenza) — testo vigente, aggiornamento archivio 24/11/2026, versione `db0f0fc8445f8dab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art85
 - art. 86 d.lgs. 175/2024 (TU giustizia tributaria) (Pubblicazione e comunicazione della sentenza) — testo vigente, aggiornamento archivio 24/11/2026, versione `50111debd0c15d2d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art86
 - art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Sospensione del processo) — testo vigente, aggiornamento archivio 24/11/2026, versione `f7b4e2f6ff391002` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art87
-- art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. 5, n. 29484/2026 (testo integrale) — versione `ba34309a245e9a1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529484O&rows=1&wt=json
 - Corte costituzionale, n. 525/2000 (testo integrale) — versione `cc1:8191d7fc09e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/525
 
@@ -73,3 +76,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27239/2026, pronuncia:Corte di Cassazione — civile|27904/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:2

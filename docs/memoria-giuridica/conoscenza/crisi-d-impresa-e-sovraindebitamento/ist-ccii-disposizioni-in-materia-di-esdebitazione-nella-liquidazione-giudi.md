@@ -1,7 +1,7 @@
 # Disposizioni in materia di esdebitazione nella liquidazione giudiziale
 
-- ID: `ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 280 d.lgs. 14/2019 (CCII), art. 281 d.lgs. 14/2019 (CCII).
 
@@ -23,7 +23,7 @@
 - Il decreto del tribunale è comunicato agli organi della procedura, al pubblico ministero, al debitore e ai creditori ammessi al passivo non integralmente soddisfatti, i quali possono proporre reclamo a norma dell'articolo 124 nel termine di trenta giorni . Il decreto è iscritto nel registro delle imprese su richiesta del cancelliere. — _art. 281 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Contro la sentenza del tribunale che pronuncia sull'omologazione del concordato preventivo, del piano di ristrutturazione soggetto a omologazione o degli accordi di ristrutturazione oppure dispone l'apertura della liquidazione giudiziale le parti possono proporre reclamo. — _art. 51 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Se è in corso il procedimento penale per uno di tali reati o v'è stata applicazione di una delle misure di prevenzione di cui al decreto legislativo 6 settembre 2011, n. 159 , il tribunale rinvia la decisione sull'esdebitazione fino all'esito del relativo procedimento; b) non abbia distratto l'attivo o esposto passività insussistenti, cagionato o aggravato il dissesto rendendo gravemente difficoltosa la ricostruzione del patrimonio e del movimento degli affari o fatto ricorso abusivo al credito; c) non abbia ostacolato o rallentato lo svolgimento della procedura e abbia fornito agli organi ad essa preposti tutte le informazioni utili e i documenti necessari per il suo buon andamento; d) non abbia beneficiato di altra esdebitazione nei cinque anni precedenti la scadenza del termine per l'esdebitazione; e) non abbia già beneficiato dell'esdebitazione per due volte. — _art. 280 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,13 +49,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 22926/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 280 d.lgs. 14/2019 (CCII) (Condizioni per l'esdebitazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `7f5dd5b8eb385d99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art280
 - art. 281 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `245591071534ff7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art281
-- art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
 - Corte costituzionale, n. 74/2026 (testo integrale) — versione `cc1:d0dafb2deabb` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/74
 
 ## Cronologia delle revisioni
@@ -63,3 +63,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|74/2026, pronuncia:Corte di Cassazione — penale|22926/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|22926/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:51

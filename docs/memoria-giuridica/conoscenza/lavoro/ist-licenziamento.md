@@ -1,6 +1,6 @@
 # Impugnazione del licenziamento
 
-- ID: `ist-licenziamento` · materia: lavoro · revisione 13 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-licenziamento` · materia: lavoro · revisione 14 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
@@ -20,6 +20,8 @@
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ai termini a pena di decadenza non si applicano le norme sull'interruzione della prescrizione né, salvo diversa disposizione, quelle sulla sospensione. — _art. 2964 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 3 d.lgs. 23/2015: Corte cost. n. 194/2018 ha dichiarato «l'illegittimita' costituzionale dell'art. 3, comma 1, del decreto legislativo 4 marzo 2015, n. 23 (Disposizioni in materia di contratto di lavoro a tempo indeterminato a tutele crescenti, in attuazione della legge 10 dicembre 2014, n. 183) - sia nel testo originario sia nel testo modificato dall'art. 3, comma 1, del decreto-legge 12 luglio 2018, n. 87 (Disposizioni urgenti per la dignita' dei lavoratori e delle imprese), convertito, con modificazioni, nella legge 9 agosto 2018, n. 96 - limitatamente alle parole «di importo pari a due mensilita' dell'ultima retribuzione di riferimento per il ca». Il testo si legge con questa regola. — _art. 3 d.lgs. 23/2015_ (ancora letterale trovata nel testo vigente)
+- art. 3 d.lgs. 23/2015: Corte cost. n. 128/2024 ha dichiarato «l'illegittimita' costituzionale dell'art. 3, comma 2, del decreto legislativo 4 marzo 2015, n. 23 (Disposizioni in materia di contratto di lavoro a tempo indeterminato a tutele crescenti, in attuazione della legge 10 dicembre 2014, n. 183), nella parte in cui non prevede che si applichi anche nelle ipotesi di licenziamento per giustificato motivo oggettivo in cui sia direttamente dimostrata in giudizio l'insussistenza del fatto materiale allegato dal datore di lavoro, rispetto alla quale resta estranea ogni valutazione circa il ricollocamento del lavoratore». Il testo si legge con questa regola. — _art. 3 d.lgs. 23/2015_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il licenziamento va impugnato, a pena di decadenza, entro sessanta giorni dalla ricezione della sua comunicazione in forma scritta, con qualsiasi atto scritto anche extragiudiziale; poi entro centottanta giorni va depositato il ricorso o chiesta la conciliazione o l'arbitrato. La regola vale per tutti i casi di invalidità del licenziamento. — _art. 6 l. 604/1966; art. 32 l. 183/2010_ (ancora letterale trovata nel testo vigente)
@@ -121,3 +123,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:53 · fonti cambiate: prassi:INPS|Messaggio 20830/2012, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte costituzionale|186/2023, pronuncia:Corte costituzionale|200/2023, pronuncia:Corte costituzionale|54/2023
 - r13 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025
+- r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Ripartizione dell'attivo
 
-- ID: `ist-ccii-ripartizione-dell-attivo` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-ripartizione-dell-attivo` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 d.lgs. 14/2019 (CCII), art. 221 d.lgs. 14/2019 (CCII), art. 222 d.lgs. 14/2019 (CCII), art. 223 d.lgs. 14/2019 (CCII).
 
@@ -36,7 +36,7 @@
 - Il creditore ammesso a norma dell'articolo 208 ha diritto di concorrere sulle somme già distribuite nei limiti di quanto stabilito nell'articolo 225. — _art. 226 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- è competente il tribunale nel cui circondario il debitore ha il centro degli interessi principali. — _art. 27 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il titolare di diritti su beni mobili o immobili, se prova che il ritardo nella presentazione della domanda è dipeso da causa non imputabile, può chiedere che siano sospese le attività di liquidazione del bene sino all'accertamento del diritto. — _art. 226 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,7 +59,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 220 d.lgs. 14/2019 (CCII) (Procedimento di ripartizione) — testo vigente, aggiornamento archivio 21/11/2026, versione `41849443d1a677b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art220
@@ -75,8 +76,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 230 d.lgs. 14/2019 (CCII) (Pagamento ai creditori) — testo vigente, aggiornamento archivio 21/11/2026, versione `1bf9a7d4b3f9e1c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art230
 - art. 231 d.lgs. 14/2019 (CCII) (Rendiconto del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `a3454fea71af6df5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art231
 - art. 232 d.lgs. 14/2019 (CCII) (Ripartizione finale) — testo vigente, aggiornamento archivio 21/11/2026, versione `c6353a3eb832bd7e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art232
-- art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:27

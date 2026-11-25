@@ -1,6 +1,6 @@
 # Impugnazioni: disposizioni generali
 
-- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 568 c.p.p., art. 569 c.p.p., art. 570 c.p.p., art. 571 c.p.p..
@@ -12,6 +12,7 @@
 - «Il mio avvocato è cambiato: chi può firmare l'impugnazione?»
 
 ## Presupposti
+- La parte che ha diritto di appellare la sentenza di primo grado può proporre direttamente ricorso per cassazione. — _art. 569 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Sono sempre soggetti a ricorso per cassazione, quando non sono altrimenti impugnabili, i provvedimenti con i quali il giudice decide sulla libertà personale e le sentenze, salvo quelle sulla competenza che possono dare luogo a un conflitto di giurisdizione o di competenza a norma dell'articolo 28. — _art. 568 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la legge non distingue tra le diverse parti, tale diritto spetta a ciascuna di esse. — _art. 568 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la sentenza è appellata da una delle altre parti, si applica la disposizione dell'articolo 580. — _art. 569 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -20,6 +21,7 @@
 
 ## Eccezioni e tranelli
 - La disposizione del comma 1 non si applica nei casi previsti dall'articolo 606 comma 1 lettere d) ed e). — _art. 569 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 568 c.p.p.: Corte cost. n. 111/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 568, comma 4, del codice di procedura penale , in quanto interpretato nel senso che e' inammissibile, per carenza di interesse ad impugnare, il ricorso per cassazione proposto avverso sentenza di appello che, in fase predibattimentale e senza alcuna forma di contraddittorio, abbia dichiarato non doversi procedere per intervenuta prescrizione del reato». Il testo si legge con questa regola. — _art. 568 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Tale disposizione non si applica se, entro quindici giorni dalla notificazione del ricorso, le parti che hanno proposto appello dichiarano tutte di rinunciarvi per proporre direttamente ricorso per cassazione. — _art. 569 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -109,3 +111,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|298/2008, pronuncia:Corte costituzionale|306/2013, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte di Cassazione — penale|40581/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

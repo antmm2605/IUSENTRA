@@ -1,6 +1,6 @@
 # Procedimento cautelare
 
-- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 55 c.p.a., art. 56 c.p.a., art. 57 c.p.a., art. 58 c.p.a..
@@ -12,6 +12,7 @@
 - «La sospensiva è stata respinta ma ci sono fatti nuovi: posso ripresentarla?»
 
 ## Presupposti
+- La domanda cautelare può essere proposta con il ricorso di merito o con distinto ricorso notificato alle altre parti. — _art. 55 c.p.a._ (ancora letterale trovata nel testo vigente)
 - Se il ricorrente, allegando di subire un pregiudizio grave e irreparabile durante il tempo necessario a giungere alla decisione sul ricorso, chiede l'emanazione di misure cautelari, compresa l'ingiunzione a pagare una somma in via provvisoria, che appaiono, secondo le circostanze, più idonee ad assicurare interinalmente gli effetti della decisione sul ricorso, il collegio si pronuncia con ordinanza emessa in camera di consiglio. — _art. 55 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - La concessione o il diniego della misura cautelare non può essere subordinata a cauzione quando la domanda cautelare attenga a diritti fondamentali della persona o ad altri beni di primario rilievo costituzionale. — _art. 55 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Ai fini del giudizio cautelare, se la notificazione è effettuata a mezzo del servizio postale, il ricorrente, se non è ancora in possesso dell'avviso di ricevimento, può provare la data di perfezionamento della notificazione producendo copia dell'attestazione di consegna del servizio di monitoraggio della corrispondenza nel sito internet delle poste. — _art. 55 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -94,3 +95,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604005/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606212/2026, pronuncia:Corte costituzionale|278/2016, pronuncia:CdS GIURISDIZIONALE - ROMA|202509757/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202603932/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606148/2026
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
 
-- ID: `ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec` · materia: violazioni amministrative · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec` · materia: violazioni amministrative · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 d.lgs. 285/1992 (codice della strada), art. 195 d.lgs. 285/1992 (codice della strada), art. 196 d.lgs. 285/1992 (codice della strada), art. 197 d.lgs. 285/1992 (codice della strada).
@@ -24,6 +24,8 @@
 - Quando più persone concorrono in una violazione, per la quale è stabilita una sanzione amministrativa pecuniaria, ciascuno soggiace alla sanzione per la violazione prevista, salvo che la legge disponga diversamente. — _art. 197 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In deroga a quanto disposto nel comma 1, nell'ambito delle aree pedonali urbane e nelle zone a traffico limitato, il trasgressore ai divieti di accesso e agli altri singoli obblighi e divieti o limitazioni soggiace alle sanzioni previste per ogni singola violazione. — _art. 198 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel rispetto delle condizioni di sicurezza della circolazione e fatti salvi i divieti posti da altre disposizioni, l'organo accertatore può autorizzare il trasgressore a completare il viaggio o a raggiungere il luogo di destinazione per la via più breve e nel più breve tempo possibile. — _art. 198-bis d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 201 d.lgs. 285/1992 (codice della strada): Corte cost. n. 198/1996 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo "nella parte in cui, nell'ipotesi di identificazione dell'effettivo trasgressore o degli altri responsabili avvenuta successivamente alla commissione della violazione, fa decorrere il termine di centocinquanta giorni per la notifica della contestazione dalla data dell'avvenuta identificazione, anziche' dalla data in cui risultino dai pubblici registri l'intestazione o le altre qualifiche dei soggetti responsabili o comunque dalla data in cui la pubblica amministrazione e' posta in grado di provvedere alla loro identificazion». Il testo si legge con questa regola. — _art. 201 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- art. 204-bis d.lgs. 285/1992 (cod. strada): Corte cost. n. 114/2004 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo». Il testo si legge con questa regola. — _art. 204-bis d.lgs. 285/1992 (cod. strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Le sanzioni amministrative pecuniarie previste dagli articoli 141, 142, 145, 146, 149, 154, 174, 176, commi 19 e 20, e 178 sono aumentate di un terzo quando la violazione è commessa dopo le ore 22 e prima delle ore 7; tale incremento della sanzione quando la violazione è accertata da uno dei soggetti di cui all'articolo 208, comma 1, primo periodo, è destinato ad alimentare il Fondo di cui all' articolo 6-bis del decreto-legge 3 agosto 2007, n. 117 , convertito, con modificazioni, dalla legge 2 ottobre 2007, n. 160 , e successive modificazioni. — _art. 195 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -109,3 +111,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte costituzionale|462/2006, pronuncia:Corte di Cassazione — civile|5010/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

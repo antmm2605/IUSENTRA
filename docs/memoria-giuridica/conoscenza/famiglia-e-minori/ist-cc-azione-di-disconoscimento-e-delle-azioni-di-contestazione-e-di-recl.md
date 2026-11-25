@@ -1,7 +1,7 @@
 # Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio
 
-- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.c., art. 245 c.c., art. 246 c.c., art. 247 c.c..
 
@@ -12,10 +12,13 @@
 - «Sono maggiorenne e voglio togliere il cognome dell'uomo che risulta mio padre ma non lo è.»
 
 ## Presupposti
+- Se il presunto padre o la madre titolari dell'azione di disconoscimento di paternità sono morti senza averla promossa, ma prima che sia decorso il termine previsto dall'articolo 244, sono ammessi ad esercitarla in loro vece i discendenti o gli ascendenti; il nuovo termine decorre dalla morte del presunto padre o della madre, o dalla nascita del figlio se si tratta di figlio postumo o dal raggiungimento della maggiore età da parte di ciascuno dei discendenti. — _art. 246 c.c._ (ancora letterale trovata nel testo vigente)
 - Il presunto padre, la madre ed il figlio sono litisconsorti necessari nel giudizio di disconoscimento. — _art. 247 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 244 c.c.: Corte cost. n. 134/1985 ha dichiarato «l'illegittimita' costituzionale "dell'art. 244, secondo comma, del codice civile, nella parte in cui non dispone, per il caso previsto dal n. 3 dell'art. 235 dello stesso codice, che il termine dell'azione di disconoscimento decorra dal giorno in cui il marito sia venuto a conoscenza dell'adulterio della moglie». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 244 c.c.: Corte cost. n. 170/1999 ha dichiarato «l'illegittimita' costituzionale dell'art. 244, secondo comma, del codice civile, nella parte in cui non prevede che il termine per la proposizione dell'azione di disconoscimento della paternita', nell'ipotesi di impotenza solo di generare, contemplata dal numero 2) dell'art. 235 dello stesso codice, decorra per il marito dal giorno in cui esso sia venuto a conoscenza della propria impotenza di generare" e "in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, l'illegittimita' costituzionale dell'art. 244, primo comma, del codice civile, nella parte in cui non prevede che il termine pe». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 245 c.c.: Corte cost. n. 322/2011 ha dichiarato «l'illegittimita' costituzionale dell' articolo 245 del codice civile , nella parte in cui non prevede che la decorrenza del termine indicato nell' art. 244 cod. civ. e' sospesa anche nei confronti del soggetto che, sebbene non interdetto, versi in condizione di abituale grave infermita' di mente, che lo renda incapace di provvedere ai propri interessi, sino a che duri tale stato di incapacita' naturale». Il testo si legge con questa regola. — _art. 245 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'azione di disconoscimento della paternità da parte della madre deve essere proposta nel termine di sei mesi dalla nascita del figlio ovvero dal giorno in cui è venuta a conoscenza dell'impotenza di generare del marito al tempo del concepimento. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,7 +35,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Per gli altri legittimati l'azione può essere proposta dal tutore o, in mancanza di questo, da un curatore speciale, previa autorizzazione del giudice. — _art. 245 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 244 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 134/1985); il testo va letto con le pronunce della Corte.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 322/2011, Corte di Cassazione — civile, sez. L, n. 17520/2024, Corte di Cassazione — civile, sez. 2, n. 37989/2022, Corte di Cassazione — civile, sez. 1, n. 545/2026.
 
@@ -65,8 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 247 c.c. (Legittimazione passiva) — testo vigente, aggiornamento archivio 29/04/2026, versione `5437008404b4cacb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art247
 - art. 248 c.c. (Legittimazione all'azione di contestazione dello stato di figlio. Imprescrittibilità) — testo vigente, aggiornamento archivio n.d., versione `705088fbb38e8178` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art248
 - art. 249 c.c. (Legittimazione all'azione di reclamo dello stato di figlio. Imprescrittibilità) — testo vigente, aggiornamento archivio n.d., versione `69ce3c6e826c8232` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art249
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
 - Corte costituzionale, n. 322/2011 (testo integrale) — versione `cc1:5ff778503614` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/322
 - Corte costituzionale, n. 379/2008 (testo integrale) — versione `cc1:888321ee5b6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/379
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|319/2007
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis

@@ -1,6 +1,6 @@
 # Conciliazione in materia di lavoro (artt. 410-412-ter)
 
-- ID: `ist-conciliazione-lavoro` · materia: lavoro · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-conciliazione-lavoro` · materia: lavoro · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** conciliazione in sede protetta (commissione presso l'Ispettorato, sede sindacale o prevista dai contratti collettivi); impugnazione scritta delle rinunce invalide entro sei mesi; Tribunale in funzione di giudice del lavoro.
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12056/2026, pronuncia:Corte di Cassazione — civile|31008/2025, pronuncia:Corte di Cassazione — civile|28015/2026, pronuncia:Corte di Cassazione — civile|29367/2026, pronuncia:Corte di Cassazione — civile|29372/2026
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7759/2026
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

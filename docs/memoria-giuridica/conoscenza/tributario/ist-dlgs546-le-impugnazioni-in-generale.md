@@ -1,6 +1,6 @@
 # Le impugnazioni in generale
 
-- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 546/1992, art. 50 d.lgs. 546/1992, art. 51 d.lgs. 546/1992.
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - I mezzi d'impugnazione 1. i mezzi per impugnare le sentenze delle corti di giustizia tributaria di primo e secondo grado sono l'appello, il ricorso per cassazione e la revocazione. — _art. 50 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice d'appello può disporre con ordinanza non impugnabile che l'efficacia esecutiva o l'esecuzione siano sospese quando dalle stessa possa derivare l'altra parte gravissimo danno. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -65,7 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 103 d.lgs. 175/2024 (TU giustizia tributaria) (Disposizioni generali applicabili) — testo vigente, aggiornamento archivio 24/11/2026, versione `a51d64e8f6a5eeb9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art103
 - art. 104 d.lgs. 175/2024 (TU giustizia tributaria) (I mezzi d'impugnazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `e013e6720c3d8604` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art104
 - art. 105 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Termini di impugnazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `063848e8fc90c28b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art105
-- art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — civile, sez. 5, n. 29153/2026 (testo integrale) — versione `733101ce125b2fd9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529153O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 29155/2026 (testo integrale) — versione `17f601382b03ca3e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529155O&rows=1&wt=json
 - Corte costituzionale, n. 25/2014 (testo integrale) — versione `cc1:5e7aa791441a` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/25
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21729/2026, pronuncia:Corte costituzionale|181/2012
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:dlgs546:2

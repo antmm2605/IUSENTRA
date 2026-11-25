@@ -1,6 +1,6 @@
 # Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 14/2019 (CCII), art. 41 d.lgs. 14/2019 (CCII), art. 42 d.lgs. 14/2019 (CCII), art. 43 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Vogliamo depositare subito la domanda per proteggerci dai creditori e presentare il piano più avanti.»
 
 ## Presupposti
+- Successivamente alla prima udienza, la domanda non può essere proposta autonomamente sino alla conclusione del procedimento per la apertura della liquidazione giudiziale. — _art. 40 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Il procedimento per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale si svolge dinanzi al tribunale in composizione collegiale, con le modalità previste dalla presente sezione. — _art. 40 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la notificazione a mezzo di posta elettronica certificata di cui al comma 6 non risulta possibile o non ha esito positivo per causa imputabile al destinatario, il ricorso e il decreto sono notificati senza indugio, a cura della cancelleria, mediante il loro inserimento nel portale dei servizi telematici gestito dal Ministero della giustizia, all'interno di un'area riservata collegata al codice fiscale del destinatario, generata dal portale e accessibile al destinatario . La notificazione si ha per eseguita nel terzo giorno successivo a quello in cui è compiuto l'inserimento o, se anteriore, nella data in cui il destinatario accede all'area riservata . — _art. 40 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la notificazione non risulta possibile o non ha esito positivo, per cause non imputabili al destinatario, la notifica, a cura del ricorrente, si esegue esclusivamente di persona a norma dell' articolo 107, primo comma, del decreto del Presidente della Repubblica 15 dicembre 1959, n. 1229 , presso la sede risultante dal registro delle imprese o, per i soggetti non iscritti nel registro delle imprese, presso la residenza. — _art. 40 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -92,3 +93,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26893/2026, pronuncia:Corte di Cassazione — civile|27801/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|27801/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

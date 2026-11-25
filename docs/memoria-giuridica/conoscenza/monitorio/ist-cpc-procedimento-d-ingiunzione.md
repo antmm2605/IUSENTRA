@@ -1,7 +1,7 @@
 # Procedimento d'ingiunzione
 
-- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 633 c.p.c., art. 634 c.p.c., art. 635 c.p.c., art. 636 c.p.c..
 
@@ -20,6 +20,7 @@
 
 ## Eccezioni e tranelli
 - Restano salve le disposizioni delle leggi sulla riscossione delle entrate patrimoniali dello Stato e degli enti o istituti sopra indicati. — _art. 635 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 650 c.p.c.: Corte cost. n. 120/1976 ha dichiarato «l'illegittimita' costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto». Il testo si legge con questa regola. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se esistono le condizioni previste nell'articolo 633, il giudice, con decreto motivato da emettere entro trenta giorni dal deposito del ricorso , ingiunge all'altra parte di pagare la somma o di consegnare la cosa o la quantità di cose chieste o invece di queste la somma di cui all'articolo 639 nel termine di quaranta giorni, con l'espresso avvertimento che nello stesso termine può essere fatta opposizione a norma degli articoli seguenti e che, in mancanza di opposizione, si procederà a esecuzione forzata. 103 Quando concorrono giusti motivi, il termine può essere ridotto sino a dieci giorni oppure aumentato a sessanta. Se l'intimato risiede in uno degli altri Stati dell'Unione europea, il termine è di cinquanta giorni e può essere ridotto fino a venti giorni. — _art. 641 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -111,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

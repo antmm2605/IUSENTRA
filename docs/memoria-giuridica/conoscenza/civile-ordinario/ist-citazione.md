@@ -1,6 +1,6 @@
 # Atto di citazione (rito ordinario di cognizione)
 
-- ID: `ist-citazione` · materia: civile ordinario · revisione 12 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-citazione` · materia: civile ordinario · revisione 13 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione a udienza fissa notificato al convenuto, con iscrizione a ruolo.
@@ -115,3 +115,4 @@
 - r10 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22686/2026, pronuncia:Corte di Cassazione — civile|23977/2026, pronuncia:Corte di Cassazione — civile|26018/2026, pronuncia:Corte costituzionale|35/2013, pronuncia:Corte di Cassazione — civile|27736/2026, pronuncia:Corte di Cassazione — civile|29666/2026
 - r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24297/2026, pronuncia:Corte di Cassazione — civile|25872/2026, pronuncia:Corte costituzionale|92/2019, pronuncia:Corte di Cassazione — civile|22686/2026
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

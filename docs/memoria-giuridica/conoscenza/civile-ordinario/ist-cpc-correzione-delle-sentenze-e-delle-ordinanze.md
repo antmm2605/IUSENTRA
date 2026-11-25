@@ -1,7 +1,7 @@
 # Correzione delle sentenze e delle ordinanze
 
-- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.c., art. 288 c.p.c., art. 289 c.p.c..
 
@@ -24,7 +24,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - I provvedimenti istruttori, che non contengono la fissazione dell'udienza successiva o del termine entro il quale le parti debbono compiere gli atti processuali, possono essere integrati, su istanza di parte o d'ufficio, entro il termine perentorio di sei mesi dall'udienza in cui i provvedimenti furono pronunciati, oppure dalla loro notificazione o comunicazione se prescritte. — _art. 289 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - L'integrazione è disposta dal presidente del collegio nel caso di provvedimento collegiale e dal giudice istruttore negli altri casi, con decreto che è comunicato a tutte le parti a cura del cancelliere. — _art. 289 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,14 +51,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte costituzionale, n. 119/1996, Corte di Cassazione — civile, sez. 2, n. 24723/2026, Corte costituzionale, n. 185/2023.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 287 c.p.c. (Casi di correzione) — testo vigente, aggiornamento archivio n.d., versione `6c540a792a49dc0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art287
 - art. 288 c.p.c. (Procedimento di correzione) — testo vigente, aggiornamento archivio n.d., versione `6d2b782e49cee1cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art288
 - art. 289 c.p.c. (Integrazione dei provvedimenti istruttori) — testo vigente, aggiornamento archivio n.d., versione `3c54b5eb6865c319` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art289
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte di Cassazione — civile, sez. 5, n. 29041/2026 (testo integrale) — versione `5303ea789fd8045e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529041O&rows=1&wt=json
 - Corte costituzionale, n. 335/2004 (testo integrale) — versione `cc1:c5cb32ff2b3e` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/335
 - Corte costituzionale, n. 393/1994 (testo integrale) — versione `cc1:fa6919704c4d` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/393
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20174/2026, pronuncia:Corte di Cassazione — civile|21778/2026, pronuncia:Corte costituzionale|119/1996, pronuncia:Corte di Cassazione — civile|27915/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323

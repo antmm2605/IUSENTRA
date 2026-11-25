@@ -1,7 +1,7 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 323 c.p.c., art. 324 c.p.c., art. 325 c.p.c., art. 326 c.p.c..
 
@@ -33,7 +33,8 @@
 - Salvi i casi di cui ai numeri 1, 2, 3 e 6 dell'articolo 395, l'acquiescenza risultante da accettazione espressa o da atti incompatibili con la volontà di avvalersi delle impugnazioni ammesse dalla legge ne esclude la proponibilità. L'impugnazione parziale importa acquiescenza alle parti della sentenza non impugnate. — _art. 329 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'appello contro le sentenze del giudice di pace si propone al tribunale, quello contro le sentenze del tribunale alla corte d'appello del luogo del giudice che ha pronunciato. — _art. 341 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le sentenze d'appello o in unico grado si impugnano con ricorso per cassazione; la revocazione si propone davanti allo stesso giudice che ha pronunciato la sentenza. — _art. 360 c.p.c.; art. 398 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29392/2026, Corte costituzionale, n. 230/2010, Corte costituzionale, n. 93/2018, Corte costituzionale, n. 74/2005, Corte di Cassazione — civile, sez. 2, n. 29551/2026, Corte di Cassazione — civile, sez. 5, n. 29351/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 406/1998, Corte di Cassazione — civile, sez. 2, n. 22032/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
@@ -80,7 +82,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 336 c.p.c. (Effetti della riforma o della cassazione) — testo vigente, aggiornamento archivio n.d., versione `e061e82de5c20158` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art336
 - art. 337 c.p.c. (Sospensione dell'esecuzione e dei processi) — testo vigente, aggiornamento archivio n.d., versione `7fbfe0050a32bcad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art337
 - art. 338 c.p.c. (Effetti dell'estinzione del procedimento di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `9d31247414d94544` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art338
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 341 c.p.c. (Giudice dell'appello) — testo vigente, aggiornamento archivio n.d., versione `d3a70ba21106f7a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art341
+- art. 360 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b70919a477b4f68f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360!vig=2022-10-17
+- art. 360 c.p.c. (Sentenze impugnabili e motivi di ricorso) — testo vigente, aggiornamento archivio n.d., versione `cbf080d9733b408b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360
+- art. 398 c.p.c. (Proposizione della domanda di revocazione) — testo vigente, aggiornamento archivio n.d., versione `da8d3862ee038f7d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art398
 - Corte costituzionale, n. 89/2021 (testo integrale) — versione `cc1:ac0a455d3533` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/89
 - Corte costituzionale, n. 212/2020 (testo integrale) — versione `cc1:646cd827e06c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/212
 - Corte di Cassazione — civile, sez. 2, n. 28413/2026 (testo integrale) — versione `def30439bbd8966a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228413O&rows=1&wt=json
@@ -94,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|75/2019, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte di Cassazione — civile|29392/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:341, norma:cpc:360, norma:cpc:398, norma:cpc:9

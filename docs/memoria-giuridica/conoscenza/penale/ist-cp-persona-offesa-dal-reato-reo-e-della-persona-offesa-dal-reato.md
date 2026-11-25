@@ -1,6 +1,6 @@
 # Persona offesa dal reato (reo e della persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
@@ -32,7 +32,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Vi è rinuncia tacita, quando chi ha facoltà di proporre querela ha compiuto fatti incompatibili con la volontà di querelarsi. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte costituzionale|901/1988, pronuncia:Corte di Cassazione — penale|22535/2026, pronuncia:Corte costituzionale|263/2000, pronuncia:Corte di Cassazione — civile|21230/2026, pronuncia:Corte di Cassazione — penale|37028/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7224/2026, pronuncia:Corte di Cassazione — penale|39509/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

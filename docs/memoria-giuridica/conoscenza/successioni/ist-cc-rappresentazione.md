@@ -1,7 +1,7 @@
 # Rappresentazione
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
 
@@ -12,26 +12,25 @@
 - «Siamo nipoti di più fratelli premorti e non sappiamo come si divide l'eredità.»
 
 ## Presupposti
-- La rappresentazione fa subentrare i discendenti ... nel luogo e nel grado del loro ascendente, in tutti i casi in cui questi non può o non vuole accettare l'eredità o il legato. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si ha rappresentazione nella successione testamentaria quando il testatore non ha provveduto per il caso in cui l'istituto non possa o non voglia accettare la eredità o il legato, e sempre che non si tratti di legato di usufrutto o di altro diritto di natura personale. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rappresentazione ha luogo, nella linea retta, a favore dei discendenti dei figli, legittimati e adottivi, nonché dei discendenti dei figli del defunto, e, nella linea collaterale, a favore dei discendenti dei fratelli e delle sorelle del defunto. 223 I discendenti possono succedere per rappresentazione anche se hanno rinunziato all'eredità della persona in luogo della quale subentrano, o sono incapaci o indegni di succedere rispetto a questa. — _art. 468 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rappresentazione ha luogo in infinito, siano uguali o disuguali il grado dei discendenti e il loro numero in ciascuna stirpe. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando vi è rappresentazione, la divisione si fa per stirpi. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se uno stipite ha prodotto più rami, la suddivisione avviene per stirpi anche in ciascun ramo, e per capi tra i membri del medesimo ramo. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimita' costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». L'articolo non si applica. — _art. 467 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 468 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimita' costituzionale "dell' art. 468 del Codice civile , a norma dell' art. 27 della legge 11 marzo 1953, n. 87 , e negli stessi limiti di cui al predetto art. 467 del Codice civile». Il testo si legge con questa regola. — _art. 468 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
+- Le procedure ADR devono rispettare le seguenti prescrizioni: a) essere disponibili e facilmente accessibili online e offline per entrambe le parti, a prescindere dalla loro ubicazione; b) consentire la partecipazione alle parti senza obbligo di assistenza legale; è fatto sempre salvo il diritto delle parti di ricorrere al parere di un soggetto indipendente o di essere rappresentate o assistite da terzi in qualsiasi fase della procedura; c) essere gratuite o disponibili a costi minimi per i consumatori; d) l'organismo ADR che ha ricevuto una domanda dà alle parti comunicazione dell'avvio della procedura relativa alla controversia non appena riceve il fascicolo completo della domanda; e) concludersi entro il termine di novanta giorni dalla data di ricevimento del fascicolo completo della domanda da parte dell'organismo ADR; in caso di controversie particolarmente complesse, l'organismo ADR — _art. 141-quater d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,23 +52,20 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 467 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
 - art. 468 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 377/1994.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 467 c.c. (Rappresentazione) — testo vigente, aggiornamento archivio n.d., versione `b5739492eefb866f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art467
 - art. 468 c.c. (Soggetti) — testo vigente, aggiornamento archivio n.d., versione `85ae81244864cdc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art468
 - art. 469 c.c. (Estensione del diritto di rappresentazione. Divisione) — testo vigente, aggiornamento archivio n.d., versione `72dda344aff96dd4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art469
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
+- art. 141-quater d.lgs. 206/2005 (codice del consumo) (Trasparenza, efficacia, equità e libertà) — testo vigente, aggiornamento archivio n.d., versione `1fcd20d5af3eb5b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quater
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. 1, n. 8579/2026 (testo integrale) — versione `22347cd7530e511d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108579O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 8191/2024 (testo integrale) — versione `7391f5c2035434f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024208191O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 5852/2025 (testo integrale) — versione `f05476d385050c15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025205852O&rows=1&wt=json
@@ -81,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|15/2006
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

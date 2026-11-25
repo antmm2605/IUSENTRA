@@ -1,6 +1,6 @@
 # Procedimento e dei provvedimenti
 
-- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 374 c.p.c., art. 375 c.p.c., art. 376 c.p.c., art. 377 c.p.c..
@@ -12,6 +12,7 @@
 - «Mi è arrivato l'avviso di fissazione dell'adunanza per il ricorso.»
 
 ## Presupposti
+- Si applica alla deliberazione della corte la disposizione dell'articolo 276. — _art. 380 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La Corte pronuncia a sezioni unite nei casi previsti nel n. 1) dell'articolo 360 e nell'articolo 362. — _art. 374 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la sezione semplice ritiene di non condividere il principio di diritto enunciato dalle sezioni unite, rimette a queste ultime, con ordinanza motivata, la decisione del ricorso. — _art. 374 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il primo presidente, su presentazione del ricorso a cura del cancelliere, fissa l'udienza o l'adunanza della camera di consiglio e nomina il relatore per i ricorsi assegnati alle sezioni unite. — _art. 377 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -116,3 +117,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25250/2026, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte costituzionale|102/2025, pronuncia:Corte costituzionale|6/2024
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

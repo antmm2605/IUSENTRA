@@ -1,6 +1,6 @@
 # Finalità e contenuti del concordato preventivo
 
-- ID: `ist-ccii-finalita-e-contenuti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-finalita-e-contenuti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 84 d.lgs. 14/2019 (CCII), art. 85 d.lgs. 14/2019 (CCII), art. 86 d.lgs. 14/2019 (CCII), art. 87 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Il piano di concordato del mio cliente prevede classi diverse e io, fornitore, sono stato messo in una classe sfavorita.»
 
 ## Presupposti
+- Ai fini del computo della percentuale del cinque per cento, non si considerano i crediti della società che controlla la società debitrice, delle società da questa controllate e di quelle sottoposte a comune controllo. — _art. 90 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Il piano può prevedere la suddivisione dei creditori in classi con trattamenti differenziati tra creditori appartenenti a classi diverse. — _art. 85 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il debitore presenta, con la proposta di concordato e unitamente alla documentazione prevista dall'articolo 39, un piano contenente: a) l'indicazione del debitore e delle eventuali parti correlate, le sue attività e passività al momento della presentazione del piano e la descrizione della situazione economico-patrimoniale e finanziaria dell'impresa e della posizione dei lavoratori; b) una descrizione delle cause e dell'entità dello stato di crisi o di insolvenza in cui si trova e l'indicazione delle strategie d'intervento; c) il valore di liquidazione alla data della domanda di concordato, corrispondente al valore realizzabile, in sede di liquidazione giudiziale, dalla liquidazione dei beni e dei diritti, comprensivo dell'eventuale maggior valore economico realizzabile nella medesima sede dalla cessione dell'azienda in esercizio nonché delle ragionevoli prospettive di realizzo delle azio — _art. 87 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Fermo restando per il concordato in continuità aziendale il rispetto dell'articolo 84, commi 6 e 7, se il credito tributario e contributivo è assistito da privilegio, la percentuale, i tempi di pagamento e le eventuali garanzie non possono essere inferiori o meno vantaggiosi rispetto a quelli offerti ai creditori che hanno un grado di privilegio inferiore o a quelli che hanno una posizione giuridica e interessi economici omogenei a quelli delle agenzie e degli enti di cui al primo periodo. — _art. 88 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +76,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19648/2023, pronuncia:Corte di Cassazione — civile|19790/2026, pronuncia:Corte di Cassazione — penale|33944/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19790/2026, pronuncia:Corte di Cassazione — penale|33944/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

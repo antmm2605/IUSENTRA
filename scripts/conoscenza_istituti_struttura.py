@@ -54,7 +54,19 @@ ESTREMI = {
     "tu175": ("d.lgs. 175/2024", "d.lgs. 175/2024 (TU giustizia tributaria)"),
     "dlgs28": ("d.lgs. 28/2010", "d.lgs. 28/2010"), "l392": ("l. 392/1978", "l. 392/1978"),
     "l431": ("l. 431/1998", "l. 431/1998"),
+    "dlgs274": ("d.lgs. 274/2000", "d.lgs. 274/2000"), "dlgs168": ("d.lgs. 168/2003", "d.lgs. 168/2003"),
+    "dlgs150_11": ("d.lgs. 150/2011", "d.lgs. 150/2011"), "dl269": ("d.l. 269/2003", "d.l. 269/2003"),
 }
+
+# Norme che la ricerca della disciplina speciale consulta anche se la loro partizione non è un istituto
+# (lex/conoscenza/speciali.py): collegio e giudice monocratico, azione penale d'ufficio, giudice di pace penale,
+# sezioni specializzate in materia di impresa.
+EXTRA = [("cpc", "regio.decreto:1940-10-28;1443", "50bis"), ("cpc", "regio.decreto:1940-10-28;1443", "50ter"),
+         ("cpp", "decreto.del.presidente.della.repubblica:1988-09-22;447", "50"),
+         ("cp", "regio.decreto:1930-10-19;1398", "160"), ("cp", "regio.decreto:1930-10-19;1398", "161"),
+         ("dlgs274", "decreto.legislativo:2000-08-28;274", "4"), ("dlgs168", "decreto.legislativo:2003-06-27;168", "3"),
+         ("dlgs150_11", "decreto.legislativo:2011-09-01;150", "18"), ("dl269", "decreto.legge:2003-09-30;269", "42"),
+         ("cpc", "regio.decreto:1940-10-28;1443", "669quaterdecies")]
 
 # Selezione: (atto, espressione cercata nel percorso «NUMERO rubrica > …» della partizione, materia | None = esclusa).
 # Vale la prima regola che corrisponde; una partizione senza regola resta fuori.
@@ -360,7 +372,7 @@ def main() -> int:
         e = estremi(atto, numero)
         return per_estremi.get(e) or f"{atto}:{numero.replace('.', '')}"
 
-    def registra(atto: str, doc: int, numero: str) -> str | None:
+    def registra(atto: str, doc: int, numero: str, urn_atto: str = "") -> str | None:
         r = _testo(conn, doc, numero)
         if r is None or _ABROGATO.search(r[1][:250]):
             return None
@@ -368,7 +380,7 @@ def main() -> int:
         if k not in registro:
             vig = conn.execute("SELECT coalesce(vigenza,'') FROM normative_documents WHERE id=?", (doc,)).fetchone()[0]
             agg = date.fromisoformat(vig[11:]).strftime("%d/%m/%Y") if vig.startswith("VIGENTE_AL:") else ""
-            urn = struttura[atto]["urn"].replace("urn:nir:stato:", "")
+            urn = urn_atto or struttura[atto]["urn"].replace("urn:nir:stato:", "")
             registro[k] = {"estremi": estremi(atto, numero), "citazione": citazione(atto, numero),
                            "rubrica": rubrica_articolo(r[1], r[2]), "testo": r[1],
                            "url": f"https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:{urn}~art{numero.replace('.', '')}",
@@ -433,6 +445,14 @@ def main() -> int:
                                               "fonte": {**fonte, "articolo": testa, "citazioni_cassazione": conteggi[k]},
                                               "articoli": gruppo, "reato": True})
                     gruppo = [n] if n else []
+
+    from scripts.conoscenza_struttura_atti import _documento
+
+    for atto, urn, numero in EXTRA:
+        doc = _documento(conn, urn)
+        if doc is not None:
+            _CODICE_CORRENTE[:] = [atto]
+            registra(atto, doc, numero, urn)
 
     # Nomi uguali: si aggiunge la rubrica della partizione che li contiene.
     nomi: dict[str, int] = {}

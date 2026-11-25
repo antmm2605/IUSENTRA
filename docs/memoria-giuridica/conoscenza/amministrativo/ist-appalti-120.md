@@ -1,6 +1,6 @@
 # Contenzioso sugli appalti pubblici (art. 120 c.p.a.)
 
-- ID: `ist-appalti-120` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-appalti-120` · materia: amministrativo · revisione 7 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR nel rito speciale degli appalti, entro trenta giorni, con eventuale istanza cautelare.
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

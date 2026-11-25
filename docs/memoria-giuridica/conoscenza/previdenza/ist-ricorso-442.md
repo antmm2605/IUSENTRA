@@ -1,7 +1,7 @@
 # Controversie previdenziali (artt. 442-443 c.p.c.)
 
-- ID: `ist-ricorso-442` · materia: previdenza · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-442` · materia: previdenza · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale in funzione di giudice del lavoro del luogo di residenza, dopo il ricorso amministrativo.
 
@@ -18,6 +18,8 @@
 ## Eccezioni e tranelli
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 442 c.p.c.: Corte cost. n. 156/1991 ha dichiarato «l'illegittimita' costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede che il giudice, quando pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di previdenza sociale, deve determinare, oltre gli interessi nella misura legale, il maggior danno eventualmente subito dal titolare per la diminuzione del valore del suo credito, applicando l'indice dei prezzi calcolato dall'ISTAT per la scala mo- bile nel settore dell'industria e condannando al pagamento della somma relativa con decorrenza dal giorno in cui si sono verificate le co». Il testo si legge con questa regola. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 442 c.p.c.: Corte cost. n. 196/1993 ha dichiarato «l'illegittimita' costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede, quando il giudice pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di assistenza sociale obbligatoria, il medesimo trattamento dei crediti relativi a prestazioni di previdenza sociale in ordine agli interessi legali e al risarcimento del maggior danno sofferto dal titolare per la diminuzione di valore del suo credito». Il testo si legge con questa regola. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -65,6 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 158/2023, Corte di Cassazione — civile, sez. L, n. 20059/2026, Corte costituzionale, n. 66/2002, Corte di Cassazione — civile, sez. L, n. 29306/2026, Corte costituzionale, n. 82/1992, Corte costituzionale, n. 69/2014.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
@@ -98,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20059/2026, pronuncia:Corte costituzionale|158/2023
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7729/2026, pronuncia:Corte di Cassazione — civile|20059/2026
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

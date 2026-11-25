@@ -1,6 +1,6 @@
 # Mobbing, straining e demansionamento
 
-- ID: `ist-mobbing` · materia: lavoro · revisione 9 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-mobbing` · materia: lavoro · revisione 10 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. per la reintegra nelle mansioni e il risarcimento del danno alla salute e alla professionalità; Tribunale in funzione di giudice del lavoro.
@@ -12,6 +12,7 @@
 - «Dopo il rientro dalla maternità mi hanno assegnata a mansioni inferiori.»
 
 ## Presupposti
+- Nelle ipotesi di cui al secondo e al quarto comma, il mutamento di mansioni è comunicato per iscritto, a pena di nullità, e il lavoratore ha diritto alla conservazione del livello di inquadramento e del trattamento retributivo in godimento, fatta eccezione per gli elementi retributivi collegati a particolari modalità di svolgimento della precedente prestazione lavorativa. — _art. 2103 c.c._ (ancora letterale trovata nel testo vigente)
 - L'imprenditore è tenuto ad adottare nell'esercizio dell'impresa le misure che, secondo la particolarità del lavoro, l'esperienza e la tecnica, sono necessarie a tutelare l'integrità fisica e la personalità morale dei prestatori di lavoro. — _art. 2087 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il lavoratore deve essere adibito alle mansioni per le quali è stato assunto o a quelle corrispondenti all'inquadramento superiore che abbia successivamente acquisito ovvero a mansioni riconducibili allo stesso livello e categoria legale di inquadramento delle ultime effettivamente svolte. — _art. 2103 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -109,3 +110,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cassazione — civile|29131/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

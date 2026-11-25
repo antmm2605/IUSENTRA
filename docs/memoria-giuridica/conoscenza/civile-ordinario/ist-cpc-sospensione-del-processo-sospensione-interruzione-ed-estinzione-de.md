@@ -1,7 +1,7 @@
 # Sospensione del processo (sospensione, interruzione ed estinzione del processo)
 
-- ID: `ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 295 c.p.c., art. 296 c.p.c., art. 297 c.p.c., art. 298 c.p.c..
 
@@ -22,7 +22,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La sospensione interrompe i termini in corso, i quali ricominciano a decorrere dal giorno della nuova udienza fissata nel provvedimento di sospensione o nel decreto di cui all'articolo precedente. — _art. 298 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Il giudice istruttore, su istanza di tutte le parti, ove sussistano giustificati motivi, può disporre, per una sola volta, che il processo rimanga sospeso per un periodo non superiore a tre mesi, fissando l'udienza per la prosecuzione del processo medesimo . — _art. 296 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,15 +49,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte costituzionale, n. 101/2023, Corte costituzionale, n. 182/2004, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 5, n. 28508/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 295 c.p.c. (Sospensione necessaria) — testo vigente, aggiornamento archivio n.d., versione `f3fced13b206aa24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art295
 - art. 296 c.p.c. (Sospensione su istanza delle parti) — testo vigente, aggiornamento archivio n.d., versione `a095c697fd3fd42b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art296
 - art. 297 c.p.c. (Fissazione della nuova udienza dopo la sospensione) — testo vigente, aggiornamento archivio n.d., versione `5cd4b38758e4bef0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art297
 - art. 298 c.p.c. (Effetti della sospensione) — testo vigente, aggiornamento archivio n.d., versione `5353a52d1cc1e938` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art298
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte costituzionale, n. 77/1972 (testo integrale) — versione `cc1:2b09f2c99698` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/77
 - Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
 - Corte costituzionale, n. 39/2026 (testo integrale) — versione `cc1:4bf0ed8b1475` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/39
@@ -71,3 +71,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29274/2026, pronuncia:Corte di Cassazione — civile|29275/2026, pronuncia:Corte di Cassazione — civile|29491/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte costituzionale|101/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323

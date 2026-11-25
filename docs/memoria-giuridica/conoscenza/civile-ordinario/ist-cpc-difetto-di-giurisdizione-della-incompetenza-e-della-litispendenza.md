@@ -1,7 +1,7 @@
 # Difetto di giurisdizione, della incompetenza e della litispendenza
 
-- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 c.p.c., art. 38 c.p.c., art. 39 c.p.c., art. 40 c.p.c..
 
@@ -20,6 +20,7 @@
 ## Eccezioni e tranelli
 - L'eccezione di incompetenza per territorio si ha per non proposta se non contiene l'indicazione del giudice che la parte ritiene competente. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'incompetenza per materia, quella per valore e quella per territorio nei casi previsti dall'articolo 28 sono rilevate d'ufficio con il decreto previsto dall'articolo 171-bis o, nei procedimenti ai quali non si applica l'articolo 171-bis, non oltre la prima udienza . 178 Le questioni di cui ai commi precedenti sono decise, ai soli fini della competenza, in base a quello che risulta dagli atti e, quando sia reso necessario dall'eccezione del convenuto o dal rilievo del giudice, assunte sommarie informazioni. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 38 c.p.c.: Corte cost. n. 41/2006 ha dichiarato «l'illegittimita' costituzionale del combinato disposto degli articoli 38 e 102 del codice di procedura civile, nella parte in cui, in ipotesi di litisconsorzio necessario, consente di ritenere improduttiva di effetti l'eccezione di incompetenza territoriale derogabile proposta non da tutti i litisconsorti convenuti». Il testo si legge con questa regola. — _art. 38 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'incompetenza per materia, quella per valore e quella per territorio sono eccepite, a pena di decadenza, nella comparsa di risposta tempestivamente depositata. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -64,6 +65,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27960/2026, Corte di Cassazione — civile, sez. U, n. 27528/2026, Corte costituzionale, n. 110/2010, Corte costituzionale, n. 37/2010, Corte costituzionale, n. 257/2009, Corte di Cassazione — civile, sez. 3, n. 28249/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 21012/2026, Corte di Cassazione — civile, sez. U, n. 22195/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 37 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `510bf49202afe7a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37!vig=2022-10-17
@@ -91,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|361/2002, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte costituzionale|110/2010, pronuncia:Corte costituzionale|257/2009, pronuncia:Corte costituzionale|37/2010, pronuncia:Corte di Cassazione — civile|27528/2026, pronuncia:Corte di Cassazione — civile|27960
 - r5 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|28134/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

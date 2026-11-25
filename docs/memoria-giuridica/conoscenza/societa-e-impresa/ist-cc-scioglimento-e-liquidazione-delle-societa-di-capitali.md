@@ -1,7 +1,7 @@
 # Scioglimento e liquidazione delle società di capitali
 
-- ID: `ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2484 c.c., art. 2485 c.c., art. 2486 c.c., art. 2487 c.c..
 
@@ -66,6 +66,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 23761/2026, Corte di Cassazione — civile, sez. 1, n. 18233/2026, Corte di Cassazione — civile, sez. 1, n. 27078/2026, Corte di Cassazione — civile, sez. 1, n. 623/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2484 c.c. (Cause di scioglimento) — testo vigente, aggiornamento archivio n.d., versione `7c90882b78a29a6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2484
@@ -97,3 +98,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|172/2006, pronuncia:Corte di Cassazione — civile|171/2026, pronuncia:Corte di Cassazione — civile|18233/2026, pronuncia:Corte di Cassazione — civile|23761/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|32537/2025, pronuncia:Corte di Cassazione — civile|27078/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

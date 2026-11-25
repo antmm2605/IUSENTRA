@@ -1,7 +1,7 @@
 # Opposizione tardiva a decreto ingiuntivo (art. 650)
 
-- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 8 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 9 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione tardiva con atto di citazione davanti all'ufficio che ha emesso il decreto, provando l'incolpevole ignoranza.
 
@@ -15,7 +15,7 @@
 - Il termine di dieci giorni dal primo atto di esecuzione è un limite finale: iniziata l'esecuzione, l'opposizione tardiva va proposta subito. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 650 c.p.c.: Corte cost. n. 120/1976 ha dichiarato «l'illegittimita' costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto». Il testo si legge con questa regola. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Opposizione tardiva al più tardi entro 10 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'opposizione tardiva non è più ammessa decorsi dieci giorni dal primo atto di esecuzione. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Competenza funzionale e inderogabile: l'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto (anche il giudice di pace); il criterio del valore non si applica. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,12 +49,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 35/2013, Corte costituzionale, n. 229/2009.
 
 ## Fonti con versione
 - art. 650 c.p.c. (Opposizione tardiva) — testo vigente, aggiornamento archivio 05/03/2026, versione `ef6c6dfb4ad047de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art650
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 645 c.p.c. (Opposizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `7ef93b76460dece9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art645
 - Corte di Cassazione — civile, sez. 3, n. 29583/2026 (testo integrale) — versione `cf451bd4783ef759` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329583O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27747/2026 (testo integrale) — versione `396b9484687976fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327747O&rows=1&wt=json
 - Corte costituzionale, n. 153/2004 (testo integrale) — versione `cc1:529b0d442f1e` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/153
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|229/2009, pronuncia:Corte costituzionale|35/2013
+- r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:645, norma:cpc:9

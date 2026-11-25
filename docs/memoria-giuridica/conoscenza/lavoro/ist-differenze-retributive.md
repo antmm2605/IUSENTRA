@@ -1,7 +1,7 @@
 # Differenze retributive e crediti di lavoro
 
-- ID: `ist-differenze-retributive` · materia: lavoro · revisione 12 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-differenze-retributive` · materia: lavoro · revisione 13 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga); Tribunale in funzione di giudice del lavoro.
 
@@ -123,3 +123,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte costituzionale|186/2023, pronuncia:Corte costituzionale|200/2023, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|29047/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|444/2007, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025
 - r12 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

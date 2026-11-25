@@ -1,7 +1,7 @@
 # Interruzione del processo
 
-- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.c., art. 300 c.p.c., art. 301 c.p.c., art. 302 c.p.c..
 
@@ -23,6 +23,7 @@
 
 ## Termini
 - In caso di morte della parte il ricorso deve contenere gli estremi della domanda, e la notificazione entro un anno dalla morte può essere fatta collettivamente e impersonalmente agli eredi, nell'ultimo domicilio del defunto. — _art. 303 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il processo interrotto deve essere proseguito o riassunto entro il termine perentorio di tre mesi dall'interruzione, altrimenti si estingue. — _art. 305 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Non sono cause d'interruzione la revoca della procura o la rinuncia ad essa. — _art. 301 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26102/2026, Corte di Cassazione — civile, sez. 1, n. 23839/2026, Corte costituzionale, n. 198/2013, Corte costituzionale, n. 261/2010, Corte costituzionale, n. 17/2010, Corte di Cassazione — civile, sez. 2, n. 21580/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 241/2007.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 299 c.p.c. (Morte o perdita della capacità prima della costituzione) — testo vigente, aggiornamento archivio n.d., versione `26bfc80a9be15848` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art299
@@ -77,3 +79,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|25636/2026, pronuncia:Corte di Cassazione — civile|28147/2026, pronuncia:Corte costituzionale|198/2013, pronuncia:Corte di Cassazione — civile|23839/2026, pronuncia:Corte di Cassazione — civile|26102/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

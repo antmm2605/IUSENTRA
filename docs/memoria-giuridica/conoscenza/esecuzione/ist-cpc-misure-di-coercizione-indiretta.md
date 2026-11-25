@@ -1,7 +1,7 @@
 # Misure di coercizione indiretta
 
-- ID: `ist-cpc-misure-di-coercizione-indiretta` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-misure-di-coercizione-indiretta` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 614-bis c.p.c..
 
@@ -21,7 +21,7 @@
 - Con il provvedimento di condanna all'adempimento di obblighi diversi dal pagamento di somme di denaro il giudice, salvo che ciò sia manifestamente iniquo, fissa, su richiesta di parte, la somma di denaro dovuta dall'obbligato per ogni violazione o inosservanza successiva ovvero per ogni ritardo nell'esecuzione del provvedimento, determinandone la decorrenza. — _art. 614-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Se non è stata richiesta nel processo di cognizione, ovvero il titolo esecutivo è diverso da un provvedimento di condanna, la somma di denaro dovuta dall'obbligato per ogni violazione o inosservanza o ritardo nell'esecuzione del provvedimento è determinata dal giudice dell'esecuzione, su ricorso dell'avente diritto, dopo la notificazione del precetto. Il provvedimento perde efficacia in caso di estinzione del processo esecutivo. Si applicano in quanto compatibili le disposizioni di cui all'articolo 612. 178 Il giudice determina l'ammontare della somma tenuto conto del valore della controversia, della natura della prestazione dovuta, del vantaggio per l'obbligato derivante dall'inadempimento, del danno quantificato o prevedibile e di ogni altra circostanza utile. — _art. 614-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -45,13 +45,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 25859/2026, Corte di Cassazione — civile, sez. L, n. 23818/2026, Corte costituzionale, n. 109/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 614-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `e3f2b8f1c5a307bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614bis!vig=2022-10-17
 - art. 614-bis c.p.c. (Misure di coercizione indiretta) — testo vigente, aggiornamento archivio n.d., versione `542193a52b5c07f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614bis
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte di Cassazione — civile, sez. 3, n. 29656/2026 (testo integrale) — versione `54ae3d16864561d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329656I&rows=1&wt=json
 - Corte costituzionale, n. 159/2025 (testo integrale) — versione `cc1:542fb62bfa07` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/159
 - Corte costituzionale, n. 15/2024 (testo integrale) — versione `cc1:7c81c6ea2b04` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/15
@@ -61,3 +61,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte di Cassazione — civile|23818/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25859/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615

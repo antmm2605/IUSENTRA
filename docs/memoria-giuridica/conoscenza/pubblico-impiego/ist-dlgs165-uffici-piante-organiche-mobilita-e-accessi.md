@@ -1,7 +1,7 @@
 # Uffici, piante organiche, mobilità e accessi
 
-- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 35 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29-bis d.lgs. 165/2001, art. 30 d.lgs. 165/2001, art. 31 d.lgs. 165/2001, art. 32 d.lgs. 165/2001.
 
@@ -40,7 +40,8 @@
 - I periodi di godimento dell'indennità sono riconosciuti ai fini della determinazione dei requisiti di accesso alla pensione e della misura della stessa. — _art. 33 d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Sono devolute al giudice ordinario, in funzione di giudice del lavoro, tutte le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni. — _art. 63 d.lgs. 165/2001_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le sezioni specializzate sono competenti in materia di: a) controversie di cui all' articolo 134 del decreto legislativo 10 febbraio 2005, n. 30, e successive modificazioni, ad esclusione delle azioni di merito e cautelari per le quali l'Accordo su un tribunale unificato dei brevetti, fatto a Bruxelles il 19 febbraio 2013, pubblicato nella Gazzetta Ufficiale dell'Unione europea C 175 del 20 giugno 2013, prevede la competenza esclusiva del tribunale unificato dei brevetti, fatto salvo il regime transitorio di cui all'articolo 83 del medesimo Accordo; b) controversie in materia di diritto d'autore e di diritti connessi al diritto d'autore; c) controversie di cui all' articolo 33, comma 2, della legge 10 ottobre 1990, n. 287; d) controversie relative alla violazione della normativa antitrust dell'Unione europea. d-bis) controversie di cui al titolo VIII-bis del libro quarto del codice di pr — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -98,7 +99,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 39-bis d.lgs. 165/2001 (Consulta nazionale per l'integrazione in ambiente di lavoro delle persone con disabilità) — testo vigente, aggiornamento archivio 21/11/2026, versione `8cefd186c0168cab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art39bis
 - art. 39-ter d.lgs. 165/2001 (Responsabile dei processi di inserimento delle persone con disabilità) — testo vigente, aggiornamento archivio 21/11/2026, versione `560267caf417e813` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art39ter
 - art. 39-quater d.lgs. 165/2001 (Monitoraggio sull'applicazione della legge 12 marzo 1999, n. 68) — testo vigente, aggiornamento archivio 21/11/2026, versione `63e209f717b2570f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art39quater
-- art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — civile, sez. L, n. 25711/2026 (testo integrale) — versione `9b816d5b1ea86140` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25711O&rows=1&wt=json
 - Corte costituzionale, n. 322/2005 (testo integrale) — versione `cc1:d3d35ac30ac3` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/322
 - Corte di Cassazione — civile, sez. L, n. 13976/2026 (testo integrale) — versione `48adb981cb1584c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L13976O&rows=1&wt=json
@@ -118,3 +120,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:INPS|Circolare 8/2023, pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|255/2022, prassi:INPS|Circolare 27/2014, pronuncia:Corte costituzionale|267/2022, pronuncia:Corte di Cassazione — civile|11633/2025
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:dlgs168:3, norma:dlgs165:63

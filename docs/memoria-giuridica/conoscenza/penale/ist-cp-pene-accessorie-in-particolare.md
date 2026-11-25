@@ -1,6 +1,6 @@
 # Pene accessorie, in particolare
 
-- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 28 c.p., art. 29 c.p., art. 30 c.p., art. 31 c.p..
@@ -23,6 +23,9 @@
 - L'incapacità di contrattare con la pubblica amministrazione importa il divieto di concludere contratti con la pubblica amministrazione, salvo che per ottenere le prestazioni di un pubblico servizio. — _art. 32-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni dell'articolo 29 e del secondo capoverso dell'articolo 32 non si applicano nel caso di condanna per delitto colposo . Le disposizioni dell'articolo 31 non si applicano nel caso di condanna per delitto colposo, se la pena inflitta è inferiore a tre anni di reclusione, o se è inflitta soltanto una pena pecuniaria. — _art. 33 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pubblicazione è fatta per estratto, salvo che il giudice disponga la pubblicazione per intero; essa è eseguita d'ufficio e a spese del condannato. — _art. 36 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 28 c.p.: Corte cost. n. 3/1966 ha dichiarato «l'illegittimita' costituzionale dell' art. 28, secondo comma, n. 5, del Codice penale , limitatamente alla parte in cui i diritti in esso previsti traggono titolo da un rapporto di lavoro e, a norma dell' art. 27 della legge 11 marzo 1953, n. 87 , l'illegittimita' costituzionale del terzo comma dello stesso art. 28 del Codice penale , nei medesimi limiti». Il testo si legge con questa regola. — _art. 28 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 28 c.p.: Corte cost. n. 113/1968 ha dichiarato «l'illegittimita' costituzionale dell' art. 28, secondo comma n. 5, del Codice penale , per quanto attiene alle pensioni di guerra». Il testo si legge con questa regola. — _art. 28 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 34 c.p.: Corte cost. n. 55/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 34, secondo comma, del codice penale , nella parte in cui prevede che la condanna per il delitto ex art. 572, secondo comma, cod. pen. , commesso, in presenza o a danno di minori, con abuso della responsabilita' genitoriale, comporta la sospensione dall'esercizio della responsabilita' genitoriale, anziche' la possibilita' per il giudice di disporla». Il testo si legge con questa regola. — _art. 34 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'interdizione da una professione o da un'arte priva il condannato della capacità di esercitare, durante l'interdizione, una professione, arte, industria, o un commercio o mestiere, per cui è richiesto uno speciale permesso o una speciale abilitazione, autorizzazione o licenza dell'Autorità, e importa la decadenza dal permesso o dall'abilitazione, autorizzazione, o licenza anzidetti. — _art. 30 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +37,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -62,6 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 28 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 3/1966, Corte cost. n. 113/1968); il testo va letto con le pronunce della Corte.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 232/2021, Corte di Cassazione — penale, sez. 5, n. 40364/2026, Corte costituzionale, n. 232/2021, Corte di Cassazione — penale, sez. 7, n. 10670/2026, Corte costituzionale, n. 137/1981, Corte di Cassazione — penale, sez. 1, n. 38711/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 20410/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 28 c.p. (Interdizione dai pubblici uffici) — testo vigente, aggiornamento archivio n.d., versione `ebb23d5e8487d714` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art28
@@ -93,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

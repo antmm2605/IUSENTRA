@@ -1,6 +1,6 @@
 # Esecuzione per rilascio dell'immobile
 
-- ID: `ist-rilascio` · materia: locazioni · revisione 11 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-rilascio` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto per rilascio, poi avviso di sloggio dell'ufficiale giudiziario almeno dieci giorni prima dell'accesso.
@@ -12,6 +12,7 @@
 - «Mi è arrivato l'avviso della data dello sfratto.»
 
 ## Presupposti
+- Se nel corso dell'esecuzione sorgono difficoltà che non ammettono dilazione, ciascuna parte può chiedere al giudice dell'esecuzione, anche verbalmente, i provvedimenti temporanei occorrenti. — _art. 610 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il precetto per consegna di beni mobili o rilascio di beni immobili deve contenere, oltre le indicazioni di cui all'articolo 480, anche la descrizione sommaria dei beni stessi. — _art. 605 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il titolo esecutivo dispone circa il termine della consegna o del rilascio, l'intimazione va fatta con riferimento a tale termine. — _art. 605 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -90,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|607/1988, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte di Cassazione — civile|18832/2026
 - r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

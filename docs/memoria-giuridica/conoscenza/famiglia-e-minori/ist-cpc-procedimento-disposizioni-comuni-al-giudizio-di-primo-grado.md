@@ -1,6 +1,6 @@
 # Procedimento: disposizioni comuni al giudizio di primo grado
 
-- ID: `ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.11 c.p.c., art. 473-bis.12 c.p.c., art. 473-bis.13 c.p.c., art. 473-bis.14 c.p.c..
@@ -12,6 +12,7 @@
 - «Ho ricevuto il decreto con la data dell'udienza e i termini per difendermi.»
 
 ## Presupposti
+- Si può proporre reclamo con ricorso alla corte d'appello: 1) contro i provvedimenti temporanei e urgenti di cui al primo comma dell'articolo 473-bis.22; 2) contro i provvedimenti temporanei emessi in corso di causa che sospendono o introducono sostanziali limitazioni alla responsabilità genitoriale, nonché quelli che prevedono sostanziali modifiche dell'affidamento e della collocazione dei minori o ne dispongono l'affidamento a soggetti diversi dai genitori. 178 Il reclamo deve essere proposto entro il termine perentorio di dieci giorni dalla pronuncia del provvedimento in udienza ovvero dalla comunicazione, o dalla notificazione se anteriore. — _art. 473-bis.24 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il ricorso del pubblico ministero contiene: a) l'indicazione dell'ufficio giudiziario davanti al quale il ricorso è presentato; b) il nome, il cognome, il luogo e la data di nascita, la cittadinanza, la residenza o il domicilio o la dimora e il codice fiscale del minore, dei genitori e, ove nominati, del tutore, del curatore, del curatore speciale e dell'affidatario del minore, nonché, nei giudizi relativi allo stato delle persone, di coloro che possono avere un interesse qualificato all'esito del giudizio; c) la determinazione dell'oggetto della domanda; d) la chiara e sintetica esposizione dei fatti e degli elementi di diritto sui quali la domanda si fonda con le relative conclusioni, anche istruttorie. — _art. 473-bis.13 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente nomina un curatore speciale quando il convenuto è persona con disabilità psichica o legalmente incapace. 178 Tra il giorno del deposito del ricorso e l'udienza non devono intercorrere più di novanta giorni. — _art. 473-bis.14 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di pregiudizio imminente e irreparabile o quando la convocazione delle parti potrebbe pregiudicare l'attuazione dei provvedimenti, il presidente o il giudice da lui delegato, assunte ove occorre sommarie informazioni, adotta con decreto provvisoriamente esecutivo i provvedimenti necessari nell'interesse dei figli e, nei limiti delle domande da queste proposte, delle parti. — _art. 473-bis.15 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -105,3 +106,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

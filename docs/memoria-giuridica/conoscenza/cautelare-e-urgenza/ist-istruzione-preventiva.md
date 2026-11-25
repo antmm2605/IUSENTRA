@@ -1,6 +1,6 @@
 # Istruzione preventiva (testimoni a futura memoria, art. 692)
 
-- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per assunzione di testimoni a futura memoria.
@@ -12,6 +12,7 @@
 - «Temo di perdere la testimonianza decisiva se aspettiamo il giudizio.»
 
 ## Presupposti
+- Chi ha fondato motivo di temere che siano per mancare uno o più testimoni, le cui deposizioni possono essere necessarie in una causa da proporre, può chiedere che ne sia ordinata l'audizione a futura memoria. — _art. 692 c.p.c._ (ancora letterale trovata nel testo vigente)
 - L'istanza si propone con ricorso al giudice che sarebbe competente per la causa di merito. — _art. 693 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'istanza di istruzione preventiva può anche essere proposta in corso di causa e durante l'interruzione o la sospensione del giudizio. — _art. 699 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -81,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|472/2025, pronuncia:Corte di Cassazione — civile|2130/2026
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|243/2014
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

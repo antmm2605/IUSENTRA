@@ -1,7 +1,7 @@
 # Sequestro preventivo
 
-- ID: `ist-cpp-sequestro-preventivo` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sequestro-preventivo` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 321 c.p.p., art. 321-bis c.p.p., art. 322 c.p.p., art. 322-bis c.p.p..
 
@@ -61,6 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40644/2026, Corte costituzionale, n. 38/2025, Corte costituzionale, n. 105/2024, Corte di Cassazione — penale, sez. 5, n. 40351/2026, Corte di Cassazione — penale, sez. 2, n. 39481/2026, Corte costituzionale, n. 498/1989.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 321 c.p.p. (Oggetto del sequestro preventivo) — testo vigente, aggiornamento archivio n.d., versione `25c898dc3c58fa19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art321
@@ -80,3 +81,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte di Cassazione — penale|12652/2024, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte costituzionale|105/2024, pronuncia:Corte costituzionale|38/2025, pronuncia:Corte di Cassazione — penale|40644/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Testimonianza
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..
 
@@ -12,6 +12,7 @@
 - «Il testimone in aula ha parlato del mio carattere e della mia vita privata.»
 
 ## Presupposti
+- Le disposizioni previste dai commi 1 e 2 si applicano ai giornalisti professionisti iscritti nell'albo professionale, relativamente ai nomi delle persone dalle quali i medesimi hanno avuto notizie di carattere fiduciario nell'esercizio della loro professione. — _art. 200 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il testimone è esaminato sui fatti che costituiscono oggetto di prova. — _art. 194 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La deposizione sui fatti che servono a definire la personalità della persona offesa dal reato è ammessa solo quando il fatto dell'imputato deve essere valutato in relazione al comportamento di quella persona. — _art. 194 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il testimone si riferisce, per la conoscenza dei fatti, ad altre persone, il giudice, a richiesta di parte, dispone che queste siano chiamate a deporre. — _art. 195 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,6 +25,8 @@
 - L'inosservanza della disposizione del comma 1 rende inutilizzabili le dichiarazioni relative a fatti di cui il testimone abbia avuto conoscenza da altre persone, salvo che l'esame di queste risulti impossibile per morte, infermità o irreperibilità. — _art. 195 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I testimoni non possono essere esaminati su fatti comunque appresi dalle persone indicate negli articoli 200 e 201 in relazione alle circostanze previste nei medesimi articoli, salvo che le predette persone abbiano deposto sugli stessi fatti o li abbiano in altro modo divulgati. — _art. 195 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non possono essere assunti come testimoni: a) i coimputati del medesimo reato o le persone imputate in un procedimento connesso a norma dell'articolo 12, comma 1, lettera a), salvo che nei loro confronti sia stata pronunciata sentenza irrevocabile di proscioglimento, di condanna o di applicazione della pena ai sensi dell'articolo 444; b) salvo quanto previsto dall'articolo 64, comma 3, lettera c), le persone imputate in un procedimento connesso a norma dell'articolo 12, comma 1, lettera c), o di un reato collegato a norma dell'articolo 371, comma 2, lettera b), prima che nei loro confronti sia stata pronunciata sentenza irrevocabile di proscioglimento, di condanna o di applicazione della pena ai sensi dell'articolo 444 ; c) il responsabile civile e la persona civilmente obbligata per la pena pecuniaria; d) coloro che nel medesimo procedimento svolgono o hanno svolto la funzione di giudic — _art. 197 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 197-bis c.p.p.: Corte cost. n. 381/2006 ha dichiarato «l'illegittimita' costituzionale dell' art. 197-bis, commi 3 e 6, del codice di procedura penale , nella parte in cui prevedono, rispettivamente, l'assistenza di un difensore e l'applicazione della disposizione di cui all'art. 192, comma 3, del medesimo codice di rito anche per le dichiarazioni rese dalle persone, indicate al comma 1 del medesimo art. 197-bis cod. proc. pen. , nei cui confronti sia stata pronunciata sentenza di assoluzione «per non aver commesso il fatto» divenuta irrevocabile». Il testo si legge con questa regola. — _art. 197-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 197-bis c.p.p.: Corte cost. n. 21/2017 ha dichiarato «l'illegittimita' costituzionale del presente articolo, comma 6 "nella parte in cui prevede l'applicazione della disposizione di cui all'art. 192, comma 3, del medesimo codice di rito anche per le dichiarazioni rese dalle persone, indicate al comma 1 dell'art. 197-bis cod. proc. pen. , nei cui confronti sia stata pronunciata sentenza di assoluzione "perche' il fatto non sussiste" divenuta irrevocabile". Ha inoltre dichiarato l'illegittimita' costituzionale del presente articolo, comma 3 "nella parte in cui prevede l'assistenza di un difensore anche per le dichiarazioni rese dalle persone, indic». L'articolo non si applica. — _art. 197-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se entro trenta giorni dalla notificazione della richiesta il Presidente del Consiglio dei ministri non dà conferma del segreto, l'autorità giudiziaria acquisisce la notizia e provvede per l'ulteriore corso del procedimento. — _art. 202 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -35,7 +38,7 @@
 - Se deve essere assunta la testimonianza di un cardinale che svolge una funzione di rilievo particolare presso la Santa Sede, questi può chiedere di essere esaminato in un luogo da lui indicato, al fine di garantire la continuità e la regolarità della funzione cui risulta preposto. — _art. 206-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Tuttavia se le notizie sono indispensabili ai fini della prova del reato per cui si procede e la loro veridicità può essere accertata solo attraverso l'identificazione della fonte della notizia, il giudice ordina al giornalista di indicare la fonte delle sue informazioni. — _art. 200 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,7 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
 - art. 197-bis c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 381/2006); il testo va letto con le pronunce della Corte.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39667/2026, Corte di Cassazione — penale, sez. 6, n. 39447/2026, Corte di Cassazione — penale, sez. 7, n. 35316/2026, Corte di Cassazione — penale, sez. 5, n. 39347/2026, Corte di Cassazione — penale, sez. 3, n. 33612/2026, Corte costituzionale, n. 283/1997.
 
@@ -80,7 +83,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 206 c.p.p. (Assunzione della testimonianza di agenti diplomatici) — testo vigente, aggiornamento archivio n.d., versione `3c600fff1595dfc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art206
 - art. 206-bis c.p.p. (Assunzione della testimonianza di cardinali) — testo vigente, aggiornamento archivio n.d., versione `f4b9d32983b75808` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art206bis
 - art. 207 c.p.p. (Testimoni sospettati di falsità o reticenza Testimoni renitenti) — testo vigente, aggiornamento archivio n.d., versione `4a62f577f3a0457a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art207
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 2, n. 18557/2026 (testo integrale) — versione `b7d9b5016628c7f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026218557S&rows=1&wt=json
 - Corte costituzionale, n. 361/1998 (testo integrale) — versione `cc1:2764e204835c` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/361
 - Corte di Cassazione — penale, sez. 7, n. 39401/2026 (testo integrale) — versione `42ea502f4a07a687` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739401O&rows=1&wt=json
@@ -95,3 +97,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40683/2026, pronuncia:Corte di Cassazione — penale|39347/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

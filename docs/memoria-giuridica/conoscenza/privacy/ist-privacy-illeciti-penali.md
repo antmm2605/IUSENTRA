@@ -1,7 +1,7 @@
 # Illeciti penali
 
-- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 d.lgs. 196/2003, art. 167-bis d.lgs. 196/2003, art. 167-ter d.lgs. 196/2003, art. 168 d.lgs. 196/2003.
 
@@ -22,15 +22,14 @@
 - Salvo che il fatto costituisca più grave reato, la pena di cui al comma 2 si applica altresì a chiunque, al fine di trarre per sé o per altri profitto ovvero di arrecare danno all'interessato, procedendo al trasferimento dei dati personali verso un paese terzo o un'organizzazione internazionale al di fuori dei casi consentiti ai sensi degli articoli 45, 46 o 49 del Regolamento, arreca nocumento all'interessato. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il diritto al risarcimento del danno derivante da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
+- Fatto salvo quanto previsto dall'articolo 73, a partire dal secondo pagamento rateale, il consumatore può porre fine al contratto senza incorrere in penali dando preavviso all'operatore entro quattordici giorni, naturali e consecutivi, dalla ricezione della richiesta di pagamento per ciascuna rata. — _art. 76 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- l'interessato può proporre reclamo al Garante o ricorso dinanzi all'autorità giudiziaria. — _art. 140-bis d.lgs. 196/2003_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- sono attribuite all'autorità giudiziaria ordinaria. — _art. 152 d.lgs. 196/2003_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 66/2009, Corte di Cassazione — penale, sez. 2, n. 27240/2025, Corte di Cassazione — penale, sez. 3, n. 46188/2023, Corte di Cassazione — civile, sez. L, n. 18168/2023.
 
 ## Fonti con versione
@@ -61,11 +60,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 170 d.lgs. 196/2003 (Inosservanza di provvedimenti del Garante) — testo vigente, aggiornamento archivio 21/11/2026, versione `0471e8eea61e1e03` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art170
 - art. 171 d.lgs. 196/2003 (Violazioni delle disposizioni in materia di controlli a distanza e indagini sulle opinioni dei lavoratori) — testo vigente, aggiornamento archivio 21/11/2026, versione `cff201451a69c4c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art171
 - art. 172 d.lgs. 196/2003 (Pene accessorie) — testo vigente, aggiornamento archivio 21/11/2026, versione `2163a11b23e35631` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art172
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 140-bis d.lgs. 196/2003 (Forme alternative di tutela) — testo vigente, aggiornamento archivio 21/11/2026, versione `f7e80cf5e516308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art140bis
-- art. 152 d.lgs. 196/2003 (Autorità giudiziaria ordinaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `0896b01850b9e75b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art152
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
+- art. 76 d.lgs. 206/2005 (codice del consumo) (Disposizioni specifiche concernenti i contratti relativi a prodotti per le vacanze di lungo termine) — testo vigente, aggiornamento archivio n.d., versione `3a792d49f6f4bed0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art76
 - Corte di Cassazione — penale, sez. 5, n. 31411/2026 (testo integrale) — versione `f99ae54a7f88471a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531411S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 29683/2025 (testo integrale) — versione `f5f926bfee78921c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025529683S&rows=1&wt=json
 
@@ -74,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026, pronuncia:Corte di Cassazione — penale|44012/2023
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|44012/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:dlgs206:76, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152

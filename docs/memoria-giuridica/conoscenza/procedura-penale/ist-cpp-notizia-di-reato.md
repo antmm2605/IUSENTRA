@@ -1,7 +1,7 @@
 # Notizia di reato
 
-- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 330 c.p.p., art. 331 c.p.p., art. 332 c.p.p., art. 333 c.p.p..
 
@@ -12,6 +12,7 @@
 - «Cosa devo scrivere nella denuncia perché venga presa in considerazione?»
 
 ## Presupposti
+- Nel dibattimento preceduto da udienza preliminare, la domanda di nuovo esame della richiesta di retrodatazione può essere proposta solo se già avanzata nell'udienza preliminare. — _art. 335-quater c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il pubblico ministero e la polizia giudiziaria prendono notizia dei reati di propria iniziativa e ricevono le notizie di reato presentate o trasmesse a norma degli articoli seguenti. — _art. 330 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo quanto stabilito dall'articolo 347, i pubblici ufficiali e gli incaricati di un pubblico servizio che, nell'esercizio o a causa delle loro funzioni o del loro servizio, hanno notizia di un reato perseguibile di ufficio, devono farne denuncia per iscritto, anche quando non sia individuata la persona alla quale il reato è attribuito. — _art. 331 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando più persone sono obbligate alla denuncia per il medesimo fatto, esse possono anche redigere e sottoscrivere un unico atto. — _art. 331 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,7 +34,7 @@
 - L'ordinanza del giudice dibattimentale può essere impugnata nei casi e nei modi previsti dai primi due commi dell'articolo 586. — _art. 335-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Salvo che sia proposta in udienza oppure ai sensi del comma 5, la richiesta è depositata presso la cancelleria del giudice, con la prova dell'avvenuta notificazione al pubblico ministero. — _art. 335-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 14220/2026, Corte di Cassazione — civile, sez. 5, n. 28063/2022, Corte di Cassazione — civile, sez. 5, n. 29156/2026, Corte di Cassazione — civile, sez. 5, n. 29157/2026, Corte costituzionale, n. 222/2019, Corte costituzionale, n. 247/2011.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 42440/2024.
 
@@ -72,7 +73,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 335-ter c.p.p. (Ordine di iscrizione del nome della persona sottoposta ad indagini) — testo vigente, aggiornamento archivio n.d., versione `9ac79c0a1cc61854` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art335ter
 - art. 335-quater c.p.p. (Accertamento della tempestività dell'iscrizione nel registro delle notizie di reato) — testo vigente, aggiornamento archivio n.d., versione `3799230776489fd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art335quater
 - art. 335-quinquies c.p.p. (Attività di indagine in presenza di cause di giustificazione) — testo vigente, aggiornamento archivio n.d., versione `ceefad8b98d744c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art335quinquies
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte costituzionale, n. 366/1991 (testo integrale) — versione `cc1:37a6d76d0c3c` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/366
 - Corte di Cassazione — civile, sez. 5, n. 29484/2026 (testo integrale) — versione `ba34309a245e9a1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529484O&rows=1&wt=json
 - Corte costituzionale, n. 148/2025 (testo integrale) — versione `cc1:1fc0d583bdd6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/148
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|226/2010, pronuncia:Corte costituzionale|274/2010, pronuncia:Corte di Cassazione — civile|28063/2022, pronuncia:Corte di Cassazione — civile|29156/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14220/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

@@ -1,7 +1,7 @@
 # Misure di sicurezza personali: disposizioni generali
 
-- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 199 c.p., art. 200 c.p., art. 201 c.p., art. 202 c.p..
 
@@ -19,6 +19,10 @@
 
 ## Eccezioni e tranelli
 - Tale disposizione non si applica nel caso di persona ricoverata in un manicomio giudiziario o in una casa di cura e di custodia. — _art. 214 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 205 c.p.: Corte cost. n. 139/1982 ha dichiarato «l'illegittimita' costituzionale del numero 2), secondo comma del presente articolo, nella parte in cui non subordina il provvedimento di ricovero in ospedale psichiatrico giudiziario dell'imputato prosciolto per infermita' psichica al previo accertamento da parte del giudice della cognizione o della esecuzione della persistente pericolosita' sociale derivante dalla infermita' medesima al tempo dell'applicazione della misura». Il testo si legge con questa regola. — _art. 205 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 206 c.p.: Corte cost. n. 324/1998 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo nella parte in cui prevede la possibilita' di disporre il ricovero provvisorio anche di minori in un ospedale psichiatrico giudiziario». Il testo si legge con questa regola. — _art. 206 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 206 c.p.: Corte cost. n. 367/2004 ha dichiarato «l'illegittimita' costituzionale del presente articolo nella parte in cui non consente al giudice di disporre, in luogo del ricovero in ospedale psichiatrico giudiziario, una misura di sicurezza non detentiva, prevista dalla legge, idonea ad assicurare alla persona inferma di mente cure adeguate e a contenere la sua pericolosita' sociale». Il testo si legge con questa regola. — _art. 206 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 207 c.p.: Corte cost. n. 110/1974 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo nella parte in cui attribuisce al Ministro di grazia e giustizia - anziche' al giudice di sorveglianza - il potere di revocare le misure di sicurezza, e del comma 2 del presente articolo in quanto non consente la revoca delle misure di sicurezza prima che sia decorso il tempo corrispondente alla durata minima stabilita dalla legge». Il testo si legge con questa regola. — _art. 207 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Nel caso in cui la persona sottoposta a misura di sicurezza detentiva si sottrae volontariamente alla esecuzione di essa, ricomincia a decorrere il periodo minimo di durata della misura di sicurezza dal giorno in cui a questa è data nuovamente esecuzione. — _art. 214 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -28,7 +32,8 @@
 - Le misure di sicurezza non possono essere revocate se le persone ad esse sottoposte non hanno cessato di essere socialmente pericolose. — _art. 207 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,11 +58,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - art. 205 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 139/1982); il testo va letto con le pronunce della Corte.
 - art. 206 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 324/1998, Corte cost. n. 367/2004); il testo va letto con le pronunce della Corte.
 - art. 207 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 110/1974); il testo va letto con le pronunce della Corte.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 215/2017, Corte costituzionale, n. 367/2001, Corte di Cassazione — penale, sez. 2, n. 40434/2026, Corte costituzionale, n. 178/2021, Corte costituzionale, n. 83/2017, Corte costituzionale, n. 66/2023.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 199 c.p. (Sottoposizione a misure di sicurezza: disposizione espressa di legge) — testo vigente, aggiornamento archivio n.d., versione `eb15a4fb01f06faf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art199
@@ -76,6 +82,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 212 c.p. (Casi di sospensione o di trasformazione di misure di sicurezza) — testo vigente, aggiornamento archivio n.d., versione `6f53b0c4fe2c1bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art212
 - art. 213 c.p. (Stabilimenti destinati alla esecuzione delle misure di sicurezza detentive. Regime educativo, curativo e di lavoro) — testo vigente, aggiornamento archivio n.d., versione `cf53a21eb365ee1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art213
 - art. 214 c.p. (Inosservanza delle misure di sicurezza detentive) — testo vigente, aggiornamento archivio n.d., versione `6becab3287e64e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art214
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 153/2025 (testo integrale) — versione `cc1:3025f32b5423` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/153
 - Corte costituzionale, n. 51/2024 (testo integrale) — versione `cc1:54968a3d6abb` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/51
 - Corte di Cassazione — penale, sez. 1, n. 28621/2026 (testo integrale) — versione `36529246ce42483e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128621S&rows=1&wt=json
@@ -91,3 +100,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38283/2025, pronuncia:Corte costituzionale|178/2021
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:473bis

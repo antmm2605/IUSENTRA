@@ -1,7 +1,7 @@
 # Documenti
 
-- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 234 c.p.p., art. 234-bis c.p.p., art. 235 c.p.p., art. 236 c.p.p..
 
@@ -20,16 +20,18 @@
 
 ## Eccezioni e tranelli
 - I documenti che contengono dichiarazioni anonime non possono essere acquisiti né in alcun modo utilizzati, salvo che costituiscano corpo del reato o provengano comunque dall'imputato. — _art. 240 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 238 c.p.p.: Corte cost. n. 361/1998 ha dichiarato «l'illegittimita' costituzionale del presente articolo "nella parte in cui non prevede che, qualora in dibattimento la persona esaminata a norma dell' art. 210 del c.p.p. rifiuti o comunque ometta in tutto o in parte di rispondere su fatti concernenti la responsabilita' di altri gia' oggetto delle sue precedenti dichiarazioni, in mancanza di consenso dell'imputato alla utilizzazione si applica l' art. 500, commi 2-bis e 4, del codice di procedura penale». L'articolo non si applica. — _art. 238 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 240 c.p.p.: Corte cost. n. 173/2009 ha dichiarato «l'illegittimita' costituzionale dei commi 4 e 5 del presente articolo nella parte in cui non prevedono per la disciplina del contraddittorio, l'applicazione dell'art. 401, commi 1 e 2, dello stesso codice. Ha dichiarato inoltre l'illegittimita' costituzionale del comma 6 del presente articolo, nella parte in cui non esclude dal divieto di fare riferimento al contenuto dei documenti, supporti e atti, nella redazione del verbale previsto dalla stessa norma, le circostanze inerenti l'attivita' di formazione, acquisizione e raccolta degli stessi documenti, supporti e atti». Il testo si legge con questa regola. — _art. 240 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il pubblico ministero, acquisiti i documenti, i supporti e gli atti di cui al comma 2, entro quarantotto ore, chiede al giudice per le indagini preliminari di disporne la distruzione. — _art. 240 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice per le indagini preliminari entro le successive quarantotto ore fissa l'udienza da tenersi entro dieci giorni, ai sensi dell'articolo 127, dando avviso a tutte le parti interessate, che potranno nominare un difensore di fiducia, almeno tre giorni prima della data dell'udienza. — _art. 240 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La legge stabilisce i casi nei quali i provvedimenti del giudice sono soggetti a impugnazione e determina il mezzo con cui possono essere impugnati. — _art. 568 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,11 +55,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - art. 238 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 361/1998); il testo va letto con le pronunce della Corte.
 - art. 240 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 173/2009); il testo va letto con le pronunce della Corte.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39481/2026, Corte di Cassazione — penale, sez. 1, n. 29528/2026, Corte costituzionale, n. 136/1995, Corte costituzionale, n. 29/2009.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 7, n. 24075/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 234 c.p.p. (Prova documentale) — testo vigente, aggiornamento archivio n.d., versione `bf0f5981af4079ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art234
@@ -72,8 +75,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 241 c.p.p. (Documenti falsi) — testo vigente, aggiornamento archivio n.d., versione `6f23395eb43a8936` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art241
 - art. 242 c.p.p. (Traduzione di documenti. Trascrizione di registrazioni) — testo vigente, aggiornamento archivio n.d., versione `3aa502c95ae25d99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art242
 - art. 243 c.p.p. (Rilascio di copie) — testo vigente, aggiornamento archivio n.d., versione `b70c60b10a772386` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art243
-- art. 568 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `72d3484b28515b94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art568
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 5, n. 40362/2026 (testo integrale) — versione `9bfaee96cf42953d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540362S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 39310/2026 (testo integrale) — versione `c9d06ed666bb0700` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139310S&rows=1&wt=json
 - Corte costituzionale, n. 111/2026 (testo integrale) — versione `cc1:70b6296c72c8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/111
@@ -88,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33327/2026, pronuncia:Corte di Cassazione — penale|39481/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:568

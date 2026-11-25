@@ -1,7 +1,7 @@
 # Commercializzazione a distanza di servizi finanziari ai consumatori
 
-- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59-bis d.lgs. 206/2005 (codice del consumo), art. 59-ter d.lgs. 206/2005 (codice del consumo), art. 59-quater d.lgs. 206/2005 (codice del consumo), art. 59-quinquies d.lgs. 206/2005 (codice del consumo).
 
@@ -11,6 +11,7 @@
 - «Mi hanno venduto una polizza al telefono senza dirmi subito chi chiamava e perché.»
 
 ## Presupposti
+- Il diritto di recesso si considera esercitato dal consumatore entro il termine di recesso previsto dai commi 1, 2, 3, 4 e 5 se la dichiarazione di recesso è trasmessa dallo stesso consumatore prima della scadenza del termine di recesso. — _art. 59-octies d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Alla commercializzazione a distanza di servizi finanziari ai consumatori si applicano le disposizioni della presente sezione e gli articoli 46, commi 2 e 3, 49-bis, 51, comma 6, primo e secondo periodo, 54-bis, 62, comma 1, 64 e 65, 66-ter, 66-quater, commi 2 e 3, 66-quinquies, comma 1, 67, comma 2. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Fatto salvo l'articolo 64, se i contratti a distanza conclusi tra un professionista e un consumatore per la prestazione di servizi finanziari comprendono un accordo iniziale di servizio seguito da una serie di operazioni successive o da una serie di operazioni distinte della stessa natura scaglionate nel tempo, le disposizioni di cui al comma 1 si applicano esclusivamente all'accordo iniziale. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non vi è accordo iniziale di servizio, ma le operazioni successive o distinte della stessa natura scaglionate nel tempo sono eseguite tra le stesse parti contrattuali, gli articoli 59-quater, 59-quinquies, 59-septies e 59-decies si applicano unicamente alla prima operazione. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -39,9 +40,8 @@
 - È fatto salvo il diritto del consumatore ad agire per il risarcimento dei danni. — _art. 59-terdecies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - L'onere della prova relativo all'adempimento degli obblighi di informazione di cui agli articoli 59-quater e 59-quinquies, nonché di quelli di cui all'articolo 59-septies ove applicabili, incombe sul professionista. — _art. 59-sexies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -76,13 +76,11 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 59-undecies d.lgs. 206/2005 (codice del consumo) (Protezione supplementare relativa alle interfacce online) — testo vigente, aggiornamento archivio n.d., versione `339c687f665639da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59undecies
 - art. 59-duodecies d.lgs. 206/2005 (codice del consumo) (Esercizio dei poteri di vigilanza) — testo vigente, aggiornamento archivio n.d., versione `df665597f7e3a052` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59duodecies
 - art. 59-terdecies d.lgs. 206/2005 (codice del consumo) (Sanzioni) — testo vigente, aggiornamento archivio n.d., versione `eef5db8e49cca77b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59terdecies
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9

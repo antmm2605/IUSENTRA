@@ -1,6 +1,6 @@
 # Esecuzione dei provvedimenti giurisdizionali
 
-- ID: `ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 655 c.p.p., art. 656 c.p.p., art. 657 c.p.p., art. 657-bis c.p.p..
@@ -12,6 +12,7 @@
 - «La messa alla prova è stata revocata: il periodo già svolto conta qualcosa?»
 
 ## Presupposti
+- Con l'avviso il condannato è informato che, se il processo si è svolto in sua assenza, nel termine di trenta giorni dalla conoscenza della sentenza può chiedere, in presenza dei relativi presupposti, la restituzione nel termine per proporre impugnazione o la rescissione del giudicato. — _art. 660 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Se per l'esecuzione di un provvedimento è necessaria l'autorizzazione, il pubblico ministero ne fa richiesta all'autorità competente; l'esecuzione è sospesa fino a quando l'autorizzazione non è concessa. — _art. 655 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Allo stesso modo si procede quando la necessità dell'autorizzazione è sorta nel corso dell'esecuzione. — _art. 655 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando deve essere eseguita una sentenza di condanna a pena detentiva, il pubblico ministero emette ordine di esecuzione con il quale, se il condannato non è detenuto, ne dispone la carcerazione. — _art. 656 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,6 +22,11 @@
 ## Eccezioni e tranelli
 - Salvo che sia diversamente disposto, il pubblico ministero presso il giudice indicato nell'articolo 665 cura di ufficio l'esecuzione dei provvedimenti. — _art. 655 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il magistrato di sorveglianza provvede senza ritardo con ordinanza adottata ai sensi dell' articolo 69-bis della legge 26 luglio 1975, n. 354 . La presente disposizione non si applica nei confronti dei condannati per i delitti di cui all' articolo 4-bis della legge 26 luglio 1975, n. 354 . — _art. 656 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 656 c.p.p.: Corte cost. n. 125/2016 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 9, lettera a), del codice di procedura penale , come modificato dall' art. 2, comma 1, lettera m), del decreto-legge 23 maggio 2008, n. 92 (Misure urgenti in materia di sicurezza pubblica), convertito, con modificazioni, dall' art. 1, comma 1, della legge 24 luglio 2008, n. 125 , nella parte in cui stabilisce che non puo' essere disposta la sospensione dell'esecuzione nei confronti delle persone condannate per il delitto di furto con strappo». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 90/2017 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 9, lettera a), del codice di procedura penale , nella parte in cui non consente la sospensione dell'esecuzione della pena detentiva nei confronti dei minorenni condannati per i delitti ivi elencati». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 41/2018 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 5, del codice di procedura penale , nella parte in cui si prevede che il pubblico ministero sospende l'esecuzione della pena detentiva, anche se costituente residuo di maggiore pena, non superiore a tre anni, anziche' a quattro anni». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 3/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 9, lettera a), del codice di procedura penale , nella parte in cui stabilisce che non puo' essere disposta la sospensione dell'esecuzione nei confronti dei condannati per il delitto di incendio boschivo colposo di cui all' art. 423-bis, secondo comma, del codice penale». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 660 c.p.p.: Corte cost. n. 54/2026 ha dichiarato «l'illegittimita' costituzionale degli artt. 102 della legge 24 novembre 1981, n. 689 (Modifiche al sistema penale) e 660, comma 3, del codice di procedura penale , nella parte in cui, in caso di insolvenza nel pagamento delle pene pecuniarie principali, non prevedono la conversione anche nella detenzione domiciliare sostitutiva». Il testo si legge con questa regola. — _art. 660 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - I provvedimenti del pubblico ministero dei quali è prescritta nel presente titolo la notificazione al difensore, sono notificati, a pena di nullità, entro trenta giorni dalla loro emissione, al difensore nominato dall'interessato o, in mancanza, a quello designato dal pubblico ministero a norma dell'articolo 97, senza che ciò determini la sospensione o il ritardo dell'esecuzione. — _art. 655 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -93,3 +99,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte di Cassazione — penale|39802/2026, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte costituzionale|150/1972, pronuncia:Corte di Cassazione — penale|33623/2026, pronuncia:Corte di Cassazione — penale|40363/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33974/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Esecutori testamentari
 
-- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 700 c.c., art. 701 c.c., art. 702 c.c., art. 703 c.c..
 
@@ -12,6 +12,7 @@
 - «Nel testamento il nonno ha indicato un amico di famiglia per far eseguire le sue volontà.»
 
 ## Presupposti
+- L'autorità giudiziaria, su istanza di qualsiasi interessato, può assegnare all'esecutore un termine per l'accettazione, decorso il quale l'esecutore si considera rinunziante. — _art. 702 c.c._ (ancora letterale trovata nel testo vigente)
 - Il testatore può nominare uno o più esecutori testamentari e, per il caso che alcuni o tutti non vogliano o non possano accettare, altro o altri in loro sostituzione. — _art. 700 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il testatore può autorizzare l'esecutore testamentario a sostituire altri a se stesso, qualora egli non possa continuare nell'ufficio. — _art. 700 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non possono essere nominati esecutori testamentari coloro che non hanno la piena capacità di obbligarsi. — _art. 701 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,8 +25,8 @@
 - La dispensa non ha effetto se la dichiarazione non è effettuata da tutti i chiamati . — _art. 705 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- Il curatore, entro sessanta giorni dal deposito del decreto di esecutività dello stato passivo, presenta al giudice delegato una relazione particolareggiata in ordine al tempo e alle cause dell'insorgere della crisi e del manifestarsi dell'insolvenza del debitore, sulla diligenza spiegata dal debitore nell'esercizio dell'impresa, sulla responsabilità del debitore o di altri e su quanto può interessare anche ai fini delle indagini preliminari in sede penale. Il curatore allega alla relazione il bilancio dell'ultimo esercizio formato ai sensi dell'articolo 198, comma 2, nonché il rendiconto di gestione di cui all'articolo 2487-bis del codice civile, evidenziando le rettifiche apportate. — _art. 130 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Questi ha facoltà d'intervenire nei giudizi promossi dall'erede e può esercitare le azioni relative all'esercizio del suo ufficio. — _art. 704 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,8 +76,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 710 c.c. (Esonero dell'esecutore testamentario) — testo vigente, aggiornamento archivio n.d., versione `13839b81c1816654` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art710
 - art. 711 c.c. (Retribuzione) — testo vigente, aggiornamento archivio n.d., versione `c517063c0274b8f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art711
 - art. 712 c.c. (Spese) — testo vigente, aggiornamento archivio n.d., versione `a9f464e9ec013e64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art712
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
+- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
 - Corte di Cassazione — civile, sez. 2, n. 21803/2024 (testo integrale) — versione `1713527f6d2087c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024221803O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1174/2023 (testo integrale) — versione `ab8e751615de4b5a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023201174S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 16429/2025 (testo integrale) — versione `3db6dc90384fb4aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025516429S&rows=1&wt=json
@@ -87,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|17712/2023, pronuncia:Corte costituzionale|256/1982, pronuncia:Corte di Cassazione — civile|16974/2026, pronuncia:Corte di Cassazione — civile|8215/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17712/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:130, norma:cc:2934, norma:cc:2946

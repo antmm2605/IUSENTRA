@@ -1,6 +1,6 @@
 # Strumenti di regolazione della crisi e dell'insolvenza delle società
 
-- ID: `ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120-bis d.lgs. 14/2019 (CCII), art. 120-ter d.lgs. 14/2019 (CCII), art. 120-quater d.lgs. 14/2019 (CCII), art. 120-quinquies d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Il piano di concordato prevede un aumento di capitale che diluisce la mia quota: posso fare qualcosa?»
 
 ## Presupposti
+- Per valore riservato ai soci si intende il valore effettivo, conseguente all'omologazione della proposta, delle loro partecipazioni e degli strumenti che attribuiscono il diritto di acquisirle, dedotto il valore da essi eventualmente apportato ai fini della ristrutturazione in forma di conferimenti o di versamenti a fondo perduto oppure, per le imprese aventi i requisiti dimensionali di cui all'articolo 85, comma 3, terzo periodo , anche in altra forma. Il valore effettivo è determinato in conformità ai principi contabili applicabili per la determinazione del valore d'uso, sulla base del valore attuale dei flussi finanziari futuri utilizzando i dati risultanti dal piano di cui all'articolo 87 ed estrapolando le proiezioni per gli anni successivi. — _art. 120-quater d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - L'accesso a uno strumento di regolazione della crisi e dell'insolvenza, anche con riserva di deposito della proposta, del piano e degli accordi, è deciso, in via esclusiva, dagli amministratori o dai liquidatori, i quali determinano anche il contenuto della proposta e le condizioni del piano. — _art. 120-bis d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Lo strumento di regolazione della crisi e dell'insolvenza può prevedere la formazione di una classe di soci o di più classi se esistono soci ai quali lo statuto, anche a seguito delle modifiche previste dal piano, riconosce diritti diversi. — _art. 120-ter d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - La formazione delle classi previste dal comma 1 è obbligatoria se il piano prevede modificazioni che incidono direttamente sui diritti di partecipazione dei soci e, in ogni caso, per le società che fanno ricorso al mercato del capitale di rischio. — _art. 120-ter d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -65,3 +66,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Nullità degli atti
 
-- ID: `ist-cpc-nullita-degli-atti` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-nullita-degli-atti` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 156 c.p.c., art. 157 c.p.c., art. 158 c.p.c., art. 159 c.p.c..
 
@@ -23,7 +23,7 @@
 - Questa disposizione non si applica quando la sentenza manca della sottoscrizione del giudice. — _art. 161 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - La notificazione è nulla se non sono osservate le disposizioni circa la persona alla quale deve essere consegnata la copia, o se vi è incertezza assoluta sulla persona a cui è fatta o sulla data, salva l'applicazione degli articoli 156 e 157. — _art. 160 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,7 +31,7 @@
 - Se la nullità degli atti del processo è imputabile al cancelliere, all'ufficiale giudiziario o al difensore, il giudice, col provvedimento col quale la pronuncia, pone le spese della rinnovazione a carico del responsabile e, su istanza di parte, con la sentenza che decide la causa può condannare quest'ultimo al risarcimento dei danni causati dalla nullità a norma dell'articolo 60, numero 2. — _art. 162 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29266/2026, Corte di Cassazione — civile, sez. 3, n. 29414/2026, Corte costituzionale, n. 321/2007, Corte costituzionale, n. 415/2006, Corte costituzionale, n. 41/2021, Corte costituzionale, n. 80/2020.
 
 ## Fonti con versione
@@ -66,8 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 160 c.p.c. (Nullità della notificazione) — testo vigente, aggiornamento archivio n.d., versione `c346402327d54c61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art160
 - art. 161 c.p.c. (Nullità della sentenza) — testo vigente, aggiornamento archivio n.d., versione `18f4d78d8a2cdb2c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art161
 - art. 162 c.p.c. (Pronuncia sulla nullità) — testo vigente, aggiornamento archivio n.d., versione `4e8d6876d8b23668` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art162
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 5, n. 29503/2026 (testo integrale) — versione `6ccbd28a52ed6e7e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529503O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 29359/2026 (testo integrale) — versione `c5865fd3fc23082d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129359O&rows=1&wt=json
 - Corte costituzionale, n. 148/2021 (testo integrale) — versione `cc1:bc5ec9a1f503` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/148
@@ -81,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:9

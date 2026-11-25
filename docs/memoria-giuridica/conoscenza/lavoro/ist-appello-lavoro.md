@@ -1,7 +1,7 @@
 # Appello nel rito del lavoro (art. 434)
 
-- ID: `ist-appello-lavoro` · materia: lavoro · revisione 12 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-lavoro` · materia: lavoro · revisione 13 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello in funzione di giudice del lavoro.
 
@@ -59,6 +59,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Sezioni senza fonte: Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. 2, n. 29551/2026, Corte di Cassazione — civile, sez. 5, n. 29351/2026, Corte costituzionale, n. 42/2025.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28409/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 434 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `fda001614907cf6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art434!vig=2022-10-17
@@ -87,3 +88,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|18708/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29551/2026
 - r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

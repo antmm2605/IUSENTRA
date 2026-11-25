@@ -44,6 +44,7 @@ export const SEZIONI: [string, string][] = [
 ]
 export const STATI: Record<string, { etichetta: string; tono: 'success' | 'warning' | 'danger' | 'neutral' }> = {
   verificata: { etichetta: 'Verificata', tono: 'success' },
+  verificata_norma_generale: { etichetta: 'Verificata (norma generale)', tono: 'success' },
   completa_norme_generali: { etichetta: 'Completa con norme generali', tono: 'neutral' },
   lacune: { etichetta: 'Con lacune', tono: 'warning' },
   da_riesaminare: { etichetta: 'Da riesaminare', tono: 'danger' },

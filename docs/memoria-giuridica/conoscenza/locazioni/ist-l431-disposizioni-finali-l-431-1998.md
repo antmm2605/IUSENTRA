@@ -1,7 +1,7 @@
 # Disposizioni finali (l. 431/1998)
 
-- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 l. 431/1998, art. 13 l. 431/1998, art. 14 l. 431/1998, art. 15 l. 431/1998.
 
@@ -35,7 +35,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Per i conduttori che, per gli effetti della disciplina di cui all'articolo 3, commi 8 e 9, del decreto legislativo 14 marzo 2011, n. 23, prorogati dall'articolo 5, comma 1-ter, del decreto-legge 28 marzo 2014, n. 47, convertito, con modificazioni, dalla legge 23 maggio 2014, n. 80, hanno versato, nel periodo intercorso dalla data di entrata in vigore del decreto legislativo n. 23 del 2011 al giorno 16 luglio 2015, il canone annuo di locazione nella misura stabilita dalla disposizione di cui al citato articolo 3, comma 8, del decreto legislativo n. 23 del 2011, l'importo del canone di locazione dovuto ovvero dell'indennità di occupazione maturata, su base annua, è pari al triplo della rendita catastale dell'immobile, nel periodo considerato. — _art. 13 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,7 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 87/2017, Corte di Cassazione — civile, sez. 3, n. 9298/2026, Corte di Cassazione — civile, sez. 3, n. 5566/2026.
 
 ## Fonti con versione
@@ -66,7 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 13 l. 431/1998 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `c5a5ba9c17162e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art13
 - art. 14 l. 431/1998 (Disposizioni transitorie e abrogazione di norme) — testo vigente, aggiornamento archivio n.d., versione `8a9eb2808c5f7e01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art14
 - art. 15 l. 431/1998 (Copertura finanziaria) — testo vigente, aggiornamento archivio n.d., versione `fff014eb22101838` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art15
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 238/2017 (testo integrale) — versione `cc1:2f64b9ec9e08` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/238
 - Corte costituzionale, n. 110/2009 (testo integrale) — versione `cc1:3d16a056753b` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/110
 - Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
@@ -77,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|29675/2026, pronuncia:Corte di Cass
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis

@@ -1,7 +1,7 @@
 # Scioglimento del rapporto sociale limitatamente a un socio
 
-- ID: `ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2284 c.c., art. 2285 c.c., art. 2286 c.c., art. 2287 c.c..
 
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 1, n. 9532/2025, Corte di Cassazione — civile, sez. 1, n. 28259/2026, Corte di Cassazione — penale, sez. 3, n. 22848/2026, Corte di Cassazione — civile, sez. 1, n. 9289/2026, Corte di Cassazione — civile, sez. 3, n. 6297/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2284 c.c. (Morte del socio) — testo vigente, aggiornamento archivio n.d., versione `99ab614a3c3af0e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2284
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|9532/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|29775/2023, pronuncia:Corte di Cassazione — civile|28259/2026, pronuncia:Corte di Cassazione — civile|28759/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

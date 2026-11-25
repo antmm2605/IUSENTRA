@@ -1,7 +1,7 @@
 # Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
 
-- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.p.p., art. 75 c.p.p., art. 76 c.p.p., art. 77 c.p.p..
 
@@ -12,6 +12,7 @@
 - «Mio figlio minorenne è stato aggredito: posso costituirmi parte civile per lui?»
 
 ## Presupposti
+- Fino a che non sia dichiarato aperto il dibattimento di primo grado, il giudice, qualora accerti che non esistono i requisiti per la costituzione di parte civile, ne dispone l'esclusione di ufficio, con ordinanza. — _art. 81 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Le persone che non hanno il libero esercizio dei diritti non possono costituirsi parte civile se non sono rappresentate, autorizzate o assistite nelle forme prescritte per l'esercizio delle azioni civili. — _art. 77 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, assunte le opportune informazioni e sentite se possibile le persone interessate, provvede con decreto, che è comunicato al pubblico ministero affinché provochi, quando occorre, i provvedimenti per la costituzione della normale rappresentanza o assistenza dell'incapace. — _art. 77 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se è presentata fuori udienza, la dichiarazione deve essere notificata, a cura della parte civile, alle altre parti e produce effetto per ciascuna di esse dal giorno nel quale è eseguita la notificazione. — _art. 78 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,6 +22,8 @@
 ## Eccezioni e tranelli
 - Nel caso di esclusione della parte civile non si applica la disposizione dell'articolo 75 comma 3. — _art. 88 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si applica la disposizione dell'articolo 87 comma 3. — _art. 89 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 75 c.p.p.: Corte cost. n. 354/1996 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo "nella parte in cui non prevede che la disciplina ivi contenuta non trovi applicazione nel caso di accertato impedimento fisico permanente che non permetta all'imputato di comparire all'udienza, ove questi non consenta che il dibattimento prosegua in sua assenza». Il testo si legge con questa regola. — _art. 75 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 83 c.p.p.: Corte cost. n. 159/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 83 del codice di procedura penale , nella parte in cui non prevede che, nel caso di responsabilita' civile derivante dall'assicurazione obbligatoria prevista dall' art. 12, comma 8, della legge 11 febbraio 1992, n. 157 (Norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio), l'assicuratore possa essere citato nel processo penale a richiesta dell'imputato». Il testo si legge con questa regola. — _art. 83 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - I termini previsti dal comma 1 sono stabiliti a pena di decadenza. — _art. 79 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +39,8 @@
 - L'azione civile nel processo penale è esercitata, anche a mezzo di procuratore speciale, mediante la costituzione di parte civile. — _art. 76 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -82,7 +86,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 87 c.p.p. (Esclusione di ufficio del responsabile civile) — testo vigente, aggiornamento archivio n.d., versione `e3520025bcc4954d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art87
 - art. 88 c.p.p. (Effetti dell'ammissione o dell'esclusione della parte civile o del responsabile civile) — testo vigente, aggiornamento archivio n.d., versione `21513d614ca0eac3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art88
 - art. 89 c.p.p. (Citazione del civilmente obbligato per la pena pecuniaria) — testo vigente, aggiornamento archivio n.d., versione `be8b1650e16603fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art89
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — penale, sez. 5, n. 36695/2026 (testo integrale) — versione `ab90c965fc27ac37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536695S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 35590/2026 (testo integrale) — versione `8fc2130e925a31af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026535590S&rows=1&wt=json
 - Corte costituzionale, n. 249/2020 (testo integrale) — versione `cc1:72234554c206` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/249
@@ -96,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29361/2026, pronuncia:Corte di Cassazione — civile|29446/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:442, norma:cpp:4

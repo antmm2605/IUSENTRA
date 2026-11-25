@@ -1,6 +1,6 @@
 # Composizione negoziata della crisi
 
-- ID: `ist-composizione-negoziata` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-composizione-negoziata` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di nomina dell'esperto sulla piattaforma telematica della camera di commercio, con eventuali misure protettive.
@@ -12,6 +12,7 @@
 - «Sono un imprenditore agricolo in difficoltà temporanea e vorrei un aiuto per rinegoziare i debiti.»
 
 ## Presupposti
+- L'imprenditore commerciale e agricolo può chiedere la nomina di un esperto al segretario generale della camera di commercio, industria, artigianato e agricoltura nel cui ambito territoriale si trova la sede legale dell'impresa, quando si trova nelle condizioni di cui all'articolo 2, comma 1, lettere a) o b), oppure quando si trova anche soltanto in condizioni di squilibrio patrimoniale o economico-finanziario che ne rendono probabile la crisi o l'insolvenza e risulta ragionevolmente perseguibile il risanamento dell'impresa. — _art. 12 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - L'istanza di nomina dell'esperto indipendente è presentata tramite la piattaforma telematica di cui all'articolo 13 mediante la compilazione di un modello, ivi disponibile, contenente le informazioni utili ai fini della nomina e dello svolgimento dell'incarico da parte dell'esperto nominato. — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal giorno della pubblicazione dell'istanza di cui al comma 1, i creditori interessati non possono acquisire diritti di prelazione se non concordati con l'imprenditore né possono iniziare o proseguire azioni esecutive e cautelari sul suo patrimonio o sui beni e sui diritti con i quali viene esercitata l'attività d'impresa. — _art. 18 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -64,3 +65,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

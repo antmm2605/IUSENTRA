@@ -1,7 +1,7 @@
 # Competenza per connessione
 
-- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 c.p.p., art. 13 c.p.p., art. 14 c.p.p., art. 15 c.p.p..
 
@@ -21,7 +21,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
+- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Si ha connessione di procedimenti: a) se il reato per cui si procede è stato commesso da più persone in concorso o cooperazione fra loro, o se più persone con condotte indipendenti hanno determinato l'evento; b) se una persona è imputata di più reati commessi con una sola azione od omissione ovvero con più azioni od omissioni esecutive di un medesimo disegno criminoso; c) se dei reati per cui si procede gli uni sono stati commessi per eseguire o per occultare gli altri . . . — _art. 12 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -62,7 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 14 c.p.p. (Limiti alla connessione nel caso di reati commessi da minorenni) — testo vigente, aggiornamento archivio n.d., versione `7eabce276a03c76c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art14
 - art. 15 c.p.p. (Competenza per materia determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `f2a4512b1cf748c6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art15
 - art. 16 c.p.p. (Competenza per territorio determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `711102eb93c3af36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art16
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
+- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
+- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - Corte di Cassazione — penale, sez. 6, n. 39538/2026 (testo integrale) — versione `5535fbfa08ac2d36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639538S&rows=1&wt=json
 - Corte costituzionale, n. 157/2025 (testo integrale) — versione `cc1:30178c1d0d4b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/157
 - Corte costituzionale, n. 225/2023 (testo integrale) — versione `cc1:54cd6d6a9c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/225
@@ -75,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|204/2001, pronuncia:Corte di Cassazione — penale|39681/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|45785/2024, pronuncia:Corte di Cassazione — penale|38244/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173

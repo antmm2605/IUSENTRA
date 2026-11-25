@@ -1,7 +1,7 @@
 # Esercizio della tutela
 
-- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.c., art. 358 c.c., art. 360 c.c., art. 361 c.c..
 
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 1073/1988, Corte di Cassazione — civile, sez. 5, n. 28850/2026, Corte di Cassazione — civile, sez. L, n. 25864/2026, Corte di Cassazione — civile, sez. L, n. 24868/2026, Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 1, n. 26370/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 357 c.c. (Funzioni del tutore) — testo vigente, aggiornamento archivio n.d., versione `b57a2417c2da5c28` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art357
@@ -101,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte costituzionale|1073/1988, pronuncia:Corte di Cassazione — civile|24868/2026, pronuncia:Corte di Cassazione — civile|25864/2026, pronuncia:Corte di Cassazione — civile|28850/2026
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|83/2011
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

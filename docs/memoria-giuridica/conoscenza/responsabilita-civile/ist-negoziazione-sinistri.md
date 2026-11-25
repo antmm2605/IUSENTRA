@@ -1,6 +1,6 @@
 # Negoziazione assistita per sinistri stradali
 
-- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 13 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 14 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
@@ -37,7 +37,7 @@
 - La mancata risposta all'invito entro trenta giorni o il rifiuto possono essere valutati dal giudice sulle spese. — _art. 4 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il giudice di pace è competente per il risarcimento del danno da circolazione fino a € 25.000. — _art. 7 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Il conducente risarcisce il danno se non prova di aver fatto tutto il possibile per evitarlo; nello scontro fra veicoli si presume, fino a prova contraria, il concorso uguale dei conducenti. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
@@ -72,6 +72,7 @@
 - la regola «negoziazione_obbligatoria» richiede fatti concreti (ValueError)
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte costituzionale, n. 157/2011, Corte di Cassazione — civile, sez. 3, n. 28562/2026, Corte di Cassazione — penale, sez. 2, n. 32120/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
@@ -86,8 +87,7 @@
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - art. 2054 c.c. (Circolazione di veicoli) — testo vigente, aggiornamento archivio n.d., versione `9bdfb41e3dc9636f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2054
 - Corte di Cassazione — civile, sez. 3, n. 24358/2026 (testo integrale) — versione `0f627bbca234fe15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324358O&rows=1&wt=json
 - Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
@@ -111,3 +111,4 @@
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|28562/2026, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26412/2026
 - r13 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|28562/2026
+- r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:7

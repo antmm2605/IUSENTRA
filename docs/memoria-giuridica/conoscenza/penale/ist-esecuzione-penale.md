@@ -1,6 +1,6 @@
 # Esecuzione penale e incidente di esecuzione
 
-- ID: `ist-esecuzione-penale` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-esecuzione-penale` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza al giudice dell'esecuzione (art. 666 c.p.p.) o al tribunale di sorveglianza per le misure alternative.
@@ -12,11 +12,20 @@
 - «La pena che vogliono farmi scontare mi sembra calcolata in modo sbagliato.»
 
 ## Presupposti
+- Il giudice può chiedere alle autorità competenti tutti i documenti e le informazioni di cui abbia bisogno; se occorre assumere prove, procede in udienza nel rispetto del contraddittorio. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Salvo diversa disposizione di legge, competente a conoscere dell'esecuzione di un provvedimento è il giudice che lo ha deliberato. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando è stato proposto appello, se il provvedimento è stato confermato o riformato soltanto in relazione alla pena, alle misure di sicurezza o alle disposizioni civili, è competente il giudice di primo grado; altrimenti è competente il giudice di appello. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Il magistrato di sorveglianza provvede senza ritardo con ordinanza adottata ai sensi dell' articolo 69-bis della legge 26 luglio 1975, n. 354 . La presente disposizione non si applica nei confronti dei condannati per i delitti di cui all' articolo 4-bis della legge 26 luglio 1975, n. 354 . — _art. 656 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 666 c.p.p.: Corte cost. n. 529/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 666, comma 9, del codice di procedura penale (approvato con d.P.R. 22 ottobre 1988, n. 247 ) nella parte in cui dopo la parola "redatto" prevede "soltanto" anziche' "di regola». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 666 c.p.p.: Corte cost. n. 135/2014 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , 678 , comma 1 , e 679, comma 1, cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento per l'applicazione delle misure di sicurezza si svolga, davanti al magistrato di sorveglianza e al tribunale di sorveglianza, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 666 c.p.p.: Corte cost. n. 97/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , e 678, comma 1, del codice di procedura penale , nella parte in cui non consentono che, su istanza degli interessati, il procedimento davanti al tribunale di sorveglianza nelle materie di sua competenza si svolga nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 666 c.p.p.: Corte cost. n. 109/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3, 667, comma 4, e 676 cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento di opposizione contro l'ordinanza in materia di applicazione della confisca si svolga, davanti al giudice dell'esecuzione, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 125/2016 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 9, lettera a), del codice di procedura penale , come modificato dall' art. 2, comma 1, lettera m), del decreto-legge 23 maggio 2008, n. 92 (Misure urgenti in materia di sicurezza pubblica), convertito, con modificazioni, dall' art. 1, comma 1, della legge 24 luglio 2008, n. 125 , nella parte in cui stabilisce che non puo' essere disposta la sospensione dell'esecuzione nei confronti delle persone condannate per il delitto di furto con strappo». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 90/2017 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 9, lettera a), del codice di procedura penale , nella parte in cui non consente la sospensione dell'esecuzione della pena detentiva nei confronti dei minorenni condannati per i delitti ivi elencati». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 41/2018 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 5, del codice di procedura penale , nella parte in cui si prevede che il pubblico ministero sospende l'esecuzione della pena detentiva, anche se costituente residuo di maggiore pena, non superiore a tre anni, anziche' a quattro anni». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 656 c.p.p.: Corte cost. n. 3/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 656, comma 9, lettera a), del codice di procedura penale , nella parte in cui stabilisce che non puo' essere disposta la sospensione dell'esecuzione nei confronti dei condannati per il delitto di incendio boschivo colposo di cui all' art. 423-bis, secondo comma, del codice penale». Il testo si legge con questa regola. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se la richiesta appare manifestamente infondata per difetto delle condizioni di legge ovvero costituisce mera riproposizione di una richiesta già rigettata, basata sui medesimi elementi, il giudice o il presidente del collegio, sentito il pubblico ministero, la dichiara inammissibile con decreto motivato, che è notificato entro cinque giorni all'interessato. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -79,3 +88,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|172/2023, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte costituzionale|187/2026, pronuncia:Corte di Cassazione — penale|38949/2026
 - r6 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

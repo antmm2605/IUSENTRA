@@ -1,6 +1,6 @@
 # Intervento dei creditori (espropriazione forzata in generale)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 498 c.p.c., art. 499 c.p.c., art. 500 c.p.c..
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2011, pronuncia:Corte di Cassazione — civile|573/2026, pronuncia:Corte di Cassazione — civile|26764/2026, pronuncia:Corte di Cassazione — civile|31620/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32143/2023, pronuncia:Corte di Cassazione — civile|17647/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

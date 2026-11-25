@@ -1,7 +1,7 @@
 # Persona offesa dal reato (soggetti)
 
-- ID: `ist-cpp-persona-offesa-dal-reato-soggetti` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-persona-offesa-dal-reato-soggetti` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 90 c.p.p., art. 90-bis c.p.p., art. 90-bis.1 c.p.p., art. 90-bis.2 c.p.p..
 
@@ -12,6 +12,7 @@
 - «Voglio essere avvisata se l'indagato viene scarcerato.»
 
 ## Presupposti
+- In ogni stato e grado del processo il giudice, qualora accerti che non esistono i requisiti per l'esercizio dei diritti e delle facoltà previsti dall'articolo 91, dispone anche di ufficio, con ordinanza, l'esclusione dell'ente o dell'associazione. — _art. 95 c.p.p._ (ancora letterale trovata nel testo vigente)
 - La persona offesa dal reato, oltre ad esercitare i diritti e le facoltà ad essa espressamente riconosciuti dalla legge, in ogni stato e grado del procedimento può presentare memorie e, con esclusione del giudizio di cassazione, indicare elementi di prova. — _art. 90 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando vi è incertezza sulla minore età della persona offesa dal reato, il giudice dispone, anche di ufficio, perizia. — _art. 90 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se, anche dopo la perizia, permangono dubbi, la minore età è presunta, ma soltanto ai fini dell'applicazione delle disposizioni processuali. — _art. 90 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +35,7 @@
 - L'opposizione è notificata al legale rappresentante dell'ente o dell'associazione, il quale può presentare le sue deduzioni nei cinque giorni successivi. — _art. 95 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 19902/2026, Corte di Cassazione — penale, sez. 7, n. 6586/2026, Corte costituzionale, n. 164/2024.
 
 ## Fonti con versione
@@ -73,7 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 93 c.p.p. (Intervento degli enti o delle associazioni) — testo vigente, aggiornamento archivio n.d., versione `6aa748d078f15c17` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art93
 - art. 94 c.p.p. (Termine per l'intervento) — testo vigente, aggiornamento archivio n.d., versione `00c74852f8b2e4d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art94
 - art. 95 c.p.p. (Provvedimenti del giudice) — testo vigente, aggiornamento archivio n.d., versione `ea4b7381e830d370` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art95
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 2, n. 5198/2026 (testo integrale) — versione `cb76cf43c0f45389` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026205198S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 37847/2025 (testo integrale) — versione `0c4750a846ab7bc0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025137847S&rows=1&wt=json
 - Corte costituzionale, n. 132/2026 (testo integrale) — versione `cc1:ef525cac4a68` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/132
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|10963/2026, pronuncia:Corte di Cassazione — penale|19902/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

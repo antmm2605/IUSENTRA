@@ -115,7 +115,7 @@ def catalogo(percorso: Path | None = None) -> dict[str, Any]:
 
 
 def _conteggi(voci: list[dict[str, Any]]) -> dict[str, int]:
-    out = {"verificata": 0, "completa_norme_generali": 0, "lacune": 0, "da_riesaminare": 0}
+    out = {"verificata": 0, "verificata_norma_generale": 0, "completa_norme_generali": 0, "lacune": 0, "da_riesaminare": 0}
     for v in voci:
         out[v["stato"]] = out.get(v["stato"], 0) + 1
     return out

@@ -1,6 +1,6 @@
 # Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
 
-- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p` · materia: violazioni amministrative · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p` · materia: violazioni amministrative · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 210 d.lgs. 285/1992 (codice della strada), art. 211 d.lgs. 285/1992 (codice della strada), art. 212 d.lgs. 285/1992 (codice della strada), art. 213 d.lgs. 285/1992 (codice della strada).
@@ -12,6 +12,7 @@
 - «Ho guidato il veicolo sotto sequestro e ora mi contestano un'altra violazione.»
 
 ## Presupposti
+- Chiunque non osserva un provvedimento legalmente dato dall'Autorità per ragione di giustizia o di sicurezza pubblica, o d'ordine pubblico o d'igiene, è punito, se il fatto non costituisce un più grave reato, con l'arresto fino a tre mesi o con l'ammenda fino a lire quattrocentomila". L'ammenda originaria fino a lire duemila è stata aumentata di quaranta volte dall' art. 3 della legge 12 luglio 1961, n. 603 , recante modificazioni al codice penale e successivamente quintuplicata dall' art. 113 della legge 24 novembre 1981, n. 689 . — _art. 212 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 - Quando le norme del presente codice dispongono che ad una sanzione amministrativa pecuniaria consegua una sanzione accessoria non pecuniaria, quest'ultima si applica di diritto, secondo le norme che seguono. — _art. 210 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso in cui le norme del presente codice dispongono che da una violazione consegua la sanzione accessoria dell'obbligo di ripristino dei luoghi, ovvero l'obbligo di rimozione di opere abu- sive, l'agente accertatore ne fa menzione nel verbale di contestazione da redigere ai sensi dell'art. 200 o, in mancanza, nella notificazione prescritta dall'art. — _art. 211 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nell'ipotesi in cui le norme del presente codice dispongono che da una violazione consegua la sanzione accessoria dell'obbligo di sospendere o di cessare da una determinata attività, l'agente accertatore ne fa menzione nel verbale di contestazione da redigere ai sensi dell'art. 200 o nella notificazione da effettuare secondo l'art. — _art. 212 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -23,6 +24,7 @@
 - Le disposizioni del presente articolo si applicano all'alienazione dei veicoli confiscati a seguito di sequestro amministrativo in deroga alle norme di cui al decreto del Presidente della Repubblica 13 febbraio 2001, n. 189 . — _art. 214-bis d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che sia diversamente disposto dalle norme del titolo V, nei primi tre anni dalla data di conseguimento della patente di categoria B, quando è commessa una violazione per la quale è prevista l'applicazione della sanzione amministrativa accessoriadella sospensione della patente, di cui all'articolo 218, la durata della sospensione è aumentata di un terzo alla prima violazione ed è raddoppiata per le violazioni successive. — _art. 218-bis d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In deroga alle disposizioni del comma 2 dell'articolo 218, la sospensione della patente prevista dal presente articolo non è subordinata all'adozione di un provvedimento di sospensione da parte del prefetto. — _art. 218-ter d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 213 d.lgs. 285/1992 (codice della strada): Corte cost. n. 246/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 213, comma 8, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada ), come modificato dall' art. 23-bis del decreto-legge 4 ottobre 2018, n. 113 (Disposizioni urgenti in materia di protezione internazionale e immigrazione, sicurezza pubblica, nonche' misure per la funzionalita' del Ministero dell'interno e l'organizzazione e il funzionamento dell'Agenzia nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalita' organizzata), introdotto, in sede di conversione, dalla legge 1° dicembre 201». Il testo si legge con questa regola. — _art. 213 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - In tal caso il verbale di contestazione della violazione deve essere trasmesso al prefetto del luogo della commessa violazione entro dieci giorni. — _art. 210 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -93,3 +95,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11446/2025, pronuncia:Corte costituzionale|159/2021, pronuncia:Corte costituzionale|246/2022, pronuncia:Corte di Cassazione — civile|10014/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

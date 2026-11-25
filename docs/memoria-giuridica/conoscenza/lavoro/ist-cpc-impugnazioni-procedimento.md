@@ -1,6 +1,6 @@
 # Impugnazioni (procedimento)
 
-- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 6 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 7 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.p.c., art. 434 c.p.c., art. 435 c.p.c., art. 436 c.p.c..
@@ -27,6 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Qualora ammetta le nuove prove, il collegio fissa, entro venti giorni, l'udienza nella quale esse debbono essere assunte e deve essere pronunciata la sentenza. — _art. 437 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Fuori dei casi di cui all'articolo 436-bis, la sentenza deve essere depositata entro sessanta giorni dalla pronuncia. — _art. 438 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il collegio, nell'udienza di cui al primo comma dell'articolo 437, può nominare un consulente tecnico rinviando ad altra udienza da fissarsi non oltre trenta giorni. — _art. 441 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Appello nel rito del lavoro: l'appellante notifica ricorso e decreto nei dieci giorni successivi al deposito del decreto. — _art. 435 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La costituzione dell'appellato si effettua mediante deposito ... di una memoria difensiva, nella quale deve essere contenuta dettagliata esposizione di tutte le sue difese. 178 Se propone appello incidentale, l'appellato deve esporre nella stessa memoria i motivi specifici su cui fonda l'impugnazione. — _art. 436 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -92,3 +93,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|82/1988, pronuncia:Corte di Cassazione — civile|25529/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte costituzionale|82/1988
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Misure di sicurezza patrimoniali
 
-- ID: `ist-cp-misure-di-sicurezza-patrimoniali` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-misure-di-sicurezza-patrimoniali` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.p., art. 237 c.p., art. 238 c.p., art. 239 c.p..
@@ -30,7 +30,7 @@
 - Se, durante l'esecuzione della misura di sicurezza, chi vi è sottoposto non commette alcun delitto, ovvero alcuna contravvenzione per la quale la legge stabilisce la pena dell'arresto, è ordinata la restituzione della somma depositata o la cancellazione della ipoteca; e la fideiussione si estingue. — _art. 239 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 38636/2026, Corte di Cassazione — penale, sez. 1, n. 8383/2025, Corte costituzionale, n. 103/1982, Corte di Cassazione — penale, sez. 1, n. 40618/2026, Corte di Cassazione — penale, sez. 6, n. 40644/2026, Corte di Cassazione — penale, sez. 7, n. 40714/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 236 c.p. (Specie: regole generali) — testo vigente, aggiornamento archivio n.d., versione `31614abae036b599` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art236
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40618/2026, pronuncia:Corte di Cassazione — penale|38636/2026, pronuncia:Corte di Cassazione — penale|8383/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40502/2026, pronuncia:Corte di Cassazione — penale|40618/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

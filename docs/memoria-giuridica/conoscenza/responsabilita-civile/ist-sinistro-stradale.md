@@ -1,7 +1,7 @@
 # Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
 
-- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 14 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 15 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento all'assicurazione (diretto o del responsabile), poi negoziazione assistita e causa; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
 
@@ -42,7 +42,7 @@
 - Nell'assicurazione della responsabilità civile l'assicuratore deve tenere indenne l'assicurato di quanto deve pagare al terzo; se il danneggiato cita l'assicurato, questi può chiamare in causa l'assicuratore. — _art. 1917 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il giudice di pace è competente per il risarcimento del danno da circolazione fino a € 25.000. — _art. 7 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -50,6 +50,7 @@
 - Le presunzioni semplici sono lasciate alla prudenza del giudice, che ammette solo presunzioni gravi, precise e concordanti; non sono ammesse dove la legge esclude la prova per testimoni. — _art. 2729 c.c._ (ancora letterale trovata nel testo vigente)
 - Il giudice pone a fondamento della decisione le prove proposte dalle parti e i fatti non specificamente contestati dalla parte costituita. — _art. 115 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il giudice valuta le prove secondo prudente apprezzamento e può desumere argomenti di prova dal contegno delle parti nel processo. — _art. 116 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 2054 c.c.: Corte cost. n. 205/1972 ha dichiarato «l'illegittimita' costituzionale dell' art. 2054, secondo comma, del codice civile , limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». Il testo si legge con questa regola. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
 - data di invio e ricezione della richiesta (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -84,8 +85,10 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Sezioni senza fonte: Giudice e rito.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28997/2026, Corte di Cassazione — civile, sez. 3, n. 28555/2026, Corte di Cassazione — civile, sez. 3, n. 23543/2026, Corte costituzionale, n. 23/2010, Corte costituzionale, n. 157/2011, Corte di Cassazione — civile, sez. 3, n. 28562/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 145 d.lgs. 209/2005 (cod. ass.) (Proponibilita' dell'azione di risarcimento) — testo vigente, aggiornamento archivio n.d., versione `79544ff93520863d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art145
@@ -109,8 +112,6 @@
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 1913 c.c. (Avviso all'assicuratore in caso di sinistro) — testo vigente, aggiornamento archivio 29/04/2026, versione `0f66a60b3cee0cb1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1913
 - art. 1917 c.c. (Assicurazione della responsabilità civile) — testo vigente, aggiornamento archivio 29/04/2026, versione `2b26a2ec2f45584e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1917
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -139,3 +140,4 @@
 - r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|16602/2025, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|28562/2026, pronuncia:Corte di Cassazione — penale|25009/2026, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte di Cassazione — civile|23543/2026, pronuncia:Corte di Cass
 - r14 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|28562/2026
+- r15 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:7

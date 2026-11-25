@@ -1,7 +1,7 @@
 # Previdenza e dell'assistenza
 
-- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2114 c.c., art. 2115 c.c., art. 2116 c.c., art. 2117 c.c..
 
@@ -20,13 +20,14 @@
 - L'imprenditore è responsabile del versamento del contributo, anche per la parte che è a carico del prestatore di lavoro, salvo il diritto di rivalsa secondo le leggi speciali. — _art. 2115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le segnalazioni di cui al comma 1 sono inviate: a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarità di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010 ; b) dall'Istituto nazionale della previdenza sociale, dall'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro e dall'Agenzia delle entrate-Riscossione, entro sessanta giorni decorrenti dal verificarsi delle condizioni o dal superamento degli importi indicati nel medesimo comma 1. — _art. 25-novies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- La transazione conclusa nell'ambito degli accordi di ristrutturazione è risolta di diritto se il debitore non esegue integralmente, entro sessanta giorni dalle scadenze previste, i pagamenti dovuti alle agenzie fiscali , alle regioni e agli enti locali e agli enti gestori di forme di previdenza, assistenza e assicurazioni obbligatorie. — _art. 63 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - È nullo qualsiasi patto diretto ad eludere gli obblighi relativi alla previdenza o all'assistenza. — _art. 2115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,14 +61,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 27188/2026, Corte di Cassazione — civile, sez. L, n. 21631/2026, Corte di Cassazione — civile, sez. L, n. 15453/2026, Corte costituzionale, n. 33/2009, Corte di Cassazione — civile, sez. L, n. 28315/2026, Corte di Cassazione — civile, sez. L, n. 28325/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2114 c.c. (Previdenza ed assistenza obbligatorie) — testo vigente, aggiornamento archivio n.d., versione `c4d1a612bd3a6c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2114
 - art. 2115 c.c. (Contribuzioni) — testo vigente, aggiornamento archivio n.d., versione `e6d959b73573c2d0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2115
 - art. 2116 c.c. (Prestazioni) — testo vigente, aggiornamento archivio n.d., versione `5004595a215641dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2116
 - art. 2117 c.c. (Fondi speciali per la previdenza e l'assistenza) — testo vigente, aggiornamento archivio n.d., versione `ea40db29ac4b5fdc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2117
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- art. 25-novies d.lgs. 14/2019 (CCII) (Segnalazioni dei creditori pubblici qualificati) — testo vigente, aggiornamento archivio 21/11/2026, versione `3ab71d78d0282db6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25novies
+- art. 63 d.lgs. 14/2019 (CCII) (Transazione su crediti tributari e contributivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `ae0b7e5dde7d36c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art63
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — civile, sez. L, n. 15821/2025 (testo integrale) — versione `0d5e57ae040ac8f7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L15821O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 26356/2026 (testo integrale) — versione `77658eb45e06b335` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U26356S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 21017/2026 (testo integrale) — versione `57b9fcf5ce7811e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21017O&rows=1&wt=json
@@ -87,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|28349/2026, pronuncia:Corte costituzionale|33/2009, pronuncia:Corte di Cassazione — civile|15453/2026, pronuncia:Corte di Cassazione — civile|21631/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2018, pronuncia:Corte di Cassazione — civile|27188/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:25novies, norma:ccii:63, norma:cpc:442, norma:cc:2948, norma:cpc:413

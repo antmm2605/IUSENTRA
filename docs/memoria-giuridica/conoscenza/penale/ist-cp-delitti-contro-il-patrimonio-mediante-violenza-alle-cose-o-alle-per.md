@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 38 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -21,17 +21,22 @@
 - Si procede, tuttavia, d'ufficio se la persona offesa è incapace, per età o per infermità, ovvero se ricorre taluna delle circostanze di cui all'articolo 625, numeri 7, salvo che il fatto sia commesso su cose esposte alla pubblica fede, e 7-bis). — _art. 624 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tali disposizioni non si applicano se concorre taluna delle circostanze indicate nei numeri 1°, 2°, 3° e 4° dell'articolo precedente. — _art. 626 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si applica il divieto di cui all'articolo 69, quarto comma . — _art. 639-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 624-bis c.p.: Corte cost. n. 173/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 624-bis, quarto comma, del codice penale , nella parte in cui non consente, nel caso del delitto di furto in abitazione, di ritenere equivalente o prevalente la circostanza attenuante prevista dall' art. 89 cod. pen. , allorche' concorra con l'aggravante di cui all'art. 625, primo comma, numero 2), prima parte, cod. pen». Il testo si legge con questa regola. — _art. 624-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 626 c.p.: Corte cost. n. 1085/1988 ha dichiarato «l'illegittimita' costituzionale dell' art. 626, primo comma, n. 1, c.p. nella parte in cui non estende la disciplina ivi prevista alla mancata restituzione, dovuta a caso fortuito o forza maggiore, della cosa sottratta». Il testo si legge con questa regola. — _art. 626 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 628 c.p.: Corte cost. n. 217/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 628, quinto comma, del codice penale , nella parte in cui non consente di ritenere prevalente o equivalente la circostanza attenuante prevista dall' art. 89 cod. pen. , allorche' concorra con l'aggravante di cui al terzo comma, numero 3-bis), dello stesso art. 628». Il testo si legge con questa regola. — _art. 628 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 628 c.p.: Corte cost. n. 130/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 628, quinto comma, del codice penale , nella parte in cui non consente di ritenere equivalente o prevalente la circostanza attenuante prevista dall' art. 89 cod. pen. , allorche' concorra con l'aggravante di cui al terzo comma, numero 3-quater), dello stesso art. 628». Il testo si legge con questa regola. — _art. 628 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 629 c.p.: Corte cost. n. 120/2023 ha dichiarato «l'illegittimita' costituzionale dell' art. 629 del codice penale , nella parte in cui non prevede che la pena da esso comminata e' diminuita in misura non eccedente un terzo quando per la natura, la specie, i mezzi, le modalita' o circostanze dell'azione, ovvero per la particolare tenuita' del danno o del pericolo, il fatto risulti di lieve entita'». Il testo si legge con questa regola. — _art. 629 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 630 c.p.: Corte cost. n. 68/2012 ha dichiarato «l'illegittimita' costituzionale dell' articolo 630 del codice penale , nella parte in cui non prevede che la pena da esso comminata e' diminuita quando per la natura, la specie, i mezzi, le modalita' o circostanze dell'azione, ovvero per la particolare tenuita' del danno o del pericolo, il fatto risulti di lieve entita'». Il testo si legge con questa regola. — _art. 630 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- il diritto di querela non può essere esercitato, decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 624 c.p.: pena massima di 3 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 624 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le pene comminate per i delitti di cui agli articoli 629, terzo comma, 635-ter, 635-quater.1 e 635-quinquies sono diminuite quando, per la natura, la specie, i mezzi, le modalità o le circostanze dell'azione ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità. — _art. 639-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 624 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 3 anni. — _art. 33-ter c.p.p.; art. 624 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 624 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p.; art. 624 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -89,9 +94,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 639-bis c.p. (Casi di esclusione della perseguibilità a querela) — testo vigente, aggiornamento archivio n.d., versione `5ecfcc888129c03e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639bis
 - art. 639-ter c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `0a0e66f26a2e2055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639ter
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 4, n. 40630/2026 (testo integrale) — versione `73427a47bcf2f8a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440630S&rows=1&wt=json
 - Corte costituzionale, n. 96/2026 (testo integrale) — versione `cc1:3008cd5a7cc9` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/96
 - Corte costituzionale, n. 193/2025 (testo integrale) — versione `cc1:928da4e083c1` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/193
@@ -104,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|130/2026, pronuncia:Corte di Cassazione — penale|40376/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6

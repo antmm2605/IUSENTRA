@@ -1,7 +1,7 @@
 # Locazione: disposizioni generali
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 40 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
 
@@ -26,7 +26,8 @@
 - La disposizione del comma precedente non si applica alla locazione di beni mobili non iscritti in pubblici registri, se l'acquirente ne ha conseguito il possesso in buona fede. — _art. 1599 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
+- Egli conserva tale diritto anche nel caso in cui il contratto tra il locatore e il nuovo conduttore sia sciolto entro un anno, ovvero quando il locatore abbia ottenuto il rilascio dell'immobile non intendendo locarlo a terzi, e, viceversa, lo abbia concesso in locazione entro i sei mesi successivi. — _art. 40 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se al momento della consegna la cosa locata è affetta da vizi che ne diminuiscono in modo apprezzabile l'idoneità all'uso pattuito, il conduttore può domandare la risoluzione del contratto o una riduzione del corrispettivo, salvo che si tratti di vizi da lui conosciuti o facilmente riconoscibili. — _art. 1578 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +37,7 @@
 - Se i terzi che arrecano le molestie pretendono di avere diritti sulla cosa locata, il conduttore è tenuto a darne pronto avviso al locatore, sotto pena del risarcimento dei danni. — _art. 1586 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - In mancanza di descrizione, si presume che il conduttore abbia ricevuto la cosa in buono stato di manutenzione. — _art. 1590 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -95,7 +96,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1599 c.c. (Trasferimento a titolo particolare della cosa locata) — testo vigente, aggiornamento archivio n.d., versione `8c967dea54544a2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1599
 - art. 1600 c.c. (Detenzione anteriore al trasferimento) — testo vigente, aggiornamento archivio n.d., versione `6e661216a9b2cc65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1600
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
+- art. 40 l. 392/1978 (Diritto di prelazione in caso di nuova locazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `db97e45a62f1bb0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art40
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — civile, sez. 3, n. 25819/2026 (testo integrale) — versione `6d4b7b71ff9e34df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325819O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 25213/2026 (testo integrale) — versione `3652bc8436646ae7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525213O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 14482/2026 (testo integrale) — versione `0099f6beb2509310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214482O&rows=1&wt=json
@@ -109,3 +111,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19350/2024, pronuncia:Corte di Cassazione — civile|25768/2026, pronuncia:Corte di Cassazione — civile|28985/2026, pronuncia:Corte di Cassazione — civile|20130/2024, pronuncia:Corte di Cassazione — civile|25368/2026, pronuncia:Corte di Cassazione — civile|28615/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:l392:40, norma:cpc:447bis

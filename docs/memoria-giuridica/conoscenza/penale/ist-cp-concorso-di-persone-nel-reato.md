@@ -1,7 +1,7 @@
 # Concorso di persone nel reato
 
-- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p., art. 111 c.p., art. 112 c.p., art. 113 c.p..
 
@@ -21,15 +21,17 @@
 - Quando più persone concorrono nel medesimo reato, ciascuna di esse soggiace alla pena per questo stabilita, salve le disposizioni degli articoli seguenti. — _art. 110 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena da infliggere per il reato commesso è aumentata: 1° se il numero delle persone, che sono concorse nel reato, è di cinque o più, salvo che la legge disponga altrimenti; 2° per chi, anche fuori dei casi preveduti dai due numeri seguenti, ha promosso od organizzato la cooperazione nel reato, ovvero diretto l'attività delle persone che sono concorse nel reato medesimo; 3° per chi, nell'esercizio della sua autorità, direzione o vigilanza, ha determinato a commettere il reato persone ad esso soggette; 4) per chi, fuori del caso preveduto dall'articolo 111, ha determinato a commettere il reato un minore di anni 18 o una persona in stato di infermità o di deficienza psichica, ovvero si è comunque avvalso degli stessi o con gli stessi ha partecipato nella commissione di un delitto per il quale è previsto l'arresto in flagranza. — _art. 112 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tale disposizione non si applica nei casi indicati nell'articolo 112. — _art. 114 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 117 c.p.: Corte cost. n. 282/1989 ha dichiarato «l'illegittimita' costituzionale dell'art. 117, primo comma nella parte in cui, nel caso di revoca della liberazione condizionale, non consente al Tribunale di sorveglianza di determinare la pena detentiva ancora da espiare, tenendo conto del tempo trascorso in liberta' condizionale nonche' delle restrizioni di liberta' subite dal condannato e del suo comportamento durante tale periodo». Il testo si legge con questa regola. — _art. 117 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- In tale caso il tribunale pronuncia decreto con il quale: a) fissa un termine, decorrente dall'iscrizione di cui all'articolo 45, comma 2, compreso tra trenta e sessanta giorni e prorogabile su istanza del debitore in presenza di giustificati motivi comprovati dalla predisposizione di un progetto di regolazione della crisi e dell'insolvenza, fino a ulteriori sessanta giorni, entro il quale il debitore deposita la proposta di concordato preventivo con il piano, l'attestazione di veridicità dei dati e di fattibilità e la documentazione di cui all'articolo 39, commi 1 e 2, oppure chiede l'omologazione degli accordi di ristrutturazione dei debiti, con la documentazione di cui all'articolo 39, comma 1, oppure l'omologazione del piano di ristrutturazione di cui all'articolo 64-bis, con la documentazione di cui all'articolo 39, commi 1 e 2; b) nomina un commissario giudiziale, disponendo che qu — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- La decadenza è impedita solo dalla domanda giudiziale, salvo che il processo si estingua, dalla domanda di ammissione del credito in una procedura concorsuale o dal riconoscimento del diritto da parte del responsabile. — _art. 126 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Qualora il reato commesso sia diverso da quello voluto da taluno dei concorrenti, anche questi ne risponde, se l'evento è conseguenza della sua azione od omissione. — _art. 116 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 224/1985: disponibile solo la massima; fatti e motivazione non letti.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40639/2026, Corte costituzionale, n. 202/2025, Corte costituzionale, n. 106/2024, Corte di Cassazione — civile, sez. 5, n. 29452/2026, Corte di Cassazione — penale, sez. 3, n. 38200/2026, Corte costituzionale, n. 114/2021.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 33862/2026.
@@ -69,6 +71,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 117 c.p. (Mutamento del titolo del reato per taluno dei concorrenti) — testo vigente, aggiornamento archivio n.d., versione `eac71f2dc491a7e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art117
 - art. 118 c.p. (Valutazione delle circostanze aggravanti o attenuanti) — testo vigente, aggiornamento archivio n.d., versione `ebc777da8d37d3fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art118
 - art. 119 c.p. (Valutazione delle circostanze di esclusione della pena) — testo vigente, aggiornamento archivio n.d., versione `0d3da9a5cb33979a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art119
+- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
+- art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
 - Corte costituzionale, n. 177/2026 (testo integrale) — versione `cc1:6dbea405b5c8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/177
 - Corte di Cassazione — penale, sez. 6, n. 36940/2026 (testo integrale) — versione `2efdc8a3704a76fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636940S&rows=1&wt=json
 - Corte costituzionale, n. 224/1985 (massima) — versione `ce911fd22e7f3c9b` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/224
@@ -80,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|143/1984, pronuncia:Corte costituzionale|224/1985, pronuncia:Corte di Cassazione — penale|33912/2026, pronuncia:Corte di Cassazione — penale|36940/2026, pronuncia:Corte costituzionale|106/2024, pronuncia:Corte costituzionale|202/2025, pronuncia:Corte di Cassazione — civile|29452/2026, pronuncia:Corte di Cassazione — penale|40639/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33558/2026, pronuncia:Corte di Cassazione — penale|38200/2026
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs206:126

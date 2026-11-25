@@ -1,7 +1,7 @@
 # Costituzione del rapporto di lavoro
 
-- ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2096 c.c., art. 2098 c.c..
 
@@ -15,7 +15,7 @@
 - Se però la prova è stabilita per un tempo minimo necessario, la facoltà di recesso non può esercitarsi prima della scadenza del termine. 50 Compiuto il periodo di prova, l'assunzione diviene definitiva e il servizio prestato si computa nell'anzianità del prestatore di lavoro. — _art. 2096 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 2096 c.c.: Corte cost. n. 189/1980 ha dichiarato «l'illegittimita' costituzionale dell' art. 2096, terzo comma, cod. civ. nella parte in cui non riconosce il diritto alla indennita' di anzianita' di cui agli artt. 2120 e 2121 stesso codice, al lavoratore assunto con patto di prova nel caso di recesso dal contratto durante il periodo di prova medesimo». Il testo si legge con questa regola. — _art. 2096 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La domanda di annullamento è proposta dal pubblico ministero, su denunzia dell'ufficio di collocamento, entro un anno dalla data dell'assunzione del prestatore di lavoro. — _art. 2098 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -25,7 +25,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il contratto di lavoro stipulato senza l'osservanza delle disposizioni concernenti la disciplina della domanda e dell'offerta di lavoro può essere annullato, salva l'applicazione delle sanzioni penali. — _art. 2098 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,12 +51,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 541/2000, Corte costituzionale, n. 172/1996, Corte costituzionale, n. 210/1992, Corte di Cassazione — civile, sez. 1, n. 21749/2026, Corte di Cassazione — civile, sez. 3, n. 25342/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2096 c.c. (Assunzione in prova) — testo vigente, aggiornamento archivio n.d., versione `aefcb3c896a79454` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2096
 - art. 2098 c.c. (Violazione delle norme sul collocamento dei lavoratori) — testo vigente, aggiornamento archivio n.d., versione `1fc70e3171380a84` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2098
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — civile, sez. L, n. 28827/2026 (testo integrale) — versione `842f8a5ce21f184a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28827S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 28829/2026 (testo integrale) — versione `29691aa3fc0bc242` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28829S&rows=1&wt=json
@@ -67,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|172/1996, pronuncia:Corte costituzionale|210/1992, pronuncia:Corte costituzionale|541/2000
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409

@@ -1,7 +1,7 @@
 # Promessa di matrimonio
 
-- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 c.c., art. 80 c.c., art. 81 c.c..
 
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il danno è risarcito entro il limite in cui le spese e le obbligazioni corrispondono alla condizione delle parti. Lo stesso risarcimento è dovuto dal promittente che con la propria colpa ha dato giusto motivo al rifiuto dell'altro. — _art. 81 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,15 +47,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 21609/2023, Corte di Cassazione — civile, sez. 1, n. 17721/2025, Corte di Cassazione — civile, sez. L, n. 20532/2022, Corte di Cassazione — civile, sez. 2, n. 14968/2022, Corte di Cassazione — civile, sez. 1, n. 17721/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 79 c.c. (Effetti) — testo vigente, aggiornamento archivio n.d., versione `fc36a877afceb891` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art79
 - art. 80 c.c. (Restituzione dei doni) — testo vigente, aggiornamento archivio n.d., versione `2a7ad922e746134d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art80
 - art. 81 c.c. (Risarcimento dei danni) — testo vigente, aggiornamento archivio n.d., versione `20fd3096d36d4233` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art81
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 3, n. 24409/2025 (testo integrale) — versione `873084af3ebdccb0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025324409O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28390/2024 (testo integrale) — versione `32408e5f6bfd5d9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024328390O&rows=1&wt=json
 
@@ -64,3 +63,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28390/2024, pronuncia:Corte di Cassazione — civile|17721/2025, pronuncia:Corte di Cassazione — civile|20532/2022, pronuncia:Corte di Cassazione — civile|21609/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14968/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis

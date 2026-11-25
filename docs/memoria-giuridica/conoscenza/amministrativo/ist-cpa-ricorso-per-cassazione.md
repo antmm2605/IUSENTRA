@@ -1,7 +1,7 @@
 # Ricorso per cassazione
 
-- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p.a., art. 111 c.p.a..
 
@@ -17,7 +17,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'azione di annullamento per violazione di legge, incompetenza ed eccesso di potere si propone nel termine di decadenza di sessanta giorni. — _art. 29 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Contro il decreto della corte d'appello può essere proposto ricorso per cassazione entro trenta giorni dalla comunicazione. — _art. 25-sexies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Il decreto produce i propri effetti dalla data della pubblicazione ed è impugnabile con ricorso per cassazione entro trenta giorni dalla notificazione. — _art. 247 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,11 +50,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 28663/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 9759/2025.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 3527/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 110 c.p.a. (Motivi di ricorso) — testo vigente, aggiornamento archivio 23/11/2026, versione `e333193fcdda5853` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art110
 - art. 111 c.p.a. (Sospensione della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `894b29d84a55426c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art111
-- art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
+- art. 25-sexies d.lgs. 14/2019 (CCII) (Concordato semplificato per la liquidazione del patrimonio) — testo vigente, aggiornamento archivio 21/11/2026, versione `14e28c6b5d0e4e18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25sexies
+- art. 247 d.lgs. 14/2019 (CCII) (Reclamo) — testo vigente, aggiornamento archivio 21/11/2026, versione `a3c8bdaca2fb9429` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art247
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 1199/2025 (testo integrale) — versione `a433d1cfe0469ad3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401028&nomeFile=202501199_11.html&subDir=Provvedimenti
 - Corte di Cassazione — civile, sez. U, n. 28665/2026 (testo integrale) — versione `2ac38c864c4dd468` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28665O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 14786/2026 (testo integrale) — versione `844131db0bf29e38` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514786O&rows=1&wt=json
@@ -65,3 +68,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404109/2024
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509759/2025, pronuncia:Corte di Cassazione — civile|28663/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:247, norma:ccii:25sexies, norma:cpa:29

@@ -1,7 +1,7 @@
 # Riparazione dei beni
 
-- ID: `ist-dlgs206-riparazione-dei-beni` · materia: consumatori · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-riparazione-dei-beni` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 127-bis d.lgs. 206/2005 (codice del consumo), art. 127-ter d.lgs. 206/2005 (codice del consumo), art. 127-quater d.lgs. 206/2005 (codice del consumo), art. 127-quinquies d.lgs. 206/2005 (codice del consumo).
 
@@ -21,8 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - In deroga al comma 2, quando è necessario un servizio di diagnostica, compreso un esame fisico o a distanza, per individuare la natura del difetto, il tipo di riparazione e per stimare il prezzo della riparazione, il riparatore può chiedere al consumatore di pagare i costi necessari di tale servizio. — _art. 127-quater d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,7 +49,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 127-bis d.lgs. 206/2005 (codice del consumo) (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `c75c326ef9b7f231` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127bis
@@ -63,9 +62,8 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 127-novies d.lgs. 206/2005 (codice del consumo) (Informazioni ai consumatori) — testo vigente, aggiornamento archivio n.d., versione `b9c1fa190fa4a8a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127novies
 - art. 127-decies d.lgs. 206/2005 (codice del consumo) (Carattere imperativo delle disposizioni) — testo vigente, aggiornamento archivio n.d., versione `f9bd46554a302f6e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127decies
 - art. 127-undecies d.lgs. 206/2005 (codice del consumo) (Sanzioni) — testo vigente, aggiornamento archivio n.d., versione `c6145e574b55e3e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127undecies
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946

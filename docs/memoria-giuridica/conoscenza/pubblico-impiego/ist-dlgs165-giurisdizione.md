@@ -1,7 +1,7 @@
 # Giurisdizione
 
-- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 63 d.lgs. 165/2001, art. 63-bis d.lgs. 165/2001, art. 64 d.lgs. 165/2001.
 
@@ -69,6 +69,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1831/2026, Corte di Cassazione — civile, sez. L, n. 9543/2026, Corte di Cassazione — civile, sez. L, n. 9545/2026, Corte di Cassazione — civile, sez. L, n. 9547/2026, Corte costituzionale, n. 195/2016.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 318/2013.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
@@ -87,3 +88,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|178/2015, pronuncia:CdS GIURISDIZIONALE - ROMA|202603418/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

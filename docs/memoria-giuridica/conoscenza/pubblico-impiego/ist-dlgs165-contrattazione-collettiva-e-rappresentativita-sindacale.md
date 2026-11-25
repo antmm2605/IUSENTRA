@@ -1,7 +1,7 @@
 # Contrattazione collettiva e rappresentatività sindacale
 
-- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 165/2001, art. 40-bis d.lgs. 165/2001, art. 41 d.lgs. 165/2001, art. 42 d.lgs. 165/2001.
 
@@ -11,6 +11,7 @@
 - «Sono rappresentante sindacale in un ente pubblico e mi negano i permessi.»
 
 ## Presupposti
+- L'incompatibilità si intende estesa a qualsiasi rapporto di carattere professionale o di consulenza con le predette organizzazioni sindacali o politiche. — _art. 46 d.lgs. 165/2001_ (ancora letterale trovata nel testo vigente)
 - La contrattazione collettiva disciplina il rapporto di lavoro e le relazioni sindacali e si svolge con le modalità previste dal presente decreto. — _art. 40 d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il controllo sulla compatibilità dei costi della contrattazione collettiva integrativa con i vincoli di bilancio e quelli derivanti dall'applicazione delle norme di legge, con particolare riferimento alle disposizioni inderogabili che incidono sulla misura e sulla corresponsione dei trattamenti accessori è effettuato dal collegio dei revisori dei conti, dal collegio sindacale, dagli uffici centrali di bilancio o dagli analoghi organi previsti dai rispettivi ordinamenti. — _art. 40-bis d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il potere di indirizzo nei confronti dell'ARAN e le altre competenze relative alle procedure di contrattazione collettiva nazionale sono esercitati dalle pubbliche amministrazioni attraverso le proprie istanze associative o rappresentative, le quali costituiscono comitati di settore che regolano autonomamente le proprie modalità di funzionamento e di deliberazione. — _art. 41 d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -35,7 +36,8 @@
 - Nei casi di violazione dei vincoli e dei limiti di competenza imposti dalla contrattazione nazionale o dalle norme di legge, le clausole sono nulle, non possono essere applicate e sono sostituite ai sensi degli articoli 1339 e 1419, secondo comma, del codice civile . In caso di superamento di vincoli finanziari accertato da parte delle sezioni regionali di controllo della Corte dei conti, del Dipartimento della funzione pubblica o del Ministero dell'economia e delle finanze è fatto altresì obbligo di recupero nell'ambito della sessione negoziale successiva, con quote annuali e per un numero massimo di annualità corrispondente a quelle in cui si è verificato il superamento di tali vincoli. — _art. 40 d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Sono devolute al giudice ordinario, in funzione di giudice del lavoro, tutte le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni. — _art. 63 d.lgs. 165/2001_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -81,7 +83,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 49 d.lgs. 165/2001 (Interpretazione autentica dei contratti collettivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `929c07fb9fadb84d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art49
 - art. 50 d.lgs. 165/2001 (Aspettative e permessi sindacali (Art.54, commi da 1 a 3 e 5 del d.lgs n.29 del 1993, come modificati prima dall'art.20 del d.lgs n.470 del 1993 poi dall'art.2 del decreto legge n.254 del 1996, convertito con modificazioni dalla legge n.365 del 1996, e, infine, dall'art.44, comma 5 del d.lgs n.80 del 1998) — testo vigente, aggiornamento archivio 21/11/2026, versione `508240ed12c4c9bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art50
 - art. 50-bis d.lgs. 165/2001 (Personale delle rappresentanze diplomatiche e consolari e degli istituti italiani di cultura all'estero). 1. In considerazione di quanto disposto dall'articolo 42, comma 3-bis, le disposizioni di cui all'articolo 50 si applicano anche al personale in servizio presso le rappresentanze diplomatiche e consolari nonché presso gli istituti italiani di cultura all'estero, ancorchè assunto con contratto regolato dalla legge locale) — testo vigente, aggiornamento archivio 21/11/2026, versione `b15945eb8f4cb689` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art50bis
-- art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte costituzionale, n. 155/2023 (testo integrale) — versione `cc1:92c1d8a7189a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/155
 - Corte di Cassazione — civile, sez. L, n. 28604/2026 (testo integrale) — versione `37f34ef7a7d191e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28604O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 26990/2026 (testo integrale) — versione `ddfce31a7ef8a4f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26990O&rows=1&wt=json
@@ -99,3 +102,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:09 · fonti cambiate: prassi:INPS|Delibera 0/2008, prassi:INPS|Messaggio 16603/2008
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:25, norma:cpc:409, norma:dlgs165:63

@@ -1,7 +1,7 @@
 # Revocazione della sentenza
 
-- ID: `ist-revocazione` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-revocazione` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per revocazione davanti allo stesso giudice che ha pronunciato la sentenza.
 
@@ -12,6 +12,7 @@
 - «La sentenza si fonda su una svista evidente del giudice sui fatti.»
 
 ## Presupposti
+- Contro di essa sono ammessi i mezzi d'impugnazione ai quali era originariamente soggetta la sentenza impugnata per revocazione. — _art. 403 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Davanti al giudice adito si osservano le norme stabilite per il procedimento davanti a lui, in quanto non derogate da quelle del presente capo. — _art. 400 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -26,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Si propone con citazione davanti allo stesso giudice, indicando a pena d'inammissibilità il motivo, le prove e il giorno della scoperta; non sospende il termine per il ricorso per cassazione. — _art. 398 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +53,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28911/2026, Corte costituzionale, n. 89/2021, Corte costituzionale, n. 93/2018, Corte di Cassazione — civile, sez. 5, n. 27733/2026, Corte costituzionale, n. 93/2018, Corte di Cassazione — civile, sez. 5, n. 5294/2024.
 
 ## Fonti con versione
@@ -71,7 +72,6 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 326 c.p.c. (Decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `358eb8a805aa88ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art326
 - art. 327 c.p.c. (Decadenza dall'impugnazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `3e877539f1fa0e9a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art327
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 3, n. 28964/2026 (testo integrale) — versione `14b7cf639ec61e74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328964O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 29023/2026 (testo integrale) — versione `54d77c91457a09d6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529023O&rows=1&wt=json
 - Corte costituzionale, n. 189/2024 (testo integrale) — versione `cc1:d58a0cd09913` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/189
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24516/2026, pronuncia:Corte di Cassazione — civile|27733/2026, pronuncia:Corte di Cassazione — civile|28650/2026, pronuncia:Corte costituzionale|89/2021, pronuncia:Corte costituzionale|93/2018, pronuncia:Corte di Cassazione — civile|28911/2026
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19456/2026, pronuncia:Corte di Cassazione — civile|27733/2026
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:9

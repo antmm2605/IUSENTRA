@@ -1,7 +1,7 @@
 # Procedimento davanti al giudice di pace
 
-- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 311 c.p.c., art. 313 c.p.c., art. 316 c.p.c., art. 317 c.p.c..
 
@@ -21,10 +21,10 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- In caso di eccezionale e motivata urgenza, il presidente del tribunale, omessa la convocazione della società convenuta, provvede sull'istanza con decreto motivato, che deve altresì contenere la designazione del giudice per la trattazione della causa di merito e la fissazione, davanti al giudice designato, entro quindici giorni, dell'udienza per la conferma, modifica o revoca dei provvedimenti emanati con il decreto, nonché la fissazione del termine per la notificazione alla controparte del ricorso e del decreto. — _art. 2378 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato di cognizione, in quanto compatibili. 173 La domanda si può anche proporre verbalmente. — _art. 316 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,8 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 15570/2026, Corte di Cassazione — civile, sez. L, n. 5696/2026, Corte costituzionale, n. 62/1980, Corte di Cassazione — civile, sez. 3, n. 1515/2026, Corte di Cassazione — civile, sez. 3, n. 19314/2024, Corte costituzionale, n. 282/1998.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 311 c.p.c. (Rinvio alle norme relative al procedimento davanti al tribunale) — testo vigente, aggiornamento archivio n.d., versione `93b5bbc5605155aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art311
@@ -73,8 +74,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 321 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `e4ad1d2af1290d57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art321!vig=2022-10-17
 - art. 321 c.p.c. (Decisione) — testo vigente, aggiornamento archivio n.d., versione `d5bad920dab591d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art321
 - art. 322 c.p.c. (Conciliazione in sede non contenziosa) — testo vigente, aggiornamento archivio n.d., versione `6d57984a2e28658e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art322
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
+- art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
 - Corte di Cassazione — civile, sez. 2, n. 15095/2026 (testo integrale) — versione `bc6a77e7572f8dec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215095O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28660/2025 (testo integrale) — versione `91f475379c0d7d7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025328660O&rows=1&wt=json
 - Corte costituzionale, n. 206/2004 (testo integrale) — versione `cc1:9832515f882e` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/206
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32539/2025, pronuncia:Corte di Cassazione — civile|15570/2026
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cpc:152, norma:cpc:323

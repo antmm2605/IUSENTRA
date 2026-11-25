@@ -1,6 +1,6 @@
 # Voto nel concordato preventivo
 
-- ID: `ist-ccii-voto-nel-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-voto-nel-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 107 d.lgs. 14/2019 (CCII), art. 108 d.lgs. 14/2019 (CCII), art. 109 d.lgs. 14/2019 (CCII), art. 110 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Il mio credito è stato contestato dal commissario e temo di non poter votare.»
 
 ## Presupposti
+- I termini previsti dai commi 3, 4 e 6 non sono soggetti alla sospensione feriale dei termini di cui all' articolo 1 della legge 7 ottobre 1969, n. 742 . — _art. 107 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Il voto dei creditori è espresso con modalità telematiche. — _art. 107 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice delegato può ammettere provvisoriamente in tutto o in parte i crediti contestati ai soli fini del voto e del calcolo delle maggioranze, senza che ciò pregiudichi le pronunzie definitive sulla sussistenza e sulla collocazione dei crediti stessi. — _art. 108 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo quanto previsto, per il concordato in continuità aziendale, dal comma 5, il concordato è approvato dai creditori che rappresentano la maggioranza dei crediti ammessi al voto. — _art. 109 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -68,3 +69,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19790/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

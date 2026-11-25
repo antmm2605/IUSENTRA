@@ -1,7 +1,7 @@
 # Sentenza (ricorso per cassazione)
 
-- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 615 c.p.p., art. 616 c.p.p., art. 617 c.p.p., art. 618 c.p.p..
 
@@ -20,6 +20,9 @@
 ## Eccezioni e tranelli
 - Il giudice di rinvio decide con gli stessi poteri che aveva il giudice la cui sentenza è stata annullata, salve le limitazioni stabilite dalla legge. — _art. 627 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se taluno degli imputati, condannati con la sentenza annullata, non aveva proposto ricorso, l'annullamento pronunciato rispetto al ricorrente giova anche al non ricorrente, salvo che il motivo dell'annullamento sia esclusivamente personale. — _art. 627 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 616 c.p.p.: Corte cost. n. 186/2000 ha dichiarato «l'illegittimita' costituzionale "dell' art. 616 del codice di procedura penale , nella parte in cui non prevede che la Corte di cassazione, in caso di inammissibilita' del ricorso, possa non pronunciare la condanna in favore della cassa delle ammende, a carico della parte privata che abbia proposto il ricorso senza versare in colpa nella determinazione della causa di inammissibilita'». Il testo si legge con questa regola. — _art. 616 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 623 c.p.p.: Corte cost. n. 7/2022 ha dichiarato «l'illegittimita' costituzionale degli artt. 34, comma 1 , e 623, comma 1, lettera a), del codice di procedura penale , nella parte in cui non prevedono che il giudice dell'esecuzione deve essere diverso da quello che ha pronunciato l'ordinanza sulla richiesta di rideterminazione della pena, a seguito di declaratoria di illegittimita' costituzionale di una norma incidente sulla commisurazione del trattamento sanzionatorio, annullata con rinvio dalla Corte di cassazione». Il testo si legge con questa regola. — _art. 623 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 623 c.p.p.: Corte cost. n. 27/2026 ha dichiarato «l'illegittimita' costituzionale degli artt. 34, comma 1 , e 623, comma 1, lettera a), del codice di procedura penale nella parte in cui non prevedono che, dopo l'annullamento da parte della Corte di cassazione, non possa partecipare al giudizio di rinvio il giudice che ha pronunciato o concorso a pronunciare ordinanza di accoglimento o di rigetto della richiesta di revoca (anche parziale) in sede esecutiva di sentenze irrevocabili di condanna emesse contro la stessa persona per il medesimo fatto, ai sensi dell'art. 669 del medesimo codice». Il testo si legge con questa regola. — _art. 623 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La sentenza, sottoscritta dal presidente e dall'estensore, è depositata in cancelleria non oltre il trentesimo giorno dalla deliberazione. — _art. 617 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -66,6 +69,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 616 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 186/2000); il testo va letto con le pronunce della Corte.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 21317/2025, Corte di Cassazione — penale, sez. 3, n. 40683/2026, Corte costituzionale, n. 374/1995, Corte costituzionale, n. 7/1988, Corte costituzionale, n. 26/1973, Corte di Cassazione — penale, sez. 2, n. 39542/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 37166/2026, Corte costituzionale, n. 445/2007.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 615 c.p.p. (Deliberazione e pubblicazione) — testo vigente, aggiornamento archivio n.d., versione `f5f08f7ee84a0247` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art615
@@ -99,3 +103,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|16/2018, pronuncia:Corte costituzionale|78/2002, pronuncia:Corte di Cassazione — penale|21317/2025, pronuncia:Corte di Cassazione — penale|40683/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

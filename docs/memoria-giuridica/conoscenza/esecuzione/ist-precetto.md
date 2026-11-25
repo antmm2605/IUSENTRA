@@ -1,7 +1,7 @@
 # Atto di precetto
 
-- ID: `ist-precetto` · materia: esecuzione · revisione 10 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-precetto` · materia: esecuzione · revisione 11 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 480 c.p.c., art. 481 c.p.c., art. 479 c.p.c., art. 474 c.p.c..
 
@@ -23,7 +23,7 @@
 - Il precetto diventa inefficace, se nel termine di novanta giorni dalla sua notificazione non è iniziata l'esecuzione. — _art. 481 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Il precetto deve altresì contenere l'avvertimento che il debitore può, con l'ausilio di un organismo di composizione della crisi o di un professionista nominato dal giudice, porre rimedio alla situazione di sovraindebitamento concludendo con i creditori un accordo di composizione della crisi o proponendo agli stessi un piano del consumatore. Il precetto deve inoltre contenere l'indicazione del giudice competente per l'esecuzione e, se è sottoscritto dalla parte personalmente, la dichiarazione di residenza o l'elezione di domicilio della parte istante nel comune in cui ha sede il giudice oppure l'indicazione dell'indirizzo di posta elettronica certificata risultante da pubblici elenchi o l'elezione di un domicilio digitale speciale. — _art. 480 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,7 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Atto di precetto — `/template-atti?scheda=ESE_001`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26007/2026, Corte costituzionale, n. 37/1973, Corte costituzionale, n. 159/1969, Corte di Cassazione — civile, sez. 3, n. 17651/2025, Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 3, n. 29412/2026.
 
 ## Fonti con versione
@@ -67,7 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 478 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `546f4d95135782ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art478!vig=2022-10-17
 - art. 478 c.p.c. (Prestazione della cauzione) — testo vigente, aggiornamento archivio n.d., versione `64490777b8fc6895` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art478
 - art. 482 c.p.c. (Termine ad adempiere) — testo vigente, aggiornamento archivio 05/03/2026, versione `62387a1db3f006bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art482
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte di Cassazione — civile, sez. 3, n. 27788/2026 (testo integrale) — versione `29d5fac98c9704a9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327788O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27670/2026 (testo integrale) — versione `ebe0e5a9f4f3b125` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327670O&rows=1&wt=json
 - Corte costituzionale, n. 36/1988 (testo integrale) — versione `cc1:aeebeb265113` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/36
@@ -86,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|200/1996, pronuncia:Corte di Cassazione — civile|26007/2026
 - r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615

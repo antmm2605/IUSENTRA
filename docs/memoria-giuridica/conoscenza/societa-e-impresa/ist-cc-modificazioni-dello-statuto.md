@@ -1,6 +1,6 @@
 # Modificazioni dello statuto
 
-- ID: `ist-cc-modificazioni-dello-statuto` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-modificazioni-dello-statuto` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2436 c.c., art. 2437 c.c., art. 2437-bis c.c., art. 2437-ter c.c..
@@ -12,6 +12,7 @@
 - «Hanno deliberato un aumento di capitale escludendo il mio diritto di sottoscrivere le nuove azioni.»
 
 ## Presupposti
+- Coloro che esercitano il diritto di opzione, purché ne facciano contestuale richiesta, hanno diritto di prelazione nell'acquisto delle azioni che siano rimaste non optate. — _art. 2437-quater c.c._ (ancora letterale trovata nel testo vigente)
 - Se il notaio ritiene non adempiute le condizioni stabilite dalla legge, ne dà comunicazione tempestivamente, e comunque non oltre il termine previsto dal primo comma del presente articolo, agli amministratori. — _art. 2436 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La deliberazione non produce effetti se non dopo l'iscrizione. — _art. 2436 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Gli amministratori offrono in opzione le azioni del socio recedente agli altri soci in proporzione al numero delle azioni possedute. — _art. 2437-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -95,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte di Cassazione — civile|30133/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

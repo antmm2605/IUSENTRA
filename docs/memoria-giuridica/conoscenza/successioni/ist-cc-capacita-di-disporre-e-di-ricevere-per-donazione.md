@@ -1,7 +1,7 @@
 # Capacità di disporre e di ricevere per donazione
 
-- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 774 c.c., art. 775 c.c., art. 776 c.c., art. 777 c.c..
 
@@ -12,12 +12,13 @@
 - «Mia zia ha fatto una donazione poco prima che le nominassero il curatore.»
 
 ## Presupposti
+- È del pari valida la donazione che ha per oggetto una cosa che un terzo determinerà tra più cose indicate dal donante o entro i limiti di valore dal donante stesso stabiliti. — _art. 778 c.c._ (ancora letterale trovata nel testo vigente)
 - Non possono fare donazione coloro che non hanno la piena capacità di disporre dei propri beni. — _art. 774 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il padre e il tutore non possono fare donazioni per la persona incapace da essi rappresentata. — _art. 777 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I coniugi non possono, durante il matrimonio, farsi l'uno all'altro alcuna liberalità, salve quelle conformi agli usi. — _art. 781 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 781 c.c.: Corte cost. n. 91/1973 ha dichiarato «l'illegittimita' costituzionale dell' articolo 781 del codice civile». Il testo si legge con questa regola. — _art. 781 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'azione si prescrive in cinque anni dal giorno in cui la donazione è stata fatta. — _art. 775 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -30,9 +31,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - È nulla la donazione a favore di chi è stato tutore o protutore del donante, se fatta prima che sia stato approvato il conto o sia estinta l'azione per il rendimento del conto medesimo. — _art. 779 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 114/2019, Corte di Cassazione — civile, sez. 3, n. 15880/2025, Corte costituzionale, n. 206/2008, Corte costituzionale, n. 114/2019, Corte di Cassazione — civile, sez. 3, n. 9810/2024.
 
 ## Fonti con versione
@@ -65,11 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 778 c.c. (Mandato a donare) — testo vigente, aggiornamento archivio n.d., versione `4719f5a8bdb0c0c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art778
 - art. 779 c.c. (Donazione a favore del tutore o protutore) — testo vigente, aggiornamento archivio n.d., versione `23ab0b00b4f35580` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art779
 - art. 781 c.c. (Donazione tra coniugi) — testo vigente, aggiornamento archivio n.d., versione `61bcd755465c0298` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art781
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — penale, sez. 2, n. 18125/2026 (testo integrale) — versione `b9d42a382bfc6af4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026218125S&rows=1&wt=json
 - Corte costituzionale, n. 111/2025 (testo integrale) — versione `cc1:4989ff09f777` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/111
 - Corte di Cassazione — civile, sez. U, n. 22384/2025 (testo integrale) — versione `7ed4d5c0fd3608e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U22384O&rows=1&wt=json
@@ -80,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10979/2024, pronuncia:Corte di Cassazione — civile|22384/2025, pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|206/2008, pronuncia:Corte di Cassazione — civile|15880/2025
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|111/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9

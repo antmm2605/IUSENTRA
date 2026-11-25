@@ -1,6 +1,6 @@
 # Assemblea
 
-- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2363 c.c., art. 2364 c.c., art. 2364-bis c.c., art. 2365 c.c..
@@ -12,6 +12,7 @@
 - «Vorrei chiedere la convocazione dell'assemblea ma gli amministratori non rispondono.»
 
 ## Presupposti
+- Lo statuto delle società le cui azioni non sono ammesse alla gestione accentrata, può richiedere il preventivo deposito delle azioni presso la sede sociale o presso le banche indicate nell'avviso di convocazione, fissando il termine entro il quale debbono essere depositate ed eventualmente prevedendo che non possano essere ritirate prima che l'assemblea abbia avuto luogo. — _art. 2370 c.c._ (ancora letterale trovata nel testo vigente)
 - L'assemblea è convocata nel comune dove ha sede la società, se lo statuto non dispone diversamente. — _art. 2363 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'assemblea straordinaria delibera sulle modificazioni dello statuto, sulla nomina, sulla sostituzione e sui poteri dei liquidatori e su ogni altra materia espressamente attribuita dalla legge alla sua competenza. — _art. 2365 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'assemblea è convocata dall'amministratore unico, dal consiglio di amministrazione o dal consiglio di gestione mediante avviso contenente l'indicazione del giorno, dell'ora e del luogo dell'adunanza e l'elenco delle materie da trattare. 207 L'avviso deve essere pubblicato nella Gazzetta Ufficiale della Repubblica o in almeno un quotidiano indicato nello statuto almeno quindici giorni prima di quello fissato per l'assemblea. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -101,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|69/2009, pronuncia:Corte di Cassazione — civile|29048/2026, pronuncia:Corte di Cassazione — civile|3574/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|5045/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

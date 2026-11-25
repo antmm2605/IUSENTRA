@@ -1,7 +1,7 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
 
@@ -16,21 +16,21 @@
 - Chiunque usa violenza o minaccia per opporsi a un pubblico ufficiale o ad un incaricato di un pubblico servizio, mentre compie un atto di ufficio o di servizio, o a coloro che, richiesti, gli prestano assistenza, è punito con la reclusione da sei mesi a cinque anni. Se la violenza o minaccia è posta in essere per opporsi a un ufficiale o agente di polizia giudiziaria o di pubblica sicurezza mentre compie un atto di ufficio, la pena è aumentata fino alla metà. — _art. 337 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque occulti o custodisca mezzi di trasporto di qualsiasi tipo che, rispetto alle caratteristiche omologate, presentano alterazioni o modifiche o predisposizioni tecniche tali da costituire pericolo per l'incolumità fisica degli operatori di polizia, è punito con la reclusione da due a cinque anni e con la multa da lire cinque milioni a lire venti milioni. — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La stessa pena di cui al primo comma si applica a chiunque altera mezzi di trasporto operando modifiche o predisposizioni tecniche tali da costituire pericolo per l'incolumità fisica degli operatori di polizia. — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 336 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Le disposizioni di cui al secondo comma si applicano anche, salvo che il fatto costituisca più grave reato, nel caso in cui la violenza o la minaccia sia commessa mediante il lancio o l'utilizzo di corpi contundenti o altri oggetti atti ad offendere, compresi gli artifici pirotecnici, in modo da creare pericolo alle persone. Le disposizioni del primo comma si applicano anche se la violenza o la minaccia è commessa al fine di impedire la realizzazione di infrastrutture destinate all'erogazione di energia, di servizi di trasporto, di telecomunicazioni o di altri servizi pubblici. — _art. 339 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il fatto costituisca più grave reato, le pene stabilite per i delitti previsti dagli articoli 582, 610, 612 e 635 sono aumentate da un terzo alla metà se la condotta ha natura ritorsiva ed è commessa ai danni di un componente di un Corpo politico, amministrativo o giudiziario a causa del compimento di un atto nell'adempimento del mandato, delle funzioni o del servizio . — _art. 339-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 336 c.p.: pena massima di 5 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 336 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se il colpevole è titolare di concessione o autorizzazione o licenza o di altro titolo abilitante l'attività, alla condanna consegue la revoca del titolo che legittima la medesima attività . — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Ove l'imputato, prima del giudizio, abbia riparato interamente il danno, mediante risarcimento di esso sia nei confronti della persona offesa sia nei confronti dell'ente di appartenenza della medesima, il reato è estinto. — _art. 341-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 336 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 5 anni. — _art. 33-ter c.p.p.; art. 336 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -83,9 +83,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 354 c.p. (Astensione dagli incanti) — testo vigente, aggiornamento archivio n.d., versione `d8df3a5ac06adef5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art354
 - art. 355 c.p. (Inadempimento di contratti di pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `1e95a0919d2c2bd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art355
 - art. 356 c.p. (Frode nelle pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `3d9317ab82eb41dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art356
+- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - Corte di Cassazione — penale, sez. 7, n. 40081/2026 (testo integrale) — versione `4288944660f04849` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740081O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 39813/2026 (testo integrale) — versione `79f1fe5cf0cf8572` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739813O&rows=1&wt=json
 - Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
@@ -99,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|111/2026
 - r5 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6

@@ -1,7 +1,7 @@
 # Vendita di cose mobili: disposizioni generali
 
-- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1510 c.c., art. 1511 c.c., art. 1512 c.c., art. 1513 c.c..
 
@@ -12,6 +12,7 @@
 - «Venditore e compratore litigano sulla qualità della merce e vogliono un accertamento.»
 
 ## Presupposti
+- Se la vendita ha per oggetto cose fungibili che hanno un prezzo corrente a norma del terzo comma dell'articolo precedente, e il venditore non adempie la sua obbligazione, il compratore può fare acquistare senza ritardo le cose, a spese del venditore, a mezzo di una delle persone indicate nel secondo e terzo comma dell'articolo precedente. — _art. 1516 c.c._ (ancora letterale trovata nel testo vigente)
 - In mancanza di patto o di uso contrario, la consegna della cosa deve avvenire nel luogo dove questa si trovava al tempo della vendita, se le parti ne erano a conoscenza, ovvero nel luogo dove il venditore aveva il suo domicilio o la sede dell'impresa. — _art. 1510 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo patto o uso contrario, se la cosa venduta deve essere trasportata da un luogo all'altro, il venditore si libera dall'obbligo della consegna rimettendo la cosa al vettore o allo spedizioniere; le spese del trasporto sono a carico del compratore. — _art. 1510 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di divergenza sulla qualità o condizione della cosa, il venditore o il compratore possono chiederne la verifica nei modi stabiliti dall' art. 696 del codice di procedura civile . Il giudice, su istanza della parte interessata, può ordinare il deposito o il sequestro della cosa stessa, nonché la vendita per conto di chi spetta, determinandone le condizioni. — _art. 1513 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,9 +37,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La risoluzione di diritto ha luogo pure a favore del venditore, se, alla scadenza del termine stabilito per la consegna, il compratore, la cui obbligazione di pagare il prezzo non sia scaduta, non si presenta per ricevere la cosa preventivamente offerta, ovvero non l'accetta. — _art. 1517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -72,11 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1517 c.c. (Risoluzione di diritto) — testo vigente, aggiornamento archivio n.d., versione `83ff7e080c5f83fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1517
 - art. 1518 c.c. (Normale determinazione del risarcimento) — testo vigente, aggiornamento archivio n.d., versione `3532fb99f32295ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1518
 - art. 1519 c.c. (Restituzione di cose non pagate) — testo vigente, aggiornamento archivio n.d., versione `08240be2f46d1fcd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1519
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 2, n. 23775/2025 (testo integrale) — versione `204e805d2781ce55` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025223775O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 3000/2024 (testo integrale) — versione `4e2837046ebfb2e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024303000O&rows=1&wt=json
 
@@ -85,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — civile|23379/2023, pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024, pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|18165/2026, pronuncia:Corte di Cassazione — civile|18198/2026, pronuncia:Corte di Cassazione — civile|24013/2026, pronuncia:Cort
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — civile|23379/2023, pronuncia:Corte di Cassazione — civile|31720/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9

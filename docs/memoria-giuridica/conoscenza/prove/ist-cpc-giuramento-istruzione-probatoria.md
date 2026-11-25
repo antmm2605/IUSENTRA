@@ -1,7 +1,7 @@
 # Giuramento (istruzione probatoria)
 
-- ID: `ist-cpc-giuramento-istruzione-probatoria` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-giuramento-istruzione-probatoria` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 233 c.p.c., art. 234 c.p.c., art. 235 c.p.c., art. 236 c.p.c..
 
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nei casi indicati dagli articoli 2954, 2955 e 2956, colui al quale la prescrizione è stata opposta può deferire all'altra parte il giuramento per accertare se si è verificata l'estinzione del debito. — _art. 2960 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La parte, che ha deferito o riferito il giuramento decisorio, non può più revocarlo quando l'avversario ha dichiarato di essere pronto a prestarlo. — _art. 235 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11685/2026, Corte costituzionale, n. 248/1974, Corte costituzionale, n. 221/1998, Corte costituzionale, n. 410/1997.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28276/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 233 c.p.c. (Deferimento del giuramento decisorio) — testo vigente, aggiornamento archivio n.d., versione `cb1389f4e325f749` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art233
@@ -66,7 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 241 c.p.c. (Ammissibilità e contenuto del giuramento d'estimazione) — testo vigente, aggiornamento archivio n.d., versione `befbda6b47cc0cd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art241
 - art. 242 c.p.c. (Divieto di riferire il giuramento suppletorio) — testo vigente, aggiornamento archivio n.d., versione `c6e64b943885308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art242
 - art. 243 c.p.c. (Rinvio alle norme sul giuramento decisorio) — testo vigente, aggiornamento archivio n.d., versione `3e494335fc03624c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art243
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 2960 c.c. (Delazione di giuramento) — testo vigente, aggiornamento archivio n.d., versione `8244ef293502b268` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2960
 - Corte di Cassazione — penale, sez. 6, n. 47673/2023 (testo integrale) — versione `a39d86eee0aee3ef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023647673S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 21407/2025 (testo integrale) — versione `adc52b4a771d47b4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L21407O&rows=1&wt=json
 - Corte costituzionale, n. 412/1997 (testo integrale) — versione `cc1:6137cd2adc65` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/412
@@ -76,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|412/1997, pronuncia:Corte costituzionale|221/1998, pronuncia:Corte costituzionale|248/1974, pronuncia:Corte costituzionale|410/1997
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11685/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2960, norma:cpc:152

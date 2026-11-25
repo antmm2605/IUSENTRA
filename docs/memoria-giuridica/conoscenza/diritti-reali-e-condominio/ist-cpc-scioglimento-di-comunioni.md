@@ -1,7 +1,7 @@
 # Scioglimento di comunioni
 
-- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 784 c.p.c., art. 785 c.p.c., art. 786 c.p.c., art. 787 c.p.c..
 
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25820/2026, Corte di Cassazione — civile, sez. 2, n. 6620/2026, Corte di Cassazione — civile, sez. 2, n. 22082/2026, Corte di Cassazione — civile, sez. 2, n. 31023/2025, Corte di Cassazione — civile, sez. 2, n. 28288/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 784 c.p.c. (Litisconsorzio necessario nella divisione) — testo vigente, aggiornamento archivio n.d., versione `589b98966636c7e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art784
@@ -83,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6228/2023, pronuncia:Corte di Cassazione — civile|25820/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6620/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..
 
@@ -12,15 +12,20 @@
 - «Ho firmato un patto di non concorrenza e ora un'altra ditta mi offre lavoro nello stesso settore.»
 
 ## Presupposti
+- In ogni caso di cessazione del rapporto di lavoro subordinato, il prestatore di lavoro ha diritto ad un trattamento di fine rapporto. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
 - Se non è obbligatorio il libretto di lavoro, all'atto della cessazione del contratto, qualunque ne sia la causa, l'imprenditore deve rilasciare un certificato con l'indicazione del tempo durante il quale il prestatore di lavoro è stato occupato alle sue dipendenze e delle mansioni esercitate. — _art. 2124 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La durata del vincolo non può essere superiore a cinque anni, se si tratta di dirigenti, e a tre anni negli altri casi. — _art. 2125 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se è pattuita una durata maggiore, essa si riduce nella misura indicata dal comma precedente. — _art. 2125 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 2120 c.c.: Corte cost. n. 75/1968 ha dichiarato «l'illegittimita' costituzionale dell'art. 2120, primo Comma, del Codice civile, nella parte in cui, nel caso di cessazione del contratto di lavoro a tempo indeterminato, esclude il diritto del prestatore di lavoro ad un'indennita' proporzionale agli anni di servizio, allorquando la cessazione stessa derivi dal licenziamento per colpa di lui o da dimissioni volontarie». Il testo si legge con questa regola. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2120 c.c.: Corte cost. n. 204/1971 ha dichiarato «l'illegittimita' costituzionale dell'art. 2120, comma primo, del codice civile nella parte in cui esclude che l'indennita' di anzianita' sia dovuta al prestatore di lavoro, il cui servizio abbia avuto una durata inferiore all'anno». Il testo si legge con questa regola. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2120 c.c.: Corte cost. n. 142/1991 ha dichiarato «l'illegittimita' costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilita' di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettivita'». Il testo si legge con questa regola. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2122 c.c.: Corte cost. n. 8/1972 ha dichiarato «l'illegittimita' costituzionale dell' art. 2122, comma terzo, del codice civile , nella parte in cui esclude che il lavoratore subordinato, in mancanza delle persone indicate nel primo comma, possa disporre per testamento delle indennita' di cui allo stesso articolo». Il testo si legge con questa regola. — _art. 2122 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Tuttavia, se il reato è estinto per causa diversa dalla prescrizione o è intervenuta sentenza irrevocabile nel giudizio penale, il diritto al risarcimento del danno si prescrive nei termini indicati dai primi due commi, con decorrenza dalla data di estinzione del reato o dalla data in cui la sentenza è divenuta irrevocabile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
+- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ciascuno dei contraenti può recedere dal contratto di lavoro a tempo indeterminato, dando il preavviso nel termine e nei modi stabiliti dalle norme corporative, dagli usi o secondo equità. — _art. 2118 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -30,7 +35,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se il contratto è a tempo indeterminato, al prestatore di lavoro che recede per giusta causa compete l'indennità indicata nel secondo comma dell'articolo precedente. Non costituisce giusta causa di risoluzione del contratto la liquidazione coatta amministrativa dell'impresa. — _art. 2119 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -62,7 +68,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 99/2025: disponibile solo la massima; fatti e motivazione non letti.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 194/2018, Corte di Cassazione — civile, sez. L, n. 29435/2026, Corte di Cassazione — civile, sez. L, n. 28280/2026, Corte costituzionale, n. 144/2025, Corte costituzionale, n. 73/2024, Corte costituzionale, n. 347/2007.
 
@@ -75,7 +81,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2123 c.c. (Forme di previdenza) — testo vigente, aggiornamento archivio n.d., versione `84caf65e6481e2ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2123
 - art. 2124 c.c. (Certificato di lavoro) — testo vigente, aggiornamento archivio n.d., versione `584888f07b70b6df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2124
 - art. 2125 c.c. (Patto di non concorrenza) — testo vigente, aggiornamento archivio n.d., versione `b113a665e6259a04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2125
+- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — civile, sez. 1, n. 24671/2026 (testo integrale) — versione `f705419e589b05e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026124671O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 24668/2026 (testo integrale) — versione `11bda8750e9e8fa9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24668O&rows=1&wt=json
@@ -94,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29439/2026, pronuncia:Corte costituzionale|194/2018
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:cpc:409

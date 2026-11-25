@@ -1,7 +1,7 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.
 
@@ -19,6 +19,7 @@
 
 ## Eccezioni e tranelli
 - In deroga alle disposizioni del primo comma, nei contratti di locazione di immobili adibiti ad uso diverso da quello di abitazione, anche se adibiti ad attività alberghiera, per i quali sia pattuito un canone annuo superiore ad euro 250.000, e che non siano riferiti a locali qualificati di interesse storico a seguito di provvedimento regionale o comunale, è facoltà delle parti concordare contrattualmente termini e condizioni in deroga alle disposizioni della presente legge. — _art. 79 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 80 l. 392/1978: Corte cost. n. 185/1988 ha dichiarato «l'illegittimita' costituzionale "dell' art. 80, primo comma, della legge 27 luglio 1978, n. 392 ("Disciplina delle locazioni di immobili urbani"), nella parte in cui dispone "e comunque entro un anno dal mutamento di destinazione». Il testo si legge con questa regola. — _art. 80 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se il conduttore adibisce l'immobile ad un uso diverso da quello pattuito, il locatore può chiedere la risoluzione del contratto entro tre mesi dal momento in cui ne ha avuto conoscenza e comunque entro un anno dal mutamento di destinazione. 13 Decorso tale termine senza che la risoluzione sia stata chiesta, al contratto si applica il regime giuridico corrispondente all'uso effettivo dell'immobile. — _art. 80 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -28,7 +29,7 @@
 - Il conduttore con azione proponibile fino a sei mesi dopo la riconsegna dell'immobile locato, può ripetere le somme sotto qualsiasi forma corrisposte in violazione dei divieti e dei limiti previsti dalla presente legge. — _art. 79 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,9 +52,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - art. 80 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 185/1988); il testo va letto con le pronunce della Corte.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 22689/2026, Corte di Cassazione — civile, sez. 3, n. 19369/2026, Corte costituzionale, n. 298/2003, Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte di Cassazione — civile, sez. 3, n. 9298/2026, Corte costituzionale, n. 268/1993.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 79 l. 392/1978 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `4328465fa0130e64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art79
@@ -62,7 +64,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 82 l. 392/1978 (Giudizi in corso) — testo vigente, aggiornamento archivio 21/11/2026, versione `206d488ccfa46d81` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art82
 - art. 84 l. 392/1978 (Abrogazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `e65fa4b56dc6c47c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art84
 - art. 85 l. 392/1978 (Entrata in vigore) — testo vigente, aggiornamento archivio 21/11/2026, versione `6fbf57c9107e68fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art85
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 308/1987 (testo integrale) — versione `cc1:5c13b1e4faf1` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/308
 - Corte di Cassazione — civile, sez. 3, n. 28152/2026 (testo integrale) — versione `512c1c7093f34cff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328152O&rows=1&wt=json
 - Corte costituzionale, n. 287/2002 (testo integrale) — versione `cc1:ef1ca1a2596c` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/287
@@ -76,3 +77,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|185/1988, pronuncia:Corte di Cassazione — civile|19369/2026, pronuncia:Corte di Cassazione — civile|9298/2026
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis

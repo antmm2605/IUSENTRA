@@ -1,7 +1,7 @@
 # Perquisizioni
 
-- ID: `ist-cpp-perquisizioni` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-perquisizioni` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 247 c.p.p., art. 248 c.p.p., art. 249 c.p.p., art. 250 c.p.p..
 
@@ -30,7 +30,7 @@
 - Il giudice accoglie l'opposizione quando accerta che la perquisizione è stata disposta fuori dei casi previsti dalla legge. — _art. 252-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,8 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 33309/2026, Corte di Cassazione — penale, sez. 5, n. 26753/2023, Corte costituzionale, n. 352/1990, Corte costituzionale, n. 186/1975, Corte costituzionale, n. 29/1974, Corte di Cassazione — penale, sez. 2, n. 41521/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 247 c.p.p. (Casi e forme delle perquisizioni) — testo vigente, aggiornamento archivio n.d., versione `4e2fce82a60c3e32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art247
@@ -65,7 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 251 c.p.p. (Perquisizioni nel domicilio. Limiti temporali) — testo vigente, aggiornamento archivio n.d., versione `2477b794a34a9ca5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art251
 - art. 252 c.p.p. (Sequestro conseguente a perquisizione) — testo vigente, aggiornamento archivio n.d., versione `0e3631efa7f686da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art252
 - art. 252-bis c.p.p. (Opposizione al decreto di perquisizione emesso dal pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `9974dabc596ef1d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art252bis
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 2, n. 36185/2026 (testo integrale) — versione `6d8dc8e616fb9318` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026236185S&rows=1&wt=json
 - Corte costituzionale, n. 47/2026 (testo integrale) — versione `cc1:9a5fe543013c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/47
 - Corte costituzionale, n. 252/2020 (testo integrale) — versione `cc1:40c3fc016d04` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/252
@@ -79,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

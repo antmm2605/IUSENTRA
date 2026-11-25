@@ -1,7 +1,7 @@
 # Rendita vitalizia
 
-- ID: `ist-cc-rendita-vitalizia` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rendita-vitalizia` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1872 c.c., art. 1873 c.c., art. 1874 c.c., art. 1875 c.c..
 
@@ -21,8 +21,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
+- Al fine di favorire la realizzazione degli accordi di cui al comma 3 dell'articolo 2, il Ministro dei lavori pubblici convoca le organizzazioni della proprietà edilizia e dei conduttori maggiormente rappresentative a livello nazionale entro sessanta giorni dalla data di entrata in vigore della presente legge e, successivamente, ogni tre anni a decorrere dalla medesima data, al fine di promuovere una convenzione, di seguito denominata "convenzione nazionale", che individui i criteri generali per la definizione dei canoni, anche in relazione alla durata dei contratti, alla rendita catastale dell'immobile e ad altri parametri oggettivi, nonché delle modalità per garantire particolari esigenze delle parti. — _art. 4 l. 431/1998_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il contratto è nullo, se la rendita è costituita per la durata della vita di persona che, al tempo del contratto, aveva già cessato di vivere. — _art. 1876 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -30,9 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - In caso di mancato pagamento delle rate di rendita scadute, il creditore della rendita, anche se è lo stesso stipulante, non può domandare la risoluzione del contratto, ma può far sequestrare e vendere i beni del suo debitore affinché col ricavato della vendita si faccia l'impiego di una somma sufficiente ad assicurare il pagamento della rendita. — _art. 1878 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +53,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1872 c.c. (Modi di costituzione) — testo vigente, aggiornamento archivio n.d., versione `83c02ac4f9d8d7d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1872
@@ -68,13 +67,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1879 c.c. (Divieto di riscatto e onerosità sopravvenuta) — testo vigente, aggiornamento archivio n.d., versione `e7b52550853c9b16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1879
 - art. 1880 c.c. (Modalità del pagamento della rendita) — testo vigente, aggiornamento archivio n.d., versione `905df2a51c4b2f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1880
 - art. 1881 c.c. (Sequestro o pignoramento della rendita) — testo vigente, aggiornamento archivio n.d., versione `0031a149e80ea4bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1881
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
+- art. 4 l. 431/1998 (Convenzione nazionale) — testo vigente, aggiornamento archivio n.d., versione `19992c03bc85447d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art4
 - Corte di Cassazione — civile, sez. 2, n. 27049/2025 (testo integrale) — versione `2b1cf0b08638407d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025227049O&rows=1&wt=json
 - Corte costituzionale, n. 89/2026 (testo integrale) — versione `cc1:3211182a5c6d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/89
 - Corte costituzionale, n. 112/1985 (testo integrale) — versione `cc1:8533a455db08` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/112
@@ -84,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2948, norma:l431:4, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

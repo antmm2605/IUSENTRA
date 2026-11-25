@@ -1,7 +1,7 @@
 # Eccessiva onerosità
 
-- ID: `ist-cc-eccessiva-onerosita` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 13:09
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-eccessiva-onerosita` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1467 c.c., art. 1468 c.c., art. 1469 c.c..
 
@@ -18,8 +18,8 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Le norme degli articoli precedenti non si applicano ai contratti aleatori per loro natura o per volontà delle parti. — _art. 1469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È nullo il patto con cui si stabiliscono termini di decadenza che rendono eccessivamente difficile a una delle parti l'esercizio del diritto. — _art. 2965 c.c._ (ancora letterale trovata nel testo vigente)
+- Qualora il proprietario non provveda alla notificazione di cui all'articolo precedente, o il corrispettivo indicato sia superiore a quello risultante dall'atto di trasferimento a titolo oneroso dell'immobile, l'avente diritto alla prelazione può, entro sei mesi dalla trascrizione del contratto, riscattare l'immobile dall'acquirente e da ogni altro successivo avente causa. — _art. 39 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nei contratti a esecuzione continuata o periodica ovvero a esecuzione differita, se la prestazione di una delle parti è divenuta eccessivamente onerosa per il verificarsi di avvenimenti straordinari e imprevedibili, la parte che deve tale prestazione può domandare la risoluzione del contratto, con gli effetti stabiliti dall'art. 1458. — _art. 1467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -28,9 +28,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Nell'ipotesi prevista dall'articolo precedente, se si tratta di un contratto nel quale una sola delle parti ha assunto obbligazioni, questa può chiedere una riduzione della sua prestazione ovvero una modificazione nelle modalità di esecuzione, sufficienti per ricondurla ad equità. — _art. 1468 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È fatto salvo il disposto dell'articolo 1355 del codice civile; v-bis) imporre al consumatore che voglia accedere ad una procedura di risoluzione extragiudiziale delle controversie prevista dal titolo II-bis della parte V, di rivolgersi esclusivamente ad un'unica tipologia di organismi ADR o ad un unico organismo ADR; 25 v-ter) rendere eccessivamente difficile per il consumatore l'esperimento della procedura di risoluzione extragiudiziale delle controversie prevista dal titolo II-bis della parte V. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,13 +58,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1467 c.c. (Contratto con prestazioni corrispettive) — testo vigente, aggiornamento archivio n.d., versione `cd7fb88452535c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1467
 - art. 1468 c.c. (Contratto con obbligazioni di una sola parte) — testo vigente, aggiornamento archivio n.d., versione `32da83c19b339350` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1468
 - art. 1469 c.c. (Contratto aleatorio) — testo vigente, aggiornamento archivio n.d., versione `36ffae09211367b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1469
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2965 c.c. (Decadenze stabilite contrattualmente) — testo vigente, aggiornamento archivio n.d., versione `46ec94ad9d6645b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2965
+- art. 39 l. 392/1978 (Diritto di riscatto) — testo vigente, aggiornamento archivio 21/11/2026, versione `69003175fc71526b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art39
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 23782/2026 (testo integrale) — versione `281064b7efc26ab7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L23782S&rows=1&wt=json
 - Corte costituzionale, n. 239/2021 (testo integrale) — versione `cc1:318f90842771` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/239
@@ -75,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2965, norma:dlgs206:33, norma:l392:39, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

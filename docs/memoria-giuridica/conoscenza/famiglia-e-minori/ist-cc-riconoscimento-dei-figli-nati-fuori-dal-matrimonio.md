@@ -1,7 +1,7 @@
 # Riconoscimento dei figli nati fuori dal matrimonio
 
-- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 250 c.c., art. 251 c.c., art. 252 c.c., art. 253 c.c..
 
@@ -20,6 +20,9 @@
 
 ## Eccezioni e tranelli
 - Con la sentenza che tiene luogo del consenso mancante, il giudice adotta i provvedimenti opportuni in relazione all'affidamento e al mantenimento del minore ai sensi dell'articolo 315-bis e al suo cognome ai sensi dell'articolo 262. 322 Il riconoscimento non può essere fatto dai genitori che non abbiano compiuto il sedicesimo anno di età, salvo che il giudice li autorizzi, valutate le circostanze e avuto riguardo all'interesse del figlio. — _art. 250 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 262 c.c.: Corte cost. n. 297/1996 ha dichiarato «l'illegittimita' costituzionale dell' art. 262 del codice civile , nella parte in cui non prevede che il figlio naturale, nell'assumere il cognome del genitore che lo ha riconosciuto, possa ottenere dal giudice il riconoscimento del diritto a mantenere, anteponendolo o, a sua scelta, aggiungendolo a questo, il cognome precedentemente attribuitogli con atto formalmente legittimo, ove tale cognome sia divenuto autonomo segno distintivo della sua identita' personale». Il testo si legge con questa regola. — _art. 262 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 262 c.c.: Corte cost. n. 286/2016 ha dichiarato «l'illegittimita' costituzionale "della norma desumibile dagli artt. 237 , 262 e 299 del codice civile ; 72, primo comma, del regio decreto 9 luglio 1939, n. 1238 (Ordinamento dello stato civile); e 33 e 34 del d.P.R. 3 novembre 2000, n. 396 (Regolamento per la revisione e la semplificazione dell'ordinamento dello stato civile, a norma dell' articolo 2, comma 12, della L. 15 maggio 1997, n. 127 ), nella parte in cui non consente ai coniugi, di comune accordo, di trasmettere ai figli, al momento della nascita, anche il cognome materno", e, in via consequenziale, ai sensi dell' art. 27 della legg». Il testo si legge con questa regola. — _art. 262 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 263 c.c.: Corte cost. n. 133/2021 ha dichiarato «l'illegittimita' costituzionale dell' art. 263, terzo comma, codice civile , come modificato dall' art. 28, comma 1, del decreto legislativo 28 dicembre 2013, n. 154 (Revisione delle disposizioni vigenti in materia di filiazione, a norma dell' articolo 2 della legge 10 dicembre 2012, n. 219 ), nella parte in cui non prevede che, per l'autore del riconoscimento, il termine annuale per proporre l'azione di impugnazione decorra dal giorno in cui ha avuto conoscenza della non paternita'». Il testo si legge con questa regola. — _art. 263 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Prima dell'adozione del provvedimento, il giudice dispone l'ascolto dei figli minori che abbiano compiuto gli anni dodici e anche di età inferiore ove capaci di discernimento. — _art. 252 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -62,6 +65,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 262 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 286/2016); il testo va letto con le pronunce della Corte.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 155/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 32/2021, Corte costituzionale, n. 494/2002, Corte di Cassazione — civile, sez. L, n. 18966/2025, Corte costituzionale, n. 335/2009.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 79/2022.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 250 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4e1d33a77cdf23f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art250!vig=2022-10-17
@@ -93,3 +97,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|32/2021, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|18966/2025
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

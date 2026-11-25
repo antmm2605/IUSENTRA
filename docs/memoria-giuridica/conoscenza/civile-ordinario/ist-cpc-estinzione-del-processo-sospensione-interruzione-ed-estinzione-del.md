@@ -1,7 +1,7 @@
 # Estinzione del processo (sospensione, interruzione ed estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 306 c.p.c., art. 307 c.p.c., art. 308 c.p.c., art. 309 c.p.c..
 
@@ -57,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
 - Corte costituzionale, n. 88/1977: disponibile solo la massima; fatti e motivazione non letti.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 325/2009, Corte costituzionale, n. 214/2009, Corte costituzionale, n. 211/2002, Corte di Cassazione — civile, sez. L, n. 29428/2026, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 1, n. 12709/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 306 c.p.c. (Rinuncia agli atti del giudizio) — testo vigente, aggiornamento archivio n.d., versione `2664d14054aa8f20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art306
@@ -77,3 +78,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|88/2018, pronuncia:Corte costituzionale|211/2002
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|163/2010, pronuncia:Corte costituzionale|230/2009, pronuncia:Corte costituzionale|214/2009, pronuncia:Corte costituzionale|325/2009
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

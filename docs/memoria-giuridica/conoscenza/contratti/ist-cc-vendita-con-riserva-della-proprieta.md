@@ -1,7 +1,7 @@
 # Vendita con riserva della proprietà
 
-- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1523 c.c., art. 1524 c.c., art. 1525 c.c., art. 1526 c.c..
 
@@ -19,8 +19,8 @@
 - Sono salve le disposizioni relative ai beni mobili iscritti in pubblici registri. — _art. 1524 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- Il compratore decade dal diritto alla garanzia, se non denunzia i vizi al venditore entro otto giorni dalla scoperta, salvo il diverso termine stabilito dalle parti o dalla legge. — _art. 1495 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nonostante patto contrario, il mancato pagamento di una sola rata, che non superi l'ottava parte del prezzo, non dà luogo alla risoluzione del contratto, e il compratore conserva il beneficio del termine relativamente alle rate successive. — _art. 1525 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -40,7 +40,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 16, avente ad oggetto l’esercizio di ristorante,trattoria, pizzeria, bar e pasticceria, per il prezzo di €140.000,00, di cui € 101.129,54 a titolo di avviamento ed e38.870,46 per le attrezzature cedute.Tale atto di cessione era caratterizzato, in particolare, da dueclausole: a) il patto di riservato dominio ex art. 1523 c.c.,essendo stato pattuito il pagamento del prezzo a rate; b) laclausola risolutiva espressa ex art. — _Corte di Cassazione — civile, sez. 5, n. 26628/2026_ (passaggio letto nel testo integrale della pronuncia)
 - prevedespecifiche forme di pubblicità, oltre all’scrizione nel registro delle imprese: ciò concorda con quanto previsto in punto di opponibilità ai terzi dalterzo comma dell’art.1524 c.c., che fa riferimento all’applicabilità delledisposizioni relative ai pubblici registri , e comporta che per dirimereeventuali conflitti tra i successivi aventi causa della medesima azienda ènecessario fare riferimento alla disciplina pubblicistica prevista dal registrodelle imprese, a vantaggio, nel caso di specie, di Erika Service s.r.l.Peraltro, — _Corte di Cassazione — civile, sez. 2, n. 17495/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3, c.p.c., la violazione e falsa applicazione degli artt. 1525 e 1456, secondo comma, c.c., per avere la Corte distrettuale confermato la pronuncia di risoluzione di diritto del contratto, alla stregua della integrazione dell’inadempimento contemplato nella clausola risolutiva espressa, benché non potesse darsi luogo alla risoluzione del contratto nel caso di mancato pagamento di una sola rata che non avesse superato l’ottava parte del — _Corte di Cassazione — civile, sez. 2, n. 28260/2024_ (passaggio letto nel testo integrale della pronuncia)
 - qualevenditrice e Alberto Fontana compratore.Per quanto interessa in questa sede, il Tribunale di Vicenza, aditodalla venditrice, nel pronunziare la risoluzione per inadempimento delcompratore nel pagamento dell’ultima rata del prezzo, ha fattoapplicazione dell’art. 1526 c.c.: il venditore avrebbe dovuto restituirele rate già pagate, ma aveva diritto all’equo compenso per l’uso dellacosa. — _Corte di Cassazione — civile, sez. 2, n. 29159/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -53,15 +52,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 7158/2026, Corte di Cassazione — civile, sez. 3, n. 28261/2026.
+- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1523 c.c. (Passaggio della proprietà e dei rischi) — testo vigente, aggiornamento archivio n.d., versione `0dbb8d256726ce11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1523
 - art. 1524 c.c. (Opponibilità della riserva di proprietà nei confronti di terzi) — testo vigente, aggiornamento archivio n.d., versione `bb501f00abd1b625` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1524
 - art. 1525 c.c. (Inadempimento del compratore) — testo vigente, aggiornamento archivio n.d., versione `4f6019f90af67b0e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1525
 - art. 1526 c.c. (Risoluzione del contratto) — testo vigente, aggiornamento archivio n.d., versione `700d6b29ad26c107` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1526
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- Corte di Cassazione — civile, sez. 5, n. 26628/2026 (testo integrale) — versione `b03f6e3a38348239` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526628O&rows=1&wt=json
+- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
 - Corte di Cassazione — civile, sez. 2, n. 17495/2026 (testo integrale) — versione `cb5d5051604b5503` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217495O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28260/2024 (testo integrale) — versione `1fb1e72e2ab6e1ef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024228260O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29159/2026 (testo integrale) — versione `ba82d88d90f5311d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229159O&rows=1&wt=json
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7158/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1495, norma:cc:2943, norma:cc:2934, norma:cc:2946, pronuncia:Corte di Cassazione — civile|26628/2026

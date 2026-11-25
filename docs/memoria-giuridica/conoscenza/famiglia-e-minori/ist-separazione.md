@@ -1,6 +1,6 @@
 # Separazione personale (giudiziale e consensuale)
 
-- ID: `ist-separazione` · materia: famiglia e minori · revisione 13 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-separazione` · materia: famiglia e minori · revisione 14 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per separazione giudiziale (o congiunto per la consensuale) al tribunale; Tribunale.
@@ -20,7 +20,7 @@
 - Senza figli minori, maggiorenni incapaci, con handicap grave o non autosufficienti, i coniugi possono concludere l'accordo di separazione davanti al sindaco come ufficiale dello stato civile, con l'assistenza facoltativa di un avvocato e senza patti di trasferimento patrimoniale. — _art. 12 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 151 c.c.: Corte cost. n. 127/1968 ha dichiarato «l'illegittimita' costituzionale dell'art. 151, secondo comma, del Codice civile». Il testo si legge con questa regola. — _art. 151 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . 178 A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -69,7 +69,6 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Procedura guidata: Separazione consensuale — `/legal-skills/percorsi?percorso=separazione_consensuale`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli.
 - art. 151 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 127/1968); il testo va letto con le pronunce della Corte.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27890/2026, Corte costituzionale, n. 266/2014, Corte di Cassazione — civile, sez. 1, n. 32587/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 79/2022.
 
@@ -114,3 +113,4 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27890/2026, pronuncia:Corte di Cassazione — civile|32211/2025, pronuncia:Corte di Cassazione — civile|32587/2025
 - r13 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Rinunzia all'eredità
 
-- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 519 c.c., art. 520 c.c., art. 521 c.c., art. 522 c.c..
 
@@ -12,6 +12,7 @@
 - «Il mio debitore ha rinunciato a un'eredità per non farmi pagare.»
 
 ## Presupposti
+- I chiamati all'eredità, che hanno sottratto o nascosto beni spettanti all'eredità stessa, decadono dalla facoltà di rinunziarvi e si considerano eredi puri e semplici, nonostante la loro rinunzia. — _art. 527 c.c._ (ancora letterale trovata nel testo vigente)
 - Chi rinunzia all'eredità è considerato come se non vi fosse mai stato chiamato. — _art. 521 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il rinunziante è solo, l'eredità si devolve a coloro ai quali spetterebbe nel caso che egli mancasse. — _art. 522 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nelle successioni testamentarie, se il testatore non ha disposto una sostituzione e se non ha luogo il diritto di rappresentazione, la parte del rinunziante si accresce ai coeredi a norma dell'art. 674, ovvero si devolve agli eredi legittimi a norma dell'art. — _art. 523 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,9 +33,7 @@
 - La rinunzia all'eredità si può impugnare solo se è l'effetto di violenza o di dolo. — _art. 526 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 17476/2026, Corte di Cassazione — civile, sez. 2, n. 4954/2026, Corte di Cassazione — civile, sez. 5, n. 24651/2026, Corte di Cassazione — civile, sez. 5, n. 24651/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 24651/2026.
 
@@ -72,11 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 525 c.c. (Revoca della rinunzia) — testo vigente, aggiornamento archivio n.d., versione `f9de5d2722e4cf5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art525
 - art. 526 c.c. (Impugnazione per violenza o dolo) — testo vigente, aggiornamento archivio n.d., versione `704683efa2f30277` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art526
 - art. 527 c.c. (Sottrazione di beni ereditari) — testo vigente, aggiornamento archivio n.d., versione `cf56a803b96db89f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art527
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 18652/2026 (testo integrale) — versione `e377aa889a2ba7a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218652S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 17656/2026 (testo integrale) — versione `20a4444a831919c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026517656O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 10832/2026 (testo integrale) — versione `150b400cf87b2006` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026510832O&rows=1&wt=json
@@ -88,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..
 
@@ -19,16 +19,18 @@
 
 ## Eccezioni e tranelli
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell' articolo 444 del codice di procedura penale , per uno dei delitti previsti dagli articoli 648-bis, 648-ter e 648-ter.1, è sempre ordinata la confisca dei beni che ne costituiscono il prodotto o il profitto, salvo che appartengano a persone estranee al reato. — _art. 648-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 646 c.p.: Corte cost. n. 46/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 646, primo comma, del codice penale , come modificato dall' art. 1, comma 1, lettera u), della legge 9 gennaio 2019, n. 3 (Misure per il contrasto dei reati contro la pubblica amministrazione, nonche' in materia di prescrizione del reato e in materia di trasparenza dei partiti e movimenti politici), nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziche' «fino a cinque anni»». Il testo si legge con questa regola. — _art. 646 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La prescrizione del reato di usura decorre dal giorno dell'ultima riscossione sia degli interessi che del capitale . — _art. 644-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 640 c.p.: pena massima di 3 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 640 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nel caso di condanna, o di applicazione di pena ai sensi dell' articolo 444 del codice di procedura penale , per uno dei delitti di cui al presente articolo, è sempre ordinata la confisca dei beni che costituiscono prezzo o profitto del reato ovvero di somme di denaro, beni ed utilità di cui il reo ha la disponibilità anche per interposta persona per un importo pari al valore degli interessi o degli altri vantaggi o compensi usurari, salvi i diritti della persona offesa dal reato alle restituzioni e al risarcimento dei danni. — _art. 644 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- art. 640 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 3 anni. — _art. 33-ter c.p.p.; art. 640 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 640 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p.; art. 640 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -74,8 +76,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 648-ter c.p. (Impiego di denaro, beni o utilità di provenienza illecita) — testo vigente, aggiornamento archivio n.d., versione `8c2baed9c96d7c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter
 - art. 648-ter.1 c.p. (Autoriciclaggio) — testo vigente, aggiornamento archivio n.d., versione `62ad7206443e73c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter1
 - art. 648-quater c.p. (Confisca) — testo vigente, aggiornamento archivio n.d., versione `dec9110f5fda3f9a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648quater
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 2, n. 40584/2026 (testo integrale) — versione `ea916f414d50b999` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240584S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40468/2026 (testo integrale) — versione `775697eac68a877a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140468S&rows=1&wt=json
 - Corte costituzionale, n. 4/2023 (testo integrale) — versione `cc1:fe41a142bd15` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/4
@@ -88,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40427/2026, pronuncia:Corte di Cassazione — penale|40457/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550, norma:cpp:4, norma:cpp:6

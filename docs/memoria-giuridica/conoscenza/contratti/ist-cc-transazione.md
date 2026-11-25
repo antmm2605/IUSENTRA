@@ -1,7 +1,7 @@
 # Transazione
 
-- ID: `ist-cc-transazione` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-transazione` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1965 c.c., art. 1966 c.c., art. 1967 c.c., art. 1968 c.c..
 
@@ -21,8 +21,8 @@
 - La transazione che le parti hanno conclusa generalmente sopra tutti gli affari che potessero esservi tra loro non può impugnarsi per il fatto che posteriormente una di esse venga a conoscenza di documenti che le erano ignoti al tempo della transazione, salvo che questi siano stati occultati dall'altra parte. — _art. 1975 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ai fini del comma 3, l'eventuale adesione dei creditori deve intervenire entro novanta giorni dal deposito della proposta di transazione. — _art. 63 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+- Il collegio provvede in via definitiva sull'opposizione, impugnazione o revocazione con decreto motivato, entro sessanta giorni dall'udienza o dalla scadenza del termine eventualmente assegnato per il deposito di memorie. In caso di transazione autorizzata ai sensi dell'articolo 132, il collegio provvede disponendo la modifica dello stato passivo in conformità. — _art. 207 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La transazione è nulla se tali diritti, per loro natura o per espressa disposizione di legge, sono sottratti alla disponibilità delle parti. — _art. 1966 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,9 +32,7 @@
 - È nulla la transazione relativa a un contratto illecito, ancorchè le parti abbiano trattato della nullità di questo. — _art. 1972 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La transazione è annullabile, quando non riguarda che un affare determinato e con documenti posteriormente scoperti si prova che una delle parti non aveva alcun diritto. — _art. 1975 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,7 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte di Cassazione — civile, sez. 3, n. 13458/2026, Corte di Cassazione — civile, sez. 2, n. 20678/2025, Corte di Cassazione — civile, sez. 3, n. 30182/2024, Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. 1, n. 115/2022.
 
 ## Fonti con versione
@@ -74,13 +72,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1974 c.c. (Annullabilità per cosa giudicata) — testo vigente, aggiornamento archivio n.d., versione `60f61a1d2e4aefec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1974
 - art. 1975 c.c. (Annullabilità per scoperta di documenti) — testo vigente, aggiornamento archivio n.d., versione `a7cb09ba69e78679` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1975
 - art. 1976 c.c. (Risoluzione della transazione per inadempimento) — testo vigente, aggiornamento archivio n.d., versione `7345de949868a170` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1976
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 63 d.lgs. 14/2019 (CCII) (Transazione su crediti tributari e contributivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `ae0b7e5dde7d36c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art63
+- art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
 - Corte di Cassazione — civile, sez. 1, n. 5573/2025 (testo integrale) — versione `2374839d808c7a16` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025105573O&rows=1&wt=json
 - Corte costituzionale, n. 178/2010 (testo integrale) — versione `cc1:92e1311541a0` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/178
 - Corte di Cassazione — civile, sez. U, n. 29587/2026 (testo integrale) — versione `5e47a77e34aa1fdf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29587O&rows=1&wt=json
@@ -94,3 +87,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29299/2026, pronuncia:Corte di Cassazione — civile|30182/2024, pronuncia:Corte di Cassazione — civile|13458/2026, pronuncia:Corte di Cassazione — civile|29186/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25537/2022, pronuncia:Corte di Cassazione — civile|33917/2025, pronuncia:Corte di Cassazione — civile|29299/2026, pronuncia:Corte di Cassazione — civile|30182/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:207, norma:ccii:63, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

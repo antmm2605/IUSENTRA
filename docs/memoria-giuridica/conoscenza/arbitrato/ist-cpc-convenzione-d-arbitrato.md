@@ -1,7 +1,7 @@
 # Convenzione d'arbitrato
 
-- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 806 c.p.c., art. 807 c.p.c., art. 808 c.p.c., art. 808-bis c.p.c..
 
@@ -23,10 +23,11 @@
 - Al lodo contrattuale non si applica l'articolo 825. — _art. 808-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'azione si prescrive, in ogni caso, in un anno dalla consegna; ma il compratore, che sia convenuto per l'esecuzione del contratto, può sempre far valere la garanzia, purché il vizio della cosa sia stato denunziato entro otto giorni dalla scoperta e prima del decorso dell'anno dalla consegna. — _art. 1495 c.c._ (ancora letterale trovata nel testo vigente)
+- Il committente convenuto per il pagamento può sempre far valere la garanzia, purché le difformità o i vizi siano stati denunziati entro sessanta giorni dalla scoperta e prima che siano decorsi i due anni dalla consegna. — _art. 1667 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Il lodo contrattuale è annullabile dal giudice competente secondo le disposizioni del libro I: 1) se la convenzione dell'arbitrato è invalida, o gli arbitri hanno pronunciato su conclusioni che esorbitano dai suoi limiti e la relativa eccezione è stata sollevata nel procedimento arbitrale; 2) se gli arbitri non sono stati nominati con le forme e nei modi stabiliti dalla convenzione arbitrale; 3) se il lodo è stato pronunciato da chi non poteva essere nominato arbitro a norma dell'articolo 812; 4) se gli arbitri non si sono attenuti alle regole imposte dalle parti come condizione di validità del lodo; 5) se non è stato osservato nel procedimento arbitrale il principio del contraddittorio. — _art. 808-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,9 +54,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 29587/2026, Corte di Cassazione — civile, sez. 1, n. 12066/2026, Corte costituzionale, n. 212/2020, Corte costituzionale, n. 196/2016, Corte di Cassazione — civile, sez. 2, n. 20055/2026, Corte di Cassazione — civile, sez. 1, n. 6950/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 13720/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 806 c.p.c. (Controversie arbitrabili) — testo vigente, aggiornamento archivio n.d., versione `03ff674830d7a801` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art806
@@ -65,8 +67,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 808-ter c.p.c. (Arbitrato irrituale) — testo vigente, aggiornamento archivio n.d., versione `abe657fa15e0aaf3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808ter
 - art. 808-quater c.p.c. (Interpretazione della convenzione d'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `b026c1fc6307782e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808quater
 - art. 808-quinquies c.p.c. (Efficacia della convenzione d'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `57d21206d89e52f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808quinquies
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
+- art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
+- art. 1667 c.c. (Difformità e vizi dell'opera) — testo vigente, aggiornamento archivio 29/04/2026, versione `f4267ba8c75bbdca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1667
 - Corte di Cassazione — civile, sez. 1, n. 25554/2026 (testo integrale) — versione `d74a3ad6888c99cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125554O&rows=1&wt=json
 - Corte costituzionale, n. 31/2011 (testo integrale) — versione `cc1:b11337601452` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/31
 - Corte costituzionale, n. 488/1991 (testo integrale) — versione `cc1:db8cc0f06de2` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/488
@@ -79,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9328/2025, pronuncia:Corte di Cassazione — civile|29587/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1495, norma:cc:1667, norma:cpc:152, norma:cpc:323

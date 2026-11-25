@@ -1,7 +1,7 @@
 # Disposizioni di carattere umanitario
 
-- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 286/1998, art. 18-bis d.lgs. 286/1998, art. 18-ter d.lgs. 286/1998, art. 19 d.lgs. 286/1998.
 
@@ -37,7 +37,7 @@
 - Il permesso di cui al presente articolo è revocato in caso di condotta incompatibile con le finalità dello stesso, segnalata dal procuratore della Repubblica o, per quanto di competenza, dal Ministero del lavoro e delle politiche sociali, o comunque accertata dal questore, o quando vengono meno le condizioni che ne hanno giustificato il rilascio. — _art. 18-ter d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Avverso il decreto di espulsione può essere presentato ricorso all'autorità giudiziaria ordinaria. — _art. 13 d.lgs. 286/1998_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -68,7 +68,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 19 d.lgs. 286/1998 (Divieti di espulsione e di respingimento. Disposizioni in materia di categorie vulnerabili) — testo vigente, aggiornamento archivio n.d., versione `d7bc6a73c684f456` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art19
 - art. 20 d.lgs. 286/1998 (Misure straordinarie di accoglienza per eventi eccezionali) — testo vigente, aggiornamento archivio n.d., versione `3dd217a98f7da2f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art20
 - art. 20-bis d.lgs. 286/1998 (Permesso di soggiorno per calamità) — testo vigente, aggiornamento archivio n.d., versione `7bb2f1af10949097` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art20bis
-- art. 13 d.lgs. 286/1998 (Espulsione amministrativa) — testo vigente, aggiornamento archivio n.d., versione `5406f2feadc56a99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art13
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 2397/2026 (testo integrale) — versione `26d044c937c6ef40` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202506436&nomeFile=202602397_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 905/2026 (testo integrale) — versione `8ee5423582322a63` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202504704&nomeFile=202600905_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 749/2026 (testo integrale) — versione `579879a196d99ef5` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202503928&nomeFile=202600749_11.html&subDir=Provvedimenti
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600749/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600905/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202503392/2025, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — civile|24780/2026, pronuncia:Corte di Cassazione — penale|36843/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:dlgs286:13

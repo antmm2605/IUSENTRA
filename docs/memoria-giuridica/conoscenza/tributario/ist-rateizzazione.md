@@ -1,7 +1,7 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-rateizzazione` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
 
@@ -12,6 +12,7 @@
 - «Avevo un piano a rate ma ho saltato alcune rate: cosa succede ora?»
 
 ## Presupposti
+- Il debitore può chiedere che il piano di rateazione di cui ai commi 1 , 1.1 e 1-bis preveda, in luogo di rate costanti, rate variabili di importo crescente per ciascun anno. — _art. 19 d.P.R. 602/1973_ (ancora letterale trovata nel testo vigente)
 - Non può in nessun caso essere concessa la dilazione delle somme oggetto di verifica effettuata, ai sensi dell'articolo 48-bis, in qualunque momento antecedente alla data di accoglimento della richiesta di cui ai commi 1 e 1.1 . 131 1-quater.2. — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -26,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il mancato pagamento di otto rate, anche non consecutive, fa decadere dalla rateazione e rende l'intero importo riscuotibile; il carico non può essere nuovamente rateizzato. — _art. 19 d.P.R. 602/1973_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,12 +52,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «trib_rateizzazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28044/2026.
 
 ## Fonti con versione
 - art. 19 d.P.R. 602/1973 (Dilazione del pagamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcf1c1eea33ac8d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art19
-- art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
 - Corte di Cassazione — civile, sez. 5, n. 28730/2026 (testo integrale) — versione `cfde157808415027` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528730O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
 - Agenzia delle Entrate, circolare n. 2/E del 08/03/2017 (documento di prassi) — versione `63f060fd25ebb324` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/marzo-2017
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28044/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:2

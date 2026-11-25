@@ -1,6 +1,6 @@
 # Effetti del concordato preventivo
 
-- ID: `ist-ccii-effetti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-ccii-effetti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 94 d.lgs. 14/2019 (CCII), art. 94-bis d.lgs. 14/2019 (CCII), art. 95 d.lgs. 14/2019 (CCII), art. 96 d.lgs. 14/2019 (CCII).
@@ -11,6 +11,7 @@
 - «Sono fornitore di un'impresa in concordato e vorrei interrompere le consegne perché non mi ha pagato le fatture vecchie.»
 
 ## Presupposti
+- Di tale continuazione può beneficiare, in presenza dei requisiti di legge, anche la società cessionaria o conferitaria d'azienda o di rami d'azienda cui i contratti siano trasferiti, purché in possesso dei requisiti per la partecipazione alla gara e per l'esecuzione del contratto. — _art. 95 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Dalla data di presentazione della domanda di accesso al concordato preventivo e fino all'omologazione, il debitore conserva l'amministrazione dei suoi beni e l'esercizio dell'impresa, sotto la vigilanza del commissario giudiziale. — _art. 94 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - L'autorizzazione può essere concessa prima dell'omologazione, sentito il commissario giudiziale, se l'atto è funzionale al miglior soddisfacimento dei creditori. — _art. 94 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il piano prevede l'offerta da parte di un soggetto individuato, avente ad oggetto l'affitto o il trasferimento in suo favore dell'azienda o di uno o più rami d'azienda, si applica l'articolo 91. — _art. 94 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -77,3 +78,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

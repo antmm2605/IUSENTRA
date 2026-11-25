@@ -1,7 +1,7 @@
 # Svolgimento dei servizi e delle attività
 
-- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 58/1998 (TUF), art. 21-bis d.lgs. 58/1998 (TUF), art. 22 d.lgs. 58/1998 (TUF), art. 23 d.lgs. 58/1998 (TUF).
 
@@ -12,6 +12,7 @@
 - «Il consulente non mi ha mai chiesto il mio profilo di rischio prima di vendermi i titoli.»
 
 ## Presupposti
+- In tali casi, il soggetto abilitato deve soddisfare il requisito di cui al comma 2, lettera c). — _art. 21-bis d.lgs. 58/1998 (TUF)_ (ancora letterale trovata nel testo vigente)
 - Nella prestazione dei servizi e delle attività di investimento e accessori i soggetti abilitati devono: a) comportarsi con diligenza, correttezza e trasparenza, per servire al meglio l'interesse dei clienti e per l'integrità dei mercati; b) acquisire le informazioni necessarie dai clienti e operare in modo che essi siano sempre adeguatamente informati; c) utilizzare comunicazioni pubblicitarie e promozionali corrette, chiare e non fuorvianti; d) disporre di risorse e procedure, anche di controllo interno, idonee ad assicurare l'efficiente svolgimento dei servizi e delle attività. — _art. 21 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando realizzano strumenti finanziari per la vendita alla clientela, i soggetti abilitati alla prestazione dei servizi e delle attività di investimento fanno sì che tali prodotti siano concepiti per soddisfare le esigenze di un determinato mercato di riferimento di clienti finali individuato all'interno della pertinente categoria di clienti e che la strategia di distribuzione degli strumenti finanziari sia compatibile con i clienti target. — _art. 21 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il soggetto abilitato deve conoscere gli strumenti finanziari offerti o raccomandati, valutarne la compatibilità con le esigenze della clientela cui fornisce servizi di investimento tenendo conto del mercato di riferimento di clienti finali di cui al comma 2-bis, e fare in modo che gli strumenti finanziari siano offerti o raccomandati solo quando ciò sia nell'interesse del cliente. — _art. 21 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -26,8 +27,8 @@
 - In relazione ai prodotti di cui al comma 1 e nel perseguimento delle finalità di cui all'articolo 5, comma 3, la Consob esercita sui soggetti abilitati e sulle banche non autorizzate all'esercizio dei servizi o delle attività di investimento, ferme restando le attribuzioni delle autorità competenti degli Stati membri di origine, i poteri di cui all'articolo 6, commi 2, 2-bis e 2-quater; all'articolo 6-bis, commi 4, 5, 6, 7, 8, 9 e 10; all'articolo 6-ter, commi 1, 2, 3 e 4; all'articolo 7, ad eccezione dei commi 2, 2-bis e 3; all'articolo 7-bis, fermi restando i poteri della Banca d'Italia previsti dal medesimo articolo. — _art. 25-bis d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
+- Si prescrivono parimenti in un anno dalla richiesta del trasporto i diritti verso gli esercenti pubblici servizi di linea indicati dall'art. 1679. — _art. 2951 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nei casi di inosservanza della forma prescritta, il contratto è nullo. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -37,9 +38,7 @@
 - Sono nulli i patti contrari alle disposizioni del presente articolo; la nullità può essere fatta valere solo dal cliente. — _art. 24 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Se il contratto ha ad oggetto la prestazione di servizi finanziari a tempo indeterminato il professionista può, in deroga alle lettere h) e m) del comma 2: a) recedere, qualora vi sia un giustificato motivo, senza preavviso, dandone immediata comunicazione al consumatore; b) modificare, qualora sussista un giustificato motivo, le condizioni del contratto, preavvisando entro un congruo termine il consumatore, che ha diritto di recedere dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Nei giudizi di risarcimento dei danni cagionati al cliente nello svolgimento dei servizi di investimento e di quelli accessori, spetta ai soggetti abilitati l'onere della prova di aver agito con la specifica diligenza richiesta. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,13 +74,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 25-bis d.lgs. 58/1998 (TUF) (Depositi strutturati e prodotti finanziari, diversi dagli strumenti finanziari, emessi da banche) — testo vigente, aggiornamento archivio n.d., versione `eaf9688925780698` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art25bis
 - art. 25-ter d.lgs. 58/1998 (TUF) (Prodotti di investimento assicurativo) — testo vigente, aggiornamento archivio n.d., versione `86f49a94f35fa4b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art25ter
 - art. 25-quater d.lgs. 58/1998 (TUF) (Obbligazioni bancarie e altri strumenti di debito) — testo vigente, aggiornamento archivio n.d., versione `0217bbedbb35fab5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art25quater
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
+- art. 2951 c.c. (Prescrizione in materia di spedizione e di trasporto) — testo vigente, aggiornamento archivio n.d., versione `184e4863846cf2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2951
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 1, n. 26546/2026 (testo integrale) — versione `8efa541139dbd900` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126546O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 26250/2026 (testo integrale) — versione `654ddb5a713a4a43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126250O&rows=1&wt=json
 - Corte costituzionale, n. 32/2024 (testo integrale) — versione `cc1:08ca6dab3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/32
@@ -93,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|32/2024
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|225/2022, pronuncia:Corte di Cassazione — civile|26477/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2951, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

@@ -1,7 +1,7 @@
 # Obbligazioni del venditore
 
-- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1476 c.c., art. 1477 c.c., art. 1478 c.c., art. 1479 c.c..
 
@@ -12,6 +12,7 @@
 - «Il venditore non mi ha consegnato i documenti dell'immobile.»
 
 ## Presupposti
+- Nei casi indicati dall'art. 1490 il compratore può domandare a sua scelta la risoluzione del contratto ovvero la riduzione del prezzo, salvo che, per determinati vizi, gli usi escludano la risoluzione. — _art. 1492 c.c._ (ancora letterale trovata nel testo vigente)
 - Le obbligazioni principali del venditore sono: 1) quella di consegnare la cosa al compratore; 2) quella di fargli acquistare la proprietà della cosa o il diritto, se l'acquisto non è effetto immediato del contratto; 3) quella di garantire il compratore dall'evizione e dai vizi della cosa. — _art. 1476 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La cosa deve essere consegnata nello stato in cui si trovava al momento della vendita. — _art. 1477 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se al momento del contratto la cosa venduta non era di proprietà del venditore, questi è obbligato a procurarne l'acquisto al compratore. — _art. 1478 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,9 +37,7 @@
 - Quando è esclusa la garanzia, non si applicano le disposizioni degli articoli 1479 e 1480; se si verifica l'evizione, il compratore può pretendere dal venditore soltanto la restituzione del prezzo pagato e il rimborso delle spese. — _art. 1488 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Qualora non lo faccia e sia condannato con sentenza passata in giudicato, perde il diritto alla garanzia, se il venditore prova che esistevano ragioni sufficienti per far respingere la domanda. — _art. 1485 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,7 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29538/2026, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 29268/2026, Corte costituzionale, n. 4/1959, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 25139/2026.
 
 ## Fonti con versione
@@ -89,11 +88,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
 - art. 1496 c.c. (Vendita di animali) — testo vigente, aggiornamento archivio n.d., versione `9917257502e6b28b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1496
 - art. 1497 c.c. (Mancanza di qualità) — testo vigente, aggiornamento archivio n.d., versione `8772bc620240e628` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1497
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 26486/2026 (testo integrale) — versione `1db7355c9ed8ff34` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226486S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16919/2026 (testo integrale) — versione `18cc55e45a54c30d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216919S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16630/2026 (testo integrale) — versione `8a4510ac4cb243da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216630S&rows=1&wt=json
@@ -106,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|37/1968, pronuncia:Corte di Cassazione — civile|25540/2026, pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|27621/2026, pronuncia:Corte di Cassazione — civile|29268/2026, pronuncia:Corte di Cassazione — civile|29538/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9

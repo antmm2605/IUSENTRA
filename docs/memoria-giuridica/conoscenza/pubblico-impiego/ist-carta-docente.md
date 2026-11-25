@@ -1,6 +1,6 @@
 # Carta del docente per i supplenti
 
-- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 16 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 17 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per l'accertamento del diritto alla carta per gli anni scolastici indicati e la condanna del Ministero all'attribuzione o al risarcimento per equivalente; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -18,6 +18,8 @@
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Difetto di giurisdizione del giudice ordinario: verso la pubblica amministrazione è rilevato, anche d'ufficio, in qualunque stato e grado del processo; verso il giudice amministrativo o i giudici speciali è rilevato anche d'ufficio nel giudizio di primo grado e, nei giudizi di impugnazione, solo se oggetto di specifico motivo. Testo in vigore per i procedimenti instaurati dopo il 28/02/2023. — _art. 37 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 1 l. 107/2015: Corte cost. n. 284/2016 ha dichiarato «l'illegittimita' costituzionale "dell' art. 1, comma 153, della legge n. 107 del 2015 , nella parte in cui non prevede che il decreto del Ministro dell'istruzione che provvede alla ripartizione delle risorse sia adottato sentita la Conferenza unificata" e "dell'art. 1, comma 181, lettera e), n. 1.3), della legge n. 107 del 2015». Il testo si legge con questa regola. — _art. 1 l. 107/2015_ (ancora letterale trovata nel testo vigente)
+- art. 1 l. 107/2015: Corte cost. n. 251/2017 ha dichiarato «l'illegittimita' costituzionale del presente articolo, comma 110, ultimo periodo». L'articolo non si applica. — _art. 1 l. 107/2015_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Prescrizione: i crediti retributivi, come tutto ciò che si paga periodicamente ad anno o in termini più brevi, si prescrivono in cinque anni da ciascuna scadenza; nessuna decadenza per il ricorso. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
@@ -141,3 +143,4 @@
 - r14 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 14/2023, pronuncia:CdS GIURISDIZIONALE - ROMA|202508913/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601831/2026, pronuncia:Corte di Cassazione — civile|7556/2026, prassi:Agenzia delle Entrate|Circolare 13/2019, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2
 - r15 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202508913/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601831/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202603418/2026
 - r16 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

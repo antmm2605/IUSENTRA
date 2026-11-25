@@ -1,7 +1,7 @@
 # Sentenza di proscioglimento
 
-- ID: `ist-cpp-sentenza-di-proscioglimento` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-di-proscioglimento` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.p., art. 530 c.p.p., art. 531 c.p.p., art. 532 c.p.p..
 
@@ -21,13 +21,13 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se l'azione penale non doveva essere iniziata o non deve essere proseguita, il giudice pronuncia sentenza di non doversi procedere indicandone la causa nel dispositivo. — _art. 529 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il giudice provvede nello stesso modo quando la prova dell'esistenza di una condizione di procedibilità è insufficiente o contraddittoria. — _art. 529 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,16 +50,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 48/2024, Corte costituzionale, n. 25/2015, Corte di Cassazione — penale, sez. 7, n. 39722/2026, Corte costituzionale, n. 21/2026, Corte costituzionale, n. 101/2025, Corte costituzionale, n. 151/2023.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 529 c.p.p. (Sentenza di non doversi procedere) — testo vigente, aggiornamento archivio n.d., versione `b81dcc3bc77d83bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art529
 - art. 530 c.p.p. (Sentenza di assoluzione) — testo vigente, aggiornamento archivio n.d., versione `d2e827c27e234fbf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art530
 - art. 531 c.p.p. (Dichiarazione di estinzione del reato) — testo vigente, aggiornamento archivio n.d., versione `c150a16f9c6265e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art531
 - art. 532 c.p.p. (Provvedimenti sulle misure cautelari personali) — testo vigente, aggiornamento archivio n.d., versione `3e776af505da4549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art532
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 5, n. 34571/2026 (testo integrale) — versione `1175f166a1cba8e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026534571S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 40362/2026 (testo integrale) — versione `9bfaee96cf42953d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540362S&rows=1&wt=json
 - Corte costituzionale, n. 50/2026 (testo integrale) — versione `cc1:8ec4baf04337` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/50
@@ -68,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|25/2015, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — penale|39722/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:173, norma:cpp:4

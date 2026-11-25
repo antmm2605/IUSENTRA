@@ -1,7 +1,7 @@
 # Disposizioni generali. Cooperative a mutualità prevalente
 
-- ID: `ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2511 c.c., art. 2512 c.c., art. 2513 c.c., art. 2514 c.c..
 
@@ -11,6 +11,7 @@
 - «La cooperativa lavora ormai quasi solo con clienti esterni e non con i soci.»
 
 ## Presupposti
+- Le cooperative regolate dalle leggi speciali sono soggette alle disposizioni del presente titolo, in quanto compatibili. — _art. 2520 c.c._ (ancora letterale trovata nel testo vigente)
 - Le cooperative sono società a capitale variabile con scopo mutualistico iscritte presso l'albo delle società cooperative di cui all'articolo 2512, secondo comma, e all'articolo 223- sexiesdecies delle disposizioni per l'attuazione del presente codice . — _art. 2511 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono società cooperative a mutualità prevalente, in ragione del tipo di scambio mutualistico, quelle che: 1) svolgono la loro attività prevalentemente in favore dei soci, consumatori o utenti di beni o servizi; 2) si avvalgono prevalentemente, nello svolgimento della loro attività, delle prestazioni lavorative dei soci; 3) si avvalgono prevalentemente, nello svolgimento della loro attività, degli apporti di beni o servizi da parte dei soci. — _art. 2512 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Gli amministratori e i sindaci documentano la condizione di prevalenza di cui al precedente articolo nella nota integrativa al bilancio, evidenziando contabilmente i seguenti parametri: a) i ricavi dalle vendite dei beni e dalle prestazioni di servizi verso i soci sono superiori al cinquanta per cento del totale dei ricavi delle vendite e delle prestazioni ai sensi dell'articolo 2425, primo comma, punto A1; b) il costo del lavoro dei soci è superiore al cinquanta per cento del totale del costo del lavoro di cui all'articolo 2425, primo comma, punto B9 computate le altre forme di lavoro inerenti lo scopo mutualistico ; c) il costo della produzione per servizi ricevuti dai soci ovvero per beni conferiti dai soci è rispettivamente superiore al cinquanta per cento del totale dei costi dei servizi di cui all'articolo 2425, primo comma, punto B7, ovvero al costo delle merci o materie prime acq — _art. 2513 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,17 +22,13 @@
 - Le disposizioni del presente titolo non si applicano agli enti mutualistici diversi dalle società. — _art. 2517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- Alla tutela giurisdizionale dei diritti provvede l'autorità giudiziaria su domanda di parte. — _art. 2907 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 6927/2026, Corte di Cassazione — civile, sez. 1, n. 27771/2025, Corte di Cassazione — civile, sez. 1, n. 14722/2026, Corte di Cassazione — civile, sez. 1, n. 21882/2025.
 
 ## Fonti con versione
@@ -69,15 +66,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2518 c.c. (Responsabilità per le obbligazioni sociali) — testo vigente, aggiornamento archivio n.d., versione `ddcb0facc86afaac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2518
 - art. 2519 c.c. (Norme applicabili) — testo vigente, aggiornamento archivio n.d., versione `adabc680a93601df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2519
 - art. 2520 c.c. (Leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `c08df4245eb6a15c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2520
-- art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte costituzionale, n. 93/2022 (testo integrale) — versione `cc1:91c39f7a4723` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/93
 - Corte di Cassazione — civile, sez. 5, n. 34631/2025 (testo integrale) — versione `25e601c879619874` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025534631O&rows=1&wt=json
 - Corte costituzionale, n. 116/2025 (testo integrale) — versione `cc1:5cd2c6648df3` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/116
@@ -92,3 +81,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27771/2025
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|116/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9

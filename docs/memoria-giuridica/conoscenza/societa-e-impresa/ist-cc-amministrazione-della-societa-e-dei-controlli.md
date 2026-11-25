@@ -1,7 +1,7 @@
 # Amministrazione della società e dei controlli
 
-- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2475 c.c., art. 2475-bis c.c., art. 2475-ter c.c., art. 2476 c.c..
 
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12159/2026, Corte di Cassazione — civile, sez. 1, n. 7117/2026, Corte di Cassazione — civile, sez. 3, n. 24244/2026, Corte di Cassazione — civile, sez. 5, n. 16782/2026, Corte di Cassazione — civile, sez. 1, n. 28117/2026, Corte costituzionale, n. 481/2005.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2475 c.c. (Amministrazione della società) — testo vigente, aggiornamento archivio n.d., versione `b88258fb61cdbbfc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2475
@@ -83,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|1390/2026, pronuncia:Corte di Cassazione — civile|12159/2026, pronuncia:Corte di Cassazione — civile|16782/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|116/2014, pronuncia:Corte di Cassazione — civile|15798/2026, pronuncia:Corte di Cassazione — civile|24244/2026, pronuncia:Corte di Cassazione — civile|7117/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Pignoramento presso terzi
 
-- ID: `ist-pignoramento-terzi` · materia: esecuzione · revisione 10 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-pignoramento-terzi` · materia: esecuzione · revisione 11 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento presso terzi notificato al terzo e al debitore, con citazione davanti al giudice dell'esecuzione; Tribunale del luogo di residenza, domicilio, dimora o sede del debitore.
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38849/2026, pronuncia:Corte costituzionale|393/2008
 - r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

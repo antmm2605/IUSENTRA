@@ -1,7 +1,7 @@
 # Presunzione di paternità
 
-- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 231 c.c., art. 232 c.c., art. 234 c.c..
 
@@ -24,10 +24,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Possono analogamente provare il concepimento durante la convivenza quando il figlio sia nato dopo i trecento giorni dalla pronuncia di separazione giudiziale, o dalla omologazione di separazione consensuale, ovvero dalla data di comparizione dei coniugi avanti al giudice quando gli stessi sono stati autorizzati a vivere separatamente nelle more del giudizio di separazione o dei giudizi previsti nel comma precedente. In ogni caso il figlio può provare di essere stato concepito durante il matrimonio. — _art. 234 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,17 +47,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 4/2011, Corte di Cassazione — civile, sez. 2, n. 10685/2026, Corte di Cassazione — civile, sez. 3, n. 13614/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 231 c.c. (Paternità del marito) — testo vigente, aggiornamento archivio n.d., versione `9e0411455f524eee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art231
 - art. 232 c.c. () — testo vigente, aggiornamento archivio n.d., versione `f407840c52442dc4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art232
 - art. 234 c.c. () — testo vigente, aggiornamento archivio n.d., versione `c762cbf428a9f8c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art234
-- art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 155/2025 (testo integrale) — versione `cc1:b5e4bf1e88c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/155
 - Corte costituzionale, n. 162/2014 (testo integrale) — versione `cc1:b3f8d7eea121` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/162
 
@@ -65,3 +62,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|4/2011, pronuncia:Corte di Cassazione — civile|10685/2026, pronuncia:Corte di Cassazione — civile|13614/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12

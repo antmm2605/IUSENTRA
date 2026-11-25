@@ -1,7 +1,7 @@
 # Principi
 
-- ID: `ist-privacy-principi` · materia: privacy · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-principi` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-ter d.lgs. 196/2003, art. 2-quater d.lgs. 196/2003, art. 2-quinquies d.lgs. 196/2003, art. 2-sexies d.lgs. 196/2003.
 
@@ -22,11 +22,10 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale, assunte sommarie informazioni, sentito il commissario giudiziale e, se lo ritiene opportuno, sentiti senza formalità i principali creditori, decide in camera di consiglio con decreto motivato entro dieci giorni dal deposito dell'istanza di autorizzazione. — _art. 99 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- l'interessato può proporre reclamo al Garante o ricorso dinanzi all'autorità giudiziaria. — _art. 140-bis d.lgs. 196/2003_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Conclusa la fase delle consultazioni, le regole deontologiche sono approvate dal Garante ai sensi dell'articolo 154-bis, comma 1, lettera b), pubblicate nella Gazzetta Ufficiale della Repubblica italiana e, con decreto del Ministro della giustizia, sono riportate nell'allegato A del presente codice. — _art. 2-quater d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 15625/2026.
 
 ## Fonti con versione
@@ -65,9 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2-octies d.lgs. 196/2003 (Principi relativi al trattamento di dati relativi a condanne penali e reati) — testo vigente, aggiornamento archivio 21/11/2026, versione `07b663a800d1f92f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2octies
 - art. 2-novies d.lgs. 196/2003 (Trattamenti disciplinati dalla Presidenza della Repubblica, dalla Camera dei deputati, dal Senato della Repubblica e dalla Corte costituzionale) — testo vigente, aggiornamento archivio 21/11/2026, versione `21ce1aa7e0192a53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2novies
 - art. 2-decies d.lgs. 196/2003 (Inutilizzabilità dei dati) — testo vigente, aggiornamento archivio 21/11/2026, versione `9bbaaeb778873aaf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2decies
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 140-bis d.lgs. 196/2003 (Forme alternative di tutela) — testo vigente, aggiornamento archivio 21/11/2026, versione `f7e80cf5e516308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art140bis
+- art. 99 d.lgs. 14/2019 (CCII) (Finanziamenti prededucibili autorizzati prima dell'omologazione del concordato preventivo) — testo vigente, aggiornamento archivio 21/11/2026, versione `9e7918becb9db46b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art99
 - Corte di Cassazione — civile, sez. 2, n. 15626/2026 (testo integrale) — versione `62fe34b747aa38cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215626S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 6067/2025 (testo integrale) — versione `b5649ecbefd3c19e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025106067O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 15625/2026 (testo integrale) — versione `b7f64dcfebf8051c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215625S&rows=1&wt=json
@@ -78,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15625/2026, pronuncia:Corte di Cassazione — civile|15626/2026, pronuncia:Corte di Cassazione — civile|34152/2024, pronuncia:Corte di Cassazione — civile|6067/2025
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:99, norma:cc:2934, norma:cc:2946, norma:privacy:140bis

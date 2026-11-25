@@ -1,6 +1,6 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..
@@ -12,6 +12,7 @@
 - «Voglio accettare l'eredità senza rischiare di pagare i debiti con i miei soldi.»
 
 ## Presupposti
+- L'effetto del beneficio d'inventario consiste nel tener distinto il patrimonio del defunto da quello dell'erede. — _art. 490 c.c._ (ancora letterale trovata nel testo vigente)
 - La dichiarazione deve essere preceduta o seguita dall'inventario, nelle forme prescritte dal codice di procedura civile . Se l'inventario è fatto prima della dichiarazione, nel registro deve pure menzionarsi la data in cui esso è stato compiuto. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Durante i termini stabiliti dall'articolo precedente per fare l'inventario e per deliberare, il chiamato, oltre che esercitare i poteri indicati nell'art. 460, può stare in giudizio come convenuto per rappresentare l'eredità. — _art. 486 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non compare, l'autorità giudiziaria nomina un curatore all'eredità affinché la rappresenti in giudizio. — _art. 486 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -103,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024, pronuncia:Corte di Cassazione — civile|21468/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

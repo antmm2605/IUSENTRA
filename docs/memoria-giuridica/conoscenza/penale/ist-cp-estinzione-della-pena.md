@@ -1,6 +1,6 @@
 # Estinzione della pena
 
-- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 171 c.p., art. 172 c.p., art. 173 c.p., art. 174 c.p..
@@ -11,6 +11,7 @@
 - «Mio padre è stato condannato e vorremmo chiedere la grazia per motivi di salute.»
 
 ## Presupposti
+- Se, congiuntamente alla pena dell'arresto, è inflitta la pena dell'ammenda, per l'estinzione dell'una e dell'altra pena si ha riguardo soltanto al decorso del termine stabilito per l'arresto. — _art. 173 c.p._ (ancora letterale trovata nel testo vigente)
 - La morte del reo, avvenuta dopo la condanna, estingue la pena. — _art. 171 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando, congiuntamente alla pena della reclusione, è inflitta la pena della multa, per l'estinzione dell'una e dell'altra pena si ha riguardo soltanto al decorso del tempo stabilito per la reclusione. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di concorso di reati si ha riguardo, per l'estinzione della pena, a ciascuno di essi, anche se le pene sono state inflitte con la medesima sentenza. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,6 +22,12 @@
 - Non estingue le pene accessorie, salvo che il decreto disponga diversamente, e neppure gli altri effetti penali della condanna. — _art. 174 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se si tratta di recidivo, nei casi preveduti dai capoversi dell'articolo 99, il condannato, per essere ammesso alla liberazione condizionale, deve avere scontato almeno quattro anni di pena e non meno di tre quarti della pena inflittagli. Il condannato all'ergastolo può essere ammesso alla liberazione condizionale quando abbia scontato almeno ventisei anni di pena . La concessione della liberazione condizionale è subordinata all'adempimento delle obbligazioni civili derivanti dal reato, salvo che il condannato dimostri di trovarsi nell'impossibilità di adempierle. — _art. 176 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La riabilitazione estingue le pene accessorie ed ogni altro effetto penale della condanna, salvo che la legge disponga altrimenti. — _art. 178 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 175 c.p.: Corte cost. n. 225/1975 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo nella parte che esclude possano concedersi ulteriori non menzioni di condanne nel certificato del casellario giudiziale spedito a richiesta di privati, nel caso di condanne per reati anteriormente commessi a pene che, cumulate con quelle gia' irrogate, non superino i limiti di applicabilita' del beneficio». Il testo si legge con questa regola. — _art. 175 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 175 c.p.: Corte cost. n. 155/1984 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo nella parte in cui esclude che possano concedersi ulteriori non menzioni di condanne nel certificato del casellario giudiziale spedito a richiesta di privati, nel caso di condanne, per reati anteriormente commessi, a pene che, cumulate con quelle gia' irrogate, non superino i limiti di applicabilita' del beneficio». Il testo si legge con questa regola. — _art. 175 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 175 c.p.: Corte cost. n. 304/1988 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo nella parte in cui prevede che la non menzione nel certificato del casellario giudiziale di condanna a sola pena pecuniaria possa essere ordinata dal giudice quando non sia superiore a un milione, anziche' a somma pari a quella risultante dal ragguaglio della pena detentiva di anni due, a norma dell' art. 135 cod. pen». Il testo si legge con questa regola. — _art. 175 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 177 c.p.: Corte cost. n. 282/1989 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo nella parte in cui, nel caso di revoca della liberazione condizionale, non consente al Tribunale di sorveglianza di determinare la pena detentiva ancora da espiare, tenendo conto del tempo trascorso in liberta' condizionale nonche' delle restrizioni di liberta' subite dal condannato e del suo comportamento durante tale periodo». Il testo si legge con questa regola. — _art. 177 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 177 c.p.: Corte cost. n. 161/1997 ha dichiarato «l'illegittimita' costituzionale dell'ultimo periodo del primo comma del presente articolo nella parte in cui non prevede che il condannato alla pena dell'ergastolo, cui sia stata revocata la liberazione condizionale, possa essere nuovamente ammesso a fruire del beneficio ove ne sussistano i relativi presupposti». Il testo si legge con questa regola. — _art. 177 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 177 c.p.: Corte cost. n. 418/1998 ha dichiarato «l'illegittimita' costituzionale del primo comma del presente articolo nella parte in cui prevede la revoca della liberazione condizionale nel caso di condanna per qualsiasi delitto o contravvenzione della stessa indole, anziche' stabilire che la liberazione condizionale e' revocata se la condotta del soggetto, in relazione alla condanna subita, appare incompatibile con il mantenimento del beneficio». Il testo si legge con questa regola. — _art. 177 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La pena della reclusione si estingue col decorso di un tempo pari al doppio della pena inflitta e, in ogni caso, non superiore a trenta e non inferiore a dieci anni. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +41,7 @@
 - La riabilitazione non può essere conceduta quando il condannato: 1° sia stato sottoposto a misura di sicurezza, tranne che si tratti di espulsione dello straniero dallo Stato ovvero di confisca, e il provvedimento non sia stato revocato; 2° non abbia adempiuto le obbligazioni civili derivanti dal reato, salvo che dimostri di trovarsi nella impossibilità di adempierle. La riabilitazione concessa a norma dei commi precedenti non produce effetti sulle pene accessorie perpetue. — _art. 179 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -87,3 +94,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|39/2001, pronuncia:Corte di Cassazione — penale|33296/2026, pronuncia:Corte di Cassazione — penale|39796/2026, pronuncia:Corte costituzionale|280/1987, pronuncia:Corte di Cassazione — penale|33372/2024, pronuncia:Corte di Cassazione — penale|40610/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

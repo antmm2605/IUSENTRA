@@ -1,6 +1,6 @@
 # Giurisdizione amministrativa
 
-- ID: `ist-cpa-giurisdizione-amministrativa` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpa-giurisdizione-amministrativa` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 c.p.a., art. 8 c.p.a., art. 9 c.p.a., art. 10 c.p.a..
@@ -85,3 +85,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604828/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605897/2026, pronuncia:Corte costituzionale|19/2016, pronuncia:Corte costituzionale|16/2023, pronuncia:Corte di Cassazione — civile|25318/2026, pronuncia:Corte di Cassazione — civile|29466/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605897/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

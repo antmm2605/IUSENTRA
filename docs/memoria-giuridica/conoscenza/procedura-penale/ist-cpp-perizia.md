@@ -1,7 +1,7 @@
 # Perizia
 
-- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 c.p.p., art. 221 c.p.p., art. 222 c.p.p., art. 223 c.p.p..
 
@@ -11,6 +11,7 @@
 - «Il perito nominato aveva già lavorato per la controparte: posso oppormi?»
 
 ## Presupposti
+- Salvo quanto previsto ai fini dell'esecuzione della pena o della misura di sicurezza, non sono ammesse perizie per stabilire l'abitualità o la professionalità nel reato, la tendenza a delinquere, il carattere e la personalità dell'imputato e in genere le qualità psichiche indipendenti da cause patologiche. — _art. 220 c.p.p._ (ancora letterale trovata nel testo vigente)
 - La perizia è ammessa quando occorre svolgere indagini o acquisire dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche. — _art. 220 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice nomina il perito scegliendolo tra gli iscritti negli appositi albi o tra persone fornite di particolare competenza nella specifica disciplina. — _art. 221 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la perizia è dichiarata nulla, il giudice cura, ove possibile, che il nuovo incarico sia affidato ad altro perito. — _art. 221 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -22,6 +23,7 @@
 - Il perito può essere ricusato dalle parti nei casi previsti dall'articolo 36 a eccezione di quello previsto dal comma 1 lettera h) del medesimo articolo. — _art. 223 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, sentito il perito, provvede con ordinanza alla sua sostituzione, salvo che il ritardo o l'inadempimento sia dipeso da cause a lui non imputabili. — _art. 231 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Qualora, successivamente alla nomina del consulente tecnico, sia disposta perizia, ai consulenti tecnici già nominati sono riconosciuti i diritti e le facoltà previsti dall'articolo 230, salvo il limite previsto dall'articolo 225 comma 1. — _art. 233 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 224 c.p.p.: Corte cost. n. 238/1996 ha dichiarato «l'illegittimita' costituzionale dell' art. 224, comma 2, del codice di procedura penale nella parte in cui consente che il giudice, nell'ambito delle operazioni peritali, disponga misure che comunque incidano sulla liberta' personale dell'indagato o dell'imputato o di terzi, al di fuori di quelle specificamente previste nei "casi" e nei "modi" dalla legge». Il testo si legge con questa regola. — _art. 224 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Quando non ritiene di concedere il termine, il giudice provvede alla sostituzione del perito; altrimenti fissa la data, non oltre novanta giorni, nella quale il perito stesso dovrà rispondere ai quesiti e dispone perché ne venga data comunicazione alle parti e ai consulenti tecnici. — _art. 227 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +36,7 @@
 - Se, per la complessità dei quesiti, il perito non ritiene di poter dare immediata risposta, può chiedere un termine al giudice. — _art. 227 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Quando si procede per delitto non colposo, consumato o tentato, per il quale la legge stabilisce la pena dell'ergastolo o della reclusione superiore nel massimo a tre anni , per i delitti di cui agli articoli 589-bis e 590-bis del codice penale e negli altri casi espressamente previsti dalla legge, se per l'esecuzione della perizia è necessario compiere atti idonei ad incidere sulla libertà personale, quali il prelievo di capelli, di peli o di mucosa del cavo orale su persone viventi ai fini della determinazione del profilo del DNA o accertamenti medici, e non vi è il consenso della persona da sottoporre all'esame del perito, il giudice, anche d'ufficio, ne dispone con ordinanza motivata l'esecuzione coattiva, se essa risulta assolutamente indispensabile per la prova dei fatti. — _art. 224-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,7 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 190/1974, Corte di Cassazione — penale, sez. 3, n. 8789/2026, Corte costituzionale, n. 69/2021, Corte costituzionale, n. 217/1974, Corte costituzionale, n. 91/1975, Corte di Cassazione — penale, sez. 6, n. 29131/2026.
 
 ## Fonti con versione
@@ -78,7 +80,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 231 c.p.p. (Sostituzione del perito) — testo vigente, aggiornamento archivio n.d., versione `81abb1ecd754edd2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art231
 - art. 232 c.p.p. (Liquidazione del compenso al perito) — testo vigente, aggiornamento archivio n.d., versione `9fad7d3f905ed33b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art232
 - art. 233 c.p.p. (Consulenza tecnica fuori dei casi di perizia) — testo vigente, aggiornamento archivio n.d., versione `fe820175d9866125` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art233
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 4, n. 312/2026 (testo integrale) — versione `09be9153793e5caa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026400312S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 36100/2026 (testo integrale) — versione `8919570185e64229` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636100S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 35628/2026 (testo integrale) — versione `f4d68ecb4937c72f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026335628S&rows=1&wt=json
@@ -92,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|65/1974, pronuncia:Corte di Cassazione — penale|37149/2025
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37149/2025, pronuncia:Corte costituzionale|65/1974
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

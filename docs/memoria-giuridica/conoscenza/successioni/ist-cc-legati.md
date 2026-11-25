@@ -1,7 +1,7 @@
 # Legati
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-legati` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..
 
@@ -12,6 +12,7 @@
 - «Il legatario non dice se vuole il quadro lasciato in testamento e noi eredi non possiamo dividere.»
 
 ## Presupposti
+- Il legato a favore di uno dei coeredi e a carico di tutta l'eredità si considera come legato per l'intero ammontare. — _art. 661 c.c._ (ancora letterale trovata nel testo vigente)
 - Il legato si acquista senza bisogno di accettazione, salva la facoltà di rinunziare. — _art. 649 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando oggetto del legato è la proprietà di una cosa determinata o altro diritto appartenente al testatore, la proprietà o il diritto si trasmette dal testatore al legatario al momento della morte del testatore. — _art. 649 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il legatario però deve domandare all'onerato il possesso della cosa legata, anche quando ne è stato espressamente dispensato dal testatore. — _art. 649 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,9 +37,7 @@
 - Questi è obbligato a dare cose di qualità non inferiore alla media; ma se nel patrimonio ereditario vi è una sola delle cose appartenenti al genere indicato, l'onerato non ha facoltà né può essere obbligato a prestarne un'altra, salvo espressa disposizione contraria del testatore. — _art. 664 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Se il testatore, senza fare menzione del debito, fa un legato al suo creditore, il legato non si presume fatto per soddisfare il legatario del suo credito. — _art. 659 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -92,11 +91,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 671 c.c. (Legati e oneri a carico del legatario) — testo vigente, aggiornamento archivio n.d., versione `64daa75c97c7d6d6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art671
 - art. 672 c.c. (Spese per la prestazione del legato) — testo vigente, aggiornamento archivio n.d., versione `4c7eb0fca12759bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art672
 - art. 673 c.c. (Perimento della cosa legata. Impossibilità della prestazione) — testo vigente, aggiornamento archivio n.d., versione `71d4902173803d90` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art673
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - Corte di Cassazione — civile, sez. 2, n. 18000/2026 (testo integrale) — versione `03b3a7a368680b0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218000S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 6, n. 32267/2022 (testo integrale) — versione `1aa06f38cc98af7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022632267O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28962/2023 (testo integrale) — versione `a4593b9b23f5669a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023228962S&rows=1&wt=json
@@ -109,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|32593/2025, pronuncia:Corte di Cassazione — civile|16593/2026, pronuncia:Corte di Cassazione — civile|24584/2026, pronuncia:Corte di Cassazione — civile|8969/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9

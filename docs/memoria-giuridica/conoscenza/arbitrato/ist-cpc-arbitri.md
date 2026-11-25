@@ -1,6 +1,6 @@
 # Arbitri
 
-- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c..
@@ -11,6 +11,7 @@
 - «Uno degli arbitri si è dimesso a metà procedimento e non sappiamo chi lo sostituisce.»
 
 ## Presupposti
+- Nei casi di responsabilità dell'arbitro il corrispettivo e il rimborso delle spese non gli sono dovuti o, nel caso di nullità parziale del lodo, sono soggetti a riduzione. — _art. 813-ter c.p.c._ (ancora letterale trovata nel testo vigente)
 - Gli arbitri possono essere uno o più, purché in numero dispari. — _art. 809 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso d'indicazione di un numero pari di arbitri, un ulteriore arbitro, se le parti non hanno diversamente convenuto, è nominato dal presidente del tribunale nei modi previsti dall'articolo 810. — _art. 809 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando a norma della convenzione d'arbitrato gli arbitri devono essere nominati dalle parti, ciascuna, di esse, con atto notificato per iscritto, rende noto all'altra l'arbitro o gli arbitri che essa nomina, con invito a procedere alla designazione dei propri. — _art. 810 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -92,3 +93,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|204/1982, pronuncia:Corte di Cassazione — civile|23444/2025, pronuncia:Corte di Cassazione — civile|15888/2026, pronuncia:Corte di Cassazione — civile|5198/2025
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12689/2022, pronuncia:Corte di Cassazione — civile|23444/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

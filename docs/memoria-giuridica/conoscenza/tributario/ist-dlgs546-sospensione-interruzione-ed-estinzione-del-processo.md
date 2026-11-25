@@ -1,7 +1,7 @@
 # Sospensione, interruzione ed estinzione del processo
 
-- ID: `ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 d.lgs. 546/1992, art. 40 d.lgs. 546/1992, art. 41 d.lgs. 546/1992, art. 42 d.lgs. 546/1992.
 
@@ -28,6 +28,7 @@
 - Dal 1° gennaio 2027 la disciplina dell'art. 44 d.lgs. 546/1992 è ripresa dall'art. 93 d.lgs. 175/2024 (TU giustizia tributaria) («Estinzione del processo per rinuncia al ricorso»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 93 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 45 d.lgs. 546/1992 è ripresa dall'art. 94 d.lgs. 175/2024 (TU giustizia tributaria) («Estinzione del processo per inattività delle parti»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 94 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 46 d.lgs. 546/1992 è ripresa dall'art. 95 d.lgs. 175/2024 (TU giustizia tributaria) («Estinzione del giudizio per cessazione della materia del contendere»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 95 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 46 d.lgs. 546/1992: Corte cost. n. 274/2005 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo "nella parte in cui si riferisce alle ipotesi di cessazione della materia del contendere diverse dai casi di definizione delle pendenze tributarie previsti dalla legge». Il testo si legge con questa regola. — _art. 46 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se uno degli eventi di cui al comma 1 si avvera dopo l'ultimo giorno per il deposito di memorie in caso di trattazione della controversia in camera di consiglio o dopo la chiusura della discussione in pubblica udienza, esso non produce effetto a meno che non sia pronunciata sentenza e il processo prosegua davanti al giudice adito. — _art. 40 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -37,10 +38,10 @@
 - Se entro sei mesi da quando è stata dichiarata l'interruzione del processo la parte colpita dall'evento o i suoi successori o qualsiasi altra parte presentano istanza di trattazione al presidente di sezione della commissione, quest'ultimo provvede a norma del comma precedente. — _art. 43 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il ricorso può essere proposto avverso. — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Appartengono alla giurisdizione tributaria tutte le controversie aventi ad oggetto i tributi di ogni genere e specie comunque denominati. — _art. 2 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -72,10 +73,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 46 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 274/2005); il testo va letto con le pronunce della Corte.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte di Cassazione — civile, sez. 5, n. 29312/2026, Corte di Cassazione — civile, sez. 5, n. 26021/2026, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 5, n. 25251/2026, Corte di Cassazione — civile, sez. 5, n. 22745/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 29576/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 39 d.lgs. 546/1992 (Sospensione del processo) — testo vigente, aggiornamento archivio 21/11/2026, versione `56b5ddea080c43c2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art39
@@ -95,8 +97,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 93 d.lgs. 175/2024 (TU giustizia tributaria) (Estinzione del processo per rinuncia al ricorso) — testo vigente, aggiornamento archivio 24/11/2026, versione `4083d56acad68ab5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art93
 - art. 94 d.lgs. 175/2024 (TU giustizia tributaria) (Estinzione del processo per inattività delle parti) — testo vigente, aggiornamento archivio 24/11/2026, versione `a1394476942b6ba2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art94
 - art. 95 d.lgs. 175/2024 (TU giustizia tributaria) (Estinzione del giudizio per cessazione della materia del contendere) — testo vigente, aggiornamento archivio 24/11/2026, versione `7be00ac9b2272141` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art95
-- art. 19 d.lgs. 546/1992 (Atti impugnabili e oggetto del ricorso) — testo vigente, aggiornamento archivio 21/11/2026, versione `96a6e88003c62a98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art19
-- art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
 - Corte costituzionale, n. 304/2011 (testo integrale) — versione `cc1:671da9208716` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/304
 - Corte costituzionale, n. 335/2010 (testo integrale) — versione `cc1:826607822fa3` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/335
 - Corte di Cassazione — civile, sez. 5, n. 18351/2026 (testo integrale) — versione `5966a7bf95c62704` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518351O&rows=1&wt=json
@@ -113,3 +113,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 41/2008, pronuncia:Corte costituzionale|141/2022, pronuncia:Corte costituzionale|304/2011, pronuncia:Corte di Cassazione — civile|28508/2026, pronuncia:Corte di Cassazione — civile|22745/2026, pronuncia:Corte di Cassazione — civile|26021/2026, pronuncia:Corte di Cassazione — civile|29312/2026, pronuncia:Corte di Cassazione — civile|29491/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19, norma:dlgs546:2

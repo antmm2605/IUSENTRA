@@ -1,6 +1,6 @@
 # Lodo
 
-- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 5 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 820 c.p.c., art. 821 c.p.c., art. 822 c.p.c., art. 823 c.p.c..
@@ -11,6 +11,7 @@
 - «Mi è stato comunicato il lodo, ma uno degli arbitri non l'ha firmato.»
 
 ## Presupposti
+- Ciascuna parte può chiedere agli arbitri entro un anno dalla comunicazione del lodo: a) di correggere nel testo del lodo omissioni o errori materiali o di calcolo, anche se hanno determinato una divergenza fra i diversi originali del lodo pure se relativa alla sottoscrizione degli arbitri; b) di integrare il lodo con uno degli elementi indicati nell'articolo 823, numeri 1), 2), 3), 4). — _art. 826 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Le parti possono, con la convenzione di arbitrato o con accordo anteriore all'accettazione degli arbitri, fissare un termine per la pronuncia del lodo. — _art. 820 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il lodo è deliberato a maggioranza di voti con la partecipazione di tutti gli arbitri ed è quindi redatto per iscritto. — _art. 823 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La sottoscrizione della maggioranza degli arbitri è sufficiente, se accompagnata dalla dichiarazione che esso è stato deliberato con la partecipazione di tutti e che gli altri non hanno voluto o non hanno potuto sottoscriverlo; 8) la data delle sottoscrizioni. — _art. 823 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|5951/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31350/2022, pronuncia:Corte di Cassazione — civile|20307/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Giudizio di rinvio
 
-- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.c., art. 393 c.p.c., art. 394 c.p.c..
 
@@ -21,7 +21,7 @@
 - La riassunzione della causa davanti al giudice di rinvio può essere fatta da ciascuna delle parti non oltre tre mesi dalla pubblicazione della sentenza della corte di cassazione. — _art. 392 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Se la riassunzione non avviene entro il termine di cui all'articolo precedente, o si avvera successivamente a essa una causa di estinzione del giudizio di rinvio, l'intero processo si estingue; ma la sentenza della corte di cassazione conserva il suo effetto vincolante anche nel nuovo processo che sia instaurato con la riproposizione della domanda. — _art. 393 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -46,14 +46,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28550/2026, Corte di Cassazione — civile, sez. 3, n. 28539/2026, Corte di Cassazione — civile, sez. L, n. 29067/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 392 c.p.c. (Riassunzione della causa) — testo vigente, aggiornamento archivio n.d., versione `935e0692a8b4ebfd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art392
 - art. 393 c.p.c. (Estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `f9e190aac24e3c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art393
 - art. 394 c.p.c. (Procedimento in sede di rinvio) — testo vigente, aggiornamento archivio n.d., versione `745acf055eeeaa22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art394
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte di Cassazione — civile, sez. 5, n. 28434/2026 (testo integrale) — versione `33637636b4438dd0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528434O&rows=1&wt=json
 - Corte costituzionale, n. 299/1987 (testo integrale) — versione `cc1:81c1495a8ef8` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/299
 - Corte di Cassazione — civile, sez. 1, n. 28500/2026 (testo integrale) — versione `8fff1e781fb8b00d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128500I&rows=1&wt=json
@@ -64,3 +64,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28539/2026, pronuncia:Corte di Cassazione — civile|28550/2026, pronuncia:Corte di Cassazione — civile|29067/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323

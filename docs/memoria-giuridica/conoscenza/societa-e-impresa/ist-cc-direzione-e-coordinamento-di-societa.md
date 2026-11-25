@@ -1,7 +1,7 @@
 # Direzione e coordinamento di società
 
-- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2497 c.c., art. 2497-bis c.c., art. 2497-ter c.c., art. 2497-quater c.c..
 
@@ -11,6 +11,7 @@
 - «Sono creditore di una società del gruppo svuotata dalla controllante.»
 
 ## Presupposti
+- È istituita presso il registro delle imprese apposita sezione nella quale sono indicate le società o gli enti che esercitano attività di direzione e coordinamento e quelle che vi sono soggette. — _art. 2497-bis c.c._ (ancora letterale trovata nel testo vigente)
 - Le società o gli enti che, esercitando attività di direzione e coordinamento di società, agiscono nell'interesse imprenditoriale proprio o altrui in violazione dei principi di corretta gestione societaria e imprenditoriale delle società medesime, sono direttamente responsabili nei confronti dei soci di queste per il pregiudizio arrecato alla redditività ed al valore della partecipazione sociale, nonché nei confronti dei creditori sociali per la lesione cagionata all'integrità del patrimonio della società. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non vi è responsabilità quando il danno risulta mancante alla luce del risultato complessivo dell'attività di direzione e coordinamento ovvero integralmente eliminato anche a seguito di operazioni a ciò dirette. Risponde in solido chi abbia comunque preso parte al fatto lesivo e, nei limiti del vantaggio conseguito, chi ne abbia consapevolmente tratto beneficio. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La società deve indicare la società o l'ente alla cui attività di direzione e coordinamento è soggetta negli atti e nella corrispondenza, nonché mediante iscrizione, a cura degli amministratori, presso la sezione del registro delle imprese di cui al comma successivo. — _art. 2497-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,9 +22,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (ancora letterale trovata nel testo vigente)
+- In caso di eccezionale e motivata urgenza, il presidente del tribunale, omessa la convocazione della società convenuta, provvede sull'istanza con decreto motivato, che deve altresì contenere la designazione del giudice per la trattazione della causa di merito e la fissazione, davanti al giudice designato, entro quindici giorni, dell'udienza per la conferma, modifica o revoca dei provvedimenti emanati con il decreto, nonché la fissazione del termine per la notificazione alla controparte del ricorso e del decreto. — _art. 2378 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il socio ed il creditore sociale possono agire contro la società o l'ente che esercita l'attività di direzione e coordinamento, solo se non sono stati soddisfatti dalla società soggetta alla attività di direzione e coordinamento. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,9 +31,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il socio di società soggetta ad attività di direzione e coordinamento può recedere: a) quando la società o l'ente che esercita attività di direzione e coordinamento ha deliberato una trasformazione che implica il mutamento del suo scopo sociale, ovvero ha deliberato una modifica del suo oggetto sociale consentendo l'esercizio di attività che alterino in modo sensibile e diretto le condizioni economiche e patrimoniali della società soggetta ad attività di direzione e coordinamento; b) quando a favore del socio sia stata pronunciata, con decisione esecutiva, condanna di chi esercita attività di direzione e coordinamento ai sensi dell'articolo 2497; in tal caso il diritto di recesso può essere esercitato soltanto per l'intera partecipazione del socio; c) all'inizio ed alla cessazione dell'attività di direzione e coordinamento, quando non si tratta di una società con azioni quotate in mercat — _art. 2497-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -69,13 +68,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2497-sexies c.c. (Presunzioni) — testo vigente, aggiornamento archivio n.d., versione `d5b70e1f41b7d558` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2497sexies
 - art. 2497-septies c.c. (Coordinamento fra società) — testo vigente, aggiornamento archivio n.d., versione `1f4318de13a9641b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2497septies
 - art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
+- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 9906/2026 (testo integrale) — versione `482a4bb3c2c02243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509906S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 9907/2026 (testo integrale) — versione `9ad44d6f754272bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509907S&rows=1&wt=json
@@ -88,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2256/2024, pronuncia:Corte di Cassazione — civile|6922/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2629/2024, pronuncia:Corte di Cassazione — penale|38161/2026, pronuncia:Corte costituzionale|71/2008, pronuncia:Corte di Cassazione — civile|28140/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cpc:23, norma:cpc:409, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9

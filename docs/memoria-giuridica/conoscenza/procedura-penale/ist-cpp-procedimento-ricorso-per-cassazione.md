@@ -1,6 +1,6 @@
 # Procedimento (ricorso per cassazione)
 
-- ID: `ist-cpp-procedimento-ricorso-per-cassazione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cpp-procedimento-ricorso-per-cassazione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p.p., art. 611 c.p.p., art. 612 c.p.p., art. 613 c.p.p..
@@ -12,6 +12,7 @@
 - «Il ricorso verrà discusso in udienza pubblica o in camera di consiglio?»
 
 ## Presupposti
+- Il difensore è nominato per la proposizione del ricorso o successivamente; in mancanza di nomina il difensore è quello che ha assistito la parte nell'ultimo giudizio, purché abbia i requisiti indicati nel comma 1. — _art. 613 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il presidente della corte di cassazione, se rileva una causa di inammissibilità dei ricorsi, li assegna ad apposita sezione. — _art. 610 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente, su richiesta del procuratore generale, dei difensori delle parti o anche di ufficio, assegna il ricorso alle sezioni unite quando le questioni proposte sono di speciale importanza o quando occorre dirimere contrasti insorti tra le decisioni delle singole sezioni. — _art. 610 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente della corte, se si tratta delle sezioni unite, ovvero il presidente della sezione fissa la data per la trattazione del ricorso in udienza pubblica o in camera di consiglio e designa il relatore. — _art. 610 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -79,3 +80,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|39/2025, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38163/2026, pronuncia:Corte di Cassazione — penale|40449/2026, pronuncia:Corte di Cassazione — penale|40458/2026, pronuncia:Corte di Cassazione — penale|40713/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|186/2000, pronuncia:Corte di Cassazione — penale|40671/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

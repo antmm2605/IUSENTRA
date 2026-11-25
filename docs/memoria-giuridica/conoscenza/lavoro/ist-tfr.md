@@ -1,7 +1,7 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 18 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tfr` · materia: lavoro · revisione 19 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
 
@@ -29,6 +29,9 @@
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Rinunce e transazioni del lavoratore su diritti inderogabili: invalide, ma l'impugnazione va proposta, a pena di decadenza, entro sei mesi dalla cessazione del rapporto o dalla rinuncia o transazione successiva. — _art. 2113 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2120 c.c.: Corte cost. n. 75/1968 ha dichiarato «l'illegittimita' costituzionale dell'art. 2120, primo Comma, del Codice civile, nella parte in cui, nel caso di cessazione del contratto di lavoro a tempo indeterminato, esclude il diritto del prestatore di lavoro ad un'indennita' proporzionale agli anni di servizio, allorquando la cessazione stessa derivi dal licenziamento per colpa di lui o da dimissioni volontarie». Il testo si legge con questa regola. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2120 c.c.: Corte cost. n. 204/1971 ha dichiarato «l'illegittimita' costituzionale dell'art. 2120, comma primo, del codice civile nella parte in cui esclude che l'indennita' di anzianita' sia dovuta al prestatore di lavoro, il cui servizio abbia avuto una durata inferiore all'anno». Il testo si legge con questa regola. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2120 c.c.: Corte cost. n. 142/1991 ha dichiarato «l'illegittimita' costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilita' di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettivita'». Il testo si legge con questa regola. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -153,3 +156,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r16 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte costituzionale|186/2023, pronuncia:Corte costituzionale|200/2023, pronuncia:Corte costituzionale|54/2023
 - r17 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025
 - r18 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

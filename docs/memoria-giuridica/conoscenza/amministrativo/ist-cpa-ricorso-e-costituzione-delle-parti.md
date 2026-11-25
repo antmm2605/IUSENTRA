@@ -1,7 +1,7 @@
 # Ricorso e costituzione delle parti
 
-- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 c.p.a., art. 41 c.p.a., art. 42 c.p.a., art. 43 c.p.a..
 
@@ -21,6 +21,8 @@
 ## Eccezioni e tranelli
 - La costituzione degli intimati sana la nullità della notificazione del ricorso, salvi i diritti acquisiti anteriormente alla comparizione, nonché le irregolarità di cui al comma. — _art. 44 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo quanto previsto dall'ultimo periodo del comma 2, alla ripartizione di cui al presente articolo non si applica l'articolo 15. — _art. 47 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 44 c.p.a.: Corte cost. n. 132/2018 ha dichiarato «l'illegittimita' costituzionale dell' art. 44, comma 3, del decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell' articolo 44 della legge 18 giugno 2009, n. 69 , recante delega al governo per il riordino del processo amministrativo), limitatamente alle parole «salvi i diritti acquisiti anteriormente alla comparizione,»». Il testo si legge con questa regola. — _art. 44 c.p.a._ (ancora letterale trovata nel testo vigente)
+- art. 44 c.p.a.: Corte cost. n. 148/2021 ha dichiarato «l'illegittimita' costituzionale dell'art. 44, comma 4, dell'Allegato 1 ( codice del processo amministrativo ) al decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell' articolo 44 della legge 18 giugno 2009, n. 69 , recante delega al governo per il riordino del processo amministrativo), limitatamente alle parole «, se ritiene che l'esito negativo della notificazione dipenda da causa non imputabile al notificante,»». Il testo si legge con questa regola. — _art. 44 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Qualora sia proposta azione di annullamento il ricorso deve essere notificato, a pena di decadenza, alla pubblica amministrazione che ha emesso l'atto impugnato e ad almeno uno dei controinteressati che sia individuato nell'atto stesso entro il termine previsto dalla legge, decorrente dalla notificazione, comunicazione o piena conoscenza, ovvero, per gli atti di cui non sia richiesta la notificazione individuale, dal giorno in cui sia scaduto il termine della pubblicazione se questa sia prevista dalla legge o in base alla legge. — _art. 41 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -67,6 +69,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 19 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 800/2023, Corte di Cassazione — civile, sez. U, n. 116/2023, Corte di Cassazione — civile, sez. U, n. 1454/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 7065/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5914/2026, Corte costituzionale, n. 192/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 22924/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 40 c.p.a. (Contenuto del ricorso) — testo vigente, aggiornamento archivio 12/12/2025, versione `e1982396c8f29b56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art40
@@ -93,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604432/2026, pronuncia:Corte di Cassazione — civile|5839/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605914/2026, pronuncia:Corte di Cassazione — civile|1454/2022, pronuncia:Corte di Cassazione — civile|800/2023
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604432/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607065/2026, pronuncia:Corte di Cassazione — civile|116/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

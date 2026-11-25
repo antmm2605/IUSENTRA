@@ -1,7 +1,7 @@
 # Investigazioni difensive
 
-- ID: `ist-cpp-investigazioni-difensive` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-investigazioni-difensive` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 391-bis c.p.p., art. 391-ter c.p.p., art. 391-quater c.p.p., art. 391-quinquies c.p.p..
 
@@ -35,7 +35,7 @@
 - Negli altri casi di atti non ripetibili di cui al comma 2, il pubblico ministero, personalmente o mediante delega alla polizia giudiziaria, ha facoltà di assistervi. — _art. 391-decies c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -59,9 +59,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39567/2026, Corte costituzionale, n. 245/2005, Corte di Cassazione — penale, sez. 5, n. 30803/2026, Corte di Cassazione — penale, sez. 6, n. 47210/2021, Corte di Cassazione — penale, sez. 5, n. 36244/2022, Corte di Cassazione — penale, sez. 1, n. 2179/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 36696/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 391-bis c.p.p. (Colloquio, ricezione di dichiarazioni e assunzione di informazioni da parte del difensore) — testo vigente, aggiornamento archivio n.d., versione `c9cffdb5ea478cc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391bis
@@ -73,7 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 391-octies c.p.p. (Fascicolo del difensore) — testo vigente, aggiornamento archivio n.d., versione `0bf2a2ea6fd61c4b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391octies
 - art. 391-novies c.p.p. (Attività investigativa preventiva) — testo vigente, aggiornamento archivio n.d., versione `d74384e990bf4bb0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391novies
 - art. 391-decies c.p.p. (Utilizzazione della documentazione delle investigazioni difensive) — testo vigente, aggiornamento archivio n.d., versione `c8eb2546350cfa7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391decies
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte costituzionale, n. 67/2025 (testo integrale) — versione `cc1:8e051d33984f` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/67
 - Corte costituzionale, n. 103/2010 (testo integrale) — versione `cc1:18c84954cf9b` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/103
 - Corte costituzionale, n. 264/2002 (testo integrale) — versione `cc1:a1fce2c6bb87` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/264
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|229/2018, pronuncia:Corte di Cassazione — penale|3071/2025, pronuncia:Corte di Cassazione — penale|31121/2024, pronuncia:Corte di Cassazione — penale|31851/2025, pronuncia:Corte costituzionale|245/2005, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|30803/2026, pronuncia:Corte di Cassazione — penale|39567/2026
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|31121/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

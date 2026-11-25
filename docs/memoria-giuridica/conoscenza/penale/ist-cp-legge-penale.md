@@ -1,6 +1,6 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
@@ -11,6 +11,7 @@
 - «La pena per il mio reato è cambiata dopo il fatto: quale legge mi si applica?»
 
 ## Presupposti
+- Chiunque commette un reato nel territorio dello Stato è punito secondo la legge italiana. — _art. 6 c.p._ (ancora letterale trovata nel testo vigente)
 - CODICE PENALE Art. 1 . (Reati e pene: disposizione espressa di legge) Nessuno può essere punito per un fatto che non sia espressamente preveduto come reato dalla legge, né con pene che non siano da essa stabilite. — _art. 1 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nessuno può essere punito per un fatto che, secondo la legge del tempo in cui fu commesso, non costituiva reato. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nuove disposizioni che prevedono reati possono essere introdotte nell'ordinamento solo se modificano il codice penale ovvero sono inserite in leggi che disciplinano in modo organico la materia. — _art. 3-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -23,6 +24,9 @@
 - La legge penale italiana obbliga tutti coloro che, cittadini o stranieri, si trovano nel territorio dello Stato, salve le eccezioni stabilite dal diritto pubblico interno o dal diritto internazionale. — _art. 3 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le navi e gli aeromobili italiani sono considerati come territorio dello Stato, ovunque si trovino, salvo che siano soggetti, secondo il diritto internazionale, a una legge territoriale straniera. — _art. 4 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non è ammessa l'estradizione del cittadino, salvo che sia espressamente consentita nelle convenzioni internazionali. — _art. 13 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 2 c.p.: Corte cost. n. 51/1985 ha dichiarato «l'illegittimita' costituzionale dell' art. 2, comma quinto, c.p. nella parte in cui rende applicabili alle ipotesi da esso previste le disposizioni contenute nei Commi secondo e terzo dello stesso art. 2 c.p». Il testo si legge con questa regola. — _art. 2 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 5 c.p.: Corte cost. n. 364/1988 ha dichiarato «l'illegittimita' costituzionale dell' art. 5 c.p. nella parte in cui non esclude dall'inescusabilita' dell'ignoranza della legge penale l'ignoranza inevitabile». Il testo si legge con questa regola. — _art. 5 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 8 c.p.: Corte cost. n. 98/1998 ha dichiarato «l'illegittimita' costituzionale dell' art. 8, secondo comma, del codice penale , nella parte in cui non prevede la non trasmissibilita' agli eredi dell'obbligo di rimborsare le spese del processo penale». Il testo si legge con questa regola. — _art. 8 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Le disposizioni di questo articolo si applicano altresì nei casi di decadenza e di mancata ratifica di un decreto-legge e nel caso di un decreto-legge convertito in legge con emendamenti. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,7 +37,7 @@
 - Alla sentenza penale straniera pronunciata per un delitto può essere dato riconoscimento: 1° per stabilire la recidiva o un altro effetto penale della condanna, ovvero per dichiarare l'abitualità o la professionalità nel reato o la tendenza a delinquere; 2° quando la condanna importerebbe, secondo la legge italiana, una pena accessoria; 3° quando, secondo la legge italiana, si dovrebbe sottoporre la persona condannata o prosciolta, che si trova nel territorio dello Stato, a misure di sicurezza personali; 4° quando la sentenza straniera porta condanna alle restituzioni o al risarcimento del danno, ovvero deve, comunque, esser fatta valere in giudizio nel territorio dello Stato, agli effetti delle restituzioni o del risarcimento del danno, o ad altri effetti civili. — _art. 12 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -78,3 +82,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2026, pronuncia:Corte costituzionale|73/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

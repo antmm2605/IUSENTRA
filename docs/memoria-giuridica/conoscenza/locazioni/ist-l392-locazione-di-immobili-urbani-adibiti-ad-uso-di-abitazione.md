@@ -1,15 +1,14 @@
 # Locazione di immobili urbani adibiti ad uso di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 35 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 392/1978, art. 2 l. 392/1978, art. 3 l. 392/1978, art. 4 l. 392/1978.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
-- Si dice anche: locazione abitativa · sublocazione · rinnovazione tacita · recesso del conduttore · equo canone
+- Si dice anche: locazione abitativa · sublocazione · recesso del conduttore
 - «Il mio inquilino ha subaffittato una stanza senza dirmi nulla.»
 - «Devo trasferirmi per lavoro e vorrei lasciare l'appartamento prima della scadenza del contratto.»
-- «Nessuno ha mandato disdetta e il contratto di affitto è scaduto: si è rinnovato?»
 
 ## Presupposti
 - Il conduttore non può sublocare totalmente l'immobile, né può cedere ad altri il contratto senza il consenso del locatore. — _art. 2 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -21,6 +20,9 @@
 ## Eccezioni e tranelli
 - Le spese per il servizio di portineria sono a carico del conduttore nella misura del 90 per cento, salvo che le parti abbiano convenuto una misura inferiore. — _art. 9 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - La disposizione di cui al quarto comma non si applica ove i servizi accessori al contratto di locazione forniti siano per loro particolare natura e caratteristiche riferibili a specifica attività imprenditoriale del locatore e configurino oggetto di un autonomo contratto di prestazione dei servizi stessi . — _art. 9 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le locazioni abitative gli artt. 1, 3 e da 12 a 26 l. 392/1978 (durata, rinnovazione, equo canone) sono abrogati; durata e rinnovo seguono la l. 431/1998 (canale libero e canale concordato). — _art. 1 l. 392/1978; art. 2 l. 431/1998_ (ancora letterale trovata nel testo vigente)
+- art. 6 l. 392/1978: Corte cost. n. 404/1988 ha dichiarato «l'illegittimita' costituzionale "dell' art. 6, primo comma, della legge 27 luglio 1978, n. 392 ("Disciplina delle locazioni di immobili urbani"), nella parte in cui non prevede tra i successibili nella titolarita' del contratto di locazione, in caso di morte del conduttore, il convivente more uxorio"; ha inoltre dichiarato "la illegittimita' costituzionale dell' art. 6, terzo comma, della legge 27 luglio 1978, n. 392, nella parte in cui non prevede che il coniuge separato di fatto succeda al conduttore, se tra i due si sia cosi' convenuto"; ha inoltre dichiarato "la illegittimita' costituziona». Il testo si legge con questa regola. — _art. 6 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- art. 26 l. 392/1978: Corte cost. n. 155/1988 ha dichiarato «l'illegittimita' costituzionale "dell' art. 26, primo comma, lettera c) della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui non dispone che il canone di locazione degli immobili soggetti alla disciplina dell'edilizia convenzionata non deve comunque superare il canone che risulterebbe dall'applicazione delle disposizioni del titolo I, capo I, della medesima legge». Il testo si legge con questa regola. — _art. 26 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Salvo quanto previsto dall'articolo 55, il mancato pagamento del canone decorsi venti giorni dalla scadenza prevista, ovvero il mancato pagamento, nel termine previsto, degli oneri accessori quando l'importo non pagato superi quello di due mensilità del canone, costituisce motivo di risoluzione, ai sensi dell'articolo 1455 del codice civile. — _art. 5 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,7 +35,8 @@
 - Il conduttore ha diritto di voto, in luogo del proprietario dell'appartamento locatogli, nelle delibere dell'assemblea condominiale relative alle spese e alle modalità di gestione dei servizi di riscaldamento e di condizionamento d'aria. — _art. 10 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -79,6 +82,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 26 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
 - art. 26 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 155/1988); il testo va letto con le pronunce della Corte.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 251/1983, Corte di Cassazione — civile, sez. 3, n. 28983/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 448/1998, Corte di Cassazione — civile, sez. 3, n. 7885/2026, Corte di Cassazione — civile, sez. 3, n. 5653/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1 l. 392/1978 (Durata della locazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `b53f5da79c0461c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art1
@@ -107,7 +111,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 24 l. 392/1978 (Aggiornamento del canone) — testo vigente, aggiornamento archivio 21/11/2026, versione `72e01b3ba7cb873c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art24
 - art. 25 l. 392/1978 (Adeguamento del canone) — testo vigente, aggiornamento archivio 21/11/2026, versione `379f6ea5ac8498c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art25
 - art. 26 l. 392/1978 (Ambito di applicazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `75d18d8949f7533f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art26
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
+- art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
+- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
+- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte costituzionale, n. 340/1998 (testo integrale) — versione `cc1:d86f08869d2f` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/340
 - Corte costituzionale, n. 13/1980 (testo integrale) — versione `cc1:91333ec80989` — https://www.cortecostituzionale.it/scheda-pronuncia/1980/13
 - Corte costituzionale, n. 105/1987 (testo integrale) — versione `cc1:42ea95ee22a5` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/105
@@ -120,3 +126,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|13/1980, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte costituzionale|251/1983, pronuncia:Corte di Cassazione — civile|23217/2026, pronuncia:Corte di Cassazione — civile|28983/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:l431:2, norma:cpc:447bis

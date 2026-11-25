@@ -1,7 +1,7 @@
 # Sanzioni amministrative accessorie a sanzioni penali
 
-- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 222 d.lgs. 285/1992 (codice della strada), art. 223 d.lgs. 285/1992 (codice della strada), art. 224 d.lgs. 285/1992 (codice della strada), art. 224-bis d.lgs. 285/1992 (codice della strada).
 
@@ -20,6 +20,9 @@
 ## Eccezioni e tranelli
 - L'estinzione della pena successiva alla sentenza irrevocabile di condanna non ha effetto sulla applicazione della sanzione amministrativa accessoria. — _art. 224 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - L'estinzione della pena successiva alla sentenza irrevocabile di condanna non ha effetto sull'applicazione della sanzione amministrativa accessoria. — _art. 224-ter d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 222 d.lgs. 285/1992 (codice della strada): Corte cost. n. 88/2019 ha dichiarato «l'illegittimita' costituzionale dell'art. 222, comma 2, quarto periodo, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada ), nella parte in cui non prevede che, in caso di condanna, ovvero di applicazione della pena su richiesta delle parti a norma dell' art. 444 del codice di procedura penale , per i reati di cui agli artt. 589-bis (Omicidio stradale) e 590-bis (Lesioni personali stradali gravi o gravissime) del codice penale , il giudice possa disporre, in alternativa alla revoca della patente di guida, la sospensione della stessa ai sensi del secondo e terzo periodo ». Il testo si legge con questa regola. — _art. 222 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- art. 224 d.lgs. 285/1992 (codice della strada): Corte cost. n. 163/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 224, comma 3, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada ), nella parte in cui non prevede che, nel caso di estinzione del reato di guida sotto l'influenza dell'alcool di cui all'art. 186, comma 2, lettere b) e c), del medesimo decreto legislativo, per esito positivo della messa alla prova, il prefetto, applicando la sanzione amministrativa accessoria della sospensione della patente, ne riduca la durata della meta'». Il testo si legge con questa regola. — _art. 224 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- art. 224-ter d.lgs. 285/1992 (codice della strada): Corte cost. n. 75/2020 ha dichiarato «l'illegittimita' costituzionale dell' art. 224-ter, comma 6, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada ), nella parte in cui prevede che il prefetto verifica la sussistenza delle condizioni di legge per l'applicazione della sanzione amministrativa accessoria della confisca del veicolo, anziche' disporne la restituzione all'avente diritto, in caso di estinzione del reato di guida sotto l'influenza dell'alcool per esito positivo della messa alla prova». Il testo si legge con questa regola. — _art. 224-ter d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il cancelliere del giudice che ha pronunciato la sentenza divenuta irrevocabile ai sensi dell' articolo 648 del codice di procedura penale , nel termine di quindici giorni, ne trasmette copia autentica al prefetto competente per il luogo della commessa violazione, che emette provvedimento di revoca della patente e di inibizione alla guida sul territorio nazionale, per un periodo corrispondente a quello per il quale si applica la revoca della patente, nei confronti del soggetto contro cui è stata pronunciata la sentenza. — _art. 222 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,6 +66,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 6, n. 14119/2022.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 39712/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 222 d.lgs. 285/1992 (codice della strada) (Sanzioni amministrative accessorie all'accertamento di reati) — testo vigente, aggiornamento archivio 21/11/2026, versione `9143d636930c8bdb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art222
@@ -82,3 +86,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/2021, pronuncia:Corte costituzionale|92/2020, pronuncia:Corte di Cassazione — civile|3245/2024, pronuncia:Corte costituzionale|344/2004, pronuncia:Corte di Cassazione — civile|14119/2022
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

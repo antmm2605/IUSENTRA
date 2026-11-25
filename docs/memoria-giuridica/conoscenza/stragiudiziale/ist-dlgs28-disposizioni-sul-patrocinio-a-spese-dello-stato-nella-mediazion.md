@@ -1,6 +1,6 @@
 # Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
 
-- ID: `ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion` · materia: stragiudiziale · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion` · materia: stragiudiziale · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 15-bis d.lgs. 28/2010, art. 15-ter d.lgs. 28/2010, art. 15-quater d.lgs. 28/2010, art. 15-quinquies d.lgs. 28/2010.
@@ -11,6 +11,7 @@
 - «Sono un avvocato e il mio cliente vuole essere ammesso al patrocinio per la mediazione.»
 
 ## Presupposti
+- L'insussistenza dei presupposti per l'ammissione di cui all'articolo 15-ter, da chiunque accertata, anche a seguito dei controlli di cui all'articolo 15-decies, comma 2, è comunicata al consiglio dell'ordine che ha deliberato l'ammissione. — _art. 15-novies d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - È assicurato, alle condizioni stabilite nel presente capo, al cittadino italiano non abbiente il patrocinio a spese dello Stato ... per l'assistenza dell'avvocato nel procedimento di mediazione nei casi di cui all'articolo 5, comma 1, se è raggiunto l'accordo di conciliazione. Il patrocinio a spese dello Stato è, altresì, assicurato allo straniero regolarmente soggiornante sul territorio nazionale al momento del sorgere del rapporto o del fatto oggetto del procedimento di mediazione, all'apolide e ad enti o associazioni che non perseguono scopi di lucro e non esercitano attività economica. — _art. 15-bis d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - Può essere ammesso al patrocinio chi è titolare di un reddito imponibile ai fini dell'imposta sul reddito delle persone fisiche, risultante dall'ultima dichiarazione, non superiore all'importo indicato dagli articoli 76 e 77 del testo unico delle disposizioni legislative e regolamentari in materia di spese di giustizia, di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115. — _art. 15-ter d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - L'istanza per l'ammissione anticipata è presentata, o personalmente o a mezzo raccomandata o a mezzo posta elettronica certificata o con altro servizio elettronico di recapito certificato qualificato, dall'interessato o dall'avvocato che ne ha autenticato la firma, al consiglio dell'ordine degli avvocati del luogo dove ha sede l'organismo di mediazione competente individuato in conformità all'articolo 4, comma 1. — _art. 15-quinquies d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -84,3 +85,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|28/2026, pronuncia:Corte di Cassazione — civile|29115/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

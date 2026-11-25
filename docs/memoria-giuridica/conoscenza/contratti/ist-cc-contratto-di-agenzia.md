@@ -1,7 +1,7 @@
 # Contratto di agenzia
 
-- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1742 c.c., art. 1743 c.c., art. 1744 c.c., art. 1745 c.c..
 
@@ -12,6 +12,7 @@
 - «Mi hanno revocato il contratto di agenzia dopo molti anni: mi spetta un'indennità?»
 
 ## Presupposti
+- Per tutti gli affari conclusi durante il contratto l'agente ha diritto alla provvigione quando l'operazione è stata conclusa per effetto del suo intervento. — _art. 1748 c.c._ (ancora letterale trovata nel testo vigente)
 - Col contratto di agenzia una parte assume stabilmente l'incarico di promuovere, per conto dell'altra, verso retribuzione, la conclusione di contratti in una zona determinata. Il contratto deve essere provato per iscritto. — _art. 1742 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il preponente non può valersi contemporaneamente di più agenti nella stessa zona e per lo stesso ramo di attività, né l'agente può assumere l'incarico di trattare nella stessa zona e per lo stesso ramo gli affari di più imprese in concorrenza tra loro. — _art. 1743 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se questa facoltà gli è stata attribuita, egli non può concedere sconti o dilazioni senza speciale autorizzazione. — _art. 1744 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,9 +35,7 @@
 - In mancanza è obbligato al risarcimento del danno. — _art. 1747 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -77,11 +76,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1751-bis c.c. (Patto di non concorrenza) — testo vigente, aggiornamento archivio n.d., versione `c4146a89c53f4de1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1751bis
 - art. 1752 c.c. (Agente con rappresentanza) — testo vigente, aggiornamento archivio n.d., versione `b1a3c05c6eeb8d3b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1752
 - art. 1753 c.c. (Agenti di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `78ac54c6476e554c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1753
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
-- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
-- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. 2, n. 22446/2026 (testo integrale) — versione `2802374595b89714` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222446O&rows=1&wt=json
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 - Corte costituzionale, n. 57/1968 (testo integrale) — versione `cc1:9ac014e4ade1` — https://www.cortecostituzionale.it/scheda-pronuncia/1968/57
@@ -94,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|75/1970, pronuncia:Corte di Cassazione — civile|19868/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9

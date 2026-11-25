@@ -1,7 +1,7 @@
 # Giuramento (prove)
 
-- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2736 c.c., art. 2737 c.c., art. 2738 c.c., art. 2739 c.c..
 
@@ -16,10 +16,10 @@
 - Il giuramento non può essere deferito o riferito per la decisione di cause relative a diritti di cui le parti non possono disporre, né sopra un fatto illecito o sopra un contratto per la validità del quale sia richiesta la forma scritta, né per negare un fatto che da un atto pubblico risulti avvenuto alla presenza del pubblico ufficiale che ha formato l'atto stesso. — _art. 2739 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 2738 c.c.: Corte cost. n. 105/1996 ha dichiarato «l'illegittimita' costituzionale dell' art. 2738, secondo comma, del codice civile , nella parte in cui non prevede che il giudice civile possa conoscere del reato di falso giuramento al solo fine del risarcimento anche nel caso in cui la sentenza irrevocabile di assoluzione pronunziata nel giudizio penale non abbia efficacia di giudicato nei confronti del danneggiato». Il testo si legge con questa regola. — _art. 2738 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Nei casi indicati dagli articoli 2954, 2955 e 2956, colui al quale la prescrizione è stata opposta può deferire all'altra parte il giuramento per accertare se si è verificata l'estinzione del debito. — _art. 2960 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se è stato prestato il giuramento deferito o riferito, l'altra parte non è ammessa a provare il contrario, né può chiedere la revocazione della sentenza qualora il giuramento sia stato dichiarato falso. — _art. 2738 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se la condanna penale non può essere pronunziata perché il reato è estinto, il giudice civile può conoscere del reato al solo fine del risarcimento. 103a In caso di litisconsorzio necessario, il giuramento prestato da alcuni soltanto dei litisconsorti è liberamente apprezzato dal giudice. — _art. 2738 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,16 +51,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 1520/2024, Corte costituzionale, n. 490/1995, Corte costituzionale, n. 63/1966, Corte di Cassazione — civile, sez. 1, n. 18720/2026, Corte di Cassazione — civile, sez. 2, n. 12577/2026, Corte costituzionale, n. 382/1995.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2736 c.c. (Specie) — testo vigente, aggiornamento archivio n.d., versione `dcd82ea3a8b5951e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2736
 - art. 2737 c.c. (Capacità delle parti) — testo vigente, aggiornamento archivio n.d., versione `5d39b6ace3c6c0ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2737
 - art. 2738 c.c. (Efficacia) — testo vigente, aggiornamento archivio n.d., versione `9eb52899a8ebc9f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2738
 - art. 2739 c.c. (Oggetto) — testo vigente, aggiornamento archivio n.d., versione `5b27813397a1635f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2739
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 2960 c.c. (Delazione di giuramento) — testo vigente, aggiornamento archivio n.d., versione `8244ef293502b268` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2960
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — penale, sez. 5, n. 11020/2026 (testo integrale) — versione `a8709ec45dbc9163` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026511020S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 25442/2023 (testo integrale) — versione `c1e31eb4ced5d97d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U25442S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 33400/2022 (testo integrale) — versione `7212ef81efb60fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022133400I&rows=1&wt=json
@@ -72,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|7/1972, pronuncia:Corte di Cassazione — civile|1520/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2960, norma:cpc:447bis, norma:cpc:152, norma:cpc:9

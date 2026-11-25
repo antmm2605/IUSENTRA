@@ -1,7 +1,7 @@
 # Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
 
-- ID: `ist-affidamento` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-affidamento` · materia: famiglia e minori · revisione 8 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale del luogo di residenza abituale del minore (rito unificato delle persone, dei minorenni e delle famiglie).
 
@@ -19,7 +19,7 @@
 - Salvo che non sia diversamente stabilito, le decisioni di maggiore interesse per i figli sono adottate da entrambi i genitori. — _art. 337-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Non sono soggetti alla prescrizione i diritti indisponibili e gli altri diritti indicati dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il figlio minore ha diritto a un rapporto equilibrato e continuativo con entrambi i genitori; il giudice valuta prioritariamente l'affidamento a entrambi e fissa tempi di presenza e contributo al mantenimento. — _art. 337-ter c.c._ (ancora letterale trovata nel testo vigente)
@@ -27,7 +27,7 @@
 - È competente il tribunale del luogo di residenza abituale del minore (dell'ultima residenza, se il trasferimento non autorizzato risale a meno di un anno). — _art. 473-bis.11 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La domanda si propone con ricorso che contiene: a) l'indicazione dell'ufficio giudiziario davanti al quale la domanda è proposta; b) il nome, il cognome, il luogo e la data di nascita, la cittadinanza, la residenza o il domicilio o la dimora e il codice fiscale dell'attore e del convenuto, nonché dei figli comuni delle parti se minorenni, maggiorenni economicamente non autosufficienti o portatori di handicap grave, e degli altri soggetti ai quali le domande o il procedimento si riferiscono; c) il nome, il cognome e il codice fiscale del procuratore, unitamente all'indicazione della procura; d) la determinazione dell'oggetto della domanda; e) la chiara e sintetica esposizione dei fatti e degli elementi di diritto sui quali la domanda si fonda, con le relative conclusioni; f) l'indicazione specifica dei mezzi di prova dei quali l'attore intende valersi e dei documenti che offre in comunica — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,8 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «fam_affidamento_figli»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 32211/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 337-ter c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1380e26aab2dfcb7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337ter!vig=2022-10-17
@@ -62,11 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 337-quater c.c. (Affidamento a un solo genitore) — testo vigente, aggiornamento archivio n.d., versione `b883cf520e2fd3d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337quater
 - art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
 - art. 473-bis.11 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.11 c.p.c. (Competenza per territorio) — testo vigente, aggiornamento archivio 05/03/2026, versione `b135ed38f56a250c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.11
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 32587/2025 (testo integrale) — versione `5447d48a447d3fc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132587O&rows=1&wt=json
 - Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
@@ -82,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cpc:473bis

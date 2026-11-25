@@ -1,6 +1,6 @@
 # Opposizione agli atti esecutivi (art. 617)
 
-- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 13 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 14 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a precetto (art. 615, comma 1, c.p.c.) con istanza di sospensione dell'efficacia esecutiva del titolo per gravi motivi; giudice del luogo dell'esecuzione.
@@ -22,6 +22,7 @@
 
 ## Termini
 - L'opposizione all'esecuzione non è soggetta al termine di venti giorni previsto per l'opposizione agli atti esecutivi, che riguarda solo la regolarità formale di titolo e precetto. — _art. 617 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Opposizione agli atti esecutivi prima dell'esecuzione: citazione da notificare nel termine perentorio di venti giorni dalla notificazione del titolo esecutivo o del precetto. — _art. 617 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'opposizione agli atti esecutivi si propone entro venti giorni dalla notificazione del titolo o del precetto, oppure dal compimento dell'atto esecutivo contestato o dalla sua conoscenza. — _art. 617 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -99,3 +100,4 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29522/2026
 - r13 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

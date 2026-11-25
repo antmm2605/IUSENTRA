@@ -1,6 +1,6 @@
 # Amministrazione e del controllo: disposizioni generali
 
-- ID: `ist-cc-amministrazione-e-del-controllo-disposizioni-generali` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-cc-amministrazione-e-del-controllo-disposizioni-generali` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 36 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2380 c.c., art. 2380-bis c.c., art. 2381 c.c., art. 2381-bis c.c..
@@ -12,6 +12,7 @@
 - «Il presidente del consiglio non convoca le riunioni e non ci informa di nulla.»
 
 ## Presupposti
+- Lo statuto può subordinare l'assunzione della carica di amministratore al possesso di speciali requisiti di onorabilità, professionalità ed indipendenza, anche con riferimento ai requisiti al riguardo previsti da codici di comportamento redatti da associazioni di categoria o da società di gestione di mercati regolamentati. — _art. 2387 c.c._ (ancora letterale trovata nel testo vigente)
 - . Lo statuto adotta per l'amministrazione e per il controllo della società uno dei sistemi di cui ai successivi paragrafi 2, 3 e 4 della presente sezione, nei quali, rispettivamente, le funzioni sono attribuite a uno o più amministratori e a un collegio sindacale, a un consiglio di gestione e a un consiglio di sorveglianza, a un consiglio di amministrazione e a un comitato per il controllo sulla gestione costituito al suo interno. — _art. 2380 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - . La gestione e l'organizzazione dell'impresa, ivi compresa l'istituzione dell'assetto organizzativo, amministrativo e contabile, spettano esclusivamente agli amministratori, i quali compiono le operazioni strumentali all'attuazione dell'oggetto sociale. — _art. 2380-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando affidata a più persone, l'amministrazione è esercitata collegialmente e gli amministratori si costituiscono in consiglio. — _art. 2380-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -112,3 +113,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|25393/2026, pronuncia:Corte di Cassazione — penale|37181/2026, pronuncia:Corte di Cassazione — civile|18080/2023, pronuncia:Corte di Cassazione — civile|21098/2025, pronuncia:Corte di Cassazione — civile|28140/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

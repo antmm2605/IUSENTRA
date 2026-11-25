@@ -1,7 +1,7 @@
 # Esibizione delle prove
 
-- ID: `ist-cpc-esibizione-delle-prove` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-esibizione-delle-prove` · materia: prove · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 210 c.p.c., art. 211 c.p.c., art. 212 c.p.c., art. 213 c.p.c..
 
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29137/2026, Corte costituzionale, n. 331/2008, Corte di Cassazione — civile, sez. 3, n. 15142/2022, Corte di Cassazione — civile, sez. L, n. 4115/2026, Corte di Cassazione — civile, sez. 5, n. 19801/2025, Corte di Cassazione — civile, sez. L, n. 24200/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 210 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `3af44b1485d3c34e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art210!vig=2022-10-17
@@ -75,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15142/2022, pronuncia:Corte di Cassazione — penale|7284/2022, pronuncia:Corte costituzionale|331/2008, pronuncia:Corte di Cassazione — civile|29137/2026
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|15142/2022
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

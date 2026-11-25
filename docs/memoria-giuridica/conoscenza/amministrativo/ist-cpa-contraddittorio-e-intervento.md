@@ -1,7 +1,7 @@
 # Contraddittorio e intervento
 
-- ID: `ist-cpa-contraddittorio-e-intervento` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-contraddittorio-e-intervento` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 c.p.a., art. 28 c.p.a..
 
@@ -23,10 +23,11 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se il giudizio è promosso solo contro alcune delle parti e non si è verificata alcuna decadenza, il giudice ordina l'integrazione del contraddittorio nei confronti delle altre entro un termine perentorio. — _art. 27 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- L'azione di annullamento per violazione di legge, incompetenza ed eccesso di potere si propone nel termine di decadenza di sessanta giorni. — _art. 29 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Sono devolute alla giurisdizione amministrativa le controversie, nelle quali si faccia questione di interessi legittimi e, nelle particolari materie indicate dalla legge, di diritti soggettivi. — _art. 7 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Anche per le controversie relative alla inosservanza degli obblighi di assistenza e di previdenza derivanti da contratti e accordi collettivi si osservano le disposizioni di cui al capo primo di questo titolo. Per le controversie di cui all'articolo 7, terzo comma, numero 3-bis), non si osservano le disposizioni di questo capo, né quelle di cui al capo primo di questo titolo . — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,14 +51,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 4079/2026, Corte di Cassazione — civile, sez. U, n. 18602/2023.
 
 ## Fonti con versione
 - art. 27 c.p.a. (Contraddittorio) — testo vigente, aggiornamento archivio 23/11/2026, versione `e0d13391018fe20b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art27
 - art. 28 c.p.a. (Intervento) — testo vigente, aggiornamento archivio 23/11/2026, versione `18a330cd6a67bd56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art28
-- art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
-- art. 7 c.p.a. (Giurisdizione amministrativa) — testo vigente, aggiornamento archivio 23/11/2026, versione `ab0e0ba2de3c8e65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art7
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026 (testo integrale) — versione `e9e406f22b27d53f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202600558&nomeFile=202604590_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 4073/2026 (testo integrale) — versione `b80fb2f5fa4a32fd` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508585&nomeFile=202604073_11.html&subDir=Provvedimenti
 - Corte di Cassazione — civile, sez. U, n. 7308/2024 (testo integrale) — versione `bc3119c6514e1f8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U07308O&rows=1&wt=json
@@ -69,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600006/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605658/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604079/2026, pronuncia:Corte di Cassazione — civile|18602/2023
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:442, norma:cpa:29, norma:cpa:7

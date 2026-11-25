@@ -1,7 +1,7 @@
 # Giudice dell'esecuzione
 
-- ID: `ist-cpp-giudice-dell-esecuzione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-giudice-dell-esecuzione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 665 c.p.p., art. 666 c.p.p., art. 667 c.p.p., art. 668 c.p.p..
 
@@ -19,7 +19,12 @@
 - Se l'esecuzione concerne più provvedimenti emessi da giudici diversi, è competente il giudice che ha emesso il provvedimento divenuto irrevocabile per ultimo. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 666 c.p.p.: Corte cost. n. 529/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 666, comma 9, del codice di procedura penale (approvato con d.P.R. 22 ottobre 1988, n. 247 ) nella parte in cui dopo la parola "redatto" prevede "soltanto" anziche' "di regola». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 666 c.p.p.: Corte cost. n. 135/2014 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , 678 , comma 1 , e 679, comma 1, cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento per l'applicazione delle misure di sicurezza si svolga, davanti al magistrato di sorveglianza e al tribunale di sorveglianza, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 666 c.p.p.: Corte cost. n. 97/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3 , e 678, comma 1, del codice di procedura penale , nella parte in cui non consentono che, su istanza degli interessati, il procedimento davanti al tribunale di sorveglianza nelle materie di sua competenza si svolga nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 666 c.p.p.: Corte cost. n. 109/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3, 667, comma 4, e 676 cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento di opposizione contro l'ordinanza in materia di applicazione della confisca si svolga, davanti al giudice dell'esecuzione, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 667 c.p.p.: Corte cost. n. 109/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3, 667, comma 4, e 676 cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento di opposizione contro l'ordinanza in materia di applicazione della confisca si svolga, davanti al giudice dell'esecuzione, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 667 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 676 c.p.p.: Corte cost. n. 109/2015 ha dichiarato «l'illegittimita' costituzionale degli artt. 666, comma 3, 667, comma 4, e 676 cod. proc. pen. , nella parte in cui non consentono che, su istanza degli interessati, il procedimento di opposizione contro l'ordinanza in materia di applicazione della confisca si svolga, davanti al giudice dell'esecuzione, nelle forme dell'udienza pubblica». Il testo si legge con questa regola. — _art. 676 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Se la richiesta appare manifestamente infondata per difetto delle condizioni di legge ovvero costituisce mera riproposizione di una richiesta già rigettata, basata sui medesimi elementi, il giudice o il presidente del collegio, sentito il pubblico ministero, la dichiara inammissibile con decreto motivato, che è notificato entro cinque giorni all'interessato. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,10 +68,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 666 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 529/1990); il testo va letto con le pronunce della Corte.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 38949/2026, Corte costituzionale, n. 123/2026, Corte costituzionale, n. 280/1985, Corte di Cassazione — penale, sez. 7, n. 37938/2026, Corte costituzionale, n. 177/2026, Corte costituzionale, n. 216/2019.
 - 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 39327/2026, Corte di Cassazione — penale, sez. 1, n. 38651/2026, Corte di Cassazione — penale, sez. 1, n. 39123/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 665 c.p.p. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `6b5777c560d33a1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art665
@@ -93,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/2026, pronuncia:Corte di Cassazione — penale|38949/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

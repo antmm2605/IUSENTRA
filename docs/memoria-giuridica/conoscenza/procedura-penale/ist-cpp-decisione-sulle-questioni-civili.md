@@ -1,7 +1,7 @@
 # Decisione sulle questioni civili
 
-- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 538 c.p.p., art. 539 c.p.p., art. 540 c.p.p., art. 541 c.p.p..
 
@@ -19,9 +19,11 @@
 
 ## Eccezioni e tranelli
 - Nel caso di cui al comma 1, quando si procede per l'omicidio del coniuge, anche legalmente separato o divorziato, dell'altra parte dell'unione civile, anche se l'unione civile è cessata, o della persona che è o è stata legata da relazione affettiva anche senza stabile convivenza , il giudice, rilevata la presenza di figli della vittima minorenni o maggiorenni economicamente non autosufficienti, costituiti come parte civile, provvede, anche d'ufficio, all'assegnazione di una provvisionale in loro favore, in misura non inferiore al 50 per cento del presumibile danno, da liquidare in separato giudizio civile; nel caso vi siano beni dell'imputato già sottoposti a sequestro conservativo, in deroga all'articolo 320, comma 1, il sequestro si converte in pignoramento con la sentenza di condanna in primo grado, nei limiti della provvisionale accordata. — _art. 539 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 538 c.p.p.: Corte cost. n. 173/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 538 del codice di procedura penale , nella parte in cui non prevede che il giudice, quando pronuncia sentenza di proscioglimento per la particolare tenuita' del fatto, ai sensi dell' art. 131-bis del codice penale , decide sulla domanda per le restituzioni e il risarcimento del danno proposta dalla parte civile, a norma degli artt. 74 e seguenti cod. proc. pen». Il testo si legge con questa regola. — _art. 538 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
+- Entro trenta giorni dalla comunicazione della predetta decisione, l'impresa deve comunicare al danneggiato le sue determinazioni conclusive in merito alla richiesta di risarcimento. — _art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Quando pronuncia sentenza di condanna, il giudice decide sulla domanda per le restituzioni e il risarcimento del danno, proposta a norma degli articoli 74 e seguenti. — _art. 538 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,7 +33,8 @@
 - Con la sentenza che accoglie la domanda di restituzione o di risarcimento del danno, il giudice condanna l'imputato e il responsabile civile in solido al pagamento delle spese processuali in favore della parte civile, salvo che ritenga di disporne, per giusti motivi, la compensazione totale o parziale. — _art. 541 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Se la successione si è aperta fuori del Regno, le cause suindicate sono di competenza del giudice del luogo in cui è posta la maggior parte dei beni situati nel Regno, o, in mancanza di questi, del luogo di residenza del convenuto o di alcuno dei convenuti. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 33614/2026, Corte costituzionale, n. 609/1988, Corte di Cassazione — penale, sez. 7, n. 39059/2026, Corte di Cassazione — penale, sez. 6, n. 38471/2026, Corte costituzionale, n. 381/2003, Corte di Cassazione — penale, sez. 5, n. 14432/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 2/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 538 c.p.p. (Condanna per la responsabilità civile) — testo vigente, aggiornamento archivio n.d., versione `d677316a5d427060` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art538
@@ -66,8 +70,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 541 c.p.p. (Condanna alle spese relative all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `3d4f8bacb6335cc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art541
 - art. 542 c.p.p. (Condanna del querelante alle spese e ai danni) — testo vigente, aggiornamento archivio n.d., versione `c4003754e9ec8e0d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art542
 - art. 543 c.p.p. (Ordine di pubblicazione della sentenza come riparazione del danno) — testo vigente, aggiornamento archivio n.d., versione `d9d4def44e4631ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art543
-- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
+- art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
+- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
+- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - Corte di Cassazione — penale, sez. 5, n. 38380/2026 (testo integrale) — versione `c1fe224b03a9a3ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538380S&rows=1&wt=json
 - Corte costituzionale, n. 173/2022 (testo integrale) — versione `cc1:c5edbdd398e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/173
 - Corte costituzionale, n. 176/2019 (testo integrale) — versione `cc1:fdc528ee29dc` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/176
@@ -80,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|41752/2025, pronuncia:Corte di Cassazione — penale|33614/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:cpc:22, norma:dlgs206:66bis, norma:dlgs209:148, norma:cpp:173, norma:cpp:4

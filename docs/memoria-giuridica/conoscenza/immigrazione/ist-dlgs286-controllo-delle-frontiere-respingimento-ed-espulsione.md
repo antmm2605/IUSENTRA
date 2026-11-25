@@ -1,7 +1,7 @@
 # Controllo delle frontiere, respingimento ed espulsione
 
-- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 286/1998, art. 10-bis d.lgs. 286/1998, art. 10-ter d.lgs. 286/1998, art. 10-quater d.lgs. 286/1998.
 
@@ -31,6 +31,7 @@
 - Gli accertamenti di cui agli articoli 14, 15 e 16 del regolamento (UE) 2024/1356, nonché le operazioni di rilevamento fotodattiloscopico e segnaletico di cui ai commi 1 e 2, sono compiuti senza ritardo e avviati immediatamente, a decorrere dal momento in cui lo straniero è posto a disposizione delle autorità di pubblica sicurezza o di frontiera. — _art. 10-ter d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - La medesima autorità, entro quarantotto ore decorrenti dal momento di cui al primo periodo, chiede la convalida al giudice di pace ai sensi dell'articolo 10-quater, salvo che la persona fermata sia rilasciata prima del decorso del predetto termine. — _art. 10-ter d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le operazioni di accertamento di cui agli articoli 14, 15 e 16 del regolamento (UE) 2024/1356, nonché quelle di rilevamento fotodattiloscopico e segnaletico di cui ai commi 1 e 2 e la conseguente trasmissione al sistema Eurodac si concludono comunque entro il termine massimo di settantadue ore decorrenti dal momento di cui al primo periodo. — _art. 10-ter d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il ricorso contro il decreto di espulsione si propone, a pena di inammissibilità, entro venti giorni dalla notificazione (quaranta se il ricorrente risiede all'estero). — _art. 18 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il divieto di cui al comma 2-ter opera per un periodo non inferiore a tre anni e non superiore a cinque anni, la cui durata è determinata tenendo conto di tutte le circostanze concernenti il singolo caso. 2-septies. Lo straniero destinatario della decisione di cui all'articolo 32, comma 4-bis, del decreto legislativo 28 gennaio 2008, n. 25, può chiedere al questore, ai fini dell'esecuzione del respingimento di cui al comma 2, la concessione di un termine per la partenza volontaria, anche attraverso programmi di rimpatrio volontario assistito, di cui all'articolo 14-ter, semprechè sia in possesso di un passaporto o altro documento di viaggio valido. — _art. 10 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -40,6 +41,7 @@
 - Contro i provvedimenti di respingimento alla frontiera di applicazione immediata adottati ai sensi dei commi 1 e 1.1. è ammesso ricorso al tribunale amministrativo regionale nella cui circoscrizione ha sede l'ufficio di polizia di frontiera che ha disposto il respingimento. — _art. 10 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se lo straniero espulso a norma del comma 1 rientra illegalmente nel territorio dello Stato prima del termine previsto dall'articolo 13, comma 14, la sanzione sostitutiva è revocata dal giudice competente. — _art. 16 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel corso delle indagini preliminari decide il giudice delle indagini preliminari. — _art. 17 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il decreto di espulsione del prefetto si impugna davanti al giudice di pace del luogo in cui ha sede l'autorità che ha disposto l'espulsione, con il rito semplificato di cognizione. — _art. 13 d.lgs. 286/1998; art. 18 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -84,6 +86,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 15 d.lgs. 286/1998 (Espulsione a titolo di misura di sicurezza e disposizioni per l'esecuzione dell'espulsione) — testo vigente, aggiornamento archivio n.d., versione `73b610ad44bfdb6e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art15
 - art. 16 d.lgs. 286/1998 (Espulsione a titolo di sanzione sostitutiva o alternativa alla detenzione) — testo vigente, aggiornamento archivio n.d., versione `f46dd76f20169118` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art16
 - art. 17 d.lgs. 286/1998 (Diritto di difesa (Legge 6 marzo 1998, n. 40, art. 15) — testo vigente, aggiornamento archivio n.d., versione `66385cbea46513f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art17
+- art. 18 d.lgs. 150/2011 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `31acaeec5d8e14bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art18!vig=2022-10-17
+- art. 18 d.lgs. 150/2011 (Controversie in materia di espulsione) — testo vigente, aggiornamento archivio n.d., versione `da4289ea27b2c9cc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art18
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 1615/2025 (testo integrale) — versione `cbd7abf395e1afe7` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202400408&nomeFile=202501615_11.html&subDir=Provvedimenti
 - Corte costituzionale, n. 270/2019 (testo integrale) — versione `cc1:fc1843edfd18` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/270
 - Corte di Cassazione — penale, sez. 1, n. 34098/2026 (testo integrale) — versione `291b8aefdcf6dfb9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134098S&rows=1&wt=json
@@ -98,3 +102,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10457/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202504346/2025
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs150:18

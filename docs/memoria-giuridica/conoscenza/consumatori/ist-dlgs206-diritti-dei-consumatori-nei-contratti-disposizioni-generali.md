@@ -1,7 +1,7 @@
 # Diritti dei consumatori nei contratti: disposizioni generali
 
-- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali` · materia: consumatori · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65-ter d.lgs. 206/2005 (codice del consumo), art. 66 d.lgs. 206/2005 (codice del consumo), art. 66-bis d.lgs. 206/2005 (codice del consumo), art. 66-ter d.lgs. 206/2005 (codice del consumo).
 
@@ -21,8 +21,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
-- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il venditore finale che abbia ottemperato ai rimedi esperiti dal consumatore può agire in regresso, entro un anno dall'esecuzione della prestazione, nei confronti del soggetto o dei soggetti responsabili per ottenere la reintegrazione di quanto prestato. — _art. 134 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Il venditore è responsabile nei confronti del consumatore di qualsiasi difetto di conformità esistente al momento della consegna del bene eseguita ai sensi dell'articolo 61 e che si manifesta entro due anni da tale momento. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - È altresì fatta salva la possibilità di promuovere la risoluzione extragiudiziale delle controversie inerenti al rapporto di consumo, nelle materie di cui alle sezioni da I a IV del presente capo, mediante il ricorso alle procedure di cui alla parte V, titolo II-bis, del presente codice. — _art. 66 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte di Cassazione — civile, sez. 2, n. 21164/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 65-ter d.lgs. 206/2005 (codice del consumo) (Avviso armonizzato ed etichetta armonizzata) — testo vigente, aggiornamento archivio n.d., versione `cf1b35d9788e2fb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65ter
@@ -61,8 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 66-quater d.lgs. 206/2005 (codice del consumo) (Informazione e ricorso extragiudiziale) — testo vigente, aggiornamento archivio n.d., versione `4b3dcfd281e06f4a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quater
 - art. 66-quinquies d.lgs. 206/2005 (codice del consumo) (Fornitura non richiesta) — testo vigente, aggiornamento archivio n.d., versione `66bc0603193dfda6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quinquies
 - art. 67 d.lgs. 206/2005 (codice del consumo) (Tutela in base ad altre disposizioni) — testo vigente, aggiornamento archivio n.d., versione `5a716581a3308f46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67
-- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
+- art. 134 d.lgs. 206/2005 (codice del consumo) (Diritto di regresso) — testo vigente, aggiornamento archivio 11/11/2026, versione `c01023f1b0332ecb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art134
+- art. 133 d.lgs. 206/2005 (codice del consumo) (Termini) — testo vigente, aggiornamento archivio 11/11/2026, versione `6f6c72b871a2e608` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133
 - Corte di Cassazione — civile, sez. 1, n. 27718/2026 (testo integrale) — versione `e6178c0a228e6d6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127718O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -70,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21164/2026, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|28023/2026
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21164/2026, pronuncia:Corte di Cassazione — civile|28023/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:cc:2934, norma:cc:2946

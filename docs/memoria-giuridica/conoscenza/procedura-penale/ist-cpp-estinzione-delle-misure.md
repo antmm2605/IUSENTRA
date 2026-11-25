@@ -1,7 +1,7 @@
 # Estinzione delle misure
 
-- ID: `ist-cpp-estinzione-delle-misure` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:09
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-estinzione-delle-misure` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.p., art. 300 c.p.p., art. 301 c.p.p., art. 302 c.p.p..
 
@@ -22,6 +22,9 @@
 - Salvo il disposto dell'articolo 292, comma 2, lettera d), quando si procede per reati diversi sia da quelli previsti dall'articolo 407, comma 2, lettera a), numeri da 1 a 6, sia da quelli per il cui accertamento sono richieste investigazioni particolarmente complesse per la molteplicità di fatti tra loro collegati ovvero per l'elevato numero di persone sottoposte alle indagini o di persone offese, ovvero per reati per il cui accertamento è richiesto il compimento di atti di indagini all'estero, la custodia cautelare in carcere disposta per il compimento delle indagini previste dall'articolo 274, comma 1, lettera a), non può avere durata superiore a trenta giorni. — _art. 301 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni di cui alle lettere a) e b) del comma 1, anche se riferite al giudizio abbreviato e di cui al comma 4 non si applicano ai coimputati ai quali i casi di sospensione non si riferiscono e che chiedono che si proceda nei loro confronti previa separazione dei processi. — _art. 304 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel computo dei termini di cui al comma 6, salvo che per il limite relativo alla durata complessiva della custodia cautelare, non si tiene conto dei periodi di sospensione di cui al comma 1, lettera b). — _art. 304 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 302 c.p.p.: Corte cost. n. 77/1997 ha dichiarato «l'illegittimita' costituzionale del presente articolo limitatamente alle parole "disposta nel corso delle indagini preliminari». L'articolo non si applica. — _art. 302 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 302 c.p.p.: Corte cost. n. 95/2001 ha dichiarato «l'illegittimita' costituzionale "dell' articolo 302 del codice di procedura penale , nella parte in cui non prevede che le misure cautelari coercitive, diverse dalla custodia cautelare, e quelle interdittive, perdono immediatamente efficacia se il giudice non procede all'interrogatorio entro il termine previsto dall'articolo 294, comma 1-bis». Il testo si legge con questa regola. — _art. 302 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 303 c.p.p.: Corte cost. n. 299/2005 ha dichiarato «l'illegittimita' costituzionale dell' art. 303, comma 2, del codice di procedura penale , nella parte in cui non consente di computare ai fini dei termini massimi di fase determinati dall'art. 304, comma 6, dello stesso codice, i periodi di custodia cautelare sofferti in fasi o in gradi diversi dalla fase o dal grado in cui il procedimento e' regredito». Il testo si legge con questa regola. — _art. 303 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il pubblico ministero e l'imputato richiedono la revoca o la sostituzione delle misure al giudice, il quale provvede con ordinanza entro cinque giorni dal deposito della richiesta. — _art. 299 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -68,6 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 308 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 140/2021); il testo va letto con le pronunce della Corte.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 74/2014, Corte di Cassazione — penale, sez. 3, n. 40598/2026, Corte di Cassazione — penale, sez. 4, n. 28491/2026, Corte costituzionale, n. 299/2005.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 434/1995.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 299 c.p.p. (Revoca e sostituzione delle misure) — testo vigente, aggiornamento archivio n.d., versione `3d15a316910b3c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art299
@@ -93,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Effetti della vendita forzata e dell'assegnazione
 
-- ID: `ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2919 c.c., art. 2920 c.c., art. 2921 c.c., art. 2922 c.c..
 
@@ -32,7 +32,7 @@
 - L'assegnatario, se subisce l'evizione della cosa, ha diritto di ripetere quanto ha pagato agli altri creditori, salva la responsabilità del creditore procedente per i danni e per le spese. — _art. 2927 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 27450/2026, Corte costituzionale, n. 151/2026, Corte di Cassazione — civile, sez. 2, n. 6964/2026, Corte di Cassazione — civile, sez. 1, n. 6804/2026, Corte di Cassazione — civile, sez. 3, n. 27654/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2919 c.c. (Effetto traslativo della vendita forzata) — testo vigente, aggiornamento archivio n.d., versione `0b11862596d59a06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2919
@@ -71,7 +72,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2927 c.c. (Evizione della cosa assegnata) — testo vigente, aggiornamento archivio n.d., versione `fa5aaf5a5360cc32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2927
 - art. 2928 c.c. (Assegnazione di crediti) — testo vigente, aggiornamento archivio n.d., versione `b706ce953f4a1b01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2928
 - art. 2929 c.c. (Nullità del processo esecutivo) — testo vigente, aggiornamento archivio n.d., versione `896f6391c8f58504` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2929
-- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
+- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 - Corte di Cassazione — civile, sez. 3, n. 9300/2026 (testo integrale) — versione `51f4734d10f5c460` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309300O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 7676/2026 (testo integrale) — versione `983a9bfd8e15b55a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307676O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 13362/2023 (testo integrale) — versione `6b7a09963ade1366` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023313362O&rows=1&wt=json
@@ -84,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6964/2026, pronuncia:Corte costituzionale|151/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1463/2026, pronuncia:Corte di Cassazione — civile|6964/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:cpc:26

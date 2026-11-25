@@ -1,7 +1,7 @@
 # Estinzione e improcedibilità
 
-- ID: `ist-cpa-estinzione-e-improcedibilita` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-estinzione-e-improcedibilita` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 81 c.p.a., art. 82 c.p.a., art. 83 c.p.a., art. 84 c.p.a..
 
@@ -31,7 +31,7 @@
 - Avverso l'ordinanza che decide sull'opposizione può essere proposto appello. — _art. 85 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Sono devolute alla giurisdizione amministrativa le controversie, nelle quali si faccia questione di interessi legittimi e, nelle particolari materie indicate dalla legge, di diritti soggettivi. — _art. 7 c.p.a._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Anche in assenza delle formalità di cui ai commi precedenti il giudice può desumere dall'intervento di fatti o atti univoci dopo la proposizione del ricorso ed altresì dal comportamento delle parti argomenti di prova della sopravvenuta carenza d'interesse alla decisione della causa. — _art. 84 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 3892/2025, Corte di Cassazione — civile, sez. 2, n. 11450/2025, Corte di Cassazione — civile, sez. U, n. 9952/2024, Corte di Cassazione — civile, sez. U, n. 9953/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7248/2025.
 
 ## Fonti con versione
@@ -64,7 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 83 c.p.a. (Effetti della perenzione) — testo vigente, aggiornamento archivio 23/11/2026, versione `a07162e332b4c0ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art83
 - art. 84 c.p.a. (Rinuncia) — testo vigente, aggiornamento archivio 23/11/2026, versione `41c9afeff270d629` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art84
 - art. 85 c.p.a. (Forma e rito per l'estinzione e per l'improcedibilità) — testo vigente, aggiornamento archivio 23/11/2026, versione `360578a23957f496` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art85
-- art. 7 c.p.a. (Giurisdizione amministrativa) — testo vigente, aggiornamento archivio 23/11/2026, versione `ab0e0ba2de3c8e65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art7
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025 (testo integrale) — versione `3374a1e539f39ce8` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202400354&nomeFile=202507285_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7186/2024 (testo integrale) — versione `a34ff5afcac31ddb` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202109592&nomeFile=202407186_11.html&subDir=Provvedimenti
 - Corte costituzionale, n. 119/2021 (testo integrale) — versione `cc1:238ada805907` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/119
@@ -76,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507248/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202503892/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202407404/2024, pronuncia:Corte di Cassazione — civile|688/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507248/2025, pronuncia:Corte di Cassazione — civile|11450/2025, pronuncia:Corte di Cassazione — civile|9952/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:7

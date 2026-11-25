@@ -1,7 +1,7 @@
 # Parti
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..
 
@@ -22,13 +22,13 @@
 - Il procuratore generale e quello preposto a determinati affari non possono stare in giudizio per il preponente, quando questo potere non è stato loro conferito espressamente per iscritto, tranne che per gli atti urgenti e per le misure cautelari. — _art. 77 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Tale potere si presume conferito al procuratore generale di chi non ha residenza o domicilio nella Repubblica e all'institore. — _art. 77 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,8 +52,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. L, n. 20890/2026, Corte costituzionale, n. 24/2004, Corte di Cassazione — civile, sez. 3, n. 26959/2026, Corte di Cassazione — civile, sez. U, n. 27039/2026, Corte di Cassazione — civile, sez. 5, n. 26489/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 75 c.p.c. (Capacità processuale) — testo vigente, aggiornamento archivio n.d., versione `1d2c05cfe6ac38dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art75
@@ -65,9 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 80 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4fae5623ce955d20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art80!vig=2022-10-17
 - art. 80 c.p.c. (Provvedimento di nomina del curatore speciale) — testo vigente, aggiornamento archivio n.d., versione `3961edeaa6bacad7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art80
 - art. 81 c.p.c. (Sostituzione processuale) — testo vigente, aggiornamento archivio n.d., versione `9288a9690dc82ec5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art81
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
 - Corte costituzionale, n. 468/1992 (testo integrale) — versione `cc1:3edcf099bbd7` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/468
 - Corte costituzionale, n. 310/2005 (testo integrale) — versione `cc1:73135ef9c54c` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/310
@@ -81,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|83/2011, pronuncia:Corte di Cassazione — civile|22473/2026, pronuncia:Corte di Cassazione — civile|26959/2026, pronuncia:Corte di Cassazione — civile|27039/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27074/2026, pronuncia:Corte costituzionale|83/2011
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9

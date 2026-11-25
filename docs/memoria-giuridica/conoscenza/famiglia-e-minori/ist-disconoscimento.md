@@ -1,6 +1,6 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 11 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 12 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.
@@ -18,6 +18,8 @@
 
 ## Eccezioni e tranelli
 - Il figlio minore è litisconsorte necessario: il ricorso va proposto anche nei suoi confronti, con la richiesta di nomina di un curatore speciale (art. 247 c.c.). — _art. 247 c.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
+- art. 244 c.c.: Corte cost. n. 134/1985 ha dichiarato «l'illegittimita' costituzionale "dell'art. 244, secondo comma, del codice civile, nella parte in cui non dispone, per il caso previsto dal n. 3 dell'art. 235 dello stesso codice, che il termine dell'azione di disconoscimento decorra dal giorno in cui il marito sia venuto a conoscenza dell'adulterio della moglie». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 244 c.c.: Corte cost. n. 170/1999 ha dichiarato «l'illegittimita' costituzionale dell'art. 244, secondo comma, del codice civile, nella parte in cui non prevede che il termine per la proposizione dell'azione di disconoscimento della paternita', nell'ipotesi di impotenza solo di generare, contemplata dal numero 2) dell'art. 235 dello stesso codice, decorra per il marito dal giorno in cui esso sia venuto a conoscenza della propria impotenza di generare" e "in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, l'illegittimita' costituzionale dell'art. 244, primo comma, del codice civile, nella parte in cui non prevede che il termine pe». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'azione di disconoscimento della paternità da parte della madre deve essere proposta nel termine di sei mesi dalla nascita del figlio ovvero dal giorno in cui è venuta a conoscenza dell'impotenza di generare del marito al tempo del concepimento. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -82,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|379/2008, pronuncia:Corte costituzionale|7/2012, pronuncia:Corte di Cassazione — civile|12245/2025
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|322/2011
 - r11 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

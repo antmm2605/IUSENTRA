@@ -1,6 +1,6 @@
 # Conversione del pignoramento (art. 495)
 
-- ID: `ist-conversione-pignoramento` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-conversione-pignoramento` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di conversione del pignoramento al giudice dell'esecuzione con il deposito di almeno un sesto.
@@ -12,6 +12,7 @@
 - «Il debitore propone di pagare a rate per salvare l'immobile dall'asta.»
 
 ## Presupposti
+- Prima che sia disposta la vendita o l'assegnazione a norma degli articoli 530, 552 e 569, il debitore può chiedere di sostituire alle cose o ai crediti pignorati una somma di denaro pari, oltre alle spese di esecuzione, all'importo dovuto al creditore pignorante e ai creditori intervenuti, comprensivo del capitale, degli interessi e delle spese. Unitamente all'istanza deve essere depositata in cancelleria, a pena di inammissibilità, una somma non inferiore a un sesto dell'importo del credito per cui è stato eseguito il pignoramento e dei crediti dei creditori intervenuti indicati nei rispettivi atti di intervento, dedotti i versamenti effettuati di cui deve essere data prova documentale. — _art. 495 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ogni sei mesi il giudice provvede, a norma dell'articolo 510, al pagamento al creditore pignorante o alla distribuzione tra i creditori delle somme versate dal debitore. 157 Qualora il debitore ometta il versamento dell'importo determinato dal giudice ai sensi del terzo comma, ovvero ometta o ritardi di oltre trenta giorni il versamento anche di una sola delle rate previste nel quarto comma, le somme versate formano parte dei beni pignorati. — _art. 495 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -62,3 +63,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|309/2008, pronuncia:Corte di Cassazione — civile|27036/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

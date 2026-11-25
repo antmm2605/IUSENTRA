@@ -1,7 +1,7 @@
 # Esercizio dell'azione
 
-- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p.c., art. 100 c.p.c., art. 101 c.p.c., art. 102 c.p.c..
 
@@ -23,7 +23,8 @@
 - La sentenza pronunciata contro questi ultimi spiega sempre i suoi effetti anche contro il successore a titolo particolare ed è impugnabile anche da lui, salve le norme sull'acquisto in buona fede dei mobili e sulla trascrizione ... . — _art. 111 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
+- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Più parti possono agire o essere convenute nello stesso processo, quando tra le cause che si propongono esiste connessione per l'oggetto o per il titolo dal quale dipendono, oppure quando la decisione dipende, totalmente o parzialmente, dalla risoluzione di identiche questioni. — _art. 103 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27041/2026, Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte costituzionale, n. 125/2025, Corte costituzionale, n. 269/2022, Corte costituzionale, n. 184/2022, Corte costituzionale, n. 120/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 99 c.p.c. (Principio della domanda) — testo vigente, aggiornamento archivio n.d., versione `9ee5794ddb8b064a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art99
@@ -73,7 +75,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 109 c.p.c. (Estromissione dell'obbligato) — testo vigente, aggiornamento archivio n.d., versione `92857a399318555d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art109
 - art. 110 c.p.c. (Successione nel processo) — testo vigente, aggiornamento archivio n.d., versione `c44db51886c25646` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art110
 - art. 111 c.p.c. (Successione a titolo particolare nel diritto controverso) — testo vigente, aggiornamento archivio n.d., versione `91f90ef37527208a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art111
-- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
+- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - Corte di Cassazione — civile, sez. 5, n. 26890/2026 (testo integrale) — versione `d470bd6f8dfa7882` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526890O&rows=1&wt=json
 - Corte costituzionale, n. 203/2022 (testo integrale) — versione `cc1:12d0b9d6d104` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/203
 - Corte di Cassazione — civile, sez. 1, n. 29237/2026 (testo integrale) — versione `07b49581f0f3fd0e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129237O&rows=1&wt=json
@@ -88,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte costituzionale|125/2025, pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|27041/2026
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte costituzionale|177/2022
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2941, norma:cpc:152

@@ -1,6 +1,6 @@
 # Concordato preventivo
 
-- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per concordato preventivo (anche con riserva) al tribunale del centro degli interessi principali.
@@ -12,6 +12,7 @@
 - «Ci servono alcune settimane per preparare il piano ma i creditori stanno già agendo.»
 
 ## Presupposti
+- L'imprenditore di cui all'articolo 121, che si trova in stato di crisi o di insolvenza, può proporre un concordato che realizzi, sulla base di un piano avente il contenuto di cui all'articolo 87, il soddisfacimento dei creditori in misura non inferiore a quella realizzabile in caso di liquidazione giudiziale mediante la continuità aziendale, la liquidazione del patrimonio, anche con cessione dei beni, l'attribuzione delle attività ad un assuntore o in qualsiasi altra forma. — _art. 84 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - Il debitore presenta, con la proposta di concordato e unitamente alla documentazione prevista dall'articolo 39, un piano contenente: a) l'indicazione del debitore e delle eventuali parti correlate, le sue attività e passività al momento della presentazione del piano e la descrizione della situazione economico-patrimoniale e finanziaria dell'impresa e della posizione dei lavoratori; b) una descrizione delle cause e dell'entità dello stato di crisi o di insolvenza in cui si trova e l'indicazione delle strategie d'intervento; c) il valore di liquidazione alla data della domanda di concordato, corrispondente al valore realizzabile, in sede di liquidazione giudiziale, dalla liquidazione dei beni e dei diritti, comprensivo dell'eventuale maggior valore economico realizzabile nella medesima sede dalla cessione dell'azienda in esercizio nonché delle ragionevoli prospettive di realizzo delle azio — _art. 87 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il debitore può presentare la domanda di cui all'articolo 40 con la documentazione prevista dall'articolo 39, comma 3, riservandosi di presentare la proposta, il piano e gli accordi. — _art. 44 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -69,3 +70,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|27801/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

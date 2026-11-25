@@ -1,7 +1,7 @@
 # Riparazione per l'ingiusta detenzione
 
-- ID: `ist-cpp-riparazione-per-l-ingiusta-detenzione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-riparazione-per-l-ingiusta-detenzione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p.p., art. 315 c.p.p..
 
@@ -11,20 +11,22 @@
 - «Sono stato agli arresti domiciliari e alla fine prosciolto: posso chiedere un indennizzo?»
 
 ## Presupposti
-- Lo stesso diritto spetta al prosciolto per qualsiasi causa o al condannato che nel corso del processo sia stato sottoposto a custodia cautelare, quando con decisione irrevocabile risulti accertato che il provvedimento che ha disposto la misura è stato emesso o mantenuto senza che sussistessero le condizioni di applicabilità previste dagli articoli 273 e 280. — _art. 314 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Quando con la sentenza o con il provvedimento di archiviazione è stato affermato che il fatto non è previsto dalla legge come reato per abrogazione della norma incriminatrice, il diritto alla riparazione è altresì escluso per quella parte di custodia cautelare sofferta prima della abrogazione medesima. — _art. 314 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'entità della riparazione non può comunque eccedere lire un miliardo. — _art. 315 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 314 c.p.p.: Corte cost. n. 310/1996 ha dichiarato «l'illegittimita' costituzionale del presente articolo "nella parte in cui non prevede il diritto all'equa riparazione anche per la detenzione ingiustamente patita a cusa di erroneo ordine di esecuzione». L'articolo non si applica. — _art. 314 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 314 c.p.p.: Corte cost. n. 109/1999 ha dichiarato «l'illegittimita' costituzionale del comma 1 del presente articolo "nella parte in cui non prevede che chi e' stato prosciolto con sentenza irrevocabile perche' il fatto non sussiste, per non avere commesso il fatto, perche' il fatto non costituisce reato o non e' previsto dalla legge come reato, ha diritto a un'equa riparazione per la detenzione subita a causa di arresto in flagranza o di fermo di indiziato di delitto, entro gli stessi limiti stabiliti per la custodia cautelare"; Ha inoltre dichiarato l'illegittimita' costituzionale del comma 2 del presente articolo "nella parte in cui non pre». Il testo si legge con questa regola. — _art. 314 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 314 c.p.p.: Corte cost. n. 219/2008 ha dichiarato «l'illegittimita' costituzionale dell' art. 314 del codice di procedura penale , nella parte in cui, nell'ipotesi di detenzione cautelare sofferta, condiziona in ogni caso il diritto all'equa riparazione al proscioglimento nel merito dalle imputazioni, secondo quanto precisato in motivazione». Il testo si legge con questa regola. — _art. 314 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 315 c.p.p.: Corte cost. n. 446/1997 ha dichiarato «l'illegittimita' costituzionale del comma 1 del presente articolo , nella parte in cui prevede che il termine per proporre la domanda di riparazione decorre dalla pronuncia del provvedimento di archiviazione, anziche' dal giorno in cui, ricorrendo le condizioni previste dall'articolo 312, comma 3, del presente codice di procedura penale , e' stata effettuata la notificazione del provvedimento di archiviazione alla persona nei cui confronti detto provvedimento e' stato pronunciato». Il testo si legge con questa regola. — _art. 315 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La domanda di riparazione deve essere proposta, a pena di inammissibilità, entro due anni dal giorno in cui la sentenza di proscioglimento o di condanna è divenuta irrevocabile, la sentenza di non luogo a procedere è divenuta inoppugnabile o è stata effettuata la notificazione del provvedimento di archiviazione alla persona nei cui confronti è stato pronunciato a norma del comma 3 dell'articolo 314. — _art. 315 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Chi è stato prosciolto con sentenza irrevocabile perché il fatto non sussiste, per non aver commesso il fatto, perché il fatto non costituisce reato o non è previsto dalla legge come reato, ha diritto a un'equa riparazione per la custodia cautelare subita, qualora non vi abbia dato o concorso a darvi causa per dolo o colpa grave. L'esercizio da parte dell'imputato della facoltà di cui all'articolo 64, comma 3, lettera b), non incide sul diritto alla riparazione di cui al primo periodo. — _art. 314 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -45,15 +47,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 314 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 310/1996, Corte cost. n. 109/1999, Corte cost. n. 219/2008); il testo va letto con le pronunce della Corte.
 - art. 315 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 446/1997); il testo va letto con le pronunce della Corte.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40494/2026, Corte di Cassazione — penale, sez. 4, n. 40495/2026, Corte costituzionale, n. 119/2017, Corte di Cassazione — penale, sez. 4, n. 40216/2026, Corte costituzionale, n. 59/2005, Corte costituzionale, n. 446/1997.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 314 c.p.p. (Presupposti e modalità della decisione) — testo vigente, aggiornamento archivio n.d., versione `087e6dde1e7a010b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art314
 - art. 315 c.p.p. (Procedimento per la riparazione) — testo vigente, aggiornamento archivio n.d., versione `b988673d6256e059` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art315
-- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 3, n. 40611/2026 (testo integrale) — versione `fe7125096977870f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340611S&rows=1&wt=json
 - Corte costituzionale, n. 214/2013 (testo integrale) — versione `cc1:efe38094eb08` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/214
 - Corte costituzionale, n. 113/2011 (testo integrale) — versione `cc1:f623ed1bccf6` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/113
@@ -63,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|119/2017, pronuncia:Corte di Cassazione — penale|40494/2026, pronuncia:Corte di Cassazione — penale|40495/2026
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4

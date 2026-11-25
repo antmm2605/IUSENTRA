@@ -1,6 +1,6 @@
 # Diritti dei soci
 
-- ID: `ist-tuf-diritti-dei-soci` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:09
+- ID: `ist-tuf-diritti-dei-soci` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:22
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 125-bis d.lgs. 58/1998 (TUF), art. 125-bis.1 d.lgs. 58/1998 (TUF), art. 125-ter d.lgs. 58/1998 (TUF), art. 125-quater d.lgs. 58/1998 (TUF).
@@ -12,6 +12,7 @@
 - «Voglio farmi rappresentare in assemblea da un delegato perché non posso partecipare.»
 
 ## Presupposti
+- I commi 1, 2, 3 e 5 si applicano anche alle società le cui azioni sono ammesse alla negoziazione su un sistema multilaterale di negoziazione. — _art. 125-bis.1 d.lgs. 58/1998 (TUF)_ (ancora letterale trovata nel testo vigente)
 - Lo statuto può prevedere la modalità esclusiva con cui l'assemblea può essere svolta, fermo restando quanto previsto ai commi 5 e 7. — _art. 125-bis.1 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Ove già non richiesto da altre disposizioni di legge, l'organo di amministrazione entro il termine di pubblicazione dell'avviso di convocazione dell'assemblea previsto in ragione di ciascuna delle materie all'ordine del giorno, mette a disposizione del pubblico presso la sede sociale, sul sito Internet della società, e con le altre modalità previste dalla Consob con regolamento, una relazione su ciascuna delle materie all'ordine del giorno. — _art. 125-ter d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - La Consob stabilisce con regolamento le modalità di esercizio del voto e di svolgimento dell'assemblea nei casi previsti dall' articolo 2370, comma quarto, del codice civile . — _art. 127 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -84,3 +85,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17131/2025
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17131/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti

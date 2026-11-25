@@ -1,7 +1,7 @@
 # Assegnazione e della vendita (espropriazione presso terzi)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 552 c.p.c., art. 553 c.p.c., art. 554 c.p.c..
 
@@ -24,7 +24,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'ordinanza di assegnazione, pronunciata entro il termine previsto dall'articolo 551-bis, primo comma, diventa inefficace se non è notificata al terzo entro i sei mesi successivi alla scadenza del medesimo termine di cui all'articolo 551-bis, primo comma. — _art. 553 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Se il terzo si dichiara o è dichiarato possessore di cose appartenenti al debitore, il giudice dell'esecuzione, sentite le parti, provvede per l'assegnazione o la vendita delle cose mobili a norma degli articoli 529 e seguenti, o per l'assegnazione dei crediti a norma dell'articolo seguente. — _art. 552 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -41,7 +41,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Peraltro, ai sensi dell’art.552 c.p.c., trattandosi di legittimario che non era stato dispensato dall’imputazione, le assegnazioni fatte dal testatore sarebbero soggette a riduzione. — _Corte di Cassazione — civile, sez. 2, n. 18056/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) – si fosse dichiarato creditore non di somme di danaro, bensì di beni mobili, il giudice dell’esecuzione assegnava ad ADER la predetta somma di € 53.813,25, come “controvalore all’ultimo valore di quota disponibile”, senza disporre, invece, la vendita ex art. 552 cod. proc. civ. Avverso l’ordinanza di assegnazione proponeva opposizione DM, innanzitutto reiterando l’eccezione d’improcedibilità dell’esecuzione ex art. — _Corte di Cassazione — civile, sez. 3, n. 29962/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Il giudice dell'esecuzione, attraverso la richiamata ordinanza, non esercita alcun potere decisorio di tipo contenzioso, né attribuisce al creditore un nuovo titolo, ma si limita - dopo aver verificato la sussistenza dei presupposti previsti dall'art. 553 del codice di procedura civile - ad autorizzare il creditore ad avvalersi della citata modalità esecutiva. — _Corte costituzionale, n. 65/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -49,17 +48,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28541/2026, Corte di Cassazione — civile, sez. 3, n. 28263/2026, Corte costituzionale, n. 193/2022.
+- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 552 c.p.c. (Assegnazione e vendita di cose dovute dal terzo) — testo vigente, aggiornamento archivio n.d., versione `4efffda88c236df4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art552
 - art. 553 c.p.c. (Assegnazione e vendita di crediti) — testo vigente, aggiornamento archivio n.d., versione `761eaa4b2aaf4821` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art553
 - art. 554 c.p.c. (Pegno o ipoteca a garanzia del credito assegnato) — testo vigente, aggiornamento archivio n.d., versione `21b4826e9123e3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art554
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
 - Corte di Cassazione — civile, sez. 2, n. 18056/2025 (testo integrale) — versione `98f176406b14f636` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025218056S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29962/2024 (testo integrale) — versione `07e2c8618bfe56ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329962S&rows=1&wt=json
 - Corte costituzionale, n. 65/2022 (testo integrale) — versione `cc1:beb583f3e30f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/65
 
 ## Cronologia delle revisioni
@@ -67,3 +66,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|193/2022, pronuncia:Corte di Cassazione — civile|28541/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28263/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|29962/2024

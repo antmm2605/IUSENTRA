@@ -28364,3 +28364,6497 @@ rinominate: 0
 invariate: 785
 ritirate: 0
 schede: 786
+
+## [2026-11-25T13:09:21+01:00] lint | controllo della wiki
+event_id: 8c6b6d6d7e8db81ea37d
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Atto di citazione (rito ordinario di cognizione)
+event_id: 994d8b461903d9ac9cfd
+scheda: ist-citazione
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Comparsa di costituzione e risposta
+event_id: 3dfebccd67e09e1ccf9a
+scheda: ist-comparsa
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cpc:409, norma:dlgs168:3, norma:cpc:9
+fonti_aggiunte: norma:cpc:409, norma:dlgs168:3
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Memorie integrative art. 171-ter c.p.c.
+event_id: 4e00262390a131b508fa
+scheda: ist-memorie-171ter
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Atto di appello civile
+event_id: ffb01008699fff6c6c2b
+scheda: ist-appello-civile
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso per cassazione civile
+event_id: 097bd4abdefb170e639e
+scheda: ist-cassazione-civile
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Revocazione della sentenza
+event_id: b8e61ed231d8d57cb9b7
+scheda: ist-revocazione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:9
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione di terzo
+event_id: e1d7a23891e2d05348be
+scheda: ist-opposizione-terzo
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Regolamento di competenza
+event_id: 0805287cb4218243361d
+scheda: ist-regolamento-competenza
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento semplificato di cognizione (art. 281-decies)
+event_id: 7d85b9654e692d799065
+scheda: ist-rito-semplificato
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: 03763fba3a40777cd513
+scheda: ist-ricorso-700
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestro conservativo e giudiziario
+event_id: 0782711d1a59964799c6
+scheda: ist-sequestro
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:21, norma:cpc:9
+fonti_aggiunte: norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
+event_id: 1b284561bab98945a1c2
+scheda: ist-atp
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2960, norma:tub:125, norma:cpc:152, norma:cpc:9
+fonti_aggiunte: norma:cc:2960, norma:tub:125
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Istruzione preventiva (testimoni a futura memoria, art. 692)
+event_id: 297006c71e1b8d9bf071
+scheda: ist-istruzione-preventiva
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Reclamo cautelare (art. 669-terdecies)
+event_id: 726984f195159240e374
+scheda: ist-reclamo-cautelare
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:28, norma:dlgs168:3, norma:cpc:9
+fonti_aggiunte: norma:cpc:28, norma:dlgs168:3
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione di reintegrazione (spoglio)
+event_id: 86bbc66ecf8d82c4c200
+scheda: ist-reintegrazione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione di manutenzione
+event_id: dcb0c235cabb3f219ec3
+scheda: ist-manutenzione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Denuncia di nuova opera e di danno temuto
+event_id: 0f6b4dea86c57a9fb051
+scheda: ist-nuova-opera
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946
+fonti_tolte: norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso per decreto ingiuntivo
+event_id: 552947a6fadecf34df41
+scheda: ist-decreto-ingiuntivo
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: 0d63e28acd779067c9e8
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: c9fe83a17bf0cb8bb013
+scheda: ist-opposizione-di
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cpc:167, norma:cpc:38, norma:cpc:9
+fonti_tolte: norma:cpc:167, norma:cpc:38, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: 08e1d69bf2b62d4509ed
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:645, norma:cpc:9
+fonti_aggiunte: norma:cpc:645
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Atto di precetto
+event_id: e95e3869f559021e627e
+scheda: ist-precetto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:615
+fonti_tolte: norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pignoramento mobiliare presso il debitore
+event_id: 193e209e92bf40b14e91
+scheda: ist-pignoramento-mobiliare
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pignoramento immobiliare
+event_id: 1f47e3d12dcef20e1268
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:26
+fonti_aggiunte: norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cpc:26
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pignoramento presso terzi
+event_id: 48052beb9cb417fc5677
+scheda: ist-pignoramento-terzi
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione all'esecuzione (art. 615)
+event_id: a894ba820ad199374ff7
+scheda: ist-opposizione-esecuzione
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione agli atti esecutivi (art. 617)
+event_id: 10e2ea4704099d7458c5
+scheda: ist-opposizione-atti-esecutivi
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione di terzo all'esecuzione (art. 619)
+event_id: 08367d963a182114e40f
+scheda: ist-opposizione-terzo-esecuzione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Conversione del pignoramento (art. 495)
+event_id: 6ce89e87c492f74cce5c
+scheda: ist-conversione-pignoramento
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricerca telematica dei beni (art. 492-bis)
+event_id: ad4ed798c0780b607d69
+scheda: ist-ricerca-beni
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
+event_id: a5c2e1b78492fd25582e
+scheda: ist-obblighi-fare
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Separazione personale (giudiziale e consensuale)
+event_id: ddbb38bf860544289a43
+scheda: ist-separazione
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Divorzio (scioglimento e cessazione degli effetti civili)
+event_id: cdc8535e2822ece29366
+scheda: ist-divorzio
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Modifica delle condizioni di separazione o divorzio
+event_id: 6c709c7d309e0653b107
+scheda: ist-modifica-condizioni
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:ccii:40, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis
+fonti_aggiunte: norma:ccii:40, norma:dlgs206:73
+fonti_tolte: norma:cc:2934, norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
+event_id: 69e4f2fbb1da05086882
+scheda: ist-affidamento
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:2934, norma:cpc:473bis
+fonti_tolte: norma:cc:2934, norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mantenimento dei figli e del coniuge
+event_id: bd8f04a68b894187b8ca
+scheda: ist-mantenimento
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:2941, norma:dlgs206:141, norma:cc:2934
+fonti_aggiunte: norma:cc:2941, norma:dlgs206:141
+fonti_tolte: norma:cc:2934
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ordini di protezione contro gli abusi familiari
+event_id: 9939b1680c8f7b1db695
+scheda: ist-ordini-protezione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Negoziazione assistita familiare
+event_id: 539de98d22d948f2177a
+scheda: ist-negoziazione-familiare
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disconoscimento di paternità
+event_id: f9de04ba79a844653dde
+scheda: ist-disconoscimento
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accettazione con beneficio d'inventario
+event_id: 3d85577e8de888494008
+scheda: ist-beneficio-inventario
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rinuncia all'eredità
+event_id: 4ae06237b1972a4f12f7
+scheda: ist-rinuncia-eredita
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Petizione di eredità
+event_id: 679defdffaff42054d51
+scheda: ist-petizione-eredita
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cpc:22, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Divisione ereditaria (e scioglimento della comunione)
+event_id: dc18a93e5bdc1a9cd49c
+scheda: ist-divisione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:cpc:23
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione di riduzione (lesione di legittima)
+event_id: d73e6e598d743eb3039a
+scheda: ist-riduzione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:135vicies, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:135vicies
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazione della delibera condominiale (art. 1137)
+event_id: a8a09517c49e74f7f874
+scheda: ist-delibera-condominio
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:cpc:447bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Revoca giudiziale dell'amministratore di condominio
+event_id: 9b8dc546a7799cdb48a9
+scheda: ist-revoca-amministratore
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Danni da parti comuni e liti condominiali
+event_id: 882705cb3deeb39a9ca5
+scheda: ist-lite-condominio
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione negatoria
+event_id: b8477361e5530141cab5
+scheda: ist-negatoria
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione confessoria (servitù)
+event_id: 712967c6d2f18a7261ea
+scheda: ist-confessoria
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Usucapione
+event_id: acc8dc415a3477989081
+scheda: ist-usucapione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Regolamento di confini
+event_id: 021bc7e0061c19a23837
+scheda: ist-regolamento-confini
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:2967, norma:cpc:21, norma:cpc:473bis, norma:tub:125, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2967, norma:cpc:21, norma:cpc:473bis, norma:tub:125
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: e794978621abfa0ed8d8
+scheda: ist-risoluzione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|28983/2026
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|28983/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: 7e0d07a27e1e0e31d28e
+scheda: ist-caparra
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:ccii:130, norma:l392:38, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|5082/2026
+fonti_aggiunte: norma:ccii:130, norma:l392:38
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|5082/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rescissione del contratto
+event_id: e82f082424da3f0d0f97
+scheda: ist-rescissione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: 6411c7e9da0ce228b6ed
+scheda: ist-annullamento
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Nullità del contratto
+event_id: 3540b5f846c9a6666160
+scheda: ist-nullita
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: 15afa47d33783c8a4c9f
+scheda: ist-esecuzione-2932
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cpc:28, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:28, norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Recesso dal contratto
+event_id: 03e9fa77c2825985a601
+scheda: ist-recesso-contratto
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:dlgs206:53, norma:dlgs206:73, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:53, norma:dlgs206:73
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: 0212f05734c796fc8c1b
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: 9e24b24518c248c2f747
+scheda: ist-diffida-1454
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:ccii:119, norma:ccii:133, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:119, norma:ccii:133, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: ba50534c32edda8dd23f
+scheda: ist-vizi-appalto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:dl132:3, pronuncia:Corte di Cassazione — civile|25702/2026
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:dl132:3, pronuncia:Corte di Cassazione — civile|25702/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
+event_id: 4afea5a4d4f2600b7de7
+scheda: ist-sinistro-stradale
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: norma:cpc:7
+fonti_tolte: norma:cpc:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Negoziazione assistita per sinistri stradali
+event_id: 32c1820f01c857f8871c
+scheda: ist-negoziazione-sinistri
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cpc:442, norma:cpc:7
+fonti_aggiunte: norma:cpc:442
+fonti_tolte: norma:cpc:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Responsabilità sanitaria (l. 24/2017)
+event_id: baa7953f92a74e689e26
+scheda: ist-responsabilita-medica
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Danno da cose in custodia (art. 2051) e insidia stradale
+event_id: 5ec4d9d22f066e692a88
+scheda: ist-cose-in-custodia
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diffamazione: risarcimento civile
+event_id: d6b0f9b6287fa385a954
+scheda: ist-diffamazione-civile
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazione del licenziamento
+event_id: 149637008c715005994c
+scheda: ist-licenziamento
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Differenze retributive e crediti di lavoro
+event_id: dcdf035a34739aa6c4df
+scheda: ist-differenze-retributive
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: 8f8533bab6e0a61f9743
+scheda: ist-tfr
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mobbing, straining e demansionamento
+event_id: 7b5034281890bd213f62
+scheda: ist-mobbing
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: 2f7d9c414e8ab6d6a47c
+scheda: ist-ricorso-414
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Conciliazione in materia di lavoro (artt. 410-412-ter)
+event_id: 378cdf8f6696d65edcb8
+scheda: ist-conciliazione-lavoro
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: c84241433085152ab9e4
+scheda: ist-di-retribuzioni
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello nel rito del lavoro (art. 434)
+event_id: 1f17b8f2dbab4d1fdaa5
+scheda: ist-appello-lavoro
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: c5a9788da6483844537d
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: 8f29da8ff6f97c1dfeff
+scheda: ist-carta-docente
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
+event_id: 7b694a8936725e9d03fc
+scheda: ist-abuso-termine-pa
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione forzata contro la PA e ottemperanza del giudicato
+event_id: 3efa46e87805c80f8ce5
+scheda: ist-esecuzione-contro-pa
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso amministrativo INPS
+event_id: cbaf952336915ff830bc
+scheda: ist-ricorso-amministrativo-inps
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:413, norma:dlgs168:3
+fonti_aggiunte: norma:cpc:413, norma:dlgs168:3
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: 831495f89c19bdcfdf31
+scheda: ist-ricorso-442
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accertamento tecnico preventivo obbligatorio (art. 445-bis)
+event_id: ff4caf31ea75a5055d5b
+scheda: ist-atpo-445bis
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:dl269:42, pronuncia:Corte di Cassazione — civile|28720/2026
+fonti_aggiunte: norma:dl269:42
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28720/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: 4cca55529c8b172ddd4c
+scheda: ist-sfratto-morosita
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Licenza e sfratto per finita locazione
+event_id: 041ae7f1d1f89aac119d
+scheda: ist-sfratto-finita-locazione
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione alla convalida di sfratto e termine di grazia
+event_id: bb93ce84aee213c32812
+scheda: ist-opposizione-convalida
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cpc:28, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:28
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione per rilascio dell'immobile
+event_id: cb517b211c9da7879d63
+scheda: ist-rilascio
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Recesso del conduttore per gravi motivi
+event_id: 88b50e41b29b2c2baae6
+scheda: ist-recesso-conduttore
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:447bis
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Aggiornamento ISTAT del canone
+event_id: 2c37bc67d21b2cf95939
+scheda: ist-aggiornamento-canone
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:ccii:272, norma:cpc:447bis
+fonti_aggiunte: norma:ccii:272
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Restituzione del deposito cauzionale e cause di locazione
+event_id: 835ac8ab162795f0c9f1
+scheda: ist-deposito-cauzionale
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cc:2946
+fonti_aggiunte: norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Restituzione del canone non registrato o in nero
+event_id: c3f2e9a5f6bfa0ffc5d7
+scheda: ist-canone-nero
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cpc:447bis
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Garanzia legale di conformità
+event_id: dadbfddc9b20fc26c028
+scheda: ist-garanzia-conformita
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritto di recesso del consumatore
+event_id: 77f37625a6bf136330ef
+scheda: ist-recesso-consumatore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33, norma:dlgs206:66bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Clausole vessatorie
+event_id: e2ee58f1cc86fef54e15
+scheda: ist-clausole-vessatorie
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cc:2943, norma:cpc:413, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2943, norma:cpc:413, norma:cpc:447bis
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: 03191efce2dc020a0311
+scheda: ist-pratiche-scorrette
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Risoluzione alternativa delle controversie di consumo (ADR, Corecom)
+event_id: 9ff11450ccc63a8864de
+scheda: ist-adr-consumo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Foro del consumatore e competenza
+event_id: f476a015582846a11067
+scheda: ist-foro-consumatore
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:2957, norma:cpc:9, norma:dlgs206:134, norma:cc:2934, norma:cc:2946, norma:dpr115:13, norma:dpr115:30
+fonti_aggiunte: norma:cc:2957, norma:cpc:9, norma:dlgs206:134
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:dpr115:13, norma:dpr115:30
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Usura bancaria
+event_id: d0b97704268572831b2b
+scheda: ist-usura
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:ccii:130, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:130
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Anatocismo e ripetizione di indebito bancario
+event_id: 3131f55b6513f770fb3b
+scheda: ist-anatocismo
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
+event_id: 9b5557d2b5be63fbb4b1
+scheda: ist-estratti-conto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Arbitro Bancario Finanziario (ABF)
+event_id: 5bd8671a15f5a72f127e
+scheda: ist-abf
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Arbitro per le Controversie Finanziarie (ACF)
+event_id: ed642244548baf0f921a
+scheda: ist-acf
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Segnalazione illegittima in Centrale Rischi o CRIF
+event_id: 3d417218cfcf5999acb3
+scheda: ist-centrale-rischi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazione delle delibere societarie
+event_id: 148db2e4363a8c59b0d4
+scheda: ist-impugnazione-delibere-societarie
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione di responsabilità contro gli amministratori
+event_id: fb1bb24f6a4ad9c46b49
+scheda: ist-responsabilita-amministratori
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|27937/2026
+fonti_aggiunte: norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|27937/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Recesso del socio
+event_id: ee3cdc1f4fa9c8af4bbb
+scheda: ist-recesso-socio
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Composizione negoziata della crisi
+event_id: 386ac2674faccf49e015
+scheda: ist-composizione-negoziata
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Concordato preventivo
+event_id: cc1817f722ff496bf895
+scheda: ist-concordato
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: 94e8b9e3c9ccf165197c
+scheda: ist-liquidazione-controllata
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ristrutturazione dei debiti del consumatore
+event_id: 4ec0a1eaa9651eeb7678
+scheda: ist-ristrutturazione-consumatore
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esdebitazione (anche del debitore incapiente)
+event_id: 6737986ddcd81758a033
+scheda: ist-esdebitazione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: 1a01fe8c7285636b5d95
+scheda: ist-ricorso-tar
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Motivi aggiunti
+event_id: 91703eb8719e820b336a
+scheda: ist-motivi-aggiunti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensiva e misure cautelari al TAR
+event_id: 01508e243c80a2d575f2
+scheda: ist-sospensiva
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudizio di ottemperanza
+event_id: 58ec3a9da78a536b250f
+scheda: ist-ottemperanza
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accesso agli atti (l. 241/1990, art. 116 c.p.a.)
+event_id: b4290bc9729933710db6
+scheda: ist-accesso-atti
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso avverso il silenzio della PA
+event_id: 3d247b21b76f8f18de72
+scheda: ist-silenzio
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpa:7
+fonti_tolte: norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso straordinario al Capo dello Stato
+event_id: c4e6e3af11032b54d298
+scheda: ist-ricorso-straordinario
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contenzioso sugli appalti pubblici (art. 120 c.p.a.)
+event_id: fbac7142b720a85e1dde
+scheda: ist-appalti-120
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso tributario di primo grado
+event_id: 9f690db352665433b6ee
+scheda: ist-ricorso-tributario
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
+event_id: 14c67294870cf26eb31d
+scheda: ist-reclamo-mediazione-tributaria
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:21, norma:dlgs206:141, norma:dlgs28:8, norma:dlgs546:2
+fonti_aggiunte: norma:cpc:21, norma:dlgs206:141, norma:dlgs28:8
+fonti_tolte: norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Autotutela tributaria
+event_id: 980d2f2761763065c6fb
+scheda: ist-autotutela-tributaria
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cpc:21, norma:dlgs546:2
+fonti_aggiunte: norma:cpc:21
+fonti_tolte: norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accertamento con adesione
+event_id: c05cd404f7d79c42a3f1
+scheda: ist-adesione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione dell'atto impugnato (art. 47)
+event_id: 309c220e713ffff40f3f
+scheda: ist-sospensione-tributaria
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello tributario
+event_id: 4cd734e4f981f6780ac4
+scheda: ist-appello-tributario
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rateizzazione delle cartelle
+event_id: 1fc560bb0975cb04ff1e
+scheda: ist-rateizzazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:dlgs546:2
+fonti_tolte: norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Definizioni agevolate (rottamazione)
+event_id: 418fe2685dae4048fe29
+scheda: ist-definizioni-agevolate
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:dlgs206:33, norma:dlgs546:2, pronuncia:Corte di Cassazione — civile|20157/2026
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:dlgs546:2, pronuncia:Corte di Cassazione — civile|20157/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Querela
+event_id: d33a0a87e6658d045894
+scheda: ist-querela
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpp:4, norma:cpp:6
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Remissione della querela
+event_id: 64d367308bdf0136befe
+scheda: ist-remissione-querela
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:dlgs209:148, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:dlgs209:148
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione alla richiesta di archiviazione
+event_id: 8509d49c5db808952d2e
+scheda: ist-opposizione-archiviazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:28, norma:cpc:447bis, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:28, norma:cpc:447bis
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Applicazione della pena su richiesta (patteggiamento)
+event_id: 9e33651709156e2dbc87
+scheda: ist-patteggiamento
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:413, norma:cpp:4, norma:cpp:6, pronuncia:Corte di Cassazione — penale|40642/2026
+fonti_aggiunte: norma:cpc:23, norma:cpc:413
+fonti_tolte: norma:cpp:4, norma:cpp:6, pronuncia:Corte di Cassazione — penale|40642/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudizio abbreviato
+event_id: 5590464d883ab25f2d89
+scheda: ist-abbreviato
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpp:4, norma:cpp:6
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: bb9d3d63f7ec5ce8aab1
+scheda: ist-messa-alla-prova
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:2952, norma:ccii:217, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2952, norma:ccii:217
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riesame e appello cautelare
+event_id: a2074c43d105019cefeb
+scheda: ist-riesame
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello penale
+event_id: ea09fa02b01d6c89cc22
+scheda: ist-appello-penale
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cpp:4, norma:cpp:6
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso per cassazione penale
+event_id: cf48cc638c054f0bcbc4
+scheda: ist-cassazione-penale
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Costituzione di parte civile
+event_id: 8e5d00d714bd649ecc86
+scheda: ist-parte-civile
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:dlgs168:3, norma:dlgs206:33
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giustizia riparativa
+event_id: 82ad5c0f3d04dbaba334
+scheda: ist-giustizia-riparativa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione penale e incidente di esecuzione
+event_id: 4b2f995f36645e4f0427
+scheda: ist-esecuzione-penale
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
+event_id: e773f28ce5413a692c5d
+scheda: ist-ricorso-prefetto
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione al verbale davanti al giudice di pace (art. 204-bis cod. strada, art. 7 d.lgs. 150/2011)
+event_id: aa3bca64f5d6979e16f5
+scheda: ist-ricorso-gdp-cds
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: 0d3da98ced4db85fe652
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso contro il diniego di protezione internazionale
+event_id: 21d508f58ab240426533
+scheda: ist-protezione-internazionale
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diniego o revoca del permesso di soggiorno ed espulsione
+event_id: df27d7e998ac6a295b33
+scheda: ist-permesso-soggiorno
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:2378, norma:cc:2957
+fonti_aggiunte: norma:cc:2378, norma:cc:2957
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Reclamo al Garante privacy
+event_id: 141176113eb1d085c076
+scheda: ist-reclamo-garante
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:dlgs150_11:10, norma:privacy:143, norma:cc:2934, norma:cc:2946
+fonti_aggiunte: norma:dlgs150_11:10, norma:privacy:143
+fonti_tolte: norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso al giudice per violazione dei dati personali
+event_id: 70ae62f5ee821c1fc3c7
+scheda: ist-ricorso-giudice-privacy
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diffida e messa in mora
+event_id: 1f139ba03e7ea3d37736
+scheda: ist-diffida-messa-mora
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: 20b8884cda25198ae13f
+scheda: ist-mediazione
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Negoziazione assistita (d.l. 132/2014)
+event_id: 06aac2d0b901087ea272
+scheda: ist-negoziazione-assistita
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:442
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Transazione
+event_id: 4d773f536e663b8e5560
+scheda: ist-transazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:ccii:207, norma:ccii:63, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:207, norma:ccii:63
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Parere legale scritto
+event_id: a0554b6c0409f4f987a8
+scheda: ist-parere
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cpc:447bis, norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:447bis, norma:cpc:473bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Consulenza tecnica preventiva ai fini conciliativi (art. 696-bis)
+event_id: 8e1c32df3db734fa64b3
+scheda: ist-atp-conciliativo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2957, norma:tub:125, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2957, norma:tub:125
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Condizioni di procedibilità nelle cause di locazione
+event_id: e0961a4e2d4748253d9d
+scheda: ist-procedibilita-locazione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:2943
+fonti_aggiunte: norma:cc:2943
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestro ante causam: efficacia e inizio del giudizio di merito
+event_id: 78b76cc4a89882039c33
+scheda: ist-sequestro-ante-causam
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza per territorio nelle cause di pagamento
+event_id: d7c898b5f35a2344a1f6
+scheda: ist-competenza-pagamento
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:10, norma:cpc:14, norma:cpc:152, norma:cpc:7, norma:cpc:9, norma:dpr115:13, norma:dpr115:30
+fonti_aggiunte: norma:cc:2957, norma:ccii:17
+fonti_tolte: norma:cpc:10, norma:cpc:14, norma:cpc:152, norma:cpc:7, norma:cpc:9, norma:dpr115:13, norma:dpr115:30
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rimessione in termini (art. 153 c.p.c.)
+event_id: f332e0badd4546f15b69
+scheda: ist-rimessione-termini
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Danno da attività pericolose (art. 2050 c.c.)
+event_id: 24ca140431b32e0bf221
+scheda: ist-attivita-pericolose
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Violazione dei dati personali (data breach)
+event_id: 88056c012981c254d163
+scheda: ist-data-breach
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:473bis, norma:cpc:9, norma:privacy:152
+fonti_aggiunte: norma:cpc:409, norma:cpc:473bis
+fonti_tolte: norma:cpc:9, norma:privacy:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Persone fisiche
+event_id: de1ca81d7aa60ea5a60e
+scheda: ist-cc-persone-fisiche
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Persone giuridiche: disposizioni generali
+event_id: 3a2eeb97eabfeed9b94e
+scheda: ist-cc-persone-giuridiche-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2941, norma:l392:80, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:l392:80
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Associazioni e delle fondazioni
+event_id: fe5a17620ace5c93298a
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Associazioni non riconosciute e dei comitati
+event_id: 46a7dfe7d9e295b82a18
+scheda: ist-cc-associazioni-non-riconosciute-e-dei-comitati
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2944, norma:cc:2966, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2944, norma:cc:2966, norma:cpc:447bis
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Domicilio e della residenza
+event_id: 3d1c0ede12cd7c14d173
+scheda: ist-cc-domicilio-e-della-residenza
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:269, norma:ccii:68, norma:cpc:22, norma:cpc:413, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:269, norma:ccii:68, norma:cpc:22, norma:cpc:413
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Parentela e dell'affinità
+event_id: 82beaff407dc082769a7
+scheda: ist-cc-parentela-e-dell-affinita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:l392:31, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
+fonti_aggiunte: norma:l392:31
+fonti_tolte: norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Promessa di matrimonio
+event_id: 250af30d77239df645ae
+scheda: ist-cc-promessa-di-matrimonio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis
+fonti_tolte: norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Condizioni necessarie per contrarre matrimonio
+event_id: 0c1e7e18c9663680ac67
+scheda: ist-cc-condizioni-necessarie-per-contrarre-matrimonio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Nullità del matrimonio
+event_id: faf01a4714b730894a81
+scheda: ist-cc-nullita-del-matrimonio
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti e dei doveri che nascono dal matrimonio
+event_id: 8040702fe4ba65d48ea1
+scheda: ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934
+fonti_tolte: norma:cc:2934
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scioglimento del matrimonio e della separazione dei coniugi
+event_id: e0f21ea687751adaaba1
+scheda: ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2941, norma:cpc:23, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis12
+fonti_aggiunte: norma:cc:2941, norma:cpc:23, norma:dlgs206:73
+fonti_tolte: norma:cc:2934, norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Regime patrimoniale della famiglia: disposizioni generali
+event_id: 736552ab452cf1254d2b
+scheda: ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:44, norma:dlgs168:3, norma:dlgs206:47, norma:cc:2934
+fonti_aggiunte: norma:ccii:44, norma:dlgs168:3, norma:dlgs206:47
+fonti_tolte: norma:cc:2934
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Fondo patrimoniale
+event_id: 86cf0211190d1923b772
+scheda: ist-cc-fondo-patrimoniale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:237, norma:ccii:44, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
+fonti_aggiunte: norma:ccii:237, norma:ccii:44
+fonti_tolte: norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Comunione legale
+event_id: af343b6ca47542d2785a
+scheda: ist-cc-comunione-legale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:23
+fonti_aggiunte: norma:cpc:23
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Regime di separazione dei beni
+event_id: f9567d9f34b18d16bd62
+scheda: ist-cc-regime-di-separazione-dei-beni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:40, norma:dlgs168:3, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis
+fonti_aggiunte: norma:ccii:40, norma:dlgs168:3, norma:dlgs206:73
+fonti_tolte: norma:cc:2934, norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impresa familiare
+event_id: d7f2ee2347bcd322edb3
+scheda: ist-cc-impresa-familiare
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2949, norma:cpc:409, norma:cpc:442, norma:dlgs209:149, norma:cc:2934, norma:cpc:473bis
+fonti_aggiunte: norma:cc:2949, norma:cpc:409, norma:cpc:442, norma:dlgs209:149
+fonti_tolte: norma:cc:2934, norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Presunzione di paternità
+event_id: baa72f770f993c65a6c0
+scheda: ist-cc-presunzione-di-paternita
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12
+fonti_tolte: norma:cpc:473bis, norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prove della filiazione
+event_id: 93a15d6419d460dc429e
+scheda: ist-cc-prove-della-filiazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cpc:473bis
+fonti_tolte: norma:cc:2934, norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio
+event_id: 6542389d98b098235a5f
+scheda: ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:473bis
+fonti_tolte: norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riconoscimento dei figli nati fuori dal matrimonio
+event_id: e28c6668d19a466bb8d1
+scheda: ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Dichiarazione giudiziale della paternità e della maternità
+event_id: 0c33ee54af941f5016f5
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:21, pronuncia:Corte di Cassazione — civile|3539/2026
+fonti_aggiunte: norma:cpc:20, norma:cpc:21
+fonti_tolte: pronuncia:Corte di Cassazione — civile|3539/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti e doveri del figlio
+event_id: 0435ffd23e3315acbf99
+scheda: ist-cc-diritti-e-doveri-del-figlio
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
+event_id: 56bc7a4f866367d20151
+scheda: ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:28, norma:cpc:473bis
+fonti_aggiunte: norma:cpc:23, norma:cpc:28
+fonti_tolte: norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutore e del protutore
+event_id: acd2db11a3cc2dbf2ebf
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis12
+fonti_tolte: norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esercizio della tutela
+event_id: ff77c6d666617cb976bf
+scheda: ist-cc-esercizio-della-tutela
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Affiliazione e dell'affidamento
+event_id: bce49d2517813d7e9d65
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12
+fonti_tolte: norma:cpc:473bis, norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Amministrazione di sostegno
+event_id: 7b42b3e4333612d633c7
+scheda: ist-cc-amministrazione-di-sostegno
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Interdizione, della inabilitazione e della incapacità naturale
+event_id: fc50dae64f9a9250aed1
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Alimenti
+event_id: 46f390ae3016739af1b0
+scheda: ist-cc-alimenti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:473bis
+fonti_tolte: norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Apertura della successione, della delazione e dell'acquisto dell'eredità
+event_id: 6420e169d72301d4ed23
+scheda: ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Indegnità
+event_id: facbb5cc503bc660bb36
+scheda: ist-cc-indegnita
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rappresentazione
+event_id: fb6f1f2f1e12635a89cc
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accettazione dell'eredità: disposizioni generali
+event_id: 161e37a9cbba6224ebd2
+scheda: ist-cc-accettazione-dell-eredita-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Beneficio d'inventario
+event_id: 28f96b153d5afbec0a12
+scheda: ist-cc-beneficio-d-inventario
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Separazione dei beni del defunto da quelli dell'erede
+event_id: 4332cc88a883509ade16
+scheda: ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rinunzia all'eredità
+event_id: d2a21584b260363a2541
+scheda: ist-cc-rinunzia-all-eredita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Eredità giacente
+event_id: 31d7af6e334e28c99119
+scheda: ist-cc-eredita-giacente
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti riservati ai legittimari
+event_id: 10701b6a1e47f16f1092
+scheda: ist-cc-diritti-riservati-ai-legittimari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Successione dei parenti
+event_id: c7538ab52bdbce770fde
+scheda: ist-cc-successione-dei-parenti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Successione del coniuge
+event_id: 9a6adfc30baf843d29ff
+scheda: ist-cc-successione-del-coniuge
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:dlgs168:3
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Successioni testamentarie: disposizioni generali
+event_id: 4601d52419f852d7d819
+scheda: ist-cc-successioni-testamentarie-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Capacità di ricevere per testamento
+event_id: 761265c0794aa59b8978
+scheda: ist-cc-capacita-di-ricevere-per-testamento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:22, norma:dlgs206:53, norma:dlgs206:73, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:dlgs206:53, norma:dlgs206:73
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Testamenti ordinari
+event_id: b151d1854f06b82e9ba5
+scheda: ist-cc-testamenti-ordinari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:cpc:25
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pubblicazione dei testamenti olografi e dei testamenti segreti
+event_id: 55741433f0eebd8b04e2
+scheda: ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2951, norma:ccii:17, norma:cc:2907, norma:cc:2934, norma:cc:2946
+fonti_aggiunte: norma:cc:2951, norma:ccii:17
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Istituzione di erede e dei legati: disposizioni generali
+event_id: 5fbd3de57854f6ebfe28
+scheda: ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Legati
+event_id: a4737ec21354396f9899
+scheda: ist-cc-legati
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritto di accrescimento
+event_id: 70b4a32803cd4bb0b7bd
+scheda: ist-cc-diritto-di-accrescimento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Revocazione delle disposizioni testamentarie
+event_id: f02307939d6b69f5465e
+scheda: ist-cc-revocazione-delle-disposizioni-testamentarie
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2378, norma:cc:2957, norma:cpc:22, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2378, norma:cc:2957, norma:cpc:22
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecutori testamentari
+event_id: ab894df3fabcede3bffa
+scheda: ist-cc-esecutori-testamentari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2943, norma:ccii:130, norma:cc:2934, norma:cc:2946
+fonti_aggiunte: norma:cc:2943, norma:ccii:130
+fonti_tolte: norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Divisione: disposizioni generali
+event_id: 12c06976ddf60bf5fd85
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Collazione
+event_id: 0e24a89d102f0b75deef
+scheda: ist-cc-collazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pagamento dei debiti
+event_id: fcd2b12680465afbf18b
+scheda: ist-cc-pagamento-dei-debiti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:278, norma:ccii:44, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:278, norma:ccii:44
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti della divisione e della garanzia delle quote
+event_id: 048fa7cd963b4a6a3438
+scheda: ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1495, norma:cc:1667, norma:cpc:22, norma:cpc:23, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:1495, norma:cc:1667, norma:cpc:22, norma:cpc:23
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Annullamento e della rescissione in materia di divisione
+event_id: 5a6ee1bc244e0ee6ccf4
+scheda: ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:cpc:23
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Patto di famiglia
+event_id: 0403db9aa59cd26f0e2c
+scheda: ist-cc-patto-di-famiglia
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:473bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Donazioni: disposizioni generali
+event_id: 089e772c945e7156fff3
+scheda: ist-cc-donazioni-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Capacità di disporre e di ricevere per donazione
+event_id: 46e6822d6d2354de179b
+scheda: ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Forma e degli effetti della donazione
+event_id: 392f863b5f188e184507
+scheda: ist-cc-forma-e-degli-effetti-della-donazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Revocazione delle donazioni
+event_id: bda8ebe272cdc1a59d5d
+scheda: ist-cc-revocazione-delle-donazioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Beni immobili e mobili
+event_id: dd77dc0b48222b99e0c9
+scheda: ist-cc-beni-immobili-e-mobili
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1669, norma:ccii:385, norma:cpc:21, norma:cpc:25, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:1669, norma:ccii:385, norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Proprietà: disposizioni generali
+event_id: fee19dc398412413620b
+scheda: ist-cc-proprieta-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2943, norma:tub:119, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2943, norma:tub:119
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Proprietà edilizia
+event_id: a4367f6bb8b6c805822d
+scheda: ist-cc-proprieta-edilizia
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:tub:119, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2943, norma:tub:119
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi
+event_id: 63f327772d21694bb2e4
+scheda: ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Luci e delle vedute
+event_id: 87f123180916039f8656
+scheda: ist-cc-luci-e-delle-vedute
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accessione, della specificazione, dell'unione e della commistione
+event_id: 506516a77aad3795d9eb
+scheda: ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:473bis, norma:dlgs168:3
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azioni a difesa della proprietà
+event_id: 24baf81ed9fdd9cb8855
+scheda: ist-cc-azioni-a-difesa-della-proprieta
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:25
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Superficie
+event_id: fdb8bdc6c892b81d6dbe
+scheda: ist-cc-superficie
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Usufrutto: disposizioni generali
+event_id: a8a46ea4d137c85355b6
+scheda: ist-cc-usufrutto-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti nascenti dall'usufrutto
+event_id: 55f902be974e509194b0
+scheda: ist-cc-diritti-nascenti-dall-usufrutto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obblighi nascenti dall'usufrutto
+event_id: 966ec2b4c0ca0a4ce4ff
+scheda: ist-cc-obblighi-nascenti-dall-usufrutto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:442, norma:dlgs206:61, norma:dlgs209:148, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:20, norma:cpc:442, norma:dlgs206:61, norma:dlgs209:148
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione e modificazioni dell'usufrutto
+event_id: 15ab8f6338125fa6cfa4
+scheda: ist-cc-estinzione-e-modificazioni-dell-usufrutto
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs168:3, norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Uso e dell'abitazione
+event_id: 4747c0c3d9bd831394ec
+scheda: ist-cc-uso-e-dell-abitazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Servitù prediali: disposizioni generali
+event_id: d66249a66e8cea32a4d3
+scheda: ist-cc-servitu-prediali-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Passaggio coattivo
+event_id: 7657f02c019247781b15
+scheda: ist-cc-passaggio-coattivo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Servitù volontarie
+event_id: 1fec625e02394d38fee2
+scheda: ist-cc-servitu-volontarie
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2937, norma:dlgs206:33, norma:l392:29, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2937, norma:dlgs206:33, norma:l392:29
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Servitù acquistate per usucapione e per destinazione del padre di famiglia
+event_id: 71db4f9878810e0de060
+scheda: ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1669, norma:cpc:473bis, norma:dlgs206:47, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:1669, norma:cpc:473bis, norma:dlgs206:47
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esercizio delle servitù
+event_id: 5246afd42c9bb9e386ec
+scheda: ist-cc-esercizio-delle-servitu
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:dlgs168:3, norma:cc:2907, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:dlgs168:3
+fonti_tolte: norma:cc:2907, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione delle servitù
+event_id: 9d008e1369d5bc4c62cc
+scheda: ist-cc-estinzione-delle-servitu
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Comunione in generale
+event_id: e67a671e37edc310fc17
+scheda: ist-cc-comunione-in-generale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:cpc:473bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Condominio negli edifici
+event_id: 0728b842f3bfce5a9c62
+scheda: ist-cc-condominio-negli-edifici
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Possesso: disposizioni generali
+event_id: fdf215efcc5c8ce10602
+scheda: ist-cc-possesso-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:17, norma:cpc:21, norma:cpc:28
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti e degli obblighi del possessore nella restituzione della cosa
+event_id: d2c09133b6689170e11b
+scheda: ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:dlgs209:148, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:dlgs209:148
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Possesso di buona fede di beni mobili
+event_id: ebbd9504ee23b7911c05
+scheda: ist-cc-possesso-di-buona-fede-di-beni-mobili
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:17, norma:cpc:21, norma:cpc:28
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Usucapione
+event_id: 2ee011cf28d09dbc62a9
+scheda: ist-cc-usucapione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azioni a difesa del possesso
+event_id: 5a3df46719fb382606f1
+scheda: ist-cc-azioni-a-difesa-del-possesso
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni in generale: disposizioni preliminari
+event_id: 604549780cc6e5e48a75
+scheda: ist-cc-obbligazioni-in-generale-disposizioni-preliminari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Adempimento in generale
+event_id: 1ea58d6904eb0b0fffd7
+scheda: ist-cc-adempimento-in-generale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:119, norma:ccii:250, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:119, norma:ccii:250, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pagamento con surrogazione
+event_id: 3b14181cafec2ac72d7c
+scheda: ist-cc-pagamento-con-surrogazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:tub:120quater, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:tub:120quater
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mora del creditore
+event_id: acf74f69b2095ba361c4
+scheda: ist-cc-mora-del-creditore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Novazione
+event_id: 9cdf69880d1a4dedda4e
+scheda: ist-cc-novazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Remissione
+event_id: 4b2a2560463a6fffa0fa
+scheda: ist-cc-remissione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Compensazione
+event_id: af6ff1312f11447ea1d5
+scheda: ist-cc-compensazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impossibilità sopravvenuta per causa non imputabile al debitore
+event_id: 2d8a1290e4c01fee60ed
+scheda: ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2943, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:cc:2943, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Cessione dei crediti
+event_id: ec3fec88fdffcf6a8112
+scheda: ist-cc-cessione-dei-crediti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delegazione, dell'espromissione e dell'accollo
+event_id: 0a6ba4e4e86bb30bbf2e
+scheda: ist-cc-delegazione-dell-espromissione-e-dell-accollo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:ccii:17, norma:dlgs206:119, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:17, norma:dlgs206:119
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni pecuniarie
+event_id: 4b3a2d305e37aa98fc89
+scheda: ist-cc-obbligazioni-pecuniarie
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni alternative
+event_id: 264e319b18fb50d05ed8
+scheda: ist-cc-obbligazioni-alternative
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni in solido
+event_id: 41e3aecedd2f90927e88
+scheda: ist-cc-obbligazioni-in-solido
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: a7c337a7ad0c59fb4936
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Requisiti del contratto
+event_id: c98525651afbd08ce3d0
+scheda: ist-cc-requisiti-del-contratto
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:ccii:17, norma:ccii:216, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:17, norma:ccii:216
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accordo delle parti
+event_id: 5327496ddb6267e6ac8a
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:44, norma:cpc:28, norma:cpc:409, norma:dlgs206:141quinquies, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:44, norma:cpc:28, norma:cpc:409, norma:dlgs206:141quinquies
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Causa del contratto
+event_id: 351b3ea30f4f0097876e
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Oggetto del contratto
+event_id: 75ce4f9d7e7d73c7a064
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:25, norma:dlgs206:33, norma:l431:4, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:25, norma:dlgs206:33, norma:l431:4
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Forma del contratto
+event_id: 09001e1847089aae44dc
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Condizione nel contratto
+event_id: cc43257c54d1bb181287
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Interpretazione del contratto
+event_id: 22c6ccc54b49e26b12a0
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:135novies, norma:l431:2, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:135novies, norma:l431:2
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 1078f13d6a98f4e1fb72
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|29649/2026
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|29649/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: e71c725da98b0ae4bb31
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratto per persona da nominare
+event_id: 838a96061ec4e4a08b03
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Cessione del contratto
+event_id: 1e1606cb3f3da8b45352
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratto a favore di terzi
+event_id: 0eb9131d0f13595ddfbe
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:tuf:125quater, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:tuf:125quater
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Simulazione
+event_id: eb41aa1f69df6d68c70f
+scheda: ist-cc-simulazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Incapacità
+event_id: d85e202b03aa164ba141
+scheda: ist-cc-incapacita
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vizi del consenso
+event_id: aff687967d1626474628
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:283, norma:dlgs206:141quater, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:283, norma:dlgs206:141quater, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: af46973568c457e8ea79
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:283, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:283
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Eccessiva onerosità
+event_id: 241ab8793d479cb94f8c
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 1 -> 2
+motivo: fonti cambiate: norma:cc:2965, norma:dlgs206:33, norma:l392:39, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2965, norma:dlgs206:33, norma:l392:39
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita: disposizioni generali
+event_id: b8f12fc12544a1b3f9e0
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1495, norma:dlgs206:134, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:1495, norma:dlgs206:134
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni del venditore
+event_id: b5dd976c71abb3ebe6a4
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni del compratore
+event_id: eb656eeebd6361ae3ab2
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:33, norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: 3ac1a5186172c70c997d
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita con riserva della proprietà
+event_id: 79401bad018882c59c3d
+scheda: ist-cc-vendita-con-riserva-della-proprieta
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1495, norma:cc:2943, norma:cc:2934, norma:cc:2946, pronuncia:Corte di Cassazione — civile|26628/2026
+fonti_aggiunte: norma:cc:1495, norma:cc:2943
+fonti_tolte: norma:cc:2934, norma:cc:2946, pronuncia:Corte di Cassazione — civile|26628/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita di cose immobili
+event_id: b696309b7e1538582386
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Permuta
+event_id: 10c7b34d08828e552b3b
+scheda: ist-cc-permuta
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|26589/2024
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|26589/2024
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Somministrazione
+event_id: 575072087f305d601552
+scheda: ist-cc-somministrazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Locazione: disposizioni generali
+event_id: a61533ce8ed77955a45a
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:l392:40, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21, norma:l392:40
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Locazione di fondi urbani
+event_id: b1d775deb3a92a41a3c3
+scheda: ist-cc-locazione-di-fondi-urbani
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:21, norma:cc:2907, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21
+fonti_tolte: norma:cc:2907, norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Affitto: disposizioni generali
+event_id: 7dac32cad25e834fea2f
+scheda: ist-cc-affitto-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21, norma:cpc:409
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Affitto di fondi rustici
+event_id: 1b8b8e3bb0e570c82d41
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21, norma:cpc:409
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appalto
+event_id: 1e49b67b1856da1beb49
+scheda: ist-cc-appalto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Trasporto di cose
+event_id: aa0b8844e2818ceee3f9
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mandato: disposizioni generali
+event_id: 86fd4f2445b0d3f055a3
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2957, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2957
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: 4b9e517483f8924e9cdd
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Obbligazioni del mandante
+event_id: 43f08fe10e7aceaf78ea
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione del mandato
+event_id: 51200bf87cddd23180f8
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2947, norma:cc:2957, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2947, norma:cc:2957
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratto di agenzia
+event_id: b7ae2d300d54d7075499
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:409
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mediazione
+event_id: 1edbaf38060fe79ac5f1
+scheda: ist-cc-mediazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2950, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2950
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Deposito in generale
+event_id: 083c084c2705a7ee2f83
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Comodato
+event_id: 99e1811d43d8a205d244
+scheda: ist-cc-comodato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Mutuo
+event_id: 4b7793def84da92726bf
+scheda: ist-cc-mutuo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Conto corrente
+event_id: bb292457a0cd3b0158a3
+scheda: ist-cc-conto-corrente
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Depositi bancari
+event_id: b5dcef219329543e29ce
+scheda: ist-cc-depositi-bancari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:17, norma:ccii:44, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:17, norma:ccii:44, norma:cpc:447bis
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Apertura di credito bancario
+event_id: 85e9769231fbc14f2b4a
+scheda: ist-cc-apertura-di-credito-bancario
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:22, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Operazioni bancarie in conto corrente
+event_id: 34930e8c78dbfc5b7b0b
+scheda: ist-cc-operazioni-bancarie-in-conto-corrente
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:tub:128bis, pronuncia:Corte di Cassazione — civile|22585/2026
+fonti_tolte: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:tub:128bis, pronuncia:Corte di Cassazione — civile|22585/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rendita vitalizia
+event_id: 20dcdeb200a3a0ab32ac
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2948, norma:l431:4, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2948, norma:l431:4
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assicurazione: disposizioni generali
+event_id: 808da577f0b1a406f55c
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:442
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assicurazione contro i danni
+event_id: 08b86acda8f716219e7d
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assicurazione sulla vita
+event_id: 724893b9cb119705c0f8
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:442
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Fideiussione: disposizioni generali
+event_id: 7f572ee90171160fb234
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:385, norma:cc:1218, norma:cc:2934, norma:cc:2946, pronuncia:Corte di Cassazione — civile|28799/2026
+fonti_aggiunte: norma:ccii:385
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, pronuncia:Corte di Cassazione — civile|28799/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: 61cd5d2d104568647ee2
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: 7a100b65943ad91421aa
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|25302/2026
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|25302/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione della fideiussione
+event_id: 696cf2a00520d64d2dce
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Transazione
+event_id: f20ae48a376d45abe86d
+scheda: ist-cc-transazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:207, norma:ccii:63, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:207, norma:ccii:63
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: 769c6f9d88c90b13cd8a
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Promesse unilaterali
+event_id: 47bcc524fd4f4f760acf
+scheda: ist-cc-promesse-unilaterali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Titoli di credito: disposizioni generali
+event_id: 96e11ae229bf8b92f998
+scheda: ist-cc-titoli-di-credito-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2948, norma:cpc:22, norma:cpc:473bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2939, norma:cc:2948, norma:cpc:22, norma:cpc:473bis
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Titoli all'ordine
+event_id: 2fb9fda213f95e5e859c
+scheda: ist-cc-titoli-all-ordine
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Gestione di affari
+event_id: a528d4bca500d6310654
+scheda: ist-cc-gestione-di-affari
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:130, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2957, norma:ccii:130
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pagamento dell'indebito
+event_id: d0da1cd576def04ab57b
+scheda: ist-cc-pagamento-dell-indebito
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Arricchimento senza causa
+event_id: 229c46fe3daf9ed53986
+scheda: ist-cc-arricchimento-senza-causa
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Fatti illeciti
+event_id: 8b3322196225cdcf354d
+scheda: ist-cc-fatti-illeciti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Imprenditore
+event_id: 3e46f6b11bf8f077aace
+scheda: ist-cc-imprenditore
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Collaboratori dell'imprenditore
+event_id: 4fedce7d2fede22cbaab
+scheda: ist-cc-collaboratori-dell-imprenditore
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:409, norma:dlgs209:144, norma:l392:29, norma:cc:2948, norma:cpc:413, norma:cpc:414
+fonti_aggiunte: norma:cpc:21, norma:cpc:409, norma:dlgs209:144, norma:l392:29
+fonti_tolte: norma:cc:2948, norma:cpc:413, norma:cpc:414
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Costituzione del rapporto di lavoro
+event_id: 6457773a313927b7619f
+scheda: ist-cc-costituzione-del-rapporto-di-lavoro
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:409
+fonti_aggiunte: norma:cpc:409
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti e degli obblighi delle parti
+event_id: 27e589279c9703403eee
+scheda: ist-cc-diritti-e-degli-obblighi-delle-parti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:442, norma:cpc:413
+fonti_aggiunte: norma:cpc:20, norma:cpc:442
+fonti_tolte: norma:cpc:413
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Previdenza e dell'assistenza
+event_id: c630a3fd7b34c7d57a62
+scheda: ist-cc-previdenza-e-dell-assistenza
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:25novies, norma:ccii:63, norma:cpc:442, norma:cc:2948, norma:cpc:413
+fonti_aggiunte: norma:ccii:25novies, norma:ccii:63, norma:cpc:442
+fonti_tolte: norma:cc:2948, norma:cpc:413
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione del rapporto di lavoro
+event_id: 7311c91e3d9fa5f3b2c1
+scheda: ist-cc-estinzione-del-rapporto-di-lavoro
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2947, norma:cpc:409
+fonti_aggiunte: norma:cc:2947, norma:cpc:409
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapporto di lavoro: disposizioni finali
+event_id: 669d2553369dcadb9a5f
+scheda: ist-cc-rapporto-di-lavoro-disposizioni-finali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2955, norma:cpc:409, norma:cpc:414
+fonti_aggiunte: norma:cc:2955, norma:cpc:409
+fonti_tolte: norma:cpc:414
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tirocinio
+event_id: f0ab98729fdd935a654e
+scheda: ist-cc-tirocinio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2948, norma:cpc:413
+fonti_tolte: norma:cc:2948, norma:cpc:413
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Registro delle imprese
+event_id: a41331e8f2e29cd4317d
+scheda: ist-cc-registro-delle-imprese
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:409
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rappresentanza (disposizioni particolari per le imprese commerciali)
+event_id: b9aeb49c5bf30c963be8
+scheda: ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scritture contabili
+event_id: c21c1b55a74db45e01dc
+scheda: ist-cc-scritture-contabili
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:447bis, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lavoro autonomo: disposizioni generali
+event_id: 9486e9a285ef7e0a4a5c
+scheda: ist-cc-lavoro-autonomo-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409
+fonti_aggiunte: norma:cpc:409
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Professioni intellettuali
+event_id: c4f7a86576e190c9dec0
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2956, norma:cpc:442, norma:dlgs206:33, norma:dlgs206:53, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2956, norma:cpc:442, norma:dlgs206:33, norma:dlgs206:53
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lavoro subordinato in particolari rapporti: disposizioni generali
+event_id: ccc554664efd90adf508
+scheda: ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2955, norma:cpc:409, norma:cpc:414
+fonti_aggiunte: norma:cc:2955, norma:cpc:409
+fonti_tolte: norma:cpc:414
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lavoro domestico
+event_id: 71ecc4bc055f72b1c317
+scheda: ist-cc-lavoro-domestico
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409
+fonti_aggiunte: norma:cpc:409
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Società semplice: disposizioni generali
+event_id: ba1e1f2f459f049ac443
+scheda: ist-cc-societa-semplice-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2378, norma:cpc:23, norma:dlgs168:3, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2378, norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapporti tra i soci
+event_id: afb9e2dac61fd162a284
+scheda: ist-cc-rapporti-tra-i-soci
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapporti con i terzi
+event_id: 9947afcfd6bb16e17304
+scheda: ist-cc-rapporti-con-i-terzi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scioglimento della società
+event_id: f8134812926fc7d512a3
+scheda: ist-cc-scioglimento-della-societa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scioglimento del rapporto sociale limitatamente a un socio
+event_id: f88b8fbdfa8589fd0f6b
+scheda: ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Società in nome collettivo
+event_id: f4fd333405c0283f9162
+scheda: ist-cc-societa-in-nome-collettivo
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:cpc:442
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Società in accomandita semplice
+event_id: 5db022c036a897711652
+scheda: ist-cc-societa-in-accomandita-semplice
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Società per azioni: disposizioni generali
+event_id: 957fd937d54d5720f12a
+scheda: ist-cc-societa-per-azioni-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Patti parasociali
+event_id: a913f54f283d797df313
+scheda: ist-cc-patti-parasociali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Conferimenti
+event_id: 4bef602c5ed1072103c2
+scheda: ist-cc-conferimenti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azioni e di altri strumenti finanziari partecipativi
+event_id: 7a93252e2e751bbc2338
+scheda: ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assemblea
+event_id: b9805dffafa93967c269
+scheda: ist-cc-assemblea
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Amministrazione e del controllo: disposizioni generali
+event_id: a62e588e5aa2d6e60cb1
+scheda: ist-cc-amministrazione-e-del-controllo-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sistema con collegio sindacale
+event_id: 3c561870e5cdb625800c
+scheda: ist-cc-sistema-con-collegio-sindacale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Bilancio
+event_id: 4ea66d2ce272f9cc8324
+scheda: ist-cc-bilancio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Modificazioni dello statuto
+event_id: e88451f02a3bdf7d4334
+scheda: ist-cc-modificazioni-dello-statuto
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Società in accomandita per azioni
+event_id: ec3d97744e40d900aec0
+scheda: ist-cc-societa-in-accomandita-per-azioni
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Società a responsabilità limitata: disposizioni generali
+event_id: a5f1b3472f98a0f348a6
+scheda: ist-cc-societa-a-responsabilita-limitata-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2941, norma:cpc:23, norma:dlgs168:3, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Conferimenti e delle quote
+event_id: d6d627f17156648016bd
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Amministrazione della società e dei controlli
+event_id: 4e3eaa809cea068226d7
+scheda: ist-cc-amministrazione-della-societa-e-dei-controlli
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Decisioni dei soci
+event_id: a62852ac4c2506200cbc
+scheda: ist-cc-decisioni-dei-soci
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società a responsabilità limitata)
+event_id: 7ae42565ca55bf405b45
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scioglimento e liquidazione delle società di capitali
+event_id: 7b27234d5a6151b95f29
+scheda: ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Direzione e coordinamento di società
+event_id: 383a3bd4733b4743e6c6
+scheda: ist-cc-direzione-e-coordinamento-di-societa
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2378, norma:cpc:23, norma:cpc:409, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2378, norma:cpc:23, norma:cpc:409
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Trasformazione
+event_id: ba2c1be4f10faafb0fcf
+scheda: ist-cc-trasformazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Fusione delle società
+event_id: 5f9a2deaf3bf097f3756
+scheda: ist-cc-fusione-delle-societa
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scissione delle società
+event_id: 52e3ef8302203729e672
+scheda: ist-cc-scissione-delle-societa
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2378, norma:cpc:23, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2378, norma:cpc:23, norma:dlgs168:3
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni generali. Cooperative a mutualità prevalente
+event_id: 002536edf9ff1cfd5451
+scheda: ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:409, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:409
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società cooperative)
+event_id: d247a49feda154d11f18
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs168:3, norma:dlgs206:33
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azienda: disposizioni generali
+event_id: 1f209810923c1a0606a7
+scheda: ist-cc-azienda-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ditta e dell'insegna
+event_id: f2c048eb12771bb2f803
+scheda: ist-cc-ditta-e-dell-insegna
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2945, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cc:2945
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Marchio
+event_id: bef715f7ab5065e960e8
+scheda: ist-cc-marchio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritto di autore sulle opere dell'ingegno letterarie e artistiche
+event_id: e6be89f48c0599ea9a72
+scheda: ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2945, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cc:2945, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Concorrenza sleale
+event_id: 3f5cb594759c4198bc61
+scheda: ist-cc-concorrenza-sleale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:44, norma:dlgs206:126, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:44, norma:dlgs206:126
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsità
+event_id: 2938b02891384c88771b
+scheda: ist-cc-falsita
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:207, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:ccii:207
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Illeciti commessi dagli amministratori
+event_id: b8188b4c615883c99e58
+scheda: ist-cc-illeciti-commessi-dagli-amministratori
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2947, norma:cpc:413, norma:dlgs168:3, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2947, norma:cpc:413, norma:dlgs168:3
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali
+event_id: a137fc475079ce59e164
+scheda: ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2947, norma:ccii:17, norma:cpc:21, norma:cpc:413, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2947, norma:ccii:17, norma:cpc:21, norma:cpc:413
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Trascrizione degli atti relativi ai beni immobili
+event_id: d1ac7c1a67146cab3d98
+scheda: ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prove: disposizioni generali
+event_id: e69aa7418fe75685ed72
+scheda: ist-cc-prove-disposizioni-generali
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Atto pubblico
+event_id: 0d6ee0ffe520d09dabe9
+scheda: ist-cc-atto-pubblico
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2951, norma:cpc:409, norma:cpc:413, norma:dlgs206:141, norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_aggiunte: norma:cc:2951, norma:cpc:409, norma:cpc:413, norma:dlgs206:141
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scrittura privata
+event_id: 3427144b52eb032d225f
+scheda: ist-cc-scrittura-privata
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:447bis, norma:cpc:323, norma:cpc:9
+fonti_aggiunte: norma:cpc:409, norma:cpc:447bis
+fonti_tolte: norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riproduzioni meccaniche
+event_id: eadb82a185b8f5ffb610
+scheda: ist-cc-riproduzioni-meccaniche
+status: completato
+revision: 1 -> 2
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prova testimoniale
+event_id: c5df985745e4468cb706
+scheda: ist-cc-prova-testimoniale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Presunzioni
+event_id: aaffa559e17817b98e62
+scheda: ist-cc-presunzioni
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Confessione
+event_id: c2336593d8beac244eb1
+scheda: ist-cc-confessione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giuramento (prove)
+event_id: 815bae7baab49aed12d2
+scheda: ist-cc-giuramento-prove
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2960, norma:cpc:447bis, norma:cpc:152, norma:cpc:9
+fonti_aggiunte: norma:cc:2960, norma:cpc:447bis
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali
+event_id: 7e1abd0b0d80c67a7ba4
+scheda: ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:22, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:dlgs168:3
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Privilegi: disposizioni generali
+event_id: 7f1ab9749bdc71a2a47d
+scheda: ist-cc-privilegi-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:64bis, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:64bis
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Privilegi generali sui mobili
+event_id: 7b18781bd50f0a6db056
+scheda: ist-cc-privilegi-generali-sui-mobili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:ccii:64bis, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:64bis, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Privilegi sopra gli immobili
+event_id: 79f072ff092b1c4be937
+scheda: ist-cc-privilegi-sopra-gli-immobili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:1669, norma:ccii:64bis, norma:cpc:21, norma:cpc:25, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:1669, norma:ccii:64bis, norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ordine dei privilegi
+event_id: 35e0d7b7d726c62ae7b5
+scheda: ist-cc-ordine-dei-privilegi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:130, norma:ccii:64bis, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:130, norma:ccii:64bis
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pegno: disposizioni generali
+event_id: 4ba6b6c59ad98a181dde
+scheda: ist-cc-pegno-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pegno dei beni mobili
+event_id: 79d7e0502efb9e9a5ac2
+scheda: ist-cc-pegno-dei-beni-mobili
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ipoteche: disposizioni generali
+event_id: 6348bacef42cf385bbed
+scheda: ist-cc-ipoteche-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ipoteca giudiziale
+event_id: 346a974f6fa281c06a83
+scheda: ist-cc-ipoteca-giudiziale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ipoteca volontaria
+event_id: fae64815ea468e58cb5b
+scheda: ist-cc-ipoteca-volontaria
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Iscrizione
+event_id: d148e56d4f7e7df9b9f1
+scheda: ist-cc-iscrizione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:19, norma:ccii:43, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:ccii:19, norma:ccii:43
+fonti_tolte: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione delle ipoteche
+event_id: 60438040dd84740c2216
+scheda: ist-cc-estinzione-delle-ipoteche
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione surrogatoria
+event_id: b65a2db4d8023d440ea3
+scheda: ist-cc-azione-surrogatoria
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:tub:120quater, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:tub:120quater
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azione revocatoria
+event_id: afc2103c0ea20d9a0a45
+scheda: ist-cc-azione-revocatoria
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
+event_id: b930a675300ca506bfda
+scheda: ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:671, norma:cpc:675, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:671, norma:cpc:675
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutela giurisdizionale dei diritti: disposizioni generali
+event_id: 7853f1842409a4db2fa0
+scheda: ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:ccii:385, norma:cpc:473bis, norma:cpc:152, norma:cpc:26, norma:cpc:615
+fonti_aggiunte: norma:cc:2941, norma:ccii:385, norma:cpc:473bis
+fonti_tolte: norma:cpc:152, norma:cpc:26, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Espropriazione: disposizioni generali
+event_id: fbded3419edfae882ee8
+scheda: ist-cc-espropriazione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:tub:41, norma:cpc:152, norma:cpc:26
+fonti_aggiunte: norma:tub:41
+fonti_tolte: norma:cpc:152, norma:cpc:26
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti del pignoramento
+event_id: 596926e5af2744b297a6
+scheda: ist-cc-effetti-del-pignoramento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:26, norma:cpc:615
+fonti_tolte: norma:cpc:26, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti della vendita forzata e dell'assegnazione
+event_id: f3e971c0cea11264098b
+scheda: ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:28, norma:cpc:26
+fonti_aggiunte: norma:cpc:28
+fonti_tolte: norma:cpc:26
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito
+event_id: 0c5c5cde9b8d3bd24ad7
+scheda: ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:25, norma:dlgs206:33, norma:cpc:26
+fonti_aggiunte: norma:cpc:25, norma:dlgs206:33
+fonti_tolte: norma:cpc:26
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione forzata in forma specifica
+event_id: 99b721d1a2a7e95d125f
+scheda: ist-cc-esecuzione-forzata-in-forma-specifica
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:28, norma:dlgs206:119, norma:dlgs209:148, norma:cpc:152, norma:cpc:26
+fonti_aggiunte: norma:cpc:28, norma:dlgs206:119, norma:dlgs209:148
+fonti_tolte: norma:cpc:152, norma:cpc:26
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prescrizione: disposizioni generali
+event_id: 3a33a07fd5e951c90eec
+scheda: ist-cc-prescrizione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione della prescrizione
+event_id: b144b8f232244fcea232
+scheda: ist-cc-sospensione-della-prescrizione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Interruzione della prescrizione
+event_id: 5047a7b3fff35d087665
+scheda: ist-cc-interruzione-della-prescrizione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prescrizione ordinaria
+event_id: 4c4b3d28202054ae4c32
+scheda: ist-cc-prescrizione-ordinaria
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:25, norma:cpc:447bis, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:25, norma:cpc:447bis
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prescrizioni brevi
+event_id: d2c510da89219410b5e8
+scheda: ist-cc-prescrizioni-brevi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prescrizioni presuntive
+event_id: d321116a54ac2862a93c
+scheda: ist-cc-prescrizioni-presuntive
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|9766/2025
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|9766/2025
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Computo dei termini
+event_id: 8a57f9f6483d82e701ee
+scheda: ist-cc-computo-dei-termini
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Decadenza
+event_id: e73f87a6db703b2d3c8a
+scheda: ist-cc-decadenza
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:473bis, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:473bis
+fonti_tolte: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giurisdizione e della competenza in generale
+event_id: 19bc5ae1a902957e4d02
+scheda: ist-cpc-giurisdizione-e-della-competenza-in-generale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_aggiunte: norma:cc:2957, norma:ccii:17, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza per materia e valore
+event_id: e7f613e7133c96f136ee
+scheda: ist-cpc-competenza-per-materia-e-valore
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:152
+fonti_aggiunte: norma:cc:2957, norma:ccii:17
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza per territorio (giudice)
+event_id: 0828d9ce53bf4e189af1
+scheda: ist-cpc-competenza-per-territorio-giudice
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cpc:152, norma:cpc:9
+fonti_aggiunte: norma:cc:2957, norma:ccii:17, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Modificazioni della competenza per ragione di connessione
+event_id: e8d84cd6057326590f0c
+scheda: ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Difetto di giurisdizione, della incompetenza e della litispendenza
+event_id: f4aa010ac2471828a711
+scheda: ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Astensione, della ricusazione e della responsabilità dei giudici
+event_id: 9ce074187950b69dd35a
+scheda: ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:152
+fonti_aggiunte: norma:cc:2938, norma:cc:2941
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Consulente tecnico, del custode e degli altri ausiliari del giudice
+event_id: ae712bc95897eb7ed0cc
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:ccii:25undecies, norma:ccii:4, norma:cpc:152
+fonti_aggiunte: norma:ccii:25undecies, norma:ccii:4
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Parti
+event_id: 18a97247f0c146770990
+scheda: ist-cpc-parti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Difensori
+event_id: 6e4f74b5ca3f882e92cb
+scheda: ist-cpc-difensori
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:207, norma:cpc:152
+fonti_aggiunte: norma:ccii:207
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Responsabilità delle parti per le spese e per i danni processuali
+event_id: 5b573c36e90a08ad78fd
+scheda: ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2945, norma:cpc:473bis, norma:dlgs168:3, norma:cpc:152, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:cc:2945, norma:cpc:473bis, norma:dlgs168:3
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esercizio dell'azione
+event_id: 3fbf587ad037bb8edcd9
+scheda: ist-cpc-esercizio-dell-azione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2941, norma:cpc:152
+fonti_aggiunte: norma:cc:2934, norma:cc:2941
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Poteri del giudice
+event_id: 3cc5ae5df0ee53032793
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2941, norma:cpc:152, norma:cpc:9
+fonti_aggiunte: norma:cc:2941
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Comunicazioni e delle notificazioni
+event_id: ed05bed41c94661c5f39
+scheda: ist-cpc-comunicazioni-e-delle-notificazioni
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:23, norma:cpc:473bis, norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_aggiunte: norma:cc:2943, norma:cc:2945, norma:cpc:23, norma:cpc:473bis
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Termini (atti processuali)
+event_id: c2373ec8d11a90e0dacd
+scheda: ist-cpc-termini-atti-processuali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:9
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Nullità degli atti
+event_id: e2d327e71dd8f10a35a9
+scheda: ist-cpc-nullita-degli-atti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:9
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Trattazione della causa
+event_id: e5aadcb793da13cc599d
+scheda: ist-cpc-trattazione-della-causa
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Nomina e delle indagini del consulente tecnico
+event_id: 373002d866c66cdf6a88
+scheda: ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:152, norma:cpc:323
+fonti_aggiunte: norma:cc:2942, norma:cc:2943
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assunzione dei mezzi di prova in generale
+event_id: 8b1a7b34bb14ec90730b
+scheda: ist-cpc-assunzione-dei-mezzi-di-prova-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esibizione delle prove
+event_id: adf90ca1596f2aac85f2
+scheda: ist-cpc-esibizione-delle-prove
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riconoscimento e della verificazione della scrittura privata
+event_id: 14fd06f853754c05fb54
+scheda: ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:cc:2944, norma:cpc:152, norma:cpc:323
+fonti_aggiunte: norma:cc:2943, norma:cc:2944
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Querela di falso
+event_id: 63d429387f475bc17978
+scheda: ist-cpc-querela-di-falso
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:dlgs209:148, norma:cpc:152
+fonti_aggiunte: norma:dlgs209:148
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Confessione giudiziale e dell'interrogatorio formale
+event_id: 4fd37538d11112b8c81b
+scheda: ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21, norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giuramento (istruzione probatoria)
+event_id: 5740c9d34213f8b3dc96
+scheda: ist-cpc-giuramento-istruzione-probatoria
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2960, norma:cpc:152
+fonti_aggiunte: norma:cc:2960
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Prova per testimoni
+event_id: 539438ef11f729ff5d60
+scheda: ist-cpc-prova-per-testimoni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:152, norma:cpc:323
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ispezioni, delle riproduzioni meccaniche e degli esperimenti
+event_id: 575b74ece2f98fcc376f
+scheda: ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:134, norma:dlgs206:135quindecies, norma:cpc:152, norma:cpc:323, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:134, norma:dlgs206:135quindecies
+fonti_tolte: norma:cpc:152, norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Intervento di terzi
+event_id: 029d90eba39c1b0530e1
+scheda: ist-cpc-intervento-di-terzi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riunione dei procedimenti
+event_id: fb0ac4cf0ad58c3d24ed
+scheda: ist-cpc-riunione-dei-procedimenti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:ccii:17, norma:cpc:152, norma:cpc:323
+fonti_aggiunte: norma:cc:2943, norma:ccii:17
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Decisione della causa
+event_id: e0f80736da7913b6dbda
+scheda: ist-cpc-decisione-della-causa
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento davanti al tribunale in composizione monocratica
+event_id: 00cf989085979fe7d7b6
+scheda: ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:323, norma:cpc:9
+fonti_tolte: norma:cpc:323, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecutorietà e della notificazione delle sentenze
+event_id: 1033954b832fa8927533
+scheda: ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:447bis, norma:cpc:9, pronuncia:Corte di Cassazione — civile|26037/2026
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:cpc:9, pronuncia:Corte di Cassazione — civile|26037/2026
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Correzione delle sentenze e delle ordinanze
+event_id: 65e793c35b28529f88b4
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento in contumacia
+event_id: 3f461eb9df84fed94df3
+scheda: ist-cpc-procedimento-in-contumacia
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: a67721e3399165847e89
+scheda: ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Interruzione del processo
+event_id: ca0262ace469bea3f40e
+scheda: ist-cpc-interruzione-del-processo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: 7fa82caf51addcf7debc
+scheda: ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento davanti al giudice di pace
+event_id: 94bbf4a8cb8775528f0e
+scheda: ist-cpc-procedimento-davanti-al-giudice-di-pace
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2378, norma:cpc:152, norma:cpc:323
+fonti_aggiunte: norma:cc:2378
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazioni in generale
+event_id: 9d132f74be29fb68392a
+scheda: ist-cpc-impugnazioni-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:341, norma:cpc:360, norma:cpc:398, norma:cpc:9
+fonti_aggiunte: norma:cpc:341, norma:cpc:360, norma:cpc:398
+fonti_tolte: norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 1933b6ee3de46a226ca1
+scheda: ist-cpc-appello-impugnazioni
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Provvedimenti impugnabili e dei ricorsi
+event_id: 12e18693d0d55e2ebaaa
+scheda: ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento e dei provvedimenti
+event_id: 36fbf978fb3976d81bc0
+scheda: ist-cpc-procedimento-e-dei-provvedimenti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudizio di rinvio
+event_id: ded4bc723ae74852c3a7
+scheda: ist-cpc-giudizio-di-rinvio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:323
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento di primo grado
+event_id: fba382e1051389e5ff14
+scheda: ist-cpc-procedimento-di-primo-grado
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazioni (procedimento)
+event_id: 1a9ab34aa87d15912cc6
+scheda: ist-cpc-impugnazioni-procedimento
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Controversie relative ai licenziamenti
+event_id: 73019e284914a0452081
+scheda: ist-cpc-controversie-relative-ai-licenziamenti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cc:2948
+fonti_aggiunte: norma:cc:2941, norma:cc:2942
+fonti_tolte: norma:cc:2948
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: 078ccca21c6bc6cf7e3a
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
+event_id: 3952a85b78ba390716af
+scheda: ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento: disposizioni comuni al giudizio di primo grado
+event_id: b78270b654b1bdab96cd
+scheda: ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello (procedimento)
+event_id: c61f33b04b86b41fb76f
+scheda: ist-cpc-appello-procedimento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis12
+fonti_tolte: norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Attuazione dei provvedimenti
+event_id: b3492c065aedf7f71a01
+scheda: ist-cpc-attuazione-dei-provvedimenti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Violenza domestica o di genere
+event_id: e750d97cd6563aad7f88
+scheda: ist-cpc-violenza-domestica-o-di-genere
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12
+fonti_tolte: norma:cpc:473bis, norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti di separazione, di scioglimento o cessazione degli effetti civili del matrimonio, di scioglimento dell'unione civile e di regolamentazione dell'esercizio della responsabilità genitoriale, nonchè di modifica delle relative condizioni
+event_id: 81b2a00d2b800e076d24
+scheda: ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti di interdizione, di inabilitazione e di nomina di amministratore di sostegno
+event_id: a2b153fe38d218392505
+scheda: ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assenza e morte presunta
+event_id: 5e7a5d23cc7d0a744d5f
+scheda: ist-cpc-assenza-e-morte-presunta
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis12
+fonti_tolte: norma:cpc:473bis12
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni relative a minori interdetti e inabilitati
+event_id: 9d4a43ecff0a132f00a7
+scheda: ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cc:2934
+fonti_aggiunte: norma:cc:2941, norma:cc:2942
+fonti_tolte: norma:cc:2934
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ordini di protezione contro gli abusi familiari
+event_id: 79f018e9aef4e2ba2587
+scheda: ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Modi e delle forme dell'espropriazione forzata in generale
+event_id: 1f736397a6989783d520
+scheda: ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:17, norma:dlgs206:119, norma:cpc:152, norma:cpc:615
+fonti_aggiunte: norma:ccii:17, norma:dlgs206:119
+fonti_tolte: norma:cpc:152, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pignoramento (espropriazione forzata in generale)
+event_id: 8466744162276bf07c2c
+scheda: ist-cpc-pignoramento-espropriazione-forzata-in-generale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Intervento dei creditori (espropriazione forzata in generale)
+event_id: ac4dc03590c682725b49
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita e dell'assegnazione
+event_id: 7d9456c645a9c8e2d9b0
+scheda: ist-cpc-vendita-e-dell-assegnazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:26
+fonti_tolte: norma:cpc:26
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione forzata in generale)
+event_id: 0fec17e4793f9087a841
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:116, norma:cpc:152
+fonti_aggiunte: norma:dlgs206:116
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pignoramento (espropriazione mobiliare presso il debitore)
+event_id: 135e26e56d7f3b7f7a25
+scheda: ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Intervento dei creditori (espropriazione mobiliare presso il debitore)
+event_id: 0d5cec6661c64970063c
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33, norma:cpc:152, norma:cpc:26, norma:cpc:615
+fonti_aggiunte: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cpc:152, norma:cpc:26, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assegnazione e della vendita (espropriazione mobiliare presso il debitore)
+event_id: 92c0cffc84d50682ecc7
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione mobiliare presso il debitore)
+event_id: 2d03a93b0c27dc576516
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:dlgs206:116, norma:cpc:152
+fonti_aggiunte: norma:dlgs206:116
+fonti_tolte: norma:cpc:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assegnazione e della vendita (espropriazione presso terzi)
+event_id: df90359bbd64db5c6767
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|29962/2024
+fonti_tolte: norma:cpc:615, pronuncia:Corte di Cassazione — civile|29962/2024
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pignoramento (espropriazione immobiliare)
+event_id: 501f758009626cab96ec
+scheda: ist-cpc-pignoramento-espropriazione-immobiliare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:615
+fonti_tolte: norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Intervento dei creditori (espropriazione immobiliare)
+event_id: 8f7f90a9e1081c8d4aa6
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-immobiliare
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33, norma:cpc:152, norma:cpc:26, norma:cpc:615
+fonti_aggiunte: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33
+fonti_tolte: norma:cpc:152, norma:cpc:26, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita e dell'assegnazione: disposizioni generali
+event_id: e8c08f5946d5c34018fb
+scheda: ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita senza incanto
+event_id: 166e0ee6cc215b3af893
+scheda: ist-cpc-vendita-senza-incanto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|17046/2023
+fonti_tolte: norma:cpc:615, pronuncia:Corte di Cassazione — civile|17046/2023
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita con incanto
+event_id: 9f78bfe9bdeae79df622
+scheda: ist-cpc-vendita-con-incanto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:615
+fonti_tolte: norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delega delle operazioni di vendita
+event_id: 79b16c61852340393032
+scheda: ist-cpc-delega-delle-operazioni-di-vendita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione immobiliare)
+event_id: 058584b403518c2061ab
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|22105/2025
+fonti_tolte: norma:cpc:615, pronuncia:Corte di Cassazione — civile|22105/2025
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Espropriazione di beni indivisi
+event_id: 90ccd4b1b75eb35110b3
+scheda: ist-cpc-espropriazione-di-beni-indivisi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:62, norma:dlgs206:116, norma:cpc:152, norma:cpc:615
+fonti_aggiunte: norma:ccii:62, norma:dlgs206:116
+fonti_tolte: norma:cpc:152, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione forzata di obblighi di fare e di non fare
+event_id: ae115cdfa99d28c9dc71
+scheda: ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:61, norma:dlgs209:148, norma:cpc:152, norma:cpc:615
+fonti_aggiunte: norma:dlgs206:61, norma:dlgs209:148
+fonti_tolte: norma:cpc:152, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure di coercizione indiretta
+event_id: 02abc22f63bdc533393e
+scheda: ist-cpc-misure-di-coercizione-indiretta
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:615
+fonti_tolte: norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizioni in materia di lavoro, di previdenza e di assistenza
+event_id: 48cdfb7ad55bce5ab390
+scheda: ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2948, norma:cc:2955
+fonti_aggiunte: norma:cc:2948, norma:cc:2955
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione del processo (sospensione e dell'estinzione del processo)
+event_id: ebb1563548be78ec667f
+scheda: ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione del processo (sospensione e dell'estinzione del processo)
+event_id: 6d63ca06bd558fca660f
+scheda: ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2947, norma:ccii:43, norma:cpc:152, norma:cpc:615
+fonti_aggiunte: norma:cc:2947, norma:ccii:43
+fonti_tolte: norma:cpc:152, norma:cpc:615
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento d'ingiunzione
+event_id: 044b5efa2b754560353d
+scheda: ist-cpc-procedimento-d-ingiunzione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento per convalida di sfratto
+event_id: baaa5ad347be46ea488b
+scheda: ist-cpc-procedimento-per-convalida-di-sfratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2948
+fonti_tolte: norma:cc:2948
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti cautelari in generale
+event_id: 46e63c08cdc0e36d7b79
+scheda: ist-cpc-procedimenti-cautelari-in-generale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestro
+event_id: 039dd45c80a2a3bcc2da
+scheda: ist-cpc-sequestro
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:323
+fonti_aggiunte: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies
+fonti_tolte: norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti di denuncia di nuova opera e di danno temuto
+event_id: 4d4cacd0d4972d6991dd
+scheda: ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:ccii:17, norma:cpc:152, norma:cpc:323
+fonti_aggiunte: norma:cc:2943, norma:ccii:17
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Provvedimenti d'urgenza
+event_id: 4608925ae569d948b150
+scheda: ist-cpc-provvedimenti-d-urgenza
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2378, norma:cc:2941, norma:cpc:152, norma:cpc:9
+fonti_aggiunte: norma:cc:2378, norma:cc:2941
+fonti_tolte: norma:cpc:152, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti possessori
+event_id: d4e1e5e74ff43abbfaf5
+scheda: ist-cpc-procedimenti-possessori
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2907
+fonti_tolte: norma:cc:2907
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
+event_id: a39ced27569cc872aed6
+scheda: ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Scioglimento di comunioni
+event_id: ba0ca08fad834ea01042
+scheda: ist-cpc-scioglimento-di-comunioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Processo di liberazione degli immobili dalle ipoteche
+event_id: 4733a729da1ba6634226
+scheda: ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Convenzione d'arbitrato
+event_id: faefbe82396dc5b1cd5a
+scheda: ist-cpc-convenzione-d-arbitrato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1495, norma:cc:1667, norma:cpc:152, norma:cpc:323
+fonti_aggiunte: norma:cc:1495, norma:cc:1667
+fonti_tolte: norma:cpc:152, norma:cpc:323
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Arbitri
+event_id: 80ec00d1da3436aff6d9
+scheda: ist-cpc-arbitri
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento (arbitrato)
+event_id: d9462366e4cb140ce6c5
+scheda: ist-cpc-procedimento-arbitrato
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lodo
+event_id: 214c37713df30b1a5a0a
+scheda: ist-cpc-lodo
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazioni (arbitrato)
+event_id: 95fb11b155228d231595
+scheda: ist-cpc-impugnazioni-arbitrato
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Arbitrato societario
+event_id: fabdcb619be7600f3a2d
+scheda: ist-cpc-arbitrato-societario
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimenti collettivi
+event_id: 2e5596c2884a499f67b0
+scheda: ist-cpc-procedimenti-collettivi
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Legge penale
+event_id: 178d74739a8de273f409
+scheda: ist-cp-legge-penale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Specie di pene, in generale
+event_id: 7936ac0c535c99d5be36
+scheda: ist-cp-specie-di-pene-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pene accessorie, in particolare
+event_id: 2aab1bc10a5ed399579a
+scheda: ist-cp-pene-accessorie-in-particolare
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Reato consumato e tentato
+event_id: 52e5424d4b89b2892968
+scheda: ist-cp-reato-consumato-e-tentato
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:dlgs206:33, norma:dlgs206:66bis
+fonti_aggiunte: norma:dlgs206:133, norma:dlgs206:134, norma:dlgs206:33, norma:dlgs206:66bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Circostanze del reato
+event_id: b92c69d15337f9384f9a
+scheda: ist-cp-circostanze-del-reato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:413
+fonti_aggiunte: norma:ccii:17, norma:cpc:21, norma:cpc:413
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Concorso di reati
+event_id: 7aeac40e6e39eb2a3cc5
+scheda: ist-cp-concorso-di-reati
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:44, norma:dlgs206:126
+fonti_aggiunte: norma:ccii:44, norma:dlgs206:126
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Imputabilita
+event_id: 37c224e1a3537d506bdd
+scheda: ist-cp-imputabilita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Recidiva, dell'abitualità e professionalità nel reato e della tendenza a delinquere
+event_id: 7eb7e9919f70906269b9
+scheda: ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:442, norma:dlgs206:33
+fonti_aggiunte: norma:cpc:442, norma:dlgs206:33
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Concorso di persone nel reato
+event_id: 5250e71ad3d478ee264a
+scheda: ist-cp-concorso-di-persone-nel-reato
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:44, norma:dlgs206:126
+fonti_aggiunte: norma:ccii:44, norma:dlgs206:126
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Persona offesa dal reato (reo e della persona offesa dal reato)
+event_id: e7ca25a12ca62d3ca285
+scheda: ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
+event_id: b206c7627150e6622262
+scheda: ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413
+fonti_aggiunte: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione del reato
+event_id: d879d4c8b8ec4cdd382f
+scheda: ist-cp-estinzione-del-reato
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione della pena
+event_id: e375cd6750ca067d1358
+scheda: ist-cp-estinzione-della-pena
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sanzioni civili
+event_id: 9396ccf8125b59228c49
+scheda: ist-cp-sanzioni-civili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:dlgs206:66bis
+fonti_aggiunte: norma:dlgs206:66bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure di sicurezza personali: disposizioni generali
+event_id: e17462e19277cca7c557
+scheda: ist-cp-misure-di-sicurezza-personali-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:473bis
+fonti_aggiunte: norma:cpc:409, norma:cpc:473bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure di sicurezza patrimoniali
+event_id: 953d2380fad4ce47388e
+scheda: ist-cp-misure-di-sicurezza-patrimoniali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti dei pubblici ufficiali contro la pubblica Amministrazione
+event_id: c44c16a1915f783234bd
+scheda: ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cp:157, norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cp:157, norma:cpp:33bis, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Peculato
+event_id: fd367e3d1c733759d302
+scheda: ist-cp-peculato
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33bis, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Indebita percezione di erogazioni pubbliche
+event_id: 82d0a8138a6c0247fe78
+scheda: ist-cp-indebita-percezione-di-erogazioni-pubbliche
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33bis, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Corruzione per un atto contrario ai doveri d'ufficio
+event_id: 46a3456bcb1b60494a38
+scheda: ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2938, norma:cc:2951, norma:cpc:409, norma:cpc:442, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2938, norma:cc:2951, norma:cpc:409, norma:cpc:442
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Induzione indebita a dare o promettere utilità
+event_id: 163e03385a7f4d5aacb3
+scheda: ist-cp-induzione-indebita-a-dare-o-promettere-utilita
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33bis, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti dei privati contro la pubblica Amministrazione
+event_id: 0b26fa38f0320814f7b2
+scheda: ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Violenza o minaccia a un pubblico ufficiale
+event_id: 0b94382a9c5b94174444
+scheda: ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Resistenza a un pubblico ufficiale
+event_id: 665cc666208464b70e65
+scheda: ist-cp-resistenza-a-un-pubblico-ufficiale
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Oltraggio a pubblico ufficiale
+event_id: 49fa51a6a31c460b3b16
+scheda: ist-cp-oltraggio-a-pubblico-ufficiale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Turbata libertà degli incanti
+event_id: 84de47e2d7faea36e0f3
+scheda: ist-cp-turbata-liberta-degli-incanti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
+event_id: af65dab23138dd0b669a
+scheda: ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'attività giudiziaria
+event_id: 8b53bb124b7b6d822c2d
+scheda: ist-cp-delitti-contro-l-attivita-giudiziaria
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Calunnia
+event_id: 3d4ef049603ad62bd04d
+scheda: ist-cp-calunnia
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Favoreggiamento personale
+event_id: 9de45081a66c71e46813
+scheda: ist-cp-favoreggiamento-personale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2966, norma:cpp:5, norma:cpp:50
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'autorità delle decisioni giudiziarie
+event_id: dfa712f45da0b68b52f2
+scheda: ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:21, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Evasione
+event_id: 6056d8d90a25a1988613
+scheda: ist-cp-evasione
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutela arbitraria delle private ragioni
+event_id: b080736fe0b78993673a
+scheda: ist-cp-tutela-arbitraria-delle-private-ragioni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'ordine pubblico
+event_id: a3b34abe652aaa159416
+scheda: ist-cp-delitti-contro-l-ordine-pubblico
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Associazione per delinquere
+event_id: 2a161e3eae055894b3b6
+scheda: ist-cp-associazione-per-delinquere
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:447bis, norma:l431:2, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:447bis, norma:l431:2
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Associazioni di tipo mafioso anche straniere
+event_id: 9c35d51cebf6de7e0741
+scheda: ist-cp-associazioni-di-tipo-mafioso-anche-straniere
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:447bis, norma:l431:2, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:447bis, norma:l431:2
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti di comune pericolo mediante violenza
+event_id: a3372109f26b81470720
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-violenza
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti di comune pericolo mediante frode
+event_id: 4c5fcd3f360ad115457a
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-frode
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti colposi di comune pericolo
+event_id: 17f14957fc48ca1df9e8
+scheda: ist-cp-delitti-colposi-di-comune-pericolo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:1669, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:1669
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'ambiente
+event_id: 3b281fda8b4f01f1a980
+scheda: ist-cp-delitti-contro-l-ambiente
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Attività organizzate per il traffico illecito di rifiuti
+event_id: 469b2c0790c84d777977
+scheda: ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2947, norma:cpc:409, norma:dlgs168:3, norma:dlgs206:141, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2947, norma:cpc:409, norma:dlgs168:3, norma:dlgs206:141
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsità in atti
+event_id: b6f5a0e59e4dc593eefc
+scheda: ist-cp-falsita-in-atti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:207, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:ccii:207
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsità ideologica commessa dal pubblico ufficiale in atti pubblici
+event_id: e2ec4776f95104fde3bb
+scheda: ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2951, norma:cc:2955, norma:cpc:409, norma:cpc:413, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2951, norma:cc:2955, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsità materiale commessa dal privato
+event_id: 7d2447e3a1635c2e8d54
+scheda: ist-cp-falsita-materiale-commessa-dal-privato
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2968, norma:cc:2969, norma:cpc:21, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2968, norma:cc:2969, norma:cpc:21, norma:cpc:409
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsità ideologica commessa dal privato in atto pubblico
+event_id: 2d0ad44d86e196a98c22
+scheda: ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti
+event_id: e43b7a8d7c69273cf593
+scheda: ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsità personale
+event_id: f1d4a36a1670a4d3564e
+scheda: ist-cp-falsita-personale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:473bis, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:473bis
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sostituzione di persona
+event_id: 27edf7bc0da1667b15f9
+scheda: ist-cp-sostituzione-di-persona
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:ccii:17, norma:tub:118bis, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:ccii:17, norma:tub:118bis
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri
+event_id: a043b1fec7bb2fdaadc6
+scheda: ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:413, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | False dichiarazioni sulla identità o su qualità personali proprie o di altri
+event_id: ac5f4dc105207e240bfe
+scheda: ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:473bis, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:473bis
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Possesso e fabbricazione di documenti di identificazione falsi
+event_id: 4787f3528e977d13586c
+scheda: ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:28, norma:dlgs209:148, norma:tub:119, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:21, norma:cpc:28, norma:dlgs209:148, norma:tub:119
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'economia pubblica
+event_id: 764659e65dd47d26822f
+scheda: ist-cp-delitti-contro-l-economia-pubblica
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Trasferimento fraudolento di valori
+event_id: 9ceabb29ebdeed6ee3ac
+scheda: ist-cp-trasferimento-fraudolento-di-valori
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:413, norma:dlgs206:33, norma:l392:39, norma:tub:126quinquiesdecies, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:413, norma:dlgs206:33, norma:l392:39, norma:tub:126quinquiesdecies
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'industria e il commercio
+event_id: 92a867ebba440c83ce0d
+scheda: ist-cp-delitti-contro-l-industria-e-il-commercio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33bis, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33bis
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Offese al pudore e all'onore sessuale
+event_id: f477a22c0d341086069f
+scheda: ist-cp-offese-al-pudore-e-all-onore-sessuale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro gli animali
+event_id: 73948e164f907f234dfa
+scheda: ist-cp-delitti-contro-gli-animali
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro il matrimonio
+event_id: 6cd1c90fe192c4dcaf21
+scheda: ist-cp-delitti-contro-il-matrimonio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'assistenza famigliare
+event_id: af88e1cd03294fbddc23
+scheda: ist-cp-delitti-contro-l-assistenza-famigliare
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: c2d03fd0de83ea6154fa
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cp:157, norma:cpp:5, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cp:157, norma:cpp:5, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Omicidio
+event_id: bdbc7f41f39dfbdfa2e3
+scheda: ist-cp-omicidio
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:5, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:5, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lesione personale
+event_id: 5f65e9f51eab897859a0
+scheda: ist-cp-lesione-personale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Omicidio colposo
+event_id: b9e194f639c84c7e7ef9
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: 6973108eda998b60af4d
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lesioni personali colpose
+event_id: 77496066e8a3d0be2e8a
+scheda: ist-cp-lesioni-personali-colpose
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Lesioni personali stradali o nautiche gravi o gravissime
+event_id: 72894b292e5e33714ec2
+scheda: ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime
+status: completato
+revision: 1 -> 2
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:447bis, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:447bis
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'onore
+event_id: d8b792041174c7cf7d0e
+scheda: ist-cp-delitti-contro-l-onore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la personalità individuale
+event_id: 7c9abf90536b092e96ec
+scheda: ist-cp-delitti-contro-la-personalita-individuale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro l'eguaglianza
+event_id: 77f457e0498fa5c79e57
+scheda: ist-cp-delitti-contro-l-eguaglianza
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la libertà personale
+event_id: 6fba7b0cdf9bb6a7f758
+scheda: ist-cp-delitti-contro-la-liberta-personale
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cp:157, norma:cpp:33ter
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la libertà morale
+event_id: d8bf1bf406f38651c06e
+scheda: ist-cp-delitti-contro-la-liberta-morale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Violenza privata
+event_id: ba53b17b01da4fdee8fc
+scheda: ist-cp-violenza-privata
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Minaccia
+event_id: 45a3ed1dc312d6acc482
+scheda: ist-cp-minaccia
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la inviolabilità del domicilio
+event_id: 6065ee61dd5aa4a67d85
+scheda: ist-cp-delitti-contro-la-inviolabilita-del-domicilio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la inviolabilità dei segreti
+event_id: c6a8a3d361e13a2351a4
+scheda: ist-cp-delitti-contro-la-inviolabilita-dei-segreti
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro la persona: disposizioni comuni
+event_id: d47ed0115089796fd3f8
+scheda: ist-cp-delitti-contro-la-persona-disposizioni-comuni
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro il patrimonio mediante violenza alle cose o alle persone
+event_id: 081a3c081ef23225f6a9
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Furto
+event_id: 9790337c2828c5866620
+scheda: ist-cp-furto
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
+event_id: 126e99274f2d461d3214
+scheda: ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapina
+event_id: 0dc01aa49aa97722032f
+scheda: ist-cp-rapina
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estorsione
+event_id: 6ba8d32cd0ad67bd002a
+scheda: ist-cp-estorsione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Invasione di terreni o edifici
+event_id: 330707fbcc20e7257931
+scheda: ist-cp-invasione-di-terreni-o-edifici
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Danneggiamento
+event_id: 8a88b9ef34a7305b07d2
+scheda: ist-cp-danneggiamento
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro il patrimonio mediante frode
+event_id: 9c36196b34c97d8d2177
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-frode
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cp:157, norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Truffa
+event_id: 31e85a07a25537d92e83
+scheda: ist-cp-truffa
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Truffa aggravata per il conseguimento di erogazioni pubbliche
+event_id: e73c3f00d65cb19820dc
+scheda: ist-cp-truffa-aggravata-per-il-conseguimento-di-erogazioni-pubbliche
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:1495, norma:cc:2951, norma:cpc:409, norma:cpc:413, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:1495, norma:cc:2951, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appropriazione indebita
+event_id: 0bd9c4328f65b62479ff
+scheda: ist-cp-appropriazione-indebita
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:550
+fonti_tolte: norma:cp:124, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricettazione
+event_id: a9929c2cef31bc5270b6
+scheda: ist-cp-ricettazione
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riciclaggio
+event_id: c4359e65ffa3e3044fa8
+scheda: ist-cp-riciclaggio
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impiego di denaro, beni o utilità di provenienza illecita
+event_id: 0c6b3ba207378388e46e
+scheda: ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni ai capi precedenti
+event_id: 08309feb3155474c0ef9
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
+event_id: 29dc47dcfe7e28074cc2
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
+event_id: 9d6145a3f972487b4f0d
+scheda: ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Detenzione abusiva di armi
+event_id: 4352f07c134805bb0bb1
+scheda: ist-cp-detenzione-abusiva-di-armi
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+fonti_tolte: norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contravvenzioni concernenti la tutela della riservatezza
+event_id: b0bb36901dfd0d61b66e
+scheda: ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza
+status: completato
+revision: 1 -> 2
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2951, norma:cpc:409, norma:cpc:442, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2951, norma:cpc:409, norma:cpc:442
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza: disposizione generale
+event_id: c75422f3b76dae8f60d8
+scheda: ist-cpp-competenza-disposizione-generale
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:568
+fonti_aggiunte: norma:cc:2957, norma:ccii:17, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cpp:173, norma:cpp:568
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza per materia
+event_id: 3a135bfd067bd3fa6d42
+scheda: ist-cpp-competenza-per-materia
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173, norma:cpp:568
+fonti_aggiunte: norma:cc:2957, norma:ccii:17
+fonti_tolte: norma:cpp:173, norma:cpp:568
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza per territorio
+event_id: 003df50a10a87295a38a
+scheda: ist-cpp-competenza-per-territorio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173
+fonti_aggiunte: norma:cc:2957, norma:ccii:17
+fonti_tolte: norma:cpp:173
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza per connessione
+event_id: 7177a1ca519085ed4d3a
+scheda: ist-cpp-competenza-per-connessione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173
+fonti_aggiunte: norma:cc:2957, norma:ccii:17
+fonti_tolte: norma:cpp:173
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: d31c26518522935776c7
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Incompatibilità, astensione e ricusazione del giudice
+event_id: 35b990bb4e7caf392f74
+scheda: ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Imputato
+event_id: 22bce15312e10fa4c8e8
+scheda: ist-cpp-imputato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:173, norma:cpp:4
+fonti_tolte: norma:cpp:173, norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
+event_id: 6f7e86145b5bf8a3bf9b
+scheda: ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:442, norma:cpp:4
+fonti_aggiunte: norma:cpc:20, norma:cpc:442
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Persona offesa dal reato (soggetti)
+event_id: 8a2d7c6de397631a7647
+scheda: ist-cpp-persona-offesa-dal-reato-soggetti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Difensore
+event_id: bd7863ba7464a95fcbde
+scheda: ist-cpp-difensore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Atti: disposizioni generali
+event_id: 30eb5e91b49f6fad03e6
+scheda: ist-cpp-atti-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Notificazioni
+event_id: 24ff1543234cb542dd0c
+scheda: ist-cpp-notificazioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Termini (atti)
+event_id: 192bf67ae0867bdb2c4b
+scheda: ist-cpp-termini-atti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Nullità
+event_id: e66b17d030e13d6ee548
+scheda: ist-cpp-nullita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Testimonianza
+event_id: 9ba2e3c7a3ae94bb476a
+scheda: ist-cpp-testimonianza
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Perizia
+event_id: 8178efa9dda6880e535a
+scheda: ist-cpp-perizia
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Documenti
+event_id: df7a9dd6b090052bd8b4
+scheda: ist-cpp-documenti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpp:4, norma:cpp:568
+fonti_tolte: norma:cpp:4, norma:cpp:568
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Perquisizioni
+event_id: e5f8bfaef070629d67a6
+scheda: ist-cpp-perquisizioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestri
+event_id: 5fa8a17154d880a888fd
+scheda: ist-cpp-sequestri
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Intercettazioni di conversazioni o comunicazioni
+event_id: afbb40042c4ed446287f
+scheda: ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:23, norma:cpc:473bis, norma:cpp:4
+fonti_aggiunte: norma:cpc:23, norma:cpc:473bis
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure cautelari personali: disposizioni generali
+event_id: e0ba873d467f25a7dd0a
+scheda: ist-cpp-misure-cautelari-personali-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:28, norma:cpc:409, norma:cpp:173, norma:cpp:4
+fonti_aggiunte: norma:cc:2941, norma:cc:2966, norma:cpc:28, norma:cpc:409
+fonti_tolte: norma:cpp:173, norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure coercitive
+event_id: f9990752a07ff8f17004
+scheda: ist-cpp-misure-coercitive
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure interdittive
+event_id: 1b10b5598b656b1e77e2
+scheda: ist-cpp-misure-interdittive
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2942, norma:dlgs206:110, norma:cpp:173, norma:cpp:4, norma:cpp:568
+fonti_aggiunte: norma:cc:2942, norma:dlgs206:110
+fonti_tolte: norma:cpp:173, norma:cpp:4, norma:cpp:568
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Forma ed esecuzione dei provvedimenti
+event_id: 47bb911815f5f418cb04
+scheda: ist-cpp-forma-ed-esecuzione-dei-provvedimenti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione delle misure
+event_id: f7684b9743de50655db1
+scheda: ist-cpp-estinzione-delle-misure
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riparazione per l'ingiusta detenzione
+event_id: 50dbaa1d6bb087d67a49
+scheda: ist-cpp-riparazione-per-l-ingiusta-detenzione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestro conservativo (misure cautelari reali)
+event_id: 3fdec17bcde526d6a7db
+scheda: ist-cpp-sequestro-conservativo-misure-cautelari-reali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:ccii:40, norma:cpp:173
+fonti_aggiunte: norma:cc:2943, norma:ccii:40
+fonti_tolte: norma:cpp:173
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sequestro preventivo
+event_id: 71f40539c568be88d5af
+scheda: ist-cpp-sequestro-preventivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazioni (misure cautelari reali)
+event_id: a6f093cd50bd2b2af8fa
+scheda: ist-cpp-impugnazioni-misure-cautelari-reali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Notizia di reato
+event_id: b4170e11e4b9793d6dd4
+scheda: ist-cpp-notizia-di-reato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Condizioni di procedibilità
+event_id: f9b6b68987c640762e8b
+scheda: ist-cpp-condizioni-di-procedibilita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Arresto in flagranza e fermo
+event_id: 37e7ee283196b24f3a35
+scheda: ist-cpp-arresto-in-flagranza-e-fermo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Investigazioni difensive
+event_id: 7658468642375e268fe8
+scheda: ist-cpp-investigazioni-difensive
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Incidente probatorio
+event_id: bed7a6cdb1a88884df18
+scheda: ist-cpp-incidente-probatorio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Chiusura delle indagini preliminari
+event_id: 1abef0e7ca63933624c7
+scheda: ist-cpp-chiusura-delle-indagini-preliminari
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Udienza preliminare
+event_id: 7e3c4e7f830c3f484402
+scheda: ist-cpp-udienza-preliminare
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudizio direttissimo
+event_id: 3e07d16fef0ac6f1a66c
+scheda: ist-cpp-giudizio-direttissimo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudizio immediato
+event_id: e0a28e364b2b6147155f
+scheda: ist-cpp-giudizio-immediato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento per decreto
+event_id: ad31d3663224da9d95e8
+scheda: ist-cpp-procedimento-per-decreto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:413, norma:dlgs168:3, norma:cpp:4
+fonti_aggiunte: norma:cpc:413, norma:dlgs168:3
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: 894bc0240e39a0efdf4c
+scheda: ist-cpp-sospensione-del-procedimento-con-messa-alla-prova
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Atti introduttivi
+event_id: eb15b1b8983fff1beb88
+scheda: ist-cpp-atti-introduttivi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:40, norma:dlgs206:116, norma:cpp:173, norma:cpp:4
+fonti_aggiunte: norma:ccii:40, norma:dlgs206:116
+fonti_tolte: norma:cpp:173, norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Istruzione dibattimentale
+event_id: b4dce425ab19bfab4e64
+scheda: ist-cpp-istruzione-dibattimentale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:4
+fonti_tolte: norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Nuove contestazioni
+event_id: ed59edb287978414a3bc
+scheda: ist-cpp-nuove-contestazioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sentenza di proscioglimento
+event_id: a5af2414e0ef619f0a9e
+scheda: ist-cpp-sentenza-di-proscioglimento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:173, norma:cpp:4
+fonti_tolte: norma:cpp:173, norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sentenza di condanna
+event_id: a766f25d820e2dc18118
+scheda: ist-cpp-sentenza-di-condanna
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:447bis, norma:cpp:4, norma:cpp:568
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:cpp:4, norma:cpp:568
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Decisione sulle questioni civili
+event_id: 3811d9b1c79226218ded
+scheda: ist-cpp-decisione-sulle-questioni-civili
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2957, norma:cpc:22, norma:dlgs206:66bis, norma:dlgs209:148, norma:cpp:173, norma:cpp:4
+fonti_aggiunte: norma:cc:2957, norma:cpc:22, norma:dlgs206:66bis, norma:dlgs209:148
+fonti_tolte: norma:cpp:173, norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Citazione diretta a giudizio
+event_id: 075145f33cb3e0b20cb2
+scheda: ist-cpp-citazione-diretta-a-giudizio
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Dibattimento
+event_id: 30ff84d98c9140e3d2fb
+scheda: ist-cpp-dibattimento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpp:173, norma:cpp:4, norma:cpp:568
+fonti_tolte: norma:cpp:173, norma:cpp:4, norma:cpp:568
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazioni: disposizioni generali
+event_id: ee69bc95898d9a8e017e
+scheda: ist-cpp-impugnazioni-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello (impugnazioni)
+event_id: f10cac88977b2d848780
+scheda: ist-cpp-appello-impugnazioni
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso per cassazione: disposizioni generali
+event_id: 79b0db5bb55fd1b7f873
+scheda: ist-cpp-ricorso-per-cassazione-disposizioni-generali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento (ricorso per cassazione)
+event_id: 3047adad32b6b5654c9e
+scheda: ist-cpp-procedimento-ricorso-per-cassazione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sentenza (ricorso per cassazione)
+event_id: b0c724c2cad51fc29ad1
+scheda: ist-cpp-sentenza-ricorso-per-cassazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rimedi per l'esecuzione delle decisioni della Corte europea dei diritti dell'uomo
+event_id: 41b2f0b6203bf1f7ad8b
+scheda: ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Revisione
+event_id: d50ee758d064e9f1c734
+scheda: ist-cpp-revisione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudicato
+event_id: cc35c1dcfde672bce5d3
+scheda: ist-cpp-giudicato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:4
+fonti_aggiunte: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cpp:173, norma:cpp:4
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione dei provvedimenti giurisdizionali
+event_id: b15dd0983c9d2ba96e65
+scheda: ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudice dell'esecuzione
+event_id: 6e3ccfd982e484a9ca2a
+scheda: ist-cpp-giudice-dell-esecuzione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Magistratura di sorveglianza
+event_id: 0197c56b3bada13aecba
+scheda: ist-cpp-magistratura-di-sorveglianza
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento (estradizione per l'estero)
+event_id: 365f4ea1d67b34077899
+scheda: ist-cpp-procedimento-estradizione-per-l-estero
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giurisdizione amministrativa
+event_id: e768a59c8a24d19117f1
+scheda: ist-cpa-giurisdizione-amministrativa
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza (principi e organi della giurisdizione amministrativa)
+event_id: 0fe96f0e8396006a880b
+scheda: ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Parti e difensori
+event_id: 5990432e03492199548d
+scheda: ist-cpa-parti-e-difensori
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpa:29
+fonti_tolte: norma:cpa:29
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contraddittorio e intervento
+event_id: 4448cdd532868187c5cd
+scheda: ist-cpa-contraddittorio-e-intervento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:442, norma:cpa:29, norma:cpa:7
+fonti_aggiunte: norma:cpc:409, norma:cpc:442
+fonti_tolte: norma:cpa:29, norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Azioni di cognizione
+event_id: 122714bfba4dbf3eebdd
+scheda: ist-cpa-azioni-di-cognizione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pronunce giurisdizionali
+event_id: 294ab9c41fbaf07558a7
+scheda: ist-cpa-pronunce-giurisdizionali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso e costituzione delle parti
+event_id: afaa9fa64ada3ef3525a
+scheda: ist-cpa-ricorso-e-costituzione-delle-parti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Abbreviazione, proroga e sospensione dei termini
+event_id: 83f90ae56f84879987fa
+scheda: ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpa:29
+fonti_tolte: norma:cpa:29
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento cautelare
+event_id: ed8b80db2c63b6e69846
+scheda: ist-cpa-procedimento-cautelare
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ammissione e assunzione delle prove
+event_id: 13141b7b39fbea71bb94
+scheda: ist-cpa-ammissione-e-assunzione-delle-prove
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpa:29
+fonti_tolte: norma:cpa:29
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione e interruzione del processo
+event_id: a861986d1404ef32c1fe
+scheda: ist-cpa-sospensione-e-interruzione-del-processo
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpa:29, norma:cpa:7
+fonti_tolte: norma:cpa:29, norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Estinzione e improcedibilità
+event_id: 9929a3c1c773b60496d7
+scheda: ist-cpa-estinzione-e-improcedibilita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpa:7
+fonti_tolte: norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sentenza (processo amministrativo di primo grado)
+event_id: c4bfc8d145f9a070f80e
+scheda: ist-cpa-sentenza-processo-amministrativo-di-primo-grado
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpa:29, norma:cpa:7
+fonti_tolte: norma:cpa:29, norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Impugnazioni in generale
+event_id: 116d29e47532652d060c
+scheda: ist-cpa-impugnazioni-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Appello (impugnazioni)
+event_id: b9f1670ce3ce237314ce
+scheda: ist-cpa-appello-impugnazioni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Revocazione (impugnazioni)
+event_id: 649e8299a52c2c0e1f6f
+scheda: ist-cpa-revocazione-impugnazioni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2378, norma:cc:2957, norma:cpa:29, norma:cpa:7
+fonti_aggiunte: norma:cc:2378, norma:cc:2957
+fonti_tolte: norma:cpa:29, norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Opposizione di terzo (impugnazioni)
+event_id: 24679c0bb4a0ce509c9e
+scheda: ist-cpa-opposizione-di-terzo-impugnazioni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:ccii:48, norma:ccii:58, norma:cpa:29
+fonti_aggiunte: norma:ccii:48, norma:ccii:58
+fonti_tolte: norma:cpa:29
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ricorso per cassazione
+event_id: 513cb897e26a5e0a1bcb
+scheda: ist-cpa-ricorso-per-cassazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:247, norma:ccii:25sexies, norma:cpa:29
+fonti_aggiunte: norma:ccii:247, norma:ccii:25sexies
+fonti_tolte: norma:cpa:29
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rito in materia di accesso ai documenti amministrativi
+event_id: 15708dabfe2dda5a3815
+scheda: ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:413, norma:dlgs168:3, norma:cpa:7
+fonti_aggiunte: norma:cpc:413, norma:dlgs168:3
+fonti_tolte: norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutela contro l'inerzia della pubblica amministrazione
+event_id: dad18658bfed04cf69cd
+scheda: ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpa:7
+fonti_aggiunte: norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:cpa:7
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento di ingiunzione
+event_id: 8d9e74adb5f82969113e
+scheda: ist-cpa-procedimento-di-ingiunzione
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpa:29
+fonti_tolte: norma:cpa:29
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riti abbreviati relativi a speciali controversie
+event_id: 421183dd86dd88a14b7a
+scheda: ist-cpa-riti-abbreviati-relativi-a-speciali-controversie
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: 7b4aae87b415958da684
+scheda: ist-dlgs206-pratiche-commerciali-scorrette
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pratiche commerciali ingannevoli
+event_id: 2e91640dbcdfb0b228e9
+scheda: ist-dlgs206-pratiche-commerciali-ingannevoli
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Pratiche commerciali aggressive
+event_id: 2c2676a6d604e8bb1ee1
+scheda: ist-dlgs206-pratiche-commerciali-aggressive
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2955, norma:ccii:17, norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratti del consumatore in generale
+event_id: 70aa8232119300dc5de7
+scheda: ist-dlgs206-contratti-del-consumatore-in-generale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti dei consumatori nei contratti
+event_id: a54f5a9a5a04efe6d011
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33, norma:dlgs206:66bis
+fonti_tolte: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali
+event_id: 58a4b5d6b25ede2e6e96
+scheda: ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21, norma:cpc:409
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Commercializzazione a distanza di servizi finanziari ai consumatori
+event_id: d93400a818e4bcad12ee
+scheda: ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21, norma:cpc:409
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Altri diritti del consumatore
+event_id: c99c788c83b5babe26b1
+scheda: ist-dlgs206-altri-diritti-del-consumatore
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33, norma:dlgs206:66bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti dei consumatori nei contratti: disposizioni generali
+event_id: 7e7c592360e9354faa2e
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:cc:2934, norma:cc:2946
+fonti_aggiunte: norma:dlgs206:133, norma:dlgs206:134
+fonti_tolte: norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratti di multiproprietà, contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio
+event_id: 8ec913530a12b0ea769c
+scheda: ist-dlgs206-contratti-di-multiproprieta-contratti-relativi-ai-prodotti-per
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sicurezza dei prodotti
+event_id: e1738c5d88fae7784eb8
+scheda: ist-dlgs206-sicurezza-dei-prodotti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Responsabilità per danno da prodotti difettosi
+event_id: d0749f6897e3bcaa3460
+scheda: ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs168:3, norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Riparazione dei beni
+event_id: 67346a8b5f3b74fbeccd
+scheda: ist-dlgs206-riparazione-dei-beni
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2934, norma:cc:2946
+fonti_tolte: norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Vendita di beni
+event_id: cdabc2fa4a28295396db
+scheda: ist-dlgs206-vendita-di-beni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratti di fornitura di contenuto digitale e di servizi digitali
+event_id: 794c4afd8614efc52577
+scheda: ist-dlgs206-contratti-di-fornitura-di-contenuto-digitale-e-di-servizi-digi
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Risoluzione extragiudiziale delle controversie
+event_id: eaf65e75d73245100eaa
+scheda: ist-dlgs206-risoluzione-extragiudiziale-delle-controversie
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ambito di applicazione e definizioni
+event_id: 5716d6071ce5015e113a
+scheda: ist-ccii-ambito-di-applicazione-e-definizioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2945, norma:cpc:23, norma:cpc:413, norma:ccii:27, norma:ccii:51
+fonti_aggiunte: norma:cc:2941, norma:cc:2945, norma:cpc:23, norma:cpc:413
+fonti_tolte: norma:ccii:27, norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Principi di carattere processuale
+event_id: 899eed64ef39499cf45e
+scheda: ist-ccii-principi-di-carattere-processuale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2945, norma:dlgs206:126, norma:ccii:51
+fonti_aggiunte: norma:cc:2945, norma:dlgs206:126
+fonti_tolte: norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Composizione negoziata della crisi
+event_id: 78964a9e1644575bb634
+scheda: ist-ccii-composizione-negoziata-della-crisi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Concordato semplificato per la liquidazione del patrimonio all'esito della composizione negoziata
+event_id: 34ce4f8c56101a68c770
+scheda: ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Segnalazioni per la anticipata emersione della crisi e programma informatico di verifica della sostenibilità del debito e di elaborazione di piani di rateizzazione
+event_id: 3dcfe8cbc113f697a6e7
+scheda: ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:447bis, norma:dlgs206:33, norma:ccii:27, norma:ccii:51
+fonti_aggiunte: norma:cpc:447bis, norma:dlgs206:33
+fonti_tolte: norma:ccii:27, norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)
+event_id: accfa05c9e3e28c08cd7
+scheda: ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:51
+fonti_tolte: norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
+event_id: 04d5a120f4b4ff194ca2
+scheda: ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21, norma:ccii:27, norma:ccii:51
+fonti_aggiunte: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:ccii:27, norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
+event_id: e99bfdd0746a15d2849a
+scheda: ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Misure cautelari e protettive
+event_id: 07cc5d33f87a22da95d5
+scheda: ist-ccii-misure-cautelari-e-protettive
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Piano attestato di risanamento
+event_id: c44f0aa41ef524ac8f56
+scheda: ist-ccii-piano-attestato-di-risanamento
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:ccii:17, norma:tub:40bis, norma:ccii:27, norma:ccii:51
+fonti_aggiunte: norma:ccii:17, norma:tub:40bis
+fonti_tolte: norma:ccii:27, norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accordi di ristrutturazione, convenzione di moratoria e accordi su crediti tributari e contributivi
+event_id: 4b888237c26408b354d7
+scheda: ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Piano di ristrutturazione soggetto a omologazione
+event_id: a1cbe8e9f0563a571c0d
+scheda: ist-ccii-piano-di-ristrutturazione-soggetto-a-omologazione
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
+event_id: cb2f4ea2cc00461682b2
+scheda: ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2943, norma:ccii:17, norma:ccii:51
+fonti_aggiunte: norma:cc:2943, norma:ccii:17
+fonti_tolte: norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Concordato minore
+event_id: 3c07354bbc24f25ab421
+scheda: ist-ccii-concordato-minore
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Finalità e contenuti del concordato preventivo
+event_id: 4372b9855dadfbe114b0
+scheda: ist-ccii-finalita-e-contenuti-del-concordato-preventivo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti del concordato preventivo
+event_id: 0f3a9cef624ee491aeee
+scheda: ist-ccii-effetti-del-concordato-preventivo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Voto nel concordato preventivo
+event_id: 4b0a92020e36e17541b3
+scheda: ist-ccii-voto-nel-concordato-preventivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Omologazione del concordato preventivo
+event_id: 3a18de908f9d027cd8e4
+scheda: ist-ccii-omologazione-del-concordato-preventivo
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Strumenti di regolazione della crisi e dell'insolvenza delle società
+event_id: ed3e596101b5a539abc0
+scheda: ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Presupposti della liquidazione giudiziale e organi preposti
+event_id: 60ad9d84747d53275963
+scheda: ist-ccii-presupposti-della-liquidazione-giudiziale-e-organi-preposti
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per il debitore
+event_id: 3bf5a99be3bbb92b90ac
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27, norma:ccii:51
+fonti_aggiunte: norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:ccii:27, norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per i creditori
+event_id: 56aac3f5247b0643623f
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27
+fonti_aggiunte: norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:ccii:27
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori
+event_id: f31cd1091e6c3652d426
+scheda: ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
+event_id: bacd3e62a16b1e54886d
+scheda: ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27
+fonti_aggiunte: norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:ccii:27
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale
+event_id: ee22012c92f5f55b3f2c
+scheda: ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Ripartizione dell'attivo
+event_id: 0ac0326c67a60d04e677
+scheda: ist-ccii-ripartizione-dell-attivo
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:ccii:27
+fonti_tolte: norma:ccii:27
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Cessazione della procedura di liquidazione giudiziale
+event_id: f6652a75f50eed40c009
+scheda: ist-ccii-cessazione-della-procedura-di-liquidazione-giudiziale
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: 29a3a59978d584d7adc4
+scheda: ist-ccii-liquidazione-controllata-del-sovraindebitato
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni generali in materia di esdebitazione
+event_id: b63792aacc4c20f2ce51
+scheda: ist-ccii-disposizioni-generali-in-materia-di-esdebitazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:27
+fonti_tolte: norma:ccii:27
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni in materia di esdebitazione nella liquidazione giudiziale
+event_id: d59fe320ae7f5e0cb74f
+scheda: ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:51
+fonti_tolte: norma:ccii:51
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento (liquidazione coatta amministrativa)
+event_id: 614fde5779ed2b12f9a3
+scheda: ist-ccii-procedimento-liquidazione-coatta-amministrativa
+status: completato
+revision: 2 -> 3
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Reati commessi dall'imprenditore in liquidazione giudiziale
+event_id: cd1c91bf7391c1dff092
+scheda: ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
+event_id: 63f23cd73707ba8c94e3
+scheda: ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21
+fonti_tolte: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
+event_id: 6f6824b72dce819bd347
+scheda: ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2947, norma:cpc:23, norma:cpc:28, norma:cp:157, norma:cpp:4, norma:cpp:6
+fonti_aggiunte: norma:cc:2941, norma:cc:2947, norma:cpc:23, norma:cpc:28
+fonti_tolte: norma:cp:157, norma:cpp:4, norma:cpp:6
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Garanzie in favore degli acquirenti di immobili da costruire
+event_id: 9f1143faa915c242e25c
+scheda: ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:21, norma:cpc:22
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Credito fondiario e alle opere pubbliche
+event_id: 0c58b4e58a2c03b4355a
+scheda: ist-tub-credito-fondiario-e-alle-opere-pubbliche
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Assegni circolari e decreto ingiuntivo
+event_id: 9b1db17f86bca1d65653
+scheda: ist-tub-assegni-circolari-e-decreto-ingiuntivo
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:2378, norma:cc:2947, norma:cpc:413, norma:cpc:442, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2378, norma:cc:2947, norma:cpc:413, norma:cpc:442
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Operazioni e servizi bancari e finanziari
+event_id: 8ae0de73a7c8dc1a53d7
+scheda: ist-tub-operazioni-e-servizi-bancari-e-finanziari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Credito immobiliare ai consumatori
+event_id: 6e21b0f8d05013973a28
+scheda: ist-tub-credito-immobiliare-ai-consumatori
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Credito ai consumatori
+event_id: e4adac98c7884106feaf
+scheda: ist-tub-credito-ai-consumatori
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:22, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:22, norma:dlgs206:66bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Servizi di pagamento
+event_id: cb0febed68a24e54bfc9
+scheda: ist-tub-servizi-di-pagamento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Svolgimento dei servizi e delle attività
+event_id: 002d10a784a470dd2d59
+scheda: ist-tuf-svolgimento-dei-servizi-e-delle-attivita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2951, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cc:2942, norma:cc:2951, norma:dlgs206:33
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disciplina dell'offerta fuori sede e della vigilanza sui consulenti finanziari
+event_id: a24f4302a27a0c29b76f
+scheda: ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:473bis, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:473bis, norma:dlgs206:33
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutela degli investitori
+event_id: 842a6c9808b74000c4da
+scheda: ist-tuf-tutela-degli-investitori
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:473bis
+fonti_tolte: norma:cpc:163, norma:cpc:7, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritti dei soci
+event_id: 2574bbd352e5bc13c820
+scheda: ist-tuf-diritti-dei-soci
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Principi
+event_id: 34bc36c1167a2c3be18b
+scheda: ist-privacy-principi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:ccii:99, norma:cc:2934, norma:cc:2946, norma:privacy:140bis
+fonti_aggiunte: norma:ccii:99
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:privacy:140bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni in materia di diritti dell'interessato
+event_id: eb895ff75081cd04cfca
+scheda: ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cc:2942, norma:cc:2945, norma:cc:2934, norma:cc:2946
+fonti_aggiunte: norma:cc:2942, norma:cc:2945
+fonti_tolte: norma:cc:2934, norma:cc:2946
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Controllo a distanza, lavoro agile e telelavoro
+event_id: 3a8c4c75ebbf75dd11ce
+scheda: ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:21, norma:cpc:22, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+fonti_aggiunte: norma:cc:2941, norma:cc:2942, norma:cpc:21, norma:cpc:22
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Servizi di comunicazione elettronica
+event_id: 49c2dde8640c2dc438dd
+scheda: ist-privacy-servizi-di-comunicazione-elettronica
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giornalismo, libertà di informazione e di espressione: profili generali
+event_id: 4b2cb1d1bc9a7fd21174
+scheda: ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:28, norma:cpc:447bis, norma:dlgs209:148, norma:tub:125, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+fonti_aggiunte: norma:cpc:28, norma:cpc:447bis, norma:dlgs209:148, norma:tub:125
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutela dinanzi al garante
+event_id: dd53ea05740eafcbd647
+scheda: ist-privacy-tutela-dinanzi-al-garante
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs150_11:10, norma:privacy:140bis
+fonti_aggiunte: norma:dlgs150_11:10
+fonti_tolte: norma:privacy:140bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Tutela giurisdizionale
+event_id: 462cb02f4d87f225238d
+scheda: ist-privacy-tutela-giurisdizionale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2941, norma:ccii:385, norma:cpc:473bis, norma:cc:2934, norma:cc:2946, norma:cpc:9
+fonti_aggiunte: norma:cc:2941, norma:ccii:385, norma:cpc:473bis
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:9
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Illeciti penali
+event_id: 61bcee1b0fe41c9ffb6f
+scheda: ist-privacy-illeciti-penali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cc:2947, norma:dlgs206:76, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+fonti_aggiunte: norma:cc:2947, norma:dlgs206:76
+fonti_tolte: norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Guida dei veicoli e conduzione degli animali
+event_id: 97c54583ef869b4f9f5e
+scheda: ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Norme di comportamento
+event_id: 1d2facdacb6b7f2713f7
+scheda: ist-dlgs285-norme-di-comportamento
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs285:204bis
+fonti_tolte: norma:dlgs285:204bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Guida sotto l'influenza dell'alcool
+event_id: ce34ee584d337c2332c3
+scheda: ist-dlgs285-guida-sotto-l-influenza-dell-alcool
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
+event_id: 829f46c64f535da50d83
+scheda: ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
+event_id: 32e7e2baf9718b79d973
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni penali
+event_id: 84b50799b1cc68450e0c
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni sull'ingresso e il soggiorno
+event_id: 24c0a186d4568595eb97
+scheda: ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Controllo delle frontiere, respingimento ed espulsione
+event_id: 8d8296c3e2784bdaaf18
+scheda: ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:dlgs150:18
+fonti_aggiunte: norma:dlgs150:18
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni di carattere umanitario
+event_id: b4a0b46d92e64e3772c9
+scheda: ist-dlgs286-disposizioni-di-carattere-umanitario
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:409, norma:dlgs286:13
+fonti_aggiunte: norma:cpc:409
+fonti_tolte: norma:dlgs286:13
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disciplina del lavoro
+event_id: 5a434b4bbd2266605509
+scheda: ist-dlgs286-disciplina-del-lavoro
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:413, norma:dlgs286:13
+fonti_aggiunte: norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:dlgs286:13
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Diritto all'unità familiare e tutela dei minori
+event_id: 3a76f8213408d4a91308
+scheda: ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:442, norma:cpc:473bis, norma:dlgs286:13
+fonti_aggiunte: norma:cpc:442, norma:cpc:473bis
+fonti_tolte: norma:dlgs286:13
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni sull'integrazione sociale, sulle discriminazioni e istituzione del fondo per le politiche migratorie
+event_id: 84055aa0e6e082485e6b
+scheda: ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Uffici, piante organiche, mobilità e accessi
+event_id: 1bcca3f06db03c706cae
+scheda: ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409, norma:dlgs168:3, norma:dlgs165:63
+fonti_aggiunte: norma:cpc:409, norma:dlgs168:3
+fonti_tolte: norma:dlgs165:63
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contrattazione collettiva e rappresentatività sindacale
+event_id: b1b8a082cd58faf76956
+scheda: ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cpc:25, norma:cpc:409, norma:dlgs165:63
+fonti_aggiunte: norma:cpc:25, norma:cpc:409
+fonti_tolte: norma:dlgs165:63
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Rapporto di lavoro
+event_id: c665ec744cfa9b093c53
+scheda: ist-dlgs165-rapporto-di-lavoro
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:409, norma:cpc:413, norma:dlgs165:63
+fonti_aggiunte: norma:cpc:409, norma:cpc:413
+fonti_tolte: norma:dlgs165:63
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giurisdizione
+event_id: 5479c2416c5a71b1c6ee
+scheda: ist-dlgs165-giurisdizione
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Giudice tributario e suoi ausiliari
+event_id: cf227674234e7707f5ff
+scheda: ist-dlgs546-giudice-tributario-e-suoi-ausiliari
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Parti e della loro rappresentanza e assistenza in giudizio
+event_id: 6114ee3e1ef4ab4f5fac
+scheda: ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:25, norma:cpc:409, norma:dlgs546:2
+fonti_aggiunte: norma:cpc:25, norma:cpc:409
+fonti_tolte: norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Forma degli atti
+event_id: 80d2746c9678cd395da3
+scheda: ist-dlgs546-forma-degli-atti
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
+fonti_tolte: norma:dlgs546:19, norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Introduzione del giudizio
+event_id: c01411711c03b16e9df3
+scheda: ist-dlgs546-introduzione-del-giudizio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | L'esame preliminare del ricorso
+event_id: 1195463edd29a226d3dc
+scheda: ist-dlgs546-l-esame-preliminare-del-ricorso
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
+fonti_tolte: norma:dlgs546:19, norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | La trattazione della controversia
+event_id: 0a9c6cdd74b0f9377cb6
+scheda: ist-dlgs546-la-trattazione-della-controversia
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:19, norma:dlgs546:2
+fonti_aggiunte: norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:dlgs546:19, norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | La decisione della controversia
+event_id: 33582058bdbe5cafbebc
+scheda: ist-dlgs546-la-decisione-della-controversia
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:2
+fonti_aggiunte: norma:cpc:22, norma:cpc:409
+fonti_tolte: norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Sospensione, interruzione ed estinzione del processo
+event_id: 779f90a8598ff4efea43
+scheda: ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
+fonti_tolte: norma:dlgs546:19, norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | I procedimenti cautelare e conciliativo
+event_id: 9adc4fe1432ac9f1fd4e
+scheda: ist-dlgs546-i-procedimenti-cautelare-e-conciliativo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Le impugnazioni in generale
+event_id: 6dbad37ec42314fe9993
+scheda: ist-dlgs546-le-impugnazioni-in-generale
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: norma:cpc:447bis, norma:dlgs546:2
+fonti_aggiunte: norma:cpc:447bis
+fonti_tolte: norma:dlgs546:2
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
+event_id: 7c710a4bf7f1d7711381
+scheda: ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:dlgs546:19
+fonti_tolte: norma:dlgs546:19
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Il ricorso per cassazione
+event_id: 9b5b9785d75e1d50dfc3
+scheda: ist-dlgs546-il-ricorso-per-cassazione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:dlgs546:19
+fonti_tolte: norma:dlgs546:19
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | La revocazione
+event_id: d89d8e4722c3aff6b8da
+scheda: ist-dlgs546-la-revocazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
+event_id: 11908dbe21511d3856af
+scheda: ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Procedimento di mediazione
+event_id: 0884be97d5752be7ef57
+scheda: ist-dlgs28-procedimento-di-mediazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
+event_id: e21a4b2e26b9413790c7
+scheda: ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso di abitazione
+event_id: f9a7f6fe151176546d6d
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:l431:2, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21, norma:cpc:25, norma:l431:2
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
+event_id: 0b66d3babb5f86d4b8fe
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis, pronuncia:Corte di Cassazione — civile|24465/2025
+fonti_aggiunte: norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cpc:447bis, pronuncia:Corte di Cassazione — civile|24465/2025
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni processuali
+event_id: dcb0a3b3368a28c1c030
+scheda: ist-l392-disposizioni-processuali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni finali (l. 392/1978)
+event_id: 9cf8f3852cf8045c3da1
+scheda: ist-l392-disposizioni-finali-l-392-1978
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cpc:447bis
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Locazione di immobili adibiti ad uso abitativo
+event_id: 6b9d91a2e10dfa652ebd
+scheda: ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Contratti di locazione stipulati in base ad accordi definiti in sede locale
+event_id: d72a89922312d41374a9
+scheda: ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: norma:cpc:21, norma:cpc:28, norma:cc:2907, norma:cpc:447bis
+fonti_aggiunte: norma:cpc:21, norma:cpc:28
+fonti_tolte: norma:cc:2907, norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Esecuzione dei provvedimenti di rilascio degli immobili adibiti ad uso abitativo
+event_id: 9633365d1ada63e84725
+scheda: ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cc:1669, norma:cc:2941, norma:cpc:21, norma:cpc:25, norma:cc:2907, norma:cc:2948, norma:cpc:447bis
+fonti_aggiunte: norma:cc:1669, norma:cc:2941, norma:cpc:21, norma:cpc:25
+fonti_tolte: norma:cc:2907, norma:cc:2948, norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] aggiornamento | Disposizioni finali (l. 431/1998)
+event_id: 241c92ac1d243cf1a656
+scheda: ist-l431-disposizioni-finali-l-431-1998
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:447bis
+fonti_tolte: norma:cpc:447bis
+
+## [2026-11-25T13:20:45+01:00] controllo | passaggio di controllo
+event_id: 7852c4dfbb5884659bc0
+status: completato
+generate: 0
+aggiornate: 786
+rinominate: 0
+invariate: 0
+ritirate: 0
+schede: 786
+
+## [2026-11-25T13:22:06+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: 61789a5ad8b681efe963
+scheda: ist-opposizione-di
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:22:06+01:00] aggiornamento | Dichiarazione giudiziale della paternità e della maternità
+event_id: d5d9e7221016fa0daffc
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cpc:473bis, norma:cpc:20, norma:cpc:21
+fonti_aggiunte: norma:cpc:473bis
+fonti_tolte: norma:cpc:20, norma:cpc:21
+
+## [2026-11-25T13:22:06+01:00] aggiornamento | Luci e delle vedute
+event_id: 04f04c0a1e67914460dc
+scheda: ist-cc-luci-e-delle-vedute
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:1158, norma:cc:949
+fonti_aggiunte: norma:cc:1158, norma:cc:949
+
+## [2026-11-25T13:22:06+01:00] aggiornamento | Procedimento di ingiunzione
+event_id: 2a09c1300fa8a2ed3b72
+scheda: ist-cpa-procedimento-di-ingiunzione
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: norma:cpc:641
+fonti_aggiunte: norma:cpc:641
+
+## [2026-11-25T13:22:06+01:00] controllo | passaggio di controllo
+event_id: 65b2f132a59ea3cf99e5
+status: completato
+generate: 0
+aggiornate: 4
+rinominate: 0
+invariate: 782
+ritirate: 0
+schede: 786

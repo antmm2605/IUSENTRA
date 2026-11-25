@@ -1,7 +1,7 @@
 # Effetti del pignoramento
 
-- ID: `ist-cc-effetti-del-pignoramento` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:09
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-effetti-del-pignoramento` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:22
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2912 c.c., art. 2913 c.c., art. 2914 c.c., art. 2915 c.c..
 
@@ -26,10 +26,10 @@
 - Le cessioni e le liberazioni per un tempo inferiore ai tre anni e le cessioni e le liberazioni superiori ai tre anni non trascritte non hanno effetto, se non hanno data certa anteriore al pignoramento e, in ogni caso, non oltre il termine di un anno dalla data del pignoramento. — _art. 2918 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,8 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28090/2026, Corte di Cassazione — civile, sez. 3, n. 24244/2026, Corte di Cassazione — civile, sez. 3, n. 21345/2026, Corte costituzionale, n. 151/2026, Corte di Cassazione — civile, sez. 1, n. 21882/2025, Corte di Cassazione — civile, sez. 3, n. 27657/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2912 c.c. (Estensione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `14f3f395925751fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2912
@@ -64,8 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2916 c.c. (Ipoteche e privilegi) — testo vigente, aggiornamento archivio n.d., versione `2a334889ba7e1ff6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2916
 - art. 2917 c.c. (Estinzione del credito pignorato) — testo vigente, aggiornamento archivio n.d., versione `ad3859e2611d4891` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2917
 - art. 2918 c.c. (Cessioni e liberazioni di pigioni e di fitti) — testo vigente, aggiornamento archivio n.d., versione `d9f03d778ea015c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2918
-- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
-- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
 - Corte di Cassazione — civile, sez. 3, n. 25966/2026 (testo integrale) — versione `e469f86a28e96c87` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325966O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28260/2026 (testo integrale) — versione `480745dda23ac23f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328260O&rows=1&wt=json
 - Corte costituzionale, n. 159/2023 (testo integrale) — versione `cc1:8f3d670e387f` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/159
@@ -78,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|21512/2026, pronuncia:Corte costituzionale|151/2026, pronuncia:Corte di Cassazione — civile|21345/2026, pronuncia:Corte di Cassazione — civile|24244/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte di Cassazione — civile|28090/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:26, norma:cpc:615

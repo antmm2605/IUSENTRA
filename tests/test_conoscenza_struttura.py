@@ -1,0 +1,118 @@
+"""Istituti dalla struttura dei testi vigenti, frasi esatte delle norme, norme generali della materia, disciplina futura
+del testo unico tributario, giustizia amministrativa e prassi (lex/conoscenza/struttura.py, testo_norme.py)."""
+from __future__ import annotations
+
+import json
+import re
+
+import pytest
+
+from lex.conoscenza import struttura, testo_norme
+from lex.conoscenza.istituti import TASSONOMIA, carica
+
+
+@pytest.fixture(autouse=True)
+def _senza_archivio_vivo(monkeypatch):
+    monkeypatch.setenv("LEX_HARNESS_ARCHIVIO_VIVO", "0")
+    monkeypatch.setenv("LEX_HARNESS_GIURISPRUDENZA", "0")
+
+
+_ALBERO = """
+<a class="" data-toggle="collapse" data-target="#coll_1" aria-expanded="true">LIBRO QUARTO</a></div><span class="snippets"><div id="coll_1" class="collapse show">DELLE OBBLIGAZIONI<br/>TITOLO II<br/>DEI CONTRATTI IN GENERALE<br/>CAPO XIV<br/>Della
+risoluzione del contratto<br/>Sezione I<br/>Della risoluzione per inadempimento</div>
+<a href="" onclick="return showArticle('/atto/caricaArticolo?art.idGruppo=1&art.flagTipoArticolo=2&art.idArticolo=1453&', this);" class="numero_articolo">art. 1453</a>
+<a class="" data-toggle="collapse" data-target="#coll_2" aria-expanded="true"><em><strong>((Sezione I-bis</a></div><span class="snippets"><div id="coll_2" class="collapse show">Della prova))</strong></em></div>
+<a href="" onclick="return showArticle('/atto/caricaArticolo?art.idGruppo=2&art.flagTipoArticolo=2&art.idArticolo=1462&', this);" class="numero_articolo">art. 1462-bis</a>
+"""
+
+
+def test_albero_partizioni_rubriche_e_articoli():
+    p = struttura.analizza_albero(_ALBERO)
+    assert [a["numero"] for a in p[0]["articoli"]] == ["1453"]
+    percorso = [(c["livello"], c["numero"], c["rubrica"]) for c in p[0]["percorso"]]
+    assert percorso[0] == ("libro", "LIBRO QUARTO", "DELLE OBBLIGAZIONI")
+    assert percorso[-1] == ("sezione", "Sezione I", "Della risoluzione per inadempimento")
+    # La rubrica spezzata su due righe resta una; «((…))» delle modifiche non entra nel numero né nella rubrica.
+    assert ("capo", "CAPO XIV", "Della risoluzione del contratto") in percorso
+    assert p[1]["percorso"][-1] == {"livello": "sezione", "numero": "Sezione I-bis", "rubrica": "Della prova"}
+    assert p[1]["articoli"][0]["numero"] == "1462bis"
+
+
+def test_accenti_senza_cambiare_le_parole():
+    assert struttura.accenti("puo' chiedere, perche' e' tenuto; la liberta'.") == "può chiedere, perché è tenuto; la libertà."
+    assert struttura.accenti("dell'art. 2043") == "dell'art. 2043"
+
+
+def test_struttura_ufficiale_di_tutti_gli_atti_richiesti():
+    atti = struttura.carica()["atti"]
+    attesi = {"cc", "cpc", "cp", "cpp", "cpa", "dlgs206", "ccii", "tub", "tuf", "privacy", "dlgs285", "dlgs286", "dlgs165",
+              "dlgs546", "tu175", "dlgs28", "l392", "l431"}
+    assert attesi <= set(atti)
+    for chiave in attesi:
+        a = atti[chiave]
+        assert a["url"].startswith("https://www.normattiva.it/") and re.fullmatch(r"\d{2}/\d{2}/\d{4}", a["vigente_al"])
+        assert len(a["sha256_pagina"]) == 64 and a["partizioni"] and len(a["articoli_fuori_biblioteca"]) <= 1
+
+
+def test_istituti_dalla_struttura_con_norme_lette_e_descrizioni():
+    from lex.harness.norme import NORME, testo_norma
+
+    _, istituti = carica()
+    assert 600 <= len(istituti) <= 800
+    dati = json.loads(TASSONOMIA.read_text(encoding="utf-8"))
+    struttura_ist = [i for i in dati["istituti"] if i.get("origine") == "struttura"]
+    assert len(struttura_ist) >= 500
+    for i in struttura_ist:
+        assert i["norme"] and all(n["chiave"] in NORME and testo_norma(n["chiave"]) for n in i["norme"])
+        f = i["fonte_struttura"]
+        assert f["url"].startswith("https://www.normattiva.it/") and f["percorso"]
+    for i in istituti:
+        d = i.extra
+        assert d.get("sinonimi") and d.get("situazioni"), i.id
+        assert all(len(x) <= 160 for x in d["situazioni"]), i.id
+        assert not any(re.search(r"\bart\.\s*\d", x) for x in d["sinonimi"]), i.id
+
+
+def test_frasi_esatte_con_ancora_nel_testo_vigente():
+    from lex.harness.norme import contiene
+
+    frasi = testo_norme.frasi("cc:1453")
+    assert frasi and frasi[0].leggibile.startswith("Nei contratti con prestazioni corrispettive")
+    assert all(contiene("cc:1453", testo_norme.ancora(f)) for f in frasi)
+    sezioni = {testo_norme.classifica(f) for f in testo_norme.frasi("dlgs546:21")}
+    assert "termini" in sezioni
+
+
+@pytest.mark.parametrize("materia", ["contratti", "penale", "procedura penale", "amministrativo", "tributario", "lavoro",
+                                     "pubblico impiego", "famiglia e minori", "locazioni", "esecuzione", "privacy",
+                                     "crisi d'impresa e sovraindebitamento", "violazioni amministrative", "immigrazione",
+                                     "società e impresa", "bancario e finanziario", "responsabilità civile", "prove"])
+def test_norme_generali_della_materia_tutte_nel_testo_vigente(materia):
+    from lex.harness.norme import contiene
+
+    for _sezione, chiave, frase in testo_norme.generali(materia, ["cp:624"]):
+        assert contiene(chiave, frase), (materia, chiave, frase)
+
+
+def test_testo_unico_tributario_disciplina_futura():
+    from lex.harness.norme import contiene
+
+    m = testo_norme.corrispondenze_tu175()
+    assert m["dlgs546:18"].endswith(":64") and m["dlgs546:21"].endswith(":67")
+    decorrenza = next(k for k in ("tu175:131", "dlgs175:131") if contiene(k, testo_norme.ANCORA_DECORRENZA_TU))
+    assert decorrenza
+    voci = testo_norme.punti_testo_unico(["dlgs546:18"])
+    assert voci and "1° gennaio 2027" in voci[0][1].testo
+
+
+def test_passaggi_giustizia_amministrativa_e_prassi_citano_la_norma():
+    from lex.conoscenza.citazioni import modello_citazione
+    from lex.conoscenza.generatore import _altre_fonti
+    from lex.harness.norme import NORME
+
+    dati = _altre_fonti()
+    assert dati.get("giustizia_amministrativa") and dati.get("prassi")
+    for gruppo in ("giustizia_amministrativa", "prassi"):
+        for chiave, elenco in list(dati[gruppo].items())[:40]:
+            rx = modello_citazione(NORME[chiave].citazione)
+            assert all(re.search(rx, p["passaggio"], re.I) and p["url"] for p in elenco), chiave

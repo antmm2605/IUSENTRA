@@ -60,6 +60,11 @@ def _apri(percorso: str):
     if not percorso or not Path(percorso).is_file():
         return None
     c = sqlite3.connect(f"file:{percorso}?mode=ro", uri=True)
+    try:
+        c.execute("SELECT 1 FROM sentenze LIMIT 1").fetchone()
+    except sqlite3.OperationalError:
+        # Archivio in WAL di un altro utente (sola lettura senza i file -shm): lettura come file immutabile.
+        c = sqlite3.connect(f"file:{percorso}?mode=ro&immutable=1", uri=True)
     c.row_factory = sqlite3.Row
     return c
 
@@ -146,11 +151,24 @@ def scrivi(letti: Path) -> None:
     for elenco in dati["norme"].values():
         for p in elenco:
             p["passaggio"] = pulisci(p["passaggio"])
-    out = {"metodo": "pronunce dell'indice per norma lette nel testo: entra solo chi cita l'articolo dell'atto, con il "
-                     "passaggio; «massima» quando il passaggio è solo nella massima",
-           "letto_il": dati["letto_il"], "conteggi": dati["conteggi"],
-           "norme": {k: v for k, v in sorted(dati["norme"].items()) if v}}
     destinazione = RADICE / "lex" / "conoscenza" / "dati" / "passaggi_pronunce.json"
+    # Le pronunce già lette per una norma (anche da ricerche mirate, come il giudicato implicito sull'art. 37 c.p.c.)
+    # restano: la nuova lettura aggiunge, non sostituisce.
+    try:
+        prima = json.loads(destinazione.read_text(encoding="utf-8")).get("norme", {})
+    except (OSError, ValueError):
+        prima = {}
+    unite: dict = {}
+    for k in sorted(set(prima) | set(dati["norme"])):
+        elenco = list(prima.get(k, []))
+        visti = {(p["organo"], p["numero"], p["anno"]) for p in elenco}
+        elenco += [p for p in dati["norme"].get(k, []) if (p["organo"], p["numero"], p["anno"]) not in visti]
+        if elenco:
+            unite[k] = elenco
+    out = {"metodo": "pronunce dell'indice per norma lette nel testo: entra solo chi cita l'articolo dell'atto, con il "
+                     "passaggio; «massima» quando il passaggio è solo nella massima; le pronunce lette in precedenza per una "
+                     "norma restano (si aggiungono le nuove)",
+           "letto_il": dati["letto_il"], "conteggi": dati["conteggi"], "norme": unite}
     destinazione.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{destinazione}: {sum(len(v) for v in out['norme'].values())} pronunce con passaggio su {len(out['norme'])} norme")
 

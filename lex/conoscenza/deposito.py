@@ -163,7 +163,7 @@ def _data_it(iso: str) -> str:
 def _riga_indice(s: dict[str, Any], base: str = "") -> str:
     return (f"| `{s['id']}` | [{s['titolo']}]({base}{s['id']}.md) | {s.get('sintesi', '').replace('|', '/')} | "
             f"{s['fonti_dirette']} | {_STATI.get(s['stato_verifica'], s['stato_verifica'])} | "
-            f"{s['sezioni_compilate']}/{len(SEZIONI)} | r{s['revisione']} | {_data_it(s['ultimo_controllo'])} |")
+            f"{s['sezioni_compilate']}/{len(s['sezioni'])} | r{s['revisione']} | {_data_it(s['ultimo_controllo'])} |")
 
 
 _TESTA = ("| ID | Istituto | Sintesi | Fonti dirette | Stato | Sezioni | Revisione | Ultimo controllo |\n"
@@ -175,8 +175,16 @@ def pagina_scheda(s: dict[str, Any]) -> str:
          f"ultimo controllo {_data_it(s['ultimo_controllo'])}",
          f"- Stato: {_STATI.get(s['stato_verifica'], s['stato_verifica'])} · fonti dirette: {s['fonti_dirette']} · "
          f"tipo di pagina: scheda di istituto generata (vista, non fonte primaria)", "", f"**Sintesi.** {s.get('sintesi', '')}", ""]
+    d = s.get("descrizione") or {}
+    if d.get("sinonimi") or d.get("situazioni"):
+        r += ["## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)"]
+        if d.get("sinonimi"):
+            r.append("- Si dice anche: " + " · ".join(d["sinonimi"]))
+        r += [f"- «{x}»" for x in d.get("situazioni", [])] + [""]
     for chiave, titolo in SEZIONI:
-        sez = s["sezioni"][chiave]
+        sez = s["sezioni"].get(chiave)
+        if sez is None:
+            continue
         r.append(f"## {titolo}")
         if sez["stato"] == "mancante":
             r += [f"_Sezione mancante: {sez.get('motivo', '')}._", ""]

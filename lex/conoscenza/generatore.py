@@ -42,8 +42,11 @@ SEZIONI: tuple[tuple[str, str], ...] = (
     ("documenti", "Documenti e dati da verificare"),
     ("questioni", "Questioni interpretative"),
     ("orientamenti", "Giurisprudenza che cita le norme (orientamenti da valutare)"),
+    ("prassi", "Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)"),
 )
 ESSENZIALI = ("presupposti", "rimedi", "giudice_rito", "termini")
+# Materie in cui la scheda cerca la prassi dell'Agenzia delle Entrate e dell'INPS (scripts/conoscenza_altre_fonti.py).
+MATERIE_PRASSI = frozenset({"tributario", "previdenza", "lavoro", "pubblico impiego", "crisi d'impresa e sovraindebitamento"})
 
 
 def impronta(dati: Any) -> str:
@@ -65,6 +68,9 @@ def fonte_norma(chiave: str, *, comma: str = "", ancora: str = "") -> dict[str, 
     if anteriore:
         extra["testo_anteriore"] = {k: anteriore.get(k, "") for k in ("stato", "vigente_al", "versione", "url")}
         extra["testo_anteriore"]["decorrenza_letta"] = (anteriore.get("decorrenza_letta") or [""])[-1][:600]
+    if chiave.startswith(("tu175:", "dlgs175:")):
+        # Testo unico della giustizia tributaria: vigente ma applicabile dal 1° gennaio 2027 (art. 131, testo vigente).
+        extra["applicabile_dal"] = "01/01/2027"
     return {**extra, "tipo": "norma", "chiave": chiave, "citazione": n.citazione, "rubrica": n.rubrica, "comma": comma,
             "ancora": ancora, "url": t.url, "aggiornamento": t.aggiornamento, "origine": t.origine,
             "vigente": t.vigente and not abrogazione, "stato": "abrogata" if abrogazione else "vigente",
@@ -181,7 +187,29 @@ def _passaggi() -> dict[str, Any]:
 
 
 def pronunce_per_norma(chiave: str) -> list[dict[str, Any]]:
-    return list((_passaggi().get("norme") or {}).get(chiave, []))
+    """Cassazione e Corte costituzionale (passaggi_pronunce.json), poi giustizia amministrativa (passaggi_altre_fonti.json)."""
+    return list((_passaggi().get("norme") or {}).get(chiave, [])) + list(
+        (_altre_fonti().get("giustizia_amministrativa") or {}).get(chiave, []))
+
+
+ALTRE_FONTI = DATI / "passaggi_altre_fonti.json"
+
+
+@lru_cache(maxsize=1)
+def _altre_fonti() -> dict[str, Any]:
+    """Passaggi letti nei testi della giustizia amministrativa e nella prassi (scripts/conoscenza_altre_fonti.py)."""
+    try:
+        return json.loads(ALTRE_FONTI.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def prassi_per_norma(chiave: str) -> list[dict[str, Any]]:
+    return list((_altre_fonti().get("prassi") or {}).get(chiave, []))
+
+
+def chiave_prassi(p: dict[str, Any]) -> str:
+    return f"{p['ente']}|{p['tipo']} {p['numero']}/{p['anno']}"
 
 
 # --------------------------------------------------------------------------------------------- regole
@@ -346,6 +374,12 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         for s in (scheda_h.scadenze if scheda_h else []):
             _aggiungi(sez["termini"], _termine_calcolabile(s, regola), sez)
         for testo in a.avvertenze:
+            if not isinstance(testo, str):
+                # Avvertenza con la sua norma (Punto): già controllata dal controllore delle ancore.
+                _aggiungi(sez["eccezioni"], _voce_punto(testo, prov) if getattr(testo, "verificato", True) else None, sez)
+                continue
+            if testo.startswith("Consiglio operativo:"):
+                continue
             v, perche = _voce_testo_libero(testo, prov, chiavi_regola)
             _aggiungi(sez["eccezioni"], v, sez)
             if v is None:
@@ -402,6 +436,9 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         if n.nota_commi:
             f["comma_pertinente"], f["nota_commi"] = n.comma, n.nota_commi
         riferimento.append(f)
+        if f.get("applicabile_dal"):
+            lacune.append(f"{f['citazione']}: testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 "
+                          f"d.lgs. 175/2024): fino ad allora vale la norma corrispondente del d.lgs. 546/1992.")
         if n.stato_biblioteca and n.stato_biblioteca != "vigente" and not n.nota_commi:
             lacune.append(f"{f['citazione']}: in biblioteca «{n.stato_biblioteca}»; verificare il comma applicabile.")
     abrogate = [dict(a) for a in ist.norme_abrogate]
@@ -457,6 +494,40 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         if v.lacuna:
             lacune.append(v.lacuna)
 
+    # Frasi esatte del testo vigente delle norme di riferimento (lex/conoscenza/testo_norme.py), controllate con le ancore;
+    # poi, solo per le sezioni essenziali rimaste vuote, la norma generale della materia dichiarata come tale.
+    from .testo_norme import punti_generali, punti_testo_unico, voci_dal_testo
+
+    chiavi_rif = [f["chiave"] for f in riferimento]
+    # Istituti con regole di Lex: le frasi delle norme completano solo le sezioni che le regole lasciano vuote (una norma
+    # generale come l'art. 63 d.lgs. 165/2001 ha commi che non riguardano l'istituto).
+    da_completare = {k for k, _ in SEZIONI if not sez[k]} if ist.regole else {k for k, _ in SEZIONI}
+    aggiunte: dict[str, int] = {}
+    for sezione, punto, etichetta, provenienza in voci_dal_testo(chiavi_rif) + punti_testo_unico(chiavi_rif):
+        if sezione not in da_completare or (ist.regole and aggiunte.get(sezione, 0) >= 2):
+            continue
+        aggiunte[sezione] = aggiunte.get(sezione, 0) + 1
+        _verifica_punto(punto)
+        if not punto.verificato:
+            lacune.append(f"Frase della norma esclusa dal controllore: {punto.motivo}")
+            continue
+        v = _voce_punto(punto, provenienza)
+        if v:
+            v["etichetta"] = etichetta
+            v["verifica"] = "frase esatta del testo vigente (ancora letterale controllata)"
+        _aggiungi(sez[sezione], v, sez)
+    vuote = {k for k in ESSENZIALI if not sez[k]}
+    for sezione, punto, etichetta, provenienza in punti_generali(ist.materia, chiavi_rif, vuote):
+        _verifica_punto(punto)
+        if not punto.verificato:
+            lacune.append(f"Norma generale esclusa dal controllore: {punto.motivo}")
+            continue
+        v = _voce_punto(punto, provenienza)
+        if v:
+            v["etichetta"] = etichetta
+            v["verifica"] = "frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto"
+        _aggiungi(sez[sezione], v, sez)
+
     # Questioni mirate su una norma (es. giudicato implicito sulla giurisdizione, art. 37 c.p.c.): passaggi letti che
     # contengono il tema e la motivazione della Corte; nessuna prevalenza automatica.
     for q in questioni_per(ist.id):
@@ -476,6 +547,20 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         if not trovate:
             lacune.append(f"Nessuna pronuncia letta con la motivazione su: {q.titolo}.")
 
+    # Prassi dell'Agenzia delle Entrate e dell'INPS che cita le norme dell'istituto: passaggio letto, con estremi; è
+    # l'interpretazione dell'amministrazione, non una fonte del diritto (lo si dichiara nella voce).
+    for chiave in [f["chiave"] for f in riferimento]:
+        for p in prassi_per_norma(chiave):
+            if len(sez["prassi"]) >= 6:
+                break
+            _aggiungi(sez["prassi"], {
+                "testo": p["passaggio"], "etichetta": f"{p['ente']}: {p['tipo'].lower()}",
+                "provenienza": f"documento di prassi che cita {p.get('citazione_norma') or chiave}",
+                "verifica": "passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice",
+                "fonti": [{"tipo": "prassi", "chiave": chiave_prassi(p), "citazione": p["estremi"], "url": p.get("url", ""),
+                           "tipo_testo": p.get("tipo_testo", ""), "data": p.get("data", ""), "versione": p.get("versione", ""),
+                           "norma": chiave}]})
+
     motivi = {
         "presupposti": "nessuna regola con inquadramento ancorato al testo vigente",
         "eccezioni": "nessuna avvertenza della regola con norma citata verificata",
@@ -486,14 +571,17 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         "documenti": "nessun dato da raccogliere indicato dalle regole",
         "questioni": "nessuna questione interpretativa con norma citata verificata",
         "orientamenti": "nessuna pronuncia con il passaggio letto che cita le norme dell'istituto",
+        "prassi": "nessun documento di prassi letto che cita le norme dell'istituto",
     }
     sezioni = {k: _sezione(sez[k], motivi[k]) for k, _ in SEZIONI}
+    if not sez["prassi"] and ist.materia not in MATERIE_PRASSI:
+        del sezioni["prassi"]   # la prassi dell'Agenzia delle Entrate e dell'INPS non riguarda questa materia
     fonti: dict[str, dict[str, Any]] = {}
     for f in riferimento + [f for s in sezioni.values() for v in s["voci"] for f in v["fonti"]]:
         if f["tipo"] == "norma" and any(g["tipo"] == "norma" and g["citazione"] == f["citazione"] for g in fonti.values()):
             continue  # stessa norma registrata con due chiavi («cpc:473bis69» e «cpc:473bis.69»)
         fonti.setdefault(f["tipo"] + ":" + f["chiave"], {k: v for k, v in f.items() if k not in ("comma", "ancora")})
-    mancanti = [titolo for k, titolo in SEZIONI if sezioni[k]["stato"] == "mancante"]
+    mancanti = [titolo for k, titolo in SEZIONI if k in sezioni and sezioni[k]["stato"] == "mancante"]
     if mancanti:
         lacune.insert(0, "Sezioni senza fonte: " + ", ".join(mancanti) + ".")
     if not ist.regole:
@@ -507,10 +595,17 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                           f"giudizi anteriori secondo la disciplina transitoria, non come diritto vigente.")
     contenuto = {"sezioni": sezioni, "fonti": list(fonti.values()), "strumenti": strumenti, "lacune": lacune,
                  "sintesi": sintesi, "norme_abrogate": abrogate}
+    if ist.extra.get("sinonimi") or ist.extra.get("situazioni"):
+        # Descrizioni per trovare la scheda: non sono affermazioni giuridiche (dati/descrizioni_istituti.json).
+        contenuto["descrizione"] = {"natura": "descrizione, non affermazione giuridica",
+                                    "sinonimi": list(ist.extra.get("sinonimi", [])),
+                                    "situazioni": list(ist.extra.get("situazioni", []))}
+    if ist.extra.get("fonte_struttura"):
+        contenuto["struttura"] = ist.extra["fonte_struttura"]
     return {
         "id": ist.id_scheda, "istituto": ist.id, "materia": ist.materia, "titolo": ist.nome,
         "regole": list(ist.regole), "pipeline": PIPELINE, **contenuto,
-        "fonti_dirette": len(fonti), "sezioni_compilate": len(SEZIONI) - len(mancanti),
+        "fonti_dirette": len(fonti), "sezioni_compilate": len(sezioni) - len(mancanti),
         "sezioni_mancanti": mancanti, "stato_verifica": stato_verifica(sezioni, lacune),
         "dipendenze": {k: v.get("versione", "") for k, v in fonti.items()},
         "impronta": impronta(contenuto),
@@ -543,6 +638,8 @@ def stato_verifica(sezioni: dict[str, Any], lacune: list[str]) -> str:
 def testi_ricerca(scheda: dict[str, Any]) -> str:
     """Il testo su cui si cerca (senza embeddings): titolo, materia, sintesi, voci e citazioni delle fonti."""
     parti = [scheda["titolo"], scheda["materia"], scheda.get("sintesi", ""), scheda["istituto"].replace("_", " ")]
+    d = scheda.get("descrizione") or {}
+    parti += list(d.get("sinonimi", [])) + list(d.get("situazioni", []))
     for s in scheda["sezioni"].values():
         for v in s["voci"]:
             parti.append(v["testo"])

@@ -35,7 +35,7 @@ def _esistenti() -> dict[str, set[str]]:
     from lex.harness.fattispecie import REGOLE
     from lex.harness.norme import NORME
 
-    from .generatore import RADICE, _passaggi
+    from .generatore import RADICE, _altre_fonti, _passaggi, chiave_prassi
 
     procedure: set[str] = set()
     try:
@@ -45,9 +45,12 @@ def _esistenti() -> dict[str, set[str]]:
     except Exception:  # noqa: BLE001 - catalogo non caricabile: le procedure risultano rotte e lo si segnala
         procedure = set()
     pronunce = {f"{p['organo']}|{p['numero']}/{p['anno']}" for v in (_passaggi().get("norme") or {}).values() for p in v}
+    pronunce |= {f"{p['organo']}|{p['numero']}/{p['anno']}" for v in (_altre_fonti().get("giustizia_amministrativa") or {}).values()
+                 for p in v}
+    prassi = {chiave_prassi(p) for v in (_altre_fonti().get("prassi") or {}).values() for p in v}
     modelli = {p.stem for p in (RADICE / "pct" / "template_atti_schede").glob("*.json")}
     return {"regola_lex": {r[0] for r in REGOLE}, "modello_atto": modelli, "procedura_guidata": procedure,
-            "norma": set(NORME), "pronuncia": pronunce}
+            "norma": set(NORME), "pronuncia": pronunce, "prassi": prassi}
 
 
 def controlla(*, archivio: Path | None = None, viste: Path | None = None, adesso: datetime | None = None,

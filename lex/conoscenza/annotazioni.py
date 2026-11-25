@@ -21,7 +21,7 @@ SCHEMA = """CREATE TABLE IF NOT EXISTS conoscenza_annotazioni (
  CREATE INDEX IF NOT EXISTS idx_conoscenza_annotazioni_scheda ON conoscenza_annotazioni(scheda_id)"""
 ESITI = ("", "favorevole", "contrario", "non pertinente", "da approfondire")
 SEZIONI_AMMESSE = ("generale", "presupposti", "eccezioni", "termini", "rimedi", "giudice_rito", "prove_oneri",
-                   "documenti", "questioni", "orientamenti", "fonti")
+                   "documenti", "questioni", "orientamenti", "prassi", "fonti")
 
 
 class Annotazioni:

@@ -61,15 +61,22 @@ def versione_attuale(dipendenza: str) -> str | None:
         versioni = {p.get("versione", "") for norma_p in _norme_delle_pronunce().get(chiave, [])
                     for p in pronunce_per_norma(norma_p) if p["organo"] == organo and f"{p['numero']}/{p['anno']}" == estremi}
         return tuple(sorted(versioni)) or None
+    if tipo == "prassi":
+        from .generatore import _altre_fonti, chiave_prassi
+
+        versioni = {p.get("versione", "") for elenco in (_altre_fonti().get("prassi") or {}).values() for p in elenco
+                    if chiave_prassi(p) == chiave}
+        return tuple(sorted(versioni)) or None
     return None
 
 
 @lru_cache(maxsize=1)
 def _norme_delle_pronunce() -> dict[str, list[str]]:
-    from .generatore import _passaggi
+    from .generatore import _altre_fonti, _passaggi
 
     out: dict[str, list[str]] = {}
-    for norma, elenco in (_passaggi().get("norme") or {}).items():
+    tutte = list((_passaggi().get("norme") or {}).items()) + list((_altre_fonti().get("giustizia_amministrativa") or {}).items())
+    for norma, elenco in tutte:
         for p in elenco:
             out.setdefault(f"{p['organo']}|{p['numero']}/{p['anno']}", []).append(norma)
     return out

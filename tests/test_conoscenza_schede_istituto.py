@@ -26,6 +26,7 @@ def _passaggi(monkeypatch, norme: dict) -> None:
     generatore._passaggi.cache_clear()
     consultazione._norme_delle_pronunce.cache_clear()
     monkeypatch.setattr(generatore, "_passaggi", lambda: {"norme": norme})
+    monkeypatch.setattr(generatore, "_altre_fonti", lambda: {})   # giustizia amministrativa e prassi: fuori dalla prova
     monkeypatch.setattr(consultazione, "pronunce_per_norma", lambda k: list(norme.get(k, [])))
 
 
@@ -60,8 +61,14 @@ def test_istituto_senza_regola_riporta_solo_le_norme_e_lo_dichiara(monkeypatch):
     _passaggi(monkeypatch, {})
     ist = Istituto("prova_senza_regola", "civile ordinario", "Istituto di prova", (), _istituto("citazione").norme)
     s = generatore.genera_scheda(ist)
-    assert all(sez["stato"] == "mancante" for sez in s["sezioni"].values())
-    assert s["lacune"][0].startswith("Nessuna regola di Lex") and s["stato_verifica"] == "lacune"
+    # Senza regole le sezioni si compilano solo con le frasi esatte delle norme di riferimento (o con la norma generale
+    # della materia, dichiarata come tale): ogni voce ha la sua norma e l'ancora controllata.
+    voci = [v for sez in s["sezioni"].values() for v in sez["voci"]]
+    assert voci and all(v["verifica"].startswith("frase esatta del testo vigente") and v["fonti"] for v in voci)
+    from lex.harness.norme import contiene
+
+    assert all(contiene(f["chiave"], f["ancora"]) for v in voci for f in v["fonti"])
+    assert s["lacune"][0].startswith("Nessuna regola di Lex")
     assert s["fonti"] and all(f["tipo"] == "norma" for f in s["fonti"])
 
 
@@ -591,7 +598,7 @@ def test_istituto_data_breach_con_norme_vigenti_e_procedura():
     assert s["materia"] == "privacy" and {f["chiave"] for f in s["fonti"]} >= {"gdpr:4", "gdpr:33", "gdpr:34"}
     termini = " ".join(v["testo"] for v in s["sezioni"]["termini"]["voci"])
     assert "72 ore" in termini and "motivi del ritardo" in termini
-    assert all(v["verifica"].startswith("ancora") for sez in s["sezioni"].values() for v in sez["voci"])
+    assert all(v["verifica"].startswith(("ancora", "frase esatta")) for sez in s["sezioni"].values() for v in sez["voci"])
     assert [x["id"] for x in s["strumenti"] if x["tipo"] == "procedura_guidata"] == ["violazione_dati_personali"]
     assert [x["id"] for x in consultazione.schede_per_procedura("violazione_dati_personali")] == ["ist-data-breach"]
 

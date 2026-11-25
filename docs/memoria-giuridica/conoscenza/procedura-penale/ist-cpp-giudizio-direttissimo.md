@@ -1,0 +1,77 @@
+# Giudizio direttissimo
+
+- ID: `ist-cpp-giudizio-direttissimo` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 449 c.p.p., art. 450 c.p.p., art. 451 c.p.p., art. 452 c.p.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: rito direttissimo · processo per direttissima · convalida dell'arresto e giudizio
+- «Mio figlio è stato arrestato ieri sera e stamattina lo portano direttamente in tribunale.»
+- «Ho confessato dopo l'arresto e mi hanno detto che ci sarà subito il processo.»
+
+## Presupposti
+- Se l'arresto non è convalidato, il giudice restituisce gli atti al pubblico ministero. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice procede tuttavia a giudizio direttissimo quando l'imputato e il pubblico ministero vi consentono. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'arresto è convalidato, si procede immediatamente al giudizio. Nel caso di arresto effettuato ai sensi dell'articolo 380, comma 3, il giudice, se l'arresto è convalidato, quando manca la querela e questa può ancora sopravvenire, sospende il processo. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la riunione risulta indispensabile, prevale in ogni caso il rito ordinario. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando procede a giudizio direttissimo, il pubblico ministero fa condurre direttamente all'udienza l'imputato arrestato in flagranza o in stato di custodia cautelare. — _art. 450 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Il pubblico ministero procede inoltre al giudizio direttissimo, salvo che ciò pregiudichi gravemente le indagini, nei confronti della persona che nel corso dell'interrogatorio ha reso confessione. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando il reato per cui è richiesto il giudizio direttissimo risulta connesso con altri reati per i quali mancano le condizioni che giustificano la scelta di tale rito, si procede separatamente per gli altri reati e nei confronti degli altri imputati, salvo che ciò pregiudichi gravemente le indagini. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Quando una persona è stata arrestata in flagranza di un reato, il pubblico ministero, se ritiene di dover procedere, può presentare direttamente l'imputato in stato di arresto davanti al giudice del dibattimento, per la convalida e il contestuale giudizio, entro quarantotto ore dall'arresto. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il pubblico ministero, quando l'arresto in flagranza è già stato convalidato, procede al giudizio direttissimo presentando l'imputato in udienza non oltre il trentesimo giorno dall'arresto, salvo che ciò pregiudichi gravemente le indagini. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando una persona è stata allontanata d'urgenza dalla casa familiare ai sensi dell'articolo 384-bis, la polizia giudiziaria può provvedere, su disposizione del pubblico ministero, alla sua citazione per il giudizio direttissimo e per la contestuale convalida dell'arresto entro le successive quarantotto ore, salvo che ciò pregiudichi gravemente le indagini. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- La sospensione è revocata non appena risulti sopravvenuta la querela o la rinuncia a proporla oppure, in ogni caso, decorso il termine previsto dalla legge per la proposizione . — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La citazione è nulla se l'imputato non è identificato in modo certo, se non contiene l'avvertimento di cui al periodo precedente ovvero se manca o è insufficiente l'indicazione di uno dei requisiti previsti dall'articolo 429, comma 1, lettere c) e f). — _art. 450 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il difensore ha facoltà di prendere visione e di estrarre copia, nella segreteria del pubblico ministero, della documentazione relativa alle indagini espletate. — _art. 450 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il giudizio direttissimo risulta promosso fuori dei casi previsti dall'articolo 449, il giudice dispone con ordinanza la restituzione degli atti al pubblico ministero. — _art. 452 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si osservano, in quanto applicabili, le disposizioni degli articoli 438, commi 3 e 5, 441, 441-bis, 442 e 443; si applicano altresì le disposizioni di cui all'articolo 438, comma 6-bis; nel caso di cui all'articolo 441-bis, comma 4, il giudice, revocata l'ordinanza con cui era stato disposto il giudizio abbreviato, fissa l'udienza per il giudizio direttissimo. — _art. 452 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- La citazione contiene i requisiti previsti dall'articolo 429, comma 1, lettere a), b), c), d-bis), f), con l'indicazione del giudice competente per il giudizio nonché la data e la sottoscrizione. La citazione contiene, inoltre, l'avvertimento all'imputato che non comparendo sarà giudicato in assenza. — _art. 450 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il decreto, unitamente al fascicolo previsto dall'articolo 431, formato dal pubblico ministero, è trasmesso alla cancelleria del giudice competente per il giudizio. — _art. 450 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- pen.); presentazione nel giudizio direttissimo (art. 449 cod. proc. pen.). — _Corte di Cassazione — civile, sez. 5, n. 5764/2026_ (passaggio letto nel testo integrale della pronuncia)
+- le lesioni cagionate alla passeggera, costituiscono permanenti fattori di pericolo per il traffico dei velivoli e quindi per il realizzarsi di eventi dannosi o pericolosi contro l'incolumità individuale, come già avvenuto, o contro l'incolumità pubblica, come prospetta il pubblico ministero con l'iscrizione del fatto nel registro degli indagati ex art. 449 cod. proc. pen.». — _Corte di Cassazione — penale, sez. 4, n. 39820/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 449, comma 4, del codice di procedura penale, promosso con ordinanza del 3 febbraio 2010 dal Tribunale di Taranto, nel procedimento penale a carico di C. — _Corte costituzionale, n. 353/2010_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 449, comma 4, del codice di procedura penale, promosso dal Tribunale di Taranto nel procedimento penale a carico di I. — _Corte costituzionale, n. 229/2010_ (passaggio letto nel testo integrale della pronuncia)
+- 5, comma 1, del medesimo decreto-legge, il pubblico ministero procede al giudizio direttissimo anche fuori dei casi previsti dall'art. 449 del codice di procedura penale, salvo che siano necessarie speciali indagini – non prevede, «secondo l'interpretazione maggioritaria della giurisprudenza di legittimità, […] che l'imputato debba essere presentato in udienza nel termine di quindici giorni dall'arresto o dall'iscrizione nel registro delle notizie di reato»; che il giudice a quo premette che nel corso di un giudiz — _Corte costituzionale, n. 199/2007_ (passaggio letto nel testo integrale della pronuncia)
+- AntonioMerlicco, articolando un unico motivo, con cui deduce violazione dell'art. 450,comma 5, cod. proc. pen. e dell'art. — _Corte di Cassazione — penale, sez. 5, n. 31588/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 449 c.p.p. (Casi e modi del giudizio direttissimo) — testo vigente, aggiornamento archivio n.d., versione `0556a23cc9233fbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art449
+- art. 450 c.p.p. (Instaurazione del giudizio direttissimo) — testo vigente, aggiornamento archivio n.d., versione `a4163f518035f2bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art450
+- art. 451 c.p.p. (Svolgimento del giudizio direttissimo) — testo vigente, aggiornamento archivio n.d., versione `82b1674ed053ff5e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art451
+- art. 452 c.p.p. (Trasformazione del rito) — testo vigente, aggiornamento archivio n.d., versione `eb1f240558060527` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art452
+- Corte di Cassazione — civile, sez. 5, n. 5764/2026 (testo integrale) — versione `cf9c67ee2f40c1fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026505764O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 4, n. 39820/2025 (testo integrale) — versione `fbfee27f0c780519` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025439820S&rows=1&wt=json
+- Corte costituzionale, n. 353/2010 (testo integrale) — versione `cc1:759da50045bc` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/353
+- Corte costituzionale, n. 229/2010 (testo integrale) — versione `cc1:1aa436597dbb` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/229
+- Corte costituzionale, n. 199/2007 (testo integrale) — versione `cc1:01c835d0e6a3` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/199
+- Corte di Cassazione — penale, sez. 5, n. 31588/2026 (testo integrale) — versione `15c3d1114841643c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531588S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

@@ -1,0 +1,77 @@
+# Recidiva, dell'abitualità e professionalità nel reato e della tendenza a delinquere
+
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: recidiva · delinquente abituale · delinquente professionale · reati della stessa indole
+- «Ho già una condanna per un delitto e ora mi contestano un nuovo reato: la pena sarà più alta?»
+- «Nel capo d'imputazione mi contestano la recidiva: che cosa comporta per me?»
+
+## Presupposti
+- Chi, dopo essere stato condannato per un delitto non colposo, ne commette un altro, può essere sottoposto ad un aumento di un terzo della pena da infliggere per il nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La pena può essere aumentata fino alla metà: 1) se il nuovo delitto non colposo è della stessa indole; 2) se il nuovo delitto non colposo è stato commesso nei cinque anni dalla condanna precedente; 3) se il nuovo delitto non colposo è stato commesso durante o dopo l'esecuzione della pena, ovvero durante il tempo in cui il condannato si sottrae volontariamente all'esecuzione della pena. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il recidivo commette un altro delitto non colposo, l'aumento della pena, nel caso di cui al primo comma, è della metà e, nei casi previsti dal secondo comma, è di due terzi. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di uno dei delitti indicati all' articolo 407, comma 2, lettera a), del codice di procedura penale , l'aumento della pena per la recidiva è obbligatorio e, nei casi indicati al secondo comma, non può essere inferiore ad un terzo della pena da infliggere per il nuovo delitto. 261 In nessun caso l'aumento di pena per effetto della recidiva può superare il cumulo delle pene risultante dalle condanne precedenti alla commissione del nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Agli effetti della legge penale, sono considerati reati della stessa indole non soltanto quelli che violano una stessa disposizione di legge, ma anche quelli che, pure essendo preveduti da disposizioni diverse di questo codice ovvero da leggi diverse, nondimeno, per la natura dei fatti che li costituiscono o dei motivi che li determinarono, presentano, nei casi concreti, caratteri fondamentali comuni. — _art. 101 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Tale disposizione non si applica quando la causa estingue anche gli effetti penali. — _art. 106 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La disposizione di questo articolo non si applica se la inclinazione al delitto è originata dall'infermità preveduta dagli articoli 88 e 89. — _art. 108 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- È dichiarato delinquente abituale chi, dopo essere stato condannato alla reclusione in misura superiore complessivamente a cinque anni per tre delitti non colposi, della stessa indole, commessi entro dieci anni, e non contestualmente, riporta un'altra condanna per un delitto, non colposo, della stessa indole, e commesso entro i dieci anni successivi all'ultimo dei delitti precedenti. — _art. 102 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+
+## Giudice e rito
+_Sezione mancante: nessun punto su competenza o rito verificato._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- pen., censurando l’ordinanza che, puravendo riconosciuto il vincolo della continuazione tra i reati giudicati con le duesentenze indicate nell’istanza difensiva, ha erroneamente ritenuto il ricorrentedestinatario della circostanza aggravante della recidiva reiterata ai sensi dell’art.99, comma 4, cod. pen., mentre con riferimento al reato più grave la recidiva erastata contestata e riconosciuta, ai sensi dell’art. — _Corte di Cassazione — penale, sez. 1, n. 40677/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., oggetto del capo2) e, rideterminata la pena in anni uno di reclusione ed euro 800,00 di multa, haconfermato nel resto la condanna di Luca Caporiccio in relazione al reato di cuiagli artt. 99 cod. pen., 2, 7 l. — _Corte di Cassazione — penale, sez. 1, n. 40587/2026_ (passaggio letto nel testo integrale della pronuncia)
+- nei confronti dei condannati recidivi di cui ai capoversi dell'art. 99 cod. pen., neppure quando la recidiva, ritualmente contestata all'imputato ed applicata dal giudice, sia stata ritenuta subvalente, all'esito del giudizio di bilanciamento ex art. — _Corte di Cassazione — penale, sez. 1, n. 40415/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Andrebbe considerato, inoltre, che la recidiva di cui all'art. 99 cod. pen. (configurata come circostanza aggravante), alla luce dell'interpretazione adeguatrice della giurisprudenza costituzionale e comune e per effetto della sentenza n. — _Corte costituzionale, n. 154/2025_ (passaggio letto nel testo integrale della pronuncia)
+- e poi infliggere l'aumento di un terzo per la recidiva ex art. 99, primo comma, cod. pen. 3.- Il Tribunale di Firenze dubita della legittimità costituzionale di tale disposizione, perché, quando la recidiva "semplice", circostanza aggravante a effetto comune, concorre con una circostanza aggravante a effetto speciale o autonoma, non sarebbe consentito al giudice di applicare il criterio moderatore previsto dall'art. — _Corte costituzionale, n. 74/2025_ (passaggio letto nel testo integrale della pronuncia)
+- (Circostanza diminuente: lieve entità del fatto), prevalente sulla recidiva di cui all'art. 99, quarto comma, cod. pen. 1.1.- Il rimettente riferisce di procedere quale giudice del rinvio, nel procedimento penale nei confronti di A. — _Corte costituzionale, n. 94/2023_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 7, n. 39924/2026, Corte di Cassazione — penale, sez. 4, n. 36027/2026.
+
+## Fonti con versione
+- art. 99 c.p. (Recidiva) — testo vigente, aggiornamento archivio n.d., versione `a6343fb5169d9eca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art99
+- art. 101 c.p. (Reati della stessa indole) — testo vigente, aggiornamento archivio n.d., versione `6a7e9a4c89d60307` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art101
+- art. 102 c.p. (Abitualità presunta dalla legge) — testo vigente, aggiornamento archivio n.d., versione `c4516af6eb37ddb1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art102
+- art. 103 c.p. (Abitualità ritenuta dal giudice) — testo vigente, aggiornamento archivio n.d., versione `9d5559512dda9ca5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art103
+- art. 104 c.p. (Abitualità nelle contravvenzioni) — testo vigente, aggiornamento archivio n.d., versione `d82f99139ed145af` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art104
+- art. 105 c.p. (Professionalità nel reato) — testo vigente, aggiornamento archivio n.d., versione `1c70b804b53eb898` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art105
+- art. 106 c.p. (Effetti dell'estinzione del reato o della pena) — testo vigente, aggiornamento archivio n.d., versione `fb864907220ff3e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art106
+- art. 107 c.p. (Condanna per vari reati con una sola sentenza) — testo vigente, aggiornamento archivio n.d., versione `bda1ee8350e214e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art107
+- art. 108 c.p. (Tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `58df87d6e9f9b660` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art108
+- art. 109 c.p. (Effetti della dichiarazione di abitualità, professionalità o tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `8aa18542dc60ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art109
+- Corte di Cassazione — penale, sez. 1, n. 40677/2026 (testo integrale) — versione `08215689edec05e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140677S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40587/2026 (testo integrale) — versione `7b1520f78b46b5d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140587S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40415/2026 (testo integrale) — versione `641beab600d5b2cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140415S&rows=1&wt=json
+- Corte costituzionale, n. 154/2025 (testo integrale) — versione `cc1:f30cd659f84b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/154
+- Corte costituzionale, n. 74/2025 (testo integrale) — versione `cc1:7f4bedb5e9b7` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/74
+- Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

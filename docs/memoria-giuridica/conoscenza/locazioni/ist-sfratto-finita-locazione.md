@@ -1,9 +1,15 @@
 # Licenza e sfratto per finita locazione
 
-- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di licenza (prima della scadenza) o di sfratto (dopo la scadenza) per finita locazione, con citazione per la convalida; Tribunale del luogo dell'immobile.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: sfratto per finita locazione · licenza per finita locazione · disdetta del locatore · rinnovazione del contratto
+- «Il contratto scade a breve e l'inquilino non vuole andarsene.»
+- «Ho bisogno della casa per mio figlio e voglio dare disdetta alla scadenza.»
+- «Il contratto del negozio sta per finire e il proprietario non lo rinnova.»
 
 ## Presupposti
 - La mediazione obbligatoria non si applica al procedimento per convalida fino al mutamento del rito. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -12,7 +18,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- I termini di validità della concessione o dell'autorizzazione decorrono dall'effettiva disponibilità a seguito del rilascio dell'immobile. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso in cui il locatore abbia riacquistato, anche con procedura giudiziaria, la disponibilità dell'alloggio e non lo adibisca, nel termine di dodici mesi dalla data in cui ha riacquistato la disponibilità, agli usi per i quali ha esercitato facoltà di disdetta ai sensi del presente articolo, il conduttore ha diritto al ripristino del rapporto di locazione alle medesime condizioni di cui al contratto disdettato o, in alternativa, al risarcimento di cui al comma 3. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il locatore può intimare licenza per finita locazione prima della scadenza del contratto, con contestuale citazione per la convalida, rispettando i termini del contratto, della legge o degli usi; dopo la scadenza può intimare lo sfratto con la stessa citazione. — _art. 657 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -38,7 +45,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - data e modo della comunicazione (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- 2 del contratto – che facultava il locatorea disdettare senz’altro il contratto ad uso diverso alla prima scadenza con almeno12 mesi di preavviso – era da considerare nulla perché in contrasto con normaimperativa (art. 29 della legge n. 392/1978), che abilita a tanto il locatore soloin casi tassativi, non ricorrenti nella specie, peraltro concorrendo l’operativitàdella disposizione di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 10 del 1977, nella parte in cui questa disposizione non prevede che il termine annuale possa essere prorogato quando fatti estranei alla volontà del concessionario abbiano impedito l'inizio dei lavori - ha sollevato d'ufficio questione di legittimità costituzionale dell'art. 29 della legge n. 392 del 1978, ritenendo che non le norme in materia urbanistica, bensì quelle che disciplinano le locazioni possano essere in contrasto con la Costituzione. — _Corte costituzionale, n. 348/1998_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 29253 del 2024), secondocui, “a seguito delle modifiche introdotte nell'art. 657 c.p.c. dall'art. — _Corte di Cassazione — civile, sez. 3, n. 11406/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -54,7 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «loc_disdetta»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli.
+- Corte costituzionale, n. 259/1995: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 
 ## Fonti con versione
@@ -71,6 +80,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
+- Corte di Cassazione — civile, sez. 3, n. 25727/2026 (testo integrale) — versione `b9ee8da77c469255` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325727O&rows=1&wt=json
+- Corte costituzionale, n. 348/1998 (testo integrale) — versione `cc1:4a971190337d` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/348
 - Corte di Cassazione — civile, sez. 3, n. 11406/2026 (testo integrale) — versione `8e574bc669a41d3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311406O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 29253/2024 (testo integrale) — versione `84a43c2b77894d4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329253S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25286/2024 (testo integrale) — versione `a9bfc3ae2af13df3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024325286O&rows=1&wt=json
@@ -86,3 +97,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

@@ -1,0 +1,79 @@
+# Impossibilità sopravvenuta per causa non imputabile al debitore
+
+- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 1256 c.c., art. 1257 c.c., art. 1258 c.c., art. 1259 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: impossibilità sopravvenuta della prestazione · estinzione dell'obbligazione · impossibilità temporanea · causa non imputabile
+- «Il capannone dove era la merce da consegnare è andato distrutto da un'alluvione.»
+- «Il quadro che dovevo consegnare è stato rubato senza mia colpa.»
+- «Un blocco imposto dall'autorità mi impedisce per ora di eseguire il lavoro promesso.»
+
+## Presupposti
+- L'obbligazione si estingue quando, per una causa non imputabile al debitore, la prestazione diventa impossibile. — _art. 1256 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'impossibilità è solo temporanea, il debitore, finché essa perdura, non è responsabile del ritardo nell'adempimento. — _art. 1256 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tuttavia l'obbligazione si estingue se l'impossibilità perdura fino a quando, in relazione al titolo dell'obbligazione o alla natura dell'oggetto, il debitore non può più essere ritenuto obbligato a eseguire la prestazione ovvero il creditore non ha più interesse a conseguirla. — _art. 1256 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La prestazione che ha per oggetto una cosa determinata si considera divenuta impossibile anche quando la cosa è smarrita senza che possa esserne provato il perimento. — _art. 1257 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la prestazione è divenuta impossibile solo in parte, il debitore si libera dall'obbligazione eseguendo la prestazione per la parte che è rimasta possibile. — _art. 1258 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Se la prestazione che ha per oggetto una cosa determinata è divenuta impossibile, in tutto o in parte, il creditore subentra nei diritti spettanti al debitore in dipendenza del fatto che ha causato l'impossibilità, e può esigere dal debitore la prestazione di quanto questi abbia conseguito a titolo di risarcimento. — _art. 1259 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 21 avevano inteso farsi carico del rischio connesso alla pendenza delprocedimento amministrativo conclusosi sfavorevolmente e avevanocercato di raggiungere un accordo transattivo, pur senza riuscirci; e) lafattispecie era sussumibile nella previsione dell’art. 1256 c.c.; f) almomento in cui era stata emessa la sentenza del Consiglio di Stato, la merceancora non era diventata di proprietà dell’acquirente, con la conseguenzache la prestazione, da allora, era divenuta impossibile e l’acquirente non erapiù tenuta a versare il corrispettivo; g) la previsione contenuta nellaclausola 2.8 del contratto-quadro del 29.9 (r — _Corte di Cassazione — civile, sez. 2, n. 28607/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1379 c.c.,dovendosi contenere detto vincolo di inalienabilità nel lasso temporaledi 80 anni, tenuto conto dell’impianto complessivo dell’atto, edovendosi indagare se ricorresse l’applicabilità dell’art. 1256 c.c.(valutazione della impossibilità ad adempiere rispetto alla prestazioneaddotta in obbligazione o solo ai meri interessi attuali dei contraenti), e comunque un interesse meritevole di tutela nell’ambito dell’economiadel co — _Corte di Cassazione — civile, sez. 3, n. 28137/2026_ (passaggio letto nel testo integrale della pronuncia)
+- e art. 1256 c.c.) e di non scarsa importanza (ex art. — _Corte costituzionale, n. 248/2013_ (passaggio letto nel testo integrale della pronuncia)
+- In un primo tempo, la Cassazione aveva ritenuto che l'arresto e la conseguente detenzione andassero inquadrati fra le cause d'impossibilità sopravvenuta della prestazione atte a risolvere il rapporto ipso iure, indipendentemente da ogni manifestazione di recesso ad opera del datore di lavoro: in applicazione del primo comma dell'art. 1256 cod. civ., per cui "l'obbligazione si estingue, quando, per una causa non imputabile al debitore, la prestazione diventa impossibile". — _Corte costituzionale, n. 90/1984_ (passaggio letto nel testo integrale della pronuncia)
+- e dell’art. 1257 c.c., avendo la Corte territorialefatto riferimento alla formulazione letterale della sola clausolacontenuta nell’art. — _Corte di Cassazione — civile, sez. 3, n. 28137/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il secondo motivo è infondato.Deve premettersi che la disciplina dell’impossibilità sopravvenutaè dettata nel contesto dei modi di estinzione dell’obbligazione diversidall’adempimento ex art. 1257 c.c., mentre gli artt. — _Corte di Cassazione — civile, sez. 1, n. 8699/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 1256 c.c. (Impossibilità definitiva e impossibilità temporanea) — testo vigente, aggiornamento archivio n.d., versione `881109b19af0d809` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1256
+- art. 1257 c.c. (Smarrimento di cosa determinata) — testo vigente, aggiornamento archivio n.d., versione `1f677b922a6b6f03` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1257
+- art. 1258 c.c. (Impossibilità parziale) — testo vigente, aggiornamento archivio n.d., versione `ebd2d30c7d926991` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1258
+- art. 1259 c.c. (Subingresso del creditore nei diritti del debitore) — testo vigente, aggiornamento archivio n.d., versione `4de46d6a78e494c6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1259
+- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
+- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- Corte di Cassazione — civile, sez. 2, n. 28607/2026 (testo integrale) — versione `146a2fdb31bc560f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228607O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28137/2026 (testo integrale) — versione `a06801c60d166042` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328137O&rows=1&wt=json
+- Corte costituzionale, n. 248/2013 (testo integrale) — versione `cc1:a6fe7b61049b` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/248
+- Corte costituzionale, n. 90/1984 (testo integrale) — versione `cc1:aa6f2c06de50` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/90
+- Corte di Cassazione — civile, sez. 1, n. 8699/2026 (testo integrale) — versione `a73b44deba6e268b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108699O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

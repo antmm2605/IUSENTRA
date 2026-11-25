@@ -1,9 +1,15 @@
 # Sequestro ante causam: efficacia e inizio del giudizio di merito
 
-- ID: `ist-sequestro-ante-causam` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sequestro-ante-causam` · materia: cautelare e urgenza · revisione 6 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro conservativo ante causam al giudice competente per il merito; poi esecuzione entro trenta giorni e inizio del merito nel termine perentorio; Tribunale competente per territorio sul merito.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: sequestro ante causam · sequestro conservativo · sequestro giudiziario · inizio del giudizio di merito · inefficacia della misura cautelare
+- «Ho ottenuto il sequestro dei beni del debitore prima della causa e ora non so cosa fare.»
+- «Il mio debitore stava vendendo tutto e il giudice ha bloccato i suoi beni.»
+- «Mi hanno sequestrato un immobile e la controparte non ha mai iniziato la causa.»
 
 ## Presupposti
 - Il sequestro conservativo può essere autorizzato su istanza del creditore che ha fondato timore di perdere la garanzia del proprio credito, su beni mobili o immobili del debitore o su somme e cose a lui dovute, nei limiti in cui la legge ne permette il pignoramento. — _art. 671 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -18,7 +24,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se il sequestro è concesso prima della causa, l'ordinanza fissa un termine perentorio non superiore a sessanta giorni per iniziare il merito; se non lo fissa, il merito va iniziato entro sessanta giorni, che decorrono dalla pronuncia in udienza o altrimenti dalla comunicazione. Se il merito non inizia in tempo il sequestro perde efficacia. — _art. 669-octies c.p.c.; art. 669-novies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Giudice e rito
 - Prima dell'inizio della causa di merito, la domanda si propone al giudice competente a conoscere del merito. — _art. 669-ter c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -50,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
@@ -64,6 +70,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
 - art. 669-novies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `be340f142af15f76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669novies!vig=2022-10-17
 - art. 669-novies c.p.c. (Inefficacia del provvedimento cautelare) — testo vigente, aggiornamento archivio 05/03/2026, versione `c05987d8de540927` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669novies
+- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - art. 669-ter c.p.c. (Competenza anteriore alla causa) — testo vigente, aggiornamento archivio 05/03/2026, versione `9b0478d3ab076db9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669ter
 - art. 18 c.p.c. (Foro generale delle persone fisiche) — testo vigente, aggiornamento archivio 05/03/2026, versione `edfe283095fec60d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art18
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
@@ -81,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r4 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:323

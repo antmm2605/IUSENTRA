@@ -1,9 +1,15 @@
 # Foro del consumatore e competenza
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 6 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 8 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** eccezione di incompetenza per territorio se la causa è proposta fuori dal foro del consumatore; Giudice di pace.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: foro del consumatore · competenza territoriale del consumatore · clausola sul foro · giudice competente
+- «Una società di un'altra città mi ha fatto causa lì e non dove abito io.»
+- «Il contratto dice che le liti si fanno solo nella sede dell'azienda.»
+- «Voglio fare causa al venditore online: a quale giudice mi rivolgo?»
 
 ## Presupposti
 - Negoziazione assistita: non è obbligatoria, perché l'art. 3, comma 1, d.l. 132/2014 non si applica alle controversie su obbligazioni contrattuali derivanti da contratti fra professionisti e consumatori. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
@@ -11,10 +17,12 @@
 - Se la condizione di procedibilità manca, l'improcedibilità deve essere eccepita dal convenuto o rilevata d'ufficio non oltre la prima udienza e il giudice assegna il termine per esperirla: non è una decadenza, ma ritarda la causa. — _art. 5 d.lgs. 28/2010; art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- È fatto salvo il disposto dell' articolo 1355 del codice civile. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Ogni diritto si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
 - Giudice di pace del luogo di residenza o domicilio del consumatore; negoziazione assistita non obbligatoria per i contratti fra professionisti e consumatori. — _art. 13 d.P.R. 115/2002; art. 30 d.P.R. 115/2002; art. 33 d.lgs. 206/2005 (codice del consumo); art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
@@ -26,7 +34,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Foro del consumatore: nei contratti fra professionista e consumatore è vessatoria la clausola che fissa un foro diverso da quello di residenza o domicilio elettivo del consumatore, che resta quindi il foro della causa (per le controversie sulle Sezioni I-IV del capo sui diritti dei consumatori nei contratti lo dice espressamente l'art. 66-bis). — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
-_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - residenza del consumatore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -51,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Contributo unificato e spese — `/strumenti-legali/`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
@@ -61,6 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
+- art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
+- art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 13 d.P.R. 115/2002 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b0639ca206ca6b0a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art13!vig=2022-10-17
 - art. 13 d.P.R. 115/2002 (Contributo unificato) — testo vigente, aggiornamento archivio 12/11/2026, versione `9a51effd6ca10720` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art13
 - art. 30 d.P.R. 115/2002 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4f8252d729c4cca0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art30!vig=2022-10-17
@@ -81,3 +91,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte costituzionale|104/2020, pronuncia:Corte costituzionale|164/2010, pronuncia:Corte costituzionale|78/2016, pronuncia:Corte di Cassazione — civile|29616/2026, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946
+- r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

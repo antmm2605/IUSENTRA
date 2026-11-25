@@ -1,9 +1,15 @@
 # Condizioni di procedibilità nelle cause di locazione
 
-- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 6 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 7 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con citazione per la convalida, senza mediazione preventiva; mediazione da avviare dopo il mutamento del rito, se il giudizio prosegue nel merito; Tribunale del luogo dell'immobile.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: condizione di procedibilità · mediazione obbligatoria in materia di locazione · tentativo di conciliazione
+- «Il mio inquilino non paga e vorrei fare causa per riavere i soldi: devo fare prima qualche passaggio?»
+- «Sono conduttore e il proprietario non mi restituisce il deposito cauzionale.»
+- «Ho ricevuto la convocazione a un incontro di mediazione per il contratto d'affitto.»
 
 ## Presupposti
 - Il locatore può intimare lo sfratto per mancato pagamento del canone alle scadenze e citare il conduttore per la convalida; con lo stesso atto può chiedere l'ingiunzione per i canoni scaduti. — _art. 658 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -17,10 +23,12 @@
 - La negoziazione assistita non è condizione di procedibilità: la locazione rientra nei casi di mediazione obbligatoria che l'art. 3 d.l. 132/2014 esclude. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
+- Dopo il mutamento del rito conviene che sia il locatore, che ha interesse alla risoluzione, a depositare subito la domanda di mediazione: senza mediazione la domanda di merito diventa improcedibile. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
+- Una citazione ordinaria per la sola risoluzione o per i soli canoni richiede invece la mediazione prima della causa. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni. — _art. 2948 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
 - Per la morosità non serve alcun passaggio preventivo: si notifica l'intimazione di sfratto con citazione per la convalida davanti al Tribunale del luogo dell'immobile, chiedendo anche l'ingiunzione per i canoni. La mediazione andrà avviata solo se, dopo l'opposizione del conduttore, il giudizio prosegue con il mutamento del rito. — _art. 658 c.p.c.; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -51,9 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Intimazione di sfratto per morosità con citazione per la convalida — `/template-atti?scheda=LOC_001`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare.
-- Avvertenza della regola procedibilita_locazione non riportata (senza norma citata): «Dopo il mutamento del rito conviene che sia il locatore, che ha interesse alla risoluzione, a depositare subito la domanda di mediazione: se»
-- Avvertenza della regola procedibilita_locazione non riportata (senza norma citata): «Una citazione ordinaria per la sola risoluzione o per i soli canoni richiede invece la mediazione prima della causa.»
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
@@ -64,6 +70,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
+- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
@@ -81,3 +88,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29672/2026, pronuncia:Corte di Cassazione — civile|23217/2026
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2948

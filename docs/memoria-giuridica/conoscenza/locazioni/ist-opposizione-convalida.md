@@ -1,9 +1,15 @@
 # Opposizione alla convalida di sfratto e termine di grazia
 
-- ID: `ist-opposizione-convalida` · materia: locazioni · revisione 8 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-convalida` · materia: locazioni · revisione 10 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comparsa di costituzione e opposizione alla convalida (art. 665 c.p.c.), non l'istanza di termine di grazia dell'art. 55 l. 392/1978.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: opposizione alla convalida · termine di grazia · sanatoria della morosità · contestazione dei canoni
+- «Mi hanno intimato lo sfratto ma i canoni li ho pagati.»
+- «Ho perso il lavoro e sono indietro con l'affitto: posso sanare?»
+- «Il proprietario chiede più di quanto devo davvero.»
 
 ## Presupposti
 - Il termine di grazia dell'art. 55 l. 392/1978 riguarda la morosità «di cui all'articolo 5», cioè la locazione abitativa: per la locazione ad uso diverso non è applicabile (orientamento della Cassazione a Sezioni Unite indicato nella scheda, da leggere nell'archivio prima di citarlo). — _art. 55 l. 392/1978; art. 5 l. 392/1978_ (ancora letterale trovata nel testo vigente)
@@ -13,7 +19,8 @@
 - Con l'opposizione e il mutamento del rito scatta la mediazione obbligatoria in materia di locazione. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- La richiesta (termine di grazia di novanta giorni ex art. 55) è inadatta alla locazione commerciale: va detto espressamente al cliente. — _art. 55 l. 392/1978_ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola; art. 55 l. 392/1978: atto dedotto dalle norme citate dalla stessa regola)
+- La richiesta (termine di grazia di novanta giorni ex art. 55) è inadatta alla locazione commerciale: la sanatoria riguarda la morosità «di cui all'articolo 5», cioè la locazione abitativa; va detto espressamente al cliente. — _art. 55 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- La convalida per morosità richiede che la morosità persista all'udienza: l'unico modo per evitarla con certezza è pagare integralmente canoni, interessi e spese entro l'udienza. — _art. 663 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ogni diritto si prescrive se non esercitato nel tempo di legge; non si prescrivono i diritti indisponibili e gli altri indicati dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
 - Prescrizione quinquennale dei canoni e di ogni altro corrispettivo di locazione. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
@@ -33,7 +40,7 @@
 - Dopo i provvedimenti sul rilascio il giudizio prosegue con il rito speciale, previa ordinanza di mutamento del rito. — _art. 667 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -66,9 +73,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
-- Avvertenza della regola opposizione_sfratto_commerciale non riportata (senza norma citata): «L'unico modo per evitare con certezza la convalida è pagare integralmente canoni, interessi e spese entro l'udienza.»
-- Avvertenza della regola opposizione_sfratto_commerciale non riportata (senza norma citata): «Tentare subito un accordo con la locatrice sul piano di rientro.»
+- Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 
 ## Fonti con versione
@@ -93,6 +98,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 1455 c.c. (Importanza dell'inadempimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `d714691cc81f983a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1455
 - art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
@@ -113,3 +119,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis
+- r10 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

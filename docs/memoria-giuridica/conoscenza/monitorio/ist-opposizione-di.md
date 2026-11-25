@@ -1,9 +1,15 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 9 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 11 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: opposizione a decreto ingiuntivo · opposizione al monitorio · giudizio di opposizione
+- «Mi è stato notificato un decreto ingiuntivo per una somma che non devo.»
+- «Il fornitore ha ottenuto un'ingiunzione ma la merce era difettosa.»
+- «Mi chiedono di pagare una fattura che avevo già saldato.»
 
 ## Presupposti
 - L'opposizione si propone entro quaranta giorni dalla notificazione, con atto di citazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -22,7 +28,7 @@
 - Il termine ordinario è di quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 - Nelle materie di mediazione obbligatoria l'onere di avviare la mediazione nel giudizio di opposizione grava su chi ha chiesto il decreto ingiuntivo. — _art. 5-bis d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -58,7 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
@@ -72,6 +78,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 38 c.p.c. (Incompetenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `72001d1a46f88212` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art38
 - art. 167 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bd6d7602771dbd96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167!vig=2022-10-17
 - art. 167 c.p.c. (Comparsa di risposta) — testo vigente, aggiornamento archivio 05/03/2026, versione `7257d32f84e2c086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - art. 5-bis d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 5-bis d.lgs. 28/2010 (Procedimento di opposizione a decreto ingiuntivo) — testo vigente, aggiornamento archivio n.d., versione `fda861ab7e002378` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
@@ -96,3 +103,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9
+- r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

@@ -1,15 +1,23 @@
 # Regolamento di competenza
 
-- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 3 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla Corte di cassazione per regolamento di competenza (in alternativa: riassunzione davanti al giudice indicato).
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: regolamento di competenza · regolamento necessario di competenza · regolamento facoltativo di competenza · regolamento di giurisdizione · questione di competenza
+- «Il giudice si è dichiarato incompetente e ci ha mandato in un altro tribunale.»
+- «Il tribunale ha deciso sia la competenza sia il merito e vogliamo contestare la competenza.»
+- «Collega, non siamo sicuri che la causa spetti al giudice ordinario.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- La ordinanza che, pronunciando sulla competenza anche ai sensi degli articoli 39 e 40, non decide il merito della causa e i provvedimenti che dichiarano la sospensione del processo ai sensi dell'articolo 295 possono essere impugnati soltanto con istanza di regolamento di competenza. — _art. 42 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- che pronuncia sulla competenza). — _art. 44 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- La ordinanza che, anche a norma degli articoli 39 e 40, dichiara l'incompetenza del giudice che l'ha pronunciata, se non è impugnata con l'istanza di regolamento, rende incontestabile l'incompetenza dichiarata e la competenza del giudice in essa indicato se la causa è riassunta nei termini di cui all'articolo 50, salvo che si tratti di incompetenza per materia o di incompetenza per territorio nei casi previsti nell'articolo 28. — _art. 44 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le disposizioni degli articoli 42 e 43 non si applicano nei giudizi davanti ai conciliatori. — _art. 46 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - I termini sono sospesi dal 1° al 31 agosto. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -20,7 +28,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il ricorso alla Cassazione si notifica entro trenta giorni dalla comunicazione dell'ordinanza e si deposita entro venti giorni dall'ultima notificazione. — _art. 47 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- L'istanza di regolamento di competenza si propone alla corte di cassazione con ricorso sottoscritto dal procuratore o dalla parte, se questa si è costituita personalmente. — _art. 47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Finchè la causa non sia decisa nel merito in primo grado, ciascuna parte può chiedere alle sezioni unite della Corte di cassazione che risolvano le questioni di giurisdizione di cui all'articolo. — _art. 41 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -30,26 +39,57 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - tipo (incompetenza o sospensione) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- iluppate dalla difesa attorea, poiché il contrasto sulla ricostruzione dellavicenda stessa, giuridica e fattuale, appartiene al merito della vicenda e allafondatezza o meno della domanda proposta dalla RTI, ciò che non incidesulla giurisdizione, tanto meno può rilevare ai fini delle valutazioni riservatea questa Corte, investita del regolamento ex art. 41 c.p.c.1.2 -Ebbene, secondo la ricostruzione del rapporto negoziale intervenutotra le parti in causa, illustrato dall’attrice nell’atto introduttivo del giudizio aquo, emerge che: successivamente ad uno scambio di proposte eRGN 13101/2024 Data pubblicazione — _Corte di Cassazione — civile, sez. U, n. 28022/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Le Sezioni unite civili hanno, in proposito, confermato «la natura di giudicato che assume la pronuncia sulla giurisdizione resa dalle Sezioni Unite della Corte di Cassazione sul ricorso proposto ex art. 41 c.p.c.»; ma, al contempo, hanno ribadito - in linea con il precedente rappresentato dalla citata sentenza n. — _Corte costituzionale, n. 163/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Risulta ancora dagli atti che, successivamente alla rimessione della questione a questa Corte, con ricorso depositato il 25 novembre 2014 il Movimento Difesa del Cittadino ha presentato alla Corte di cassazione istanza di regolamento preventivo di giurisdizione, ai sensi dell'art. 41 del codice di procedura civile. — _Corte costituzionale, n. 236/2015_ (passaggio letto nel testo integrale della pronuncia)
+- 111 Cost., con contestuale richiesta di regolamento preventivo di giurisdizione ai sensi dell'art. 41 cod. proc. civ.; d) la Corte di cassazione, con sentenza resa a sezioni unite il 28 dicembre 2007, n. — _Corte costituzionale, n. 241/2010_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- Il ricorso per regolamento di competenza contiene una prima parte, cosìintitolata: «premessa: sull'ammissibilità del regolamento dicompetenza ex art. 42 c.p.c.»La difesa dei ricorrenti sostiene che, sebbene l'ordinanza non sia statapreceduta dalla formale rimessione della causa in decisione e dallaprecisazione delle conclusioni anche di merito, il Tribunale avrebbedeciso la competenza in termini assolutamente e oggettivamenteinequivoci, come dimostrerebbero la previa trattazionespecificamente dedicata al — _Corte di Cassazione — civile, sez. 3, n. 29647/2026_ (passaggio letto nel testo integrale della pronuncia)
+- uito dagliinteressati” e attinenti “alla fase esecutiva del contratto di subappalto”.In sintesi, per il Tribunale la controversia riguardava il pagamento dellelavorazioni eseguite nell’ambito del rapporto di subappalto e, quindi,rientrava nella clausola arbitrale.2.- Avverso tale decisione, Busisi ha proposto regolamento necessario dicompetenza ex art. 42 c.p.c., notificato il 22 aprile 2026, con un motivo dicensura. — _Corte di Cassazione — civile, sez. 3, n. 29649/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 546 del 1992, là dove esclude l’applicabilità delledisposizioni codicistiche sui regolamenti di competenza, si riferisce allesole questioni di competenza delle corti di giustizia tributaria e nonpreclude l’impugnazione, ai sensi degli artt. 42 cod. proc. civ. e 1, comma2, del d.lgs. — _Corte di Cassazione — civile, sez. 5, n. 29491/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 4.2.- L'istituto in esame si colloca nel medesimo contesto normativo del regolamento di competenza a istanza di parte ex artt. 42 e 43 cod. proc. civ. e, al pari di questo, assolve la funzione tipica di devolvere immediatamente la questione di competenza alla Corte di cassazione, che - quale organo regolatore della giurisdizione e della competenza ai sensi dell'art. — _Corte costituzionale, n. 92/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3.- La Corte di cassazione aggiunge che la società resistente, in via preliminare, ha eccepito l'inammissibilità dei regolamenti di cui all'art. 42 cod. proc. civ., assumendo che i provvedimenti impugnati non potrebbero qualificarsi come sentenze sulla competenza. — _Corte costituzionale, n. 50/2010_ (passaggio letto nel testo integrale della pronuncia)
+- 3, 24, 25 e 111 Cost., nella parte in cui esclude l'applicabilità dell'art. 42 cod. proc. civ. in tema di regolamento necessario di competenza, avverso le sentenze del giudice di pace che pronuncino sulla competenza, anche ai sensi degli artt. — _Corte costituzionale, n. 449/2007_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «civ_regolamento_competenza»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 14324/2026.
 
 ## Fonti con versione
 - art. 42 c.p.c. (Regolamento necessario di competenza) — testo vigente, aggiornamento archivio n.d., versione `4334630d2940b3cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art42
 - art. 43 c.p.c. (Regolamento facoltativo di competenza) — testo vigente, aggiornamento archivio n.d., versione `366fb4d2650e6172` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art43
 - art. 47 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `528e9c03e06bffa5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art47!vig=2022-10-17
 - art. 47 c.p.c. (Procedimento del regolamento di competenza) — testo vigente, aggiornamento archivio n.d., versione `c28e4ec7f97e5933` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art47
+- art. 41 c.p.c. (Regolamento di giurisdizione) — testo vigente, aggiornamento archivio n.d., versione `f3da49ba250b7e5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art41
+- art. 44 c.p.c. (Efficacia della ordinanza) — testo vigente, aggiornamento archivio n.d., versione `8158b9e06c502fc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art44
+- art. 45 c.p.c. (Conflitto di competenza) — testo vigente, aggiornamento archivio n.d., versione `fbddc285ade7eaf2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art45
+- art. 46 c.p.c. (Casi di inapplicabilità del regolamento di competenza) — testo vigente, aggiornamento archivio n.d., versione `73a171431f13dacb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art46
+- art. 48 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `8b6175b0f43cd053` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art48!vig=2022-10-17
+- art. 48 c.p.c. (Sospensione dei processi) — testo vigente, aggiornamento archivio n.d., versione `b72b1985e9856f6f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art48
+- art. 49 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `93588f7697a7ac4a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art49!vig=2022-10-17
+- art. 49 c.p.c. (Ordinanza di regolamento di competenza) — testo vigente, aggiornamento archivio n.d., versione `928c8aef12c6addc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art49
+- art. 50 c.p.c. (Riassunzione della causa) — testo vigente, aggiornamento archivio n.d., versione `b63ef73d9c9747fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art50
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
+- Corte di Cassazione — civile, sez. U, n. 28022/2026 (testo integrale) — versione `d27f40628365060e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28022O&rows=1&wt=json
+- Corte costituzionale, n. 163/2024 (testo integrale) — versione `cc1:a5a90d44cdaa` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/163
+- Corte costituzionale, n. 236/2015 (testo integrale) — versione `cc1:deef4f0ef1f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/236
+- Corte costituzionale, n. 241/2010 (testo integrale) — versione `cc1:7d4dc5335005` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/241
+- Corte di Cassazione — civile, sez. 3, n. 29647/2026 (testo integrale) — versione `cfecf6c9a49ebd6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329647O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 29649/2026 (testo integrale) — versione `00b41ff3c6d04afa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329649O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29491/2026 (testo integrale) — versione `82dcb5608306c92e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529491O&rows=1&wt=json
+- Corte costituzionale, n. 92/2026 (testo integrale) — versione `cc1:98897e67ceda` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/92
+- Corte costituzionale, n. 50/2010 (testo integrale) — versione `cc1:11fe518330b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/50
+- Corte costituzionale, n. 449/2007 (testo integrale) — versione `cc1:bd21794aa3d2` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/449
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:43
 - r3 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:41, norma:cpc:44, norma:cpc:45, norma:cpc:46, norma:cpc:48, norma:cpc:49, norma:cpc:50, pronuncia:Corte costituzionale|163/2024, pronuncia:Corte costituzionale|236/2015, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte costituzionale|449/2007, pronuncia:Corte costituzionale|50/2010, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|28022/2026, pronunc
+- r5 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

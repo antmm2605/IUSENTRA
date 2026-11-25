@@ -1,12 +1,19 @@
 # Controversie previdenziali (artt. 442-443 c.p.c.)
 
-- ID: `ist-ricorso-442` · materia: previdenza · revisione 5 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-442` · materia: previdenza · revisione 7 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale in funzione di giudice del lavoro del luogo di residenza, dopo il ricorso amministrativo.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: controversie previdenziali · causa contro l'INPS · rito previdenziale · previdenza e assistenza obbligatorie
+- «L'INPS non mi riconosce la pensione di reversibilità.»
+- «Il ricorso amministrativo è stato respinto e voglio andare dal giudice.»
+- «Mi hanno negato l'assegno sociale.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le controversie in materia di previdenza e di assistenza obbligatorie indicate nell'articolo 442 sono di competenza del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione ha la residenza l'attore. Se l'attore è residente all'estero la competenza è del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione l'attore aveva l'ultima residenza prima del trasferimento all'estero ovvero, quando la prestazione è chiesta dagli eredi, nella cui circoscrizione il defunto aveva la sua ultima residenza. — _art. 444 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -21,7 +28,8 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Decadenza: per i trattamenti pensionistici l'azione si propone entro tre anni dalla comunicazione della decisione del ricorso o dalla scadenza dei termini del procedimento; per le prestazioni temporanee entro un anno. — _art. 47 d.P.R. 639/1970_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Se la controversia in materia di infortuni sul lavoro e malattie professionali riguarda gli addetti alla navigazione marittima o alla pesca marittima, è competente il tribunale, in funzione di giudice del lavoro, del luogo in cui ha sede l'ufficio del porto di iscrizione della nave. — _art. 444 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le controversie relative agli obblighi dei datori di lavoro e all'applicazione delle sanzioni civili per l'inadempimento di tali obblighi, è competente il tribunale, in funzione di giudice del lavoro, del luogo in cui ha sede l'ufficio dell'ente. — _art. 444 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -40,20 +48,28 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- Con ricorso ex art. 442 c.p.c., Massimo Leone proponevDaat a pubblicazione 22/09/2026opposizione avverso la delibera di rigetto del ricorso contro lacartella di pagamento n. — _Corte di Cassazione — civile, sez. L, n. 25678/2026_ (passaggio letto nel testo integrale della pronuncia)
+- anticipata) e proprio in virtù del petitum sostanziale dellacontroversia, discende la giurisdizione del giudice ordinario, in specie ai sensidell’art. 442 c.p.c., non rilevando affatto la prospettazione dell’assicuratoricorrente.14. — _Corte di Cassazione — civile, sez. U, n. 25565/2026_ (passaggio letto nel testo integrale della pronuncia)
+- con ricorso ai sensi dell'art. 442 del codice di procedura civile, contenente istanza per cautela d'urgenza ex art. — _Corte costituzionale, n. 158/2023_ (passaggio letto nel testo integrale della pronuncia)
+- a per materia del giudice adito, assumendo che la competenza a decidere sulla domanda cautelare spetterebbe al «Giudice del Lavoro del Tribunale di Pordenone»: ciò in quanto le cause concernenti le prestazioni erogate nell'ambito del servizio sanitario nazionale rientrerebbero tra le controversie in materia di previdenza e assistenza obbligatoria (art. 442 cod. proc. civ.), devolute dall'art. — _Corte costituzionale, n. 221/2019_ (passaggio letto nel testo integrale della pronuncia)
+- 3 Cost., sotto il profilo della irragionevole disparità di trattamento nei riguardi di tutte le altre controversie in materia di prestazioni di previdenza e assistenza obbligatorie, di cui agli artt. 442 e seguenti, cod. proc. civ., nonché rispetto alle altre controversie d'invalidità non richiamate dall'art. — _Corte costituzionale, n. 243/2014_ (passaggio letto nel testo integrale della pronuncia)
+- la propria incompetenza per territorio e revocato ildecreto ingiuntivo opposto.Premesso che, di norma, per le controversie relative agliobblighi contributivi del datore di lavoro e all’applicazione dellesanzioni civili il criterio di determinazione della competenzaterritoriale è quello della sede dell’ufficio dell’ente previdenzialestabilito dall’art. 444, terzo comma, c.p.c., il Tribunale haevidenziato che detto criterio è derogato qualora vi sia statol’accentramento contributivo presso un unico ufficio, che nelcaso dell’azienda ingiunta era ubicato a Torino.Con riferimento alla peculiare disciplina dell’art. — _Corte di Cassazione — civile, sez. L, n. 25963/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- ecessaria gradualità in ragione della complessità del processo - l’utilizzo esclusivo del canale telematico per la presentazione delle principali domande di prestazioni/servizi. In relazione a quanto sopra, a partire dal 21 febbraio 2011 l’istanza relativa ai ricorsi amministrativi, in particolare per le ipotesi che rientrano nella previsione dell’articolo 443 c.p.c., “ La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non e' procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi — _INPS, circolare n. 32 del 10/02/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «prev_ricorso_giudiziale»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative.
 
 ## Fonti con versione
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - art. 443 c.p.c. (Rapporti con i procedimenti amministrativi) — testo vigente, aggiornamento archivio 05/03/2026, versione `eaa88e930e150a44` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art443
 - art. 444 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `db19ec1abaaffa49` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art444
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 47 d.P.R. 639/1970 (Azione giudiziaria e decadenza) — testo vigente, aggiornamento archivio n.d., versione `5ac0253f553aca1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1970-04-30;639~art47
@@ -62,6 +78,13 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
+- Corte di Cassazione — civile, sez. L, n. 25678/2026 (testo integrale) — versione `e025d947171551d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25678O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 25565/2026 (testo integrale) — versione `f38e8ade70880527` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U25565O&rows=1&wt=json
+- Corte costituzionale, n. 158/2023 (testo integrale) — versione `cc1:b939e702e5b5` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/158
+- Corte costituzionale, n. 221/2019 (testo integrale) — versione `cc1:e56c17be07a8` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/221
+- Corte costituzionale, n. 243/2014 (testo integrale) — versione `cc1:4cbe53d86cae` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/243
+- Corte di Cassazione — civile, sez. L, n. 25963/2026 (testo integrale) — versione `3680d8c2b7b6bacf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25963O&rows=1&wt=json
+- INPS, circolare n. 32 del 10/02/2011 (documento di prassi) — versione `2a19059f86e9848c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.02.circolare-numero-32-del-10-02-2011_5613.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -69,3 +92,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r5 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:INPS|Circolare 32/2011, pronuncia:Corte costituzionale|158/2023, pronuncia:Corte costituzionale|221/2019, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte di Cassazione — civile|25565/2026, pronuncia:Corte di Cassazione — civile|25678/2026, pronuncia:Corte di Cassazione — civile|25963/2026
+- r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

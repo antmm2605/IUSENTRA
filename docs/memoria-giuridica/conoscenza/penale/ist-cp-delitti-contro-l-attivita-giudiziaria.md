@@ -1,0 +1,112 @@
+# Delitti contro l'attività giudiziaria
+
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 44 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: omessa denuncia · omessa denuncia di reato · reati contro l'amministrazione della giustizia
+- «Sono un funzionario e ho saputo di un reato in ufficio senza denunciarlo: rischio qualcosa?»
+- «Sono un incaricato di pubblico servizio e ho ritardato a segnalare un fatto illecito.»
+
+## Presupposti
+- Il pubblico ufficiale, il quale omette o ritarda di denunciare all'Autorità giudiziaria, o ad un'altra Autorità che a quella abbia obbligo di riferirne, un reato di cui ha avuto notizia nell'esercizio o a causa delle sue funzioni, è punito con la multa da lire trecento a cinquemila. — _art. 361 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La pena è della reclusione fino ad un anno, se il colpevole è un ufficiale o un agente di polizia giudiziaria, che ha avuto comunque notizia di un reato del quale doveva fare rapporto. — _art. 361 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'incaricato di un pubblico servizio, che omette o ritarda di denunciare all'Autorità indicata nell'articolo precedente un reato del quale abbia avuto notizia nell'esercizio o a causa del servizio, è punito con la multa fino a lire mille. — _art. 362 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi preveduti dai due articoli precedenti, se la omessa o ritardata denuncia riguarda un delitto contro la personalità dello Stato, la pena è della reclusione da sei mesi a tre anni; ed è da uno a cinque anni, se il colpevole è un ufficiale o un agente di polizia giudiziaria. — _art. 363 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il cittadino, che, avendo avuto notizia di un delitto contro la personalità dello Stato, per il quale la legge stabilisce la pena di morte o l'ergastolo, non ne fa immediatamente denuncia all'Autorità indicata nell'articolo 361, è punito con la reclusione fino a un anno o con la multa da lire mille a diecimila. 5. — _art. 364 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Le disposizioni precedenti non si applicano se si tratta di delitto punibile a querela della persona offesa. — _art. 361 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tale disposizione non si applica se si tratta di un reato punibile a querela della persona offesa né si applica ai responsabili delle comunità terapeutiche socio-riabilitative per fatti commessi da persone tossicodipendenti affidate per l'esecuzione del programma definito da un servizio pubblico . — _art. 362 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Questa disposizione non si applica quando il referto esporrebbe la persona assistita a procedimento penale. — _art. 365 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- il diritto di querela non può essere esercitato, decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+- evidenzialeoggetto del presente giudizio.Ne consegue che, al fine di consentire a questa Corte diverificare se effettivamente vi è stata omessa pronunzia daparte del giudice del gravame sul diritto a fruire dei beneficicontributivi revocati, Agri Bell avrebbe dovuto allegare ed offrireprova, nel rispetto del principio di autosufficienza di cui all’art.366 c.p., di aver proposto la domanda nel ricorso ex art. — _Corte di Cassazione — civile, sez. L, n. 16581/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 30 legge fall.) e non diviene − né per tale qualità né per ilcorrelato obbligo di denuncia (artt. 361 cod. pen. e 331 cod. — _Corte di Cassazione — penale, sez. 5, n. 37778/2026_ (passaggio letto nel testo integrale della pronuncia)
+- di motivazione meramente apparente.Premette di essere stato prosciolto con la formula perché il fatto non sussistee rammenta che la Suprema Corte, in sede di annullamento senza rinvio, haescluso in radice la configurabilità della condotta criminosa ascrittagli sotto unduplice profilo.Quanto all'omessa denuncia, osserva che il paradigma legale dell'art. 361 cod.pen., reato proprio del pubblico ufficiale o, nell'ipotesi aggravata, dell'agente dipolizia giudiziaria, richiede che la notizia di reato sia appresa nell'esercizio o acausa delle funzioni, connotazione funzionale assente nel caso di specie, avendoegli avuto contezza del tentativo estorsivo fuori dall'orario di servizio e nel corsodi un colloquio priva — _Corte di Cassazione — penale, sez. 4, n. 33543/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen..Del tutto inconferente è poi il rilievo secondo cui sussisterebbe un rapportodi specialità tra l’articolo 349 e l’articolo 361 cod. pen..3. — _Corte di Cassazione — penale, sez. 3, n. 29212/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Per contrastare possibili abusi degli uffici tributari sono invece sufficienti, come sarà meglio precisato al punto 5.3., da un lato, la previsione dell'obbligo dei pubblici ufficiali - e, quindi, anche dei verificatori fiscali - di inoltrare senza ritardo la denuncia penale (obbligo sanzionato dall'art. 361 del codice penale) e, dall'altro, la controllabilità giudiziale circa la sussistenza dei precisi ed obiettivi presupposti richiesti dalla legge e dalla giurisprudenza perché sorga detto obbligo. — _Corte costituzionale, n. 247/2011_ (passaggio letto nel testo integrale della pronuncia)
+- l momento del fatto: circostanza che – secondo il giudice a quo – avrebbe imposto al pubblico ministero di iscriverli nel registro delle notizie di reato e di sottoporli ad indagini in procedimenti connessi o collegati, aventi ad oggetto le ipotesi alternative di concorso morale o materiale nel delitto per cui si procede, omessa denuncia di reato (art. 361 cod. pen.), omissione di atti d'ufficio o lesioni colpose; che la mancata attivazione in tali sensi dell'organo dell'accusa avrebbe fatto sì che detti soggetti fossero addotti dalla difesa come testimoni: donde la rilevanza della questione; che, quanto alla non manifesta infondatezza, il giudice a quo deduce che, per costante giurisprudenza, in assenza di u — _Corte costituzionale, n. 280/2009_ (passaggio letto nel testo integrale della pronuncia)
+- art. 364 cod. pen.) e, dall'altro lato, lo stato di costrizione in cui versava la parte civile in conseguenza della minaccia formulata dal ricorrente e delle prospettate ricadute pregiudizievoli per la sua attività. — _Corte di Cassazione — penale, sez. 6, n. 23474/2025_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 217/2019.
+
+## Fonti con versione
+- art. 361 c.p. (Omessa denuncia di reato da parte del pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `3eb9b6100581bcbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art361
+- art. 362 c.p. (Omessa denuncia da parte di un incaricato di pubblico servizio) — testo vigente, aggiornamento archivio n.d., versione `e40c4e87b7ad7f5d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art362
+- art. 363 c.p. (Omessa denuncia aggravata) — testo vigente, aggiornamento archivio n.d., versione `6c14a6f71c504713` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art363
+- art. 364 c.p. (Omessa denuncia di reato da parte del cittadino) — testo vigente, aggiornamento archivio n.d., versione `2bca4b6dcef9c6a6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art364
+- art. 365 c.p. (Omissione di referto) — testo vigente, aggiornamento archivio n.d., versione `1fd9c63864026075` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art365
+- art. 366 c.p. (Rifiuto di uffici legalmente dovuti) — testo vigente, aggiornamento archivio n.d., versione `00a72ff21b17f317` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art366
+- art. 367 c.p. (Simulazione di reato) — testo vigente, aggiornamento archivio n.d., versione `d025e8e95136048d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art367
+- art. 368 c.p. (Calunnia) — testo vigente, aggiornamento archivio n.d., versione `933588d47bd2a99a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art368
+- art. 369 c.p. (Autocalunnia) — testo vigente, aggiornamento archivio n.d., versione `58f8018d4a29d31c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art369
+- art. 370 c.p. (Simulazione o calunnia per un fatto costituente contravvenzione) — testo vigente, aggiornamento archivio n.d., versione `7a9db37b916d4899` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art370
+- art. 371 c.p. (Falso giuramento della parte) — testo vigente, aggiornamento archivio n.d., versione `8683ae4e6bc965e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art371
+- art. 371-bis c.p. (False informazioni al pubblico ministero o al procuratore della Corte penale internazionale) — testo vigente, aggiornamento archivio n.d., versione `30993bbe08705b06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art371bis
+- art. 371-ter c.p. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4144d106af26dd62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art371ter!vig=2022-10-17
+- art. 371-ter c.p. (False dichiarazioni al difensore) — testo vigente, aggiornamento archivio n.d., versione `00a0ce5feca9cae7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art371ter
+- art. 372 c.p. (Falsa testimonianza) — testo vigente, aggiornamento archivio n.d., versione `3cbc813a04380ecc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art372
+- art. 373 c.p. (Falsa perizia o interpretazione) — testo vigente, aggiornamento archivio n.d., versione `7b875ac923804f7d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art373
+- art. 374 c.p. (Frode processuale) — testo vigente, aggiornamento archivio n.d., versione `e7d5be0c67711a67` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art374
+- art. 374-bis c.p. (False dichiarazioni o attestazioni in atti destinati all'autorità giudiziaria o alla Corte penale internazionale) — testo vigente, aggiornamento archivio n.d., versione `67c1ae00a616adcd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art374bis
+- art. 375 c.p. (Frode in processo penale e depistaggio) — testo vigente, aggiornamento archivio n.d., versione `1f0b6b479e36fb1c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art375
+- art. 376 c.p. (Ritrattazione) — testo vigente, aggiornamento archivio n.d., versione `d0239de694fc479c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art376
+- art. 377 c.p. (Intralcio alla giustizia) — testo vigente, aggiornamento archivio n.d., versione `f7e50f9b86f841a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art377
+- art. 377-bis c.p. (Induzione a non rendere dichiarazioni o a rendere dichiarazioni mendaci all'autorità giudiziaria) — testo vigente, aggiornamento archivio n.d., versione `531f8c19b1869f90` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art377bis
+- art. 378 c.p. (Favoreggiamento personale) — testo vigente, aggiornamento archivio n.d., versione `c1125158bcf54a68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art378
+- art. 379 c.p. (Favoreggiamento reale) — testo vigente, aggiornamento archivio n.d., versione `9fbf2ab9f1d5df38` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art379
+- art. 379-bis c.p. (Rivelazione di segreti inerenti a un procedimento penale) — testo vigente, aggiornamento archivio n.d., versione `39a954fd242b5415` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art379bis
+- art. 380 c.p. (Patrocinio o consulenza infedele) — testo vigente, aggiornamento archivio n.d., versione `1d5091c988c6d22c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art380
+- art. 381 c.p. (Altre infedeltà del patrocinatore o del consulente tecnico) — testo vigente, aggiornamento archivio n.d., versione `5c49bf6707328655` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art381
+- art. 382 c.p. (Millantato credito del patrocinatore) — testo vigente, aggiornamento archivio n.d., versione `4ebaa4e66f601214` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art382
+- art. 383 c.p. (Interdizione dai pubblici uffici) — testo vigente, aggiornamento archivio n.d., versione `f84263a4a60a4398` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383
+- art. 383-bis c.p. (Circostanze aggravanti per il caso di condanna) — testo vigente, aggiornamento archivio n.d., versione `f89afc910dd8f6c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383bis
+- art. 384 c.p. (Casi di non punibilità) — testo vigente, aggiornamento archivio n.d., versione `33bbc7c22a37b5b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art384
+- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
+- art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
+- art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
+- art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- Corte di Cassazione — civile, sez. L, n. 16581/2026 (testo integrale) — versione `fcbcb028c19db04c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L16581O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 37778/2026 (testo integrale) — versione `2e1c06ef489df3da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537778S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 4, n. 33543/2026 (testo integrale) — versione `f300de76a9eb5c70` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026433543S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 29212/2026 (testo integrale) — versione `17271894fc0bfc36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026329212S&rows=1&wt=json
+- Corte costituzionale, n. 247/2011 (testo integrale) — versione `cc1:638bf364158b` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/247
+- Corte costituzionale, n. 280/2009 (testo integrale) — versione `cc1:a597f404df9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/280
+- Corte di Cassazione — penale, sez. 6, n. 23474/2025 (testo integrale) — versione `07d355eff8d28d5b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025623474S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti

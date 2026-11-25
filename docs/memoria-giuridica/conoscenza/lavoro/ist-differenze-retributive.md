@@ -1,9 +1,15 @@
 # Differenze retributive e crediti di lavoro
 
-- ID: `ist-differenze-retributive` · materia: lavoro · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-differenze-retributive` · materia: lavoro · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga); Tribunale in funzione di giudice del lavoro.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: differenze retributive · crediti di lavoro · retribuzione · contratto collettivo · ricorso al giudice del lavoro
+- «Il datore mi paga meno di quanto prevede il contratto collettivo.»
+- «Ho lavorato molte ore di straordinario mai pagate.»
+- «Svolgo mansioni superiori ma vengo pagato per il livello più basso.»
 
 ## Presupposti
 - Sui crediti di lavoro il giudice, oltre agli interessi nella misura legale, determina il maggior danno per la diminuzione di valore del credito (rivalutazione). — _art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -59,6 +65,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 2.- Il giudice rimettente espone di essere investito di un ricorso ex art. 414 del codice di procedura civile proposto da una dipendente a tempo indeterminato dell'Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia con qualifica di assistente amministrativo inquadrata nel livello C e addetta al servizio UOC risorse umane ufficio rilevazione presenze, la quale aveva esposto di aver prestato la propria attività lavorativa in stabile divers — _Corte costituzionale, n. 186/2023_ (passaggio letto nel testo integrale della pronuncia)
 - A tal fine ha dedotto di aver promosso, con ricorso ex art. 414 cod. proc. civ., depositato innanzi al Tribunale di Lucca il 7 gennaio 2022 - data di decorrenza delle rassegnate dimissioni - e notificato alla Banca Monte dei Paschi di Siena spa il 17 gennaio 2022, alle ore 14,45, un giudizio di cognizione ordinaria, avente ad oggetto l'accertamento che egli non stesse svolgendo alcuna attività in contrasto con il patto di non — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
 
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- della prestazione, su richiesta del datore di lavoro, il Fondo di Tesoreria provvede all’erogazione diretta ai lavoratori della quota di TFR di sua competenza. Il diritto al TFR matura anno per anno, ma è esigibile solo al termine del rapporto di lavoro[31]. In via generale, il diritto al TFR è assoggettato al termine di prescrizione quinquennale (art. 2948 c.c.) che decorre dalla data di cessazione del rapporto di lavoro; quando è riconosciuto da provvedimento giurisdizionale passato in giudicato, invece, si prescrive in dieci anni (art 2953 c.c.). Quanto ai crediti di lavoro, si rinvia al successivo paragrafo 9 per l’individuazione delle retribuzioni che possono essere corrisposte dal Fondo di garanzia. — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»
 - Ricorso per crediti di lavoro (differenze retributive, TFR, ferie e permessi) — `/template-atti?scheda=LAV_005`
@@ -74,7 +83,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2099 c.c. (art. 2099 c.c.) — testo vigente, aggiornamento archivio n.d., versione `778f854c2773f93a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2099
 - art. 429 c.p.c. (Pronuncia della sentenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `bd356badf417fb65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art429
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
@@ -97,6 +106,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 200/2023 (testo integrale) — versione `cc1:a1d80e45f7aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/200
 - Corte costituzionale, n. 186/2023 (testo integrale) — versione `cc1:a9c01c2c2a64` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/186
 - Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
+- INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -106,3 +116,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r7 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:INPS|Circolare 70/2023
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

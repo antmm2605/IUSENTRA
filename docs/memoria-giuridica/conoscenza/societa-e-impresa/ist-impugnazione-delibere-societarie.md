@@ -1,18 +1,27 @@
 # Impugnazione delle delibere societarie
 
-- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 4 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione davanti al tribunale delle imprese del luogo della sede, con eventuale istanza di sospensione.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: impugnazione della delibera assembleare · annullabilità delle deliberazioni · nullità della delibera · invalidità delle decisioni dei soci
+- «Sono socio di minoranza e l'assemblea ha approvato un bilancio che secondo me è falso.»
+- «L'assemblea è stata convocata senza avvisarmi e hanno deciso un aumento di capitale.»
+- «Ho votato contro la delibera della srl e voglio farla annullare.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Le deliberazioni dell'assemblea, prese in conformità della legge e dell'atto sostitutivo, vincolano tutti i soci, ancorchè non intervenuti o dissenzienti . Le deliberazioni che non sono prese in conformità della legge o dello statuto possono essere impugnate dai soci assenti, dissenzienti od astenuti, dagli amministratori, dal consiglio di sorveglianza e dal collegio sindacale. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'annullamento della deliberazione non può aver luogo, se la deliberazione impugnata è sostituita con altra presa in conformità della legge e dello statuto. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- In ogni caso sono salvi i diritti acquistati in buona fede dai terzi in base ad atti compiuti in esecuzione della deliberazione. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Restano salvi i diritti acquisiti dai terzi sulla base della deliberazione sostituita. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'impugnazione o la domanda di risarcimento del danno sono proposte nel termine di novanta giorni dalla data della deliberazione, ovvero, se questa è soggetta ad iscrizione nel registro delle imprese, entro novanta giorni dall'iscrizione o, se è soggetta solo a deposito presso l'ufficio del registro delle imprese, entro novanta giorni dalla data di questo. — _art. 2377 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di eccezionale e motivata urgenza, il presidente del tribunale, omessa la convocazione della società convenuta, provvede sull'istanza con decreto motivato, che deve altresì contenere la designazione del giudice per la trattazione della causa di merito e la fissazione, davanti al giudice designato, entro quindici giorni, dell'udienza per la conferma, modifica o revoca dei provvedimenti emanati con il decreto, nonché la fissazione del termine per la notificazione alla controparte del ricorso e del decreto. — _art. 2378 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Nella s.p.a. le delibere non conformi a legge o statuto sono impugnate da soci assenti, dissenzienti o astenuti titolari della quota minima, entro novanta giorni dalla data, dall'iscrizione o dal deposito nel registro delle imprese. — _art. 2377 c.c._ (ancora letterale trovata nel testo vigente)
@@ -21,7 +30,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - L'impugnazione si propone con citazione davanti al tribunale del luogo della sede della società. — _art. 2378 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- L'impugnazione è proposta con atto di citazione davanti al tribunale del luogo dove la società ha sede. — _art. 2378 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -39,13 +48,18 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- e 2315 c.c., nonché dell’art. 2377 c.c., in relazione allafattispecie di cui all’art. — _Corte di Cassazione — civile, sez. 1, n. 27997/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Di CristoforoEzio ha impugnato ex art. 2377 c.c. la delibera assunta dall’assemblea deisoci dell’Aca spa in House Providing (Azienda ComprensorialeAcquedottistica) di cui al verbale n. — _Corte di Cassazione — civile, sez. 1, n. 15159/2026_ (passaggio letto nel testo integrale della pronuncia)
+- c.c., essa avrebbe dovuto al limite essereimpugnata - a norma dell’art. 2377 c.c.- entro e non oltre iltermine di 90 giorni dal suo deposito presso l’Ufficio del Registrodelle Imprese, avvenuto in data 20.07.2010 e poiché prima del23.08.2011 (data di notifica dell’atto di citazione) la Kulch S.p.a.non ha mai posto in essere alcun atto interruttivo del termineprescrizionale, era ed è chiaro che l’azione ex adverso esperitar.g. — _Corte di Cassazione — civile, sez. 1, n. 14547/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3.–– Nel corso di un giudizio civile, proposto per l'annullamento di una delibera di una società a responsabilità limitata ai sensi dell'art. 2377 cod. civ., il Tribunale di Avellino, in composizione collegiale, ha sollevato, in riferimento agli artt. — _Corte costituzionale, n. 321/2007_ (passaggio letto nel testo integrale della pronuncia)
+- «Primo motivo: Omesso esame circa un fatto decisivo delgiudizio oggetto di discussione in relazione all’art. 2479 ter c.c. e78 c.p.c. — _Corte di Cassazione — civile, sez. 1, n. 29240/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 5, C.P.C.).», deducendo che laCorte territoriale avrebbe omesso di pronunciarsi sul motivo diappello con cui a sua volta denunciava l’omessa pronuncia daparte del Tribunale sulla domanda, formulata dalla società in viasubordinata, di assegnazione, ai sensi dell’art. 2479-ter, primocomma, cod. civ., di un termine non superiore a centottantagiorni per l’adozione di una nuova decisione idonea ad eliminarela causa di invalidità.Osserva la Corte che, effettivamente, sussiste l’omessapronuncia sul motivo di appello, ma, alla luce dei principi dieconomia processuale e della ragionevole durata del processo dicui all'art. — _Corte di Cassazione — civile, sez. 1, n. 17688/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «soc_impugnazione_delibere»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative.
 
 ## Fonti con versione
 - art. 2377 c.c. (Annullabilità delle deliberazioni) — testo vigente, aggiornamento archivio n.d., versione `c5006773ec9ae024` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2377
@@ -56,9 +70,17 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
+- Corte di Cassazione — civile, sez. 1, n. 27997/2026 (testo integrale) — versione `db44e35494be34eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127997O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 15159/2026 (testo integrale) — versione `a2da2bbac7f50b1c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115159O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 14547/2026 (testo integrale) — versione `05ae9adaaec1d245` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026114547O&rows=1&wt=json
+- Corte costituzionale, n. 321/2007 (testo integrale) — versione `cc1:ba2f9dbc201a` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/321
+- Corte di Cassazione — civile, sez. 1, n. 29240/2026 (testo integrale) — versione `b4dd6248499b6320` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129240O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 17688/2026 (testo integrale) — versione `174d8c21e54c050b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026117688O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
+- r5 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|321/2007, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|29240/2026
+- r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

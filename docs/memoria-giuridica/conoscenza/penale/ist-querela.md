@@ -1,18 +1,25 @@
 # Querela
 
-- ID: `ist-querela` · materia: penale · revisione 3 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-querela` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: querela · diritto di querela · denuncia-querela · querela di parte
+- «Un ex collega mi ha diffamato su un social con accuse false.»
+- «Il vicino mi ha minacciato e voglio che venga punito.»
+- «Mi hanno rubato in casa e voglio presentare querela contro chi ho riconosciuto.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Il diritto di querela non può essere esercitato se vi è stata rinuncia espressa o tacita da parte di colui al quale ne spetta l'esercizio. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La querela è proposta mediante dichiarazione nella quale, personalmente o a mezzo di procuratore speciale, si manifesta la volontà che si proceda in ordine a un fatto previsto dalla legge come reato. — _art. 336 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Il termine di tre mesi vale salvo che la legge disponga altrimenti: alcuni reati hanno termini diversi, da verificare sulla norma del reato specifico. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Salvo che la legge disponga altrimenti, il diritto di querela non può essere esercitato, decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Salvo che la legge disponga altrimenti, il diritto di querela si esercita entro tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
@@ -20,7 +27,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - La querela si propone con dichiarazione, personalmente o con procuratore speciale, che manifesta la volontà che si proceda; il termine è di tre mesi dalla notizia del fatto. — _art. 336 c.p.p.; art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,13 +55,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pen_querela»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
-- Questione della regola termine_querela non riportata (senza norma citata): «Alcuni reati hanno termini diversi stabiliti dalla legge: verifica la norma del reato specifico.»
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 336 c.p.p. (Querela) — testo vigente, aggiornamento archivio 11/11/2026, versione `6077f31820720cd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art336
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 2, n. 39664/2026 (testo integrale) — versione `2a5820478a5672f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239664S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 39483/2026 (testo integrale) — versione `8718e42efbbba1f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239483S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 39535/2026 (testo integrale) — versione `ceeb70ac416c8841` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239535S&rows=1&wt=json
@@ -65,3 +74,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cp:120
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

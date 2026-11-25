@@ -1,18 +1,26 @@
 # Negoziazione assistita familiare
 
-- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 4 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 1 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** convenzione di negoziazione assistita da almeno un avvocato per parte e trasmissione dell'accordo al pubblico ministero.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: negoziazione assistita familiare · separazione davanti agli avvocati · divorzio con negoziazione assistita · accordo di negoziazione assistita
+- «Vogliamo separarci senza andare in tribunale.»
+- «Io e il mio ex siamo d'accordo sull'assegno e vogliamo solo cambiarlo.»
+- «Siamo d'accordo su tutto per il divorzio: c'è una via più rapida?»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- La convenzione di negoziazione assistita da almeno un avvocato per parte può essere conclusa tra coniugi al fine di raggiungere una soluzione consensuale di separazione personale, di cessazione degli effetti civili del matrimonio, di scioglimento del matrimonio nei casi di cui all'articolo 3, primo comma, numero 2), lettera b), della legge 1° dicembre 1970, n. 898, e successive modificazioni, di modifica delle condizioni di separazione o di divorzio. — _art. 6 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il procuratore della Repubblica, quando appone il nullaosta o rilascia l'autorizzazione, trasmette l'accordo sottoscritto digitalmente agli avvocati delle parti. — _art. 6 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- In presenza di figli minori, di figli maggiorenni incapaci o portatori di handicap grave ovvero economicamente non autosufficienti, l'accordo raggiunto a seguito di convenzione di negoziazione assistita deve essere trasmesso entro il termine di dieci giorni al procuratore della Repubblica presso il tribunale competente, il quale, quando ritiene che l'accordo risponde all'interesse dei figli, lo autorizza e lo comunica a tutte le parti. — _art. 6 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando ritiene che l'accordo non risponde all'interesse dei figli o che è opportuno procedere al loro ascolto, il procuratore della Repubblica lo trasmette, entro cinque giorni, al presidente del tribunale, che fissa, entro i successivi trenta giorni, la comparizione delle parti e provvede senza ritardo. — _art. 6 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - La convenzione di negoziazione assistita da almeno un avvocato per parte può essere conclusa fra coniugi per la separazione, il divorzio o la modifica delle condizioni. — _art. 6 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
@@ -22,7 +30,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - La negoziazione assistita da almeno un avvocato per parte può essere conclusa per separazione, divorzio, modifica delle condizioni, affidamento e mantenimento dei figli nati fuori del matrimonio e alimenti. — _art. 6 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- In mancanza di figli minori, di figli maggiorenni incapaci o portatori di handicap grave ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104, ovvero economicamente non autosufficienti, l'accordo raggiunto a seguito di convenzione di negoziazione assistita è trasmesso al procuratore della Repubblica presso il tribunale competente il quale, quando non ravvisa irregolarità, comunica agli avvocati di tutte le parti il nullaosta per gli adempimenti ai sensi del comma. — _art. 6 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
+- In mancanza di figli minori, di figli maggiorenni incapaci o portatori di handicap grave ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104, ovvero economicamente non autosufficienti, l'accordo raggiunto a seguito di convenzione di negoziazione assistita è trasmesso al procuratore della Repubblica presso il tribunale competente il quale, quando non ravvisa irregolarità, comunica agli avvocati il nullaosta per gli adempimenti ai sensi del comma. — _art. 6 d.l. 132/2014_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -36,7 +45,8 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- , ritenendo che l’autenticazione certificata dagli avvocati fosse sufficiente a rendere trascrivibile l’atto in forza di quanto previsto dall’art.6 DL 132/2014, che equipara gli accordi in esame aiprovvedimenti che definiscono i procedimenti di separazione personale, per i quali non è richiesta alcuna ulteriore autenticazione delle sottoscrizioni ai fini della loro trascrivibilità. — _Corte di Cassazione — civile, sez. 2, n. 23851/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Era stato sottolineato come l’art. 6 della legge n. 162/2014 di conversione del d.l. n. 132/2014 attribuisca all’accordo raggiunto in sede di negoziazione i medesimi effetti dei provvedimenti giudiziali di definizione della crisi coniugale, dovendosi quindi reputare che il procedimento de quo abbia natura di condizione di procedibilità. — _Corte di Cassazione — civile, sez. 2, n. 3888/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «negoziazione_familiare»
@@ -44,13 +54,17 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - Procedura guidata: Separazione consensuale — `/legal-skills/percorsi?percorso=separazione_consensuale`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 
 ## Fonti con versione
 - art. 6 d.l. 132/2014 (Convenzione di negoziazione assistita per la separazione e il divorzio) — testo vigente, aggiornamento archivio n.d., versione `f93d860729b2dafa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art6
+- Corte di Cassazione — civile, sez. 2, n. 23851/2023 (testo integrale) — versione `95581b39f3d5898e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023223851S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 3888/2023 (testo integrale) — versione `d66e64cb18c2ca95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023203888O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+- r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

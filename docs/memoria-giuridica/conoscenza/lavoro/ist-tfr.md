@@ -1,9 +1,15 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 13 · ultimo controllo 24/11/2026 05:39
-- Stato: verificata · fonti dirette: 35 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tfr` · materia: lavoro · revisione 15 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: TFR · trattamento di fine rapporto · liquidazione · anticipo del TFR
+- «Il rapporto è finito da mesi e il datore non mi ha pagato la liquidazione.»
+- «Ho bisogno di un anticipo sul TFR per comprare casa.»
+- «L'azienda è in difficoltà e non mi ha versato il TFR.»
 
 ## Presupposti
 - Sui crediti di lavoro il giudice, oltre agli interessi nella misura legale, determina il maggior danno per la diminuzione di valore del credito (rivalutazione). — _art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -66,6 +72,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 2.- Il giudice rimettente espone di essere investito di un ricorso ex art. 414 del codice di procedura civile proposto da una dipendente a tempo indeterminato dell'Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia con qualifica di assistente amministrativo inquadrata nel livello C e addetta al servizio UOC risorse umane ufficio rilevazione presenze, la quale aveva esposto di aver prestato la propria attività lavorativa in stabile divers — _Corte costituzionale, n. 186/2023_ (passaggio letto nel testo integrale della pronuncia)
 - A tal fine ha dedotto di aver promosso, con ricorso ex art. 414 cod. proc. civ., depositato innanzi al Tribunale di Lucca il 7 gennaio 2022 - data di decorrenza delle rassegnate dimissioni - e notificato alla Banca Monte dei Paschi di Siena spa il 17 gennaio 2022, alle ore 14,45, un giudizio di cognizione ordinaria, avente ad oggetto l'accertamento che egli non stesse svolgendo alcuna attività in contrasto con il patto di non — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
 
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- 252/2005, con particolare riferimento alla facoltà di rinunciare all'adesione automatica alla previdenza complementare, di individuare una diversa forma pensionistica complementare cui conferire il TFR maturando o di mantenere il TFR secondo il regime di cui all'articolo 2120 del codice civile, nonché di acquisire le dichiarazioni dei lavoratori non di prima assunzione in ordine alle pregresse scelte di previdenza complementare e all'eventuale individuazione della forma pensionistica complementare cui destinare il TFR maturando. Tale modulo costituisce inoltre lo strumento mediante il quale il datore di lavoro assolve gli obblighi infor — _INPS, messaggio n. 3021 del 29/09/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- zione, alla contribuzione datoriale che può esserne effettivamente oggetto. Si ricorda, in particolare, che non sono oggetto di sgravio le seguenti contribuzioni: - i premi e i contributi dovuti all’INAIL; - il contributo, ove dovuto, al Fondo per l’erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all’articolo 2120 del codice civile di cui all’articolo 1, comma 755, della legge 27 dicembre 2006, n. — _INPS, circolare n. 82 del 29/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 9 del 19 gennaio 2017). Si rammenta altresì che per i datori di lavoro tenuti al versamento al “Fondo per l'erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all'articolo 2120 del codice civile” di cui all’articolo 1, commi 755 e 756, della legge 27 dicembre 2006, n. — _INPS, messaggio n. 2418 del 20/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- della prestazione, su richiesta del datore di lavoro, il Fondo di Tesoreria provvede all’erogazione diretta ai lavoratori della quota di TFR di sua competenza. Il diritto al TFR matura anno per anno, ma è esigibile solo al termine del rapporto di lavoro[31]. In via generale, il diritto al TFR è assoggettato al termine di prescrizione quinquennale (art. 2948 c.c.) che decorre dalla data di cessazione del rapporto di lavoro; quando è riconosciuto da provvedimento giurisdizionale passato in giudicato, invece, si prescrive in dieci anni (art 2953 c.c.). Quanto ai crediti di lavoro, si rinvia al successivo paragrafo 9 per l’individuazione delle retribuzioni che possono essere corrisposte dal Fondo di garanzia. — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»
 - Ricorso per crediti di lavoro (differenze retributive, TFR, ferie e permessi) — `/template-atti?scheda=LAV_005`
@@ -90,7 +102,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
@@ -116,6 +128,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 200/2023 (testo integrale) — versione `cc1:a1d80e45f7aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/200
 - Corte costituzionale, n. 186/2023 (testo integrale) — versione `cc1:a9c01c2c2a64` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/186
 - Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
+- INPS, messaggio n. 3021 del 29/09/2026 (documento di prassi) — versione `95f85e5b9311db49` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.09.messaggio-numero-3021-del-29-09-2026_16380.html
+- INPS, circolare n. 82 del 29/07/2026 (documento di prassi) — versione `269edd407bb46729` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.07.circolare-numero-82-del-29-07-2026_15337.html
+- INPS, messaggio n. 2418 del 20/07/2026 (documento di prassi) — versione `950342d86766064d` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.07.messaggio-numero-2418-del-20-07-2026_15325.html
+- INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -131,3 +147,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:INPS|Circolare 70/2023, prassi:INPS|Circolare 82/2026, prassi:INPS|Messaggio 2418/2026, prassi:INPS|Messaggio 3021/2026
+- r15 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

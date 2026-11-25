@@ -1,0 +1,75 @@
+# Competenza per territorio
+
+- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 8 c.p.p., art. 9 c.p.p., art. 10 c.p.p., art. 11 c.p.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: competenza per territorio · giudice del luogo del reato · foro del luogo di consumazione del reato · regole suppletive di competenza
+- «La truffa è partita da una città ma il denaro è stato incassato in un'altra: quale procura procede?»
+- «Il reato è stato commesso all'estero e sono tornato in Italia: quale tribunale è competente?»
+- «La persona offesa è un magistrato del mio distretto: il processo si sposta altrove?»
+
+## Presupposti
+- La competenza per territorio è determinata dal luogo in cui il reato è stato consumato. — _art. 8 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di reato permanente, è competente il giudice del luogo in cui ha avuto inizio la consumazione, anche se dal fatto è derivata la morte di una o più persone. — _art. 8 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di delitto tentato, è competente il giudice del luogo in cui è stato compiuto l'ultimo atto diretto a commettere il delitto. — _art. 8 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non è noto il luogo indicato nel comma 1, la competenza appartiene successivamente al giudice della residenza, della dimora o del domicilio dell'imputato. — _art. 9 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se nemmeno in tale modo è possibile determinare la competenza, questa appartiene al giudice del luogo in cui ha sede l'ufficio del pubblico ministero che ha provveduto per primo a iscrivere la notizia di reato nel registro previsto dall'articolo 335. — _art. 9 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Se si tratta di fatto dal quale è derivata la morte di una o più persone, è competente il giudice del luogo in cui è avvenuta l'azione o l'omissione. — _art. 8 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la competenza non può essere determinata a norma dell'articolo 8, è competente il giudice dell'ultimo luogo in cui è avvenuta una parte dell'azione o dell'omissione. — _art. 9 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Nel caso di pluralità di imputati, procede il giudice competente per il maggior numero di essi. 1-bis. — _art. 10 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- I procedimenti in cui un magistrato assume la qualità di persona sottoposta ad indagini, di imputato ovvero di persona offesa o danneggiata dal reato, che secondo le norme di questo capo sarebbero attribuiti alla competenza di un ufficio giudiziario compreso nel distretto di corte d'appello in cui il magistrato esercita le proprie funzioni o le esercitava al momento del fatto, sono di competenza del giudice, ugualmente competente per materia, che ha sede nel capoluogo del distretto di corte di appello determinato dalla legge. — _art. 11 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se nel distretto determinato ai sensi del comma 1 il magistrato stesso è venuto ad esercitare le proprie funzioni in un momento successivo a quello del fatto, è competente il giudice che ha sede nel capoluogo del diverso distretto di corte d'appello determinato ai sensi del medesimo comma 1. — _art. 11 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Con il primo motivo, il ricorrente deduce violazione degli artt. 8, 9 e 16 cod.proc. pen. nonché carenza e manifesta illogicità della motivazione in ordine alrigetto dell’eccezione di incompetenza territoriale, sollevata sin dall’udienzapreliminare in favore del Tribunale di Palmi o, in subordine, di quello di ReggioCalabria.2.1. — _Corte di Cassazione — penale, sez. 2, n. 39097/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Stante l'inapplicabilità dell'art. 8 cod. proc. pen., sarebbe in questo caso pertinente l'art. — _Corte costituzionale, n. 66/2025_ (passaggio letto nel testo integrale della pronuncia)
+- pen.).Orbene, attesa la natura sostanziale di sentenza da attribuirsi alprovvedimento impugnato, reputa la Corte che, a seguito dell’annullamento dellostesso, il rinvio per nuovo giudizio vada disposto non alla Corte di appelloindividuata ai sensi dell’art. 11 cod. proc. pen. (art. — _Corte di Cassazione — penale, sez. 6, n. 36696/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Con sentenza emessa in data 22 ottobre 2024, il Giudice dell'udienza preliminare del Tribunale di Perugia ha, infatti, riconosciuto la competenza funzionale del Giudice dell'udienza preliminare del Tribunale di Firenze in applicazione del criterio di cui all'art. 11 cod. proc. pen., in quanto Emilia Fargnoli, 4persona offesa nell'ambito del presente procedimento, medio tempore aveva assunto le funzioni di Presidente del Tribunale di Terni. — _Corte di Cassazione — penale, sez. 6, n. 35702/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., secondo cui la Cassazione, quando accoglie il ricorso avverso l'ordinanza di inammissibilità della richiesta, rinvia il giudizio di revisione ad altra corte d'appello, individuata secondo i criteri di cui all'art. 11 cod. proc. pen. (nella specie, si sarebbe dovuto trattare della Corte d'appello di Perugia). — _Corte costituzionale, n. 103/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Il passaggio da funzioni giudicanti a funzioni requirenti, e viceversa, non è consentito all'interno dello stesso distretto, né all'interno di altri distretti della stessa regione, né con riferimento al capoluogo del distretto di corte di appello determinato ai sensi dell'articolo 11 del codice di procedura penale in relazione al distretto nel quale il magistrato presta servizio all'atto del mutamento di funzioni. — _Corte costituzionale, n. 58/2022_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 8 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `ac569745b57e3167` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art8
+- art. 9 c.p.p. (Regole suppletive) — testo vigente, aggiornamento archivio n.d., versione `5c0b7e07bfe31df6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art9
+- art. 10 c.p.p. (Competenza per reati commessi all'estero) — testo vigente, aggiornamento archivio n.d., versione `119ecbede914b149` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art10
+- art. 11 c.p.p. (Competenza per i procedimenti riguardanti i magistrati) — testo vigente, aggiornamento archivio n.d., versione `50ad386d89686275` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11
+- art. 11-bis c.p.p. (Competenza per i procedimenti riguardanti i magistrati della Direzione nazionale antimafia) — testo vigente, aggiornamento archivio n.d., versione `feb6d86a6554921b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11bis
+- art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
+- Corte di Cassazione — penale, sez. 2, n. 39097/2026 (testo integrale) — versione `8950b473bc5c0d43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239097S&rows=1&wt=json
+- Corte costituzionale, n. 66/2025 (testo integrale) — versione `cc1:bdb266ab1682` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/66
+- Corte di Cassazione — penale, sez. 6, n. 36696/2026 (testo integrale) — versione `43a82680a732035d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636696S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 35702/2026 (testo integrale) — versione `ac7f52f81e2b22c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026635702O&rows=1&wt=json
+- Corte costituzionale, n. 103/2023 (testo integrale) — versione `cc1:80e7df25a092` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/103
+- Corte costituzionale, n. 58/2022 (testo integrale) — versione `cc1:7579dbde0c9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/58
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

@@ -1,0 +1,73 @@
+# Estinzione del processo (sospensione e dell'estinzione del processo)
+
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: estinzione dell'esecuzione · rinuncia agli atti esecutivi · inattività delle parti · omessa pubblicità sul portale
+- «Ho pagato il creditore e voglio che la procedura sulla casa si chiuda.»
+- «Il creditore non ha pubblicato l'avviso di vendita sul portale: cosa succede?»
+- «Nessuno si è presentato all'udienza dell'esecuzione.»
+
+## Presupposti
+- Il processo si estingue se, prima dell'aggiudicazione o dell'assegnazione, il creditore pignorante e quelli intervenuti muniti di titolo esecutivo rinunciano agli atti. — _art. 629 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Dopo la vendita il processo si estingue se rinunciano agli atti tutti i creditori concorrenti. — _art. 629 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la pubblicazione sul portale delle vendite pubbliche non è effettuata nel termine stabilito dal giudice per causa imputabile al creditore pignorante o al creditore intervenuto munito di titolo esecutivo, il giudice dichiara con ordinanza l'estinzione del processo esecutivo e si applicano le disposizioni di cui all'articolo 630, secondo e terzo comma. — _art. 631-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Con l'ordinanza che pronuncia l'estinzione è disposta sempre la cancellazione della trascrizione del pignoramento. — _art. 632 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- La disposizione di cui al presente articolo non si applica quando la pubblicità sul portale non è stata effettuata perché i sistemi informatici del dominio giustizia non sono funzionanti, a condizione che tale circostanza sia attestata a norma dell'articolo 161-quater delle disposizioni per l'attuazione del presente codice . 148. — _art. 631-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- Se nel corso del processo esecutivo nessuna delle parti si presenta all'udienza , fatta eccezione per quella in cui ha luogo la vendita, , il giudice dell'esecuzione fissa una udienza successiva di cui il cancelliere dà comunicazione alle parti. 115 116 Se nessuna delle parti si presenta alla nuova udienza, il giudice dichiara con ordinanza l'estinzione del processo esecutivo. — _art. 631 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Con la medesima ordinanza il giudice dell'esecuzione provvede alla liquidazione delle spese sostenute dalle parti, se richiesto, e alla liquidazione dei compensi spettanti all'eventuale delegato ai sensi dell'articolo 591- bis . Se l'estinzione del processo esecutivo si verifica prima dell'aggiudicazione o dell'assegnazione, essa rende inefficaci gli atti compiuti; se avviene dopo l'aggiudicazione o l'assegnazione, la somma ricavata è consegnata al debitore. — _art. 632 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Non fondato è il primo motivo.Va riaffermato il principio generale secondo cui, nel processoesecutivo, le parti hanno la piena disponibilità dell’an della procedura— potendo ad essa rinunciare o desistere ai sensi dell’art. 629 c.p.c. —, ma non dispongono del quomodo, ossia delle forme, dei ritmi e dellescansioni temporali del processo, la cui direzione è riservata in viaesclusiva al potere ordinatorio e di governo del giudice dell’esecuzione(artt. — _Corte di Cassazione — civile, sez. 3, n. 27675/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ., ove si versi in ipotesi diestinzione tipica, cioè espressamente preveduta dal legislatore, pur sottodenominazioni non sempre omogenee (estinzione per rinuncia ai sensidell’art. 629 cod. proc. civ.; per inattività delle parti ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 17397/2026_ (passaggio letto nel testo integrale della pronuncia)
+- in relazioneagli artt. 629 e 630 cod. proc. civ. per avere, il giudice di secondogrado, ritenuto che il provvedimento di estinzione del giudicedell’esecuzione del Tribunale di Savona sia stato emesso ai sensidell’art. — _Corte di Cassazione — civile, sez. 3, n. 9319/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 629 cod. proc. civ., in relazione agli artt. — _Corte costituzionale, n. 195/1981_ (passaggio letto nel testo integrale della pronuncia)
+- 2294/2023, rigettò l’opposizione inpunto di legittimazione della procedente e la dichiarò inammissibilequanto alla reiezione dell’istanza di estinzione, reputato da esperire ilrimedio di cui all’art. 630 c.p.c., ponendo le spese di liteintegralmente a carico dell’opponente.3. — _Corte di Cassazione — civile, sez. 3, n. 28681/2026_ (passaggio letto nel testo integrale della pronuncia)
+- della Corte d’appello di Napoli, che avevarigettato l’appello proposto contro la sentenza del Tribunale di SantaMaria Capua Vetere resa sul reclamo ex art. 630 c.p.c. concernentel’estinzione della procedura esecutiva R.G.E. — _Corte di Cassazione — civile, sez. 3, n. 28021/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 629 c.p.c. (Rinuncia) — testo vigente, aggiornamento archivio n.d., versione `aec6c7069e55d954` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art629
+- art. 630 c.p.c. (Inattività delle parti) — testo vigente, aggiornamento archivio n.d., versione `8c6279b3cd146441` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art630
+- art. 631 c.p.c. (Mancata comparizione all'udienza) — testo vigente, aggiornamento archivio n.d., versione `e9cdb5f004e92727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art631
+- art. 631-bis c.p.c. (Omessa pubblicità sul portale delle vendite pubbliche) — testo vigente, aggiornamento archivio n.d., versione `5f45a7a84aa313a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art631bis
+- art. 632 c.p.c. (Effetti dell'estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `319980441931ab19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art632
+- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
+- Corte di Cassazione — civile, sez. 3, n. 27675/2026 (testo integrale) — versione `b0c2d1b20cb2c25b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327675S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 17397/2026 (testo integrale) — versione `9d712c518254e403` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317397O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 9319/2026 (testo integrale) — versione `8c24cb6005ce3f31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309319O&rows=1&wt=json
+- Corte costituzionale, n. 195/1981 (testo integrale) — versione `cc1:53026c783660` — https://www.cortecostituzionale.it/scheda-pronuncia/1981/195
+- Corte di Cassazione — civile, sez. 3, n. 28681/2026 (testo integrale) — versione `85b15a40864e60cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328681O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28021/2026 (testo integrale) — versione `1a0055631170477d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328021O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

@@ -1,14 +1,22 @@
 # Impugnazione del licenziamento
 
-- ID: `ist-licenziamento` · materia: lavoro · revisione 8 · ultimo controllo 24/11/2026 05:39
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-licenziamento` · materia: lavoro · revisione 11 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: impugnazione del licenziamento · licenziamento illegittimo · licenziamento per giusta causa · licenziamento per giustificato motivo · reintegrazione nel posto di lavoro
+- «Mi hanno licenziato ieri con una lettera e non capisco il motivo.»
+- «L'azienda mi ha licenziato dicendo che il mio posto è stato soppresso.»
+- «Sono stata licenziata dopo aver comunicato di essere incinta.»
+
 ## Presupposti
 - Il tentativo di conciliazione è facoltativo: chi intende agire «può promuovere» il tentativo previsto dall'art. 410 c.p.c.; mediazione e negoziazione assistita non sono condizioni di procedibilità per queste controversie. — _art. 410 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Per i lavoratori soggetti al d.lgs. 23/2015 il datore può offrire, entro i termini dell'impugnazione stragiudiziale e in una sede protetta, una somma esente pari a una mensilità per anno di servizio (da tre a ventisette); l'accettazione estingue il rapporto e vale come rinuncia all'impugnazione. — _art. 6 d.lgs. 23/2015_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
+- Se arriva il ricorso, la memoria difensiva va depositata almeno dieci giorni prima dell'udienza, con tutte le eccezioni e le prove a pena di decadenza. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ai termini a pena di decadenza non si applicano le norme sull'interruzione della prescrizione né, salvo diversa disposizione, quelle sulla sospensione. — _art. 2964 c.c._ (ancora letterale trovata nel testo vigente)
@@ -19,11 +27,13 @@
 
 ## Rimedi e forme
 - Ricorso al Tribunale in funzione di giudice del lavoro nel rito del lavoro per l'accertamento dell'illegittimità del licenziamento e la tutela prevista. — _art. 414 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'impugnazione stragiudiziale è efficace se fatta entro sessanta giorni dalla comunicazione scritta del licenziamento, e perde efficacia se entro i successivi centottanta giorni il lavoratore non deposita il ricorso o non chiede il tentativo di conciliazione o l'arbitrato. — _art. 6 l. 604/1966_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Sulle controversie di lavoro decide il tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -37,6 +47,8 @@
 ## Documenti e dati da verificare
 - codici fiscali e PEC delle parti (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - retribuzione utile ai fini del TFR (busta paga) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- data di assunzione e dimensioni dell'azienda (regime di tutela) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- motivo del licenziamento (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
@@ -49,9 +61,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 2.- Il giudice rimettente espone di essere investito di un ricorso ex art. 414 del codice di procedura civile proposto da una dipendente a tempo indeterminato dell'Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia con qualifica di assistente amministrativo inquadrata nel livello C e addetta al servizio UOC risorse umane ufficio rilevazione presenze, la quale aveva esposto di aver prestato la propria attività lavorativa in stabile divers — _Corte costituzionale, n. 186/2023_ (passaggio letto nel testo integrale della pronuncia)
 - A tal fine ha dedotto di aver promosso, con ricorso ex art. 414 cod. proc. civ., depositato innanzi al Tribunale di Lucca il 7 gennaio 2022 - data di decorrenza delle rassegnate dimissioni - e notificato alla Banca Monte dei Paschi di Siena spa il 17 gennaio 2022, alle ore 14,45, un giudizio di cognizione ordinaria, avente ad oggetto l'accertamento che egli non stesse svolgendo alcuna attività in contrasto con il patto di non — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
 
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- 104/2020, si applica una disciplina in deroga a quella ordinaria (prevista dall’art. 18, comma 10, della legge n. 300/1970) e che il legislatore ha precisato che “il rapporto di lavoro si intende ripristinato senza soluzione di continuità, senza oneri né sanzioni per il datore di lavoro”, il datore di lavoro tenuto a versare al Fondo di Tesoreria la contribuzione afferente ai periodi pregressi (ossia le quote di TFR maturate dalla data del licenziamento alla data del — _INPS, messaggio n. 528 del 05/02/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+
 ## Strumenti del software
 - Regola di Lex «impugnazione_licenziamento»
 - Ricorso per impugnazione del licenziamento e reintegrazione — `/template-atti?scheda=LAV_003`
+- Regola di Lex «difesa_datore_lavoro»
 - Procedura guidata: Impugnazione del licenziamento — `/legal-skills/percorsi?percorso=impugnazione_licenziamento`
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
@@ -65,7 +81,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 441-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 441-bis c.p.c. (Controversie in materia di licenziamento) — testo vigente, aggiornamento archivio n.d., versione `a3b138c9e66d77de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art441bis
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 6 d.lgs. 23/2015 (Offerta di conciliazione) — testo vigente, aggiornamento archivio 13/02/2026, versione `5ac9cbf97e164db4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-03-04;23~art6
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 2964 c.c. (Inapplicabilità di regole della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `69c1057339253ee7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2964
 - art. 32 l. 183/2010 (Decadenze e disposizioni in materia di contratto di lavoro a tempo determinato) — testo vigente, aggiornamento archivio 10/10/2025, versione `b2b61406eb4fe21e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2010-11-04;183~art32
@@ -85,6 +102,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 200/2023 (testo integrale) — versione `cc1:a1d80e45f7aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/200
 - Corte costituzionale, n. 186/2023 (testo integrale) — versione `cc1:a9c01c2c2a64` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/186
 - Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
+- INPS, messaggio n. 528 del 05/02/2021 (documento di prassi) — versione `fbf9c95dc620166f` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2021.02.messaggio-numero-528-del-05-02-2021_11616.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -95,3 +113,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:INPS|Messaggio 528/2021
+- r10 · 25/11/2026 12:44 · fonti cambiate: norma:dlgs23:6
+- r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

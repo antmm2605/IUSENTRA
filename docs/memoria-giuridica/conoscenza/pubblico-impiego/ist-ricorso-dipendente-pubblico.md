@@ -1,9 +1,15 @@
 # Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
 
-- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 11 · ultimo controllo 24/11/2026 05:39
+- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 14 · ultimo controllo 25/11/2026 12:51
 - Stato: verificata · fonti dirette: 44 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per la condanna dell'amministrazione al pagamento delle differenze; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: ricorso del dipendente pubblico · pubblico impiego privatizzato · controversie di lavoro con la PA · ricorso al giudice del lavoro
+- «Sono un dipendente comunale e non mi hanno pagato le indennità.»
+- «Sono docente precaria e vorrei le differenze di stipendio dal Ministero.»
+- «Mi hanno escluso da una progressione di carriera nell'ente in cui lavoro.»
 
 ## Presupposti
 - Accessori: per i crediti retributivi dei dipendenti pubblici non si cumulano interessi e rivalutazione; si riconosce la maggior somma fra i due, perché l'importo degli interessi è portato in detrazione dal maggior danno da svalutazione (regola estesa agli emolumenti dei dipendenti pubblici). — _art. 22 l. 724/1994; art. 16 l. 412/1991_ (ancora letterale trovata nel testo vigente)
@@ -11,7 +17,6 @@
 - Restano al giudice amministrativo le controversie sulle procedure concorsuali per l'assunzione e quelle del personale in regime di diritto pubblico (magistrati, avvocati dello Stato, militari, forze di polizia, personale diplomatico, professori universitari e gli altri dell'art. 3). — _art. 63 d.lgs. 165/2001_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- Per i dipendenti pubblici non si usa il foro dell'azienda (art. 413, secondo comma): vale l'ufficio di assegnazione. — _art. 413 c.p.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola; art. 413 c.p.c.: atto dedotto dalle norme citate dalla stessa regola)
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Difetto di giurisdizione del giudice ordinario: verso la pubblica amministrazione è rilevato, anche d'ufficio, in qualunque stato e grado del processo; verso il giudice amministrativo o i giudici speciali è rilevato anche d'ufficio nel giudizio di primo grado e, nei giudizi di impugnazione, solo se oggetto di specifico motivo. Testo in vigore per i procedimenti instaurati dopo il 28/02/2023. — _art. 37 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -76,12 +81,15 @@
 - 9,codice del processo amministrativo- l’eccezione di difetto di giurisdizione delgiudice amministrativo, essendosi sul punto ormai formato il giudicato.D’altronde, questa Corte afferma, ormai con consolidato orientamento,che nel processo amministrativo, ove il difetto di giurisdizione non sia statoeccepito in primo grado né sia stato oggetto di specifico motivo di appello,deve ritenersi maturato, sul punto, il giudicato implicito, stante lapreclusione di cui all'art. 9 c.p.a., che regola la deduzione delle questioni digiurisdizione nell'ambito delle specifiche norme processuali che strutturanoil rito del relativo plesso giurisdizionale (Sez. U, 20 novembre 2020, n.26497; 2 maggio 2018, n. — _Corte di Cassazione — civile, sez. U, n. 22195/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a dioperaio, livello II, mansione ‘aggiustatetti’, CCNL EdiliIndustria”; allegava, altresì, che “aveva l’ordine di eseguire lapropria prestazione per la Sicurtetto/Triservice, nonché per altreaziende collegate (MM76, Tri.service srl), con sede operativa inCamaiore, Capezzano Pianore, via del Commercio, 21, di tal chela competenza per territorio ex art. 413 c.p.c. deve essereindividuata nel Tribunale di Lucca, in quanto nella relativacircoscrizione si trova una dipendenza dell’azienda (Viareggio,via Volta 54 e anche altra, sempre utilizzata come sedeoperativa per le riunioni, in Camaiore, Capezzano Pianore, viadel Commercio, 21)”;in accoglimento del ricorso, il Tribunale adito ingiungeva allaTriservice s.r. — _Corte di Cassazione — civile, sez. L, n. 28948/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 42 c.p.c., deducendo duemotivi: (I) violazione dell'art. 413 c.p.c., per avere il Tribunaleomesso di fare riferimento alla sede di effettivo svolgimentodell'attività sociale, in luogo della mera sede legale formale; (II)violazione dell'art. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la sede di Milano; che la documentazione prodotta (visuracamerale del Pubblico registro delle imprese, lettere di impegnodi assunzione, lettera di assunzione, lettera di contestazione diaddebito disciplinare e lettera di licenziamento) dimostravanoche la società aveva a Milano la sede legale, criterio (tra i foriterritoriali concorrenti di cui all’art. 413 c.p.c.) utilizzato perindividuare il giudice competente.2. — _Corte di Cassazione — civile, sez. L, n. 28345/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tuttavia, rimarca la difesa dello Stato, lo stesso rimettente ravvisa un vuoto di tutela anche nel caso in cui il soggetto che invoca la misura cautelare, pur essendo a conoscenza della pendenza del giudizio di merito continente, intenda, cionondimeno, avvalersi di un foro territoriale alternativo, nella specie ai sensi dell'art. 413 cod. proc. civ. Ad avviso dell'Avvocatura generale dello Stato, la questione di legittimità costituzionale non potrebbe essere indifferentemente basata su entrambe le indicate prospettazioni del fatto processuale. — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
-- sul procedimento di conciliazione innanzi alla relativa commissione individuata secondo i criteri di cui all'art. 413 cod. proc. civ.; dall'altra, ha dettato un'articolata disciplina per la risoluzione della controversia innanzi al collegio arbitrale, intervenendo sugli artt. — _Corte costituzionale, n. 212/2020_ (passaggio letto nel testo integrale della pronuncia)
-- appartiene in primo grado al tribunale in funzione di giudice del lavoro, ai sensi dell'art. 413 cod. proc. civ. come modificato dall'art. — _Corte costituzionale, n. 66/2002_ (passaggio letto nel testo integrale della pronuncia)
+- 11 delle preleggi e dell’art. 45 del d.lgs. n. 165/2001 ”: anche laddove si ritenesse la natura retributiva dell’IFR, ciò non consentirebbe di applicare il parametro di cui all’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6266/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 360 c.p.c., violazione/falsa applicazione dell’art.37 c.p.c., e dell’art. 63, comma 4, del d.lgs. n.165/2001.La statuizione in punto di giurisdizione è censurata nel merito inquanto basata sull’erroneo presupposto dell’intervenutaapprovazione della graduatoria, poggiato su un apparatoargomentativo «confuso, apparente ed insufficiente».Si insiste, inoltre, sull’assunto, mutuato da Cass. — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Rispetto al tema del contratto collettivo applicabile, varicordato che l’art. 63 del d.lgs. n. 165 del 2001 consente didenunciare direttamente nel giudizio di cassazione laNum ero registro generale 23336/2022 v9/i2o02l6azione o la falsa applicazione dei contratti cDoaltlae tptuivbib licazione 10/11/2026nazionali del pubblico impiego privatizzato, il che implica chela Corte possa conoscere le ques — _Corte di Cassazione — civile, sez. L, n. 28818/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 23 e ripresa nell’art. 63, comma 2,d.lgs. n. 165 del 2001, modificato dal d.lgs. — _Corte di Cassazione — civile, sez. L, n. 28820/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo il ricorrente, infatti, tale parametro sarebbe rappresentato dalla «ultima retribuzione di riferimento per il calcolo del trattamento di fine rapporto», come testualmente prescritto dall'art. 63, comma 2, terzo periodo, del d.lgs. n. 165 del 2001, da determinarsi sulla base dell'art. — _Corte costituzionale, n. 144/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Nel caso in esame - avuto riguardo a quanto previsto dall'art. 63, comma 1, del d.lgs. n. 165 del 2001, che assegna alla cognizione del giudice ordinario le controversie aventi ad oggetto il conferimento e la revoca dell'incarico dirigenziale - non può ritenersi implausibile la motivazione con cui il giudice ordinario ha ritenuto la sua giurisdizione anche in relazione alle controversie risarcitorie connesse all'accertamento della illegittimità del — _Corte costituzionale, n. 81/2010_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «pi_differenze_retributive»
@@ -94,7 +102,11 @@
 - Contributo unificato e spese — `/strumenti-legali/`
 
 ## Limiti e lacune dichiarate
-- Questione della regola pi_ricostruzione_carriera non riportata (senza norma citata): «Consiglio operativo: regime dei docenti immessi in ruolo prima dell'a.s. 2023/2024 e decorrenza della prescrizione: verificare l'orientament»
+- Sezioni senza fonte: Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Avvertenza della regola pi_differenze_retributive non riportata (cita art. 413 senza l'atto e il contesto della regola non basta a stabilirlo): «Per i dipendenti pubblici non si usa il foro dell'azienda (art. 413, secondo comma): vale l'ufficio di assegnazione.»
+- Avvertenza della regola pi_ricostruzione_carriera non riportata (senza norma citata): «Giurisprudenza letta — Cass. n. 31149/2019, principio riportato da Cass., sez. 6-L, n. 37650/2022 (dep. 23/12/2022): per i docenti a termine»
+- Avvertenza della regola pi_ricostruzione_carriera non riportata (senza norma citata): «Prescrizione — Cass., sez. lav., n. 15840/2024 (dep. 06/06/2024): l'anzianità di servizio non è un diritto autonomo e può essere accertata s»
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026.
 - Art. 37 c.p.c.: il testo citato è quello del d.lgs. 149/2022 (procedimenti instaurati dopo il 28/02/2023). Per i procedimenti pendenti a quella data vale il testo anteriore, registrato fra le fonti (vigente al 17/10/2022): il difetto di giurisdizione verso la pubblica amministrazione o i giudici speciali è rilevato, anche d'ufficio, «in qualunque stato e grado del processo», senza la regola dello specifico motivo. I limiti posti dalla giurisprudenza a quel testo (giudicato implicito) sono fra le questioni interpretative, dalle pronunce lette.
 
 ## Fonti con versione
@@ -104,7 +116,7 @@
 - art. 22 l. 724/1994 (Disposizioni in materia di trattamenti economici (comma 36: divieto di cumulo)) — testo vigente, aggiornamento archivio 23/11/2026, versione `726196f223d51bd9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1994-12-23;724~art22
 - art. 16 l. 412/1991 (Disposizioni varie in materia previdenziale (comma 6: interessi e rivalutazione)) — testo vigente, aggiornamento archivio 23/11/2026, versione `4865fcf12899e02e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1991-12-30;412~art16
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 37 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `510bf49202afe7a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37!vig=2022-10-17
 - art. 37 c.p.c. (Difetto di giurisdizione) — testo vigente, aggiornamento archivio n.d., versione `f1bb0e5c6533e2d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37
@@ -137,12 +149,12 @@
 - Corte di Cassazione — civile, sez. 5, n. 21012/2026 (testo integrale) — versione `65ab8c3bc5236d45` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521012O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 13227/2026 (testo integrale) — versione `56fefd9600480714` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L13227O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 22195/2026 (testo integrale) — versione `b4489cacc7ec4431` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U22195O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28948/2026 (testo integrale) — versione `bb491cf7c19b0fb3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28948O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28345/2026 (testo integrale) — versione `2d057bb66b43778f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28345O&rows=1&wt=json
-- Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
-- Corte costituzionale, n. 212/2020 (testo integrale) — versione `cc1:646cd827e06c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/212
-- Corte costituzionale, n. 66/2002 (testo integrale) — versione `cc1:a7ce4ecb946c` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/66
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 6266/2026 (testo integrale) — versione `e4faae5ed7e8f03a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202506292&nomeFile=202606266_11.html&subDir=Provvedimenti
+- Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28818/2026 (testo integrale) — versione `2e0b4fcc45b066af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28818S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28820/2026 (testo integrale) — versione `b47884f968bc2a89` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28820S&rows=1&wt=json
+- Corte costituzionale, n. 144/2025 (testo integrale) — versione `cc1:815d58e197fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/144
+- Corte costituzionale, n. 81/2010 (testo integrale) — versione `cc1:bee9b5f108b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/81
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -156,3 +168,6 @@
 - r9 · 24/11/2026 04:27 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|3384
+- r12 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, pronuncia:CdS GIURISDIZIONALE - ROMA|202606266/2026, pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte c
+- r13 · 25/11/2026 12:44 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|3384
+- r14 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

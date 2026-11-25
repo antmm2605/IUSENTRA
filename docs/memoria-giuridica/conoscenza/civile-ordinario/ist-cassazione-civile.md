@@ -1,15 +1,23 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 4 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: ricorso per cassazione · impugnazione in Cassazione · motivi di ricorso · violazione di legge · terzo grado
+- «La Corte d'appello ha confermato la condanna e ritengo che abbia applicato male la legge.»
+- «La sentenza d'appello non ha esaminato un fatto decisivo della mia causa.»
+- «Abbiamo perso in appello: si può andare ancora avanti?»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Quando la pronuncia di appello conferma la decisione di primo grado per le stesse ragioni, inerenti ai medesimi fatti, poste a base della decisione impugnata, il ricorso per cassazione può essere proposto esclusivamente per i motivi di cui al primo comma, numeri 1), 2), 3) e 4). — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il ricorso è diretto alla corte e sottoscritto, a pena d'inammissibilità, da un avvocato iscritto nell'apposito albo, munito di procura speciale. — _art. 365 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. 173 Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. 173. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Questa disposizione non si applica quando la parte contumace dimostra di non aver avuto conoscenza del processo per nullità della citazione o della notificazione di essa, e per nullità della notificazione degli atti di cui all'articolo 292. — _art. 327 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Termine breve: sessanta giorni dalla notificazione della sentenza; senza notificazione, sei mesi dalla pubblicazione. — _art. 325 c.p.c.; art. 327 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -22,7 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il ricorso si deposita, a pena di improcedibilità, entro venti giorni dall'ultima notificazione. — _art. 369 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Le sentenze pronunciate in grado d'appello o in unico grado possono essere impugnate con ricorso per cassazione: 1) per motivi attinenti alla giurisdizione; 2) per violazione delle norme sulla competenza, quando non è prescritto il regolamento di competenza; 3) per violazione o falsa applicazione di norme di diritto e dei contratti e accordi collettivi nazionali di lavoro; 4) per nullità della sentenza o del procedimento; 5) per omesso esame circa un fatto decisivo per il giudizio che è stato oggetto di discussione tra le parti. Può inoltre essere impugnata con ricorso per cassazione una sentenza appellabile del tribunale, se le parti sono d'accordo per omettere l'appello; ma in tale caso l'impugnazione può proporsi soltanto a norma del primo comma, n. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -33,22 +41,24 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - difensore cassazionista e procura speciale (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- ione documentale,assumendo che essa fosse funzionale a supportare un’eccezione di nullità,suscettibile di essere sollevata in ogni stato e grado del giudizio.Preliminarmente all'esame dei motivi di ricorso va esaminata la questionerelativa all’ammissibilità della procura.Come è noto, la procura per il ricorso in cassazione deve avere, ai sensidell'art. 365 cod. proc. civ., carattere speciale, dovendo riguardare ilparticolare giudizio di legittimità sulla base di una specifica valutazionedella sentenza da impugnare.Questa Corte ha affermato in ambito di processo telematico che l'ipotesi,ex art. — _Corte di Cassazione — civile, sez. 1, n. 28832/2026_ (passaggio letto nel testo integrale della pronuncia)
+- rato inammissibile perché la procura, ancorché apposta a margine dell'atto di ricorso - sia pure mediante un timbro (utilizzato anche per la condizione di non vedente del difensore) con legenda non espressamente riferita al giudizio di cassazione --, non sarebbe stata individuabile come procura speciale per il giudizio di cassazione, ai sensi dell'art. 365 cod. proc. civ., adottando così un criterio di giudizio, secondo il ricorrente, palesemente erroneo e smentito dalla successiva giurisprudenza delle sezioni unite della stessa Corte; che per di più la Corte decidente, con la medesima pronuncia, ha condannato il difensore alle spese del giudizio; che la sentenza in questione recava nell'intestazione il nome di sol — _Corte costituzionale, n. 359/1999_ (passaggio letto nel testo integrale della pronuncia)
+- Il procedimento davanti alle sezioni unite è regolato dalle norme del Libro II, Titolo III, Capo III del codice di procedura civile, che disciplinano, tra l'altro, la forma ed il contenuto del ricorso (art. 366 cod. proc. civ.), la possibilità per la controparte di presentare il controricorso (art. — _Corte costituzionale, n. 403/1999_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- B) si evidenzia anche il mancato rispetto del termine dicui agli artt. 325, 326 e 327 c.p.c.Infatti, ove anche si voglia sostenere che sia applicabile il terminelungo di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ata di pubblicazione della sentenzae quella della notificazione del ricorso per cassazione (qualeemerge dalla relata di notificazione dello stesso) assicuracomunque lo scopo, cui tende la norma citata, di consentire algiudice dell’impugnazione, sin dal momento del deposito delricorso, di accertarne la tempestività in relazione al termine di cuiall’art. 325, comma 2°, c.p.c. (Cass. — _Corte di Cassazione — civile, sez. 1, n. 28268/2026_ (passaggio letto nel testo integrale della pronuncia)
-- che la sentenza impugnata è stata notificata, ma non ha prodotto lacopia della stessa munita delle relazioni di notificazione, in tal modoimpedendo alla Corte la verifica della tempestività dell’impugnazione.Il termine di 60 giorni previsto dall’art. 325 c.p.c., in tale ipotesi, vaconteggiato a decorrere dalla data di pubblicazione della decisioneimpugnata, che nella specie è avvenuta il 26.2.2024. — _Corte di Cassazione — civile, sez. 2, n. 28276/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24 e 111 Cost., in quanto, nel caso di notifica effettuata a mezzo PEC, la previsione di un limite irragionevole alle notifiche, l'ultimo giorno utile per proporre appello, comporterebbe una grave limitazione del diritto di difesa del notificante giacché, «trovandosi a notificare l'ultimo giorno utile (ex art. 325 cod. proc. civ.) è costretto a farlo entro i limiti di cui all'art. — _Corte costituzionale, n. 75/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 1.2.- Circa la rilevanza della questione, il rimettente osserva che l'impugnazione proposta è una revocazione straordinaria per fatti successivi al giudicato, la cui ammissibilità è soggetta al rispetto del termine di trenta giorni di cui all'art. 325 cod. proc. civ., termine decorrente, ai sensi dell'art. — _Corte costituzionale, n. 93/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 123 delle disposizioni di attuazione del codice di procedura civile – la rimettente osserva che la sentenza civile ritualmente depositata, se notificata, diviene definitiva se non è impugnata nei trenta giorni dalla notifica ai sensi dell'art. 325 del codice di procedura civile ovvero, se non notificata, dopo la scadenza del termine di un anno dal deposito ai sensi del successivo art. — _Corte costituzionale, n. 74/2005_ (passaggio letto nel testo integrale della pronuncia)
+- (disposizione che ha trovato continuità normativanel nuovo art. 360, quarto comma, cod. proc. civ., introdotto dal d.lgs.n.149 del 2022), ai sensi del quale, in presenza di una doppia decisioneconforme in fatto, il ricorso per cassazione può essere propostoesclusivamente per i motivi di cui ai numeri 1), 2), 3) e 4) del primocomma dell'art. — _Corte di Cassazione — civile, sez. 3, n. 29676/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 111,comma 7, Cost., e non il ricorso ordinario ex art. 360 c.p.c., conconseguente inammissibilità del ricorso per mancato rispetto dellaforma a critica vincolata propria del ricorso straordinario.1.1. — _Corte di Cassazione — civile, sez. 2, n. 29539/2026_ (passaggio letto nel testo integrale della pronuncia)
+- rio e dellagiurisprudenza della Corte EDU, offrendo una rappresentazione concisadell'intera vicenda giudiziaria, selezionando i profili di fatto e di diritto eponendo in luce le questioni giuridiche prospettate e non risolte, o risolte inmaniera non condivisa, ordinate per motivi distinti in base alle tipologie divizi, tassativamente previste dall'art. 360 c.p.c. Tuttavia, è inammissibilesolo il ricorso che non ponga la Corte in condizione di comprendere i punticriticati della pronuncia e gli aspetti delle questioni su cui poggiano lecensure, senza costringerla ad un inammissibile vaglio tra considerazionitra loro inestricabilmente frammiste o prolisse, o ad una ricostruzioneautonoma, non di sua competenza — _Corte di Cassazione — civile, sez. 2, n. 29575/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Né - avverte il giudice a quo - la ravvisata irragionevolezza potrebbe essere eliminata in via interpretativa, ritenendo che la sezione civile debba operare il suo sindacato applicando le regole processuali civili di cui all'art. 360 del codice di procedura civile. — _Corte costituzionale, n. 206/2026_ (passaggio letto nel testo integrale della pronuncia)
+- rterebbe la reviviscenza del sistema previgente nel quale la competenza a decidere sulla convalida o sulla proroga del trattenimento del richiedente protezione internazionale era attribuita alle sezioni specializzate, istituite presso i tribunali distrettuali, e le decisioni di primo grado erano impugnabili con ricorso per cassazione ai sensi dell'art. 360 del codice di procedura civile; che, in punto di non manifesta infondatezza, i giudici rimettenti osservano che le disposizioni censurate determinerebbero rilevanti incertezze applicative e si esporrebbero a dubbi di irragionevolezza sotto più profili. — _Corte costituzionale, n. 200/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 14) e, per l'altro, ha previsto che contro il decreto che decide sulla convalida, sulla proroga o sul riesame del trattenimento o delle misure alternative, è proponibile ricorso per cassazione ai sensi dell'art. 360 cod. proc. civ., secondo le modalità indicate all'art. — _Corte costituzionale, n. 193/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «civ_cassazione»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri.
 
 ## Fonti con versione
 - art. 360 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b70919a477b4f68f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360!vig=2022-10-17
@@ -63,15 +73,20 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
 - art. 369 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `3513a200994cd9dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art369!vig=2022-10-17
 - art. 369 c.p.c. (Deposito del ricorso) — testo vigente, aggiornamento archivio n.d., versione `01d49368ec3683d0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art369
-- Corte di Cassazione — civile, sez. 2, n. 28413/2026 (testo integrale) — versione `def30439bbd8966a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28268/2026 (testo integrale) — versione `3538f83c3f829d64` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128268O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28276/2026 (testo integrale) — versione `557bf2017798c6d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228276O&rows=1&wt=json
-- Corte costituzionale, n. 75/2019 (testo integrale) — versione `cc1:53780ec3a1d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/75
-- Corte costituzionale, n. 93/2018 (testo integrale) — versione `cc1:9db4452d56b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/93
-- Corte costituzionale, n. 74/2005 (testo integrale) — versione `cc1:fb0b759f00ec` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/74
+- Corte di Cassazione — civile, sez. 1, n. 28832/2026 (testo integrale) — versione `1276ffe12f6ce8cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128832O&rows=1&wt=json
+- Corte costituzionale, n. 359/1999 (testo integrale) — versione `cc1:9afc68264d0b` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/359
+- Corte costituzionale, n. 403/1999 (testo integrale) — versione `cc1:d5fab5519b96` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/403
+- Corte di Cassazione — civile, sez. 3, n. 29676/2026 (testo integrale) — versione `a54bb8daad9bfb5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329676O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 29539/2026 (testo integrale) — versione `a0003aeba9f28062` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229539O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 29575/2026 (testo integrale) — versione `a1ac1072b1226ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229575S&rows=1&wt=json
+- Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
+- Corte costituzionale, n. 200/2026 (testo integrale) — versione `cc1:6866b43f7b1b` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/200
+- Corte costituzionale, n. 193/2026 (testo integrale) — versione `cc1:925021fab26d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/193
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:380bis
 - r3 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|359/1999, pronuncia:Corte costituzionale|403/1999, pronuncia:Corte di Cassazione — civile|28832/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|296
+- r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

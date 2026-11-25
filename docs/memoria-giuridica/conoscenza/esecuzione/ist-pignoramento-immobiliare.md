@@ -1,12 +1,19 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 3 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: pignoramento immobiliare · esecuzione immobiliare · vendita forzata dell'immobile · asta giudiziaria · istanza di vendita
+- «Il debitore non paga ma è proprietario di un appartamento.»
+- «Mi hanno notificato un pignoramento sulla casa: rischio l'asta?»
+- «Ho vinto la causa e l'unico bene del debitore è un terreno.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Il pignoramento immobiliare si esegue mediante notificazione al debitore e successiva trascrizione di un atto nel quale gli si indicano esattamente, con gli estremi richiesti dal codice civile per l'individuazione dell'immobile ipotecato, i beni e i diritti immobiliari che si intendono sottoporre a esecuzione, e gli si fa l'ingiunzione prevista nell'articolo 492. — _art. 555 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le attività previste nel comma precedente possono essere compiute anche dal creditore pignorante, al quale l'ufficiale giudiziario, se richiesto, deve consegnare gli atti di cui sopra. — _art. 555 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -21,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Con l'istanza di vendita il creditore deposita, entro il termine di efficacia del pignoramento, l'estratto del catasto e i certificati delle iscrizioni e trascrizioni dei venti anni anteriori, o il certificato notarile. — _art. 567 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -36,14 +43,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- 17 marzo 2020 prevede che: ‹‹Al fine dicontenere gli effetti negativi dell’emergenza epidemiologica da Covid-19, in tutto il territorio nazionale è sospesa, per la durata di sei mesia decorrere dalla data di entrata in vigore della legge di conversionedel presente decreto, ogni procedura esecutiva per il pignoramentoimmobiliare, di cui all’articolo 555 del codice di procedura civile, cheabbia ad oggetto l’abitazione principale del debitore››.Particolarità di tale sospensione è data dalla necessità di verificarela situazione contemplata dalla norma quale presupposto e, cioè, ilfatto che il bene staggito costituisca abitazione principale deldebitore, spettando il relativo potere di accertamento al giudicedell’esecuzione.La sosp — _Corte di Cassazione — civile, sez. 3, n. 13093/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 7; art.2645-bis c.c.), occasionalmente richiamati in altri settori dell’ordinamento(art. 555 c.p.c.; art. — _Corte di Cassazione — civile, sez. 1, n. 12863/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ., degli artt. 555 cod. proc. civ. e 2826 cod. — _Corte di Cassazione — civile, sez. 3, n. 2679/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 176, nella parte in cui prevede che «È inefficace ogni procedura esecutiva per il pignoramento immobiliare, di cui all'articolo 555 del codice di procedura civile, che abbia ad oggetto l'abitazione principale del debitore, effettuata dal 25 ottobre 2020 alla data di entrata in vigore della legge di conversione del presente decreto», ossia al 25 dicembre 2020. — _Corte costituzionale, n. 87/2022_ (passaggio letto nel testo integrale della pronuncia)
+- convertito, ha stabilito che, «[a]l fine di contenere gli effetti negativi dell'emergenza epidemiologica da COVID-19, in tutto il territorio nazionale è sospesa, per la durata di sei mesi a decorrere dalla data di entrata in vigore della legge di conversione del presente decreto, ogni procedura esecutiva per il pignoramento immobiliare, di cui all'articolo 555 del codice di procedura civile, che abbia ad oggetto l'abitazione principale del debitore». — _Corte costituzionale, n. 213/2021_ (passaggio letto nel testo integrale della pronuncia)
+- 18 del 2020, come convertito, che sospende in tutto il territorio nazionale «ogni procedura esecutiva per il pignoramento immobiliare, di cui all'articolo 555 del codice di procedura civile, che abbia ad oggetto l'abitazione principale del debitore», il rinnovo della delega non avrebbe potuto essere disposto prima di tale data, trattandosi di un atto esecutivo finalizzato alla liquidazione del bene. — _Corte costituzionale, n. 128/2021_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «es_pignoramento_immobiliare»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 
 ## Fonti con versione
 - art. 555 c.p.c. (Forma del pignoramento immobiliare) — testo vigente, aggiornamento archivio n.d., versione `c9fd4f7925e6b374` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art555
@@ -52,8 +64,17 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 567 c.p.c. (Istanza di vendita) — testo vigente, aggiornamento archivio n.d., versione `0382d2ce9338c49c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art567
 - art. 481 c.p.c. (Cessazione dell'efficacia del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `b51670fb94010269` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art481
 - art. 497 c.p.c. (Cessazione dell'efficacia del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0243d50b16d61f1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art497
+- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
+- Corte di Cassazione — civile, sez. 3, n. 13093/2026 (testo integrale) — versione `7c8ed46de39c5638` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313093O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 12863/2026 (testo integrale) — versione `5bf71aebbcac3c12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112863O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 2679/2026 (testo integrale) — versione `cba41a629a08d052` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302679O&rows=1&wt=json
+- Corte costituzionale, n. 87/2022 (testo integrale) — versione `cc1:2bb00af69685` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/87
+- Corte costituzionale, n. 213/2021 (testo integrale) — versione `cc1:6b1ccac4afa5` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/213
+- Corte costituzionale, n. 128/2021 (testo integrale) — versione `cc1:272770722cfd` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/128
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:26, pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|2679/2026
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

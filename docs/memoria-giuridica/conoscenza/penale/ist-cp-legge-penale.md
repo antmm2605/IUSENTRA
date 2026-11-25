@@ -1,0 +1,80 @@
+# Legge penale
+
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: principio di legalità · irretroattività della legge penale · successione di leggi penali · abolitio criminis
+- «Sono imputato per un fatto che nel frattempo la legge non punisce più: cosa succede al processo?»
+- «La pena per il mio reato è cambiata dopo il fatto: quale legge mi si applica?»
+
+## Presupposti
+- CODICE PENALE Art. 1 . (Reati e pene: disposizione espressa di legge) Nessuno può essere punito per un fatto che non sia espressamente preveduto come reato dalla legge, né con pene che non siano da essa stabilite. — _art. 1 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nessuno può essere punito per un fatto che, secondo la legge del tempo in cui fu commesso, non costituiva reato. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nuove disposizioni che prevedono reati possono essere introdotte nell'ordinamento solo se modificano il codice penale ovvero sono inserite in leggi che disciplinano in modo organico la materia. — _art. 3-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Agli effetti della legge penale, sono considerati cittadini italiani i cittadini delle colonie, i sudditi coloniali, gli appartenenti per origine o per elezione ai luoghi soggetti alla sovranità dello Stato e gli apolidi residenti nel territorio dello Stato. — _art. 4 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nessuno può invocare a propria scusa l'ignoranza della legge penale. 109. — _art. 5 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Nessuno può essere punito per un fatto che, secondo una legge posteriore, non costituisce reato; e, se vi è stata condanna, ne cessano l'esecuzione e gli effetti penali. Se vi è stata condanna a pena detentiva e la legge posteriore prevede esclusivamente la pena pecuniaria, la pena detentiva inflitta si converte immediatamente nella corrispondente pena pecuniaria, ai sensi dell'articolo 135 . Se la legge del tempo in cui fu commesso il reato e le posteriori sono diverse, si applica quella le cui disposizioni sono più favorevoli al reo, salvo che sia stata pronunciata sentenza irrevocabile. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di leggi eccezionali o temporanee, non si applicano le disposizioni dei capoversi precedenti. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La legge penale italiana obbliga tutti coloro che, cittadini o stranieri, si trovano nel territorio dello Stato, salve le eccezioni stabilite dal diritto pubblico interno o dal diritto internazionale. — _art. 3 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le navi e gli aeromobili italiani sono considerati come territorio dello Stato, ovunque si trovino, salvo che siano soggetti, secondo il diritto internazionale, a una legge territoriale straniera. — _art. 4 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Non è ammessa l'estradizione del cittadino, salvo che sia espressamente consentita nelle convenzioni internazionali. — _art. 13 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Le disposizioni di questo articolo si applicano altresì nei casi di decadenza e di mancata ratifica di un decreto-legge e nel caso di un decreto-legge convertito in legge con emendamenti. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ogni qual volta la legge penale stabilisce un termine per il verificarsi di un effetto giuridico, il giorno della decorrenza non è computato nel termine. — _art. 14 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Il reato si considera commesso nel territorio dello Stato, quando l'azione o l'omissione, che lo costituisce, è ivi avvenuta in tutto o in parte, ovvero si è ivi verificato l'evento che è la conseguenza dell'azione od omissione. — _art. 6 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Alla sentenza penale straniera pronunciata per un delitto può essere dato riconoscimento: 1° per stabilire la recidiva o un altro effetto penale della condanna, ovvero per dichiarare l'abitualità o la professionalità nel reato o la tendenza a delinquere; 2° quando la condanna importerebbe, secondo la legge italiana, una pena accessoria; 3° quando, secondo la legge italiana, si dovrebbe sottoporre la persona condannata o prosciolta, che si trova nel territorio dello Stato, a misure di sicurezza personali; 4° quando la sentenza straniera porta condanna alle restituzioni o al risarcimento del danno, ovvero deve, comunque, esser fatta valere in giudizio nel territorio dello Stato, agli effetti delle restituzioni o del risarcimento del danno, o ad altri effetti civili. — _art. 12 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+_Sezione mancante: nessun punto su competenza o rito verificato._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 6886); che, ad avviso del giudice a quo, le questioni sarebbero rilevanti poiché, in caso di loro accoglimento, pur restando fermo per l'imputato l'originario regime di non punibilità ai sensi dell'art. 2 cod. pen., la pronuncia di illegittimità costituzionale della norma di favore inciderebbe sulla motivazione della sentenza assolutoria e sulla formula del proscioglimento; che, ritenendo esclusa, anche alla luce della richiamata giurisprudenza, la possibilità di un'interpretazione costituzionalmente orientata, il Collegio rimettente ravvisa la non manifesta — _Corte costituzionale, n. 162/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 11 delle preleggi e dell'art. 2 cod. pen.». — _Corte costituzionale, n. 73/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 1 c.p. (Reati e pene: disposizione espressa di legge) — testo vigente, aggiornamento archivio n.d., versione `63edadb4a8329717` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art1
+- art. 2 c.p. (Successione di leggi penali) — testo vigente, aggiornamento archivio n.d., versione `548217958b8fb842` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art2
+- art. 3 c.p. (Obbligatorietà della legge penale) — testo vigente, aggiornamento archivio n.d., versione `61e5853ac632e805` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art3
+- art. 3-bis c.p. (Principio della riserva di codice) — testo vigente, aggiornamento archivio n.d., versione `f9779f9aedf0ea4c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art3bis
+- art. 4 c.p. (Cittadino italiano. Territorio dello Stato) — testo vigente, aggiornamento archivio n.d., versione `69ffc0bee126c5c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art4
+- art. 5 c.p. (Ignoranza della legge penale) — testo vigente, aggiornamento archivio n.d., versione `06b81174bda1d609` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art5
+- art. 6 c.p. (Reati commessi nel territorio dello Stato) — testo vigente, aggiornamento archivio n.d., versione `baaa43d84be2d031` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art6
+- art. 7 c.p. (Reati commessi all'estero) — testo vigente, aggiornamento archivio n.d., versione `d9f263cf23f8ba2f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art7
+- art. 8 c.p. (Delitto politico commesso all'estero) — testo vigente, aggiornamento archivio n.d., versione `1ff3410a46e46a4b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art8
+- art. 9 c.p. (Delitto comune del cittadino all'estero) — testo vigente, aggiornamento archivio n.d., versione `97636ae42efbc0eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art9
+- art. 10 c.p. (Delitto comune dello straniero all'estero) — testo vigente, aggiornamento archivio n.d., versione `e0c11594131fbcc0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art10
+- art. 11 c.p. (Rinnovamento del giudizio) — testo vigente, aggiornamento archivio n.d., versione `02935a376ddf932a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art11
+- art. 12 c.p. (Riconoscimento delle sentenze penali straniere) — testo vigente, aggiornamento archivio n.d., versione `dd6575ab2ac37cfe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art12
+- art. 13 c.p. (Estradizione) — testo vigente, aggiornamento archivio n.d., versione `09d18c8ac26c1716` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art13
+- art. 14 c.p. (Computo e decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `c859359ed9bff83c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art14
+- art. 15 c.p. (Materia regolata da più leggi penali o da più disposizioni della medesima legge penale) — testo vigente, aggiornamento archivio n.d., versione `afea754b424c1b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art15
+- art. 16 c.p. (Leggi penali speciali) — testo vigente, aggiornamento archivio n.d., versione `9293ebe5bbfc5504` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art16
+- Corte costituzionale, n. 162/2026 (testo integrale) — versione `cc1:487f6f45c1fa` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/162
+- Corte costituzionale, n. 73/2026 (testo integrale) — versione `cc1:076d3d8888e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/73
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

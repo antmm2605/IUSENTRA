@@ -1,0 +1,82 @@
+# Dichiarazione giudiziale della paternità e della maternità
+
+- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 269 c.c., art. 270 c.c., art. 273 c.c., art. 274 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: dichiarazione giudiziale di paternità · accertamento giudiziale della paternità · azione di paternità
+- «Il padre di mio figlio nega la paternità e rifiuta il test.»
+- «Sono adulto e voglio che si accerti chi è mio padre biologico.»
+- «Mio padre è morto senza riconoscermi e voglio far valere i miei diritti di figlio.»
+
+## Presupposti
+- Dichiarazione giudiziale di paternità e maternità. — _art. 269 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Legittimazione attiva e termine. — _art. 270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda per la dichiarazione di paternità o di maternità ... deve essere proposta nei confronti del presunto genitore o, in sua mancanza, nei confronti dei suoi eredi. — _art. 276 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Alla domanda può contraddire chiunque vi abbia interesse. — _art. 276 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza che dichiara la filiazione ... produce gli effetti del riconoscimento. — _art. 277 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Se il figlio muore prima di avere iniziato l'azione, questa può essere promossa dai discendenti ... , entro due anni dalla morte. — _art. 270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Al termine della inchiesta gli atti e i documenti della stessa sono depositati in cancelleria ed il cancelliere deve darne avviso alle parti le quali, entro quindici giorni dalla comunicazione di detto avviso, hanno facoltà di esaminarli e di depositare memorie illustrative. — _art. 274 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- L'azione per ottenere che sia dichiarata giudizialmente la paternità o la maternità ... è imprescrittibile riguardo al figlio. — _art. 270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'azione promossa dal figlio, se egli muore, può essere proseguita dai discendenti legittimi, legittimati o naturali riconosciuti. Si applica l'articolo 245. — _art. 270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Azione nell'interesse del minore o dell'interdetto. — _art. 273 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'azione per ottenere che sia giudizialmente dichiarata la paternità o la maternità ... può essere promossa, nell'interesse del minore, dal genitore che esercita la responsabilità genitoriale prevista dall'articolo 316 o dal tutore. — _art. 273 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Occorre il consenso del figlio per promuovere o per proseguire l'azione se egli ha compiuto l'età di quattordici anni. — _art. 273 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Sull'ammissibilità il tribunale decide in camera di consiglio con decreto motivato, su ricorso di chi intende promuovere l'azione, sentiti il pubblico ministero e le parti e assunte le informazioni del caso. — _art. 274 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Contro il decreto si può proporre reclamo con ricorso alla Corte d'appello, che pronuncia anche essa in camera di consiglio. — _art. 274 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+- La prova della paternità e della maternità può essere data con ogni mezzo. — _art. 269 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sola dichiarazione della madre e la sola esistenza di rapporti tra la madre e il preteso padre all'epoca del concepimento non costituiscono prova della paternità ... . — _art. 269 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 12549/2012).7.- Con il quarto motivo del ricorso si lamenta la violazione e falsaapplicazione degli art. 269 e 2697 c.c. nonché art. — _Corte di Cassazione — civile, sez. 1, n. 33766/2025_ (passaggio letto nel testo integrale della pronuncia)
+- e sulla situazione economico-patrimoniale e finanziaria dello stesso rappresenta un presupposto per l’ammissione alla procedura di liquidazione controllata, il cui accertamento, ai sensi dell’art.270 c.c.i.i., è riservato al giudice di merito e non è limitato al mero controllo formale in ordine all’esistenza della predetta relazione, ai sensi dell’art.269 c.c.i.i.”. — _Corte di Cassazione — civile, sez. 1, n. 28576/2025_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) o, in difetto, attraverso un accertamento giudiziale (art. 269 cod. civ.). — _Corte costituzionale, n. 155/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 269, primo comma, del codice civile promosso dalla Corte d'appello di Salerno, sezione civile, nel procedimento vertente tra D. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Il giudice a quo riferisce che la decisione di primo grado si è fondata sulla disposizione di cui all'art. 269, terzo comma, cod. civ., e sulla considerazione che, nel caso in esame, il rapporto di filiazione dal lato materno non potrebbe essere dedotto dal contratto per la fecondazione eterologa con maternità surrogata, da ritenersi invalido per contrarietà della legge straniera all'ordine pubblico, ai sensi dell'art. — _Corte costituzionale, n. 272/2017_ (passaggio letto nel testo integrale della pronuncia)
+- L’Abaco ha presentato reclamo avverso tale decisione, assumendone l’erroneità sul rilievo che la sentenza di apertura della liquidazione le sarebbe stato solo comunicata a mezzo pec in data 14/4/2024 ma non anche notificata, come prescrive la legge, e che il termine previsto a pena d’inammissibilità dall’art. 270 c.c.i.i. — _Corte di Cassazione — civile, sez. 1, n. 3539/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 28576/2025.
+
+## Fonti con versione
+- art. 269 c.c. (Dichiarazione giudiziale di paternità e maternità) — testo vigente, aggiornamento archivio n.d., versione `429e00c9a3997a89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art269
+- art. 270 c.c. (Legittimazione attiva e termine) — testo vigente, aggiornamento archivio n.d., versione `e48b2dd9905efe43` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art270
+- art. 273 c.c. (Azione nell'interesse del minore o dell'interdetto) — testo vigente, aggiornamento archivio n.d., versione `239bdfabb7a18a44` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art273
+- art. 274 c.c. (Ammissibilità dell'azione) — testo vigente, aggiornamento archivio n.d., versione `2a8406fdc1944a23` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art274
+- art. 276 c.c. (Legittimazione passiva) — testo vigente, aggiornamento archivio n.d., versione `f9b5eddc7922102d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art276
+- art. 277 c.c. (Effetti della sentenza) — testo vigente, aggiornamento archivio n.d., versione `971c3c014148e7f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art277
+- art. 278 c.c. (Autorizzazione all'azione) — testo vigente, aggiornamento archivio n.d., versione `698e186120882f60` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art278
+- art. 279 c.c. () — testo vigente, aggiornamento archivio n.d., versione `f7237b67985608af` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art279
+- Corte di Cassazione — civile, sez. 1, n. 33766/2025 (testo integrale) — versione `43cfcb4e0e8d81b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025133766O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28576/2025 (testo integrale) — versione `0208a33b439edc32` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128576O&rows=1&wt=json
+- Corte costituzionale, n. 155/2025 (testo integrale) — versione `cc1:b5e4bf1e88c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/155
+- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
+- Corte costituzionale, n. 272/2017 (testo integrale) — versione `cc1:38e87c59b352` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/272
+- Corte di Cassazione — civile, sez. 1, n. 3539/2026 (testo integrale) — versione `5c7ae06557fd2383` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026103539O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

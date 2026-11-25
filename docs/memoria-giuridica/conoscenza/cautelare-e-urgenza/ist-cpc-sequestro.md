@@ -1,0 +1,79 @@
+# Sequestro
+
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: sequestro conservativo · sequestro giudiziario · custodia dei beni sequestrati · sequestro dei beni del debitore
+- «Temo che il debitore stia vendendo tutto prima della sentenza.»
+- «Litigo con mio fratello sulla proprietà di un quadro e ho paura che lo venda.»
+- «Il socio sta portando via i beni dell'azienda di cui contestiamo la titolarità.»
+
+## Presupposti
+- Il giudice può autorizzare il sequestro giudiziario: 1) di beni mobili o immobili, aziende o altre universalità di beni, quando ne è controversa la proprietà o il possesso, ed è opportuno provvedere alla loro custodia o alla loro gestione temporanea; 2) di libri, registri, documenti, modelli, campioni e di ogni altra cosa da cui si pretende desumere elementi di prova, quando è controverso il diritto alla esibizione o alla comunicazione, ed è opportuno provvedere alla loro custodia temporanea. — _art. 670 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice, su istanza del creditore che ha fondato timore di perdere la garanzia del proprio credito, può autorizzare il sequestro conservativo di beni mobili o immobili del debitore o delle somme e cose a lui dovute, nei limiti in cui la legge ne permette il pignoramento. — _art. 671 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel disporre il sequestro giudiziario, il giudice nomina il custode, stabilisce i criteri e i limiti dell'amministrazione delle cose sequestrate e le particolari cautele idonee a render più sicura la custodia e a impedire la divulgazione dei segreti. — _art. 676 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il sequestro giudiziario si esegue a norma degli articoli 605 e seguenti, in quanto applicabili, omessa la notificazione del precetto per consegna o rilascio nonché la comunicazione di cui all'art. 608, primo comma. L'art. 608, primo comma, è applicabile se il custode sia persona diversa dal detentore . Il giudice, col provvedimento di autorizzazione del sequestro o successivamente, può ordinare al terzo detentore del bene sequestrato di esibirlo o di consentire l'immediata immissione in possesso del custode. — _art. 677 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il sequestro conservativo sui mobili e sui crediti si esegue secondo le norme stabilite per il pignoramento presso il debitore o presso terzi. — _art. 678 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Il provvedimento che autorizza il sequestro perde efficacia, se non è eseguito entro il termine di trenta giorni dalla pronuncia. — _art. 675 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- Il debitore può ottenere dal giudice istruttore, con ordinanza non impugnabile, la revoca del sequestro conservativo, prestando idonea cauzione per l'ammontare del credito che ha dato causa al sequestro e per le spese, in ragione del valore delle cose sequestrate. — _art. 684 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+- Soggezione, peraltro, che non incontra neppure i limiti previsti dal codice di procedura civile, dal momento che, secondo la giurisprudenza di questa Corte, il mancato rispetto del termine perentorio di giorni trenta per l'esecuzione del sequestro conservativo di cui all'art. 675 cod. proc. civ. non determina la decadenza del provvedimento emesso dal G.i.p., sia perché il richiamo alle "forme previste dal codice di procedura civile" contenuto nell'art. — _Corte di Cassazione — penale, sez. 5, n. 43389/2023_ (passaggio letto nel testo integrale della pronuncia)
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- civ., il Tribunale di Parma, in composizionecollegiale, ha rigettato il reclamo proposto dalla Società Agricola Ulisseavverso il provvedimento con il quale il giudice designato del medesimoTribunale, in composizione monocratica, in accoglimento del ricorsocautelare ex art.670 cod. proc. civ., proposto dalla Società AgricolaMontauro s.r.l., aveva autorizzato quest’ultima a procedere alsequestro giudiziario del compendio costituente il ramo d’aziendaconcesso in affitto alla prima.Il Tribunale di Parma, confermando il giudizio del primo giudicecirca la sussistenza dei due presupposti dell’invocato provvedimentocautelare, ha reputato suss — _Corte di Cassazione — civile, sez. 3, n. 25967/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 23620 dell’11 novembre 2011 (in una controversia tributariariguardante la contabilizzazione o meno ai fini IRPEG/ILOR dei canonilocativi riscossi, invece, dal custode) al custode di immobile sottoposto asequestro giudiziario civile ex art.670 c.p.c., essendo un privato che inseguito al provvedimento del giudice viene incaricato di un pubblico ufficiotemporaneo, che deve esercitare, imparzialmente, come "longa manus"degli organi giudiziari, ancorché con una certa autonomia (si è ritenuto,respingendosi un ricorso dell’Agenzia delle Entrate, che, essendo i fruttidell'immobile, assoggettato a seq — _Corte di Cassazione — civile, sez. U, n. 11417/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il custode-amministratore assume(nell'ambito dei sequestri e in particolare di quello giudiziario civileex art. 670 c.p.c.) la figura giuridica di ausiliario di giustizia,essendo un privato che in seguito al provvedimento del giudiceviene occasionalmente incaricato di un pubblico ufficio temporaneo,che deve esercitare, imparzialmente, come "longa manus" degliorgani giudiziari, ancorché con una certa autonomia.Tale concezione va inquadrata in quella più vasta del titol — _Corte di Cassazione — civile, sez. 5, n. 8420/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Del resto, qualora il possesso di chi domanda la reintegrazione risulti frutto di un reato a danno del convenuto-proprietario, si concreta un caso in cui, in virtù della dichiarazione di illegittimità costituzionale che si va a pronunciare, il convenuto, che dimostri il suo diritto, potrà chiedere il sequestro giudiziario del bene ai sensi dell'art. 670 cod. proc. civ. per questi motivi LA CORTE COSTITUZIONALE Dichiara l'illegittimità costituzionale dell'art. — _Corte costituzionale, n. 25/1992_ (passaggio letto nel testo integrale della pronuncia)
+- Luigi D’Orazio Si premette che in data 8/10/2015 il Comune di Mazzarrone hachiesto, in corso di causa, il sequestro conservativo dei beni ex art.671 c.p.c.Il presidente del tribunale ha fissato l’udienza al 4/11/2015 conprovvedimento del 14/10/2015.È stata tentata una prima notifica il 20/10/2015, ma l’ufficialegiudiziario ha riportato la dichiarazione di terzi presenti nell’immobilein ordine al decesso di Maria Tidona.All’udienza del 4/11/2015 il difensore di Maria Tidona non hadichiarato alcunché ( — _Corte di Cassazione — civile, sez. 1, n. 8579/2026_ (passaggio letto nel testo integrale della pronuncia)
+- potrebbe essere esclusa per il sol fatto che sia possibile richiedere il sequestro conservativo dei beni del datore di lavoro inadempiente (art. 671 del codice di procedura civile), in quanto il ricorrente dovrebbe dimostrare «dati di fatto ulteriori», riguardanti il fondato timore di perdere la garanzia del proprio credito. — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+
+## Fonti con versione
+- art. 670 c.p.c. (Sequestro giudiziario) — testo vigente, aggiornamento archivio n.d., versione `7f8bdd808f93f988` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art670
+- art. 671 c.p.c. (Sequestro conservativo) — testo vigente, aggiornamento archivio 05/03/2026, versione `f2d2a0674576a1f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art671
+- art. 675 c.p.c. (Termine per l'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `18289231a916778c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art675
+- art. 676 c.p.c. (Custodia nel caso di sequestro giudiziario) — testo vigente, aggiornamento archivio n.d., versione `cb0321e025656bd2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art676
+- art. 677 c.p.c. (Esecuzione del sequestro giudiziario) — testo vigente, aggiornamento archivio n.d., versione `a0426410625eb963` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art677
+- art. 678 c.p.c. (Esecuzione del sequestro conservativo sui mobili) — testo vigente, aggiornamento archivio n.d., versione `7c4f79f1bd6c2f51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art678
+- art. 679 c.p.c. (Esecuzione del sequestro conservativo sugli immobili) — testo vigente, aggiornamento archivio n.d., versione `6cfe56be724e8954` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art679
+- art. 684 c.p.c. (Revoca del sequestro) — testo vigente, aggiornamento archivio n.d., versione `2a362be7a6e4c3fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art684
+- art. 685 c.p.c. (Vendita delle cose deteriorabili) — testo vigente, aggiornamento archivio n.d., versione `481b908024dbb0d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art685
+- art. 686 c.p.c. (Conversione del sequestro conservativo in pignoramento) — testo vigente, aggiornamento archivio n.d., versione `b1a93f40d78697b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art686
+- art. 687 c.p.c. (Casi speciali di sequestro) — testo vigente, aggiornamento archivio n.d., versione `0629783afb173e68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art687
+- art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
+- Corte di Cassazione — penale, sez. 5, n. 43389/2023 (testo integrale) — versione `a3fcb999398085ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023543389S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 25967/2026 (testo integrale) — versione `29eb80fada079c39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325967O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 11417/2026 (testo integrale) — versione `11a0e38af9317e02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U11417S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 8420/2026 (testo integrale) — versione `baa487110ecec81d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508420O&rows=1&wt=json
+- Corte costituzionale, n. 25/1992 (testo integrale) — versione `cc1:4a8cf49e27fb` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/25
+- Corte di Cassazione — civile, sez. 1, n. 8579/2026 (testo integrale) — versione `22347cd7530e511d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108579O&rows=1&wt=json
+- Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

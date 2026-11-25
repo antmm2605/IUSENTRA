@@ -1,0 +1,91 @@
+# Delitti contro la libertà personale
+
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: sequestro di persona · arresto illegale · indebita limitazione della libertà personale
+- «Il mio ex mi ha chiusa in casa per ore impedendomi di uscire.»
+- «Sono stato trattenuto in caserma senza alcun motivo legittimo.»
+
+## Presupposti
+- Chiunque priva taluno della libertà personale è punito con la reclusione da sei mesi a otto anni. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La pena è della reclusione da uno a dieci anni, se il fatto è commesso: 1° in danno di un ascendente, di un discendente o del coniuge; 2° da un pubblico ufficiale, con abuso dei poteri inerenti alle sue funzioni. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il fatto di cui al primo comma è commesso in danno di un minore, si applica la pena della reclusione da tre a dodici anni. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il fatto è commesso in presenza di taluna delle circostanze di cui al secondo comma, ovvero in danno di minore di anni quattordici o se il minore sequestrato è condotto o trattenuto all'estero, si applica la pena della reclusione da tre a quindici anni. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il colpevole cagiona la morte del minore sequestrato si applica la pena dell'ergastolo. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Salvo che il fatto costituisca più grave reato, alla stessa pena di cui al primo comma soggiace chiunque fa assistere una persona minore di anni quattordici al compimento di atti sessuali, ovvero mostra alla medesima materiale pornografico, al fine di indurla a compiere o a subire atti sessuali. — _art. 609-quinquies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando i delitti previsti negli articoli 609-bis, 609-ter, 609-quater, 609-octies e 609-undecies sono commessi in danno di un minore degli anni diciotto, e quando è commesso il delitto di cui all'articolo 609-quinquies, il colpevole non può invocare a propria scusa l'ignoranza dell'età della persona offesa, salvo che si tratti di ignoranza inevitabile . — _art. 609-sexies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- La condanna per i delitti previsti dall'articolo 600-bis, secondo comma, dall'articolo 609-bis, nelle ipotesi aggravate di cui all'articolo 609-ter, dagli articoli 609-quater, 609-quinquies e 609-octies, nelle ipotesi aggravate di cui al terzo comma del medesimo articolo, comporta, dopo l'esecuzione della pena e per una durata minima di un anno, l'applicazione delle seguenti misure di sicurezza personali: 1) l'eventuale imposizione di restrizione dei movimenti e della libera circolazione, nonché il divieto di avvicinarsi a luoghi frequentati abitualmente da minori; 2) il divieto di svolgere lavori che prevedano un contatto abituale con minori; 3) l'obbligo di tenere informati gli organi di polizia sulla propria residenza e sugli eventuali spostamenti. — _art. 609-novies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Con il secondo motivo, il ricorrente deduce l’errata applicazione delledisposizioni di cui agli artt. 605, 629 e 630 cod. pen., nonché la mancanza, lacontraddittorietà e la manifesta illogicità della motivazione in relazione allaqualificazione giuridica dei fatti ai sensi dell’art. — _Corte di Cassazione — penale, sez. 1, n. 36838/2026_ (passaggio letto nel testo integrale della pronuncia)
+- lenza e trasportata nel bosco XXXXX a bordo dellavettura che aveva noleggiato e qui ulteriormente percossa e trattenuta, anchedopo l’impossessamento del denaro, dei telefoni cellulari e di altri averi dellapredetta, prima che sopraggiungessero anche altre persone che, poi, hannoabusato sessualmente della donna.L’assorbimento del delitto di cui all’art. 605 cod. pen. nella rapinacontestata, pertanto, è stato correttamente escluso, in quanto il reato disequestro di persona è assorbito in quello di rapina aggravata previsto dall'art.628, comma terzo, n. — _Corte di Cassazione — penale, sez. 2, n. 34104/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Salve le precisazioni indotte dallarichiamata giurisprudenza costituzionale, pertanto, ai presenti fini rilevano quellemedesime limitazioni della libertà di movimento, anche relative, che valgono adintegrare il sequestro di persona ai sensi dell’art. 605 cod. pen.La sentenza impugnata, al riguardo, ha appunto correttamente rimarcato larilevanza del conflitto tra la volontà della persona offesa e il comportamentoobiettivo del suol accompagnatori che, con qualsiasi forma di violenza, anchepassiva, le impediscano di compiere atti di affrancamento dalla loro sfera dìarbitrio, a condizione che tale conflitto per — _Corte di Cassazione — penale, sez. 5, n. 33410/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Poiché il sequestro di persona di cui all'art. 605 cod. pen., collocato tra i delitti contro la libertà personale, era - allora come ora - punito con la reclusione da sei mesi a otto anni, mentre per l'estorsione, annoverata tra i delitti contro il patrimonio mediante violenza alle cose o alle persone, era prevista la pena della reclusione da tre a dieci anni, oltre alla multa, il trattamento sanzionatorio — _Corte costituzionale, n. 113/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 605, sesto comma, del codice penale, aggiunto dall'art. — _Corte costituzionale, n. 9/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Il primo motivo è inammissibile perché deduce censure di contenutofattuale, che esulano dal perimetro segnato dall’art. 606 cod. pen.2.1. — _Corte di Cassazione — penale, sez. 3, n. 36749/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 130/2026, Corte di Cassazione — penale, sez. 1, n. 34571/2023.
+
+## Fonti con versione
+- art. 605 c.p. (Sequestro di persona) — testo vigente, aggiornamento archivio n.d., versione `09e043ed5d3b903f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art605
+- art. 606 c.p. (Arresto illegale) — testo vigente, aggiornamento archivio n.d., versione `27142284c4ab171f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art606
+- art. 607 c.p. (Indebita limitazione di libertà personale) — testo vigente, aggiornamento archivio n.d., versione `e133cf68d83d21e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art607
+- art. 608 c.p. (Abuso di autorità contro arrestati o detenuti) — testo vigente, aggiornamento archivio n.d., versione `63205bd241464be2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art608
+- art. 609 c.p. (Perquisizione e ispezione personali arbitrarie) — testo vigente, aggiornamento archivio n.d., versione `8213d562a7318a09` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609
+- art. 609-bis c.p. (Violenza sessuale) — testo vigente, aggiornamento archivio n.d., versione `82a9c310443e362e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609bis
+- art. 609-ter c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `5d22f0303132183c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609ter
+- art. 609-quater c.p. (Atti sessuali con minorenne) — testo vigente, aggiornamento archivio n.d., versione `122cfa469f31cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609quater
+- art. 609-quinquies c.p. (Corruzione di minorenne) — testo vigente, aggiornamento archivio n.d., versione `dc2740d75941d3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609quinquies
+- art. 609-sexies c.p. (Ignoranza dell'età della persona offesa) — testo vigente, aggiornamento archivio n.d., versione `9cbbe12d562b57e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609sexies
+- art. 609-septies c.p. (Querela di parte) — testo vigente, aggiornamento archivio n.d., versione `583a76920afd7888` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609septies
+- art. 609-octies c.p. (Violenza sessuale di gruppo) — testo vigente, aggiornamento archivio n.d., versione `45611ac77fbeae98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609octies
+- art. 609-novies c.p. (Pene accessorie ed altri effetti penali) — testo vigente, aggiornamento archivio n.d., versione `03076534c62cdfe1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609novies
+- art. 609-decies c.p. (Comunicazione al tribunale per i minorenni) — testo vigente, aggiornamento archivio n.d., versione `ece7e6f80c74e9bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609decies
+- art. 609-undecies c.p. (Adescamento di minorenni) — testo vigente, aggiornamento archivio n.d., versione `8be56a78edb5dbd0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609undecies
+- art. 609-duodecies c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `6783c148cda96bb9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609duodecies
+- art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
+- art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
+- art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- Corte di Cassazione — penale, sez. 1, n. 36838/2026 (testo integrale) — versione `9d23ee5d04218124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136838S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 34104/2026 (testo integrale) — versione `3c3bca2a0f632f16` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234104S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 33410/2026 (testo integrale) — versione `95428c1470730b9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533410S&rows=1&wt=json
+- Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
+- Corte costituzionale, n. 9/2025 (testo integrale) — versione `cc1:58dfa9856eb9` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/9
+- Corte di Cassazione — penale, sez. 3, n. 36749/2026 (testo integrale) — versione `932647e975dc3696` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026336749S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

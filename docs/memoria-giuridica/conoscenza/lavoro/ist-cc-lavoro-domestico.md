@@ -1,0 +1,79 @@
+# Lavoro domestico
+
+- ID: `ist-cc-lavoro-domestico` · materia: lavoro · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 2240 c.c., art. 2241 c.c., art. 2242 c.c., art. 2243 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: lavoro domestico · colf · badante · collaboratore familiare convivente
+- «La badante che assiste mia madre e vive con lei chiede le ferie e il trattamento di fine rapporto.»
+- «Ho assunto una colf e dopo pochi giorni voglio interrompere il rapporto.»
+- «Lavoro come domestica convivente e non mi danno vitto e alloggio adeguati.»
+
+## Presupposti
+- Il rapporto di lavoro che ha per oggetto la prestazione di servizi di carattere domestico è regolato dalle disposizioni di questo capo e, in quanto più favorevoli al prestatore di lavoro, dalla convenzione e dagli usi. — _art. 2240 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Al contratto di lavoro domestico sono applicabili le norme sul recesso volontario e per giusta causa, stabilite negli articoli 2118 e 2119. — _art. 2244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il periodo di preavviso non può essere inferiore a otto giorni o, se l'anzianità di servizio è superiore a due anni, a quindici giorni. — _art. 2244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Il prestatore di lavoro, oltre al riposo settimanale secondo gli usi, ha diritto, dopo un anno di ininterrotto servizio, ad un periodo di ferie retribuito, che non può essere inferiore a otto giorni. 13. — _art. 2243 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Il prestatore di lavoro ammesso alla convivenza familiare ha diritto, oltre alla retribuzione in danaro, al vitto, all'alloggio e, per le infermità di breve durata, alla cura e all'assistenza medica. — _art. 2242 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di cessazione del contratto è dovuta al prestatore di lavoro un'indennità proporzionale agli anni di servizio, salvo il caso di licenziamento per colpa di lui o di dimissioni volontarie. — _art. 2245 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ammontare dell'indennità è determinata sulla base dell'ultima retribuzione in danaro, nella misura di otto giorni per ogni anno di servizio. — _art. 2245 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se gli usi lo stabiliscono, l'indennità è dovuta anche nel caso di dimissioni volontarie. — _art. 2245 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Alla cessazione del contratto il prestatore di lavoro ha diritto al rilascio di un certificato che attesti la natura delle mansioni disimpegnate e il periodo di servizio prestato. — _art. 2246 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+- Il patto di prova si presume per i primi otto giorni. — _art. 2241 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- (e/o dell’art. 2240 c.c.), inrelazione al mezzo di cui all’art. — _Corte di Cassazione — civile, sez. L, n. 20308/2026_ (passaggio letto nel testo integrale della pronuncia)
+- All’interno del codice civile, invero, l'espressione «prestazione di servizi», si rinviene ad esempio nella disciplina del lavoro domestico (art. 2240 cod. civ.) ed è altresì richiamata nella definizione del contratto d'opera (compimento di un servizio, art. — _Corte di Cassazione — civile, sez. 2, n. 15527/2025_ (passaggio letto nel testo integrale della pronuncia)
+- All’interno del codice civile, invero, l'espressione «prestazione di servizi»,si rinviene ad esempio nella disciplina del lavoro domestico (art. 2240 cod. civ.) ed è altresì richiamata nella definizione del contratto d'opera (compimento di un servizio, art. — _Corte di Cassazione — civile, sez. 2, n. 1265/2025_ (passaggio letto nel testo integrale della pronuncia)
+- A questo argomento però, contrariamente a quanto sembra ritenere l'ordinanza di rimessione, non è stata attribuita la prevalenza assoluta che la specialità del rapporto ottiene nella disciplina del codice civile, il quale, con valutazione tipica (art. 2240 cod. civ.) - in deroga al criterio selettivo in generale affidato al giudice per i rapporti di lavoro speciali dall'art. — _Corte costituzionale, n. 86/1994_ (passaggio letto nel testo integrale della pronuncia)
+- Tale disciplina trova la sua integrazione negli usi e nelle convenzioni, in quanto più favorevoli al lavoratore (articolo 2240 del Codice civile), ma non esclude, per quanto non sia da essa regolato, il ricorso alle norme relative al rapporto di lavoro in impresa, in quanto compatibili con la specialità del rapporto di lavoro domestico, ai sensi dell'art. — _Corte costituzionale, n. 135/1969_ (passaggio letto nel testo integrale della pronuncia)
+- civ.), più accentuata nel caso, ricorrente nella specie, di lavoro a tempo pieno con inserimento del prestatore nella convivenza familiare (art. 2242 cod. civ.). — _Corte costituzionale, n. 86/1994_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- successive modificazioni; ai contratti di lavoro domestico. Detta esclusione non riguarda i rapporti di lavoro domestico a tempo determinato in somministrazione, essendo tali fattispecie disciplinate dalle norme sulla somministrazione di lavoro e non da quelle relative ai rapporti di lavoro domestico stipulato in modo diretto dal datore di lavoro (art. 2240 c.c.). Sono altresì esclusi dall’obbligo contributivo in argomento: i rapporti a tempo determinato degli operai agricoli, per effetto delle previsioni dell’articolo 2, comma 3, della legge n. — _INPS, circolare n. 91 del 04/08/2020_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 2240 c.c. (Norme applicabili) — testo vigente, aggiornamento archivio n.d., versione `87a9234192e16716` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2240
+- art. 2241 c.c. (Periodo di prova) — testo vigente, aggiornamento archivio n.d., versione `8ce50bab31cd3f5b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2241
+- art. 2242 c.c. (Vitto, alloggio e assistenza) — testo vigente, aggiornamento archivio n.d., versione `e18639e3b758018c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2242
+- art. 2243 c.c. (Periodo di riposo) — testo vigente, aggiornamento archivio n.d., versione `0feaee9c77514537` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2243
+- art. 2244 c.c. (Recesso) — testo vigente, aggiornamento archivio n.d., versione `ab2d22579d6b6e1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2244
+- art. 2245 c.c. (Indennità di anzianità) — testo vigente, aggiornamento archivio n.d., versione `c5515c3724b7458c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2245
+- art. 2246 c.c. (Certificato di lavoro) — testo vigente, aggiornamento archivio n.d., versione `68ae4f22c72e04bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2246
+- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- Corte di Cassazione — civile, sez. L, n. 20308/2026 (testo integrale) — versione `6486d8e40d99e86a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20308O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 15527/2025 (testo integrale) — versione `60d1ebcaa3be4e11` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025215527O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 1265/2025 (testo integrale) — versione `e7aeca34c4f21bf6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025201265O&rows=1&wt=json
+- Corte costituzionale, n. 86/1994 (testo integrale) — versione `cc1:9b61e13ba0f8` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/86
+- Corte costituzionale, n. 135/1969 (testo integrale) — versione `cc1:e880937e2203` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/135
+- INPS, circolare n. 91 del 04/08/2020 (documento di prassi) — versione `1ace120913b07a39` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2020.08.circolare-numero-91-del-04-08-2020_11395.html
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

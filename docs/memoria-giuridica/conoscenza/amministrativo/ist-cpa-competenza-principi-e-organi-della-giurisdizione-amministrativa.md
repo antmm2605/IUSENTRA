@@ -1,0 +1,76 @@
+# Competenza (principi e organi della giurisdizione amministrativa)
+
+- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 13 c.p.a., art. 14 c.p.a., art. 15 c.p.a., art. 16 c.p.a..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: competenza del TAR · competenza territoriale inderogabile · competenza funzionale del TAR Lazio · regolamento di competenza
+- «Il provvedimento è di un ministero ma riguarda il mio immobile in un'altra regione: quale TAR?»
+- «Ho presentato ricorso al TAR sbagliato: si può rimediare?»
+
+## Presupposti
+- Sono devolute funzionalmente alla competenza inderogabile del Tribunale amministrativo regionale del Lazio, sede di Roma, le controversie indicate dall'articolo 135 e dalla legge. — _art. 14 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il difetto di competenza è rilevato d'ufficio finché la causa non è decisa in primo grado. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- In ogni caso il giudice decide sulla competenza prima di provvedere sulla domanda cautelare e, se non riconosce la propria competenza ai sensi degli articoli 13 e 14, non decide sulla stessa. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se dichiara la propria incompetenza, indica il giudice ritenuto competente. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice dinanzi al quale la causa è riassunta, se ritiene di essere a sua volta incompetente, richiede d'ufficio il regolamento di competenza. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- L'ordinanza provvede anche sulle spese del regolamento salvo il caso di regolamento richiesto d'ufficio. — _art. 16 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Se, nel termine perentorio di trenta giorni dalla comunicazione di tale ordinanza, la causa è riassunta davanti al giudice dichiarato competente, il processo continua davanti al nuovo giudice. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il regolamento di competenza è proposto con istanza notificata alle altre parti nel termine, perentorio e non soggetto a dimezzamento, di trenta giorni dalla notificazione ovvero di sessanta giorni dalla pubblicazione dell'ordinanza che pronuncia sulla competenza ed è depositato, unitamente a copia degli atti utili al fine del decidere, entro il termine di cui all'articolo 45 ridotto alla metà presso la segreteria del Consiglio di Stato. — _art. 16 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se viene indicato come competente un tribunale diverso da quello adito, il giudizio deve essere riassunto nel termine perentorio di trenta giorni dalla notificazione dell'ordinanza che pronuncia sul regolamento, ovvero entro sessanta giorni dalla sua pubblicazione. — _art. 16 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- La competenza territoriale relativa al provvedimento da cui deriva l'interesse a ricorrere attrae a sé anche quella relativa agli atti presupposti dallo stesso provvedimento tranne che si tratti di atti normativi o generali, per la cui impugnazione restano fermi gli ordinari criteri di attribuzione della competenza. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei giudizi di impugnazione esso è rilevato se dedotto con specifico motivo avverso il capo della pronuncia impugnata che, in modo implicito o esplicito, ha statuito sulla competenza. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ordinanza che pronuncia sulla competenza e sulla domanda cautelare può essere impugnata col regolamento di competenza, oppure nei modi ordinari quando insieme con la pronuncia sulla competenza si impugna quella sulla domanda cautelare. — _art. 15 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni è inderogabilmente competente il tribunale amministrativo regionale nella cui circoscrizione territoriale esse hanno sede. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il tribunale amministrativo regionale è comunque inderogabilmente competente sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni i cui effetti diretti sono limitati all'ambito territoriale della regione in cui il tribunale ha sede. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le controversie riguardanti pubblici dipendenti è inderogabilmente competente il tribunale nella cui circoscrizione territoriale è situata la sede di servizio. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Negli altri casi è inderogabilmente competente, per gli atti statali, il Tribunale amministrativo regionale del Lazio, sede di Roma e, per gli atti dei soggetti pubblici a carattere ultra regionale, il tribunale amministrativo regionale nella cui circoscrizione ha sede il soggetto. 4. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- La competenza è funzionalmente inderogabile altresì per i giudizi di cui agli articoli 113 e 119, nonché per ogni altro giudizio per il quale la legge o il presente codice individuino il giudice competente con criteri diversi da quelli di cui all'articolo 13. — _art. 14 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- te, ritiene che in casi come quello di specie, avente per oggetto l'impugnazione di un atto adottato da un'amministrazione centrale con effetti non limitati alla sola Regione Lombardia e ai soli ricorrenti, ma disciplinanti lo status di plurimi soggetti «sparsi su tutto il territorio nazionale», sia applicabile il comma 1, anziché il comma 2, dell'art. 13 cod. proc. amm., con la conseguenza che, escluso il criterio del "foro del pubblico impiego", sarebbe competente il TAR Lazio, sede di Roma. — _Corte costituzionale, n. 81/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 3 Cost., di ragionevolezza e di coerenza dell'ordinamento giuridico, stante la mancanza di una ragione giustificatrice, idonea a sorreggere la deroga ai criteri ordinari ex art. 13 del codice del processo amministrativo, ai sensi del quale, per effetto degli indici di collegamento territoriale, la competenza spetterebbe in primis allo stesso giudice rimettente, ossia al TAR Calabria, sezione staccata di Reggio Calabria. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
+- La seconda parte dell’art. 13, comma 1, c.p.a. stabilisce che “ il tribunale amministrativo regionale è comunque inderogabilmente competente sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni i cui effetti diretti sono limitati all’ambito territoriale della regione in cui il tribunale ha sede ”. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025_ (passaggio letto nel testo integrale della pronuncia)
+- lo ed i criteri di imputazione del prelievo sono contestati dalle ricorrenti; Considerato che la competenza a conoscere di tali atti generali dell’amministrazione centrale, dettati al fine di garantire l’uniformità della procedura di riscossione dei prelievi supplementari su tutto il territorio nazionale, spetta – ai sensi dei commi 3 e 4 bis dell’art. 13 c.p.a. – al T.A.R. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 164 del 2013) questione di legittimità costituzionale degli artt. 14 e 135, comma 1, lettera p), del codice del processo amministrativo di cui al decreto legislativo 2 luglio 2010, n. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
+- 13, c.p.a.), sia quella funzionale (art. 14, c.p.a.); dall’altro lato, ha previsto l’obbligo per il giudice adito di decidere sulla competenza prima di provvedere sulla domanda cautelare (art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 13 c.p.a. (Competenza territoriale inderogabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `ca2781581f1c7471` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art13
+- art. 14 c.p.a. (Competenza funzionale inderogabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `f9851a8b27349e7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art14
+- art. 15 c.p.a. (Rilievo dell'incompetenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `e2f7152abaca34d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art15
+- art. 16 c.p.a. (Regolamento di competenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `de16b07e77ea7119` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art16
+- Corte costituzionale, n. 81/2022 (testo integrale) — versione `cc1:791243fd89b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/81
+- Corte costituzionale, n. 159/2014 (testo integrale) — versione `cc1:4c3fc57bc3da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/159
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025 (testo integrale) — versione `09169b413b1f7de3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202403669&nomeFile=202505036_11.html&subDir=Provvedimenti
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025 (testo integrale) — versione `41b92cf776432a58` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202303772&nomeFile=202504710_11.html&subDir=Provvedimenti
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024 (testo integrale) — versione `f2b7b295489bb4be` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202307240&nomeFile=202409552_11.html&subDir=Provvedimenti
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

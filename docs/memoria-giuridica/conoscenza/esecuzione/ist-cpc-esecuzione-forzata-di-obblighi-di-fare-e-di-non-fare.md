@@ -1,0 +1,70 @@
+# Esecuzione forzata di obblighi di fare e di non fare
+
+- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 612 c.p.c., art. 613 c.p.c., art. 614 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: esecuzione degli obblighi di fare · esecuzione degli obblighi di non fare · ricorso al giudice dell'esecuzione · rimborso delle spese di esecuzione
+- «Il vicino è stato condannato a togliere la canna fumaria ma non lo fa.»
+- «Ho una sentenza che obbliga l'impresa a finire i lavori e non succede nulla.»
+- «Ho anticipato le spese per demolire l'opera abusiva del vicino: come le recupero?»
+
+## Presupposti
+- L'ufficiale giudiziario può farsi assistere dalla forza pubblica e deve chiedere al giudice dell'esecuzione le opportune disposizioni per eliminare le difficoltà che sorgono nel corso dell'esecuzione. — _art. 613 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Quando si contesta il diritto della parte istante a procedere ad esecuzione forzata e questa non è ancora iniziata, si può proporre opposizione al precetto con citazione davanti al giudice competente. — _art. 615 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- Chi intende ottenere l'esecuzione forzata di una sentenza di condanna per violazione di un obbligo di fare o di non fare, dopo la notificazione del precetto, deve chiedere con ricorso al giudice dell'esecuzione che siano determinate le modalità dell'esecuzione. 90 Il giudice dell'esecuzione provvede sentita la parte obbligata. — _art. 612 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice dell'esecuzione provvede con decreto. 90. — _art. 613 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Al termine dell'esecuzione o nel corso di essa, la parte istante presenta al giudice dell'esecuzione la nota delle spese anticipate vistata dall'ufficiale giudiziario, con domanda di decreto d'ingiunzione. 90 Il giudice dell'esecuzione, quando riconosce giustificate le spese denunciate, provvede con decreto a norma dell'articolo 642. 90. — _art. 614 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+- gna, in funzione di giudice dell'esecuzione, ha sollevato questione di legittimità costituzionale dell'articolo 30-bis del codice di procedura civile, ritenendolo in contrasto con gli articoli 3, 24, 25, 97, 101 e 111 della Costituzione, nella parte in cui assoggetta l'esecuzione forzata, ed in particolare quella per obblighi di fare e non fare ex art. 612 cod. proc. civ., promossa da o contro un magistrato, alla competenza di un giudice diverso da quello di cui all'art. — _Corte costituzionale, n. 444/2002_ (passaggio letto nel testo integrale della pronuncia)
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Poiché i soggetti soccombenti provvedevano unicamente alpagamento dell’indennità liquidata, senza eseguire le opere direcupero e ripristino imposte dalla sentenza, Montagnani notificavaper obblighi di fare ex art. 612 c.p.c., iscritta al n. — _Corte di Cassazione — civile, sez. 3, n. 28262/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ini che rendono necessarial’effettuazione di opere di arretramento da parte del trasgressore,la determinazione delle concrete modalità di tali opere è rimessa al giudice dell’esecuzione su ricorso della parte interessata ex art. 612c.p.c., negli stessi termini nei quali a quest’ultimo è rimessa lascelta fra diverse articolazioni concrete di opere aventi comunifinalità e connotazioni (Cass. — _Corte di Cassazione — civile, sez. 2, n. 24856/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 612 del codice di procedura civile promosso, con ordinanza del 21 agosto 2001, dal Tribunale di Treviso nel procedimento civile vertente tra Zambon Anna e Zambon Maria Luigia, iscritta al n. — _Corte costituzionale, n. 336/2002_ (passaggio letto nel testo integrale della pronuncia)
+- - Nel corso di un procedimento di esecuzione forzata in forma specifica, promosso da De Carlo Vittoria per la determinazione delle modalità esecutive degli obblighi di fare imposti con precedente provvedimento d'urgenza emesso in suo favore, il Pretore di Torino, adito ex art. 612 del codice di procedura civile, ha sollevato d'ufficio, con ordinanza del 13 maggio 1991, questione incidentale di costituzionalità dell'art. — _Corte costituzionale, n. 194/1992_ (passaggio letto nel testo integrale della pronuncia)
+- Le questioni, peraltro confusamente poste, concernenti profili esecutivi, trovano, se sussistenti,regolamento e soluzione nell’art.613 cod. proc. civ. e potranno avere un loro rilievo solo in quella sede. — _Corte di Cassazione — civile, sez. 2, n. 21816/2024_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 613 cod. proc. civ. (Procedimento di esecuzione), promosso con ordinanza emessa il 9 luglio 1976 dal Pretore di Verona nel giudizio di opposizione all'esecuzione promosso da Castellani Gianfranco ed altro contro Recchia Massimiliana ed altri, iscritta al n. — _Corte costituzionale, n. 55/1982_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+
+## Fonti con versione
+- art. 612 c.p.c. (Esecuzione degli obblighi di fare e non fare: provvedimento) — testo vigente, aggiornamento archivio n.d., versione `b1dfc092176839dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art612
+- art. 613 c.p.c. (Difficoltà sorte nel corso dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `280b787f684543fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art613
+- art. 614 c.p.c. (Rimborso delle spese) — testo vigente, aggiornamento archivio n.d., versione `0433b9d350c4f02c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614
+- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
+- Corte costituzionale, n. 444/2002 (testo integrale) — versione `cc1:9f471e162389` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/444
+- Corte di Cassazione — civile, sez. 3, n. 28262/2026 (testo integrale) — versione `f901b30350972377` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328262O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 24856/2026 (testo integrale) — versione `e668f9081e1eee73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224856S&rows=1&wt=json
+- Corte costituzionale, n. 336/2002 (testo integrale) — versione `cc1:c70f64bbd7c5` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/336
+- Corte costituzionale, n. 194/1992 (testo integrale) — versione `cc1:0ff5a8c157cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/194
+- Corte di Cassazione — civile, sez. 2, n. 21816/2024 (testo integrale) — versione `53d6012fef5b0456` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024221816O&rows=1&wt=json
+- Corte costituzionale, n. 55/1982 (testo integrale) — versione `cc1:642592d45ab2` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/55
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

@@ -1,9 +1,15 @@
 # Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
 
-- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 9 · ultimo controllo 24/11/2026 05:39
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 12 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento all'assicurazione (diretto o del responsabile), poi negoziazione assistita e causa; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: sinistro stradale · incidente stradale · richiesta di risarcimento all'assicurazione · risarcimento diretto · responsabilità del conducente
+- «Mi hanno tamponato al semaforo e l'assicurazione non risponde.»
+- «Sono stato investito sulle strisce pedonali.»
+- «Ho avuto un incidente con un'altra auto e c'è il modulo di constatazione amichevole.»
 
 ## Presupposti
 - Sinistro fra due veicoli identificati e assicurati con danni ai veicoli o ai conducenti: il danneggiato chiede il risarcimento alla propria impresa di assicurazione (risarcimento diretto), anche per le lesioni di lieve entità del conducente. — _art. 149 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
@@ -11,8 +17,11 @@
 - L'azione giudiziale è proponibile solo dopo sessanta giorni (novanta per le lesioni) dalla richiesta. — _art. 145 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
 - Prima della causa la negoziazione assistita è condizione di procedibilità per il risarcimento del danno da circolazione di veicoli, qualunque sia il valore; la mediazione non è richiesta. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 - L'invito alla negoziazione avverte che la mancata risposta entro trenta giorni dalla ricezione o il rifiuto possono essere valutati dal giudice. — _art. 4 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
+- Il danneggiato ha azione diretta contro l'assicuratore del responsabile; nel giudizio il responsabile del danno deve essere chiamato anche lui. — _art. 144 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
+- I termini per l'offerta dell'assicuratore e per la proponibilità dell'azione decorrono dalla richiesta di risarcimento, che non è ancora stata inviata. — _art. 148 d.lgs. 209/2005; art. 145 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
+- La negoziazione assistita è obbligatoria per il danno da circolazione a prescindere dal valore: la soglia dei cinquantamila euro vale solo per le domande di pagamento. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ogni diritto si prescrive se non esercitato nel tempo di legge; non si prescrivono i diritti indisponibili e gli altri indicati dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
 - L'incompetenza per materia, valore e territorio si eccepisce, a pena di decadenza, nella comparsa di risposta tempestivamente depositata; l'eccezione di incompetenza per territorio deve indicare il giudice competente. — _art. 38 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -29,6 +38,8 @@
 - Il conducente risponde dei danni da circolazione se non prova di aver fatto tutto il possibile per evitarli; nello scontro fra veicoli si presume il concorso uguale. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
 - L'azione verso l'assicurazione è proponibile solo dopo la richiesta di risarcimento e il decorso dei termini della procedura (sessanta giorni per i soli danni a cose, novanta per le lesioni). — _art. 145 d.lgs. 209/2005; art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
 - Prima della causa per danni da circolazione serve l'invito alla negoziazione assistita. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
+- L'assicurato deve dare avviso del sinistro all'assicuratore entro tre giorni dal fatto o da quando ne ha avuto conoscenza. — _art. 1913 c.c._ (ancora letterale trovata nel testo vigente)
+- Nell'assicurazione della responsabilità civile l'assicuratore deve tenere indenne l'assicurato di quanto deve pagare al terzo; se il danneggiato cita l'assicurato, questi può chiamare in causa l'assicuratore. — _art. 1917 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Il giudice di pace è competente per il risarcimento del danno da circolazione fino a € 25.000. — _art. 7 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -48,29 +59,31 @@
 - veicoli e assicurazioni (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - constatazione amichevole o verbale (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - lesioni e certificati (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- compagnia e numero di polizza (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- modulo CAI o dinamica del sinistro (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- data della richiesta ricevuta (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Il secondo motivo.Col secondo motivo è denunciata la violazione dell'art. 2054 c.c. e la nullitàdella sentenza per errata ricostruzione della dinamica del sinistro. N.R.G.: 9854/23Numero sezionale C2a6m5e7r/a2 0d2i 6consiglio del 2 ottobre 2026 Il ricorrente sostiene che erroneamente il Tribunale abbia escluso qualsiasiresponsabil — _Corte di Cassazione — civile, sez. 3, n. 28997/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il secondo motivo prospetta «la falsa applicazione e la mancataapplicazione dell’art. 2054 cod. civ. in relazione al concorso di colpa».Il ricorrente lamenta che il materiale probatorio sopra indicatodimostrava il rispetto da parte sua degli obblighi di diligenza e la gravitàdella condotta del conducente dell’autocarro per l’improvvisa manovra disvolta. — _Corte di Cassazione — civile, sez. 3, n. 28555/2026_ (passaggio letto nel testo integrale della pronuncia)
+- e dell’art. 2054 c.c. (in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 23543/2026_ (passaggio letto nel testo integrale della pronuncia)
+- - ad esempio, responsabilità del proprietario del veicolo per i danni prodotti dal conducente (art. 2054, terzo comma, cod. civ.); responsabilità dell'armatore della nave o dell'esercente l'aeromobile per i danni provocati dall'equipaggio (artt. — _Corte costituzionale, n. 159/2022_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell’art. 2054, primo comma, del codice civile promosso dal Tribunale ordinario di Siracusa, sezione distaccata di Lentini, nel procedimento vertente tra G. — _Corte costituzionale, n. 23/2010_ (passaggio letto nel testo integrale della pronuncia)
 - 647588-01 («In tema di assicurazione obbligatoria della responsabilità civile derivante dalla circolazione dei veicoli a motore, a norma dell’art. 145 del d.lgs. n. 209 del 2005, non può essere proposta azione risarcitoria dal danneggiato che, in violazione dei principi di correttezza (art. — _Corte di Cassazione — civile, sez. 3, n. 32152/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e all'art. 148 del d.lgs. n. 209 del 2005, e il vizio di motivazione, «con riferimento alla valutazione della missiva redatta dalla compagnia assicurativa in data 10.12.2018», asseritamente travisata, è manifestamente infondato, attesa la correttezza della tesi della Corte d'appello secondo cui, anche ad ammettere che la compagnia assicurativa, con la missiva del 10/12/2018, avesse attiva — _Corte di Cassazione — penale, sez. 7, n. 25009/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ichiarata inammissibile o, in subordine, infondata; che l'inammissibilità deriverebbe dal difetto di rilevanza della questione sollevata, dal momento che la parte attrice ha chiesto il risarcimento del danno alla persona quale terzo trasportato, con la conseguenza che la procedura di risarcimento applicabile alla fattispecie è quella definita dall'art. 148 del d.lgs. n. 209 del 2005, secondo quanto espressamente previsto all'art. — _Corte costituzionale, n. 157/2011_ (passaggio letto nel testo integrale della pronuncia)
-- 132/14, dell’art. 3, co. 1, del d.l. n.132/2014, nonché del principio di cui agli artt. — _Corte di Cassazione — civile, sez. 3, n. 26412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il diritto alla restituzione, infatti, sorge solocome conseguenza della sentenza costitutiva che accoglie la domanda direvoca.L’art. 3 D.L. n. 132/2014, nello stabilire l'obbligo per le domande dipagamento, stabilisce che tale obbligo vale «fuori dei casi previsti [...]dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21935/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 162, e, in subordine, in riferimento agli artt. 3 e 24 Cost., del comma 5 del medesimo art. 3 del d.l. n. 132 del 2014. — _Corte costituzionale, n. 266/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «sinistro_stradale»
 - Messa in mora dell’assicurazione — `/template-atti?scheda=RCD_015`
 - Regola di Lex «rc_sinistro»
+- Regola di Lex «sinistro_responsabile»
 - Procedura guidata: Risarcimento sinistro RC auto — `/legal-skills/percorsi?percorso=sinistro_rc_auto`
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- Avvertenza della regola sinistro_stradale non riportata (senza norma citata): «I termini per l'offerta e per la proponibilità decorrono dalla ricezione della richiesta, non ancora inviata.»
-- Avvertenza della regola sinistro_stradale non riportata (senza norma citata): «La negoziazione assistita è obbligatoria per il danno da circolazione a prescindere dal valore.»
 - Corte costituzionale, n. 137/2011: disponibile solo la massima; fatti e motivazione non letti.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
@@ -84,6 +97,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 145 d.lgs. 209/2005 (Proponibilità dell'azione di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `267647533219a352` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art145
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 4 d.l. 132/2014 (Non accettazione dell'invito) — testo vigente, aggiornamento archivio n.d., versione `18d82d2c7a37c0a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art4
+- art. 144 d.lgs. 209/2005 (Azione diretta del danneggiato) — testo vigente, aggiornamento archivio 11/11/2026, versione `1a7286ed4f2f318f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art144
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
@@ -93,18 +107,20 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 1913 c.c. (Avviso all'assicuratore in caso di sinistro) — testo vigente, aggiornamento archivio 29/04/2026, versione `0f66a60b3cee0cb1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1913
+- art. 1917 c.c. (Assicurazione della responsabilità civile) — testo vigente, aggiornamento archivio 29/04/2026, versione `2b26a2ec2f45584e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1917
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
+- Corte di Cassazione — civile, sez. 3, n. 28997/2026 (testo integrale) — versione `695d09978be33f94` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328997O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28555/2026 (testo integrale) — versione `4004aeffa6059fc5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328555O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 23543/2026 (testo integrale) — versione `3bbe568ec3532d56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323543O&rows=1&wt=json
+- Corte costituzionale, n. 159/2022 (testo integrale) — versione `cc1:3bf118a50939` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/159
+- Corte costituzionale, n. 23/2010 (testo integrale) — versione `cc1:9d3bd7d67f14` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/23
 - Corte di Cassazione — civile, sez. 3, n. 32152/2024 (testo integrale) — versione `401a626fad4febf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024332152O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 25009/2026 (testo integrale) — versione `325e45be3717825a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026725009O&rows=1&wt=json
-- Corte costituzionale, n. 157/2011 (testo integrale) — versione `cc1:48e06a1984f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/157
-- Corte di Cassazione — civile, sez. 3, n. 26412/2026 (testo integrale) — versione `38b6979e36d4ae6b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326412O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21935/2026 (testo integrale) — versione `f05c2d6c87ffe234` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321935O&rows=1&wt=json
-- Corte costituzionale, n. 266/2019 (testo integrale) — versione `cc1:e7fe122ef8b0` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/266
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -116,3 +132,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|28758/2026
 - r9 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|159/2022, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte di Cassazione — civile|23543/2026, pronuncia:Corte di Cassazione — civile|28555/2026, pronuncia:Corte di Cassazione — civile|28997/2026, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — c
+- r11 · 25/11/2026 12:44 · fonti cambiate: norma:cc:1913, norma:cc:1917, norma:dlgs209:144
+- r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

@@ -1,0 +1,76 @@
+# Vendita e dell'assegnazione
+
+- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 501 c.p.c., art. 502 c.p.c., art. 503 c.p.c., art. 504 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: vendita forzata · assegnazione dei beni pignorati · istanza di vendita · cessazione della vendita
+- «Mi hanno pignorato dei beni: quando possono venderli?»
+- «Con la vendita del primo lotto il creditore è già stato pagato: si continua?»
+- «Sono creditore pignoratizio e voglio vendere la cosa data in pegno.»
+
+## Presupposti
+- La vendita forzata può farsi con incanto o senza, secondo le forme previste nei capi seguenti. — _art. 503 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'incanto può essere disposto solo quando il giudice ritiene probabile che la vendita con tale modalità abbia luogo ad un prezzo superiore della metà rispetto al valore del bene, determinato a norma dell'articolo 568 nonché, nel caso di beni mobili, degli articoli 518 e 540-bis . — _art. 503 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la vendita è fatta in più volte o in più lotti, deve cessare quando il prezzo già ottenuto raggiunge l'importo delle spese e dei crediti menzionati nell'articolo 495 primo comma. — _art. 504 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se sono intervenuti altri creditori, l'assegnazione può essere chiesta a vantaggio di uno solo o di più, d'accordo fra tutti. — _art. 505 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'assegnazione può essere fatta soltanto per un valore non inferiore alle spese di esecuzione e ai crediti aventi diritto a prelazione anteriore a quello dell'offerente. — _art. 506 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Salve le disposizioni speciali del codice civile, per l'espropriazione delle cose date in pegno e dei mobili soggetti ad ipoteca si seguono le norme del presente codice, ma l'assegnazione o la vendita può essere chiesta senza che sia stata preceduta da pignoramento. — _art. 502 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- L'istanza di assegnazione o di vendita dei beni pignorati non può essere proposta se non decorsi dieci giorni dal pignoramento, tranne che per le cose deteriorabili, delle quali può essere disposta l'assegnazione o la vendita immediata. — _art. 501 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In tal caso il termine per la istanza di assegnazione o di vendita decorre dalla notificazione del precetto. — _art. 502 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Il creditore pignorante può chiedere l'assegnazione dei beni pignorati, nei limiti e secondo le regole contenute nei capi seguenti. — _art. 505 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Per l'esecuzione forzata su cose mobili o immobili è competente il giudice del luogo in cui le cose si trovano. — _art. 26 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Non a caso, del resto, l’art. 501 cod. proc. civ. prescrive –sottolinea il ricorrente – che l’istanza di vendita vada “depositata dopo dieci giorni dal pignoramento (notificato e trascritto, nel caso di pignoramento immobiliare), ma entro 45 giorni (art. — _Corte di Cassazione — civile, sez. 3, n. 21859/2024_ (passaggio letto nel testo integrale della pronuncia)
+- in Fallimento, avverso un decreto - dichiarato nullo all'esito dell'opposizione - di assegnazione immediata di beni pignorati ex art. 501 cod. proc. civ.; - che il primo motivo denuncia - ai sensi dell'art. — _Corte di Cassazione — civile, sez. 3, n. 4046/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Con il primo motivo d'impugnazione il ricorrente deduce la «violazione del combinato disposto di cui all'art. 501 c.p.c., 502 c.p.c., 505, primo comma e secondo comma, c.p.c., 506 c.p.c., 507 c.p.c., 529 c.p.c., 530, primo, secondo, terzo, quarto e quinto comma, c.p.c., 532, primo e secondo comma, c.p.c., 534 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 35004/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Il presupposto di tale “rivoluzione” va certamente individuato nella previsione del comma secondo dell’art. 503 c.p.c.[come introdotto dall ’ art. — _Corte di Cassazione — civile, sez. 3, n. 21860/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 119 del 2016), che ha novellato l'art. 503 c.p.c., inserendovi il comma 2, recante secondo attenta dottrina una "norma a contenuto impossibilel, può anche convenirsi sulla natura processuale del termine in discorso, perché esso si innesta in una scansione sub-procedimentale tesa alla pro vocatio ad offerendum (che inizia con l'ordinanza di vendita con incanto, cui segue la pubblicazione dell'avvi — _Corte di Cassazione — civile, sez. 3, n. 18421/2022_ (passaggio letto nel testo integrale della pronuncia)
+- noramento – dallaItalfondiario S.p.A., quale mandataria della Castello Finance s.r.l.,cessionaria dei crediti vantati nei confronti dell’esecutato da diversiistituti di credito.Nel corso dell’espropriazione si svolsero, in contraddittorio tra ilPerlini e Italfondiario, alcuni subprocedimenti (per la cessazione dellavendita forzata fatta a lotti ex art. 504 cod. proc. civ. e per la riduzionedel pignoramento ex art. — _Corte di Cassazione — civile, sez. 3, n. 13090/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 501 c.p.c. (Termine dilatorio del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `4808d458e0af7063` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art501
+- art. 502 c.p.c. (Termine per l'assegnazione o la vendita del pegno) — testo vigente, aggiornamento archivio n.d., versione `acd1b4ee291b9a1c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art502
+- art. 503 c.p.c. (Modi della vendita forzata) — testo vigente, aggiornamento archivio n.d., versione `b4d39521d3964605` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art503
+- art. 504 c.p.c. (Cessazione della vendita forzata) — testo vigente, aggiornamento archivio n.d., versione `130626f2561b5c30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art504
+- art. 505 c.p.c. (Assegnazione) — testo vigente, aggiornamento archivio n.d., versione `c252b6012e119bfa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art505
+- art. 506 c.p.c. (Valore minimo per l'assegnazione) — testo vigente, aggiornamento archivio n.d., versione `bb62cd3cb180207c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art506
+- art. 507 c.p.c. (Forma dell'assegnazione) — testo vigente, aggiornamento archivio n.d., versione `88eb8fbe5524efcc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art507
+- art. 508 c.p.c. (Assunzione di debiti da parte dell'aggiudicatario o dell'assegnatario) — testo vigente, aggiornamento archivio n.d., versione `efeed28cdccc9416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art508
+- art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
+- Corte di Cassazione — civile, sez. 3, n. 21859/2024 (testo integrale) — versione `efc22e4f34588881` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321859S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 4046/2023 (testo integrale) — versione `2e571869fbfb1de9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023304046O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 35004/2022 (testo integrale) — versione `24397df0792c6ca9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022335004O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 21860/2024 (testo integrale) — versione `a07ae7dcfc87b5b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321860S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 18421/2022 (testo integrale) — versione `2d1e2c4e53ec79b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022318421S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 13090/2026 (testo integrale) — versione `cd98fc68382e1f79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313090O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

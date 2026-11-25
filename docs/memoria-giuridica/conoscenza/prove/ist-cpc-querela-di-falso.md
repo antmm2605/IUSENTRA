@@ -1,0 +1,77 @@
+# Querela di falso
+
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: querela di falso · falsità del documento · impugnazione dell'atto pubblico · falso documentale
+- «Nel rogito notarile c'è scritto che ero presente, ma io quel giorno non c'ero.»
+- «Il verbale prodotto dalla controparte è stato alterato dopo la firma.»
+- «La relata di notifica dice una cosa diversa da quello che è successo davvero.»
+
+## Presupposti
+- La querela di falso può proporsi tanto in via principale quanto in corso di causa in qualunque stato e grado di giudizio, finchè la verità del documento non sia stata accertata con sentenza passata in giudicato. — _art. 221 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando è proposta querela di falso in corso di causa, il giudice istruttore interpella la parte che ha prodotto il documento se intende valersene in giudizio. — _art. 222 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la risposta è negativa, il documento non è utilizzabile in causa; se è affermativa, il giudice, che ritiene il documento rilevante, autorizza la presentazione della querela nella stessa udienza o in una successiva; ammette i mezzi istruttori che ritiene idonei, e dispone i modi e i termini della loro assunzione. — _art. 222 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nell'udienza in cui è presentata la querela, si forma processo verbale di deposito nelle mani del cancelliere del documento impugnato. — _art. 223 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il documento impugnato di falso si trova presso un depositario, il giudice istruttore può ordinarne il sequestro con le forme previste nel codice di procedura penale, dopo di che si redige il processo verbale di cui all'articolo precedente. — _art. 224 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. 173 Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. 173. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Sulla querela di falso pronuncia il tribunale in composizione monocratica. 173 Il giudice può trattenere la causa in decisione sulla querela indipendentemente dal merito. — _art. 225 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Passando all’esame dei motivi del ricorso, il primo di essi è rubricatocome segue: nullità della sentenza per violazione dell’art. 221 c.p.c. inrelazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 25658/2026_ (passaggio letto nel testo integrale della pronuncia)
+- del 2 ottobre 2013 e lavisura camerale prodotta dall’Agenzia delle Entrate, documenti posti afondamento dell’avviso di accertamento impugnato.2.3 Maria Lecis deduce che, avendo il suo difensore reiteratonell’udienza pubblica l’istanza di interpello prevista dall’art. 222 c.p.c., giàformulata nell’atto introduttivo, la mancata risposta positivadell’Amministrazione avrebbe imposto alla CTR di dichiarare inutilizzabili idocumenti contestati e di fissare una nuova udienza per consentirle diillustrare gli effetti di tale inutilizzabilità sulla domanda di revocazione.La Commissione avrebbe dovuto esaminare il ricorso dopo aver — _Corte di Cassazione — civile, sez. 5, n. 29502/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 137/2020”, per non avere i giudici d’appello invitatol’appellata, ex art. 222 c.p.c., a specificare se intendesse avvalersi o menodell’avviso di ricevimento, oggetto di querela di falso proposta in viasubordinata dall’appellante, relativo alla notifica contenente l’avviso diaccertamento n. — _Corte di Cassazione — civile, sez. 5, n. 24745/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Proprio per tale ragione ilgiudice ha il potere di non autorizzare la presentazione della querela, appuntoper difetto di rilevanza del documento, ai sensi dell’art. 222 c.p.c. sullaquerela di falso, norma con cui il legislatore dispone: “Quando è propostaquerela di falso in corso di causa, il giudice istruttore interpella la parte cheha prodotto il documento se intende valersene in giudizio. — _Corte di Cassazione — civile, sez. L, n. 20134/2026_ (passaggio letto nel testo integrale della pronuncia)
+- dall'interpello della parteche ha prodotto il documento impugnato di falso per sapere se dellostesso intenda, o meno avvalersi, ai fini delle determinazioniconseguenziali del giudice contemplate nella seconda parte di tale articoloe dell'eventuale successiva redazione del verbale di deposito deldocumento impugnato di falso dell'art. 223 c.p.c.;che quando nel giudizio di legittimità è stata disposta la trattazione incamera di consiglio ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 12254/2026_ (passaggio letto nel testo integrale della pronuncia)
+- con riguardoall’art. 225 cod. proc. civ. – Art. — _Corte di Cassazione — civile, sez. 2, n. 11837/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 221 c.p.c. (Modo di proposizione e contenuto della querela) — testo vigente, aggiornamento archivio n.d., versione `55a4546d7a92e54e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art221
+- art. 222 c.p.c. (Interpello della parte che ha prodotto la scrittura) — testo vigente, aggiornamento archivio n.d., versione `390a719d91563897` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art222
+- art. 223 c.p.c. (Processo verbale di deposito del documento) — testo vigente, aggiornamento archivio n.d., versione `505ac5edab66af3f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art223
+- art. 224 c.p.c. (Sequestro del documento) — testo vigente, aggiornamento archivio n.d., versione `bd1d9bb9ad65d92a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art224
+- art. 225 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `f62ca4ec8cc15296` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art225!vig=2022-10-17
+- art. 225 c.p.c. (Decisione sulla querela) — testo vigente, aggiornamento archivio n.d., versione `7586fdb2c7589c0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art225
+- art. 226 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `6b481c746b2b7416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226!vig=2022-10-17
+- art. 226 c.p.c. (Contenuto della sentenza) — testo vigente, aggiornamento archivio n.d., versione `9dd55fb5d5a62a3f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226
+- art. 227 c.p.c. (Esecuzione della sentenza che ha pronunciato sulla querela) — testo vigente, aggiornamento archivio n.d., versione `4de98b6d2ee8b47f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art227
+- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
+- Corte di Cassazione — civile, sez. 2, n. 25658/2026 (testo integrale) — versione `8937838e8f44ec72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225658O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29502/2026 (testo integrale) — versione `168c3cc2ee07f783` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529502O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 24745/2026 (testo integrale) — versione `3e4087212fed8546` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524745I&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 20134/2026 (testo integrale) — versione `48380ec4e50d41cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20134O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 12254/2026 (testo integrale) — versione `159d8519dc7fd8d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212254I&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 11837/2026 (testo integrale) — versione `6dbfda6253257849` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211837O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti

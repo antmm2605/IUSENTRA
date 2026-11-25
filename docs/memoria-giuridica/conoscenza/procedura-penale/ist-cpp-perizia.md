@@ -1,0 +1,91 @@
+# Perizia
+
+- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 220 c.p.p., art. 221 c.p.p., art. 222 c.p.p., art. 223 c.p.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: perizia · perito del giudice · consulenza tecnica nel processo penale · ricusazione del perito
+- «Il giudice ha nominato un perito per l'incidente: posso affiancargli un mio esperto?»
+- «Il perito nominato aveva già lavorato per la controparte: posso oppormi?»
+
+## Presupposti
+- La perizia è ammessa quando occorre svolgere indagini o acquisire dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche. — _art. 220 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice nomina il perito scegliendolo tra gli iscritti negli appositi albi o tra persone fornite di particolare competenza nella specifica disciplina. — _art. 221 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando la perizia è dichiarata nulla, il giudice cura, ove possibile, che il nuovo incarico sia affidato ad altro perito. — _art. 221 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice affida l'espletamento della perizia a più persone quando le indagini e le valutazioni risultano di notevole complessità ovvero richiedono distinte conoscenze in differenti discipline. — _art. 221 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando esiste un motivo di astensione, il perito ha l'obbligo di dichiararlo. — _art. 223 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Il perito ha l'obbligo di prestare il suo ufficio, salvo che ricorra uno dei motivi di astensione previsti dall'articolo 36. — _art. 221 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il perito può essere ricusato dalle parti nei casi previsti dall'articolo 36 a eccezione di quello previsto dal comma 1 lettera h) del medesimo articolo. — _art. 223 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice, sentito il perito, provvede con ordinanza alla sua sostituzione, salvo che il ritardo o l'inadempimento sia dipeso da cause a lui non imputabili. — _art. 231 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora, successivamente alla nomina del consulente tecnico, sia disposta perizia, ai consulenti tecnici già nominati sono riconosciuti i diritti e le facoltà previsti dall'articolo 230, salvo il limite previsto dall'articolo 225 comma 1. — _art. 233 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Quando non ritiene di concedere il termine, il giudice provvede alla sostituzione del perito; altrimenti fissa la data, non oltre novanta giorni, nella quale il perito stesso dovrà rispondere ai quesiti e dispone perché ne venga data comunicazione alle parti e ai consulenti tecnici. — _art. 227 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Non può prestare ufficio di perito, a pena di nullità: a) il minorenne, l'interdetto, l'inabilitato e chi è affetto da infermità di mente; b) chi è interdetto anche temporaneamente dai pubblici uffici ovvero è interdetto o sospeso dall'esercizio di una professione o di un'arte; c) chi è sottoposto a misure di sicurezza personali o a misure di prevenzione; d) chi non può essere assunto come testimone o ha facoltà di astenersi dal testimoniare o chi è chiamato a prestare ufficio di testimone o di interprete; e) chi è stato nominato consulente tecnico nello stesso procedimento o in un procedimento connesso. — _art. 222 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'atto è nullo se la persona sottoposta al prelievo o agli accertamenti non è assistita dal difensore nominato . — _art. 224-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Disposta la perizia, il pubblico ministero e le parti private hanno facoltà di nominare propri consulenti tecnici in numero non superiore, per ciascuna parte, a quello dei periti. — _art. 225 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le parti private, nei casi e alle condizioni previste dalla legge sul patrocinio statale dei non abbienti, hanno diritto di farsi assistere da un consulente tecnico a spese dello Stato. 338. — _art. 225 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se, per la complessità dei quesiti, il perito non ritiene di poter dare immediata risposta, può chiedere un termine al giudice. — _art. 227 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+- Quando si procede per delitto non colposo, consumato o tentato, per il quale la legge stabilisce la pena dell'ergastolo o della reclusione superiore nel massimo a tre anni , per i delitti di cui agli articoli 589-bis e 590-bis del codice penale e negli altri casi espressamente previsti dalla legge, se per l'esecuzione della perizia è necessario compiere atti idonei ad incidere sulla libertà personale, quali il prelievo di capelli, di peli o di mucosa del cavo orale su persone viventi ai fini della determinazione del profilo del DNA o accertamenti medici, e non vi è il consenso della persona da sottoporre all'esame del perito, il giudice, anche d'ufficio, ne dispone con ordinanza motivata l'esecuzione coattiva, se essa risulta assolutamente indispensabile per la prova dei fatti. — _art. 224-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Oltre a quanto disposto dall'articolo 224, l'ordinanza di cui al comma 1 contiene, a pena di nullità: a) le generalità della persona da sottoporre all'esame e quanto altro valga ad identificarla; b) l'indicazione del reato per cui si procede, con la descrizione sommaria del fatto; c) l'indicazione specifica del prelievo o dell'accertamento da effettuare e delle ragioni che lo rendono assolutamente indispensabile per la prova dei fatti; d) l'avviso della facoltà di farsi assistere da un difensore o da persona di fiducia; e) l'avviso che, in caso di mancata comparizione non dovuta a legittimo impedimento, potrà essere ordinato l'accompagnamento coattivo ai sensi del comma 6; f) l'indicazione del luogo, del giorno e dell'ora stabiliti per il compimento dell'atto e delle modalità di compimento. — _art. 224-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+- A tale proposito va ricordato che questa Corte ha chiarito che «l'espletamento di una perizia dichiarata nulla non costituisce causa di incompatibilità del perito ai fini del conferimento di un nuovo incarico nel medesimo procedimento penale, in quanto al perito si applicano i casi di incompatibilità previsti dall'art. 222 cod. proc. pen. e non le cause di incompatibilità previste per il giudice dall'art. — _Corte di Cassazione — penale, sez. 4, n. 312/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- L'art. 220 cod. proc. pen. circoscrive, infatti, l'ammissione della perizia ai casi in cui occorra svolgere indagini o acquisire dati o valutazioni che richiedano specifiche competenze tecniche, scientifiche o artistiche; la medesima logica governa la consulenza tecnica di parte, anche fuori dei casi di perizia, poiché essa è destinata a introdurre nel processo un sapere sp — _Corte di Cassazione — penale, sez. 6, n. 36100/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In tema di valutazione delle risultanze peritali, posto che la perizia viene disposta, come previsto dall'art. 220 cod. proc. pen., "quando occorre svolgere indagini o acquisire dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche" (competenze che, pertanto, debbono ritenersi, per definizione, escluse dalle cognizioni del giudice e, in genere dalle nozioni di comune esperienza), ne deriva che sarebbe contraddittorio pretendere dal giudic — _Corte di Cassazione — penale, sez. 3, n. 35628/2026_ (passaggio letto nel testo integrale della pronuncia)
+- oncentrata sulla credibilità intrinseca ed estrinseca del narrato della personaoffesa senza effettuare alcun un approfondimento preventivo sulla capacità ditestimoniare, omettendo apoditticamente di confrontarsi con i dati oggettivirisultanti da riscontri documentali che imponevano in via preliminarel'accertamento tecnico sollecitato ai sensi dell'art. 220 cod. proc. pen..2.2. — _Corte di Cassazione — penale, sez. 3, n. 33612/2026_ (passaggio letto nel testo integrale della pronuncia)
+- dente la loro attività come aspetto essenziale dell'esercizio del diritto di difesa in relazione alle ipotesi in cui la decisione sulla responsabilità penale dell'imputato comporti lo svolgimento di indagini o l'acquisizione di dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche, secondo la formulazione dell'art. 220 del codice di procedura penale. — _Corte costituzionale, n. 33/1999_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nei giudizi riuniti di legittimità costituzionale dell'art. 220, secondo comma, del codice di procedura penale e degli artt. — _Corte costituzionale, n. 122/1971_ (passaggio letto nel testo integrale della pronuncia)
+- pen.in relazione agli artt. 221 cod. proc. pen. e67 e 73 disp. — _Corte di Cassazione — penale, sez. 7, n. 37149/2025_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Documenti e dati da verificare.
+- Corte costituzionale, n. 91/1975: disponibile solo la massima; fatti e motivazione non letti.
+
+## Fonti con versione
+- art. 220 c.p.p. (Oggetto della perizia) — testo vigente, aggiornamento archivio n.d., versione `179dcf7f97cc867e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art220
+- art. 221 c.p.p. (Nomina del perito) — testo vigente, aggiornamento archivio n.d., versione `dc16e540711bf5a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art221
+- art. 222 c.p.p. (Incapacità e incompatibilità del perito) — testo vigente, aggiornamento archivio n.d., versione `678a252b443afbe2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art222
+- art. 223 c.p.p. (Astensione e ricusazione del perito) — testo vigente, aggiornamento archivio n.d., versione `cf6d955b155d1408` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art223
+- art. 224 c.p.p. (Provvedimenti del giudice) — testo vigente, aggiornamento archivio n.d., versione `26c6c5fd6da4df43` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art224
+- art. 224-bis c.p.p. (Provvedimenti del giudice per le perizie che richiedono il compimento di atti idonei ad incidere sulla libertà personale) — testo vigente, aggiornamento archivio n.d., versione `b3b2608c84cd171c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art224bis
+- art. 225 c.p.p. (Nomina del consulente tecnico) — testo vigente, aggiornamento archivio n.d., versione `7a3097dd0ae65234` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art225
+- art. 226 c.p.p. (Conferimento dell'incarico) — testo vigente, aggiornamento archivio n.d., versione `8ef928acba938774` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art226
+- art. 227 c.p.p. (Relazione peritale) — testo vigente, aggiornamento archivio n.d., versione `0ff372b83efce494` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art227
+- art. 228 c.p.p. (Attività del perito) — testo vigente, aggiornamento archivio n.d., versione `3acd6a2a2d25505d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art228
+- art. 229 c.p.p. (Comunicazioni relative alle operazioni peritali) — testo vigente, aggiornamento archivio n.d., versione `c299b874436a4f13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art229
+- art. 230 c.p.p. (Attività dei consulenti tecnici) — testo vigente, aggiornamento archivio n.d., versione `6ea6a9cb23a191fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art230
+- art. 231 c.p.p. (Sostituzione del perito) — testo vigente, aggiornamento archivio n.d., versione `81abb1ecd754edd2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art231
+- art. 232 c.p.p. (Liquidazione del compenso al perito) — testo vigente, aggiornamento archivio n.d., versione `9fad7d3f905ed33b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art232
+- art. 233 c.p.p. (Consulenza tecnica fuori dei casi di perizia) — testo vigente, aggiornamento archivio n.d., versione `fe820175d9866125` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art233
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- Corte di Cassazione — penale, sez. 4, n. 312/2026 (testo integrale) — versione `09be9153793e5caa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026400312S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 36100/2026 (testo integrale) — versione `8919570185e64229` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636100S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 35628/2026 (testo integrale) — versione `f4d68ecb4937c72f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026335628S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 33612/2026 (testo integrale) — versione `a4ffff233c578755` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333612S&rows=1&wt=json
+- Corte costituzionale, n. 33/1999 (testo integrale) — versione `cc1:07c228ae0f9e` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/33
+- Corte costituzionale, n. 122/1971 (testo integrale) — versione `cc1:eb332d86e2a2` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/122
+- Corte di Cassazione — penale, sez. 7, n. 37149/2025 (testo integrale) — versione `ee48878d704428e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025737149O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

@@ -1,25 +1,34 @@
 # Esecuzione penale e incidente di esecuzione
 
-- ID: `ist-esecuzione-penale` · materia: penale · revisione 2 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-esecuzione-penale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza al giudice dell'esecuzione (art. 666 c.p.p.) o al tribunale di sorveglianza per le misure alternative.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: esecuzione penale · incidente di esecuzione · ordine di esecuzione · sospensione dell'ordine di carcerazione · giudice dell'esecuzione
+- «Mi è arrivato un ordine di carcerazione sospeso per una vecchia condanna.»
+- «Ho due condanne per fatti simili e mi chiedo se possano essere unificate.»
+- «La pena che vogliono farmi scontare mi sembra calcolata in modo sbagliato.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Salvo diversa disposizione di legge, competente a conoscere dell'esecuzione di un provvedimento è il giudice che lo ha deliberato. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando è stato proposto appello, se il provvedimento è stato confermato o riformato soltanto in relazione alla pena, alle misure di sicurezza o alle disposizioni civili, è competente il giudice di primo grado; altrimenti è competente il giudice di appello. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Il magistrato di sorveglianza provvede senza ritardo con ordinanza adottata ai sensi dell' articolo 69-bis della legge 26 luglio 1975, n. 354 . La presente disposizione non si applica nei confronti dei condannati per i delitti di cui all' articolo 4-bis della legge 26 luglio 1975, n. 354 . — _art. 656 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Se la richiesta appare manifestamente infondata per difetto delle condizioni di legge ovvero costituisce mera riproposizione di una richiesta già rigettata, basata sui medesimi elementi, il giudice o il presidente del collegio, sentito il pubblico ministero, la dichiara inammissibile con decreto motivato, che è notificato entro cinque giorni all'interessato. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tuttavia, se è detenuto o internato in luogo posto fuori della circoscrizione del giudice e non consente all'audizione mediante collegamento a distanza, l'interessato è sentito prima del giorno dell'udienza dal magistrato di sorveglianza del luogo, salvo che il giudice ritenga di disporre la traduzione. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Per pene detentive (anche residue) non superiori a tre anni, o quattro nei casi dell'art. 47-ter ord. pen., il pubblico ministero sospende l'esecuzione e notifica ordine e decreto di sospensione per consentire l'istanza di misure alternative. — _art. 656 c.p.p._ (ancora letterale trovata nel testo vigente)
 - È competente per l'esecuzione il giudice che ha deliberato il provvedimento (salve le regole per i giudizi di impugnazione); procede a richiesta del pubblico ministero, dell'interessato o del difensore. — _art. 665 c.p.p.; art. 666 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Tuttavia, se i provvedimenti sono stati emessi da giudici ordinari e giudici speciali, è competente in ogni casi il giudice ordinario. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si osservano, in quanto applicabili, le disposizioni sulle impugnazioni e quelle sul procedimento in camera di consiglio davanti alla corte di cassazione. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -30,22 +39,38 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - pena residua (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- Ne consegueche giudice competente è il giudice dell’esecuzione, il quale deve essereindividuato in base ai criteri enunciati dall’art. 665 cod. proc. pen., cosìcome interpretati da questa Corte di legittimità. — _Corte di Cassazione — penale, sez. 1, n. 39327/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ha a sua volta dichiarato la propria incompetenza ritenendo trattarsi di questione afferente al titolo esecutivo di competenza funzionale del Giudice dell'esecuzione ex art. 665 cod. proc. pen. sollevando in data 21 maggio 2065 conflitto negativo avanti a questa Corte. — _Corte di Cassazione — penale, sez. 1, n. 38651/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- 651945).Ciò qualunque ne sia la fonte e, quindi, a prescindere dalla natura delcredito e anche se questo è la conseguenza della condanna al pagamento di unapena pecuniaria, essendo a tal fine sufficiente la produzione dell'ordine diesecuzione emesso dal pubblico ministero ai sensi dell'art. 656 cod. proc. pen.,trattandosi di mera entrata patrimoniale dello Stato, suscettibile di riscossionemediante ruolo (Sez. — _Corte di Cassazione — penale, sez. 1, n. 40625/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ne richiamata, il Procuratore generale non abbia sospeso l’ordine diesecuzione e trasmesso gli atti al magistrato di sorveglianza per ledeterminazioni in ordine all’esecuzione della pena presso il domicilio, dovendotale procedura attivarsi anche nel caso in cui il condannato, nei cui confronti siastata sospesa l’esecuzione della pena ai sensi dell’art. 656 cod. proc. pen., nonabbia richiesto alcuna misura alternativa.2.2Con il secondo motivo ha denunciato vizio di motivazione in relazione aldisconoscimento dei presupposti della continuazione.Ha censurato la decisione del Tribunale di Rovereto, dolendosi dell’omessoriscontro dell’anelato vincolo a dispetto dell’omogeneità e della contiguitàtemporale tra i reati, det — _Corte di Cassazione — penale, sez. 1, n. 40477/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 656, comma 4-bis, ultimo periodo, del codice di procedura penale, promosso dalla Corte di cassazione, prima sezione penale, nel procedimento penale a carico di S. — _Corte costituzionale, n. 203/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ispirata da esigenze deflattive e di razionalizzazione procedimentale, osservando altresì che la spinta psicologica insita nel meccanismo della liberazione anticipata non sarebbe intaccata, alla luce delle coeve modifiche all'art. 656 del codice di procedura penale, in forza delle quali l'ordine di esecuzione deve ora indicare le detrazioni di pena che potranno essere conseguite a titolo di liberazione anticipata; che - aggiunge l'Avvocatura dello Stato - le modifiche regolamentari attuative della novella recata dal d.l. — _Corte costituzionale, n. 187/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 656, comma 9, lettera a), del codice di procedura penale e dell'art. — _Corte costituzionale, n. 68/2026_ (passaggio letto nel testo integrale della pronuncia)
+- rrevocabile il 29 novembre 2024), rideterminando la penacomplessiva in anni quattro, mesi sei di reclusione ed euro 22.000 di multa.2.Avverso l'ordinanza propone ricorso per cassazione il Procuratoredella Repubblica presso il Tribunale di Napoli Nord deducendo, con un unicomotivo, la violazione di legge, per inosservanza o erronea applicazionedell'art. 665, comma 4, cod. proc. pen.Il ricorrente deduce l’incompetenza del Tribunale di Napoli Nord,dovendo ritenersi la competenza del giudice dell’esecuzione del Tribunale diSanta Maria C.V. — _Corte di Cassazione — penale, sez. 1, n. 38949/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_esecuzione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri.
 
 ## Fonti con versione
 - art. 665 c.p.p. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `6b5777c560d33a1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art665
 - art. 666 c.p.p. (Procedimento di esecuzione) — testo vigente, aggiornamento archivio n.d., versione `1e271aefa25544bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art666
 - art. 656 c.p.p. (Esecuzione delle pene detentive) — testo vigente, aggiornamento archivio n.d., versione `9e9a4738926f8beb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art656
+- Corte di Cassazione — penale, sez. 1, n. 39327/2026 (testo integrale) — versione `3a5fc03643d64a0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139327S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 38651/2026 (testo integrale) — versione `393fd2f5e7003d2c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138651S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40625/2026 (testo integrale) — versione `2a61c9d8bf6b7542` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140625S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40477/2026 (testo integrale) — versione `5abea59bcdce2243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140477S&rows=1&wt=json
+- Corte costituzionale, n. 203/2026 (testo integrale) — versione `cc1:9279343f318a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/203
+- Corte costituzionale, n. 187/2026 (testo integrale) — versione `cc1:1c9e4ae91f21` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/187
+- Corte costituzionale, n. 68/2026 (testo integrale) — versione `cc1:dd5bc439a48d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/68
+- Corte di Cassazione — penale, sez. 1, n. 38949/2026 (testo integrale) — versione `9371082467623a03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138949S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|187/2026, pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026, pronuncia:Corte di Cassazione — penale|38651/2026, pronuncia:Corte di Cassazione — penale|38949/2026, pronuncia:Corte di Cassazione — penale|39327/2026, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

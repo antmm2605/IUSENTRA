@@ -1,0 +1,97 @@
+# Comunione in generale
+
+- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 1100 c.c., art. 1101 c.c., art. 1102 c.c., art. 1103 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: comunione · comproprietà · uso della cosa comune · quote dei comunisti · scioglimento della comunione
+- «Io e mia sorella siamo proprietari della casa al mare e lei la usa da sola tutta l'estate.»
+- «Voglio vendere la mia metà dell'appartamento ma l'altro comproprietario si oppone.»
+- «Il comproprietario ha fatto lavori sul bene comune senza chiedermi niente.»
+
+## Presupposti
+- Quando la proprietà o altro diritto reale spetta in comune a più persone, se il titolo o la legge non dispone diversamente, si applicano le norme seguenti. — _art. 1100 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ciascun partecipante può servirsi della cosa comune, purché non ne alteri la destinazione e non impedisca agli altri partecipanti di farne parimenti uso secondo il loro diritto. — _art. 1102 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il partecipante non può estendere il suo diritto sulla cosa comune in danno degli altri partecipanti, se non compie atti idonei a mutare il titolo del suo possesso. — _art. 1102 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ciascun partecipante può disporre del suo diritto e cedere ad altri il godimento della cosa nei limiti della sua quota. — _art. 1103 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ciascun partecipante deve contribuire nelle spese necessarie per la conservazione e per il godimento della cosa comune e nelle spese deliberate dalla maggioranza a norma delle disposizioni seguenti, salva la facoltà di liberarsene con la rinunzia al suo diritto. — _art. 1104 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Ciascuno dei partecipanti dissenzienti può impugnare davanti all'autorità giudiziaria il regolamento della comunione entro trenta giorni dalla deliberazione che lo ha approvato. — _art. 1107 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per gli assenti il termine decorre dal giorno in cui è stata loro comunicata la deliberazione. — _art. 1107 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'impugnazione deve essere proposta, sotto pena di decadenza, entro trenta giorni dalla deliberazione. — _art. 1109 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ciascun partecipante può esigere che siano estinte le obbligazioni in solido contratte per la cosa comune, le quali siano scadute o scadano entro l'anno dalla domanda di divisione. — _art. 1115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Tutti i partecipanti hanno diritto di concorrere nell'amministrazione della cosa comune. — _art. 1105 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non si prendono i provvedimenti necessari per l'amministrazione della cosa comune o non si forma una maggioranza, ovvero se la deliberazione adottata non viene eseguita, ciascun partecipante può ricorrere all'autorità giudiziaria. — _art. 1105 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ipoteca può essere tuttavia consentita dalla maggioranza indicata dal primo comma, qualora abbia lo scopo di garantire la restituzione delle somme mutuate per la ricostruzione o per il miglioramento della cosa comune. — _art. 1108 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ciascuno dei componenti la minoranza dissenziente può impugnare davanti all'autorità giudiziaria le deliberazioni della maggioranza: 1) nel caso previsto dal secondo comma dell'articolo 1105, se la deliberazione è gravemente pregiudizievole alla cosa comune; 2) se non è stata osservata la disposizione del terzo comma dell'art. 1105; 3) se la deliberazione relativa a innovazioni o ad altri atti eccedenti l'ordinaria amministrazione è in contrasto con le norme del primo e del secondo comma dell'art. 1108. — _art. 1109 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il partecipante che, in caso di trascuranza degli altri partecipanti o dell'amministratore, ha sostenuto spese necessarie per la conservazione della cosa comune, ha diritto al rimborso. — _art. 1110 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+- Le quote dei partecipanti alla comunione si presumono eguali. — _art. 1101 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Si sostiene che, in ogni caso, l’azienda agricola diVincenzo Cairelli, dopo il suo decesso, venne gestita nella forma della comunioneereditaria ai sensi dell’art. 1100 c.c., ossia come comunione di godimento ex art.2248 c.c., e la sua formalizzazione fu necessaria onde dotarsi di rilevanzaesterna, al solo fine di poter consentire la presentazione delle domande diN. — _Corte di Cassazione — civile, sez. 3, n. 25731/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1134 c.c., a differenza di quanto previstodall'art. 1100 c.c. nella comunione ordinaria, non insorge in caso ditrascuranza degli altri comunisti, ma presuppone il requisitodell'urgenza, intendendo la legge trattare con rigore la possibilità cheil singolo possa intervenire nell'amministrazione dei beni in proprietà”(Cass. — _Corte di Cassazione — civile, sez. 2, n. 22812/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ei due de cuius divengono della massa e, poiché ibeni intestati ai coeredi formano oggetto di collazione in natura - conle sentenze sono stati assegnati ad altri coeredi -, anche detti benientrano a far parte della comunione ereditaria; il contratto di affitto,quindi, ha ad oggetto beni ereditari, rispetto ai quali vi è concorso deipartecipanti ex art. 1101 c.c.; poiché si tratta del corrispettivomaturato dopo l'apertura della successione, esso costituisce uncredito sorto direttamente, giorno per giorno ex art. — _Corte di Cassazione — civile, sez. 2, n. 24375/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1118 c.c., al principiodi proporzionalità tra proprietà individuali e intero fabbricato, ecomunque nel rispetto dell’art. 1101 c.c., a mente del quale le quotedei partecipanti alla comunione si presumono uguali. — _Corte di Cassazione — civile, sez. 2, n. 20676/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il motivo è infondato.In caso di acquisto pro indiviso di un immobile effettuato da dueconviventi more uxorio per quote uguali in difetto di diversa indicazionenel titolo, stante la presunzione di cui all'art. 1101 c.c., il maggiorapporto fornito dal co-acquirente nella corresponsione del prezzo nonpuò presumersi effettuato in favore dell’altro a titolo di liberalità,avente giustificazione nella mera convivenza, senza che sia fornitadimostrazione, anche mediante presunzioni, purché serie, dell'animusdonandi. — _Corte di Cassazione — civile, sez. 2, n. 20468/2026_ (passaggio letto nel testo integrale della pronuncia)
+- partizione dellespese del condominio secondo le tabelle millesimali elaborate dalperito ed accolse la domanda riconvenzionale proposta da SimoneConti, ritenendo che l’utilizzo della cosa comune (in particolarel’androne del palazzo per accedere al magazzino e ai bagni) da partedi quest’ultimo non esorbitasse l’uso consentito a ciascun comunistadall’art. 1102 cod. civ.3.La Corte d’appello di Roma riformò la sentenza di primo grado,ritenendo che l’attività di ristorazione esercitata dal Contideterminasse un uso esorbitante rispetto a quello consentito dall’art.1102 cod. — _Corte di Cassazione — civile, sez. 2, n. 29455/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 1100 c.c. (Norme regolatrici) — testo vigente, aggiornamento archivio n.d., versione `a985c17a0d78764f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1100
+- art. 1101 c.c. (Quote dei partecipanti) — testo vigente, aggiornamento archivio n.d., versione `7566bc79ecf51414` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1101
+- art. 1102 c.c. (Uso della cosa comune) — testo vigente, aggiornamento archivio n.d., versione `d9950bf2bb366296` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1102
+- art. 1103 c.c. (Disposizione della quota) — testo vigente, aggiornamento archivio n.d., versione `9d092881b4a84519` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1103
+- art. 1104 c.c. (Obblighi dei partecipanti) — testo vigente, aggiornamento archivio n.d., versione `888f88215ebbec48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1104
+- art. 1105 c.c. (Amministrazione) — testo vigente, aggiornamento archivio n.d., versione `baddcf4e1a63fa38` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1105
+- art. 1106 c.c. (Regolamento della comunione e nomina di amministratore) — testo vigente, aggiornamento archivio n.d., versione `4325e8fe878bab52` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1106
+- art. 1107 c.c. (Impugnazione del regolamento) — testo vigente, aggiornamento archivio n.d., versione `b8295977482a463f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1107
+- art. 1108 c.c. (Innovazioni e altri atti eccedenti l'ordinaria amministrazione) — testo vigente, aggiornamento archivio n.d., versione `91654fa071c13c91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1108
+- art. 1109 c.c. (Impugnazione delle deliberazioni) — testo vigente, aggiornamento archivio n.d., versione `f74770de5928f4c2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1109
+- art. 1110 c.c. (Rimborso di spese) — testo vigente, aggiornamento archivio n.d., versione `bf590ff00799cc31` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1110
+- art. 1111 c.c. (Scioglimento della comunione) — testo vigente, aggiornamento archivio n.d., versione `1b8a9b6d3df1b6e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1111
+- art. 1112 c.c. (Cose non soggette a divisione) — testo vigente, aggiornamento archivio n.d., versione `6dfe4f32664953d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1112
+- art. 1113 c.c. (Intervento nella divisione e opposizioni) — testo vigente, aggiornamento archivio n.d., versione `ab77b837327f2a02` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1113
+- art. 1114 c.c. (Divisione in natura) — testo vigente, aggiornamento archivio n.d., versione `adeac09d47b7555c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1114
+- art. 1115 c.c. (Obbligazioni solidali dei partecipanti) — testo vigente, aggiornamento archivio n.d., versione `711a01258c689cbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1115
+- art. 1116 c.c. (Applicabilità delle norme sulla divisione ereditaria) — testo vigente, aggiornamento archivio n.d., versione `e57bf57f376506d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1116
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- Corte di Cassazione — civile, sez. 3, n. 25731/2026 (testo integrale) — versione `8111925401007af0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325731O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 22812/2026 (testo integrale) — versione `3f4a5d6d5a02cd30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222812O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 24375/2026 (testo integrale) — versione `8a9972b0f7029e1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224375O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 20676/2026 (testo integrale) — versione `5acd95d2496bc48b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220676O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 20468/2026 (testo integrale) — versione `4633bf21c91bbe3b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220468S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 29455/2026 (testo integrale) — versione `9969eb438cd8af01` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229455O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

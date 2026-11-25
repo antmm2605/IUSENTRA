@@ -1,0 +1,80 @@
+# Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali
+
+- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 2740 c.c., art. 2741 c.c., art. 2742 c.c., art. 2743 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: responsabilità patrimoniale · garanzia patrimoniale generica · par condicio creditorum · cause di prelazione
+- «Il mio debitore ha solo una casa: posso rivalermi su quella anche se non ho ipoteca?»
+- «Siamo in tanti creditori della stessa persona e i soldi non bastano per tutti.»
+- «La casa ipotecata a mio favore è bruciata: ho diritto sull'indennizzo dell'assicurazione?»
+
+## Presupposti
+- Il debitore risponde dell'adempimento delle obbligazioni con tutti i suoi beni presenti e futuri. — _art. 2740 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le limitazioni della responsabilità non sono ammesse se non nei casi stabiliti dalla legge. — _art. 2740 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- I creditori hanno eguale diritto di essere soddisfatti sui beni del debitore, salve le cause legittime di prelazione. — _art. 2741 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Gli assicuratori sono liberati qualora paghino dopo trenta giorni dalla perdita o dal deterioramento, senza che sia stata fatta opposizione. — _art. 2742 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando però si tratta di immobili su cui gravano iscrizioni, gli assicuratori non sono liberati se non dopo che è decorso senza opposizione il termine di trenta giorni dalla notificazione ai creditori iscritti del fatto che ha dato luogo alla perdita o al deterioramento. — _art. 2742 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Se le cose soggette a privilegio, pegno o ipoteca sono perite o deteriorate, le somme dovute dagli assicuratori per indennità della perdita o del deterioramento sono vincolate al pagamento dei crediti privilegiati, pignoratizi o ipotecari, secondo il loro grado, eccetto che le medesime vengano impiegate a riparare la perdita o il deterioramento. — _art. 2742 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora la cosa data in pegno o sottoposta a ipoteca perisca o si deteriori, anche per caso fortuito, in modo da essere insufficiente alla sicurezza del creditore, questi può chiedere che gli sia prestata idonea garanzia su altri beni e, in mancanza, può chiedere l'immediato pagamento del suo credito. — _art. 2743 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- È nullo il patto col quale si conviene che, in mancanza del pagamento del credito nel termine fissato, la proprietà della cosa ipotecata o data in pegno passi al creditore. — _art. 2744 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il patto è nullo anche se posteriore alla costituzione dell'ipoteca o del pegno. — _art. 2744 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+- nti contestanoal giudice del merito di avere, in tal modo, utilizzato l’analogialegis, in contrasto con il consolidato principio che afferma ilcarattere tassativo delle disposizioni di legge che attribuisconoprivilegi, le quali pongono eccezioni alla regola generaledell’uguale diritto di tutti i creditori di soddisfarsi sul patrimoniodel debitore (art. 2741 c.c.; v., ex multis, Cass. — _Corte di Cassazione — civile, sez. 1, n. 29595/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 2 e 11), realizzando in tal modoun effetto di segregazione del tutto inconciliabile con i principi inderogabili intema di responsabilità patrimoniale derivanti dall'art. 2740 cod. civ. Nelmentre, la legge 16 ottobre 1989, n. — _Corte di Cassazione — civile, sez. 1, n. 28954/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1022 e 2810 c.c., costituisce un’espressa deroga legale allagaranzia generica ex art. 2740 c.c. Il legislatore ha inteso sottrarreall’espropriazione coattiva quei diritti reali legati a soddisfare esigenzeumane primarie della persona, reputando prevalente la tutela delsoddisfacimento abitativo rispetto alla realizzabilità coattiva delcredito.Può essere utile precisare che la sottrazione del diritto diabitazione dal bacino della garanzia patr — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Sono - occorre ripetere - condizioni derogatorie, giacché quella di cui alla lettera a) deroga al principio di generalità della responsabilità patrimoniale ex art. 2740 cod. civ., quella di cui alla lettera c) deroga alla presunzione di esistenza del rapporto fondamentale ex art. — _Corte costituzionale, n. 126/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 268, comma 2, CCII, si pone in piena sintonia con quanto dispone, in generale, l'art. 2740 del codice civile, in base al quale «il debitore risponde dell'adempimento delle obbligazioni con tutti i suoi beni presenti e futuri». — _Corte costituzionale, n. 6/2024_ (passaggio letto nel testo integrale della pronuncia)
+- A fronte dell'emanazione di un provvedimento di sequestro di prevenzione finalizzato alla confisca, sorge il problema della tutela dei creditori del proposto che rischiano di veder svanire la garanzia patrimoniale sulla quale avevano costruito il proprio affidamento in virtù del principio della generale responsabilità del debitore sancito dall'art. 2740 del codice civile e, non di rado, anche in forza di garanzie reali su alcuni beni. — _Corte costituzionale, n. 221/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Restano in ogni caso esclusi dallacessione anche in deroga all'articolo 2741 del codice civile: a) le passivitàindicate all'articolo 52, comma 1, lettera a), punti i), ii), iii) e iv), deldecreto legislativo 16 novembre 2015, n. — _Corte di Cassazione — civile, sez. 1, n. 28161/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+
+## Fonti con versione
+- art. 2740 c.c. (Responsabilità patrimoniale) — testo vigente, aggiornamento archivio n.d., versione `2dd4be9785424fbd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2740
+- art. 2741 c.c. (Concorso dei creditori e cause di prelazione) — testo vigente, aggiornamento archivio n.d., versione `56ff32d2abf70170` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2741
+- art. 2742 c.c. (Surrogazione dell'indennità alla cosa) — testo vigente, aggiornamento archivio n.d., versione `6264cdd5cbf78156` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2742
+- art. 2743 c.c. (Diminuzione della garanzia) — testo vigente, aggiornamento archivio n.d., versione `b7a796dbe58cb98e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2743
+- art. 2744 c.c. (Divieto del patto commissorio) — testo vigente, aggiornamento archivio n.d., versione `e958b5be1a87a2e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2744
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- Corte di Cassazione — civile, sez. 1, n. 29595/2026 (testo integrale) — versione `5a00e31d3a94501b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129595S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28954/2026 (testo integrale) — versione `f5bfb284fc4de6ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128954I&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
+- Corte costituzionale, n. 126/2026 (testo integrale) — versione `cc1:c26174d6d43a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/126
+- Corte costituzionale, n. 6/2024 (testo integrale) — versione `cc1:1f752b2f9b9f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/6
+- Corte costituzionale, n. 221/2023 (testo integrale) — versione `cc1:34c66ba998f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/221
+- Corte di Cassazione — civile, sez. 1, n. 28161/2026 (testo integrale) — versione `a8b52ebc7e948eab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128161O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

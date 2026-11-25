@@ -1,9 +1,15 @@
 # Diffida e messa in mora
 
-- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** lettera di diffida e messa in mora via PEC o raccomandata, con termine per adempiere.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: diffida ad adempiere · messa in mora · costituzione in mora · lettera di sollecito · interruzione della prescrizione
+- «Un cliente della mia società non paga le fatture da mesi nonostante i solleciti.»
+- «Ho prestato dei soldi a un conoscente e non me li restituisce.»
+- «Voglio mandare una lettera formale al debitore prima che il credito vada in prescrizione.»
 
 ## Presupposti
 - L'intimazione o richiesta fatta per iscritto costituisce in mora il debitore. — _art. 1219 c.c._ (ancora letterale trovata nel testo vigente)
@@ -13,10 +19,11 @@
 - Se invece si agisse con causa ordinaria per il pagamento di somme non eccedenti € 50.000, l'invito alla negoziazione assistita sarebbe condizione di procedibilità. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Gli interessi moratori si indicano al tasso legale di mora (tasso di riferimento della BCE maggiorato di otto punti) ma si calcolano a parte, per semestri, con il tasso in vigore il 1° gennaio e il 1° luglio. — _art. 5 d.lgs. 231/2002; art. 2 d.lgs. 231/2002_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Se il termine scade dopo la morte del debitore, gli eredi non sono costituiti in mora che mediante intimazione o richiesta fatta per iscritto, e decorsi otto giorni dall'intimazione o dalla richiesta. — _art. 1219 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - L'intimazione o richiesta fatta per iscritto costituisce in mora il debitore e fa decorrere gli effetti della mora. — _art. 1219 c.c._ (ancora letterale trovata nel testo vigente)
@@ -24,7 +31,9 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Il ricorso per decreto ingiuntivo non richiede la negoziazione assistita: la diffida è utile, ma non è una condizione per chiedere l'ingiunzione. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 - Spetta inoltre l'importo forfettario di 40 euro per i costi di recupero, salvo la prova del maggior danno. — _art. 6 d.lgs. 231/2002_ (ancora letterale trovata nel testo vigente)
@@ -51,9 +60,6 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - Procedura guidata: Recupero credito in via monitoria — `/legal-skills/percorsi?percorso=recupero_credito_monitorio`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito.
-- Avvertenza della regola diffida_commerciale non riportata (senza norma citata): «Gli interessi moratori si indicano al tasso legale di mora ma si calcolano a parte, per semestri, con il tasso di riferimento della BCE.»
-- Avvertenza della regola diffida_commerciale non riportata (senza norma citata): «Il termine di 15 giorni decorre dal ricevimento della diffida.»
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -64,6 +70,11 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - art. 2 d.lgs. 231/2002 (Definizioni) — testo vigente, aggiornamento archivio 01/01/2020, versione `d949141c5a3e30b6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2002-10-09;231~art2
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 1454 c.c. (Diffida ad adempiere) — testo vigente, aggiornamento archivio 29/04/2026, versione `b3a45ab979a4e6d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1454
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - art. 6 d.lgs. 231/2002 (Risarcimento delle spese di recupero) — testo vigente, aggiornamento archivio 01/01/2020, versione `960757015f4d4785` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2002-10-09;231~art6
 - Corte di Cassazione — civile, sez. 1, n. 27716/2026 (testo integrale) — versione `cdd81cf2c684663a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127716O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27719/2026 (testo integrale) — versione `fea3a500721661a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127719O&rows=1&wt=json
@@ -81,3 +92,5 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - r5 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27716/2026
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

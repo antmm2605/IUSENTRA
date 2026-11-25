@@ -1,0 +1,62 @@
+# Ambito di applicazione e definizioni
+
+- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 1 d.lgs. 14/2019 (CCII), art. 2 d.lgs. 14/2019 (CCII).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: stato di crisi · stato di insolvenza · sovraindebitamento · codice della crisi d'impresa
+- «Ho una piccola ditta e non riesco più a pagare i fornitori con regolarità: sono in crisi o già insolvente?»
+- «Sono un privato pieno di debiti tra finanziamenti e carte: esiste una procedura anche per chi non è imprenditore?»
+
+## Presupposti
+- Il presente codice disciplina le situazioni di crisi o insolvenza del debitore, sia esso consumatore o professionista, ovvero imprenditore che eserciti, anche non a fini di lucro, un'attività commerciale, artigiana o agricola, operando quale persona fisica, persona giuridica o altro ente collettivo, gruppo di imprese o società pubblica, con esclusione dello Stato e degli enti pubblici. — _art. 1 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la crisi o l'insolvenza di dette imprese non sono disciplinate in via esclusiva, restano applicabili anche le procedure ordinarie regolate dal presente codice; b) liquidazione coatta amministrativa ai sensi dell'articolo 293. — _art. 1 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Note alle premesse: - L' art. 76 della Costituzione stabilisce che l'esercizio della funzione legislativa non può essere delegato al Governo se non con determinazione di principi e criteri direttivi e soltanto per tempo limitato e per oggetti definiti. - L' articolo 87 della Costituzione conferisce, tra l'altro, al Presidente della Repubblica il potere di promulgare le leggi e di emanare i decreti aventi valore di legge ed i regolamenti. — _art. 1 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Sono fatte salve le disposizioni delle leggi speciali in materia di: a) amministrazione straordinaria delle grandi imprese. — _art. 1 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Sono fatte salve le disposizioni delle leggi speciali in materia di crisi di impresa delle società pubbliche. — _art. 1 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Il reclamo è proposto con ricorso da depositare nella cancelleria della corte di appello nel termine di trenta giorni. — _art. 51 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Contro la sentenza del tribunale che pronuncia sull'omologazione del concordato preventivo, del piano di ristrutturazione soggetto a omologazione o degli accordi di ristrutturazione oppure dispone l'apertura della liquidazione giudiziale le parti possono proporre reclamo. — _art. 51 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- è competente il tribunale nel cui circondario il debitore ha il centro degli interessi principali. — _art. 27 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 8 del 2005, chiarita mediante interpretazione autentica dall'art. 1 della legge reg. Calabria n. 14 del 2019, era quella di evitare qualunque riferimento di durata per sottolineare la natura fiduciaria del rapporto, che, ribadisce in conclusione la resistente, di per sé esclude ogni finalità di stabilizzazione del medesimo. — _Corte costituzionale, n. 133/2020_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+
+## Fonti con versione
+- art. 1 d.lgs. 14/2019 (CCII) (Ambito di applicazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `0652273f12600b7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art1
+- art. 2 d.lgs. 14/2019 (CCII) (Definizioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `1c041d9c1374d710` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art2
+- art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
+- art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
+- Corte costituzionale, n. 133/2020 (testo integrale) — versione `cc1:885d0dcf2389` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/133
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|133/2020

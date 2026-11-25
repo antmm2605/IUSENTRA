@@ -1,9 +1,15 @@
 # Ricorso per decreto ingiuntivo
 
-- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 11 · ultimo controllo 24/11/2026 05:39
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 13 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: decreto ingiuntivo · ingiunzione di pagamento · procedimento monitorio · ricorso monitorio · recupero crediti
+- «Ho fatture non pagate e il cliente non risponde nemmeno ai solleciti.»
+- «Il debitore mi ha firmato un riconoscimento di debito ma non paga.»
+- «Ho consegnato la merce e nessuno l'ha pagata.»
 
 ## Presupposti
 - Il decreto ingiuntivo si chiede per un credito di una somma liquida di danaro di cui si dà prova scritta. — _art. 633 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -51,6 +57,9 @@
 - civ., rispettivamente sul foro generale delle persone fisiche(concernente la residenza e il domicilio nonché, ove sconosciuti, la dimora delconvenuto) e sul foro facoltativo per le cause relative a diritti di obbligazione– e dopo aver evocato, sempre in linea generale, l’art.637 cod. proc. civ. (sulforo facoltativo per i crediti degli avvocati e dei notai), ha aggiunto che «nelcaso di specie, qualora si volesse prendere in considerazione il foro generaledelle persone fisiche, alla luce della residenza della sig.ra Virna Cecchini,sarebbe competente a decidere il Giudice di pace di Roma» (pag.2 dell’atto dicitazione in opposizione, cit.), — _Corte di Cassazione — civile, sez. 3, n. 19040/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L’opponente sostenne, in particolare, che ilTribunale adito non fosse territorialmente competente, non essendoapplicabile alla specie il foro previsto dall’art. 637 c.p.c.; che fosseinesistente il titolo fatto valere, nulla la convenzione alla data delconferimento dell’incarico e inammissibile il ricorso per decreto ingiuntivo;che mancasse l’impegno di spesa e la copertura finanziaria ai sensidell’art. — _Corte di Cassazione — civile, sez. 2, n. 12660/2026_ (passaggio letto nel testo integrale della pronuncia)
 
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- «del Codice di procedura civile», sono inserite le seguenti: «, salvo quanto previsto dal comma 1.1»; 2) dopo il comma 1, è inserito il seguente: «1.1 Per i provvedimenti dell’autorità giudiziaria recanti condanna al pagamento di somme e valori e ad altre prestazioni o alla consegna di beni di qualsiasi natura, compresi i provvedimenti di cui all’articolo 633 del Codice di procedura civile, la registrazione è eseguita, in deroga alla previsione di cui all’articolo 16, comma 1, a prescindere dal pagamento dell’imposta. — _Agenzia delle Entrate, circolare n. 2 del 14/03/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+
 ## Strumenti del software
 - Regola di Lex «decreto_ingiuntivo»
 - Ricorso per decreto ingiuntivo — `/template-atti?scheda=MON_001`
@@ -87,6 +96,7 @@
 - Corte costituzionale, n. 65/1996 (testo integrale) — versione `cc1:4d8661524750` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/65
 - Corte di Cassazione — civile, sez. 3, n. 19040/2026 (testo integrale) — versione `fa27630e6a2bc93a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319040O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 12660/2026 (testo integrale) — versione `22e41421ba5d5a99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212660O&rows=1&wt=json
+- Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -100,3 +110,5 @@
 - r9 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 12:33 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 2/2025
+- r13 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

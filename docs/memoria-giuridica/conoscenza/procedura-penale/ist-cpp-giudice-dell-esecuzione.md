@@ -1,0 +1,90 @@
+# Giudice dell'esecuzione
+
+- ID: `ist-cpp-giudice-dell-esecuzione` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 665 c.p.p., art. 666 c.p.p., art. 667 c.p.p., art. 668 c.p.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: giudice dell'esecuzione · incidente di esecuzione · errore di persona nella condanna
+- «Sono stato arrestato per una condanna che riguarda un'altra persona con il mio stesso nome.»
+- «Devo contestare il calcolo della pena che mi hanno notificato.»
+- «Ho due condanne definitive e voglio che vengano unificate.»
+
+## Presupposti
+- Salvo diversa disposizione di legge, competente a conoscere dell'esecuzione di un provvedimento è il giudice che lo ha deliberato. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando è stato proposto appello, se il provvedimento è stato confermato o riformato soltanto in relazione alla pena, alle misure di sicurezza o alle disposizioni civili, è competente il giudice di primo grado; altrimenti è competente il giudice di appello. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando vi è stato ricorso per cassazione e questo è stato dichiarato inammissibile o rigettato ovvero quando la corte ha annullato senza rinvio il provvedimento impugnato, è competente il giudice di primo grado, se il ricorso fu proposto contro provvedimento inappellabile ovvero a norma dell'articolo 569, e il giudice indicato nel comma 2 negli altri casi. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando è stato pronunciato l'annullamento con rinvio, è competente il giudice di rinvio. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'esecuzione concerne più provvedimenti emessi da giudici diversi, è competente il giudice che ha emesso il provvedimento divenuto irrevocabile per ultimo. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Se la richiesta appare manifestamente infondata per difetto delle condizioni di legge ovvero costituisce mera riproposizione di una richiesta già rigettata, basata sui medesimi elementi, il giudice o il presidente del collegio, sentito il pubblico ministero, la dichiara inammissibile con decreto motivato, che è notificato entro cinque giorni all'interessato. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tuttavia, se è detenuto o internato in luogo posto fuori della circoscrizione del giudice e non consente all'audizione mediante collegamento a distanza, l'interessato è sentito prima del giorno dell'udienza dal magistrato di sorveglianza del luogo, salvo che il giudice ritenga di disporre la traduzione. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'opposizione è proposta, a pena di decadenza, entro quindici giorni dalla comunicazione o dalla notificazione dell'ordinanza. 231. — _art. 667 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- In tal caso decorre nuovamente il termine per l'impugnazione. — _art. 670 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Il giudice può chiedere alle autorità competenti tutti i documenti e le informazioni di cui abbia bisogno; se occorre assumere prove, procede in udienza nel rispetto del contraddittorio. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Questa è comunicata o notificata senza ritardo alle parti e ai difensori, che possono proporre ricorso per cassazione. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Contro l'ordinanza possono proporre opposizione davanti allo stesso giudice il pubblico ministero, l'interessato e il difensore; in tal caso si procede a norma dell'articolo 666. — _art. 667 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se più sentenze di condanna divenute irrevocabili sono state pronunciate contro la stessa persona per il medesimo fatto, il giudice ordina l'esecuzione della sentenza con cui si pronunciò la condanna meno grave, revocando le altre. — _art. 669 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la sentenza revocata era stata in tutto o in parte eseguita, l'esecuzione si considera come conseguente alla sentenza rimasta in vigore. — _art. 669 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Tuttavia, se i provvedimenti sono stati emessi da giudici ordinari e giudici speciali, è competente in ogni casi il giudice ordinario. — _art. 665 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si osservano, in quanto applicabili, le disposizioni sulle impugnazioni e quelle sul procedimento in camera di consiglio davanti alla corte di cassazione. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il provvedimento del pubblico ministero ha effetto fino a quando non provvede il giudice competente, al quale gli atti sono immediatamente trasmessi. — _art. 667 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice dell'esecuzione provvede in ogni caso senza formalità con ordinanza comunicata al pubblico ministero e notificata all'interessato. — _art. 667 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se una persona è stata condannata in luogo di un'altra per errore di nome, il giudice dell'esecuzione provvede alla correzione nelle forme previste dall'articolo 130 soltanto se la persona contro cui si doveva procedere è stata citata come imputato anche sotto altro nome per il giudizio; altrimenti si provvede a norma dell'articolo 630 comma 1 lettera c). — _art. 668 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- rrevocabile il 29 novembre 2024), rideterminando la penacomplessiva in anni quattro, mesi sei di reclusione ed euro 22.000 di multa.2.Avverso l'ordinanza propone ricorso per cassazione il Procuratoredella Repubblica presso il Tribunale di Napoli Nord deducendo, con un unicomotivo, la violazione di legge, per inosservanza o erronea applicazionedell'art. 665, comma 4, cod. proc. pen.Il ricorrente deduce l’incompetenza del Tribunale di Napoli Nord,dovendo ritenersi la competenza del giudice dell’esecuzione del Tribunale diSanta Maria C.V. — _Corte di Cassazione — penale, sez. 1, n. 38949/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., l'art. 665 cod. proc. pen., il quale stabilisce che, nel procedimento penale, competente a conoscere dell'esecuzione di un provvedimento è il giudice che lo ha deliberato. — _Corte costituzionale, n. 172/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 237 e 238): ossia al giudice individuato dall'art. 665 cod. proc. pen., quanto alle pene inflitte dal giudice professionale, e dall'art. — _Corte costituzionale, n. 95/2020_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 665, commi 4 e 4-bis del codice di procedura penale, promosso con ordinanza emessa il 26 ottobre 1999 dal Tribunale di Gela nel procedimento di esecuzione nei confronti di M. — _Corte costituzionale, n. 240/2000_ (passaggio letto nel testo integrale della pronuncia)
+- sia che abbia provveduto irritualmente nelle forme dell'udienzacamerale ex art. 666 cod. proc. pen. - è prevista solo la facoltà di proporreopposizione, e tale deve essere riqualificato l'eventuale ricorso per cassazioneproposto avverso il suddetto provvedimento, nel rispetto del principio generaledella conservazione degli atti giuridici (Sez. — _Corte di Cassazione — penale, sez. 3, n. 40602/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il motivo,strutturato come “error in iudicando”, in realtà mira a censurare un erroreprocessuale, ossia l’adozione del provvedimento decisorio sull’opposizioneall’ordinanza emessa “de plano” senza instaurazione del contraddittorio tra le partiprevisto dall’art. 666 cod. proc. pen.2.2. — _Corte di Cassazione — penale, sez. 1, n. 40451/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 39327/2026, Corte di Cassazione — penale, sez. 1, n. 38651/2026, Corte di Cassazione — penale, sez. 1, n. 39123/2026.
+
+## Fonti con versione
+- art. 665 c.p.p. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `6b5777c560d33a1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art665
+- art. 666 c.p.p. (Procedimento di esecuzione) — testo vigente, aggiornamento archivio n.d., versione `1e271aefa25544bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art666
+- art. 667 c.p.p. (Dubbio sull'identità fisica della persona detenuta) — testo vigente, aggiornamento archivio n.d., versione `b95f0e80fafc10ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art667
+- art. 668 c.p.p. (Persona condannata per errore di nome) — testo vigente, aggiornamento archivio n.d., versione `d51179786ea83f99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art668
+- art. 669 c.p.p. (Pluralità di sentenze per il medesimo fatto contro la stessa persona) — testo vigente, aggiornamento archivio n.d., versione `1da73c55a779581a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art669
+- art. 670 c.p.p. (Questioni sul titolo esecutivo) — testo vigente, aggiornamento archivio n.d., versione `224b690330d9ee49` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art670
+- art. 671 c.p.p. (Applicazione della disciplina del concorso formale e del reato continuato) — testo vigente, aggiornamento archivio n.d., versione `22844e66f9e24682` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art671
+- art. 672 c.p.p. (Applicazione dell'amnistia e dell'indulto) — testo vigente, aggiornamento archivio n.d., versione `c25093a0227ddc97` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art672
+- art. 673 c.p.p. (Revoca della sentenza per abolizione del reato) — testo vigente, aggiornamento archivio n.d., versione `eaaca9d6309d2889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art673
+- art. 674 c.p.p. (Revoca di altri provvedimenti) — testo vigente, aggiornamento archivio n.d., versione `3ef5da40432f0128` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art674
+- art. 675 c.p.p. (Falsità di documenti) — testo vigente, aggiornamento archivio n.d., versione `aa700920a8c19261` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art675
+- art. 676 c.p.p. (Altre competenze) — testo vigente, aggiornamento archivio n.d., versione `321ad258808927d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art676
+- Corte di Cassazione — penale, sez. 1, n. 38949/2026 (testo integrale) — versione `9371082467623a03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138949S&rows=1&wt=json
+- Corte costituzionale, n. 172/2023 (testo integrale) — versione `cc1:f1de9cc602c9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/172
+- Corte costituzionale, n. 95/2020 (testo integrale) — versione `cc1:45c0efb148d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/95
+- Corte costituzionale, n. 240/2000 (testo integrale) — versione `cc1:94ffb886d0c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/240
+- Corte di Cassazione — penale, sez. 3, n. 40602/2026 (testo integrale) — versione `bc531660af4ef02e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340602S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40451/2026 (testo integrale) — versione `98d4a6fe63f506b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140451S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

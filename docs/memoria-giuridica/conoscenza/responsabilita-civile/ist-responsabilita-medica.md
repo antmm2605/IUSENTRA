@@ -1,12 +1,18 @@
 # Responsabilità sanitaria (l. 24/2017)
 
-- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per consulenza tecnica preventiva ex art. 696-bis c.p.c. (o mediazione), poi giudizio di merito.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: responsabilità sanitaria · malasanità · responsabilità medica · azione diretta verso l'assicurazione · consulenza tecnica preventiva
+- «Dopo l'operazione ho avuto complicazioni dovute a un errore del chirurgo.»
+- «Mio padre è morto in ospedale per una diagnosi sbagliata.»
+- «In pronto soccorso hanno sottovalutato i miei sintomi e ho avuto danni permanenti.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- La struttura sanitaria o sociosanitaria pubblica o privata che, nell'adempimento della propria obbligazione, si avvalga dell'opera di esercenti la professione sanitaria, anche se scelti dal paziente e ancorché non dipendenti della struttura stessa, risponde, ai sensi degli articoli 1218 e 1228 del codice civile, delle loro condotte dolose o colpose. — _art. 7 l. 24/2017_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -27,7 +33,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Il danneggiato può agire direttamente contro l'assicurazione della struttura o del sanitario, nei limiti del massimale. — _art. 12 l. 24/2017_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Chi intende esercitare un'azione innanzi al giudice civile relativa a una controversia di risarcimento del danno derivante da responsabilità sanitaria è tenuto preliminarmente a proporre ricorso ai sensi dell'articolo 696 bis del codice di procedura civile dinanzi al giudice competente. — _art. 8 l. 24/2017_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -46,11 +52,12 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 10, comma 1, terzo periodo, in relazione all'art. 7, comma 3, della legge n. 24 del 2017. — _Corte costituzionale, n. 170/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 10, comma 1, terzo periodo, in relazione all'art. 7, comma 3, della legge n. 24 del 2017); che l'obbligo assicurativo posto a carico dei medici "strutturati" dall'art. — _Corte costituzionale, n. 177/2024_ (passaggio letto nel testo integrale della pronuncia)
 - dinanzial Tribunale di Reggio Calabria, in conformità al disposto dell’art. 8, comma 1,della legge n. 24/2017, chiedendo la nomina di un consulente tecnico d’ufficioche accertasse l’eventuale sussistenza di correlazione causale tra l’omissionedei medici operanti nella struttura sanitaria e il decesso del loro congiunto;2. — _Corte di Cassazione — civile, sez. 3, n. 33249/2025_ (passaggio letto nel testo integrale della pronuncia)
 - civ., «violazione e falsa applicazione dell’art. 8, comma 2, l. n.24 del 2017 in quanto non rilevata la declaratoria di improcedibilitàdella domanda proposta con il rito sommario di cognizione ex art.702-bis c.p.c.»;lamenta che la Corte d’Appello abbia erroneamente interpretato lanorma suindicata, ritenendo che il termine di novanta giorni nonincidesse sulla procedibilità, ma solo sulla salvezza degli effettisostanziali e p — _Corte di Cassazione — civile, sez. 3, n. 31999/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Al riguardo, non coglie nel segno l'obiezione dell'Avvocatura dello Stato, basata sul rilievo che l'art. 8 della legge n. 24 del 2017 subordina, a pena di improcedibilità, l'azione civile diretta del danneggiato nei confronti dell'assicuratore della struttura sanitaria all'esperimento della consulenza tecnica preventiva, che non sarebbe possibile in sede penale. — _Corte costituzionale, n. 170/2025_ (passaggio letto nel testo integrale della pronuncia)
 - In ogni caso, poi, anche a voler opinare diversamente, l'azione sarebbe proponibile in sede civile solo dopo il tentativo obbligatorio di conciliazione previsto dall'art. 8 della legge n. 24 del 2017. — _Corte costituzionale, n. 182/2023_ (passaggio letto nel testo integrale della pronuncia)
-- civ., che il predetto art. 8 della legge n. 24 del 2017 ha reso condizione di procedibilità della domanda giudiziale di merito in materia di responsabilità sanitaria. — _Corte costituzionale, n. 87/2021_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «rc_responsabilita_sanitaria»
@@ -58,7 +65,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
+- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 1390/2026, Corte di Cassazione — civile, sez. 1, n. 1392/2026.
 
 ## Fonti con versione
 - art. 7 l. 24/2017 (Responsabilità civile della struttura e dell'esercente la professione sanitaria) — testo vigente, aggiornamento archivio n.d., versione `e9f98b46e60c08b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-03-08;24~art7
@@ -82,11 +90,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
+- Corte costituzionale, n. 170/2025 (testo integrale) — versione `cc1:c75c5f00e669` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/170
+- Corte costituzionale, n. 177/2024 (testo integrale) — versione `cc1:dec648d8718c` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/177
 - Corte di Cassazione — civile, sez. 3, n. 33249/2025 (testo integrale) — versione `137107669c5a8b6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333249O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 31999/2025 (testo integrale) — versione `63f725e390036fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025331999O&rows=1&wt=json
-- Corte costituzionale, n. 170/2025 (testo integrale) — versione `cc1:c75c5f00e669` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/170
 - Corte costituzionale, n. 182/2023 (testo integrale) — versione `cc1:18c9b1e9da5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/182
-- Corte costituzionale, n. 87/2021 (testo integrale) — versione `cc1:1de4cc9c93c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/87
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -96,3 +104,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|177/2024, pronuncia:Corte costituzionale|87/2021
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

@@ -1,9 +1,15 @@
 # Atto di citazione (rito ordinario di cognizione)
 
-- ID: `ist-citazione` · materia: civile ordinario · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-citazione` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione a udienza fissa notificato al convenuto, con iscrizione a ruolo.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: atto di citazione · citazione a comparire · atto introduttivo del giudizio · fare causa · costituzione dell'attore
+- «Il vicino mi ha rovinato il muro e non vuole pagare: voglio fargli causa.»
+- «Ho un credito che il debitore contesta e voglio che sia un giudice a decidere.»
+- «Devo chiedere al tribunale di accertare che quel terreno è mio.»
 
 ## Presupposti
 - Verificare se la materia richiede la mediazione obbligatoria prima della causa. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -14,7 +20,8 @@
 - Il convenuto propone nella comparsa di risposta, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 167 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- In questo caso i termini di cui all'articolo 171-ter decorrono rispetto all'udienza così fissata. 178. — _art. 163-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'attore, entro dieci giorni dalla notificazione della citazione al convenuto, deve costituirsi in giudizio a mezzo del procuratore, o personalmente nei casi consentiti dalla legge, iscrivendo la causa a ruolo e depositando l'originale della citazione, la procura e i documenti offerti in comunicazione. — _art. 165 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - La domanda si propone con citazione a comparire a udienza fissa; l'atto deve contenere l'ufficio, le parti con codice fiscale e PEC del convenuto, l'oggetto, i fatti e gli elementi di diritto, le prove e gli avvertimenti di legge. — _art. 163 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -22,7 +29,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Dopo la costituzione del convenuto il giudice compie le verifiche preliminari; seguono le tre memorie integrative a quaranta, venti e dieci giorni prima dell'udienza. — _art. 171-bis c.p.c.; art. 171-ter c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Il presidente del tribunale stabilisce al principio dell'anno giudiziario, con decreto approvato dal primo presidente della corte di appello, i giorni della settimana e le ore delle udienze destinate esclusivamente alla prima comparizione delle parti. — _art. 163 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'atto di citazione deve contenere: 1° l'indicazione del tribunale davanti al quale la domanda è proposta; 2° il nome, il cognome, la residenza e il codice fiscale dell'attore, il nome, il cognome, il codice fiscale, la residenza o il domicilio o la dimora nonché l'indirizzo di posta elettronica certificata risultante da pubblici elenchi del convenuto e delle persone che rispettivamente li rappresentano o li assistono. — _art. 163 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -51,8 +59,8 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - Regola di Lex «civ_citazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 174/2013.
 
 ## Fonti con versione
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
@@ -63,13 +71,24 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - art. 165 c.p.c. (Costituzione dell'attore) — testo vigente, aggiornamento archivio 05/03/2026, versione `2cf933296d6c3b9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art165
 - art. 171-ter c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 171-ter c.p.c. (Memorie integrative) — testo vigente, aggiornamento archivio 05/03/2026, versione `bc58dc903cec8cd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171ter
+- art. 164 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bb5453db02dfd60a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art164!vig=2022-10-17
+- art. 164 c.p.c. (Nullità della citazione) — testo vigente, aggiornamento archivio n.d., versione `a453523cc49be2c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art164
+- art. 166 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d63b69086fa614a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art166!vig=2022-10-17
+- art. 166 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `20145a71a75a4ffa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art166
+- art. 167 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bd6d7602771dbd96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167!vig=2022-10-17
+- art. 167 c.p.c. (Comparsa di risposta) — testo vigente, aggiornamento archivio 05/03/2026, versione `7257d32f84e2c086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167
+- art. 168 c.p.c. (Iscrizione della causa a ruolo e formazione del fascicolo d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `27c65396f46e3e3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art168
+- art. 168-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `ccc7680fe9b33b33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art168bis!vig=2022-10-17
+- art. 168-bis c.p.c. (Designazione del giudice istruttore) — testo vigente, aggiornamento archivio 05/03/2026, versione `fd3a6ebec99aeae6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art168bis
+- art. 169 c.p.c. (Ritiro dei fascicoli di parte) — testo vigente, aggiornamento archivio n.d., versione `d52e516565b8200b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art169
+- art. 170 c.p.c. (Notificazioni e comunicazioni nel corso del procedimento) — testo vigente, aggiornamento archivio n.d., versione `55b401d1dde1cc65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art170
+- art. 171 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `024dce09cca79ba4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171!vig=2022-10-17
+- art. 171 c.p.c. (Ritardata costituzione delle parti) — testo vigente, aggiornamento archivio n.d., versione `6efc3803dfcd300e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171
+- art. 171-bis c.p.c. (Verifiche preliminari) — testo vigente, aggiornamento archivio n.d., versione `56e2865b2097b93a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171bis
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 38 c.p.c. (Incompetenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `72001d1a46f88212` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art38
-- art. 167 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bd6d7602771dbd96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167!vig=2022-10-17
-- art. 167 c.p.c. (Comparsa di risposta) — testo vigente, aggiornamento archivio 05/03/2026, versione `7257d32f84e2c086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167
-- art. 171-bis c.p.c. (Verifiche preliminari) — testo vigente, aggiornamento archivio n.d., versione `56e2865b2097b93a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -90,3 +109,6 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28758/2026
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:164, norma:cpc:166, norma:cpc:168, norma:cpc:168bis, norma:cpc:169, norma:cpc:170, norma:cpc:171
+- r9 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

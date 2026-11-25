@@ -1,9 +1,15 @@
 # Opposizione al verbale davanti al giudice di pace (art. 204-bis cod. strada, art. 7 d.lgs. 150/2011)
 
-- ID: `ist-ricorso-gdp-cds` · materia: violazioni amministrative · revisione 3 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-gdp-cds` · materia: violazioni amministrative · revisione 5 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 204-bis d.lgs. 285/1992 (cod. strada), art. 7 d.lgs. 150/2011.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: opposizione al verbale · ricorso al giudice di pace contro la multa · ricorso in sede giurisdizionale · opposizione alla sanzione stradale
+- «Mi è arrivata una multa dell'autovelox che secondo me non era segnalato.»
+- «Mi hanno sospeso la patente con il verbale e voglio contestarlo davanti al giudice.»
+- «Il verbale mi è stato notificato molto tempo dopo l'infrazione.»
 
 ## Presupposti
 - Se la violazione non è contestata immediatamente, il verbale deve essere notificato entro novanta giorni dall'accertamento al proprietario risultante dal P.R.A.; altrimenti l'obbligo di pagare si estingue per chi non ha ricevuto la notificazione nel termine. — _art. 201 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
@@ -11,16 +17,18 @@
 - In alternativa al giudice di pace, se non si è pagato in misura ridotta, si può proporre ricorso al prefetto del luogo della violazione entro sessanta giorni dalla contestazione o dalla notificazione, presentandolo all'organo accertatore o inviandolo con raccomandata o PEC. Le due strade sono alternative: scelta l'una, l'altra non è più percorribile per lo stesso verbale. — _art. 203 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Non pagare e non proporre ricorso al prefetto: l'opposizione al giudice di pace è ammessa se non è stato effettuato il pagamento in misura ridotta, ed è inammissibile se è stato presentato prima ricorso al prefetto. — _art. 204-bis d.lgs. 285/1992 (codice della strada); art. 7 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Il ricorso è proposto, a pena di inammissibilità, entro trenta giorni dalla data di contestazione della violazione o di notificazione del verbale di accertamento, ovvero entro sessanta giorni se il ricorrente risiede all'estero e può essere depositato anche a mezzo del servizio postale. — _art. 7 d.lgs. 150/2011_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il pagamento della somma deve avvenire entro i trenta giorni successivi alla notificazione della sentenza e deve essere effettuato a vantaggio dell'amministrazione cui appartiene l'organo accertatore, con le modalità di pagamento da questa determinate. — _art. 7 d.lgs. 150/2011_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+- Alternativamente alla proposizione del ricorso di cui all'articolo 203, il trasgressore o gli altri soggetti indicati nell'articolo 196, qualora non sia stato effettuato il pagamento in misura ridotta nei casi in cui è consentito, possono proporre opposizione davanti all'autorità giudiziaria ordinaria. — _art. 204-bis d.lgs. 285/1992 (cod. strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'opposizione è regolata dall' articolo 7 del decreto legislativo 1° settembre 2011, n. 150 . 105. — _art. 204-bis d.lgs. 285/1992 (cod. strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- L'opposizione si propone davanti al giudice di pace del luogo in cui è stata commessa la violazione. — _art. 7 d.lgs. 150/2011_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -45,8 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Opposizione a verbale di violazione del codice della strada — `/template-atti?scheda=GDP_004`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Questioni interpretative.
-- Avvertenza della regola opposizione_verbale_cds non riportata (senza norma citata): «Non pagare e non proporre ricorso al prefetto: il ricorso al giudice di pace è inammissibile se è stato presentato prima ricorso al prefetto»
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 
 ## Fonti con versione
 - art. 204-bis d.lgs. 285/1992 (cod. strada) (art. 204-bis d.lgs. 285/1992 (cod. strada)) — testo vigente, aggiornamento archivio 21/11/2026, versione `c97ff73abe25f3f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art204bis
@@ -64,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cds:204bis, norma:dlgs150_11:7, norma:dlgs150:7
 - r3 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte costituzionale|462/2006, pronuncia:Corte di Cassazione — civile|15992/2026, pronuncia:Corte di Cassazione — civile|17694/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte costituzionale|69/2012
+- r4 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

@@ -1,9 +1,15 @@
 # Competenza per territorio nelle cause di pagamento
 
-- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Tribunale.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: competenza per territorio · luogo di adempimento dell'obbligazione · giudice competente
+- «Un'impresa di un'altra città non mi paga una fornitura: dove devo fare causa?»
+- «Mi hanno citato davanti a un tribunale lontano da dove ho sede io.»
+- «Nel contratto c'è una clausola sul foro competente, ma non so se vale.»
 
 ## Presupposti
 - Negoziazione assistita obbligatoria: è una domanda di pagamento a qualsiasi titolo di somme non eccedenti € 50.000. Prima della causa va inviato l'invito alla convenzione di negoziazione assistita; la condizione si considera avverata se l'invito non è seguito da adesione o è seguito da rifiuto entro trenta giorni dalla ricezione. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
@@ -14,7 +20,7 @@
 - Mancata negoziazione assistita obbligatoria: l'improcedibilità deve essere eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice, non oltre la prima udienza. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
 - Giudice competente: Tribunale, per una domanda di € 12.000. — _art. 13 d.P.R. 115/2002; art. 30 d.P.R. 115/2002_ (ancora letterale trovata nel testo vigente)
@@ -51,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Contributo unificato e spese — `/strumenti-legali/`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -59,6 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 38 c.p.c. (Incompetenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `72001d1a46f88212` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art38
 - art. 167 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bd6d7602771dbd96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167!vig=2022-10-17
 - art. 167 c.p.c. (Comparsa di risposta) — testo vigente, aggiornamento archivio 05/03/2026, versione `7257d32f84e2c086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167
+- art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 13 d.P.R. 115/2002 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b0639ca206ca6b0a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art13!vig=2022-10-17
 - art. 13 d.P.R. 115/2002 (Contributo unificato) — testo vigente, aggiornamento archivio 12/11/2026, versione `9a51effd6ca10720` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art13
 - art. 30 d.P.R. 115/2002 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4f8252d729c4cca0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art30!vig=2022-10-17
@@ -89,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:152

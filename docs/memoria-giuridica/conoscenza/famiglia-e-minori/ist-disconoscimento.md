@@ -1,9 +1,15 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 6 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 8 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: disconoscimento di paternità · azione di disconoscimento · contestazione della paternità
+- «Ho scoperto che il bambino nato nel matrimonio non è mio figlio.»
+- «Un test del DNA ha escluso che io sia il padre di mio figlio.»
+- «Sono figlio di un uomo sposato con mia madre ma il mio vero padre è un altro.»
 
 ## Presupposti
 - L'azione di disconoscimento della paternità del figlio nato nel matrimonio spetta al marito, che può provare che il figlio non è suo con ogni mezzo. — _art. 243-bis c.c._ (ancora letterale trovata nel testo vigente)
@@ -14,7 +20,8 @@
 - Il figlio minore è litisconsorte necessario: il ricorso va proposto anche nei suoi confronti, con la richiesta di nomina di un curatore speciale (art. 247 c.c.). — _art. 247 c.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'azione di disconoscimento della paternità da parte della madre deve essere proposta nel termine di sei mesi dalla nascita del figlio ovvero dal giorno in cui è venuta a conoscenza dell'impotenza di generare del marito al tempo del concepimento. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il marito può disconoscere il figlio nel termine di un anno che decorre dal giorno della nascita quando egli si trovava al tempo di questa nel luogo in cui è nato il figlio; se prova di aver ignorato la propria impotenza di generare ovvero l'adulterio della moglie al tempo del concepimento, il termine decorre dal giorno in cui ne ha avuto conoscenza. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - L'azione spetta al marito, alla madre e al figlio; per il figlio è imprescrittibile, per gli altri ci sono termini di decadenza dalla nascita o dalla scoperta. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
@@ -48,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «fam_disconoscimento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 162/2014.
 
 ## Fonti con versione
@@ -72,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 04:04 · fonti cambiate: pronuncia:Corte costituzionale|162/2014
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

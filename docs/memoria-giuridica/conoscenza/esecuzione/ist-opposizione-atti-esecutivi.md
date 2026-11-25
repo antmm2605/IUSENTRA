@@ -1,9 +1,15 @@
 # Opposizione agli atti esecutivi (art. 617)
 
-- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 9 · ultimo controllo 24/11/2026 05:39
+- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 11 · ultimo controllo 25/11/2026 12:51
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a precetto (art. 615, comma 1, c.p.c.) con istanza di sospensione dell'efficacia esecutiva del titolo per gravi motivi; giudice del luogo dell'esecuzione.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: opposizione agli atti esecutivi · vizi formali del pignoramento · irregolarità del precetto · contestazione dei singoli atti esecutivi
+- «Il precetto che mi hanno notificato ha degli errori nell'intestazione.»
+- «Il pignoramento non mi è stato notificato correttamente.»
+- «Collega, l'ordinanza del giudice dell'esecuzione ha un vizio formale: come la contestiamo?»
 
 ## Presupposti
 - Quando si contesta il diritto di procedere a esecuzione forzata e l'esecuzione non è ancora iniziata, si propone opposizione al precetto con citazione davanti al giudice competente per materia o valore e per territorio; concorrendo gravi motivi il giudice sospende su istanza di parte l'efficacia esecutiva del titolo. — _art. 615 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -89,3 +95,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

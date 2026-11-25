@@ -1,15 +1,23 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 2 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-abbreviato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: giudizio abbreviato · rito abbreviato · abbreviato condizionato · definizione allo stato degli atti
+- «Sono imputato e mi hanno detto che con un rito speciale potrei avere uno sconto di pena.»
+- «Gli atti delle indagini mi sono favorevoli e preferisco farmi giudicare su quelli.»
+- «Vorrei un rito più rapido ma chiedendo che venga sentito un testimone.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Il giudice dispone il giudizio abbreviato se, tenuto conto degli atti già acquisiti ed utilizzabili, l'integrazione probatoria richiesta risulta necessaria ai fini della decisione e il giudizio abbreviato realizza comunque una economia processuale, in relazione all'istruzione dibattimentale. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora la richiesta di giudizio abbreviato proposta nell'udienza preliminare sia stata dichiarata inammissibile ai sensi del comma 1-bis, il giudice, se all'esito del dibattimento ritiene che per il fatto accertato sia ammissibile il giudizio abbreviato, applica la riduzione della pena ai sensi dell'articolo 442, comma. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Nel giudizio abbreviato si osservano, in quanto applicabili, le disposizioni previste per l'udienza preliminare, fatta eccezione per quelle di cui agli articoli 422 e 423. — _art. 441 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la parte civile non accetta il rito abbreviato non si applica la disposizione di cui all'articolo 75, comma 3. — _art. 441 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Richiesta di abbreviato entro 15 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
@@ -20,10 +28,12 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Dopo il decreto di giudizio immediato la richiesta si deposita, a pena di decadenza, entro quindici giorni dalla notificazione. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
-_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+- In tal caso il pubblico ministero può chiedere l'ammissione di prova contraria. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il procedimento prosegue nelle forme del giudizio abbreviato, l'imputato può chiedere l'ammissione di nuove prove, in relazione alle contestazioni ai sensi dell'articolo 423, anche oltre i limiti previsti dall'articolo 438, comma 5, ed il pubblico ministero può chiedere l'ammissione di prova contraria. — _art. 441-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - reato (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -31,23 +41,43 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - eventuale decreto di giudizio immediato e data di notifica (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- 33 (Inapplicabilità del giudizio abbreviato ai delitti puniti con la pena dell'ergastolo) e in quanto implicitamente richiamato dall'art. 458, comma 2, cod. proc. pen., non contemplerebbe più la possibilità di riproposizione dell'istanza di giudizio abbreviato condizionato al giudice del dibattimento, a suo tempo introdotta dalla sentenza di questa Corte n. — _Corte costituzionale, n. 127/2021_ (passaggio letto nel testo integrale della pronuncia)
+- ile (o, se si vuole, non piùsuscettibile, a seguito delle recenti modifiche normative, di essere ritenutasovrapponibile) a quella oggetto del presente procedimento.Il principio di diritto espresso da quella pronuncia è che l'ordinanza diammissione del giudizio abbreviato non può essere revocata salvo chenell'ipotesi espressamente disciplinata dall'art. 441-bis cod. proc. pen. (Sez. — _Corte di Cassazione — penale, sez. 1, n. 35000/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- rimessione di querela, per la per lacostituzione di parte civile nonché di visionare il fascicolo e di estrarne copia,presentare memorie, proporre appelli, ricorsi ed ogni altra impugnazione nonchéper la redazione di memorie e motivi e deposito degli stessi, il tutto anche in caso dimia contumacia, richiedere, se del caso, il giudizio abbreviato (art. 438 cod. proc.pen.) o l'applicazione di pena su richiesta della parte (art. — _Corte di Cassazione — penale, sez. 5, n. 36365/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., con il quale deduceabnormità strutturale e funzionale dell’ordinanza impugnata per la violazione delmodello legale previsto per l’accesso al giudizio abbreviato semplice, e violazionedi legge per inosservanza degli artt. 438, commi 5 e 5-bis, e 458, commi 1, 2-bis,e 2-ter cod. proc. pen.La disciplina di accesso al giudizio abbreviato a seguito di emissione deldecreto di giudizio immediato è stata novellata dal d. — _Corte di Cassazione — penale, sez. 6, n. 32113/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il rimettente precisa che l'imputato è stato tratto a giudizio per rispondere, unitamente ad altre persone, del delitto di rissa aggravata; all'udienza di comparizione predibattimentale il difensore dell'imputato ha chiesto che il giudizio fosse definito ai sensi dell'art. 438 cod. proc. pen., subordinatamente ad integrazione probatoria, costituita da una perizia volta ad accertare la capacità di intendere e di volere del medesimo al momento del fatto. — _Corte costituzionale, n. 64/2026_ (passaggio letto nel testo integrale della pronuncia)
+- iminare allorquando il giudice rimettente non era chiamato a decidere sulla responsabilità degli imputati, si è affermato: «[i]nnanzitutto, il rimettente ha sollevato tale questione nel corso dell'udienza preliminare, omettendo di indicare se gli imputati avessero formulato la richiesta di definizione del giudizio con il rito abbreviato di cui all'art. 438 del codice di procedura penale o con il cosiddetto patteggiamento, ai sensi dell'art. — _Corte costituzionale, n. 127/2025_ (passaggio letto nel testo integrale della pronuncia)
+- L'irragionevolezza della sperequazione apparirebbe ancor più evidente nel caso in cui l'imputato opti per il rito abbreviato cosiddetto condizionato, di cui all'art. 438, comma 5, cod. proc. pen. In tale ipotesi, vengono infatti incluse nel bagaglio conoscitivo del giudice una o più prove, la cui assunzione determinerebbe un inevitabile allungamento dei tempi processuali (richiedendo non di rado la celebrazione di più udienze). — _Corte costituzionale, n. 83/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen.Lamenta il ricorrente come il giudice dell ’esecuzione, nellarideterminazione della pena, non abbia tenuto in conto né calcolato la riduzioneper il rito, di cui all’art. 442 cod. proc. pen.; pertanto, la pena complessivamentedeterminata e comprensiva della riduzione per il rito avrebbe dovuto essere diquindici anni, due mesi e venticinque giorni.2.2 Con il secondo motivo lamenta violazione degli artt. — _Corte di Cassazione — penale, sez. 1, n. 40476/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_abbreviato»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 438 c.p.p. (Presupposti del giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `f55d21855e4f813d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art438
 - art. 442 c.p.p. (Decisione nel giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `04b15f1499e58a61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art442
+- art. 441 c.p.p. (Svolgimento del giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `4ebb1b5378c479ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art441
+- art. 441-bis c.p.p. (Provvedimenti del giudice a seguito di nuove contestazioni sul giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `c2dac1b874129dcf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art441bis
+- art. 443 c.p.p. (Limiti all'appello) — testo vigente, aggiornamento archivio n.d., versione `f03af12092c3458d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art443
 - art. 458 c.p.p. (Richiesta di giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `066b96c1e8dd6643` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art458
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- Corte costituzionale, n. 127/2021 (testo integrale) — versione `cc1:84e1a69eeb27` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/127
+- Corte di Cassazione — penale, sez. 1, n. 35000/2026 (testo integrale) — versione `fe23a395a4917a1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026135000S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 36365/2026 (testo integrale) — versione `24e626a748eb405e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536365S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 32113/2026 (testo integrale) — versione `15c461357762d552` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026632113S&rows=1&wt=json
+- Corte costituzionale, n. 64/2026 (testo integrale) — versione `cc1:c10427745330` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/64
+- Corte costituzionale, n. 127/2025 (testo integrale) — versione `cc1:4a73662064b4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/127
+- Corte costituzionale, n. 83/2024 (testo integrale) — versione `cc1:6ea70aff1af8` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/83
+- Corte di Cassazione — penale, sez. 1, n. 40476/2026 (testo integrale) — versione `78e7314caddc4b74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140476S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:441, norma:cpp:441bis, norma:cpp:443, norma:cpp:6, pronuncia:Corte costituzionale|127/2021, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte costituzionale|83/2024, pronuncia:Corte di Cassazione — penale|32113/2026, pronuncia:Corte di Cassazione — penale|35000/2026, pronuncia:Corte di Cassazione — penale|36365/2026, pronuncia:C
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

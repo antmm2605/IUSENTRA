@@ -1,17 +1,25 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 9 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-canone-nero` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: canone in nero · patti contrari alla legge · restituzione del canone non registrato · canone superiore al registrato
+- «Pagavo una parte dell'affitto in nero oltre al canone del contratto.»
+- «Il proprietario mi ha fatto firmare un contratto con un canone più basso di quello che pago.»
+- «Ho vissuto in affitto senza contratto registrato.»
 
 ## Presupposti
 - È nullo il patto che fissa un canone superiore a quello del contratto scritto e registrato; il conduttore può chiederne la restituzione con azione proponibile nel termine di sei mesi dalla riconsegna dell'immobile. — _art. 13 l. 431/1998_ (ancora letterale trovata nel testo vigente)
 - È un termine di decadenza: non si interrompe con una diffida; lo impedisce solo il compimento dell'atto previsto. — _art. 2964 c.c.; art. 2966 c.c._ (ancora letterale trovata nel testo vigente)
 - La materia è a mediazione obbligatoria (locazione); la domanda di mediazione comunicata alle altre parti impedisce la decadenza per una sola volta. — _art. 5 d.lgs. 28/2010; art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - La materia rientra fra quelle per cui la mediazione è condizione di procedibilità. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
+- La locazione è materia di mediazione obbligatoria. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
+- La domanda di mediazione comunicata al locatore impedisce la decadenza per una sola volta: conta la data in cui è pervenuta. — _art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ogni diritto si prescrive se non esercitato nel tempo di legge; non si prescrivono i diritti indisponibili e gli altri indicati dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -20,13 +28,16 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- È fatto carico al locatore di provvedere alla registrazione nel termine perentorio di trenta giorni, dandone documentata comunicazione, nei successivi sessanta giorni, al conduttore ed all'amministratore del condominio, anche ai fini dell'ottemperanza agli obblighi di tenuta dell'anagrafe condominiale di cui all'articolo 1130, numero 6), del codice civile. — _art. 13 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi di nullità di cui al comma 1 il conduttore, con azione proponibile nel termine di sei mesi dalla riconsegna dell'immobile locato, può chiedere la restituzione delle somme corrisposte in misura superiore al canone risultante dal contratto scritto e registrato. — _art. 13 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - È nulla ogni pattuizione che fissi un canone superiore a quello del contratto scritto e registrato; il conduttore può chiedere la restituzione delle somme pagate in più entro sei mesi dalla riconsegna dell'immobile. — _art. 13 l. 431/1998_ (ancora letterale trovata nel testo vigente)
+- Il patto sul canone superiore a quello registrato è nullo e il conduttore può chiedere la restituzione, ma con azione proponibile nel termine di sei mesi dalla riconsegna dell'immobile. — _art. 13 l. 431/1998_ (ancora letterale trovata nel testo vigente)
+- La decadenza non può essere rilevata d'ufficio dal giudice: va eccepita dal locatore. — _art. 2969 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414. — _art. 447-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -39,6 +50,7 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - contratto registrato e canone (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - somme pagate in più e prove (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - data di riconsegna (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- data di riconsegna dell'immobile (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
@@ -49,14 +61,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Marco Dell’UtriNumero registro ge nerale 17740/2023 considerato che,con il primo motivo, la ricorrente censura la sentenza impugnataper violazione o falsa applicazione dell’art. 13, co. 1 e 2, legge n.431/1998; degli artt. — _Corte di Cassazione — civile, sez. 3, n. 29675/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 47 del 2014, che avevano (la prima) operato e (la seconda) prorogato «una sorta di convalida di un contratto "nullo" per difetto di registrazione, conformando [...] il sottostante rapporto giuridico quanto a durata e corrispettivo» - l'art. 13, comma 5, della legge n. 431 del 1998, come novellato dall'art. — _Corte costituzionale, n. 238/2017_ (passaggio letto nel testo integrale della pronuncia)
 - 3 Cost., attesa la coesistenza - nel testo dell'art. 13 della legge n. 431 del 1998 (come sostituito dall'art. — _Corte costituzionale, n. 87/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 5, dell'art. 2964 c.c. e della legge dellaRegione Lazio n. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
+- -violazione degli articoli 2969 c.c. e 617 c.p.c., per omessoaccertamento della tardività ex articolo 617 c.p.c. — _Corte di Cassazione — civile, sez. L, n. 29520/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «restituzione_canone_non_registrato»
 - Regola di Lex «loc_canone_nero»
+- Regola di Lex «locatore_canone_nero»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 
 ## Fonti con versione
@@ -73,6 +86,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 2969 c.c. (Rilievo d'ufficio) — testo vigente, aggiornamento archivio 29/04/2026, versione `e37c9a7a4052dc35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2969
+- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -82,7 +97,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 29675/2026 (testo integrale) — versione `51ee046cf2820740` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329675O&rows=1&wt=json
 - Corte costituzionale, n. 238/2017 (testo integrale) — versione `cc1:2f64b9ec9e08` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/238
 - Corte costituzionale, n. 87/2017 (testo integrale) — versione `cc1:d03476b10f12` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/87
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 29520/2026 (testo integrale) — versione `2361848f004b5c53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29520O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -94,3 +109,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r8 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis
+- r11 · 25/11/2026 12:44 · fonti cambiate: norma:cc:2969, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29672/2026
+- r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

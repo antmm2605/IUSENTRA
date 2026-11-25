@@ -1,25 +1,35 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 2 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-patteggiamento` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: patteggiamento · applicazione della pena su richiesta delle parti · richiesta di pena concordata
+- «Sono accusato di furto e le prove contro di me sono solide.»
+- «Vorrei chiudere il processo in fretta con una pena ridotta concordata con il pubblico ministero.»
+- «Sono ancora nelle indagini e il mio avvocato dice che si potrebbe trovare un accordo sulla pena.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Se vi è il consenso anche della parte che non ha formulato la richiesta e non deve essere pronunciata sentenza di proscioglimento a norma dell'articolo 129, il giudice, sulla base degli atti, se ritiene corrette la qualificazione giuridica del fatto, l'applicazione e la comparazione delle circostanze prospettate dalle parti, le determinazioni in merito alla confisca, nonché congrue le pene indicate, ne dispone con sentenza l'applicazione enunciando nel dispositivo che vi è stata la richiesta delle parti. — _art. 444 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- In questo caso il giudice, se ritiene che la sospensione condizionale non può essere concessa, rigetta la richiesta. — _art. 444 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Se vi è costituzione di parte civile, il giudice non decide sulla relativa domanda; l'imputato è tuttavia condannato al pagamento delle spese sostenute dalla parte civile, salvo che ricorrano giusti motivi per la compensazione totale o parziale. — _art. 444 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Non si applica la disposizione dell'articolo 75, comma. — _art. 444 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Il reato è estinto, ove sia stata irrogata una pena detentiva non superiore a due anni soli o congiunti a pena pecuniaria, se nel termine di cinque anni, quando la sentenza concerne un delitto, ovvero di due anni, quando la sentenza concerne una contravvenzione, l'imputato non commette un delitto ovvero una contravvenzione della stessa indole. — _art. 445 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi previsti dal comma 1, quando l'imputato e il pubblico ministero concordano l'applicazione di una pena sostitutiva di cui all' articolo 53 della legge 24 novembre 1981, n. 689 , il giudice, se non è possibile decidere immediatamente, sospende il processo e fissa una apposita udienza non oltre sessanta giorni, dandone contestuale avviso alle parti e all'ufficio di esecuzione penale esterna competente. — _art. 448 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Imputato e pubblico ministero possono chiedere l'applicazione di una pena sostitutiva o pecuniaria diminuita fino a un terzo, o di una pena detentiva che, diminuita fino a un terzo, non superi cinque anni; possono chiedere di non applicare le pene accessorie e la confisca facoltativa. — _art. 444 c.p.p._ (ancora letterale trovata nel testo vigente)
 - La richiesta si formula fino alle conclusioni dell'udienza preliminare o, nel direttissimo, fino all'apertura del dibattimento; dopo il decreto di giudizio immediato, nei termini dell'art. 458; la volontà dell'imputato è espressa personalmente o con procuratore speciale. — _art. 446 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -31,21 +41,40 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - accordo con il PM (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- all'autodifesa, sarebbe estranea al caso in esame, posto che, non solo l'attuale sistema processuale di tipo accusatorio consentirebbe assai più del precedente (al quale si riferirebbero le decisioni di questa Corte) l'autodifesa, ma addirittura prevederebbe ipotesi in cui l'assistenza del difensore non sarebbe necessaria, come nei casi di cui all'art. 447 cod. proc. pen. in tema di applicazione della pena su richiesta e di cui all'art. — _Corte costituzionale, n. 58/2001_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- ti Simone, nato il 02/08/2002 a Catania avverso la sentenza del 21/04/2026 del Giudice per le indagini preliminari del Tribunale di Siracusa visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dalla Consigliera Maria Silvia Giorgi OSSERVA Rilevato che con la sentenza in epigrafe, il Tribunale di Siracusa applicava ex art. 444 cod. proc. pen. all'imputato la pena di anni quattro di reclusione ed € 18.000 di multa in relazione al reato di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 40642/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ungaro Loris, nato il 13/08/1976 a Brescia avverso la sentenza del 28/04/2026 del Giudice dell'udienza preliminare del Tribunale di Brescia visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dalla Consigliera Maria Silvia Giorgi OSSERVA Rilevato che con la sentenza in epigrafe, il Tribunale di Siracusa applicava ex art. 444 cod. proc. pen. all'imputato la pena di anni tre e mesi sei di reclusione ed C 17.800 di multa in relazione al reato di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 40643/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 155 e successive modificazioni; b) risultino segnalati ai fini dellanon ammissione nel territorio nazionale; c) risultino condannati anche consentenza non definitiva, compresa quella pronunciata ai sensi dell'art. 444 cod.proc. pen. per uno dei reati indicati al comma 10, lettera c) del citato art. — _Corte di Cassazione — penale, sez. 1, n. 40695/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1.1.- Il giudice rimettente riferisce che, in data 18 marzo 2025, veniva pronunciata - all'esito di un'indagine concernente una rilevante attività di trasporto e spaccio di stupefacente, che aveva condotto anche al sequestro di un'autovettura - sentenza ex art. 444 del codice di procedura penale nei confronti di M. — _Corte costituzionale, n. 166/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 340 del 2017 emessa ai sensi dell'art. 444 del codice di procedura penale dal Giudice dell'udienza preliminare del Tribunale di Arezzo nei confronti di F. — _Corte costituzionale, n. 123/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 5.2.- Ciò premesso in termini generali, in relazione alla pena del lavoro di pubblica utilità sostitutivo (che il giudice della cognizione può disporre, nel pronunciare sentenza di condanna, o anche in caso di applicazione della pena su richiesta delle parti, ai sensi dell'art. 444 cod. proc. pen., quando ritiene di dover determinare la durata della pena detentiva entro il limite di tre anni: si veda l'art. — _Corte costituzionale, n. 114/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_patteggiamento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri.
 
 ## Fonti con versione
 - art. 444 c.p.p. (Applicazione della pena su richiesta) — testo vigente, aggiornamento archivio n.d., versione `34ab1661137f95cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art444
 - art. 446 c.p.p. (Richiesta di applicazione della pena e consenso) — testo vigente, aggiornamento archivio n.d., versione `57cd16259fcea2b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art446
+- art. 445 c.p.p. (Effetti dell'applicazione della pena su richiesta) — testo vigente, aggiornamento archivio n.d., versione `bf4eb1f543d361f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art445
+- art. 447 c.p.p. (Richiesta di applicazione della pena nel corso delle indagini preliminari) — testo vigente, aggiornamento archivio n.d., versione `97955c60ee3c212e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art447
+- art. 448 c.p.p. (Provvedimenti del giudice) — testo vigente, aggiornamento archivio n.d., versione `5c53b8fa274003f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art448
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- Corte costituzionale, n. 58/2001 (testo integrale) — versione `cc1:f85f08231f8b` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/58
+- Corte di Cassazione — penale, sez. 6, n. 40642/2026 (testo integrale) — versione `88b19105e1424e29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640642O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 40643/2026 (testo integrale) — versione `ffc6beeefb0f4528` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640643O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40695/2026 (testo integrale) — versione `8d2bafedd494935d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140695S&rows=1&wt=json
+- Corte costituzionale, n. 166/2026 (testo integrale) — versione `cc1:d3c78f612796` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/166
+- Corte costituzionale, n. 123/2026 (testo integrale) — versione `cc1:92a88eaba73f` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/123
+- Corte costituzionale, n. 114/2026 (testo integrale) — versione `cc1:41786c58a280` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/114
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:445, norma:cpp:447, norma:cpp:448, norma:cpp:6, pronuncia:Corte costituzionale|114/2026, pronuncia:Corte costituzionale|123/2026, pronuncia:Corte costituzionale|166/2026, pronuncia:Corte costituzionale|58/2001, pronuncia:Corte di Cassazione — penale|40642/2026, pronuncia:Corte di Cassazione — penale|40643/2026, pronuncia:Corte di Cassazione — penale|40695/2026
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

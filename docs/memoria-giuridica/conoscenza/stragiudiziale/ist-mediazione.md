@@ -1,18 +1,26 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: mediazione civile · mediazione obbligatoria · mediazione come condizione di procedibilità · accordo di conciliazione · organismo di mediazione
+- «Con i miei fratelli litighiamo sulla divisione dell'eredità e vogliamo evitare una lunga causa.»
+- «Ho una lite con il condominio e mi hanno detto che prima del giudice devo passare dall'organismo.»
+- «Mi è arrivato l'invito a un incontro davanti a un mediatore per una lite con la banca.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Il giudice, quando rileva che la mediazione non è stata esperita o è già iniziata, ma non si è conclusa, fissa la successiva udienza dopo la scadenza del termine di cui all'articolo. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
+- A tale udienza, il giudice accerta se la condizione di procedibilità è stata soddisfatta e, in mancanza, dichiara l'improcedibilità della domanda giudiziale. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Al momento della nomina dell'esperto, le parti possono convenire la producibilità in giudizio della sua relazione, anche in deroga all'articolo. — _art. 8 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
+- All'atto della presentazione della domanda di mediazione, il responsabile dell'organismo designa un mediatore e fissa il primo incontro tra le parti, che deve tenersi non prima di venti e non oltre quaranta giorni dal deposito della domanda, salvo diversa concorde indicazione delle parti. — _art. 8 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Mediazione: la domanda non rientra fra le materie per cui chi agisce «è tenuto preliminarmente a esperire il procedimento di mediazione» (art. 5, comma 1, d.lgs. 28/2010: condominio, diritti reali, divisione, successioni ereditarie, patti di famiglia, locazione, comodato, affitto di aziende, responsabilità medica e sanitaria, diffamazione con la stampa o altro mezzo di pubblicità, contratti assicurativi, bancari e finanziari, associazione in partecipazione, consorzio, franchising, contratti di opera, contratti di rete, somministrazione, società di persone, subfornitura): non è condizione di procedibilità. — _art. 5 d.lgs. 28/2010, comma 1_ (ancora letterale trovata nel testo vigente)
@@ -21,7 +29,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Dalla mancata partecipazione senza giustificato motivo il giudice desume argomenti di prova e, se la mediazione è obbligatoria, condanna la parte al pagamento di una somma pari al doppio del contributo unificato. — _art. 12-bis d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Quando le parti aderenti alla mediazione non sono tutte assistite dagli avvocati, l'accordo allegato al verbale è omologato, su istanza di parte, con decreto del presidente del tribunale del luogo dove ha sede l'organismo di mediazione avanti al quale l'accordo è stato raggiunto, previo accertamento della regolarità formale e del rispetto delle norme imperative e dell'ordine pubblico. — _art. 12 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,7 +56,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Procedura guidata: Mediazione civile obbligatoria — `/legal-skills/percorsi?percorso=mediazione_civile`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri.
+- Sezioni senza fonte: Prove e oneri.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 
 ## Fonti con versione
@@ -76,3 +84,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29656/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

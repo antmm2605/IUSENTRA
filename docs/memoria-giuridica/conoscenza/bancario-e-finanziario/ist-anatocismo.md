@@ -1,9 +1,15 @@
 # Anatocismo e ripetizione di indebito bancario
 
-- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 6 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione e poi citazione per accertamento del saldo e ripetizione dell'indebito.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: anatocismo · capitalizzazione degli interessi · interessi su interessi · ripetizione di indebito · indebito oggettivo
+- «La banca ha capitalizzato gli interessi sul mio conto ogni trimestre.»
+- «Sul mio fido mi hanno addebitato interessi calcolati sugli interessi.»
+- «Ho chiuso il conto e penso di aver pagato più del dovuto alla banca.»
 
 ## Presupposti
 - Nelle controversie su contratti bancari e finanziari la mediazione è condizione di procedibilità. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -26,7 +32,9 @@
 - Chi ha eseguito un pagamento non dovuto ha diritto di ripetere ciò che ha pagato. — _art. 2033 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, quando dalla legge non sono attribuite alla competenza di altro giudice. — _art. 7 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -41,22 +49,23 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 - perizia contabile (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- Le società avevano quindi agito dinanzi al giudice civile, ai sensi dell'art. 2033 del codice civile, per ottenere la condanna della convenuta alla restituzione dell'importo corrisposto, mancando un valido titolo legale poiché la disposizione censurata si sarebbe posta in contrasto con l'art. — _Corte costituzionale, n. 43/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n.149 del 2022), aisensi del quale, in presenza di una doppia decisione conforme in fatto,il ricorso per cassazione può essere proposto esclusivamente per imotivi di cui ai numeri 1), 2), 3) e 4) del primo comma dell'articolo360;con l’ottavo motivo, la ricorrente censura la sentenza impugnataper violazione e falsa applicazione dell’art. 5 cpv. 2, ultimo periodo,d.lgs n. 28/2010 e dell’art 221 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo denuncia «Nullità della sentenza per violazione dell’art.1, comma 11, 249/1997 in combinato disposto con l’art. 5, comma 1-bis,L.28/2010, in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 29096/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4) e con riferimento all’omesso esame di questionipregiudiziali di rito».1.1 Si assume che né il giudice di prime cure né quello del gravame sisono pronunciati in merito all’eccezione tempestivamente proposta sindall’atto di opposizione e relativa al mancato esperimento dellamediazione di cui all’art.5 d.lgs.28/2010 previsto a pena di improcedibilitàdella domanda introdotta da Unipol.1.2. — _Corte di Cassazione — civile, sez. 3, n. 28205/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 84 e dell'art. 5, comma 4, lettera a), del citato d.lgs. n. 28 del 2010, promossi dal Tribunale ordinario di Verona con ordinanze del 30 gennaio e del 23 febbraio 2018, iscritte, rispettivamente, ai numeri 62 e 98 del registro ordinanze 2018 e pubblicate nella Gazzetta Ufficiale della Repubblica numeri 16 e 27, prima serie speciale, dell'anno 2018. — _Corte costituzionale, n. 97/2019_ (passaggio letto nel testo integrale della pronuncia)
-- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
+- 33336); “Ai fini dell'applicazione dell'anatocismo bancarioai contratti stipulati prima dell'entrata in vigore della delibera CICR del 9febbraio 2000, adottata in attuazione dell'art. 120, comma 2, del d. lgs. n.385 del 1993, così come modificato dall'art. — _Corte di Cassazione — civile, sez. 1, n. 29225/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1283 c.c., art. 120 d.lgs385/1993, art. — _Corte di Cassazione — civile, sez. 1, n. 28897/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La norma denunciata, in particolare, dopo il comma 1 dell'art. 120 del d. lgs. n. 385 del 1993, inserisce un comma 2 dal seguente tenore: «Il CICR stabilisce modalità e criteri per la produzione di interessi sugli interessi maturati nelle operazioni poste in essere nell'esercizio della attività bancaria, prevedendo in ogni caso che nelle operazioni in conto corrente sia assicurata nei confronti della clientela la stessa periodicità nel cont — _Corte costituzionale, n. 341/2007_ (passaggio letto nel testo integrale della pronuncia)
+- 385, recante il testo unico delle leggi in materia bancaria e creditizia), in vigore dal 19 ottobre 1999 [erroneamente indicato come "terzo comma dell'art. 120 del decreto legislativo n. 385 del 1993, introdotto dall'art. — _Corte costituzionale, n. 23/2002_ (passaggio letto nel testo integrale della pronuncia)
+- 335 del 2008, chiese pertanto l’accertamentodell’indebito pagamento e la restituzione, ai sensi dell’art. 2033 c.c., dellesomme versate a tale titolo, oltre interessi e rivalutazione.Si costituirono ABC e il Comune di Napoli, contestando la domanda. — _Corte di Cassazione — civile, sez. 3, n. 29666/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Con il terzo motivo è dedotta violazione dell’art. 2033 c.c.Secondo i ricorrenti, la Corte territoriale, pur avendo accertato lanullità del contratto preliminare, avrebbe erroneamente omesso diriconoscere loro il diritto alla restituzione delle somme versate a titolodi corrispettivo, quantunque il relativo diritto si trasmetta agli eredi delcontraente, i quali possono farlo valere nei confronti di chi abbia — _Corte di Cassazione — civile, sez. 2, n. 29574/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «ban_anatocismo»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 29225/2026.
 
 ## Fonti con versione
 - art. 120 d.lgs. 385/1993 (TUB) (Decorrenza delle valute e calcolo degli interessi) — testo vigente, aggiornamento archivio n.d., versione `a0cd7e5c334f1f6c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art120
@@ -73,15 +82,22 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29096/2026 (testo integrale) — versione `c2075017fd68bdd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329096O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28205/2026 (testo integrale) — versione `6db84d358aebecae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328205O&rows=1&wt=json
-- Corte costituzionale, n. 97/2019 (testo integrale) — versione `cc1:bb2a0eab2b56` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/97
-- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
+- Corte costituzionale, n. 43/2025 (testo integrale) — versione `cc1:69c443338c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/43
+- Corte di Cassazione — civile, sez. 1, n. 29225/2026 (testo integrale) — versione `550c5fc0a20053c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129225O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28897/2026 (testo integrale) — versione `35bd6326e0ce09fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128897O&rows=1&wt=json
+- Corte costituzionale, n. 341/2007 (testo integrale) — versione `cc1:ac2a179cb316` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/341
+- Corte costituzionale, n. 23/2002 (testo integrale) — versione `cc1:cab71c693972` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/23
+- Corte di Cassazione — civile, sez. 3, n. 29666/2026 (testo integrale) — versione `534fa2494048fa83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329666O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 29574/2026 (testo integrale) — versione `dc3fa8ddc02b84df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229574O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +106,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|29/2026, pronuncia:Corte costituzionale|43/2025, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29574/2026, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronu
+- r8 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|28897/2026, pronuncia:Corte di Cassazione — civile|29225/2026, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|29/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29672/2026
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

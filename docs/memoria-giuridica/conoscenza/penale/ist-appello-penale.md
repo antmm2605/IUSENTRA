@@ -1,18 +1,25 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 3 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-penale` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: appello penale · impugnazione della sentenza di condanna · atto di appello · termini per l'impugnazione
+- «Sono stato condannato in primo grado per un reato che non ho commesso.»
+- «La sentenza è stata depositata e la pena mi sembra troppo alta.»
+- «Sono parte civile e il giudice ha assolto l'imputato.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Salvo quanto previsto dagli articoli 443, comma 3, 448, comma 2, 579 e 680, l'imputato può appellare contro le sentenze di condanna mentre il pubblico ministero può appellare contro le medesime sentenze solo quando modificano il titolo del reato o escludono la sussistenza di una circostanza aggravante ad effetto speciale o stabiliscono una pena di specie diversa da quella ordinaria del reato. — _art. 593 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Il pubblico ministero non può appellare contro le sentenze di proscioglimento per i reati di cui all'articolo 550, commi 1 e 2 . L'imputato può appellare contro le sentenze di proscioglimento emesse al termine del dibattimento, salvo che si tratti di sentenze di assoluzione perché il fatto non sussiste o perché l'imputato non lo ha commesso. — _art. 593 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- I termini previsti dal comma 1 decorrono: a) dalla notificazione o comunicazione dell'avviso di deposito del provvedimento emesso in seguito a procedimento in camera di consiglio; b) dalla lettura del provvedimento in udienza, quando è redatta anche la motivazione, per tutte le parti che sono state o che debbono considerarsi presenti nel giudizio, anche se non sono presenti alla lettura; c) dalla scadenza del termine stabilito dalla legge o determinato dal giudice per il deposito della sentenza ovvero, nel caso previsto dall'articolo 548 comma 2, dal giorno in cui è stata eseguita la notificazione o la comunicazione dell'avviso di deposito; d) dal giorno in cui è stata eseguita la comunicazione dell'avviso di deposito con l'estratto del provvedimento, per il procuratore generale presso la corte di appello rispetto ai provvedimenti emessi in udienza da qualsiasi giudice della sua circoscr — _art. 585 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando la decorrenza è diversa per l'imputato e per il suo difensore, opera per entrambi il termine che scade per ultimo. — _art. 585 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il termine per l'impugnazione penale è di quindici giorni se la motivazione è contestuale, di trenta giorni se la motivazione è depositata entro il quindicesimo giorno, di quarantacinque giorni se il giudice fissa un termine più lungo per la motivazione. — _art. 585 c.p.p._ (ancora letterale trovata nel testo vigente)
@@ -20,7 +27,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Il termine è di quindici giorni (motivazione contestuale o camera di consiglio), trenta o quarantacinque se la motivazione è depositata dopo; aumentato di quindici giorni per il difensore dell'imputato giudicato in assenza. — _art. 585 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -46,12 +54,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Regola di Lex «pen_appello»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri.
+- Sezioni senza fonte: Prove e oneri.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
 - art. 585 c.p.p. (Termini per l'impugnazione) — testo vigente, aggiornamento archivio 11/11/2026, versione `1d00080d59bf8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art585
 - art. 581 c.p.p. ((Forma dell'impugnazione)) — testo vigente, aggiornamento archivio n.d., versione `f683c8914a5364a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art581
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 1, n. 40606/2026 (testo integrale) — versione `23cf18e2423c0d09` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140606S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 40014/2026 (testo integrale) — versione `d4f89e95e76f2bfc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640014S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 39848/2026 (testo integrale) — versione `f52907ac9546aef5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739848O&rows=1&wt=json
@@ -63,3 +73,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpp:581, norma:cpp:593
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

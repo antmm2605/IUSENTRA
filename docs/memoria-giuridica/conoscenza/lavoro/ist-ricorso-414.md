@@ -1,9 +1,15 @@
 # Ricorso nel rito del lavoro (art. 414)
 
-- ID: `ist-ricorso-414` · materia: lavoro · revisione 7 · ultimo controllo 24/11/2026 05:39
+- ID: `ist-ricorso-414` · materia: lavoro · revisione 9 · ultimo controllo 25/11/2026 12:51
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: ricorso al giudice del lavoro · rito del lavoro · causa di lavoro
+- «Voglio fare causa al mio ex datore per le somme non pagate.»
+- «Ero assunto come collaboratore ma lavoravo come un dipendente.»
+- «Collega, dobbiamo depositare il ricorso in tribunale come giudice del lavoro.»
 
 ## Presupposti
 - Sui crediti di lavoro il giudice, oltre agli interessi nella misura legale, determina il maggior danno per la diminuzione di valore del credito (rivalutazione). — _art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -63,6 +69,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 2.- Il giudice rimettente espone di essere investito di un ricorso ex art. 414 del codice di procedura civile proposto da una dipendente a tempo indeterminato dell'Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia con qualifica di assistente amministrativo inquadrata nel livello C e addetta al servizio UOC risorse umane ufficio rilevazione presenze, la quale aveva esposto di aver prestato la propria attività lavorativa in stabile divers — _Corte costituzionale, n. 186/2023_ (passaggio letto nel testo integrale della pronuncia)
 - A tal fine ha dedotto di aver promosso, con ricorso ex art. 414 cod. proc. civ., depositato innanzi al Tribunale di Lucca il 7 gennaio 2022 - data di decorrenza delle rassegnate dimissioni - e notificato alla Banca Monte dei Paschi di Siena spa il 17 gennaio 2022, alle ore 14,45, un giudizio di cognizione ordinaria, avente ad oggetto l'accertamento che egli non stesse svolgendo alcuna attività in contrasto con il patto di non — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
 
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
+
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»
 - Ricorso per crediti di lavoro (differenze retributive, TFR, ferie e permessi) — `/template-atti?scheda=LAV_005`
@@ -73,7 +82,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 
 ## Fonti con versione
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
@@ -82,7 +91,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 429 c.p.c. (Pronuncia della sentenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `bd356badf417fb65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art429
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
@@ -113,3 +122,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r7 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

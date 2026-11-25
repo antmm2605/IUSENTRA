@@ -1,9 +1,15 @@
 # Carta del docente per i supplenti
 
-- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 9 · ultimo controllo 24/11/2026 05:39
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 13 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per l'accertamento del diritto alla carta per gli anni scolastici indicati e la condanna del Ministero all'attribuzione o al risarcimento per equivalente; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: carta del docente · bonus docenti · carta elettronica per l'aggiornamento · supplenti
+- «Sono un insegnante supplente e non ho mai ricevuto la carta del docente.»
+- «Ho lavorato a scuola con contratti a termine per diversi anni e non ho avuto il bonus formazione.»
+- «I colleghi di ruolo hanno la carta del docente e io no.»
 
 ## Presupposti
 - Il tentativo di conciliazione è facoltativo: chi agisce «può promuovere» il tentativo dell'art. 410 c.p.c.; mediazione e negoziazione assistita non sono condizioni di procedibilità. — _art. 410 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -56,12 +62,17 @@
 - 9,codice del processo amministrativo- l’eccezione di difetto di giurisdizione delgiudice amministrativo, essendosi sul punto ormai formato il giudicato.D’altronde, questa Corte afferma, ormai con consolidato orientamento,che nel processo amministrativo, ove il difetto di giurisdizione non sia statoeccepito in primo grado né sia stato oggetto di specifico motivo di appello,deve ritenersi maturato, sul punto, il giudicato implicito, stante lapreclusione di cui all'art. 9 c.p.a., che regola la deduzione delle questioni digiurisdizione nell'ambito delle specifiche norme processuali che strutturanoil rito del relativo plesso giurisdizionale (Sez. U, 20 novembre 2020, n.26497; 2 maggio 2018, n. — _Corte di Cassazione — civile, sez. U, n. 22195/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Autotrasporto, la stessa non introduceva un obbligo a carico del lavoratore tale daprecludergli il ricorso alla procedura di cui all’art. 410 c.p.c. e ad invalidarne gli esiti; hainoltre respinto, per mancanza di prova, della quale ha ritenuto onerato il lavoratore, ladoglianza con la quale questi lamentava sotto diversi profili il difetto di effettività diassistenza da parte del rappresentante sindacale presente alle due conciliazionisottoscritte, per come pacifico, presso la sede dell’aziend — _Corte di Cassazione — civile, sez. L, n. 12056/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4”) direttaa dimostrare la notificazione del tentativo di conciliazione ex art. 410c.p.c. asseritamente avvenuta nel luglio 2009, né erano state dedottevalide ragioni per l’acquisizione del documento in appello ai sensidell’art. — _Corte di Cassazione — civile, sez. 3, n. 7759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- llo di Milano“aveva dichiarato la sussistenza di un rapporto di lavorosubordinato a tempo indeterminato tra la sig.ra Coen e PosteItaliane SpA a decorrere dal 4.1.2003, condannando la societàa riammettere la lavoratrice in servizio ed a pagarle a titolo dirisarcimento le retribuzioni maturate dalla data di notifica deltentativo di conciliazione ex art. 410 c.p.c. (18/02/2003) fino alripristino del rapporto, detratto l’aliunde perceptum”.11.2. — _Corte di Cassazione — civile, sez. L, n. 7556/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Invero, con quella pronuncia fu dichiarata (tra l'altro) non fondata la questione di legittimità costituzionale degli artt. 410, 410-bis e 412-bis cod. proc. civ., come modificati, aggiunti o sostituiti dagli artt. — _Corte costituzionale, n. 272/2012_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione sub lettera f) introduce come principi e criteri direttivi: la «previsione di espletare il tentativo obbligatorio di conciliazione previsto dall'art. 410 del codice di procedura civile innanzi all'organo preposto alla certificazione quando si intenda impugnare l'erronea qualificazione dello stesso o la difformità tra il programma negoziale certificato e la sua successiva attuazione, prevedendo che gli effetti dell'accertamento svolto dall'organo preposto alla certificazione permangano fino al momento in cui venga provata l'erron — _Corte costituzionale, n. 50/2005_ (passaggio letto nel testo integrale della pronuncia)
-- 59); che la questione è stata proposta dal rimettente con riferimento alla parte del suddetto ultimo comma, costituita dalle parole "d'urgenza e di quelli previsti nel capo III" in quanto attraverso tali parole quel comma escluderebbe la necessità dell'esperimento del previo tentativo di conciliazione obbligatoria ex art. 410 del codice di procedura civile, per i "provvedimenti speciali d'urgenza" e "per quelli cautelari previsti nel capo II del titolo I del libro IV" del codice di procedura civile, senza che in tali formule possa reputarsi compreso il procedimento per decreto ingiuntivo, con la conseguenza che anche tale procedimento dovrebbe necessariamente essere preceduto dall'esperimento della — _Corte costituzionale, n. 29/2001_ (passaggio letto nel testo integrale della pronuncia)
+- 360 c.p.c., violazione/falsa applicazione dell’art.37 c.p.c., e dell’art. 63, comma 4, del d.lgs. n.165/2001.La statuizione in punto di giurisdizione è censurata nel merito inquanto basata sull’erroneo presupposto dell’intervenutaapprovazione della graduatoria, poggiato su un apparatoargomentativo «confuso, apparente ed insufficiente».Si insiste, inoltre, sull’assunto, mutuato da Cass. — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Rispetto al tema del contratto collettivo applicabile, varicordato che l’art. 63 del d.lgs. n. 165 del 2001 consente didenunciare direttamente nel giudizio di cassazione laNum ero registro generale 23336/2022 v9/i2o02l6azione o la falsa applicazione dei contratti cDoaltlae tptuivbib licazione 10/11/2026nazionali del pubblico impiego privatizzato, il che implica chela Corte possa conoscere le ques — _Corte di Cassazione — civile, sez. L, n. 28818/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 23 e ripresa nell’art. 63, comma 2,d.lgs. n. 165 del 2001, modificato dal d.lgs. — _Corte di Cassazione — civile, sez. L, n. 28820/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo il ricorrente, infatti, tale parametro sarebbe rappresentato dalla «ultima retribuzione di riferimento per il calcolo del trattamento di fine rapporto», come testualmente prescritto dall'art. 63, comma 2, terzo periodo, del d.lgs. n. 165 del 2001, da determinarsi sulla base dell'art. — _Corte costituzionale, n. 144/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Nel caso in esame - avuto riguardo a quanto previsto dall'art. 63, comma 1, del d.lgs. n. 165 del 2001, che assegna alla cognizione del giudice ordinario le controversie aventi ad oggetto il conferimento e la revoca dell'incarico dirigenziale - non può ritenersi implausibile la motivazione con cui il giudice ordinario ha ritenuto la sua giurisdizione anche in relazione alle controversie risarcitorie connesse all'accertamento della illegittimità del — _Corte costituzionale, n. 81/2010_ (passaggio letto nel testo integrale della pronuncia)
+- Se, infatti, ai sensi dell’art. 63 del d.lgs. 165/2001, sono devolute al giudice ordinario tutte le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni, incluse le controversie concernenti l'assunzione al lavoro, anche la presente controversia verte sulla pretesa lesione del diritto all’assunzione del ricorrente, su cui sussiste la giurisdizione del giudice ordi — _CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- 208 (legge di stabilità 2016) L’art. 1, commi da 145 a 150, della l. n. 107 del 2015, così come modificato dall’art. — _Agenzia delle Entrate, circolare n. 15 del 19/06/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 208 (legge di stabilità 2016) L’art. 1, commi da 145 a 150, della l. n. 107 del 2015, così come modificata dall’art. — _Agenzia delle Entrate, circolare n. 7 del 25/06/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- L’art. 1, comma 151, della legge n. 107 del 2015 (c.d. — _Agenzia delle Entrate, circolare n. 13 del 31/05/2019_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «pi_carta_docente»
@@ -70,14 +81,18 @@
 - Contributo unificato e spese — `/strumenti-legali/`
 
 ## Limiti e lacune dichiarate
-- Questione della regola pi_carta_docente non riportata (senza norma citata): «Consiglio operativo: prescrizione e ammontare per gli anni passati: verificare l'orientamento della Cassazione nell'archivio SentenzeWeb pri»
+- Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Giurisprudenza letta — Cass., sez. lav., n. 29961/2023 (dep. 27/10/2023), principi di diritto: la carta spetta ai docenti non di ruolo con i»
+- Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Prescrizione — Cass., sez. lav., n. 17494/2025 (dep. 29/06/2025): l'azione di adempimento si prescrive in cinque anni dalla data del conferi»
+- Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Corte di giustizia UE, ord. 18/05/2022, C-450/21: la clausola 4, punto 1, dell'accordo quadro sul lavoro a tempo determinato osta a riservar»
+- Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Questione aperta — Cass., sez. lav., ord. n. 24317/2026 (31/07/2026) ha rimesso nuove questioni alla Corte di giustizia sospendendo il giudi»
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026.
 - Art. 37 c.p.c.: il testo citato è quello del d.lgs. 149/2022 (procedimenti instaurati dopo il 28/02/2023). Per i procedimenti pendenti a quella data vale il testo anteriore, registrato fra le fonti (vigente al 17/10/2022): il difetto di giurisdizione verso la pubblica amministrazione o i giudici speciali è rilevato, anche d'ufficio, «in qualunque stato e grado del processo», senza la regola dello specifico motivo. I limiti posti dalla giurisprudenza a quel testo (giudicato implicito) sono fra le questioni interpretative, dalle pronunce lette.
 
 ## Fonti con versione
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
 - art. 1 l. 107/2015 (art. 1 l. 107/2015) — testo vigente, aggiornamento archivio 23/11/2026, versione `e4973e67f1becb3e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2015-07-13;107~art1
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 37 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `510bf49202afe7a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37!vig=2022-10-17
 - art. 37 c.p.c. (Difetto di giurisdizione) — testo vigente, aggiornamento archivio n.d., versione `f1bb0e5c6533e2d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37
@@ -103,12 +118,15 @@
 - Corte di Cassazione — civile, sez. 5, n. 21012/2026 (testo integrale) — versione `65ab8c3bc5236d45` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521012O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 13227/2026 (testo integrale) — versione `56fefd9600480714` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L13227O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 22195/2026 (testo integrale) — versione `b4489cacc7ec4431` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U22195O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 12056/2026 (testo integrale) — versione `af4afda2304cef9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L12056O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 7759/2026 (testo integrale) — versione `490601e1d2324fde` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307759O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 7556/2026 (testo integrale) — versione `1bf9aa81747796bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L07556O&rows=1&wt=json
-- Corte costituzionale, n. 272/2012 (testo integrale) — versione `cc1:4ee1e1b7a1aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/272
-- Corte costituzionale, n. 50/2005 (testo integrale) — versione `cc1:9e4ebb9aa39e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/50
-- Corte costituzionale, n. 29/2001 (testo integrale) — versione `cc1:526ba51dccec` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/29
+- Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28818/2026 (testo integrale) — versione `2e0b4fcc45b066af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28818S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28820/2026 (testo integrale) — versione `b47884f968bc2a89` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28820S&rows=1&wt=json
+- Corte costituzionale, n. 144/2025 (testo integrale) — versione `cc1:815d58e197fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/144
+- Corte costituzionale, n. 81/2010 (testo integrale) — versione `cc1:bee9b5f108b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/81
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026 (testo integrale) — versione `95cc87f6788c0b49` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602723&nomeFile=202603418_11.html&subDir=Provvedimenti
+- Agenzia delle Entrate, circolare n. 15 del 19/06/2023 (documento di prassi) — versione `895b696fafde9fa8` — https://www.agenziaentrate.gov.it/portale/giugno-2023-circolari
+- Agenzia delle Entrate, circolare n. 7 del 25/06/2021 (documento di prassi) — versione `6e3db7439cf213ee` — https://www.agenziaentrate.gov.it/portale/giugno-2021-circolari
+- Agenzia delle Entrate, circolare n. 13 del 31/05/2019 (documento di prassi) — versione `2c8ef6a7c73569ab` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2019/maggio-2019
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -120,3 +138,7 @@
 - r7 · 24/11/2026 04:27 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|3384
+- r10 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, pronuncia:CdS GIURISDIZIONALE - ROMA|202603418/2026, pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte costituzionale|272/2012, pronuncia:Corte costituzionale|29/2001, pronuncia:Corte c
+- r11 · 25/11/2026 12:41 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 13/2019, prassi:Agenzia delle Entrate|Circolare 15/2023, prassi:Agenzia delle Entrate|Circolare 7/2021
+- r12 · 25/11/2026 12:44 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|3384
+- r13 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

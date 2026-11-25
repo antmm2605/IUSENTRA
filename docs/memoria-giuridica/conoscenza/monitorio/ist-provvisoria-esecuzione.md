@@ -1,9 +1,15 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 9 · ultimo controllo 24/11/2026 05:39
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 11 · ultimo controllo 25/11/2026 12:51
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: provvisoria esecuzione · decreto ingiuntivo provvisoriamente esecutivo · esecutorietà del decreto · esecuzione provvisoria in pendenza di opposizione
+- «Ho in mano un assegno scoperto e voglio poter agire subito sui beni del debitore.»
+- «Il debitore ha fatto opposizione solo per perdere tempo.»
+- «Temo che aspettando la fine della causa il debitore non abbia più nulla.»
 
 ## Presupposti
 - Il decreto ingiuntivo si chiede per un credito di una somma liquida di danaro di cui si dà prova scritta. — _art. 633 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -95,3 +101,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:21 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

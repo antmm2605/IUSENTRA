@@ -1,12 +1,19 @@
 # Mobbing, straining e demansionamento
 
-- ID: `ist-mobbing` · materia: lavoro · revisione 5 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mobbing` · materia: lavoro · revisione 7 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. per la reintegra nelle mansioni e il risarcimento del danno alla salute e alla professionalità; Tribunale in funzione di giudice del lavoro.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: mobbing · straining · demansionamento · tutela delle condizioni di lavoro · mansioni
+- «Il mio capo mi isola e mi umilia davanti ai colleghi da mesi.»
+- «Mi hanno tolto tutti i compiti e mi hanno messo in una stanza a non fare nulla.»
+- «Dopo il rientro dalla maternità mi hanno assegnata a mansioni inferiori.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- L'imprenditore è tenuto ad adottare nell'esercizio dell'impresa le misure che, secondo la particolarità del lavoro, l'esperienza e la tecnica, sono necessarie a tutelare l'integrità fisica e la personalità morale dei prestatori di lavoro. — _art. 2087 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il lavoratore deve essere adibito alle mansioni per le quali è stato assunto o a quelle corrispondenti all'inquadramento superiore che abbia successivamente acquisito ovvero a mansioni riconducibili allo stesso livello e categoria legale di inquadramento delle ultime effettivamente svolte. — _art. 2103 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -44,7 +51,18 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- Con il terzo motivo la ricorrente denuncia violazione efalsa applicazione degli artt. 2087, 2118 e 2119 c.c., 2, 3, 4Cost., art. — _Corte di Cassazione — civile, sez. L, n. 29131/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3, c.p.c., la violazione e la falsa applicazione dell’art.2087 c.c., riproponendo in sede di legittimità la domanda di condanna alrisarcimento del danno rigettata in primo grado e assorbita in appello.Il motivo è inammissibile, configurandosi in realtà come “non motivo”, dalmomento che con esso il ricorrente chiede che la causa venga decisa nelmerito in senso a lui favorevole, in caso di accoglimento delle altre d — _Corte di Cassazione — civile, sez. L, n. 28827/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 11574 del 2014).Oltre a tali sanzioni, la mancata e reiterata fruizione dei riposi è fonte diresponsabilità del datore di lavoro, ex art. 2087 cod. civ., del risarcimento deldanno cagionato alla salute (art. — _Corte di Cassazione — civile, sez. U, n. 28296/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 15 del 2023): tale misura è, infatti, coerente con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 del codice civile e dall'art. — _Corte costituzionale, n. 188/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen.), ma anche per la particolare pregnanza della colpa specifica e professionale, nella quale tipicamente incorrono gli agenti titolari di un obbligo di garanzia regolato a protezione di soggetti particolarmente esposti (tra questi il datore di lavoro nei confronti dei dipendenti, a norma dell'art. 2087 del codice civile). — _Corte costituzionale, n. 48/2024_ (passaggio letto nel testo integrale della pronuncia)
+- In tal senso, la sospensione del lavoratore non vaccinato, prevista dalla disposizione censurata, è in sintonia con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 del codice civile e dall'art. — _Corte costituzionale, n. 15/2023_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- L’art. 2087 del codice civile, come noto, infatti, impegna il datore di lavoro ad adottare tutte le misure necessarie a tutelare l’integrità fisica dei prestatori di lavoro e l’art. — _INPS, circolare n. 79 del 02/05/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 33, l’interesse della parte distaccante sorge automaticamente in forza dell’operare della rete, fatte salve le norme in materia di mobilità dei lavoratori previste dall ’articolo 2103 del codice civile . — _Agenzia delle Entrate, circolare n. 5 del 16/05/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- idato a diverso ufficio o a diversa funzione (per esempio di staff) con la conservazione del contratto di lavoro e della retribuzione in esso stabilita ”, sempre restando possibile “ l’adozione, nei confronti dei dipendenti interessati, delle misure disciplinari cautelari, ovvero del provvedimento di trasferimento per incompatibilità ambientale ex art. 2103 c.c. ”. 4. — _INPS, circolare n. 8 del 25/01/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 2112, comma 4, del codice civile); - dallo spostamento del lavoratore da una sede ad un’altra, senza che sussistano le “ comprovate ragioni tecniche, organizzative e produttive ” previste dall’articolo 2103 codice civile; - dal comportamento ingiurioso posto in essere dal superiore gerarchico nei confronti del dipendente. Per quanto attiene alla risoluzione consensuale del rapporto di lavoro si precisa che essa non è ostativa al riconoscimento della prestazione di disoccupazione qualora sia intervenuta nell’ambito della procedura di conciliazione da tenersi presso — _INPS, circolare n. 91 del 27/07/2022_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «lav_mobbing_demansionamento»
@@ -52,12 +70,12 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative.
 
 ## Fonti con versione
 - art. 2087 c.c. (Tutela delle condizioni di lavoro) — testo vigente, aggiornamento archivio n.d., versione `53e6c4685d187cc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2087
 - art. 2103 c.c. (Prestazione del lavoro) — testo vigente, aggiornamento archivio n.d., versione `4cfac226e220c790` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2103
-- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio n.d., versione `f322fbe1c5770bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
+- art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
@@ -69,6 +87,16 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
+- Corte di Cassazione — civile, sez. L, n. 29131/2026 (testo integrale) — versione `5cebde0358730df8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29131O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28827/2026 (testo integrale) — versione `842f8a5ce21f184a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28827S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 28296/2026 (testo integrale) — versione `42b7f18ea9d7c30d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28296S&rows=1&wt=json
+- Corte costituzionale, n. 188/2024 (testo integrale) — versione `cc1:f6c94ae86fd0` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/188
+- Corte costituzionale, n. 48/2024 (testo integrale) — versione `cc1:ef39097a11a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/48
+- Corte costituzionale, n. 15/2023 (testo integrale) — versione `cc1:a46ec40e72a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/15
+- INPS, circolare n. 79 del 02/05/2017 (documento di prassi) — versione `d7292729afdf37c1` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2017.05.circolare-numero-79-del-02-05-2017_7557.html
+- Agenzia delle Entrate, circolare n. 5 del 16/05/2025 (documento di prassi) — versione `5b32908c390c4b8b` — https://www.agenziaentrate.gov.it/portale/maggio-2025-circolari
+- INPS, circolare n. 8 del 25/01/2023 (documento di prassi) — versione `3ca72607b51b2c3c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.01.circolare-numero-8-del-25-01-2023_14184.html
+- INPS, circolare n. 91 del 27/07/2022 (documento di prassi) — versione `97931bf5898a8326` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2022.07.circolare-numero-91-del-27-07-2022_13903.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -76,3 +104,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r5 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:Agenzia delle Entrate|Circolare 5/2025, prassi:INPS|Circolare 79/2017, prassi:INPS|Circolare 8/2023, prassi:INPS|Circolare 91/2022, pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|188/2024, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — civile|28296/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cass
+- r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

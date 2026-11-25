@@ -1,25 +1,33 @@
 # Composizione negoziata della crisi
 
-- ID: `ist-composizione-negoziata` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-composizione-negoziata` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di nomina dell'esperto sulla piattaforma telematica della camera di commercio, con eventuali misure protettive.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: composizione negoziata per la soluzione della crisi d'impresa · nomina dell'esperto indipendente · misure protettive · trattativa con i creditori
+- «La mia azienda ha debiti con fornitori e banche ma ha ancora commesse: voglio trattare senza fallire.»
+- «Un creditore minaccia il pignoramento dei conti e io sto cercando un accordo con tutti gli altri.»
+- «Sono un imprenditore agricolo in difficoltà temporanea e vorrei un aiuto per rinegoziare i debiti.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- L'istanza di nomina dell'esperto indipendente è presentata tramite la piattaforma telematica di cui all'articolo 13 mediante la compilazione di un modello, ivi disponibile, contenente le informazioni utili ai fini della nomina e dello svolgimento dell'incarico da parte dell'esperto nominato. — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Dal giorno della pubblicazione dell'istanza di cui al comma 1, i creditori interessati non possono acquisire diritti di prelazione se non concordati con l'imprenditore né possono iniziare o proseguire azioni esecutive e cautelari sul suo patrimonio o sui beni e sui diritti con i quali viene esercitata l'attività d'impresa. — _art. 18 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Alla composizione negoziata non si applica l'articolo. — _art. 12 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'imprenditore, al momento della presentazione dell'istanza, inserisce nella piattaforma telematica: a) i bilanci approvati degli ultimi tre esercizi, se non già depositati presso l'ufficio del registro delle imprese, oppure, per gli imprenditori che non sono tenuti al deposito dei bilanci, le dichiarazioni dei redditi e dell'IVA degli ultimi tre periodi di imposta, nonché una situazione economico-patrimoniale e finanziaria aggiornata a non oltre sessanta giorni prima della presentazione dell'istanza; a-bis) in caso di mancata approvazione dei bilanci, i progetti di bilancio o una situazione economico-patrimoniale e finanziaria aggiornata a non oltre sessanta giorni prima della presentazione dell'istanza; b) un progetto di piano di risanamento redatto secondo le indicazioni della lista di controllo di cui all'articolo 13, comma 2, e una relazione chiara e sintetica sull'attività in concr — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - L'imprenditore commerciale o agricolo in squilibrio che rende probabile la crisi o l'insolvenza, se il risanamento è ragionevolmente perseguibile, chiede la nomina di un esperto al segretario generale della camera di commercio. — _art. 12 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 - L'istanza si presenta sulla piattaforma telematica con bilanci e documenti; con essa o dopo si possono chiedere misure protettive del patrimonio, escluse per i crediti dei lavoratori. — _art. 17 d.lgs. 14/2019 (CCII); art. 18 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Dal giorno della pubblicazione dell'istanza di cui al comma 1 e fino alla conclusione delle trattative o all'archiviazione dell'istanza di composizione negoziata, la sentenza di apertura della liquidazione giudiziale o di accertamento dello stato di insolvenza non può essere pronunciata, salvo che il tribunale disponga la revoca delle misure protettive. — _art. 18 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -36,11 +44,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
+
 ## Strumenti del software
 - Regola di Lex «crisi_composizione_negoziata»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 
 ## Fonti con versione
 - art. 12 d.lgs. 14/2019 (CCII) (Composizione negoziata per la soluzione della crisi d'impresa) — testo vigente, aggiornamento archivio 21/11/2026, versione `70f62dfa2c3d4a5a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art12
@@ -50,3 +61,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

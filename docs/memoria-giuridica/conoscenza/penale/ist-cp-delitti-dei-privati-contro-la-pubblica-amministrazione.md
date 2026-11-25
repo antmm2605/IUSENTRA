@@ -1,0 +1,95 @@
+# Delitti dei privati contro la pubblica Amministrazione
+
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: reati dei privati contro la pubblica amministrazione · resistenza a pubblico ufficiale · violenza o minaccia a pubblico ufficiale
+- «Durante un controllo ho spintonato un agente e ora sono indagato.»
+- «Ho minacciato il vigile che mi stava facendo la multa: cosa rischio?»
+
+## Presupposti
+- Chiunque usa violenza o minaccia a un pubblico ufficiale o ad un incaricato di un pubblico servizio, per costringerlo a fare un atto contrario ai propri doveri, o ad omettere un atto dell'ufficio o del servizio, è punito con la reclusione da sei mesi a cinque anni. La pena è aumentata fino alla metà se il fatto è commesso dal genitore esercente la responsabilità genitoriale o dal tutore dell'alunno nei confronti di un dirigente scolastico o di un membro del personale docente, educativo, amministrativo, tecnico o ausiliario della scuola. — _art. 336 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La pena è della reclusione fino a tre anni, se il fatto è commesso per costringere alcuna delle persone di cui al primo e al secondo comma a compiere un atto del proprio ufficio o servizio, o per influire, comunque, su di essa. Nelle ipotesi di cui al primo e al terzo comma, se il fatto è commesso nei confronti di un ufficiale o agente di polizia giudiziaria o di pubblica sicurezza, la pena è aumentata fino alla metà. — _art. 336 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque usa violenza o minaccia per opporsi a un pubblico ufficiale o ad un incaricato di un pubblico servizio, mentre compie un atto di ufficio o di servizio, o a coloro che, richiesti, gli prestano assistenza, è punito con la reclusione da sei mesi a cinque anni. Se la violenza o minaccia è posta in essere per opporsi a un ufficiale o agente di polizia giudiziaria o di pubblica sicurezza mentre compie un atto di ufficio, la pena è aumentata fino alla metà. — _art. 337 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque occulti o custodisca mezzi di trasporto di qualsiasi tipo che, rispetto alle caratteristiche omologate, presentano alterazioni o modifiche o predisposizioni tecniche tali da costituire pericolo per l'incolumità fisica degli operatori di polizia, è punito con la reclusione da due a cinque anni e con la multa da lire cinque milioni a lire venti milioni. — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La stessa pena di cui al primo comma si applica a chiunque altera mezzi di trasporto operando modifiche o predisposizioni tecniche tali da costituire pericolo per l'incolumità fisica degli operatori di polizia. — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Le disposizioni di cui al secondo comma si applicano anche, salvo che il fatto costituisca più grave reato, nel caso in cui la violenza o la minaccia sia commessa mediante il lancio o l'utilizzo di corpi contundenti o altri oggetti atti ad offendere, compresi gli artifici pirotecnici, in modo da creare pericolo alle persone. Le disposizioni del primo comma si applicano anche se la violenza o la minaccia è commessa al fine di impedire la realizzazione di infrastrutture destinate all'erogazione di energia, di servizi di trasporto, di telecomunicazioni o di altri servizi pubblici. — _art. 339 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Salvo che il fatto costituisca più grave reato, le pene stabilite per i delitti previsti dagli articoli 582, 610, 612 e 635 sono aumentate da un terzo alla metà se la condotta ha natura ritorsiva ed è commessa ai danni di un componente di un Corpo politico, amministrativo o giudiziario a causa del compimento di un atto nell'adempimento del mandato, delle funzioni o del servizio . — _art. 339-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Se il colpevole è titolare di concessione o autorizzazione o licenza o di altro titolo abilitante l'attività, alla condanna consegue la revoca del titolo che legittima la medesima attività . — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ove l'imputato, prima del giudizio, abbia riparato interamente il danno, mediante risarcimento di esso sia nei confronti della persona offesa sia nei confronti dell'ente di appartenenza della medesima, il reato è estinto. — _art. 341-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- CONSIDERATO IN FATTO E IN DIRITTO Visti gli atti, la sentenza impugnata (condanna per il delitto di cui all'art. 336 c.p.); Esaminati i motivi del ricorso proposto da Gangi Cristian, relativi alla mancata esclusione della recidiva, al mancato riconoscimento delle circostanze attenuanti, alla dosimetria della pena; Ritenuto il motivo inammissibile perché del tutto generico, non essendo stato dedotto alcunchè; Ritenuto, pertanto, che il ricorso deve essere dichiarato i — _Corte di Cassazione — penale, sez. 7, n. 40081/2026_ (passaggio letto nel testo integrale della pronuncia)
+- enza e convergente con quello del Tribunale in merito all'idoneità dell'opposizione all'attività di ufficio, essendo evidentemente irrilevante se il pubblico ufficiale minacciato non avesse il potere di assecondare la richiesta illegittima dell'imputato, in quanto è la contrarietà alla legge dell'atto richiesto che qualifica la condotta di cui all'art. 336 c.p.; Da quanto precede deriva la inammissibilità del ricorso dalla quale consegue ex art. — _Corte di Cassazione — penale, sez. 7, n. 39813/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 11428/26 COLONNA OSSERVA Visti gli atti e la sentenza impugnata (condanna per il reato di cui all'art. 336 cod. pen.); Esaminati i motivi di ricorso; Ritenuto, che il primo motivo di ricorso, attinente alla pretesa nullità della sentenza per mancato accoglimento dell'istanza di rinvio per legittimo impedimento del difensore, è manifestamente infondato, avendo la Corte sinteticamente ma puntualmente motivato in ordine all'assenza di ragioni per cui il difensore n — _Corte di Cassazione — penale, sez. 7, n. 39176/2026_ (passaggio letto nel testo integrale della pronuncia)
+- essa alla prova è consentita per il reato di ricettazione, punito con la reclusione da due a otto anni e posto a tutela di beni giuridici di rilievo «almeno pari» a quelli protetti dalle fattispecie oggetto del giudizio, nonché per alcuni delitti contro la pubblica amministrazione, quali la violenza o minaccia e la resistenza a pubblico ufficiale (artt. 336 e 337 cod. pen.), entrambi puniti con la reclusione sino a cinque anni, e l'oltraggio a pubblico ufficiale (art. — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen.) e di violenza o minaccia a un pubblico ufficiale (art. 336 cod. pen.). — _Corte costituzionale, n. 111/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1.1.- Riqualificato il fatto come violenza a un pubblico ufficiale, ai sensi dell'art. 336, primo comma, cod. pen., il giudice a quo assume la sussistenza di elementi idonei all'applicazione dell'esimente della particolare tenuità. — _Corte costituzionale, n. 172/2025_ (passaggio letto nel testo integrale della pronuncia)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+
+## Fonti con versione
+- art. 336 c.p. (Violenza o minaccia a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `1e7bcaea13395827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art336
+- art. 337 c.p. (Resistenza a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `d411ac2492e95a47` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art337
+- art. 337-bis c.p. (Occultamento, custodia o alterazione di mezzi di trasporto) — testo vigente, aggiornamento archivio n.d., versione `0f8222bebf970795` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art337bis
+- art. 338 c.p. (Violenza o minaccia ad un Corpo politico, amministrativo o giudiziario o ai suoi singoli componenti) — testo vigente, aggiornamento archivio n.d., versione `cc610851c7a8a35d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art338
+- art. 339 c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `a1b58f588ec0673a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art339
+- art. 339-bis c.p. (Circostanza aggravante. Atti intimidatori di natura ritorsiva ai danni di un componente di un Corpo politico, amministrativo o giudiziario) — testo vigente, aggiornamento archivio n.d., versione `970b68276ed80b91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art339bis
+- art. 340 c.p. (Interruzione di un ufficio o servizio pubblico o di un servizio di pubblica necessità) — testo vigente, aggiornamento archivio n.d., versione `d9fd75890ee6f0bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art340
+- art. 341-bis c.p. (Oltraggio a pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `8d2186eca418309d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art341bis
+- art. 342 c.p. (Oltraggio a un Corpo politico, amministrativo o giudiziario) — testo vigente, aggiornamento archivio n.d., versione `52ccba0ac43185ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art342
+- art. 343 c.p. (Oltraggio a un magistrato in udienza) — testo vigente, aggiornamento archivio n.d., versione `0c0d317436ec41a4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art343
+- art. 343-bis c.p. (Corte penale internazionale) — testo vigente, aggiornamento archivio n.d., versione `b68c6344b89c3573` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art343bis
+- art. 345 c.p. (Offesa all'Autorità mediante danneggiamento di affissioni) — testo vigente, aggiornamento archivio n.d., versione `f41dc7967f5e0a46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art345
+- art. 346-bis c.p. (Traffico di influenze illecite) — testo vigente, aggiornamento archivio n.d., versione `cc886c1ebc869d0f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art346bis
+- art. 347 c.p. (Usurpazione di funzioni pubbliche) — testo vigente, aggiornamento archivio n.d., versione `46562a2448c55b4f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art347
+- art. 348 c.p. (Esercizio abusivo di una professione) — testo vigente, aggiornamento archivio n.d., versione `668a18f94c2e041b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art348
+- art. 349 c.p. (Violazione di sigilli) — testo vigente, aggiornamento archivio n.d., versione `8a205f65aa77c267` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art349
+- art. 350 c.p. (Agevolazione colposa) — testo vigente, aggiornamento archivio n.d., versione `7238cf8be53d568a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art350
+- art. 351 c.p. (Violazione della pubblica custodia di cose) — testo vigente, aggiornamento archivio n.d., versione `b1fabe3f26db2a1c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art351
+- art. 352 c.p. (Vendita di stampati dei quali è stato ordinato il sequestro) — testo vigente, aggiornamento archivio n.d., versione `156c57d033a762e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art352
+- art. 353 c.p. (Turbata libertà degli incanti) — testo vigente, aggiornamento archivio n.d., versione `68c6b95eb5be8cce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art353
+- art. 353-bis c.p. (Turbata libertà del procedimento di scelta del contraente) — testo vigente, aggiornamento archivio n.d., versione `589bcffedbe364c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art353bis
+- art. 354 c.p. (Astensione dagli incanti) — testo vigente, aggiornamento archivio n.d., versione `d8df3a5ac06adef5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art354
+- art. 355 c.p. (Inadempimento di contratti di pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `1e95a0919d2c2bd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art355
+- art. 356 c.p. (Frode nelle pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `3d9317ab82eb41dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art356
+- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- Corte di Cassazione — penale, sez. 7, n. 40081/2026 (testo integrale) — versione `4288944660f04849` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740081O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 39813/2026 (testo integrale) — versione `79f1fe5cf0cf8572` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739813O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 39176/2026 (testo integrale) — versione `33ee043491a26fd9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739176O&rows=1&wt=json
+- Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
+- Corte costituzionale, n. 111/2026 (testo integrale) — versione `cc1:70b6296c72c8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/111
+- Corte costituzionale, n. 172/2025 (testo integrale) — versione `cc1:ba0624780107` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/172
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

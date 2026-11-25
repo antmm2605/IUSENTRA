@@ -1,18 +1,27 @@
 # Appello tributario
 
-- ID: `ist-appello-tributario` · materia: tributario · revisione 2 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-tributario` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** appello alla Corte di giustizia tributaria di secondo grado.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: appello tributario · appello alla corte di giustizia tributaria di secondo grado · impugnazione della sentenza tributaria
+- «La corte tributaria di primo grado ha respinto il mio ricorso e non sono d'accordo.»
+- «Abbiamo vinto in primo grado ma l'Agenzia mi ha notificato l'appello.»
+- «Il giudice tributario mi ha dato ragione solo in parte e voglio contestare il resto.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Il ricorso in appello è inammissibile se manca o è assolutamente incerto uno degli elementi sopra indicati o se non è sottoscritto a norma dell'art. 18, comma 3. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il ricorso in appello è inammissibile se manca o è assolutamente incerto uno degli elementi sopra indicati o se non è sottoscritto a norma dell'articolo 64, comma 3. — _art. 107 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Dal 1° gennaio 2027 la disciplina dell'art. 51 d.lgs. 546/1992 è ripresa dall'art. 105 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Termini di impugnazione»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 105 d.lgs. 175/2024 (testo unico della giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Dal 1° gennaio 2027 la disciplina dell'art. 53 d.lgs. 546/1992 è ripresa dall'art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Termine per appellare»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Se la legge non dispone diversamente il termine per impugnare la sentenza della corte di giustizia tributaria di primo e secondo grado è di sessanta giorni, decorrente dalla sua notificazione ad istanza di parte, salvo quanto disposto dall'art. 38, comma 3. — _art. 51 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso di revocazione per i motivi di cui ai numeri 1, 2, 3 e 6 dell'art. 395 del codice di procedura civile il termine di sessanta giorni decorre dal giorno in cui è stato scoperto il dolo o sono state dichiarate false le prove o è stato recuperato il documento o è passata in giudicato la sentenza che accerta il dolo del giudice. — _art. 51 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - La sentenza di primo grado si appella alla Corte di giustizia tributaria di secondo grado. — _art. 52 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
@@ -21,7 +30,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - In appello si può chiedere di sospendere in tutto o in parte l'esecutività della sentenza se ci sono gravi e fondati motivi. — _art. 52 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Il ricorso in appello contiene l'indicazione della corte di giustizia tributaria di primo e secondo grado a cui è diretto, dell'appellante e delle altre parti nei cui confronti è proposto, gli estremi della sentenza impugnata, l'esposizione sommaria dei fatti, l'oggetto della domanda ed i motivi specifici dell'impugnazione. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Subito dopo il deposito del ricorso in appello, la segreteria della corte di giustizia tributaria di secondo grado chiede alla segreteria della commissione provinciale la trasmissione del fascicolo del processo, che deve contenere copia autentica della sentenza. 49. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -33,31 +43,42 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- fatti che essi notificarono la sentenza impugnata agliodierni ricorrenti il 6 maggio 2022.Il termine “breve” per impugnare scadeva, pertanto, il 5 luglio2022, data anteriore a quella in cui il ricorso è stato notificato.Né potrebbe sostenersi che la sentenza poteva essere impugnataentro il termine di un anno dalla pubblicazione, come previsto dall’art.327 c.p.c. nel testo applicabile ratione temporis, poiché tale previsionesi applica soltanto se la sentenza impugnata non è stata notificata.Il ricorso va pertanto dichiarato inammissibile in quanto tardivo,restando in tale statuizione assorbito l’esame dei motivi nel merito. Numero sez — _Corte di Cassazione — civile, sez. 2, n. 29551/2026_ (passaggio letto nel testo integrale della pronuncia)
-- carenza può essere superata solo se laricezione del plico sia certificata dall’agente postale come avvenuta entro iltermine di decadenza per l’impugnazione.La medesima giurisprudenza ha poi ripetutamente affermato che, nelgiudizio tributario, la prova del perfezionamento della notifica dell’atto diappello per il notificante nel termine di cui all’art. 327 cod. proc. civ. èvalidamente fornita anche dall’elenco o distinta delle raccomandaterecante il timbro datario dell’ufficio postale, non potendosi attribuire a taletimbro altro significato che quello di attestazione della consegna del plicoall’ufficio postale (Cass. — _Corte di Cassazione — civile, sez. 5, n. 29493/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 119/2018, dell’art. 327 c.p.c. edell’art. — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24 Cost., una questione di legittimità costituzionale sollevata sull'art. 327, primo comma, del codice di procedura civile, il quale dispone che il termine (allora) annuale per l'impugnazione della sentenza decorre dalla sua pubblicazione e non - come avrebbe voluto l'allora giudice rimettente - dalla comunicazione a cura della cancelleria. — _Corte costituzionale, n. 42/2025_ (passaggio letto nel testo integrale della pronuncia)
-- L'adita Corte d'appello aveva dichiarato la domanda di equa riparazione improponibile, pronuncia confermata dalla medesima Corte d'appello in sede di opposizione, atteso che la sentenza non risultava notificata e dunque occorreva attendere il decorso del termine "lungo" di cui all'art. 327 cod. proc. civ. perché passasse in giudicato, a nulla rilevando la transazione intervenuta con una delle controparti. — _Corte costituzionale, n. 88/2018_ (passaggio letto nel testo integrale della pronuncia)
+- 4, c.p.c., la violazione e la falsa applicazione dell’art. 52 d.lgs.n. 546 del 1992 poiché la sentenza impugnata ha erroneamente ritenutoche il motivo d’appello concernente la violazione del contraddittoriopreventivo andasse disatteso per la genericità delle censure ad essosottese, inidonee ad individuare uno specifico vizio della sentenzaappellata.4. — _Corte di Cassazione — civile, sez. 5, n. 29043/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 112 e 324 c.p.c.,dell’art. 52 del d. Lgs. n. 546 del 1992 e dell’art. — _Corte di Cassazione — civile, sez. 5, n. 20167/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 546 del 1992 edell’art. 52 del d.lgs. n. 546 del 1992, in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 17980/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 24 Cost., perché «il potere di determinare la proroga dei [termini] processuali fa capo ad un soggetto che ha come proprio compito istituzionale esser parte del processo», cioè, per quanto attiene alla vicenda in esame, la «competente direzione regionale» del Lazio, ossia il soggetto che «ha provveduto ad autorizzare l'appello ai sensi dell'art. 52 del d.lgs. n. 546/1992». — _Corte costituzionale, n. 56/2009_ (passaggio letto nel testo integrale della pronuncia)
+- edell’art. 51 del d.lgs. n. 546/1992, in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L’appello proposto dalla societàcontribuente fu dichiarato inammissibile dalla CTR della Calabria, per essere stato notificato tardivamente rispetto al termine previsto dall’art. 51 d.lgs.n. 546/1992, non ritenendo i giudici di secondo grado applicabile, al caso dispecie, la sospensione di cui all’art. — _Corte di Cassazione — civile, sez. 5, n. 28425/2026_ (passaggio letto nel testo integrale della pronuncia)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «appello_tributario»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- art. 107 d.lgs. 175/2024 (TU giustizia tributaria): testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 d.lgs. 175/2024): fino ad allora vale la norma corrispondente del d.lgs. 546/1992.
 
 ## Fonti con versione
 - art. 51 d.lgs. 546/1992 (Termini d'impugnazione) — testo vigente, aggiornamento archivio 12/05/2026, versione `e7afc1d00439fb4f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art51
 - art. 53 d.lgs. 546/1992 (Forma dell'appello) — testo vigente, aggiornamento archivio 12/05/2026, versione `cb6998813af3b2f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art53
 - art. 107 d.lgs. 175/2024 (TU giustizia tributaria) (Forma dell'appello) — testo vigente, aggiornamento archivio n.d., versione `211c98f428029300` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art107
+- art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Decorrenza) — testo vigente, aggiornamento archivio 24/11/2026, versione `3f51c5dce49f7375` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art131
+- art. 105 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Termini di impugnazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `063848e8fc90c28b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art105
+- art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Termine per appellare) — testo vigente, aggiornamento archivio 24/11/2026, versione `98740030ffdb4afd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art107
 - art. 52 d.lgs. 546/1992 (Giudice competente e legittimazione ad appellare) — testo vigente, aggiornamento archivio 12/05/2026, versione `5450f57114a3364b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art52
 - art. 38 d.lgs. 546/1992 (Richiesta di copie e notificazione della sentenza) — testo vigente, aggiornamento archivio 12/05/2026, versione `f1ebbf5161663be7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art38
 - art. 327 c.p.c. (Decadenza dall'impugnazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `3e877539f1fa0e9a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art327
-- Corte di Cassazione — civile, sez. 2, n. 29551/2026 (testo integrale) — versione `570c16f78e6688b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229551O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29493/2026 (testo integrale) — versione `d934edc9cf76115a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529493O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29043/2026 (testo integrale) — versione `c1e8666917a666c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529043O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 20167/2026 (testo integrale) — versione `c9407cf1e41076a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026520167O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 17980/2026 (testo integrale) — versione `72db8bdbb3b8b5d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026517980O&rows=1&wt=json
+- Corte costituzionale, n. 56/2009 (testo integrale) — versione `cc1:5f91e96d9f39` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/56
 - Corte di Cassazione — civile, sez. 5, n. 29351/2026 (testo integrale) — versione `dbe2cd2b5ced5ba8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529351O&rows=1&wt=json
-- Corte costituzionale, n. 42/2025 (testo integrale) — versione `cc1:4ef8e6f693ab` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/42
-- Corte costituzionale, n. 88/2018 (testo integrale) — versione `cc1:31f0df539930` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/88
+- Corte di Cassazione — civile, sez. 5, n. 28425/2026 (testo integrale) — versione `6139296db9edc7ed` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528425O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:tu175:107
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs175:105, norma:dlgs175:107, norma:dlgs175:131, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|17980/2026, pronuncia:Corte di Cassazione — civile|20167/2026, pronuncia:Corte di Cassazione — civile|28425/2026, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte costituzionale|42/2025, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di 
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

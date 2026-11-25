@@ -1,18 +1,26 @@
 # Ricerca telematica dei beni (art. 492-bis)
 
-- ID: `ist-ricerca-beni` · materia: esecuzione · revisione 3 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricerca-beni` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di ricerca telematica dei beni all'ufficiale giudiziario (o al presidente del tribunale se c'è pericolo nel ritardo).
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: ricerca telematica dei beni · accesso alle banche dati · ricerca dei beni da pignorare · accesso all'anagrafe tributaria
+- «Ho una sentenza a mio favore ma non so che beni o conti abbia il debitore.»
+- «Il debitore dice di non avere nulla, ma sono sicuro che ha soldi in banca.»
+- «Non so dove lavora il mio debitore e quindi non so cosa pignorare.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Se l'accesso ha consentito di individuare cose che si trovano in luoghi appartenenti al debitore compresi nel territorio di competenza dell'ufficiale giudiziario, quest'ultimo accede agli stessi per provvedere d'ufficio agli adempimenti di cui agli articoli 517, 518 e 520. — _art. 492-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ufficiale giudiziario, quando non rinviene una cosa individuata mediante l'accesso nelle banche dati di cui al quarto comma, intima al debitore di indicare entro quindici giorni il luogo in cui si trova, avvertendolo che l'omessa o la falsa comunicazione è punita a norma dell'articolo 388, sesto comma, del codice penale. — _art. 492-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Se i luoghi non sono compresi nel territorio di competenza di cui al primo periodo, copia autentica del verbale è rilasciata al creditore che, entro quindici giorni dal rilascio a pena d'inefficacia della richiesta, la presenta, unitamente all'istanza per gli adempimenti di cui agli articoli 517, 518 e 520, all'ufficiale giudiziario territorialmente competente. — _art. 492-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il precetto è notificato dopo il provvedimento di autorizzazione del presidente del tribunale, tale termine rimane sospeso sino al decorso di novanta giorni da tale provvedimento. — _art. 155-quinquies disp. att. c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Su istanza del creditore munito di titolo e precetto, l'ufficiale giudiziario del tribunale del luogo di residenza o sede del debitore procede alla ricerca con modalità telematiche dei beni da pignorare; l'istanza non si propone prima che sia decorso il termine del precetto. — _art. 492-bis c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -21,7 +29,8 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - L'istanza non può essere proposta prima che sia decorso il termine del precetto, e deve indicare l'indirizzo di posta elettronica ordinaria e la PEC del difensore. — _art. 492-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Su istanza del creditore munito del titolo esecutivo e del precetto, l'ufficiale giudiziario addetto al tribunale del luogo in cui il debitore ha la residenza, il domicilio, la dimora o la sede, procede alla ricerca con modalità telematiche dei beni da pignorare. — _art. 492-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Prima della notificazione del precetto ovvero prima che sia decorso il termine di cui all'articolo 482, se vi è pericolo nel ritardo, il presidente del tribunale del luogo in cui il debitore ha la residenza, il domicilio, la dimora o la sede, su istanza del creditore, autorizza la ricerca telematica dei beni da pignorare. — _art. 492-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -44,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «ricerca_beni»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 
 ## Fonti con versione
 - art. 492-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `de0fba3aaa0a58e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art492bis!vig=2022-10-17
@@ -59,3 +68,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:dispattcpc:155quinquies
 - r3 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

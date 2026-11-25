@@ -1,0 +1,64 @@
+# Attività organizzate per il traffico illecito di rifiuti
+
+- ID: `ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 452-quaterdecies c.p., art. 452-quinquiesdecies c.p., art. 452-sexiesdecies c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: traffico illecito di rifiuti · gestione abusiva di rifiuti · smaltimento illecito di rifiuti
+- «Mi accusano di aver trasportato e smaltito grandi quantità di rifiuti senza autorizzazione.»
+- «La ditta a cui affidavo i rifiuti li scaricava in una cava abbandonata.»
+
+## Presupposti
+- Chiunque, al fine di conseguire un ingiusto profitto, con più operazioni e attraverso l'allestimento di mezzi e attività continuative organizzate, cede, riceve, trasporta, esporta, importa, o comunque gestisce abusivamente ingenti quantitativi di rifiuti è punito con la reclusione da uno a sei anni. — _art. 452-quaterdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di rifiuti ad alta radioattività si applica la pena della reclusione da tre a otto anni. — _art. 452-quaterdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le pene previste dai commi che precedono sono aumentate fino alla metà ... quando: a) dal fatto deriva pericolo per la vita o per la incolumità delle persone ovvero pericolo di compromissione o deterioramento: 1) delle acque o dell'aria, o di porzioni estese o significative del suolo o del sottosuolo; 2) di un ecosistema, della biodiversità, anche agraria, della flora o della fauna; b) il fatto è commesso in siti contaminati o potenzialmente contaminati ai sensi dell'articolo 240 del decreto legislativo 3 aprile 2006, n. 152, o comunque sulle strade di accesso ai predetti siti e relative pertinenze. — _art. 452-quaterdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando essa non sia possibile, il giudice individua beni di valore equivalente di cui il condannato abbia anche indirettamente o per interposta persona la disponibilità e ne ordina la confisca. — _art. 452-quaterdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- . Agli effetti della legge penale, il termine abusivamente si intende riferito anche alle condotte poste in essere: 1) in violazione di disposizioni legislative dell'Unione europea in materia di salvaguardia, tutela e miglioramento della qualità dell'ambiente, protezione della salute umana, utilizzazione accorta e razionale delle risorse naturali, promozione sul piano internazionale di misure destinate a risolvere i problemi dell'ambiente; 2) in violazione di disposizioni legislative, regolamentari o amministrative attuative delle disposizioni di cui al numero 1); 3) sulla base di autorizzazioni ottenute fraudolentemente ovvero con violenza o minaccia o mediante la commissione di reati contro la pubblica amministrazione . — _art. 452-quinquiesdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- È sempre ordinata la confisca delle cose che servirono a commettere il reato o che costituiscono il prodotto o il profitto del reato, salvo che appartengano a persone estranee al reato. — _art. 452-quaterdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione. — _art. 157 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Rimedi e forme
+- Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Giudice e rito
+- Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise. — _art. 6 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+
+## Fonti con versione
+- art. 452-quaterdecies c.p. (Attività organizzate per il traffico illecito di rifiuti) — testo vigente, aggiornamento archivio n.d., versione `d6863b656f8de3c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art452quaterdecies
+- art. 452-quinquiesdecies c.p. (Nozione di abusività) — testo vigente, aggiornamento archivio n.d., versione `3fd748e31520ce71` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art452quinquiesdecies
+- art. 452-sexiesdecies c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `55f3c2e450611e37` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art452sexiesdecies
+- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
+- art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
+- art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione

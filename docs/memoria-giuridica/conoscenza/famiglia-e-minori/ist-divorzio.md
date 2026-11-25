@@ -1,9 +1,15 @@
 # Divorzio (scioglimento e cessazione degli effetti civili)
 
-- ID: `ist-divorzio` · materia: famiglia e minori · revisione 7 · ultimo controllo 24/11/2026 05:39
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-divorzio` · materia: famiglia e minori · revisione 9 · ultimo controllo 25/11/2026 12:51
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per divorzio fondato sull'art. 3, n. 1, l. 898/1970 (senza separazione); Tribunale.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: divorzio · scioglimento del matrimonio · cessazione degli effetti civili del matrimonio · assegno divorzile · divorzio congiunto
+- «Siamo separati da tempo e voglio chiudere definitivamente il matrimonio.»
+- «Mi sono sposato in chiesa e vorrei il divorzio.»
+- «Voglio chiedere separazione e divorzio insieme.»
 
 ## Presupposti
 - La separazione giudiziale si chiede quando si verificano fatti tali da rendere intollerabile la prosecuzione della convivenza o recare grave pregiudizio all'educazione dei figli. — _art. 151 c.c._ (ancora letterale trovata nel testo vigente)
@@ -16,7 +22,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'eventuale interruzione della separazione deve essere eccepita dalla parte convenuta; nella separazione di fatto iniziatasi ai sensi del comma precedente, i cinque anni decorrono dalla cessazione effettiva della convivenza. c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si è concluso con sentenza di non doversi procedere per estinzione del reato, quando il giudice competente a pronunciare lo scioglimento o la cessazione degli effetti civili del matrimonio ritiene che nei fatti commessi sussistano gli elementi costitutivi e le condizioni di punibilità dei delitti stessi; d) il procedimento penale per incesto si è concluso con sentenza di proscioglimento o di assoluzione che dichiari non punibile il fatto per mancanza di pubblico scandalo; e) l'altro coniuge, cittadino straniero, ha ottenuto all'estero l'annullamento o l — _art. 3 l. 898/1970_ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti. 173. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Ricorso al Tribunale nelle forme degli artt. 473-bis ss. c.p.c. — _art. 473-bis.12 c.p.c.; art. 473-bis.11 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -56,7 +63,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Regola di Lex «fam_divorzio_immediato»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
 
 ## Fonti con versione
@@ -92,3 +99,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32587/2025
+- r8 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti

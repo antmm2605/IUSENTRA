@@ -1,6 +1,6 @@
 # Decisione sulle questioni civili
 
-- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 538 c.p.p., art. 539 c.p.p., art. 540 c.p.p., art. 541 c.p.p..
@@ -26,7 +26,7 @@
 ## Rimedi e forme
 - Quando pronuncia sentenza di condanna, il giudice decide sulla domanda per le restituzioni e il risarcimento del danno, proposta a norma degli articoli 74 e seguenti. — _art. 538 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se pronuncia condanna dell'imputato al risarcimento del danno, il giudice provvede altresì alla liquidazione, salvo che sia prevista la competenza di altro giudice. — _art. 538 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se il responsabile civile è stato citato o è intervenuto nel giudizio, la condanna alle restituzioni e al risarcimento del danno è pronunciata anche contro di lui in solido, quando è riconosciuta la sua responsabilità. 289. — _art. 538 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il responsabile civile è stato citato o è intervenuto nel giudizio, la condanna alle restituzioni e al risarcimento del danno è pronunciata anche contro di lui in solido, quando è riconosciuta la sua responsabilità. — _art. 538 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La condanna alle restituzioniu e al risarcimento del danno è dichiarata provvisoriamente esecutiva, a richiesta della parte civile, quando ricorrono giustificati motivi. — _art. 540 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Con la sentenza che accoglie la domanda di restituzione o di risarcimento del danno, il giudice condanna l'imputato e il responsabile civile in solido al pagamento delle spese processuali in favore della parte civile, salvo che ritenga di disporne, per giusti motivi, la compensazione totale o parziale. — _art. 541 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -44,11 +44,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - pen., sullaquale da tempo si è avviata una riflessione.Che tale pronuncia comporti anche una valutazione sul disvalorecomplessivo del fatto e abbia refluenze sulla pretesa risarcitoria, è statochiarito nell’ambito della sentenza n.173 del 2022 dalla Corte costituzionale,che ha dichiarato l'incostituzionalità dell'art. 538 cod. proc. pen., nella partein cui non è previsto che il giudice, a seguito del proscioglimento dell'imputatoai sensi dell'art. — _Corte di Cassazione — penale, sez. 5, n. 38380/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e in deroga all’art.538 cod. proc. pen., la parte civile è legittimata ad impugnare la sentenza diproscioglimento, chiedendo, ai fini della propria domanda di risarcimento, diaffermare la responsabilità dell’imputato ai soli effetti civili, secondo i parametripropri del diritto penale e non secondo quelli del diritto civile (ex plurimis: Sez.3, n. — _Corte di Cassazione — penale, sez. 3, n. 33614/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 538 del codice di procedura penale, promosso dal Tribunale militare di Roma nel procedimento penale a carico di F. — _Corte costituzionale, n. 173/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Il fulcro di questo sistema è imperniato sull'art. 538 cod. proc. pen.: il giudice penale decide sulla domanda per le restituzioni e il risarcimento del danno se - e solo se - pronuncia sentenza di condanna dell'imputato, soggetto debitore quanto alle obbligazioni civili. — _Corte costituzionale, n. 176/2019_ (passaggio letto nel testo integrale della pronuncia)
 - 24 della Costituzione, in quanto le prove raccolte in dibattimento consentono la pronuncia sul capo civile, ancorché generica ai sensi dell'art. 539 del codice di procedura penale; che è intervenuto in giudizio il Presidente del Consiglio dei ministri, concludendo per l'inammissibilità della questione quanto all'art. — _Corte costituzionale, n. 185/1994_ (passaggio letto nel testo integrale della pronuncia)
 - provvisoriamente esecutiva, non può essere provvisoriamenteesecutivo; il capo recante la regolamentazione delle spese liquidate afavore della parte civile vittoriosa in sede penale accessorio a unacondanna specifica alle restituzioni e al risarcimento del danno,dichiarata dal giudice provvisoriamente esecutiva, o al pagamentodella provvisionale ex art. 540, secondo comma, c.p.p., può essereprovvisoriamente esecutivo sempre che vi sia un’espressa statuizionedel giudice penale in tal senso».5. — _Corte di Cassazione — civile, sez. 3, n. 25298/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In coerenza con siffatte fondamenta, si è richiamata anche la regola (di cui all’art. 540 cod. proc. pen.) per cui l'esecutività della condanna alle restituzioni e al risarcimento consegua solo al giudicato. — _Corte di Cassazione — penale, sez. 5, n. 41752/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 33614/2026, Corte costituzionale, n. 609/1988, Corte di Cassazione — penale, sez. 7, n. 39059/2026, Corte di Cassazione — penale, sez. 6, n. 38471/2026, Corte costituzionale, n. 381/2003, Corte di Cassazione — penale, sez. 5, n. 14432/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 2/2026.
 
 ## Fonti con versione
@@ -68,11 +69,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 5, n. 38380/2026 (testo integrale) — versione `c1fe224b03a9a3ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538380S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 33614/2026 (testo integrale) — versione `cba1b4cedc7baaa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333614S&rows=1&wt=json
 - Corte costituzionale, n. 173/2022 (testo integrale) — versione `cc1:c5edbdd398e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/173
 - Corte costituzionale, n. 176/2019 (testo integrale) — versione `cc1:fdc528ee29dc` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/176
 - Corte costituzionale, n. 185/1994 (testo integrale) — versione `cc1:3403f2a7c032` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/185
 - Corte di Cassazione — civile, sez. 3, n. 25298/2026 (testo integrale) — versione `b2369c7e984e3899` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325298I&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 41752/2025 (testo integrale) — versione `8a0ecb2e3626a25a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025541752S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|41752/2025, pronuncia:Corte di Cassazione — penale|33614/2026

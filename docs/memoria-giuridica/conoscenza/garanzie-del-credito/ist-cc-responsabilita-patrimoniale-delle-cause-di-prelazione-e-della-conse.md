@@ -1,6 +1,6 @@
 # Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali
 
-- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2740 c.c., art. 2741 c.c., art. 2742 c.c., art. 2743 c.c..
@@ -48,7 +48,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sono - occorre ripetere - condizioni derogatorie, giacché quella di cui alla lettera a) deroga al principio di generalità della responsabilità patrimoniale ex art. 2740 cod. civ., quella di cui alla lettera c) deroga alla presunzione di esistenza del rapporto fondamentale ex art. — _Corte costituzionale, n. 126/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 268, comma 2, CCII, si pone in piena sintonia con quanto dispone, in generale, l'art. 2740 del codice civile, in base al quale «il debitore risponde dell'adempimento delle obbligazioni con tutti i suoi beni presenti e futuri». — _Corte costituzionale, n. 6/2024_ (passaggio letto nel testo integrale della pronuncia)
 - A fronte dell'emanazione di un provvedimento di sequestro di prevenzione finalizzato alla confisca, sorge il problema della tutela dei creditori del proposto che rischiano di veder svanire la garanzia patrimoniale sulla quale avevano costruito il proprio affidamento in virtù del principio della generale responsabilità del debitore sancito dall'art. 2740 del codice civile e, non di rado, anche in forza di garanzie reali su alcuni beni. — _Corte costituzionale, n. 221/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Restano in ogni caso esclusi dallacessione anche in deroga all'articolo 2741 del codice civile: a) le passivitàindicate all'articolo 52, comma 1, lettera a), punti i), ii), iii) e iv), deldecreto legislativo 16 novembre 2015, n. — _Corte di Cassazione — civile, sez. 1, n. 28161/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 9.- Come noto, i privilegi costituiscono, come le altre cause legittime di prelazione, una deroga al principio della par condicio creditorum sancito dal primo comma dell'art. 2741 cod. civ. Proprio la valenza derogatoria delle cause legittime di prelazione rispetto al fondamentale principio di eguale concorrenza dei creditori sui beni del comune debitore implica che le norme attributive dei privilegi abbiano natura eccezionale. — _Corte costituzionale, n. 167/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28161/2026, Corte di Cassazione — civile, sez. 1, n. 28167/2026, Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 3, n. 23342/2026, Corte di Cassazione — civile, sez. 1, n. 5598/2026.
 
 ## Fonti con versione
 - art. 2740 c.c. (Responsabilità patrimoniale) — testo vigente, aggiornamento archivio n.d., versione `2dd4be9785424fbd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2740
@@ -74,7 +75,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 126/2026 (testo integrale) — versione `cc1:c26174d6d43a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/126
 - Corte costituzionale, n. 6/2024 (testo integrale) — versione `cc1:1f752b2f9b9f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/6
 - Corte costituzionale, n. 221/2023 (testo integrale) — versione `cc1:34c66ba998f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/221
-- Corte di Cassazione — civile, sez. 1, n. 28161/2026 (testo integrale) — versione `a8b52ebc7e948eab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128161O&rows=1&wt=json
+- Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte di Cassazione — civile|28161/2026

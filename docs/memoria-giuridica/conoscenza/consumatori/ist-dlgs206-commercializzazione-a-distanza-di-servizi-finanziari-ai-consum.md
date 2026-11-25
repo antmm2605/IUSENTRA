@@ -1,6 +1,6 @@
 # Commercializzazione a distanza di servizi finanziari ai consumatori
 
-- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59-bis d.lgs. 206/2005 (codice del consumo), art. 59-ter d.lgs. 206/2005 (codice del consumo), art. 59-quater d.lgs. 206/2005 (codice del consumo), art. 59-quinquies d.lgs. 206/2005 (codice del consumo).
@@ -15,7 +15,7 @@
 - Fatto salvo l'articolo 64, se i contratti a distanza conclusi tra un professionista e un consumatore per la prestazione di servizi finanziari comprendono un accordo iniziale di servizio seguito da una serie di operazioni successive o da una serie di operazioni distinte della stessa natura scaglionate nel tempo, le disposizioni di cui al comma 1 si applicano esclusivamente all'accordo iniziale. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non vi è accordo iniziale di servizio, ma le operazioni successive o distinte della stessa natura scaglionate nel tempo sono eseguite tra le stesse parti contrattuali, gli articoli 59-quater, 59-quinquies, 59-septies e 59-decies si applicano unicamente alla prima operazione. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Tuttavia, se nessuna operazione della stessa natura è eseguita per più di un anno, l'operazione successiva è considerata come la prima di una nuova serie di operazioni e, di conseguenza, si applicano le disposizioni degli articoli 59-quater, 59-quinquies, 59-septies e 59-decies. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Ai fini della presente sezione si applicano, oltre alle definizioni di cui all'articolo 45, le seguenti: a) "interfaccia online": interfaccia online quale definita dall'articolo 3, lettera m), del regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio del 19 ottobre 2022; b) "stratificazione": tecnica in base alla quale determinate informazioni sono considerate fondamentali e quindi poste in evidenza nel primo livello di visualizzazione e le altre informazioni precontrattuali sono presentate nei livelli accessori. 55. — _art. 59-ter d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Ai fini della presente sezione si applicano, oltre alle definizioni di cui all'articolo 45, le seguenti: a) "interfaccia online": interfaccia online quale definita dall'articolo 3, lettera m), del regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio del 19 ottobre 2022; b) "stratificazione": tecnica in base alla quale determinate informazioni sono considerate fondamentali e quindi poste in evidenza nel primo livello di visualizzazione e le altre informazioni precontrattuali sono presentate nei livelli accessori. — _art. 59-ter d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Ferme restando le disposizioni che stabiliscono regimi di autorizzazione per la commercializzazione dei servizi finanziari in Italia, sono fatte salve le disposizioni in materia bancaria, finanziaria, assicurativa, dei sistemi di pagamento e di previdenza complementare, nonché le competenze delle autorità indipendenti. — _art. 59-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -29,7 +29,7 @@
 - L'efficacia dei contratti relativi ai servizi di investimento è sospesa durante la decorrenza del termine previsto per l'esercizio del diritto di recesso. — _art. 59-octies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il consumatore non ha ricevuto le condizioni contrattuali e le informazioni di cui agli articoli 59-quater, 59-quinquies e 59-septies, il termine di recesso scade in ogni caso dopo dodici mesi e quattordici giorni dalla conclusione del contratto a distanza. — _art. 59-octies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il professionista è tenuto a rimborsare al consumatore, quanto prima e non oltre trenta giorni di calendario dalla data in cui il professionista riceve la comunicazione di recesso, tutti gli importi da questo versatigli in conformità del contratto a distanza, ad eccezione dell'importo di cui al comma 1. — _art. 59-novies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Il consumatore restituisce al professionista, quanto prima e non oltre trenta giorni di calendario dalla data in cui recede dal contratto, qualsiasi importo abbia ricevuto dal professionista. 55. — _art. 59-novies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il consumatore restituisce al professionista, quanto prima e non oltre trenta giorni di calendario dalla data in cui recede dal contratto, qualsiasi importo abbia ricevuto dal professionista. — _art. 59-novies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il professionista non può esigere dal consumatore il pagamento di un importo in base al comma 1 se non è in grado di provare che il consumatore è stato debitamente informato dell'importo dovuto, in conformità all'articolo 59-quater, comma l, lettera r). — _art. 59-novies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -44,7 +44,7 @@
 - La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
-- L'onere della prova relativo all'adempimento degli obblighi di informazione di cui agli articoli 59-quater e 59-quinquies, nonché di quelli di cui all'articolo 59-septies ove applicabili, incombe sul professionista. 55. — _art. 59-sexies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'onere della prova relativo all'adempimento degli obblighi di informazione di cui agli articoli 59-quater e 59-quinquies, nonché di quelli di cui all'articolo 59-septies ove applicabili, incombe sul professionista. — _art. 59-sexies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - L'onere della prova relativo all'adempimento degli obblighi relativi ai chiarimenti adeguati di cui al presente articolo incombe sul professionista. — _art. 59-decies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

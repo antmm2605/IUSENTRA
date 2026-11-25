@@ -1,6 +1,6 @@
 # Ricorso per cassazione: disposizioni generali
 
-- ID: `ist-cpp-ricorso-per-cassazione-disposizioni-generali` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-ricorso-per-cassazione-disposizioni-generali` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 606 c.p.p., art. 607 c.p.p., art. 608 c.p.p., art. 609 c.p.p..
@@ -52,6 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 39132/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 40578/2026, Corte di Cassazione — penale, sez. 2, n. 36736/2026.
 
 ## Fonti con versione
@@ -69,3 +70,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

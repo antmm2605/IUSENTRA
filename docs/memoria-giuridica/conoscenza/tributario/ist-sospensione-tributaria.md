@@ -1,7 +1,7 @@
 # Sospensione dell'atto impugnato (art. 47)
 
-- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza motivata di sospensione dell'atto impugnato alla Corte di giustizia tributaria.
 
@@ -39,8 +39,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Venendo ai motivi di ricorso, con la prima doglianza si deduce lanullità della sentenza e del procedimento per «violazione e falsaapplicazione degli artt. 47 e 52 del d.lgs. n. 546/1992, in relazioneall’art. — _Corte di Cassazione — civile, sez. 5, n. 24571/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Questa tutela - complementare, nell'insieme, e senza sovrapposizioni - della giurisdizione tributaria e della giurisdizione ordinaria c'è, in particolare, quanto al potere cautelare di sospensione della riscossione: come il giudice tributario, sempre che abbia giurisdizione, può sospendere l'esecuzione ai sensi dell'art. 47 del d.lgs. 546 del 1992 quando dall'atto impugnato può derivare al ricorrente un danno grave ed irreparabile, così il giudice (ordinario) dell'esecuzione - ove sia egli, e non il giudice tributario, ad avere la giurisdizione - può sospendere l'esecuzione quando ricorrano gravi motivi e vi sia fondato pericolo di grave e irreparabile danno (art. — _Corte costituzionale, n. 114/2018_ (passaggio letto nel testo integrale della pronuncia)
 - situazione dei contribuenti in ragione di un mero dato quantitativo che non troverebbe riscontro in altri istituti del diritto tributario; che la violazione del menzionato parametro risulterebbe anche dal fatto che il contribuente potrebbe invocare la tutela cautelare solo a seguito della proposizione del ricorso giurisdizionale, dal momento che l'art. 47 del d.lgs. n. 546 del 1992 consente di ottenere la sospensione dell'esecuzione dell'atto impugnato solo a condizione che il contribuente si sia costituito nel giudizio sul merito dell'atto stesso, come si evince sia dal comma 1 dell'art. — _Corte costituzionale, n. 38/2017_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
@@ -54,14 +52,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 96 d.lgs. 175/2024 (TU giustizia tributaria): testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 d.lgs. 175/2024): fino ad allora vale la norma corrispondente del d.lgs. 546/1992.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 24571/2026, Corte costituzionale, n. 114/2018, Corte costituzionale, n. 65/2018.
 
 ## Fonti con versione
 - art. 47 d.lgs. 546/1992 (Sospensione dell'atto impugnato) — testo vigente, aggiornamento archivio 12/05/2026, versione `0bd64c25c67793ae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art47
 - art. 96 d.lgs. 175/2024 (TU giustizia tributaria) (Sospensione dell'atto impugnato) — testo vigente, aggiornamento archivio n.d., versione `7f9f781d031bbc94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art96
 - art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Decorrenza) — testo vigente, aggiornamento archivio 24/11/2026, versione `3f51c5dce49f7375` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art131
 - art. 96 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Sospensione dell'atto impugnato) — testo vigente, aggiornamento archivio 24/11/2026, versione `c715de5c3f923693` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art96
-- Corte di Cassazione — civile, sez. 5, n. 24571/2026 (testo integrale) — versione `c4431e4ddc1e69dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524571O&rows=1&wt=json
-- Corte costituzionale, n. 114/2018 (testo integrale) — versione `cc1:499010218436` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/114
 - Corte costituzionale, n. 38/2017 (testo integrale) — versione `cc1:304e1663f32f` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/38
 - Agenzia delle Entrate, circolare n. 26 del 20/05/2010 (documento di prassi) — versione `e8ce8b5bd8452a8f` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/maggio-2010
 - Agenzia delle Entrate, circolare n. 12 del 12/03/2010 (documento di prassi) — versione `33547163eeda5a92` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/marzo-2010
@@ -72,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:tu175:96
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs175:131, norma:dlgs175:96, prassi:Agenzia delle Entrate|Circolare 12/2010, prassi:Agenzia delle Entrate|Circolare 24/2009, prassi:Agenzia delle Entrate|Circolare 26/2010, pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|38/2017, pronuncia:Corte di Cassazione — civile|24571/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|65/2018, pronuncia:Corte di Cassazione — civile|24571/2026
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|65/2018

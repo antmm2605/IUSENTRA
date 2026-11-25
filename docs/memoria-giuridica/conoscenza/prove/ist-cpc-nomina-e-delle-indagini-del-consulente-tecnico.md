@@ -1,6 +1,6 @@
 # Nomina e delle indagini del consulente tecnico
 
-- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 191 c.p.c., art. 192 c.p.c., art. 193 c.p.c., art. 194 c.p.c..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- o dello Studio di Architettura eIngegneria Redaelli e Associati.Quanto al secondo motivo d’appello (con cui si è lamentata lamancata rinnovazione della c.t.u., benché l’ausiliario designato nonfosse iscritto al relativo ordine professionale), anch’esso è statorespinto in quanto la ricusazione non era stata proposta nel termineperentorio di cui all’art. 192 c.p.c. e, a fronte di quanto chiarito dalgiudice di prime cure, che ne aveva evidenziato anche l’infondatezza,l’appellante non aveva riproposto le proprie critiche, né avevaformulato conclusioni in merito all’udienza ex art. — _Corte di Cassazione — civile, sez. 2, n. 21298/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3105).Ed infatti, i motivi di ricusazione del consulente tecnico conosciutidalla parte dopo la scadenza del termine per proporre l'istanza diricusazione prevista dall'art. 192 cod. proc. civ., o sopravvenuti alsuindicato termine, non possono di per sè stessi giustificare unapronuncia di nullità della relazione o di sostituzione del consulente,ma possono soltanto essere prospettati al giudice al fine di unavalutazione, a norma dell'art. — _Corte di Cassazione — civile, sez. 1, n. 8580/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la violazione dell’art. 192 c.p.c. (rectius art. — _Corte di Cassazione — civile, sez. 3, n. 34788/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Ragioni di dubbio possono invece sorgere per quanto riguarda le garanzie di indipendenza, non essendo previsto, per i consulenti di cui si parla, il ricorso agli istituti della astensione e della ricusazione (di cui al citato art. 192 del Codice di procedura civile). — _Corte costituzionale, n. 72/1964_ (passaggio letto nel testo integrale della pronuncia)
-- – violazione e/o falsa applicazione degli artt. 193cod. proc. civ. e 2697 cod. — _Corte di Cassazione — civile, sez. 3, n. 9799/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 57, comma 1, CCII, peraltro in assenza di giuramento ex art. 193 c.p.c. e di assunzione di responsabilità ex art. — _Corte di Cassazione — civile, sez. 1, n. 2817/2026_ (passaggio letto nel testo integrale della pronuncia)
+- m'è a mere formule) mantiene un suo rilievo è fornita non soltanto dal riproporsi, a quasi un ventennio di distanza, della questione di legittimità costituzionale, ma dalla diffusa consapevolezza, nella dottrina e nella giurisprudenza, che in taluni casi l'imposizione della formula di giuramento prevista nei codici di rito (ma non nelle ipotesi ex artt. 193 del codice di procedura civile e 161 disposizioni di attuazione del codice di procedura civile) provoca turbamenti, casi di coscienza, conflitti di lealtà tra doveri del cittadino e fedeltà alle convinzioni del non credente. — _Corte costituzionale, n. 117/1979_ (passaggio letto nel testo integrale della pronuncia)
+- è eccepitonella prima difesa utile successiva al deposito della perizia; la sanatoria puòavvenire anche per rinnovazione, quando il contraddittorio sia recuperato dalgiudice dopo il deposito della relazione, con la rimessione in termini delle partiper formulare le proprie osservazioni, al fine di consentire il pieno eserciziodei poteri di cui all’art. 196 c.p.c. (Cass. — _Corte di Cassazione — civile, sez. L, n. 26987/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Unica facoltà che al giudice residua è quella - prevista dall'art. 196 cod. proc. civ. - di disporre la rinnovazione delle indagini o di sostituire il consulente, di talché l'accertamento delle condizioni sanitarie, in questa fase, è integralmente sottratto all'apprezzamento del giudice, che è astretto al parere dell'esperto. — _Corte costituzionale, n. 243/2014_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 3, n. 34788/2025, Corte di Cassazione — civile, sez. 3, n. 9799/2026, Corte di Cassazione — civile, sez. 3, n. 23370/2026, Corte costituzionale, n. 243/2014, Corte di Cassazione — civile, sez. L, n. 29444/2026.
 
 ## Fonti con versione
 - art. 191 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `9d063448feb169f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art191!vig=2022-10-17
@@ -73,13 +74,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 201 c.p.c. (Consulente tecnico di parte) — testo vigente, aggiornamento archivio n.d., versione `5c45663feb6426ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art201
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- Corte di Cassazione — civile, sez. 2, n. 21298/2026 (testo integrale) — versione `2a6124ea2c4545dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221298O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 8580/2026 (testo integrale) — versione `df4fc76138b0d7d4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108580O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 34788/2025 (testo integrale) — versione `6873bb83d3273935` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025334788O&rows=1&wt=json
 - Corte costituzionale, n. 72/1964 (testo integrale) — versione `cc1:230729149f31` — https://www.cortecostituzionale.it/scheda-pronuncia/1964/72
-- Corte di Cassazione — civile, sez. 3, n. 9799/2026 (testo integrale) — versione `e021904d2377fd0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309799O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 2817/2026 (testo integrale) — versione `1c76c5d23d766771` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026102817S&rows=1&wt=json
+- Corte costituzionale, n. 117/1979 (testo integrale) — versione `cc1:887492234055` — https://www.cortecostituzionale.it/scheda-pronuncia/1979/117
+- Corte di Cassazione — civile, sez. L, n. 26987/2026 (testo integrale) — versione `833251be29b4833e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26987O&rows=1&wt=json
+- Corte costituzionale, n. 243/2014 (testo integrale) — versione `cc1:4cbe53d86cae` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/243
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|117/1979, pronuncia:Corte di Cassazione — civile|26987/2026, pronuncia:Corte di Cassazione — civile|34788/2025, pronuncia:Corte di Cassazione — civile|9799/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|243/2014, pronuncia:Corte di Cassazione — civile|21298/2026

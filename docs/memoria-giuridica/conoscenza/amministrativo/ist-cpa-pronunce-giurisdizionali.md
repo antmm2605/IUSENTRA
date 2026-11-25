@@ -1,6 +1,6 @@
 # Pronunce giurisdizionali
 
-- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 c.p.a., art. 34 c.p.a., art. 35 c.p.a., art. 36 c.p.a..
@@ -44,10 +44,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - pposto fattuale e giuridico irretrattabile, sottratto a ogni ulteriorescrutinio giurisdizionale.Ma analogamente – e in senso contrario a quanto opinato dal GSE conla memoria illustrativa - è dato ragionare allorquando, sulla scorta di unprevio accertamento della decadenza dagli incentivi con efficacia esecutivaderivante da sentenza di primo grado (art. 33 c.p.a.), si faccia valere in ungiudizio separato e distinto, come nella specie, unicamente taleaccertamento che ivi non può essere messo in discussione, salvo venireventualmente meno all’esito del distinto giudizio d’impugnazione dellasentenza di primo grado ovvero, diversamente, consolidarsi definitivamente(come è poi avvenuto nel caso in esame), con ef — _Corte di Cassazione — civile, sez. U, n. 24701/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2025 Ma analogamente – e in senso contrario a quanto opinato dal GSE conla memoria illustrativa - è dato ragionare allorquando, sulla scorta di unprevio accertamento della decadenza dagli incentivi con efficacia esecutivaderivante da sentenza di primo grado (art. 33 c.p.a.), si faccia valere in ungiudizio separato e distinto, come nella specie, unicamente taleaccertamento che ivi non può essere messo in discussione, salvo venireventualmente meno all’esito del distinto giudizio d’impugnazione dellasentenza di primo grado ovvero, diversamente, consolidarsi definitivamente(come è poi avvenuto nel caso in esame), con ef — _Corte di Cassazione — civile, sez. U, n. 23512/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 111, comma 8, dellaCostituzione, violazione dell’art. 34, comma 2, c.p.a..Secondo parte ricorrente, il G.A. — _Corte di Cassazione — civile, sez. U, n. 12328/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 34 cod. proc. amm., denunciati nella presente sede ai sensi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 27686/2024_ (passaggio letto nel testo integrale della pronuncia)
-- GSE/P20170083766 dell’8 novembre 2017; e) dalla domanda di condanna di Gse s.p.a., ai sensi dell’art. 34 c.p.a., a porre in essere tutte le azioni conseguenti necessarie al riconoscimento dei titoli di efficienza energetica, anche mediante il risarcimento in forma specifica ai sensi dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7079/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Pronuncia ultra petitum, violazione art. 34 c.p.a. e art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7070/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nel giudizio amministrativo, la sussistenza dell’interesse a ricorrere dicui all’art. 35 c.p.a. è rilevabile d'ufficio dal giudice in qualunque stato delprocesso, costituendo una condizione dell'azione che deve persistere pertutto il giudizio dal momento introduttivo a quello della sua decisione(Cons. — _Corte di Cassazione — civile, sez. U, n. 27426/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1, c.p.c., e 110 c.p.a., in relazione all’art. 35 c.p.a., per avere il Consiglio di Stato esercitato un sindacato giurisdizionale di merito precluso dall’accertamento della improcedibilità del ricorso. — _Corte di Cassazione — civile, sez. U, n. 28962/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronuncia » rilevando come il Tar avrebbe deciso in carenza di potere giurisdizionale avendo basato la propria decisione sull’insussistente presupposto che con provvedimento del 19 febbraio 2014 fosse stata respinta l’istanza di condono nonostante fosse documentato che il diniego interveniva solo nel 2020; « Violazione e falsa applicazione degli artt. 35 e 43 c.p.a.. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 12328/2026, Corte di Cassazione — civile, sez. 1, n. 27686/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 7079/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6897/2026, Corte di Cassazione — civile, sez. U, n. 16615/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 6893/2026.
 
 ## Fonti con versione
 - art. 33 c.p.a. (Provvedimenti) — testo vigente, aggiornamento archivio 23/11/2026, versione `d967ece19ccabf3e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art33
@@ -64,10 +65,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 37 c.p.a. (Errore scusabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `78e5ec783320f738` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art37
 - Corte di Cassazione — civile, sez. U, n. 24701/2026 (testo integrale) — versione `c6be0bd8f2748e03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24701O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 23512/2026 (testo integrale) — versione `c0dd4465e2595581` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U23512O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 12328/2026 (testo integrale) — versione `d0ddee3d329f1d92` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U12328O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27686/2024 (testo integrale) — versione `88a6a3dde26bc43d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024127686O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7079/2026 (testo integrale) — versione `2523c7a475ec4009` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202506618&nomeFile=202607079_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7070/2026 (testo integrale) — versione `392993e25aa5cacf` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202406724&nomeFile=202607070_11.html&subDir=Provvedimenti
+- Corte di Cassazione — civile, sez. U, n. 27426/2026 (testo integrale) — versione `84e1a81ea2002de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27426O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 28962/2025 (testo integrale) — versione `c0a5297d7e262f96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U28962O&rows=1&wt=json
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026 (testo integrale) — versione `2fb4a082797c4911` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202100945&nomeFile=202606943_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606188/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|28962/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607079/2026, pronuncia:Corte di Cassazione — civile|12328/2026, pronuncia:Corte di Cassazione — civ
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606188/2026
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024

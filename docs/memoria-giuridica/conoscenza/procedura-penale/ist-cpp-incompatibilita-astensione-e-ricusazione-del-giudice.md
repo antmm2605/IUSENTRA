@@ -1,6 +1,6 @@
 # Incompatibilità, astensione e ricusazione del giudice
 
-- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 34 c.p.p., art. 35 c.p.p., art. 36 c.p.p., art. 37 c.p.p..
@@ -25,7 +25,7 @@
 - Qualora la causa di ricusazione sia sorta o sia divenuta nota dopo la scadenza dei termini previsti dal comma 1, la dichiarazione può essere proposta entro tre giorni. — _art. 38 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il giudice che ha pronunciato o ha concorso a pronunciare sentenza in un grado del procedimento non può esercitare funzioni di giudice negli altri gradi, né partecipare al giudizio di rinvio dopo l'annullamento o al giudizio per revisione. 340. — _art. 34 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice che ha pronunciato o ha concorso a pronunciare sentenza in un grado del procedimento non può esercitare funzioni di giudice negli altri gradi, né partecipare al giudizio di rinvio dopo l'annullamento o al giudizio per revisione. — _art. 34 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non può partecipare al giudizio il giudice che ha emesso il provvedimento conclusivo dell'udienza preliminare o ha disposto il giudizio immediato o ha emesso decreto penale di condanna o ha deciso sull'impugnazione avverso la sentenza di non luogo a procedere. — _art. 34 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del comma 2-bis non si applicano al giudice che nel medesimo procedimento abbia adottato uno dei seguenti provvedimenti: a) le autorizzazioni sanitarie previste dall' articolo 11 della legge 26 luglio 1975, n. 354 ; b) i provvedimenti relativi ai permessi di colloquio, alla corrispondenza telefonica e al visto di controllo sulla corrispondenza, previsti dagli articoli 18 e 18-ter della legge 26 luglio 1975, n. 354 ; c) i provvedimenti relativi ai permessi previsti dall' articolo 30 della legge 26 luglio 1975, n. 354 ; d) il provvedimento di restituzione nel termine di cui all'articolo 175; e) il provvedimento che dichiara la latitanza a norma dell'articolo 296. — _art. 34 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chi ha esercitato funzioni di pubblico ministero o ha svolto atti di polizia giudiziaria o ha prestato ufficio di difensore, di procuratore speciale, di curatore di una parte ovvero di testimone, perito, consulente tecnico o ha proposto denuncia, querela, istanza o richiesta o ha deliberato o ha concorso a deliberare l'autorizzazione a procedere non può esercitare nel medesimo procedimento l'ufficio di giudice. — _art. 34 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,12 +49,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Ciò significa che ha avuto la possibilità di conoscere l'esistenza della causa di incompatibilità e di proporre la ricusazione di cui all'art. 37 cod. proc. pen. e, conseguentemente, come già chiarito da questa Corte, la causa di incompatibilità non determina la nullità del provvedimento adottato con il concorso del giudice incompatibile (in tal senso, Sez. — _Corte di Cassazione — penale, sez. 4, n. 36096/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Giuliano Milia, che ha conclusosollevando questione di legittimità costituzionale degli artt. 34 e 667 cod. proc.pen., per quanto già indicato nel ricorso, ovvero chiedendo l’accoglimento delricorso e l’annullamento dell’ordinanza impugnataRITENUTO IN FATTO1. — _Corte di Cassazione — penale, sez. 3, n. 40213/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nonostante il carattere assorbente della rilevata tardività della dichiarazione di ricusazione, la Corte territoriale, nel provvedimento impugnato, ha comunque proceduto alla disamina dei possibili profili di pregiudizio indicati dal ricorrente e, correttamente, ha escluso la ravvisabilità di alcuna delle ipotesi di incompatibilità previste dall'art. 34 cod. proc. pen., richiamato dall'art. — _Corte di Cassazione — penale, sez. 1, n. 38623/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 34, comma 2, del codice di procedura penale, promosso dal Tribunale ordinario di Siena, sezione penale, in composizione monocratica, nel procedimento penale a carico di A. — _Corte costituzionale, n. 64/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 34 e 623, comma 1, lettera a), del codice di procedura penale, promosso dal Tribunale ordinario di Milano, sezione ottava penale, in composizione collegiale e in funzione di giudice dell'esecuzione, nel procedimento penale a carico di E.H. — _Corte costituzionale, n. 27/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 34, comma 2, del codice di procedura penale, promosso dalla Corte d'appello di Caltanissetta, nel procedimento penale a carico di G. — _Corte costituzionale, n. 212/2025_ (passaggio letto nel testo integrale della pronuncia)
 - pen.) ovvero da rapporti di parentela, affinità o coniugio con una delle parti (art. 35 cod. proc. pen.) ed i rimedi della astensione e della ricusazione (artt. — _Corte di Cassazione — penale, sez. U, n. 37824/2025_ (passaggio letto nel testo integrale della pronuncia)
+- La richiesta di astensione depositata il 16 settembre 2026.Con tale atto, intitolato “Richiesta di astensione dei componenti del Collegiodella Sezione Quinta ex art. 36 cod. proc. pen.”, il Varriale ha chiesto che icomponenti del Collegio fissato per la camera di consiglio del 17 settembre 2026presentino al Presidente della Corte richiesta di astensione dalla trattazione delprocedimento e che questo sia assegnato ad altra Sezione.L’atto è composto da venticinque pagine e, nella prima parte, riproduceampiamente le ragioni già pos — _Corte di Cassazione — penale, sez. 5, n. 37967/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Blatti, che sisarebbe altresì autonominato relatore, così determinando l'illegittima composizione delcollegio, in violazione del combinato disposto degli artt. 36 e 124 cod. proc. pen. edell'art. — _Corte di Cassazione — penale, sez. 5, n. 37759/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- art. 34 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 155/1996, Corte cost. n. 290/1998, Corte cost. n. 400/2008); il testo va letto con le pronunce della Corte.
+- art. 37 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 283/2000); il testo va letto con le pronunce della Corte.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 40213/2026, Corte di Cassazione — penale, sez. 1, n. 38623/2026, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 91/2023, Corte costituzionale, n. 182/2025, Corte di Cassazione — penale, sez. 5, n. 28883/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 238/2008.
 
 ## Fonti con versione
@@ -78,12 +81,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 44 c.p.p. (Sanzioni in caso di inammissibilità o di rigetto della dichiarazione di ricusazione) — testo vigente, aggiornamento archivio n.d., versione `f5676cf2145c4f59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art44
 - Corte di Cassazione — penale, sez. 1, n. 38497/2026 (testo integrale) — versione `fd29fc89619b6e6a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138497S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 36096/2026 (testo integrale) — versione `aeb9534aed4332c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026436096S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 40213/2026 (testo integrale) — versione `dbf58776a5b1d8b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340213S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 38623/2026 (testo integrale) — versione `84ea7d39434c44d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138623S&rows=1&wt=json
 - Corte costituzionale, n. 64/2026 (testo integrale) — versione `cc1:c10427745330` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/64
 - Corte costituzionale, n. 27/2026 (testo integrale) — versione `cc1:cc1a22e5da99` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/27
 - Corte costituzionale, n. 212/2025 (testo integrale) — versione `cc1:4db551cdc276` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/212
 - Corte di Cassazione — penale, sez. U, n. 37824/2025 (testo integrale) — versione `f7a179eecc6b26ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025U37824O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 37967/2026 (testo integrale) — versione `ed85b920c9f7f6ea` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537967S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 37759/2026 (testo integrale) — versione `19afb83941c1312a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537759S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37759/2026, pronuncia:Corte di Cassazione — penale|37967/2026, pronuncia:Corte di Cassazione — penale|38623/2026, pronuncia:Corte di Cassazione — penale|40213/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

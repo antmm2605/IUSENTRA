@@ -1,7 +1,7 @@
 # Capacità di ricevere per testamento
 
-- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 592 c.c., art. 594 c.c., art. 596 c.c., art. 597 c.c..
 
@@ -12,11 +12,11 @@
 - «Uno dei testimoni del testamento pubblico di mio zio è stato nominato erede.»
 
 ## Presupposti
-- riconosciuti o riconoscibili). — _art. 592 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se vi sono discendenti legittimi, i figli , quando la filiazione è stata riconosciuta o dichiarata, non possono ricevere per testamento più di quanto avrebbero ricevuto se la successione si fosse devoluta in base alla legge. — _art. 592 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I figli riconoscibili, quando la filiazione risulta nei modi indicati dall'art. 279, non possono ricevere più di quanto, secondo la disposizione del comma precedente, potrebbero conseguire se la filiazione fosse stata riconosciuta o dichiarata. — _art. 592 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Assegno ai figli non riconoscibili. — _art. 594 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se il genitore ha disposta in loro favore, essi possono rinunziare alla disposizione e chiedere l'assegno. 223. — _art. 594 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il genitore ha disposta in loro favore, essi possono rinunziare alla disposizione e chiedere l'assegno. — _art. 594 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Questa norma si applica anche al protutore, se il testamento è fatto nel tempo in cui egli sostituiva il tutore. — _art. 596 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -46,12 +46,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- - Nell'aderire alle argomentazioni contenute nell'ordinanza di rimessione, la difesa della Fabiano insiste sulla illegittimità costituzionale della normativa, osservando come l'evoluzione giurisprudenziale della Corte costituzionale abbia condotto da un lato alla dichiarazione di incostituzionalità dell'art. 592 cod.civ. e dall'altro a quella dell'art. — _Corte costituzionale, n. 153/1979_ (passaggio letto nel testo integrale della pronuncia)
 - 3192, in un caso in cui, nella redazione di un testamento pubblico contenente disposizioni in favore di una società, erano intervenuti come testimoni i soci della stessa, pur riconoscendone l'interesse, benché mediato e indiretto, all'atto, escluse la nullità ritenendo operante l'art.597 c.c., in rapporto all'art. — _Corte di Cassazione — civile, sez. 2, n. 2033/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 1 della legge notarile, per la violazione dell'art. 597 c.c., per avere inserito in un testamento dal medesimo rogato una disposizione in proprio favore, nonché la violazione dell'art. — _Corte di Cassazione — civile, sez. 2, n. 1174/2023_ (passaggio letto nel testo integrale della pronuncia)
-- sia ai fini dell’art. 598 cod.civ., a mente del quale non sono punibili le offese contenute negli scritti e nei discorsi pronunciati dinanzi alle autorità giudiziarie e amministrative; parimenti deve negarsi che sia fondata la censura di violazione degli artt. — _Corte di Cassazione — civile, sez. 3, n. 638/2024_ (passaggio letto nel testo integrale della pronuncia)
 - o ed immediato l’oggetto della controversia, ed avessero rilevanza funzionale rispetto alle argomentazioni difensive poste a sostegno delle tesi prospettate; la sentenza aggiunge altresì che,in relazione ad offese contenute in scritti o discorsi pronunciati dinanzi alle autorità giudiziarie ed ai fini dell’applicabilità dell’esimente prevista dall’art. 598 c.c., è sufficiente che le offese provengano dalle parti o dai loro patrocinatori e che concernano l’oggetto della causa a nulla rilevando che esse siano dirette a persone diverse dalle controparti o dai loro patrocinatori purchéesse concernano l’oggetto della causa dal momento che la ratio legis è quella di consentire la massima libertà nell’esplicazi — _Corte di Cassazione — civile, sez. 3, n. 24593/2023_ (passaggio letto nel testo integrale della pronuncia)
-- (per mero errore indicato come art. 599 cod. civ.) e seguenti (in tal senso Cass. — _Corte di Cassazione — civile, sez. 2, n. 5978/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 153/1979, Corte di Cassazione — civile, sez. 3, n. 638/2024, Corte di Cassazione — civile, sez. 2, n. 5978/2024, Corte di Cassazione — civile, sez. 2, n. 9476/2022, Corte costituzionale, n. 153/1979.
 
 ## Fonti con versione
 - art. 592 c.c. (Figli riconosciuti o riconoscibili) — testo vigente, aggiornamento archivio n.d., versione `92f72a69446680de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art592
@@ -74,12 +72,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte costituzionale, n. 153/1979 (testo integrale) — versione `cc1:9d22621368da` — https://www.cortecostituzionale.it/scheda-pronuncia/1979/153
 - Corte di Cassazione — civile, sez. 2, n. 2033/2023 (testo integrale) — versione `8e894331514a274b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023202033S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1174/2023 (testo integrale) — versione `ab8e751615de4b5a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023201174S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 638/2024 (testo integrale) — versione `93da756bd1622353` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024300638O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 24593/2023 (testo integrale) — versione `4ee862222087dd72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023324593O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 5978/2024 (testo integrale) — versione `e08fba8bf60f0f7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024205978O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|153/1979, pronuncia:Corte di Cassazione — civile|5978/2024, pronuncia:Corte di Cassazione — civile|638/2024

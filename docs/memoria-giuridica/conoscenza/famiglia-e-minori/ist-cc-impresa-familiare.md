@@ -1,7 +1,7 @@
 # Impresa familiare
 
-- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 230-bis c.c., art. 230-ter c.c..
 
@@ -40,9 +40,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Stefano Netti, premesso che la defunta sorella AnnaSanta Netti aveva costituito in data 29.12.1988 un’impresafamiliare ex art. 230 bis c.c. con il coniuge Domenico LuigiPalazzo per la gestione della farmacia di cui quest’ultimo eratitolare, adiva il Giudice del lavoro per sentire accertare il suodiritto, quale erede, ad un terzo della quota di partecipazione,in totale pari al 49% della farmacia, detenuta dalla defuntasorella, dalla costituzione dell’impresa (il 29.12.2088) al suosciog — _Corte di Cassazione — civile, sez. L, n. 24478/2026_ (passaggio letto nel testo integrale della pronuncia)
 - deduzione di una porzione di tale reddito da quellocomplessivo non avrebbe senso, perché, sebbene l’imprenditore sia unico,i singoli componenti sono parte della gestione e tutti (compreso lo stessoimprenditore) evidentemente ottengono quell’utile anche lavorandonell’impresa: non si tratta, cioè, di reddito da capitale, come benevidenziato sia dall’art. 230 bis, primo comma, cod. civ., che dall’art. — _Corte di Cassazione — civile, sez. 3, n. 16891/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Nel ripercorrere la motivazione dell'indicato precedente, nell'ordinanza di rimessione si richiama la disciplina dell'impresa familiare di cui all'art. 230-bis del codice civile, nella parte in cui il lavoro reso all'interno della famiglia viene valutato alla stregua di quello prestato nell'impresa senza necessità di una convivenza «nella stessa abitazione dei familiari partecipanti all'impresa». — _Corte costituzionale, n. 202/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 443, e dell'art. 230-bis del codice civile» (comma 4); c) se ubicati in comuni montani o in frazioni di essi di piccole dimensioni, alle «aziende, quote di società di persone o beni strumentali» trasferiti al coniuge o al parente entro il terzo grado del defunto, a condizione che gli aventi causa proseguano l'attività imprenditoriale per cinque anni (comma 4-bis). — _Corte costituzionale, n. 120/2020_ (passaggio letto nel testo integrale della pronuncia)
-- In via consequenziale, veniva dichiarata anche «l'illegittimità costituzionale dell'art. 230-ter cod. civ.» (Corte cost., sent. — _Corte di Cassazione — penale, sez. U, n. 14860/2026_ (passaggio letto nel testo integrale della pronuncia)
 - , e,in via consequenziale, l’art. 230 ter c.c., nella parte in cui non prevede come familiare anche il «convivente di fatto» e come impresa familiare quella cui collabora anche il «convivente di fatto», ha precisato che i l matrimonio, inteso quale unione tra persone di sesso diverso, è riconducibile all’art. — _Corte di Cassazione — civile, sez. 1, n. 16079/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 230-bis (Impresa familiare), primo e terzo comma, del codice civile, nella parte in cui non include nel novero dei familiari il convivente more uxorio, e, «in via derivata», dell'art. 230-ter (Diritti del convivente) cod. civ., che «applica al convivente di fatto, che presti stabilmente la propria opera nell'impresa dell'altro convivente, una tutela inferiore rispetto a quella prevista per il familiare». — _Corte costituzionale, n. 148/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -50,6 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 120/2020, Corte di Cassazione — penale, sez. U, n. 14860/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 148/2024.
 
 ## Fonti con versione
@@ -62,9 +62,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. L, n. 24478/2026 (testo integrale) — versione `465eb81bd90d13ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24478S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 16891/2026 (testo integrale) — versione `fcb9fca1f4a89d97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026316891O&rows=1&wt=json
 - Corte costituzionale, n. 202/2022 (testo integrale) — versione `cc1:564ede055cfa` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/202
-- Corte costituzionale, n. 120/2020 (testo integrale) — versione `cc1:9d4edfb8d45c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/120
-- Corte di Cassazione — penale, sez. U, n. 14860/2026 (testo integrale) — versione `3146db89b3d8da2d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026U14860O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 16079/2025 (testo integrale) — versione `4419ff48336c5d93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025116079O&rows=1&wt=json
+- Corte costituzionale, n. 148/2024 (testo integrale) — versione `cc1:a58a39f3bb30` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/148
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — penale|14860/2026

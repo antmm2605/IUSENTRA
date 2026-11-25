@@ -1,6 +1,6 @@
 # Delitti contro l'ordine pubblico
 
-- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.p., art. 414-bis c.p., art. 415 c.p., art. 415-bis c.p..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- tenza del 6 novembre 2025in riforma della sentenza di condanna emessa nei confronti di Bevilacqua Marianodal Tribunale di Reggio Calabria ha dichiarato non doversi procedere per essere ireati estinti per intervenuta prescrizione e ha confermato la condanna diBevilacqua Mariano alla pena di anni uno e mesi sei di reclusione per il delitto dicui all’art. 414 cod. pen.2. — _Corte di Cassazione — penale, sez. 7, n. 23876/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Con l’ordinanza in epigrafe il Tribunale del riesame di Brescia ha confermato il provvedimento del 25 agosto 2025, con cui il Giudice per le indagini preliminari dello stesso Tribunale ha disposto nei confronti di Saied Elnajar la misura cautelare della custodia in carcere, in quanto gravemente indiziato del delitto di cui all’art. 414, commi terzo e quarto, cod. pen. Disattese le eccezioni di nullità dell’ordinanza impugnata per difetto dell’autonoma valutazione e di violazione del principio del ne bis in idem rispetto ai fatti per cui era stata emessa nei confronti dell’indagato una precedente ordinanza cautelare in data 3 ottobre 2024, il Tribunale del riesame ha ritenuto la ricorrenza dei gravi indizi di co — _Corte di Cassazione — penale, sez. 1, n. 10541/2026_ (passaggio letto nel testo integrale della pronuncia)
 - dall'art. 414, primo e quarto comma cod. pen. perché, attraverso il profilo del social network TikTok "@ahmad.salem860", installato sullo smartphone a lui in uso, pubblicamente istigava a commettere reati con finalità terroristiche e crimini contro l'umanità. — _Corte di Cassazione — penale, sez. 1, n. 8188/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Mario Almerighi, all'epoca Presidente dell'Associazione nazionale magistrati, fossero ravvisabili gli estremi del delitto di cui all'art. 414 del codice penale. — _Corte costituzionale, n. 286/2006_ (passaggio letto nel testo integrale della pronuncia)
-- Mario Almerighi, all'epoca Presidente dell'associazione nazionale magistrati, in merito al conferimento dell'incarico di Presidente del Consiglio dei ministri all'onorevole Massimo D'Alema fossero ravvisabili gli estremi del delitto di cui all'art. 414 codice penale; che il ricorrente aggiunge che, in seguito al suddetto esposto, il dott. — _Corte costituzionale, n. 283/2003_ (passaggio letto nel testo integrale della pronuncia)
 - 65 del 1970, concernente la previsione del delitto di istigazione a delinquere, di cui all'art. 414 c.p.; n. — _Corte costituzionale, n. 126/1985_ (passaggio letto nel testo integrale della pronuncia)
+- per il reato di cui all'art. 414-bis cod. pen alla pena di un anno di reclusione, condizionalmente sospesa e subordinata alla prestazione di attività non 4 retribuita a favore della collettività per un tempo di sei mesi. — _Corte di Cassazione — penale, sez. 3, n. 14953/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 1 06450 - 01, secondo il quale il concetto di ordine pubblico, ai fini della disposizione dell'art. 415 cod. pen., non coincide con quello, più ristretto, di sicurezza pubblica, propria delle leggi di polizia, bensì si estende ai principi fondamentali e di interesse generale, su cui poggia l'ordinamento giuridico dello Stato, inteso, questo, come diritto cogente, ossia da osservarsi inderogabilmente da tutti perché consta di norme imperative o proibitive sanz — _Corte di Cassazione — penale, sez. 5, n. 17203/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 419 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 23876/2026, Corte costituzionale, n. 283/2003, Corte costituzionale, n. 28/1981, Corte costituzionale, n. 71/1978, Corte di Cassazione — penale, sez. 3, n. 29219/2026, Corte di Cassazione — penale, sez. 2, n. 40435/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 18440/2026.
 
 ## Fonti con versione
@@ -77,12 +79,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 7, n. 23876/2026 (testo integrale) — versione `593cf8c125ef1b62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026723876O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 10541/2026 (testo integrale) — versione `cefc663acd825f9a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026110541S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 8188/2026 (testo integrale) — versione `cab5b7801dd5ec8c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026108188S&rows=1&wt=json
 - Corte costituzionale, n. 286/2006 (testo integrale) — versione `cc1:de6107ab805f` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/286
-- Corte costituzionale, n. 283/2003 (testo integrale) — versione `cc1:dbab132ee633` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/283
 - Corte costituzionale, n. 126/1985 (testo integrale) — versione `cc1:f07b192a4e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/126
+- Corte di Cassazione — penale, sez. 3, n. 14953/2024 (testo integrale) — versione `c45215eaf7390526` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024314953S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 17203/2025 (testo integrale) — versione `25a4f187542f8708` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025517203S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|14953/2024, pronuncia:Corte di Cassazione — penale|23876/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|17203/2025, pronuncia:Corte costituzionale|283/2003
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

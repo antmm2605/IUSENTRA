@@ -1,6 +1,6 @@
 # Ammissione e assunzione delle prove
 
-- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 c.p.a., art. 65 c.p.a., art. 66 c.p.a., art. 67 c.p.a..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Aggiunge, poi, che nel processo amministrativo la prova testimoniale è sempre assunta in forma scritta ed invoca l’art. 64 cod. proc. amm. per sostenere che dovevano essere accolte le istanze istruttorie formulate e, comunque, dovevano essere utilizzate ai fini Ric. — _Corte di Cassazione — civile, sez. U, n. 4101/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Questo contenzioso a sua volta costituisce il naturale oggetto del vaglio del giudice amministrativo, al quale è riconosciuta la possibilità «di spingersi "oltre" la rappresentazione dei fatti forniti dal procedimento (l'art. 64 del codice del processo amministrativo contiene una traccia, sia pure incompiuta, degli oneri di contestazione, di allegazione, di prova necessari ad ordinare in forma sequenziale un giudizio esteso al rapporto), in quanto al giudice compete l'accertamento del fatto senza essere vincolato a quanto rappresentato nel provvedimento (Consiglio di Stato, sentenza 25 febbraio 2019, n. — _Corte costituzionale, n. 116/2020_ (passaggio letto nel testo integrale della pronuncia)
 - 35) i motivi del ricorso principale e dei due motivi aggiunti non esaminati dal primo giudice; ha declinato, « in ossequio a quanto disposto dall’art. 64 c.p.a., sull’onere di fornire la prova a fondamento delle proprie domande […]» (v. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - violazione e falsa applicazione dell’art. 64 comma 4 c.p.a. e dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6452/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’appellante ha dedotto che il primo giudice avrebbe dovuto esercitare i poteri istruttori di cui all’art. 64 c.p.a., al fine di acquisire la prova dell’avvenuta trasmissione al GSE dell’ulteriore istanza di proroga. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6442/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con ordinanza collegiale 5001/2025, la Sezione ha disposto incombenti istruttori chiedendo all’appellante di depositare agli atti del giudizio e x art. 65 c.p.a.: a) le deliberazioni emanate dal Consiglio comunale n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5946/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ma, nel processo amministrativo la verificazione di cui all’art. 66 cod. proc. amm. è diretta a far emergere «la realtà oggettiva delle cose, e si risolve essenzialmente in un accertamento diretto ad individuare, nella realtà delle cose, la sussistenza di determinati elementi, ovvero a conseguire la conoscenza dei fatti, la cui esistenza non sia accertabile o desumibile con certezza dalle risultanze documentali» (cfr. — _Corte di Cassazione — civile, sez. U, n. 7049/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Nel processo amministrativo la verificazione di cui all’art. 66 cod. proc. amm. è diretta a far emergere «la realtà oggettiva delle cose, e si risolve essenzialmente in un accertamento diretto ad individuare, nella realtà delle cose, la sussistenza di determinati elementi, ovvero a conseguire la conoscenza dei fatti, la cui esistenza non sia accertabile o desumibile con certezza dalle risultanze documentali» (cfr. — _Corte di Cassazione — civile, sez. U, n. 4800/2024_ (passaggio letto nel testo integrale della pronuncia)
+- ompatibile con il nuovo assetto idrogeologico e, successivamente, se comporti minori tempi, minori costi e un minore impatto sul territorio significa affidargli proprio la ricostruzione degli elementi sulla base dei quali dovrebbe essere operata la comparazione tra il progetto approvato e quello proposto dai privati. La verificazione prevista dall’art. 66 c.p.a. è invece funzionale all’accertamento e all’integrazione delle conoscenze relative ai fatti rilevanti per la decisione; non può essere trasformata in uno strumento mediante il quale ricostruire in sede giurisdizionale una diversa soluzione progettuale o effettuare una nuova ponderazione degli interessi coinvolti. In tal senso può trarsi decisivo ar — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7085/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 5713/2025, è stata disposta, ai sensi dell’art. 66 c.p.a., una verificazione volta ad accertare se l'impianto di cui è causa sia ascrivibile alla categoria ad "acqua fluente" o in quella "a bacino/serbatoio". La verificazione è stata affidata al Segretario generale dell'Autorità di bacino delle Alpi orientali, o suo delegato. 9. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6277/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 4101/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 6452/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6442/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5946/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4807/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3710/2026.
 
 ## Fonti con versione
 - art. 64 c.p.a. (Disponibilità, onere e valutazione della prova) — testo vigente, aggiornamento archivio 23/11/2026, versione `d4af5ab99fa3f433` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art64
@@ -63,12 +64,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 68 c.p.a. (Termini e modalità dell'istruttoria) — testo vigente, aggiornamento archivio 23/11/2026, versione `65da299b9d37a241` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art68
 - art. 69 c.p.a. (Surrogazione del giudice delegato all'istruttoria) — testo vigente, aggiornamento archivio 23/11/2026, versione `a0cbaebdd75176db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art69
 - art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
-- Corte di Cassazione — civile, sez. U, n. 4101/2023 (testo integrale) — versione `c7c8a02af2af2266` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U04101O&rows=1&wt=json
 - Corte costituzionale, n. 116/2020 (testo integrale) — versione `cc1:206c0efd41e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/116
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026 (testo integrale) — versione `9df43a17859f3b94` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501392&nomeFile=202606541_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6452/2026 (testo integrale) — versione `149c4149f4dc1b3c` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202404255&nomeFile=202606452_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6442/2026 (testo integrale) — versione `44c8b51208080db8` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202504819&nomeFile=202606442_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5946/2026 (testo integrale) — versione `b27722c444c40b1f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202308768&nomeFile=202605946_11.html&subDir=Provvedimenti
+- Corte di Cassazione — civile, sez. U, n. 7049/2024 (testo integrale) — versione `84a26cc037a3c700` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U07049O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 4800/2024 (testo integrale) — versione `55ae4ce47a50bf6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U04800O&rows=1&wt=json
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 7085/2026 (testo integrale) — versione `8628672fc27a2e4f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602230&nomeFile=202607085_11.html&subDir=Provvedimenti
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 6277/2026 (testo integrale) — versione `8dda50e7afb8fec4` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202302824&nomeFile=202606277_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603710/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604807/2026, pronuncia:Corte di Cassazione — civile|7049/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606442/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606452/2026, pronuncia:Corte di Cassazione — civile|4101/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606277/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607085/2026, pronuncia:Corte di Cassazione — civile|4800/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202603710/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604807/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605946/2026

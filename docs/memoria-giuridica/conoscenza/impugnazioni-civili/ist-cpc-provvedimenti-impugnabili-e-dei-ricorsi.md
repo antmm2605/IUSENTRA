@@ -1,6 +1,6 @@
 # Provvedimenti impugnabili e dei ricorsi
 
-- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 360 c.p.c., art. 360-bis c.p.c., art. 361 c.p.c., art. 362 c.p.c..
@@ -16,10 +16,10 @@
 - Il ricorso è inammissibile: 1) quando il provvedimento impugnato ha deciso le questioni di diritto in modo conforme alla giurisprudenza della Corte e l'esame dei motivi non offre elementi per confermare o mutare l'orientamento della stessa; 2) quando è manifestamente infondata la censura relativa alla violazione dei principi regolatori del giusto processo . — _art. 360-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La riserva non può farsi, e se già fatta rimane priva di effetto, quando contro la stessa sentenza da alcune delle altre parti sia proposto immediatamente ricorso. — _art. 361 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il principio di diritto può essere pronunciato dalla Corte anche d'ufficio, quando il ricorso proposto dalle parti è dichiarato inammissibile, se la Corte ritiene che la questione decisa è di particolare importanza. — _art. 363 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il principio di diritto enunciato dalla Corte è vincolante nel procedimento nell'ambito del quale è stata rimessa la questione e, se questo si estingue, anche nel nuovo processo in cui è proposta la medesima domanda tra le stesse parti. 173. — _art. 363-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il principio di diritto enunciato dalla Corte è vincolante nel procedimento nell'ambito del quale è stata rimessa la questione e, se questo si estingue, anche nel nuovo processo in cui è proposta la medesima domanda tra le stesse parti. — _art. 363-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. 173 Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. 173. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. 173 Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pronuncia della Corte non ha effetto sul provvedimento del giudice di merito. — _art. 363 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il procedimento è sospeso dal giorno in cui è depositata l'ordinanza, salvo il compimento degli atti urgenti e delle attività istruttorie non dipendenti dalla soluzione della questione oggetto del rinvio pregiudiziale. — _art. 363-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -31,7 +31,7 @@
 - La corte di cassazione è investita della questione di giurisdizione con ricorso a cura della parte più diligente, nel termine perentorio di trenta giorni dalla notificazione del decreto. — _art. 368 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Le decisioni dei giudici ordinari passate in giudicato possono altresì essere impugnate per revocazione ai sensi dell'articolo 391-quater quando il loro contenuto è stato dichiarato dalla Corte europea dei diritti dell'uomo contrario alla Convenzione ovvero ad uno dei suoi Protocolli. 173. — _art. 362 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le decisioni dei giudici ordinari passate in giudicato possono altresì essere impugnate per revocazione ai sensi dell'articolo 391-quater quando il loro contenuto è stato dichiarato dalla Corte europea dei diritti dell'uomo contrario alla Convenzione ovvero ad uno dei suoi Protocolli. — _art. 362 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Con il provvedimento che definisce la questione è disposta la restituzione degli atti al giudice. — _art. 363-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -54,9 +54,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - (disposizione che ha trovato continuità normativanel nuovo art. 360, quarto comma, cod. proc. civ., introdotto dal d.lgs.n.149 del 2022), ai sensi del quale, in presenza di una doppia decisioneconforme in fatto, il ricorso per cassazione può essere propostoesclusivamente per i motivi di cui ai numeri 1), 2), 3) e 4) del primocomma dell'art. — _Corte di Cassazione — civile, sez. 3, n. 29676/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 111,comma 7, Cost., e non il ricorso ordinario ex art. 360 c.p.c., conconseguente inammissibilità del ricorso per mancato rispetto dellaforma a critica vincolata propria del ricorso straordinario.1.1. — _Corte di Cassazione — civile, sez. 2, n. 29539/2026_ (passaggio letto nel testo integrale della pronuncia)
 - rio e dellagiurisprudenza della Corte EDU, offrendo una rappresentazione concisadell'intera vicenda giudiziaria, selezionando i profili di fatto e di diritto eponendo in luce le questioni giuridiche prospettate e non risolte, o risolte inmaniera non condivisa, ordinate per motivi distinti in base alle tipologie divizi, tassativamente previste dall'art. 360 c.p.c. Tuttavia, è inammissibilesolo il ricorso che non ponga la Corte in condizione di comprendere i punticriticati della pronuncia e gli aspetti delle questioni su cui poggiano lecensure, senza costringerla ad un inammissibile vaglio tra considerazionitra loro inestricabilmente frammiste o prolisse, o ad una ricostruzioneautonoma, non di sua competenza — _Corte di Cassazione — civile, sez. 2, n. 29575/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né - avverte il giudice a quo - la ravvisata irragionevolezza potrebbe essere eliminata in via interpretativa, ritenendo che la sezione civile debba operare il suo sindacato applicando le regole processuali civili di cui all'art. 360 del codice di procedura civile. — _Corte costituzionale, n. 206/2026_ (passaggio letto nel testo integrale della pronuncia)
 - rterebbe la reviviscenza del sistema previgente nel quale la competenza a decidere sulla convalida o sulla proroga del trattenimento del richiedente protezione internazionale era attribuita alle sezioni specializzate, istituite presso i tribunali distrettuali, e le decisioni di primo grado erano impugnabili con ricorso per cassazione ai sensi dell'art. 360 del codice di procedura civile; che, in punto di non manifesta infondatezza, i giudici rimettenti osservano che le disposizioni censurate determinerebbero rilevanti incertezze applicative e si esporrebbero a dubbi di irragionevolezza sotto più profili. — _Corte costituzionale, n. 200/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 14) e, per l'altro, ha previsto che contro il decreto che decide sulla convalida, sulla proroga o sul riesame del trattenimento o delle misure alternative, è proponibile ricorso per cassazione ai sensi dell'art. 360 cod. proc. civ., secondo le modalità indicate all'art. — _Corte costituzionale, n. 193/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'intervento considerato si porrebbe, d'altra parte, in frizione con la recente introduzione, da parte del legislatore, di «pronunce semplificate di inammissibilità» in rapporto alle impugnazioni ordinarie, quali quelle previste dagli artt. 360-bis e 375, primo comma, numeri 1) e 5), cod. proc. civ., riguardo al ricorso per cassazione, e dagli artt. — _Corte costituzionale, n. 164/2017_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 206/2026, Corte di Cassazione — civile, sez. 3, n. 32175/2025, Corte di Cassazione — penale, sez. 3, n. 40363/2026, Corte di Cassazione — civile, sez. U, n. 28662/2026, Corte di Cassazione — civile, sez. U, n. 28663/2026, Corte costituzionale, n. 269/2015.
 - 10 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 29553/2026, Corte di Cassazione — civile, sez. L, n. 29555/2026, Corte di Cassazione — civile, sez. L, n. 29556/2026, Corte di Cassazione — civile, sez. 1, n. 29170/2026, Corte di Cassazione — civile, sez. 1, n. 27612/2026, Corte costituzionale, n. 126/2026.
 
 ## Fonti con versione
@@ -95,10 +96,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 3, n. 29676/2026 (testo integrale) — versione `a54bb8daad9bfb5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329676O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29539/2026 (testo integrale) — versione `a0003aeba9f28062` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229539O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29575/2026 (testo integrale) — versione `a1ac1072b1226ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229575S&rows=1&wt=json
-- Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
 - Corte costituzionale, n. 200/2026 (testo integrale) — versione `cc1:6866b43f7b1b` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/200
 - Corte costituzionale, n. 193/2026 (testo integrale) — versione `cc1:925021fab26d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/193
+- Corte costituzionale, n. 164/2017 (testo integrale) — versione `cc1:9af0f4693cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/164
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|206/2026
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

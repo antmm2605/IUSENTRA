@@ -1,6 +1,6 @@
 # Effetti del concordato preventivo
 
-- ID: `ist-ccii-effetti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-effetti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 94 d.lgs. 14/2019 (CCII), art. 94-bis d.lgs. 14/2019 (CCII), art. 95 d.lgs. 14/2019 (CCII), art. 96 d.lgs. 14/2019 (CCII).

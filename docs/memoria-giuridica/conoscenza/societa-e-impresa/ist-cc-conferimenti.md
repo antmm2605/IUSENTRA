@@ -1,7 +1,7 @@
 # Conferimenti
 
-- ID: `ist-cc-conferimenti` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-conferimenti` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2342 c.c., art. 2343 c.c., art. 2343-bis c.c., art. 2343-ter c.c..
 
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Invero, in tale censura, pur non avendolo chiaramente esplicitato, il ricorrente prospetta la violazione delle norme indicate in rubrica, perché l’art. 2342 c.c., dettato con riferimento alla s.p.a., nel testo anteriore alla riforma del diritto societario di cui al d.lgs. — _Corte di Cassazione — civile, sez. L, n. 29705/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Secondo la Corte territoriale, non era pertinente il richiamo all’art. 2342 c.c., ai fini del conferimento del diritto della proprietà della piazzola, in quanto la norma regolamenta i conferimenti dei soci alla società e non il contrario; la Corte ribadì che l’azione non rappresenta un titolo astratto, come la cambiale o l’assegno, ma un titolo il cui contenuto è determinato dalla disciplina del rapporto giuridico che ne ha ca — _Corte di Cassazione — civile, sez. 2, n. 31126/2023_ (passaggio letto nel testo integrale della pronuncia)
 - solo quando i conferimenti non siano stati eseguiti integralmente a norma dell’art. 2342 cod. civ. o non sia stata attuata la pubblicità prescrittadall’art. — _Corte di Cassazione — civile, sez. 1, n. 4034/2023_ (passaggio letto nel testo integrale della pronuncia)
 - civ., quando la scissione si realizza medianteun aumento di capitale con conferimento di beni in natura o di crediti, la relazionedell’organo amministrativo menziona, ove prevista, l’elaborazione di una relazioneai sensi dell’art. 2343 cod. civ.Perché sia necessaria la relazione di stima occorre che si tratti di una scissioneche comporti un aumento di capitale e che tale aumento avvenga con conferimentodi beni in natura o crediti, mentre laddove la scissione non preveda alcun aumentodi capitale della beneficiaria preesistente, non trova applicazione l’ultimo periododel secondo comma dell’ — _Corte di Cassazione — penale, sez. 5, n. 19120/2026_ (passaggio letto nel testo integrale della pronuncia)
 - acquistasse, senza rispettare il dettato dell'art. 2343 bis cod. civ., dagli stessi imputati l'intero pacchetto azionario della Fingestim s.p.a., per il valore di 1.600.000 euro, di circa due volte maggiore rispetto al patrimonio netto contabile (capo 7). — _Corte di Cassazione — penale, sez. 5, n. 42447/2024_ (passaggio letto nel testo integrale della pronuncia)
-- per effetto della scissione.Quanto alla mancanza, in capo all’imputato, di una posizione di indipendenzarispetto ai soggetti indicati alla lettera c) del primo comma dell’art. 2343-ter cod.civ., essa non incide sull’elemento materiale del reato di cui all’art. — _Corte di Cassazione — penale, sez. 5, n. 19120/2026_ (passaggio letto nel testo integrale della pronuncia)
+- è stata trasferita, unitamente al conferimento di alcuni valori immateriali, alla Paoil Bottling Division s.r.l., costituita in pari data; -il perito nominato ai fini di cui all ’ art. 2343 ter c.c. , sul presupposto che la Eden Rocks aveva svolto solo attività di mera preparazione alla commercializzazione di prodotti sui mercati internazionali, ha ritenuto prudente l’azzeramento del valore di tale partecipazione; -la Paoil Bottling Division s.r.l., a sua volta, non è mai stata operativa, essendosi limitata a comparire in data 1/7/2009 all’as — _Corte di Cassazione — civile, sez. 1, n. 10742/2024_ (passaggio letto nel testo integrale della pronuncia)
+- E l’art. 2344 cod. civ., qualora non si reputi utile promuovere azione per l’esecuzione del conferimento,prefigura, in ultima istanza, lo scioglimento del rapporto sociale limitatamente al socio moroso (eventualmente con estinzione delle azioni invendute e riduzione del capitale). — _Corte di Cassazione — civile, sez. 1, n. 23258/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29705/2024, Corte di Cassazione — penale, sez. 5, n. 19120/2026, Corte di Cassazione — civile, sez. 1, n. 18270/2026, Corte di Cassazione — civile, sez. 1, n. 24086/2024.
 
 ## Fonti con versione
 - art. 2342 c.c. (Conferimenti) — testo vigente, aggiornamento archivio n.d., versione `a01548345d9a6a61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2342
@@ -74,11 +75,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. L, n. 29705/2024 (testo integrale) — versione `2ce66cb0ccb94e31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024L29705O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 31126/2023 (testo integrale) — versione `0312bc824eba83af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023231126S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 4034/2023 (testo integrale) — versione `e64b88cc31e94273` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023104034O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 19120/2026 (testo integrale) — versione `336c75056fe6d3df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026519120S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 42447/2024 (testo integrale) — versione `5a1a63ceafd66d5d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024542447S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 10742/2024 (testo integrale) — versione `eb7fc51f39ffd03e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024110742O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 23258/2024 (testo integrale) — versione `64e3d67c6e1cc7b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024123258O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10742/2024, pronuncia:Corte di Cassazione — civile|23258/2024, pronuncia:Corte di Cassazione — civile|29705/2024

@@ -1,6 +1,6 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.) trascura la diversaoggettività giuridica dei due reati, riferendosi la contravvenzione ad una azionepericolosa ma non intenzionalmente lesiva.Conclude per la conferma della qualificazione giuridica di tentato omicidio,oltretutto più favorevole di quella, pure in astratto configurabile, di cui all’art.422 cod. pen. (che si riferisce all’ipotesi di chi, al fine di uccidere, compie atti daporre in pericolo la pubblica incolumità, punita, se non cagionata la morte, con lareclusione non inferiore a quindici anni).Tale iter motivazionale è conforme al dato normativo che si assume violato ealla giurisprudenza che lo interpreta, sia circa la valutazione ex ante, an — _Corte di Cassazione — penale, sez. 1, n. 28443/2026_ (passaggio letto nel testo integrale della pronuncia)
 - [colpevole dei reati di strage e resistenza a pubblico ufficiale (artt. 422 e 337 cod. pen.) e lo ha condannato - concesse le circostanze attenuanti generiche prevalenti sulla recidiva, riconosciuti il parziale vizio di mente ed il vincolo della continuazione e, infine, applicata la diminuente per il rito - alla pena di quattro anni e sei mesi di reclusione, nonché all 'interdizione dai pubblici uffici per cinque anni ed alla libertà vig — _Corte di Cassazione — penale, sez. 5, n. 29601/2025_ (passaggio letto nel testo integrale della pronuncia)
 - bbiano attribuito rilievo al giudizio di maggiore disvalore della fattispecie in concreto aggravata, operato dal legislatore, ciò nondimeno dovrebbe ritenersi irragionevole l'accostamento tra l'ipotesi di omicidio aggravato e altra fattispecie di reato punita, nella sua ipotesi base, con la pena dell'ergastolo, come nel caso del delitto di strage (art. 422 cod. pen.). — _Corte costituzionale, n. 2/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 38184, con cui la Corte di cassazione, sezione seconda penale, ha annullato la sentenza della Corte d'assise d'appello di Torino, sezione prima, limitatamente alla qualificazione del delitto di cui al capo F) dell'imputazione; delitto da ricondursi alla violazione non già dell'art. 422 cod. pen. (Strage comune), come ritenuto dalla pronuncia impugnata, bensì dell'art. — _Corte costituzionale, n. 94/2023_ (passaggio letto nel testo integrale della pronuncia)
 - (4 casi) e persino strage ex art. 422 cod. pen. (1 caso). — _Corte costituzionale, n. 22/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 2.3 Con il terzo motivo il ricorrente lamenta violazione degli artt. 423 e 423 bis cod. pen. 1Lamenta il ricorrente la qualificazione data dalla Corte all'area attinta dall'incendio in difetto di accertamento circa le caratteristiche di essa. — _Corte di Cassazione — penale, sez. 1, n. 38615/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Critica, inoltre, l’erronea scelta diinserire anche il delitto punito dall’art. 423 cod. pen. nella trama degli attipersecutori di cui al primo capo di imputazione, essendo quest’ultima una normache tutela un diverso bene giuridico (la pubblica incolumità e non la persona), lacui lesione è oggetto nella specie di autonoma imputazione, peraltro in concorsocon altro imputato (secondo capo). — _Corte di Cassazione — penale, sez. 1, n. 35470/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., inrelazione all’accertamento del delitto di cui all’art. 423 cod. pen.Rileva la difesa che la Corte di appello, attraverso una motivazione viziata damanifesta illogicità, ha ritenuto sussistenti gli elementi costitutivi del reato diincendio, in assenza di elementi indiziari gravi, precisi e concordanti e haerroneamente omesso di riqualificare il fatto ai sensi dell’art. — _Corte di Cassazione — penale, sez. 1, n. 34425/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 423 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 28443/2026, Corte di Cassazione — penale, sez. 1, n. 38615/2026, Corte costituzionale, n. 5/2026, Corte di Cassazione — penale, sez. 7, n. 34828/2026, Corte costituzionale, n. 5/2026, Corte di Cassazione — penale, sez. 7, n. 39690/2026.
 
 ## Fonti con versione
 - art. 422 c.p. (Strage) — testo vigente, aggiornamento archivio n.d., versione `924e4a2e1bc327d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art422
@@ -85,12 +87,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 1, n. 28443/2026 (testo integrale) — versione `b937b6b9c25cdc76` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128443S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 29601/2025 (testo integrale) — versione `226450a01b8b3737` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025529601S&rows=1&wt=json
 - Corte costituzionale, n. 2/2025 (testo integrale) — versione `cc1:360cb49395c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/2
 - Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
 - Corte costituzionale, n. 22/2022 (testo integrale) — versione `cc1:39fd4f241057` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/22
-- Corte di Cassazione — penale, sez. 1, n. 38615/2026 (testo integrale) — versione `093ff0e2f979a401` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138615S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 35470/2026 (testo integrale) — versione `e9b00dc0d98e7b6a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026135470S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 34425/2026 (testo integrale) — versione `aca906b47e9b61bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134425S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|212/2024, pronuncia:Corte di Cassazione — penale|34425/2026, pronuncia:Corte di Cassazione — penale|35470/2026, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte di Cassazione — penale|28443/2026, pronuncia:Corte di Cassazione — penale|38615/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|212/2024
+- r5 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

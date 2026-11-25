@@ -1,6 +1,6 @@
 # Querela di falso
 
-- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
-- Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. 173 Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. 173. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. 173 Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Sulla querela di falso pronuncia il tribunale in composizione monocratica. 173 Il giudice può trattenere la causa in decisione sulla querela indipendentemente dal merito. — _art. 225 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -41,11 +41,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Passando all’esame dei motivi del ricorso, il primo di essi è rubricatocome segue: nullità della sentenza per violazione dell’art. 221 c.p.c. inrelazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 25658/2026_ (passaggio letto nel testo integrale della pronuncia)
-- del 2 ottobre 2013 e lavisura camerale prodotta dall’Agenzia delle Entrate, documenti posti afondamento dell’avviso di accertamento impugnato.2.3 Maria Lecis deduce che, avendo il suo difensore reiteratonell’udienza pubblica l’istanza di interpello prevista dall’art. 222 c.p.c., giàformulata nell’atto introduttivo, la mancata risposta positivadell’Amministrazione avrebbe imposto alla CTR di dichiarare inutilizzabili idocumenti contestati e di fissare una nuova udienza per consentirle diillustrare gli effetti di tale inutilizzabilità sulla domanda di revocazione.La Commissione avrebbe dovuto esaminare il ricorso dopo aver — _Corte di Cassazione — civile, sez. 5, n. 29502/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 137/2020”, per non avere i giudici d’appello invitatol’appellata, ex art. 222 c.p.c., a specificare se intendesse avvalersi o menodell’avviso di ricevimento, oggetto di querela di falso proposta in viasubordinata dall’appellante, relativo alla notifica contenente l’avviso diaccertamento n. — _Corte di Cassazione — civile, sez. 5, n. 24745/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Proprio per tale ragione ilgiudice ha il potere di non autorizzare la presentazione della querela, appuntoper difetto di rilevanza del documento, ai sensi dell’art. 222 c.p.c. sullaquerela di falso, norma con cui il legislatore dispone: “Quando è propostaquerela di falso in corso di causa, il giudice istruttore interpella la parte cheha prodotto il documento se intende valersene in giudizio. — _Corte di Cassazione — civile, sez. L, n. 20134/2026_ (passaggio letto nel testo integrale della pronuncia)
 - dall'interpello della parteche ha prodotto il documento impugnato di falso per sapere se dellostesso intenda, o meno avvalersi, ai fini delle determinazioniconseguenziali del giudice contemplate nella seconda parte di tale articoloe dell'eventuale successiva redazione del verbale di deposito deldocumento impugnato di falso dell'art. 223 c.p.c.;che quando nel giudizio di legittimità è stata disposta la trattazione incamera di consiglio ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 12254/2026_ (passaggio letto nel testo integrale della pronuncia)
-- con riguardoall’art. 225 cod. proc. civ. – Art. — _Corte di Cassazione — civile, sez. 2, n. 11837/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3”.In particolare, viene sottolineato che: -) l’art. 225 cod. proc. civ.,nella sua formulazione applicabile ratione temporis (antecedente allariforma del processo civile di cui al d. — _Corte di Cassazione — civile, sez. 3, n. 10428/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ioni non imputabili al notificante, questi, appreso dell’esito negativo, per conservare gli effetti ricollegati alla richiesta originaria deve riattivare il processo notificatorio con immediatezza e di svolgere con tempestività gli atti necessari al suo completamento, ossia senza superare il limite di tempo pari alla metà dei termini indicati dall’art. 225 c.p.c., salvo circostanze eccezionali di cui sia data prova rigorosa”. — _Corte di Cassazione — civile, sez. U, n. 6474/2026_ (passaggio letto nel testo integrale della pronuncia)
+- lla sottoscrizione apparentemente riconducibile a CACCIATOREGIANLUIGI apposta in calce all’avviso di ricevimento dell’atto spedito conraccomandata il 26/9/2011 relativa all’avviso di ricevimento n.TF9010405997/2008 dell’Agenzia delle Entrate, Direzione Provinciale diSalerno, depositata in originale nel presente giudizio, con gli effetti di cuiagli articoli 226 c.p.c. e 537 c.p.p.». — _Corte di Cassazione — civile, sez. 5, n. 12614/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 24745/2026, Corte di Cassazione — civile, sez. 2, n. 11837/2026, Corte di Cassazione — civile, sez. 1, n. 25713/2025.
 
 ## Fonti con versione
 - art. 221 c.p.c. (Modo di proposizione e contenuto della querela) — testo vigente, aggiornamento archivio n.d., versione `55a4546d7a92e54e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art221
@@ -66,12 +67,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 227 c.p.c. (Esecuzione della sentenza che ha pronunciato sulla querela) — testo vigente, aggiornamento archivio n.d., versione `4de98b6d2ee8b47f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art227
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - Corte di Cassazione — civile, sez. 2, n. 25658/2026 (testo integrale) — versione `8937838e8f44ec72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225658O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29502/2026 (testo integrale) — versione `168c3cc2ee07f783` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529502O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 24745/2026 (testo integrale) — versione `3e4087212fed8546` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524745I&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 20134/2026 (testo integrale) — versione `48380ec4e50d41cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20134O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 12254/2026 (testo integrale) — versione `159d8519dc7fd8d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212254I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 11837/2026 (testo integrale) — versione `6dbfda6253257849` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211837O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 10428/2026 (testo integrale) — versione `0a1bf4d0c62e08be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310428O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 6474/2026 (testo integrale) — versione `ed6da7e99b266e0b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U06474S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 12614/2026 (testo integrale) — versione `13d73acef9fd6d51` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026512614O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|6474/2026, pronuncia:Corte di Cassazione — civile|11837/2026, pronuncia:Corte di Cassazione — civile|29502/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|24745/2026

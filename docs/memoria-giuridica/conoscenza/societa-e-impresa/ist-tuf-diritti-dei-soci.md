@@ -1,7 +1,7 @@
 # Diritti dei soci
 
-- ID: `ist-tuf-diritti-dei-soci` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tuf-diritti-dei-soci` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 125-bis d.lgs. 58/1998 (TUF), art. 125-bis.1 d.lgs. 58/1998 (TUF), art. 125-ter d.lgs. 58/1998 (TUF), art. 125-quater d.lgs. 58/1998 (TUF).
 
@@ -20,7 +20,7 @@
 
 ## Eccezioni e tranelli
 - L'organo di amministrazione può prevedere, con il voto favorevole della maggioranza degli amministratori indipendenti o con l'approvazione del consiglio di sorveglianza, che l'assemblea si svolga esclusivamente mediante mezzi di telecomunicazione ovvero che l'intervento in assemblea e l'esercizio del diritto di voto avvengano esclusivamente per il tramite del rappresentante designato dalla società ai sensi dell'articolo 135-undecies, cui possono essere conferite deleghe o sub-deleghe ai sensi dell'articolo 135-novies, in deroga all'articolo 135-undecies, comma. — _art. 125-bis.1 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Al rappresentante designato in via esclusiva dalla società non si applicano gli articoli 2539, primo comma, del codice civile e 150-bis, comma 2-bis, del T.U. bancario. 133. — _art. 125-bis.1 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Al rappresentante designato in via esclusiva dalla società non si applicano gli articoli 2539, primo comma, del codice civile e 150-bis, comma 2-bis, del T.U. bancario. — _art. 125-bis.1 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Per le società cooperative la misura del capitale è determinata dagli statuti anche in deroga all'articolo 135. — _art. 126-bis d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - La maggiorazione non ha effetto sui diritti, diversi dal voto, spettanti in forza del possesso di determinate aliquote di capitale. — _art. 127-quinquies d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In ogni caso, il diritto di voto maggiorato di cui ai commi 1 e 2 non ha effetto e le azioni attribuiscono un solo voto ai fini dell'assunzione delle delibere assembleari aventi ad oggetto: a) operazioni di fusione che comportino l'esclusione dei titoli dalle negoziazioni sul mercato regolamentato italiano; b) il trasferimento della sede sociale all'estero; c) l'acquisto totalitario su autorizzazione dei soci ai sensi dell'articolo 112-bis; d) le operazioni che comportano l'esclusione dalle negoziazioni delle azioni sul mercato regolamentato italiano, ai sensi dell'articolo 133, comma 1; e) il trasferimento delle negoziazioni delle azioni su un sistema multilaterale di negoziazione, ai sensi dell'articolo 133, comma 1-bis. — _art. 127-quinquies d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,14 +52,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5 (“capitale”) e 19 (“utili sociali ”) dello s tatuto ; - l a finalità perseguita dal deliberato raggruppamento di azioni, come emerge dalla relazione illustrativa del consiglio di amministrazione, redatta ai sensi dell’art. 125 ter del d.l gs. n. 58/1998 e dell ’ art. — _Corte di Cassazione — civile, sez. 1, n. 17131/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 125-bis d.lgs. 58/1998 (TUF) (Avviso di convocazione dell'assemblea) — testo vigente, aggiornamento archivio n.d., versione `07d72eb26a439fb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art125bis
@@ -78,8 +78,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 132 d.lgs. 58/1998 (TUF) (Acquisto di azioni proprie e della società controllante) — testo vigente, aggiornamento archivio n.d., versione `30df611f14f24d61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art132
 - art. 133 d.lgs. 58/1998 (TUF) (Esclusione su richiesta dalle negoziazioni) — testo vigente, aggiornamento archivio n.d., versione `e472c9700cb9b650` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art133
 - art. 134 d.lgs. 58/1998 (TUF) (Aumenti di capitale) — testo vigente, aggiornamento archivio n.d., versione `3340883f20f56ad9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art134
-- Corte di Cassazione — civile, sez. 1, n. 17131/2025 (testo integrale) — versione `11265420a6b34696` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025117131O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17131/2025
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17131/2025

@@ -1,7 +1,7 @@
 # Difetto di giurisdizione, della incompetenza e della litispendenza
 
-- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 c.p.c., art. 38 c.p.c., art. 39 c.p.c., art. 40 c.p.c..
 
@@ -28,7 +28,7 @@
 - Se sono proposte davanti a giudici diversi più cause le quali, per ragione di connessione, possono essere decise in un solo processo , il giudice fissa con ordinanza alle parti un termine perentorio per la riassunzione della causa accessoria davanti al giudice della causa principale, e negli altri casi davanti a quello preventivamente adito. — _art. 40 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Nei giudizi di impugnazione può essere rilevato solo se oggetto di specifico motivo, ma l'attore non può impugnare la sentenza per denunciare il difetto di giurisdizione del giudice da lui adito. 173. — _art. 37 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei giudizi di impugnazione può essere rilevato solo se oggetto di specifico motivo, ma l'attore non può impugnare la sentenza per denunciare il difetto di giurisdizione del giudice da lui adito. — _art. 37 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Il difetto di giurisdizione del giudice ordinario nei confronti della pubblica amministrazione è rilevato, anche d'ufficio, in qualunque stato e grado del processo. — _art. 37 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,11 +50,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 149 del 2022, che ha modificato l'art. 37 c.p.c.subordinando il rilievo del vizio nei gradi successivi alla suaconversione in specifico motivo di gravame ad opera della parteconvenuta in primo grado).Il Tribunale, rigettando nel merito la domanda, aveva dunqueaffermato la propria giurisdizione, sicché sarebbe stato oneredella parte interessata alla declaratoria del difetto di potestasiudicandi p — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3), c.p.c.Con il secondo motivo di ricorso incidentale è dedotta la viola-zione e falsa applicazione dell'art. 37 c.p.c. e dell'art. — _Corte di Cassazione — civile, sez. 1, n. 27960/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 546/1992, formulazione (analoga al “vecchio”art.37 c.p.c.), vigente ratione temporis (ante Novella di cui al d.lgs. — _Corte di Cassazione — civile, sez. U, n. 27528/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 37 del codice di procedura civile promosso dalla Commissione tributaria provinciale di Taranto nel procedimento vertente tra la Calipso s.r.l. — _Corte costituzionale, n. 110/2010_ (passaggio letto nel testo integrale della pronuncia)
-- ituzionalità della norma di legge attributiva della giurisdizione al giudice a quo ed è sollevata da un giudice d’appello – la Commissione tributaria regionale del Veneto – che si è posto d’ufficio il problema della propria giurisdizione, a fronte di una sentenza di primo grado che aveva deciso nel merito il ricorso del contribuente; che, benché l’art. 37 cod. proc. civ. e l’art. — _Corte costituzionale, n. 37/2010_ (passaggio letto nel testo integrale della pronuncia)
-- Ritenuto che la Corte di appello di Genova, sezione controversie di lavoro, con ordinanza del 20 giugno 2008, ha sollevato, in riferimento agli articoli 24 e 113 della Costituzione, questione di legittimità costituzionale dell'art. 37 del codice di procedura civile; che, come il rimettente riferisce, il giudizio a quo ha per oggetto l'opposizione proposta dall'Istituto Tartarini RX s.r.l. — _Corte costituzionale, n. 257/2009_ (passaggio letto nel testo integrale della pronuncia)
+- Posto, allora, che l'art. 38, comma 1, cod. proc. civ. imponeche l'eccezione di incompetenza sia proposta, a pena di decadenza, nellacomparsa di risposta tempestivamente depositata, si conclude nel senso che,nella specie, l'eccezione suddetta era stata irrimediabilmente tardiva ed iltribunale avrebbe dovuto trattenere la causa, senza declinare la propriacompetenza;II) «La violazione, da parte del Trib — _Corte di Cassazione — civile, sez. 1, n. 28023/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ed è per tale ragione che il controllo di un errore siffatto sarebbe ragionevolmente rimesso alla iniziativa di parte nei termini fissati dall'art. 38 cod. proc. civ. Per quanto concerne il giudizio dinanzi al giudice di pace, il rimedio all'erroneità della statuizione sulla competenza è costituito dall'appello al tribunale e, ove detto organo giurisdizionale si pronunci soltanto sulla competenza, la decisione è impugnabile con regolamento necessario. — _Corte costituzionale, n. 92/2026_ (passaggio letto nel testo integrale della pronuncia)
+- A differenza del regolamento d'ufficio, quello volontario costituisce, però, un mezzo di impugnazione e può investire sia l'ordinanza che pronuncia unicamente sulla competenza - oltre che sulla litispendenza e sulla continenza (art. 39 cod. proc. civ.) - sia la sentenza o l'ordinanza che decide anche nel merito. — _Corte costituzionale, n. 92/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ.", aggiungendo peraltro che, nonostante tale rilevata identità sostanziale di contenuti tra le due cause, "stante la diversitadei provvedimenti e delle cause che in essi trovano il loro riferimento", non appare possibile "fare ricorso agli istituti della litispendenza o della continenza (art. 39 c.p.c.), o della riunione (art. — _Corte costituzionale, n. 361/2002_ (passaggio letto nel testo integrale della pronuncia)
+- 3, c.p.c., della violazione dell’art.40 c.p.c., con riferimento al simultaneus processus, per avere laCorte distrettuale dichiarato l’inammissibilità della domanda dirisoluzione per inadempimento, con le connesse pretese restitutorie e risarcitorie; nonostante la con — _Corte di Cassazione — civile, sez. 2, n. 29087/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27960/2026, Corte di Cassazione — civile, sez. U, n. 27528/2026, Corte costituzionale, n. 110/2010, Corte costituzionale, n. 37/2010, Corte costituzionale, n. 257/2009, Corte di Cassazione — civile, sez. 3, n. 28249/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 21012/2026, Corte di Cassazione — civile, sez. U, n. 22195/2026.
 
 ## Fonti con versione
@@ -78,13 +79,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. U, n. 18718/2024 (testo integrale) — versione `1ee1010886166f13` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U18718O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 33240/2025 (testo integrale) — versione `02d40a5021ad0cc5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025233240S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27960/2026 (testo integrale) — versione `7ce2a8e73c3fecf5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127960O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 27528/2026 (testo integrale) — versione `ccbe14381cf83844` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27528O&rows=1&wt=json
-- Corte costituzionale, n. 110/2010 (testo integrale) — versione `cc1:f9c800b47ef8` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/110
-- Corte costituzionale, n. 37/2010 (testo integrale) — versione `cc1:e581173fdfc6` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/37
-- Corte costituzionale, n. 257/2009 (testo integrale) — versione `cc1:61418e176895` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/257
+- Corte di Cassazione — civile, sez. 1, n. 28023/2026 (testo integrale) — versione `41bb68a29ef32843` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128023O&rows=1&wt=json
+- Corte costituzionale, n. 92/2026 (testo integrale) — versione `cc1:98897e67ceda` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/92
+- Corte costituzionale, n. 361/2002 (testo integrale) — versione `cc1:c8499a311c2f` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/361
+- Corte di Cassazione — civile, sez. 2, n. 29087/2026 (testo integrale) — versione `9c369123d8e4f4d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229087O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:44 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|36734/2022, pronuncia:Corte di Cassazione — civile|38737/2021
+- r4 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|361/2002, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte costituzionale|110/2010, pronuncia:Corte costituzionale|257/2009, pronuncia:Corte costituzionale|37/2010, pronuncia:Corte di Cassazione — civile|27528/2026, pronuncia:Corte di Cassazione — civile|27960
+- r5 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|28134/2026

@@ -1,7 +1,7 @@
 # Simulazione
 
-- ID: `ist-cc-simulazione` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-simulazione` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1414 c.c., art. 1415 c.c., art. 1416 c.c., art. 1417 c.c..
 
@@ -44,10 +44,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - cit., laddove venga accertato che tutti o parte dei beni sonostati fittiziamente intestati o trasferiti a terzi, il giudice con il provvedimento che dispone laconfisca dichiara la nullità dei relativi atti di disposizione, previsione che - contrariamente aquanto stabilito dall'art. 1414 cod. civ. in tema di inefficacia del contratto simulato fra le parti -configura, nel caso di confisca di prevenzione, l'interposizione fittizia come contratto contralegem, in quanto teso a frustrare la funzione preventiva della confisca volta a ripristinare laeffettiva "legalità" del patrimonio del proposto il quale, in forza della sua pericolosità sociale, — _Corte di Cassazione — penale, sez. 2, n. 39661/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2929-bis c.c.) odell’azione di simulazione ex art. 1414 c.c., che sono per l’appuntodirette, rispettivamente, a rendere inefficace o a caducare l’attocostitutivo; sicché, se l’atto costitutivo viene revocato o dichiaratosimulato, il bene rientra nella piena ed esclusiva disponibilità deldebitore e può essere pignorato per l’intero diritto di proprietà.Ove non ricorra una simile ipotesi di simulazione o di f — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo la ricorrente denuncia violazione e/o falsaapplicazione dell’art. 1414 cod. civ., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 24413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 13 secondo comma) il diritto del conduttore a ripetere le somme versate in eccedenza rispetto al canone del contratto registrato”; che il giudice a quo, dopo aver descritto la fattispecie al suo esame, qualificandola come una ipotesi di simulazione relativa, reputa inapplicabile la disciplina dell'art. 1414 del codice civile, in quanto l'art. — _Corte costituzionale, n. 242/2004_ (passaggio letto nel testo integrale della pronuncia)
 - 164 del codice civile, ponendo un divieto assoluto, nei confronti dei terzi, di provare la simulazione delle convenzioni matrimoniali, nonostante che da queste abbiano risentito un danno, pone una deroga al principio generale sancito dall'art. 1414 c.c.. — _Corte costituzionale, n. 188/1970_ (massima: fatti e motivazione della decisione non letti)
 - isione dello stesso), senza anche far valere la lesione del suo diritto,non propone nemmeno per implicito una domanda di riduzione delladonazione per lesione di legittima, ma si limita a subentrare nellaposizione del de cuius, traendo un vantaggio dalla stessa qualità dicoerede, rispetto alla quale non può beneficiare delle condizionipreviste dall'art. 1415 c.c.; in questo caso, infatti, egli propone lastessa azione che sarebbe spettata al de cuius, il quale ben avrebbe potuto, in vita, far valere la simulazione del contratto (così, in terminipoi ripresi dalle pronunzie già cita — _Corte di Cassazione — civile, sez. 2, n. 28232/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Dal legislatore, invero, è di regola accordata ai terzi la massima tutela in caso di simulazione (art. 1417 cod. civ.) e sia pure come ultima ratio è agli stessi riconosciuto il diritto di agire per il risarcimento dei danni ingiusti (art. — _Corte costituzionale, n. 188/1970_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
 - Corte costituzionale, n. 188/1970: disponibile solo la massima; fatti e motivazione non letti.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24413/2026, Corte costituzionale, n. 242/2004, Corte di Cassazione — civile, sez. 2, n. 23455/2026, Corte di Cassazione — civile, sez. 1, n. 22586/2026, Corte di Cassazione — civile, sez. 3, n. 23236/2026, Corte di Cassazione — civile, sez. 3, n. 16168/2026.
 
 ## Fonti con versione
 - art. 1414 c.c. (Effetti della simulazione tra le parti) — testo vigente, aggiornamento archivio n.d., versione `0b03c36459e5c05c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1414
@@ -73,9 +73,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 2, n. 28232/2026 (testo integrale) — versione `a33e7717027c262d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228232O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 39661/2026 (testo integrale) — versione `70e20657619285d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239661S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24413/2026 (testo integrale) — versione `34a7b0dcc4c4335c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224413O&rows=1&wt=json
-- Corte costituzionale, n. 242/2004 (testo integrale) — versione `cc1:17cdf94c686d` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/242
 - Corte costituzionale, n. 188/1970 (massima) — versione `27f2144d28e1cef2` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/188
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22586/2026, pronuncia:Corte di Cassazione — civile|23455/2026, pronuncia:Corte costituzionale|242/2004, pronuncia:Corte di Cassazione — civile|24413/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22586/2026, pronuncia:Corte di Cassazione — civile|23455/2026

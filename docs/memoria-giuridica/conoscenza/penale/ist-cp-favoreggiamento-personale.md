@@ -1,7 +1,7 @@
 # Favoreggiamento personale
 
-- ID: `ist-cp-favoreggiamento-personale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-favoreggiamento-personale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 378 c.p..
 
@@ -40,11 +40,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Violazione dell’art. 378 cod. pen., con riferimento alla mancataderubricazione dei fatti oggetto di contestazione a titolo di favoreggiamento,tenuto conto della episodicità delle condotte provvisoriamente contestate e dellaomessa indicazione del loro momento iniziale.3. — _Corte di Cassazione — penale, sez. 2, n. 40436/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Proprio la stabilità del contributo del Masotti e laconsapevolezza del suo inserimento in un contesto associativo hanno infattiportato la sentenza impugnata ad escludere il meno grave reato ex art. 378 cod.pen., che è caratterizzato, al contrario, da un episodico sostegno prestato neiconfronti di uno o più affiliati e non accompagnato dall’affectio societatis (Sez. — _Corte di Cassazione — penale, sez. 5, n. 40465/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Si lamenta, inoltre,l’omessa pronuncia sulla richiesta subordinata di riqualificazione del fatto ai sensidell’art. 378 cod. pen. per avere il ricorrente riferito al fratello la presenza dellearmi.2.3.3. — _Corte di Cassazione — penale, sez. 2, n. 40159/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 328, primo comma, del codice penale), per non aver dato corso alle richieste di cooperazione rivolte all'Italia dalla Corte penale internazionale; favoreggiamento personale (art. 378 cod. pen.), per avere concordato l'emissione del decreto di espulsione di Osama Almasri ed il successivo trasferimento in Libia mediante un volo della Compagnia Aeronautica Italiana (CAI) spa; nonché - con riferimento ai soli Ministro Piantedosi e sottosegretario Mantovano - peculato (art. — _Corte costituzionale, n. 190/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 328, primo comma, del codice penale), per non aver dato corso alle richieste di cooperazione rivolte all'Italia dalla Corte penale internazionale; di favoreggiamento personale (art. 378 cod. pen.), per avere concordato l'emissione del decreto di espulsione di Osama Almasri ed il successivo trasferimento in Libia mediante un volo della Compagnia Aeronautica Italiana spa; e di peculato (art. — _Corte costituzionale, n. 122/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La sproporzione del trattamento sanzionatorio in questione emergerebbe anche confrontando la fattispecie di cui si tratta con l'ipotesi "generale" del favoreggiamento, di cui all'art. 378 cod. pen., punita con la reclusione fino a quattro anni, pena significativamente meno elevata rispetto a quella prevista per il favoreggiamento della prostituzione, nonostante, secondo il giudice a quo, si tratti di «una condotta dotata di un disvalore sicuramente superiore a quello proprio» di quest'ultimo reato. — _Corte costituzionale, n. 34/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 40465/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte costituzionale, n. 34/2026.
 
 ## Fonti con versione
 - art. 378 c.p. (Favoreggiamento personale) — testo vigente, aggiornamento archivio n.d., versione `c1125158bcf54a68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art378
@@ -61,11 +59,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 2, n. 40436/2026 (testo integrale) — versione `b9e1f2f5be477a23` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240436S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40465/2026 (testo integrale) — versione `462055fb49206eb8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540465S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 40159/2026 (testo integrale) — versione `ef4d3be0ad4361c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240159S&rows=1&wt=json
 - Corte costituzionale, n. 190/2026 (testo integrale) — versione `cc1:b6b03eccd47c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/190
 - Corte costituzionale, n. 122/2026 (testo integrale) — versione `cc1:60deb089a9a4` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/122
-- Corte costituzionale, n. 34/2026 (testo integrale) — versione `cc1:93e4ff75c66a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/34
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|34/2026, pronuncia:Corte di Cassazione — penale|40159/2026, pronuncia:Corte di Cassazione — penale|40465/2026

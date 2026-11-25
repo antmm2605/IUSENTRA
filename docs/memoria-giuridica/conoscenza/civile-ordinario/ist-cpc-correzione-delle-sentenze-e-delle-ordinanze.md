@@ -1,6 +1,6 @@
 # Correzione delle sentenze e delle ordinanze
 
-- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.c., art. 288 c.p.c., art. 289 c.p.c..
@@ -40,11 +40,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 4, c.p.c., la nullità dell’ordinanza impugnata per violazionedell’art. 287 c.p.c., essendosi fatto ricorso alla procedura di correzionemateriale al di fuori dei presupposti che la legittimano, cioè per sostituirecompletamente la parte motiva e il dispositivo del precedenteprovvedimento, così conferendo a quest’ultimo un contenuto concettualecompletamente diverso.2. — _Corte di Cassazione — civile, sez. 5, n. 29041/2026_ (passaggio letto nel testo integrale della pronuncia)
-- tà cooperativa e i due Ministeri terzi chiamatiresistono con rispettivi controricorsi.Il Fondosviluppo e l’Ortofrutticola hanno depositato memorie. RAGIONI DELLA DECISIONE1) Primo motivo di impugnazione: “Violazione dell’art. 287 c.p.c. edell’art. — _Corte di Cassazione — civile, sez. 1, n. 27915/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 287 del codice di procedura civile promosso con ordinanza del 20 gennaio 2004 dal Tribunale di L'Aquila nel procedimento civile vertente tra Di Simone Carlo e De Nuntiis Andrea ed altro, iscritta al n. — _Corte costituzionale, n. 335/2004_ (passaggio letto nel testo integrale della pronuncia)
-- Rileva infine il giudice rimettente che l'irragionevolezza della previsione contenuta nella norma censurata sarebbe avvalorata dal fatto che nel giudizio di merito l'istituto della correzione di errori materiali non risulta essere sottoposto ad alcun termine, come si evince dall'art. 287 del codice di procedura civile. — _Corte costituzionale, n. 119/1996_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 287 del codice di procedura civile, promosso con ordinanza emessa il 5 luglio 1993 dal Presidente del Tribunale di Firenze sul ricorso proposto dalla Backs Records Ltd contro la S.r.l. — _Corte costituzionale, n. 393/1994_ (passaggio letto nel testo integrale della pronuncia)
 - Ancora: il secondo comma dell'art. 288 cod. proc. civ. prevede l'annotazione della correzione sull'originale del provvedimento corretto, e tale formalità ha un senso solo in quanto riferita a un'ordinanza (o a un decreto) adottata dallo stesso ufficio che ha emesso il provvedimento annotando, laddove la decisione del giudice d'appello, quand'anche si limiti a disporre la correzione dell'errore materia — _Corte costituzionale, n. 335/2004_ (passaggio letto nel testo integrale della pronuncia)
+- vento interruttivo relativo a una delle parti delle causeconnesse opera solo in riferimento al procedimento di cui è parte ilsoggetto colpito dall'evento; ne consegue che per il prosieguo dellacontroversia… non colpita dall'evento interruttivo, la parte interessatadeve proporre tempestiva istanza di riassunzione (analogamente a quantoprevisto dall'art. 289 c.p.c.) in difetto verificandosi l'estinzione delgiudizio» (Cass. — _Corte di Cassazione — civile, sez. 1, n. 21778/2026_ (passaggio letto nel testo integrale della pronuncia)
+- bunale Civile di Roma sottolineando che tale statuizionenon poteva essere emessa dal momento che il Collegio del tribunale capitolinodoveva limitarsi a concedere un termine per riassumere il giudizio innanzi allaCorte capitolina ove era stato, peraltro, originariamente intestato l’atto diappello; (ii) ha depositato, in data 20/01/25, un’istanza ex art. 289 c.p.c.innanzi al Tribunale Civile di Roma al fine di fare emendare la statuizione diinammissibilità del tribunale capitolino con una ordinanza in forza della qualepoter riassumere il reclamo innanzi alla Corte di appello di Roma.3.2 Il Tribunale di Roma con ordinanza del 24/02/25 ha acclarato che non eranecessario richiedere un provvedimento integrativo — _Corte di Cassazione — civile, sez. 1, n. 20174/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte costituzionale, n. 119/1996, Corte di Cassazione — civile, sez. 2, n. 24723/2026, Corte costituzionale, n. 185/2023.
 
 ## Fonti con versione
 - art. 287 c.p.c. (Casi di correzione) — testo vigente, aggiornamento archivio n.d., versione `6c540a792a49dc0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art287
@@ -59,10 +60,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 289 c.p.c. (Integrazione dei provvedimenti istruttori) — testo vigente, aggiornamento archivio n.d., versione `3c54b5eb6865c319` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art289
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - Corte di Cassazione — civile, sez. 5, n. 29041/2026 (testo integrale) — versione `5303ea789fd8045e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529041O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27915/2026 (testo integrale) — versione `81bd64d93152f9dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127915O&rows=1&wt=json
 - Corte costituzionale, n. 335/2004 (testo integrale) — versione `cc1:c5cb32ff2b3e` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/335
-- Corte costituzionale, n. 119/1996 (testo integrale) — versione `cc1:f7988032f112` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/119
 - Corte costituzionale, n. 393/1994 (testo integrale) — versione `cc1:fa6919704c4d` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/393
+- Corte di Cassazione — civile, sez. 1, n. 21778/2026 (testo integrale) — versione `2ce2bd507a964990` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121778O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 20174/2026 (testo integrale) — versione `73ac863c65869f92` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120174O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20174/2026, pronuncia:Corte di Cassazione — civile|21778/2026, pronuncia:Corte costituzionale|119/1996, pronuncia:Corte di Cassazione — civile|27915/2026

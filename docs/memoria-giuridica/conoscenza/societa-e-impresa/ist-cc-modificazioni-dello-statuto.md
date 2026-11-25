@@ -1,6 +1,6 @@
 # Modificazioni dello statuto
 
-- ID: `ist-cc-modificazioni-dello-statuto` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-modificazioni-dello-statuto` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2436 c.c., art. 2437 c.c., art. 2437-bis c.c., art. 2437-ter c.c..
@@ -52,9 +52,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - il 3 maggio 2021 e la nominaera stata iscritta nel registro delle imprese solo il 27 maggio 2021, dunquesuccessivamente alla proposizione della querela, dovendosi considerare che, amente dell’art. 2436 cod. civ., la deliberazione della modifica statutaria nonproduceva effetti se non dopo l’iscrizione nel registro delle imprese.Assumeva che la Corte territoriale erroneamente aveva ritenuto il reatoperseguibile d’ufficio, considerando sussistente la circostanza aggravante di cuiall’art. — _Corte di Cassazione — penale, sez. 2, n. 26323/2026_ (passaggio letto nel testo integrale della pronuncia)
 - b); il terzo comma aggiunge che detta decisione o deliberazione deve risultare da verbale notarile ed essere iscritta nel registro delle imprese a norma dell’art. 2436 c.c. (dettato per la deliberazione della modifica dello statuto della società). — _Corte di Cassazione — civile, sez. 1, n. 2819/2026_ (passaggio letto nel testo integrale della pronuncia)
 - luogo, il motivo è inammissibile anche alla luce delrilievo dell’applicabilità di giudicato esterno nella sentenza impugnata,senza che sul punto sia stata proposta specifica impugnazione.Afferma la Corte d’Appello: “Non può ritenersi sussistere, pertanto,alcuna modifica sostanziale dell'oggetto sociale che giustifichi il recesso aisensi di cui all'articolo 2437 c.c., specie se si considera che è passata ingiudicato la sentenza del Tribunale di Treviso numero. — _Corte di Cassazione — civile, sez. 1, n. 21939/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In secondo luogo, ed in un’ ottica meno formale, il recesso esercitato dalle convenute, socie di Premafin, doveva considerarsi comunque illegittimo, come evincibile dal dettato dell’art. 2437 cod. civ., che attribuisce il diritto di recesso “ai soci che non hanno concorso alle deliberazioni….”, mentre, al contrario, Giulia Ligresti, CanoeSecurities s.a., Hike Securities s.a. — _Corte di Cassazione — civile, sez. 1, n. 30133/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 12, per la quale l’atto con cui il socio dissenzienteesercita il diritto di recesso a norma dell'art. 2437 c.c. ha natura di attounilaterale recettizio; Cass. — _Corte di Cassazione — civile, sez. 1, n. 15087/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Nel comma 1-bis si precisa poi che il contenuto della suddetta clausola è individuato con decreto del Ministro del tesoro di concerto con altri due Ministri e, nel comma 2, si riconosce ai soci dissenzienti dalle deliberazioni che introducono i poteri speciali di cui al comma 1, lettera c), il diritto di recesso ai sensi dell'art. 2437 cod. civ; mentre il comma 3 dispone in ordine all'estensione della sfera di società cui si applicano le disposizioni dello stesso articolo. — _Corte costituzionale, n. 29/1997_ (passaggio letto nel testo integrale della pronuncia)
+- Non è, al riguardo, fuor di luogo rilevare che, in sostanza, quel sistema non è nuovo nella nostra legislazione in quanto risulta già adottato dall'art. 2437 del Codice civile del 1942, che, disciplinando l'esercizio del diritto di recesso da parte dei soci, contempla le due ipotesi di società con azioni quotate in borsa e società con azioni non quotate, disponendo, per questa seconda ipotesi, che al socio recedente compete il rimborso delle proprie azioni, in proporzione al patrimonio sociale risultante dal bilancio de — _Corte costituzionale, n. 115/1969_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30133/2025, Corte di Cassazione — civile, sez. 1, n. 5951/2026, Corte di Cassazione — civile, sez. 1, n. 15087/2025, Corte di Cassazione — civile, sez. 2, n. 10931/2024, Corte di Cassazione — civile, sez. 1, n. 18260/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 506/1988.
 
 ## Fonti con versione
@@ -85,9 +86,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 2, n. 26323/2026 (testo integrale) — versione `118d611c3a8d9515` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026226323S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 2819/2026 (testo integrale) — versione `f8069ee7e02c004a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026102819S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 21939/2026 (testo integrale) — versione `052b498cb5462e4f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121939O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 30133/2025 (testo integrale) — versione `578938a48182aea7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130133S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 15087/2025 (testo integrale) — versione `edc325ddc6642b8b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025115087S&rows=1&wt=json
 - Corte costituzionale, n. 29/1997 (testo integrale) — versione `cc1:f96230b8e609` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/29
+- Corte costituzionale, n. 115/1969 (testo integrale) — versione `cc1:efd16ca5b16e` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/115
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte di Cassazione — civile|30133/2025

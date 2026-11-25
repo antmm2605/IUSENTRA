@@ -1,7 +1,7 @@
 # Parere legale scritto
 
-- ID: `ist-parere` · materia: stragiudiziale · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-parere` · materia: stragiudiziale · revisione 5 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** parere scritto: quesito, fatti, norme e giurisprudenza, soluzione, rischi e alternative.
 
@@ -41,14 +41,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1578 edell’art. 2 comma 3 L.247/2012, nonché dell’art. — _Corte di Cassazione — civile, sez. 2, n. 11046/2026_ (passaggio letto nel testo integrale della pronuncia)
-- giudizio a quo in quanto la verifica in ordine alla legittimità dell'iscrizione all'albo - che legittima la professione forense - di un soggetto partecipato da un socio non professionista risponderebbe certamente a un interesse generale, posto che l'attività forense ha la funzione «di garantire al cittadino l'effettività della tutela dei diritti» (art. 2, comma 2, della legge n. 247 del 2012) e, conseguentemente, tale attività è soggetta a particolari requisiti ed al rispetto delle regole deontologiche forensi. — _Corte costituzionale, n. 138/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «str_parere»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 11046/2026, Corte costituzionale, n. 138/2026.
 
 ## Fonti con versione
 - art. 2 l. 247/2012 (Disciplina della professione di avvocato) — testo vigente, aggiornamento archivio n.d., versione `0a136cca59160c0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-12-31;247~art2
@@ -57,11 +57,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 11046/2026 (testo integrale) — versione `bccd4ae364613b8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211046O&rows=1&wt=json
-- Corte costituzionale, n. 138/2026 (testo integrale) — versione `cc1:088d05206190` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/138
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|138/2026, pronuncia:Corte di Cassazione — civile|11046/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|138/2026, pronuncia:Corte di Cassazione — civile|11046/2026

@@ -1,6 +1,6 @@
 # Obbligazioni pecuniarie
 
-- ID: `ist-cc-obbligazioni-pecuniarie` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-obbligazioni-pecuniarie` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1277 c.c., art. 1278 c.c., art. 1279 c.c., art. 1280 c.c..
@@ -49,9 +49,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - In tema di obbligazionepecuniaria il dovere di prestazione integra il pagamento con moneta aventecorso legale (art. 1277 c.c.), ma si ammettono anche altri mezzi equivalenti,come l’assegno circolare (Cass. — _Corte di Cassazione — civile, sez. L, n. 20139/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Una volta determinato con questo sistema, il canone enfiteutico sarebbe divenuto un debito di valuta che, in base al principio nominalistico (art. 1277 cod. civ.), esclude la possibilità di rivalutazione monetaria della somma dovuta. — _Corte costituzionale, n. 143/1997_ (passaggio letto nel testo integrale della pronuncia)
 - Poiché il canone enfiteutico - una volta determinato col sistema sopra rammentato, del quale il giudice remittente non contesta la legittimità - è un debito di valuta, il detto principio si lega col principio nominalistico (art. 1277 cod.civ.), che esclude la possibilità di rivalutazione monetaria della somma dovuta. — _Corte costituzionale, n. 441/1991_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 1277 del codice civile, promosso con ordinanza emessa il 14 aprile 1988 dal Pretore di Roma nel procedimento civile vertente tra la Soc. — _Corte costituzionale, n. 513/1989_ (passaggio letto nel testo integrale della pronuncia)
 - 688 del 1985, richiede che, percontratto, sia stabilita la retribuzione in franchi svizzeri , ai sensi e per gli effetti dell’art. 1278 cod.civ.; pertanto «i dipendenti retribuiti in franchi svizzeri» sono i lavoratori n ei cui confronti il datore di lavoro ha assunto , in base all’ accordo di disciplina del rapporto, il debito di valuta ( id est: l’obbligazione retributiva) in franchi svizzeri; 25.per quanto innanzi, il ricorso va accolto e la sentenza impugnata cassata; la causa va rinvi — _Corte di Cassazione — civile, sez. L, n. 15799/2023_ (passaggio letto nel testo integrale della pronuncia)
 - iamento in moneta estera può avvenirecon due modalità: a) la prima modalità è prevedere che l’indebitamento venga direttamente denominato ed erogato nella valuta estera (ad es., il concedente acquista l’immobile in franchi, e lo dà in locazione finanziaria all’utilizzatore, che avrà facoltàdi pagare in franchi o in euro, secondo la previsione dell’art. 1278 c.c.); b) la seconda modalità è esprimere sia la provvista erogata dal concedente, sia le rate dovute dall’utilizzatore in valuta domestica, ma agganciarne il valoreal rapporto di cambio con una valuta estera. — _Corte di Cassazione — civile, sez. U, n. 5657/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Questi, infatti, essendo interessi corrispettivi, ex art. 1281 cod. civ., decorrono dal momento in cui l'obbligazione assume il carattere di liquidità e non sono quindi dovuti dalla data di formulazione della riserva, che "si esaurisce nella quantificazione di una pretesa di integrazione del corrispettivo e non implica un immediato soddisfacimento, ma resta soggetta, ad un successivo procedimento di verifica", ma vanno — _Corte di Cassazione — penale, sez. 6, n. 14647/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 513/1989, Corte di Cassazione — civile, sez. 2, n. 37734/2021, Corte costituzionale, n. 256/1999, Corte di Cassazione — civile, sez. 5, n. 27979/2026, Corte costituzionale, n. 146/2012, Corte costituzionale, n. 254/2008.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 29225/2026.
 
 ## Fonti con versione
@@ -78,9 +79,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. L, n. 20139/2026 (testo integrale) — versione `6d5eba9c37c47ae0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20139O&rows=1&wt=json
 - Corte costituzionale, n. 143/1997 (testo integrale) — versione `cc1:28037587d083` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/143
 - Corte costituzionale, n. 441/1991 (testo integrale) — versione `cc1:a384205a2d58` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/441
-- Corte costituzionale, n. 513/1989 (testo integrale) — versione `cc1:e326b5aea5de` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/513
 - Corte di Cassazione — civile, sez. L, n. 15799/2023 (testo integrale) — versione `f6476911a1646fcf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023L15799O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 5657/2023 (testo integrale) — versione `d0efd0bbd0d5225a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U05657S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 14647/2023 (testo integrale) — versione `20f0fdb0446c9552` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023614647S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|14647/2023, pronuncia:Corte costituzionale|513/1989

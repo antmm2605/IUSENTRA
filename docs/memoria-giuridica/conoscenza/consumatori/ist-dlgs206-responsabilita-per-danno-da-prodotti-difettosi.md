@@ -1,7 +1,7 @@
 # Responsabilità per danno da prodotti difettosi
 
-- ID: `ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi` · materia: consumatori · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 114 d.lgs. 206/2005 (codice del consumo), art. 115 d.lgs. 206/2005 (codice del consumo), art. 116 d.lgs. 206/2005 (codice del consumo), art. 117 d.lgs. 206/2005 (codice del consumo).
 
@@ -52,8 +52,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e mail di contestazione del 12 febbraio 2018, del 7 marzo2018 e, a mezzo p.e.c., del 3 ottobre 2018; infine, il pagamento di euro702,84 in data 3 ottobre 2018 da parte del ricorrente non poteva esserericondotto alla suddetta vendita.Il secondo motivo è rubricato come segue: violazione e/o falsaapplicazione di norma di diritto e in particolare dell’art. 116 c.p.c., 128 deld.lgs. n. 206/2005 e 2697 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 10100/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ra nota all’attrice, datoche le aveva consegnato i documenti contenenti i dati di identificazione del produttore.Il Tribunale di Foggia dichiarava inammissibile la domanda, permancanza di una delle condizioni dell’azione, ex art. 116 d.lgs. n.206/2005.1.1. — _Corte di Cassazione — civile, sez. 3, n. 9001/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Quindi, bisogna considerare che l’art. 117 co.1 d.lgs. 206/2005 definisce il prodotto difettoso “quando non offre la sicurezza che ci si può legittimamente attendere” e che i l successivo art. — _Corte di Cassazione — civile, sez. 2, n. 3716/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -62,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 10100/2026, Corte di Cassazione — civile, sez. 3, n. 9001/2026.
 
 ## Fonti con versione
 - art. 114 d.lgs. 206/2005 (codice del consumo) (Responsabilità del produttore) — testo vigente, aggiornamento archivio n.d., versione `38893e6deca2b4a6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art114
@@ -83,9 +82,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 10100/2026 (testo integrale) — versione `69b77b59dd13fcea` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026210100O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9001/2026 (testo integrale) — versione `d6a2625d5e686487` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309001O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 3716/2024 (testo integrale) — versione `3637418d4cd04f02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024203716S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10100/2026, pronuncia:Corte di Cassazione — civile|9001/2026

@@ -1,7 +1,7 @@
 # Regime patrimoniale della famiglia: disposizioni generali
 
-- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 159 c.c., art. 160 c.c., art. 161 c.c., art. 162 c.c..
 
@@ -40,12 +40,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - non avrebbe né allegato, né dimostrato che il fondo patrimoniale era effettivamente di pregiudizio alle ragioni creditorie anche sulla base degli elementi di fatto previsti dall’art. 162 cod. civ. Al riguardo, la sentenza impugnata non si discosta dal consolidato orientamento di questa Corte. — _Corte di Cassazione — civile, sez. 3, n. 9355/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 943 del 1978 e dell’art. 159 Codice Civile svizzero, nellaparte in cui la sentenza impugnata, anche alla luce della copiosadocumentazione prodotta, non avrebbe considerato che la ricorrente harelazioni personali ed economiche più strette in Svizzera, essendo dinazionalità svizzera sin dalla nascita e separata dal marito italiano, secondole previsioni del codice civile svizzero che non rich — _Corte di Cassazione — civile, sez. 5, n. 15273/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to oggetto di specifica doglianza, la sentenza impugnataafferma: «non è in contestazione che la Recine fosse comproprietariadel bene, per averlo il coniuge acquistato in regime di comunione deibeni».Pertanto, al fine di infirmare tale decisione, inerente a unpresupposto della domanda formulata nei suoi confronti fondato sullapresunzione di cui all’art. 159 c.c., il ricorrente avrebbe dovutoallegare e provare quando la circostanza era stata da lui contestata;in mancanza di tale essenziale adempimento, il motivo va ritenutoinammissibile per difetto di autosufficienza.8. — _Corte di Cassazione — civile, sez. 2, n. 10010/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2729 del codice civile - da cui dovrebbe desumersi una simile presunzione, se si esclude il riferimento all'esistenza nell'ordinamento di un'asserita "scelta di presumere la comunione come regime ordinario, statuendo la necessità dell'espressa volontà contraria" probabilmente desunta dall'art. 159 cod. civ.. — _Corte costituzionale, n. 436/2001_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto degli artt. 159 del codice civile e 246 del codice di procedura civile promosso con ordinanza emessa il 2 giugno 1994 dal Pretore di Torino nel procedimento civile vertente tra Addotta Agostino e Albanesi Ottorino ed altra, iscritta al n. — _Corte costituzionale, n. 62/1995_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto dell'art. 159 del codice civile e dell'art. — _Corte costituzionale, n. 464/1989_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione agli artt. 160 c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 1898/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto degli artt. 162, ultimo comma, 2647 e 2915 del codice civile promosso con ordinanza emessa il 20 luglio 1994 dal Tribunale di Genova nel procedimento civile vertente tra De Maestri Roberto ed altra e la Banca Carige s.p.a., iscritta al n. — _Corte costituzionale, n. 111/1995_ (passaggio letto nel testo integrale della pronuncia)
+- Il giudice remittente specifica inoltre di "avere accertato, previa acquisizione di certificato anagrafico, che il matrimonio era avvenuto circa ventuno anni prima, che i coniugi non avevano operato la scelta ex art. 162 c.c., per cui eventuali attribuzioni patrimoniali, relative al risarcimento del danno, oggetto del giudizio, avrebbero inciso sul patrimonio comune ex lege"; aggiungendo che l'autovettura era stata acquistata circa cinque anni addietro. — _Corte costituzionale, n. 62/1995_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 162, terzo comma, del codice civile, nel testo vigente prima della legge 10 aprile 1981, n. — _Corte costituzionale, n. 385/1988_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 15273/2026, Corte di Cassazione — civile, sez. 2, n. 10010/2026, Corte di Cassazione — civile, sez. L, n. 1898/2026, Corte di Cassazione — civile, sez. 3, n. 14562/2026, Corte di Cassazione — civile, sez. 3, n. 29488/2024.
 
 ## Fonti con versione
 - art. 159 c.c. (Del regime patrimoniale legale tra i coniugi) — testo vigente, aggiornamento archivio n.d., versione `2ba2d9247cf3eac7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art159
@@ -68,12 +69,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 3, n. 9355/2025 (testo integrale) — versione `5825fc52707fcad1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025309355O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 15273/2026 (testo integrale) — versione `429d318578f3220a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515273O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 10010/2026 (testo integrale) — versione `fe5f455816693a89` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026210010O&rows=1&wt=json
 - Corte costituzionale, n. 436/2001 (testo integrale) — versione `cc1:fc6fd1aa319c` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/436
 - Corte costituzionale, n. 62/1995 (testo integrale) — versione `cc1:854d5895d4a4` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/62
 - Corte costituzionale, n. 464/1989 (testo integrale) — versione `cc1:060d6d387609` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/464
-- Corte di Cassazione — civile, sez. L, n. 1898/2026 (testo integrale) — versione `8cc157888177f7f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L01898O&rows=1&wt=json
+- Corte costituzionale, n. 111/1995 (testo integrale) — versione `cc1:246f8e03cde5` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/111
+- Corte costituzionale, n. 385/1988 (testo integrale) — versione `cc1:bc96e293daa4` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/385
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte di Cassazione — civile|15273/2026, pronuncia:Corte di Cassazione — civile|1898/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|385/1988, pronuncia:Corte di Cassazione — civile|10010/2026

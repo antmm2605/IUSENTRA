@@ -1,6 +1,6 @@
 # Giudizio immediato
 
-- ID: `ist-cpp-giudizio-immediato` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-giudizio-immediato` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 453 c.p.p., art. 454 c.p.p., art. 455 c.p.p., art. 456 c.p.p..
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 12/2026, Corte di Cassazione — penale, sez. 5, n. 30770/2026, Corte costituzionale, n. 127/2021, Corte di Cassazione — penale, sez. 3, n. 14862/2026, Corte di Cassazione — penale, sez. 6, n. 39514/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 18178/2026, Corte costituzionale, n. 127/2021.
 
 ## Fonti con versione
@@ -82,3 +83,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

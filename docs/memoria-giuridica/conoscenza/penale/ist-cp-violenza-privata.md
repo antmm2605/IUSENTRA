@@ -1,7 +1,7 @@
 # Violenza privata
 
-- ID: `ist-cp-violenza-privata` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-violenza-privata` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p..
 
@@ -41,11 +41,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Antonella Ficazzola, il quale hachiesto il rigetto del ricorso.RITENUTO IN FATTO1.Con sentenza del 29 ottobre 2025 la Corte di appello di Potenza ha confermato lasentenza del Tribunale di Matera che aveva condannato a pena di giustizia Lucia Scaiano inquanto ritenuta responsabile dei reati di cui agli artt. 610 e 612 cod.pen., per avere,parcheggiando la sua autovettura, impedito alle persone offese, Adriano e Anna RitaPassarella, l’accesso al loro garage, proferendo minacce al loro indirizzo allorchè venivainvitata a spostare la sua autovettura.2. — _Corte di Cassazione — penale, sez. 5, n. 40374/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., che resterebbe assorbito in quello diestorsione;2)il secondo, con cui sono dedotti il vizio di violazione di legge e il vizio diomessa motivazione in ordine alla sussistenza degli elementi costitutividel delitto di estorsione, e con il quale si contesta l’omessariqualificazione del fatto come violenza privata, ai sensi dell’art. 610,cod. pen.sono - entrambi - non consentiti perché meramente reiterativi didoglianze già dedotte in appello (Sez. — _Corte di Cassazione — penale, sez. 7, n. 38456/2026_ (passaggio letto nel testo integrale della pronuncia)
 - M., per i delitti di violenza privata (art. 610 del codice penale) e di danneggiamento (art. — _Corte costituzionale, n. 151/2023_ (passaggio letto nel testo integrale della pronuncia)
 - in relazione al delitto di violenza privata (art. 610 cod. pen.), per avere posizionato la propria autovettura in prossimità dell'ingresso dell'abitazione delle persone offese, impedendo a queste ultime l'accesso e l'uscita dall'abitazione stessa. — _Corte costituzionale, n. 28/2022_ (passaggio letto nel testo integrale della pronuncia)
-- penale e all'ordinamento penitenziario) aveva delegato il Governo a «prevedere la procedibilità a querela per i reati contro la persona puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, fatta eccezione per il delitto di cui all'articolo 610 del codice penale, e per i reati contro il patrimonio previsti dal codice penale, salva in ogni caso la procedibilità d'ufficio qualora ricorra una delle seguenti condizioni: 1) la persona offesa sia incapace per età o per infermità; 2) ricorrano circostanze aggravanti ad effetto speciale ovvero le circostanze indicate nell'articolo 339 del codice penale; 3) nei re — _Corte costituzionale, n. 248/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 40374/2026, Corte costituzionale, n. 248/2020.
 
 ## Fonti con versione
 - art. 610 c.p. (Violenza privata) — testo vigente, aggiornamento archivio n.d., versione `9b374dc4481bcd36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art610
@@ -63,11 +62,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 5, n. 40374/2026 (testo integrale) — versione `e9affd57846f1b04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540374S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 38456/2026 (testo integrale) — versione `96610624b88d1bef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738456O&rows=1&wt=json
 - Corte costituzionale, n. 151/2023 (testo integrale) — versione `cc1:d2fd5b80773a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/151
 - Corte costituzionale, n. 28/2022 (testo integrale) — versione `cc1:b70642fa4e59` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/28
-- Corte costituzionale, n. 248/2020 (testo integrale) — versione `cc1:48e10b4525e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/248
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|248/2020, pronuncia:Corte di Cassazione — penale|40374/2026

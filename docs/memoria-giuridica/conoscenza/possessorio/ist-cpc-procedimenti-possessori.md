@@ -1,6 +1,6 @@
 # Procedimenti possessori
 
-- ID: `ist-cpc-procedimenti-possessori` · materia: possessorio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimenti-possessori` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 703 c.p.c., art. 704 c.p.c., art. 705 c.p.c..
@@ -37,12 +37,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- iale alla domandariconvenzionale o alle eccezioni del convenuto. Tale principio deriva, invero, dal riconoscimento della diversa struttura delprocedimento possessorio, articolato in due fasi, entrambe rette dalricorso ex art. 703 c.p.c., la prima, a cognizione sommaria, limitataall'emanazione, con ordinanza reclamabile, dei provvedimenti interdittalied alla fissazione, ai sensi dell'art. — _Corte di Cassazione — civile, sez. 3, n. 28542/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In fattispecie analoga è stata affermata l'inammissibilità del ricorsostraordinario per cassazione avverso l'ordinanza sul reclamo nelprocedimento possessorio a struttura eventualmente bifasica, delineatadall'art. 703 c.p.c., come modificato dal d.l. — _Corte di Cassazione — civile, sez. U, n. 27292/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il provvedimento emesso 1'11 ottobre 2021 ai sensi dell'art. 703 cod. proc. civ., in attuazione del provvedimento cautelare n. — _Corte di Cassazione — penale, sez. 6, n. 25546/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 35 del 2005, come convertito - anche l'ordinanza che accoglie o respinge la domanda di reintegrazione e di manutenzione nel possesso (art. 703 cod. proc. civ.). — _Corte costituzionale, n. 202/2023_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 703 e 669-octies del codice di procedura civile promosso dal Tribunale di Firenze, sezione distaccata di Empoli nel procedimento civile vertente tra F. — _Corte costituzionale, n. 379/2007_ (passaggio letto nel testo integrale della pronuncia)
-- La ricorrente, dunque, assumeva di avere pieno interesse ad agire per la proposizione dell’actio negatoria.Con il secondo motivo, la Filippini si duole invece dellaviolazione o falsa applicazione degli artt. 704 c.p.c. e 949 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 6806/2025_ (passaggio letto nel testo integrale della pronuncia)
+- iritto sul bene medesimo, atteso che, in sede possessoria, la prova del possesso non può essere desunta dal regime legale o convenzionale del corrispondente diritto reale, occorrendo, per converso, dimostrare l'esercizio di fatto del vantato possesso indipendentemente dal titolo e ciò anche dopo la parziale dichiarazione di incostituzionalità dell'art. 705 cod. proc. civ.. — _Corte di Cassazione — civile, sez. 2, n. 34222/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 705, primo comma, del codice di procedura civile, promosso con ordinanza del 20 marzo 2003 dal Tribunale di Grosseto nel procedimento civile vertente tra Corsini Mario e Pecciarini Agostino ed altre, iscritta al n. — _Corte costituzionale, n. 290/2004_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -50,18 +50,21 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — civile, sez. 2, n. 6806/2025, Corte di Cassazione — civile, sez. 2, n. 26053/2026.
 
 ## Fonti con versione
 - art. 703 c.p.c. (Domande di reintegrazione e di manutenzione nel possesso) — testo vigente, aggiornamento archivio n.d., versione `378a4a687e8cd9cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art703
 - art. 704 c.p.c. (Domande di provvedimento possessorio nel corso di giudizio petitorio) — testo vigente, aggiornamento archivio n.d., versione `1a4cac683d4c38e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art704
 - art. 705 c.p.c. (Divieto di proporre giudizio petitorio) — testo vigente, aggiornamento archivio n.d., versione `d0f804941f9399b2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art705
 - art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
-- Corte di Cassazione — civile, sez. 3, n. 28542/2026 (testo integrale) — versione `59d825123ea2cc4a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328542O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 27292/2026 (testo integrale) — versione `97b68244398d9e72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27292O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 25546/2026 (testo integrale) — versione `0f8a89968c05eb0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026625546S&rows=1&wt=json
 - Corte costituzionale, n. 202/2023 (testo integrale) — versione `cc1:caa417a20a55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/202
 - Corte costituzionale, n. 379/2007 (testo integrale) — versione `cc1:42584018b672` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/379
-- Corte di Cassazione — civile, sez. 2, n. 6806/2025 (testo integrale) — versione `943b88f3137eb50c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025206806O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 34222/2025 (testo integrale) — versione `9432cacb7488c995` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025234222S&rows=1&wt=json
+- Corte costituzionale, n. 290/2004 (testo integrale) — versione `cc1:179ce8d8ed78` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/290
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26053/2026, pronuncia:Corte di Cassazione — civile|6806/2025
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|290/2004, pronuncia:Corte di Cassazione — civile|34222/2025, pronuncia:Corte di Cassazione — civile|26053/2026, pronuncia:Corte di Cassazione — civile|28542/2026

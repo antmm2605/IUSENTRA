@@ -1,7 +1,7 @@
 # Delitti contro la libertà personale
 
-- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
 
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il secondo motivo, il ricorrente deduce l’errata applicazione delledisposizioni di cui agli artt. 605, 629 e 630 cod. pen., nonché la mancanza, lacontraddittorietà e la manifesta illogicità della motivazione in relazione allaqualificazione giuridica dei fatti ai sensi dell’art. — _Corte di Cassazione — penale, sez. 1, n. 36838/2026_ (passaggio letto nel testo integrale della pronuncia)
 - lenza e trasportata nel bosco XXXXX a bordo dellavettura che aveva noleggiato e qui ulteriormente percossa e trattenuta, anchedopo l’impossessamento del denaro, dei telefoni cellulari e di altri averi dellapredetta, prima che sopraggiungessero anche altre persone che, poi, hannoabusato sessualmente della donna.L’assorbimento del delitto di cui all’art. 605 cod. pen. nella rapinacontestata, pertanto, è stato correttamente escluso, in quanto il reato disequestro di persona è assorbito in quello di rapina aggravata previsto dall'art.628, comma terzo, n. — _Corte di Cassazione — penale, sez. 2, n. 34104/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Salve le precisazioni indotte dallarichiamata giurisprudenza costituzionale, pertanto, ai presenti fini rilevano quellemedesime limitazioni della libertà di movimento, anche relative, che valgono adintegrare il sequestro di persona ai sensi dell’art. 605 cod. pen.La sentenza impugnata, al riguardo, ha appunto correttamente rimarcato larilevanza del conflitto tra la volontà della persona offesa e il comportamentoobiettivo del suol accompagnatori che, con qualsiasi forma di violenza, anchepassiva, le impediscano di compiere atti di affrancamento dalla loro sfera dìarbitrio, a condizione che tale conflitto per — _Corte di Cassazione — penale, sez. 5, n. 33410/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Poiché il sequestro di persona di cui all'art. 605 cod. pen., collocato tra i delitti contro la libertà personale, era - allora come ora - punito con la reclusione da sei mesi a otto anni, mentre per l'estorsione, annoverata tra i delitti contro il patrimonio mediante violenza alle cose o alle persone, era prevista la pena della reclusione da tre a dieci anni, oltre alla multa, il trattamento sanzionatorio — _Corte costituzionale, n. 113/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 605, sesto comma, del codice penale, aggiunto dall'art. — _Corte costituzionale, n. 9/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo è inammissibile perché deduce censure di contenutofattuale, che esulano dal perimetro segnato dall’art. 606 cod. pen.2.1. — _Corte di Cassazione — penale, sez. 3, n. 36749/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ancora, come emerge dalla citata Relazione illustrativa, in accoglimento di alcune delle condizioni poste dalle Commissioni giustizia di Camera e Senato, il legislatore delegato non ha previsto la procedibilità a querela in relazione ai delitti di arresto illegale (art. 606 cod. pen.), di indebita limitazione della libertà personale (art. — _Corte costituzionale, n. 223/2019_ (passaggio letto nel testo integrale della pronuncia)
+- - Con sentenza 27 ottobre 1975 il Giudice istruttore del Tribunale di Milano dichiarò non doversi procedere nei confronti di Allegra Antonino - imputato del reato di cui all'art. 606 cod. pen. per avere, quale Commissario Capo di P. — _Corte costituzionale, n. 224/1983_ (passaggio letto nel testo integrale della pronuncia)
+- pen.), di indebita limitazione della libertà personale (art. 607 cod. pen.), di perquisizione e ispezione personale arbitrarie (art. — _Corte costituzionale, n. 223/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 36838/2026, Corte costituzionale, n. 9/2025, Corte di Cassazione — penale, sez. 3, n. 36749/2026, Corte di Cassazione — penale, sez. 3, n. 27312/2026, Corte di Cassazione — penale, sez. 3, n. 17651/2026, Corte di Cassazione — penale, sez. 5, n. 13644/2024.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 130/2026, Corte di Cassazione — penale, sez. 1, n. 34571/2023.
 
 ## Fonti con versione
@@ -80,12 +81,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 1, n. 36838/2026 (testo integrale) — versione `9d23ee5d04218124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136838S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 34104/2026 (testo integrale) — versione `3c3bca2a0f632f16` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234104S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 33410/2026 (testo integrale) — versione `95428c1470730b9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533410S&rows=1&wt=json
 - Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
-- Corte costituzionale, n. 9/2025 (testo integrale) — versione `cc1:58dfa9856eb9` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/9
-- Corte di Cassazione — penale, sez. 3, n. 36749/2026 (testo integrale) — versione `932647e975dc3696` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026336749S&rows=1&wt=json
+- Corte costituzionale, n. 223/2019 (testo integrale) — versione `cc1:7ead059bdb0a` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/223
+- Corte costituzionale, n. 224/1983 (testo integrale) — versione `cc1:81b340ed9af4` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/224
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|223/2019, pronuncia:Corte costituzionale|224/1983, pronuncia:Corte costituzionale|9/2025, pronuncia:Corte di Cassazione — penale|36749/2026, pronuncia:Corte di Cassazione — penale|36838/2026

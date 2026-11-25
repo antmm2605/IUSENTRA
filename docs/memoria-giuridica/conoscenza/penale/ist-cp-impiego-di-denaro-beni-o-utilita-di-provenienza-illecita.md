@@ -1,7 +1,7 @@
 # Impiego di denaro, beni o utilità di provenienza illecita
 
-- ID: `ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648-ter c.p..
 
@@ -38,14 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 241 (Concessione di indulto), nella parte in cui non stabilisce che l'indulto concesso dalla medesima legge non si applica al delitto previsto dall'art. 648-ter del codice penale (impiego di denaro, beni o utilità di provenienza illecita), limitatamente all'ipotesi in cui «l'impiego in attività economiche o finanziarie riguardi denaro, beni o altre utilità provenienti dai delitti concernenti la produzione o il traffico di sostanze stupefacenti o psicotrope»; che il rimettente riferisce di essere investito, quale giudice de — _Corte costituzionale, n. 103/2009_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 103/2009.
 
 ## Fonti con versione
 - art. 648-ter c.p. (Impiego di denaro, beni o utilità di provenienza illecita) — testo vigente, aggiornamento archivio n.d., versione `8c2baed9c96d7c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter
@@ -54,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte costituzionale, n. 103/2009 (testo integrale) — versione `cc1:6a813996d5f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/103
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|103/2009

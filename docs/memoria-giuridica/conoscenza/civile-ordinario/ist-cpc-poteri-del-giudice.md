@@ -1,6 +1,6 @@
 # Poteri del giudice
 
-- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 c.p.c., art. 113 c.p.c., art. 114 c.p.c., art. 115 c.p.c..
@@ -41,11 +41,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Valle rubrica, la violazione dell’art. 112 cod. proc. civ., per mancatacorrispondenza tra chiesto e pronunciato.3. — _Corte di Cassazione — civile, sez. 3, n. 29645/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4, c.p.c.,violazione dell’art. 112 c.p.c. nonché degli artt. — _Corte di Cassazione — civile, sez. 3, n. 29656/2026_ (passaggio letto nel testo integrale della pronuncia)
 - lificazione giuridica della domanda, rientrante senz'altro nei poteri del giudice prescindendo dalle indicazioni di parte o dalla loro assenza, ma dava luogo ad una modifica sostanziale della causa petendi azionata dalla parte privata, così incorrendo nel vizio di extrapetizione e sostituendo la domanda proposta con una diversa, in violazione dell'art. 112 del codice di procedura civile, pacificamente applicabile anche al processo amministrativo e comunque oggetto del rinvio di cui all'art. — _Corte costituzionale, n. 280/2012_ (passaggio letto nel testo integrale della pronuncia)
-- 645, ha affermato che l'effettività della tutela giurisdizionale nel processo amministrativo deve essere garantita anche attraverso la puntuale applicazione dell'art. 112 del codice di procedura civile, a norma del quale il giudice deve pronunciarsi su tutta la domanda e, nell'affrontare le diverse questioni, deve iniziare da quelle che appaiono idonee a soddisfare maggiormente l'interesse sostanziale del ricorrente, per passare solo successivamente all'esame degli ulteriori motivi; che, quanto alla non manifesta infondatezza, il TAR rimettente — _Corte costituzionale, n. 9/2005_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., laviolazione degli artt. 113 c.p.c. e 2932 c.c., per avere la Corte dimerito discriminato tra obbligo di prestare il consenso altrasferimento della proprietà di un bene e obbligo ditrasferimento della proprietà dello stesso bene, sostenendo,conseguentemente, che l’art. — _Corte di Cassazione — civile, sez. 2, n. 29087/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 10.- Né tanto meno si tratta di una pronuncia "secondo equità", alternativa, in via derogatoria, alla pronuncia "secondo diritto", quale quella di cui all'art. 113 cod. proc. civ., ovvero quella richiesta dalle parti in caso di diritti disponibili ai sensi dell'art. — _Corte costituzionale, n. 139/2019_ (passaggio letto nel testo integrale della pronuncia)
+- 92, ultimo comma, dello stesso codice sono, come di recente precisato dalla Corte di legittimità, esclusivamente quelle devolute alla giurisdizione equitativa del giudice di pace (art. 113, primo comma, cod. proc. civ.), e tra queste non rientrano le controversie (che potrebbero, in taluni casi, presentare qualche elemento di complessità correlato a questioni di principio) in tema di opposizione, sia a verbale di accertamento sia ad ordinanza-ingiunzione, per violazione di disposizioni del codice della strada, posto che gli artt. — _Corte costituzionale, n. 157/2014_ (passaggio letto nel testo integrale della pronuncia)
+- 16-17 del controricorso), la Almanuraaveva specificamente contestato il quantum della pretesa giànell'atto di opposizione, formulando altresì uno specifico motivod'appello sul punto.In secondo luogo, la sentenza pronunciata secondo equità a normadell'art. 114 c.p.c. è inappellabile soltanto quando il giudizioequitativo sia stato concordemente richiesto dalle parti e ladecisione sia stata espressamente resa secondo equità. — _Corte di Cassazione — civile, sez. 2, n. 29542/2026_ (passaggio letto nel testo integrale della pronuncia)
+- non è riconducibile nell'ambito della decisionedella causa secondo equità, prevista dall'art. 114 c.p.c., che importa,invece che la decisione della lite possa non seguire canoni giuridici,consistendo l’applicazione del criterio equitativo alla determinazione deldanno solo nella possibilità del giudice di ricorrere, anche d'ufficio, a criteriequitativi per raggiungere la prova dell'ammontare del pregiudizio subito,in funzione integrativa delle risulta — _Corte di Cassazione — civile, sez. 1, n. 29005/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte costituzionale, n. 9/2005, Corte di Cassazione — civile, sez. 2, n. 29087/2026, Corte costituzionale, n. 114/2006, Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte di Cassazione — civile, sez. 3, n. 29678/2026.
 
 ## Fonti con versione
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
@@ -68,12 +69,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — civile, sez. 3, n. 29645/2026 (testo integrale) — versione `5f058b07f7533e68` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329645O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29656/2026 (testo integrale) — versione `54ae3d16864561d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329656I&rows=1&wt=json
 - Corte costituzionale, n. 280/2012 (testo integrale) — versione `cc1:060fe3847199` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/280
-- Corte costituzionale, n. 9/2005 (testo integrale) — versione `cc1:6ef56f6dbbc4` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/9
-- Corte di Cassazione — civile, sez. 2, n. 29087/2026 (testo integrale) — versione `9c369123d8e4f4d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229087O&rows=1&wt=json
 - Corte costituzionale, n. 139/2019 (testo integrale) — versione `cc1:6cbb3e5a87ca` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/139
+- Corte costituzionale, n. 157/2014 (testo integrale) — versione `cc1:38303de069f3` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/157
+- Corte di Cassazione — civile, sez. 2, n. 29542/2026 (testo integrale) — versione `bbaa788af3f198dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229542O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 29005/2026 (testo integrale) — versione `dc1bde23d16b2ad8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129005O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2014, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte costituzionale|9/2005, pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Perizia
 
-- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 c.p.p., art. 221 c.p.p., art. 222 c.p.p., art. 223 c.p.p..
@@ -30,7 +30,7 @@
 - Non può prestare ufficio di perito, a pena di nullità: a) il minorenne, l'interdetto, l'inabilitato e chi è affetto da infermità di mente; b) chi è interdetto anche temporaneamente dai pubblici uffici ovvero è interdetto o sospeso dall'esercizio di una professione o di un'arte; c) chi è sottoposto a misure di sicurezza personali o a misure di prevenzione; d) chi non può essere assunto come testimone o ha facoltà di astenersi dal testimoniare o chi è chiamato a prestare ufficio di testimone o di interprete; e) chi è stato nominato consulente tecnico nello stesso procedimento o in un procedimento connesso. — _art. 222 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'atto è nullo se la persona sottoposta al prelievo o agli accertamenti non è assistita dal difensore nominato . — _art. 224-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Disposta la perizia, il pubblico ministero e le parti private hanno facoltà di nominare propri consulenti tecnici in numero non superiore, per ciascuna parte, a quello dei periti. — _art. 225 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Le parti private, nei casi e alle condizioni previste dalla legge sul patrocinio statale dei non abbienti, hanno diritto di farsi assistere da un consulente tecnico a spese dello Stato. 338. — _art. 225 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le parti private, nei casi e alle condizioni previste dalla legge sul patrocinio statale dei non abbienti, hanno diritto di farsi assistere da un consulente tecnico a spese dello Stato. — _art. 225 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se, per la complessità dei quesiti, il perito non ritiene di poter dare immediata risposta, può chiedere un termine al giudice. — _art. 227 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -60,7 +60,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
-- Corte costituzionale, n. 91/1975: disponibile solo la massima; fatti e motivazione non letti.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 190/1974, Corte di Cassazione — penale, sez. 3, n. 8789/2026, Corte costituzionale, n. 69/2021, Corte costituzionale, n. 217/1974, Corte costituzionale, n. 91/1975, Corte di Cassazione — penale, sez. 6, n. 29131/2026.
 
 ## Fonti con versione
 - art. 220 c.p.p. (Oggetto della perizia) — testo vigente, aggiornamento archivio n.d., versione `179dcf7f97cc867e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art220
@@ -89,3 +89,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|65/1974, pronuncia:Corte di Cassazione — penale|37149/2025
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37149/2025, pronuncia:Corte costituzionale|65/1974

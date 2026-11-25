@@ -1,7 +1,7 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
 
@@ -21,7 +21,7 @@
 - Dal 1° gennaio 2027 la disciplina dell'art. 38 d.lgs. 546/1992 è ripresa dall'art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Sospensione del processo»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La sentenza è resa pubblica, nel testo integrale originale, mediante deposito telematico nella segreteria della corte di giustizia tributaria di primo e secondo grado entro trenta giorni dalla data della deliberazione. Il segretario fa risultare l'avvenuto deposito della sentenza apponendovi la propria firma digitale e la data, dandone comunicazione alle parti costituite entro tre giorni dal deposito. 52. — _art. 37 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza è resa pubblica, nel testo integrale originale, mediante deposito telematico nella segreteria della corte di giustizia tributaria di primo e secondo grado entro trenta giorni dalla data della deliberazione. Il segretario fa risultare l'avvenuto deposito della sentenza apponendovi la propria firma digitale e la data, dandone comunicazione alle parti costituite entro tre giorni dal deposito. — _art. 37 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Ciascuna parte può richiedere alla segreteria copie autentiche della sentenza e la segreteria è tenuta a rilasciarle entro cinque giorni dalla richiesta, previa corresponsione delle spese. — _art. 38 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -41,11 +41,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - (e nel caso di speciedell’art. 36, comma 2, d.lgs. n. 546 del 1992) e riconducibile all’ipotesi dinullità della sentenza ai sensi dell’art. — _Corte di Cassazione — civile, sez. 5, n. 29484/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4, c.p.c., l’Amministrazione finanziaria contesta la nullità dellasentenza impugnata, in conseguenza della violazione dell’art. 36 delD.Lgs. n. 546 del 1992, dell’art. — _Corte di Cassazione — civile, sez. 5, n. 29487/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3[ma anche 4], c.p.c., in relazione all’anno 2006, società e soci criticano laviolazione e falsa applicazione dell’art. 36 del D.Lgs. n. 546 del 1992, peressersi il giudice di primo grado espresso con motivazione puramenteapparente in materia di raggiungimento della prova presuntiva di evasionefiscale e non aver rilevato la mancata considerazione da partedell’Amministrazione finanziaria delle ragioni esposte in replica daicontribuenti.12. — _Corte di Cassazione — civile, sez. 5, n. 29496/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 31 e dell’art. 37, c. 2, D.Lgs.546/1992. — _Corte di Cassazione — civile, sez. 5, n. 27079/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’Agenzia ha proposto ricorso incidentale, articolato in ununico motivo, rubricato come violazione e/o falsa applicazione degli artt.38, comma 3, e 51 del d.lgs. 546/1992, nonché degli artt. — _Corte di Cassazione — civile, sez. 5, n. 29088/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nza del termine “breve” per la proposizionedell’appello la notificazione della sentenza in copia autentica eseguita amezzo del servizio postale per raccomandata con avviso di ricevimento inallegato all’istanza di sgravio e non seguita dall’assolvimento dell’onere dideposito del provvedimento notificato presso la segreteria del giudiceprevisto dall’art. 38 comma 2 d.lgs. n. 546 del 1992.1.1. — _Corte di Cassazione — civile, sez. 5, n. 27904/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 133 (Disposizioni in materia di perequazione, razionalizzazione e federalismo fiscale), nella parte in cui stabilisce l'interpretazione autentica dell'art. 38, comma 2, del d.lgs. 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 525/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -56,6 +52,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- art. 38 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 525/2000); il testo va letto con le pronunce della Corte.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29487/2026, Corte di Cassazione — civile, sez. 5, n. 29496/2026, Corte di Cassazione — civile, sez. 5, n. 27079/2026, Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 27904/2026, Corte di Cassazione — civile, sez. 5, n. 27239/2026.
 
 ## Fonti con versione
 - art. 36 d.lgs. 546/1992 (Contenuto della sentenza) — testo vigente, aggiornamento archivio 21/11/2026, versione `a8bf201378dcb76f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art36
@@ -67,11 +65,10 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Sospensione del processo) — testo vigente, aggiornamento archivio 24/11/2026, versione `f7b4e2f6ff391002` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art87
 - art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
 - Corte di Cassazione — civile, sez. 5, n. 29484/2026 (testo integrale) — versione `ba34309a245e9a1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529484O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29487/2026 (testo integrale) — versione `d72adc068a9d9ea5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529487O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29496/2026 (testo integrale) — versione `578efd37208213d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529496S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27079/2026 (testo integrale) — versione `62b7313200ed3976` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527079O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29088/2026 (testo integrale) — versione `568f41497f7443e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529088O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27904/2026 (testo integrale) — versione `8d9843d3ff36f5c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527904O&rows=1&wt=json
+- Corte costituzionale, n. 525/2000 (testo integrale) — versione `cc1:8191d7fc09e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/525
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte di Cassazione — civile|27239/2026, pronuncia:Corte di Cassazione — civile|27079/2026, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29487/2026, pronuncia:Corte di Cassazione — civile|29496/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27239/2026, pronuncia:Corte di Cassazione — civile|27904/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

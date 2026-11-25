@@ -1,7 +1,7 @@
 # Ricettazione
 
-- ID: `ist-cp-ricettazione` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-ricettazione` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648 c.p..
 
@@ -42,10 +42,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - enendo la motivazione meramente apparente in punto di fumus della ricettazione: non solo mancava l'enucleazione del reato presupposto, ma, altresì, il Tribunale aveva ipotizzato che la somma sequestrata fosse il profitto dei plurimi reati commessi dallo stesso Spera negli anni precedenti, escludendo, così, la configurabilità del delitto di cui all'art. 648 cod. pen. Nel giudizio di rinvio la difesa insisteva per la restituzione del denaro, deducendo la genericità della contestazione e l'assenza del fumus, assumendo che le somme fossero frutto di anni di risparmi del nucleo familiare e di vincite al gioco. — _Corte di Cassazione — penale, sez. 6, n. 40644/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con ordinanza dell'il luglio 2025, il Giudice per le indagini preliminari aveva applicato nei confronti del ricorrente la misura cautelare di massimo rigore in relazione ai reati di cui agli artt. 648 cod. pen., 2 e 7 I. — _Corte di Cassazione — penale, sez. 6, n. 40645/2026_ (passaggio letto nel testo integrale della pronuncia)
-- (capo 4) e all'art. 648 cod. pen. (capo5), a lui ascritti.2. — _Corte di Cassazione — penale, sez. 4, n. 40636/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'art. 648 cod. pen. sanziona chi, fuori dei casi di concorso nel reato e al fine di procurare a sé o ad altri un profitto, «acquista, riceve od occulta denaro o cose provenienti da un qualsiasi delitto, o comunque si intromette nel farle acquistare, ricevere od occultare», con «la reclusione da due ad otto anni e con la multa da euro 516 a euro 10.329». — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
-- uità» sulla recidiva reiterata, determina conseguenze manifestamente irragionevoli sul piano sanzionatorio per la riconducibilità alla medesima cornice edittale di due fatti che lo stesso legislatore riconosce come profondamente diversi sul piano dell'offesa, dal momento che «[l]e differenti comminatorie edittali del primo e del secondo comma dell'art. 648 cod. pen. rispecchiano le diverse caratteristiche oggettive delle due fattispecie, sul piano dell'offensività». — _Corte costituzionale, n. 94/2023_ (passaggio letto nel testo integrale della pronuncia)
 - («Introduzione nello Stato e commercio di prodotti con segni falsi») - poiché egli poneva in vendita, o comunque deteneva per la vendita, diversi oggetti con marchio contraffatto, tra i quali giubbotti, scarpe, magliette, felpe - sia a quello di cui all'art. 648 cod. pen. («Ricettazione»), «perché, al fine di procurarsi un profitto», e di eseguire il reato di cui all'altro capo di imputazione, egli «acquistava o comunque riceveva gli oggetti di cui al medesimo capo provenienti dal delitto di contraffazione dei relativi marchi». — _Corte costituzionale, n. 88/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -54,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40645/2026, Corte di Cassazione — penale, sez. 4, n. 40636/2026, Corte costituzionale, n. 94/2023.
 
 ## Fonti con versione
 - art. 648 c.p. (Ricettazione) — testo vigente, aggiornamento archivio n.d., versione `4da1df32f4b710ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648
@@ -63,11 +61,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 6, n. 40644/2026 (testo integrale) — versione `d7e64bf6b0bc1396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640644S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40645/2026 (testo integrale) — versione `08ce574220c238bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640645S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 - Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
-- Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
 - Corte costituzionale, n. 88/2023 (testo integrale) — versione `cc1:fb20386e6ba6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/88
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|40636/2026, pronuncia:Corte di Cassazione — penale|40645/2026

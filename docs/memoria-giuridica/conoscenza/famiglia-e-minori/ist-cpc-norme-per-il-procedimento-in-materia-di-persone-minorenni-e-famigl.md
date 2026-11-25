@@ -1,7 +1,7 @@
 # Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
 
-- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis c.p.c., art. 473-bis.1 c.p.c., art. 473-bis.2 c.p.c., art. 473-bis.3 c.p.c..
 
@@ -13,10 +13,10 @@
 
 ## Presupposti
 - Il minore che ha compiuto gli anni dodici e anche di età inferiore ove capace di discernimento è ascoltato dal giudice nei procedimenti nei quali devono essere adottati provvedimenti che lo riguardano. — _art. 473-bis.4 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nei procedimenti in cui si prende atto di un accordo dei genitori relativo alle condizioni di affidamento dei figli, il giudice procede all'ascolto soltanto se necessario. 173. — _art. 473-bis.4 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei procedimenti in cui si prende atto di un accordo dei genitori relativo alle condizioni di affidamento dei figli, il giudice procede all'ascolto soltanto se necessario. — _art. 473-bis.4 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'ascolto del minore è condotto dal giudice, il quale può farsi assistere da esperti e altri ausiliari. — _art. 473-bis.5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il procedimento riguarda più minori, di regola il giudice li ascolta separatamente. — _art. 473-bis.5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se per motivi tecnici non è possibile procedere alla registrazione, il processo verbale descrive dettagliatamente il contegno del minore. 173. — _art. 473-bis.5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se per motivi tecnici non è possibile procedere alla registrazione, il processo verbale descrive dettagliatamente il contegno del minore. — _art. 473-bis.5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Salvo che la legge disponga diversamente, il tribunale giudica in composizione collegiale e la trattazione e l'istruzione possono essere delegate a uno dei componenti del collegio. — _art. 473-bis.1 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -28,12 +28,12 @@
 
 ## Rimedi e forme
 - 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nell'esercizio dell'azione civile e al fine di adottare le relative determinazioni, il pubblico ministero può assumere informazioni, acquisire atti e svolgere accertamenti, anche avvalendosi della polizia giudiziaria e dei servizi sociali, sanitari e assistenziali. 173. — _art. 473-bis.3 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nell'esercizio dell'azione civile e al fine di adottare le relative determinazioni, il pubblico ministero può assumere informazioni, acquisire atti e svolgere accertamenti, anche avvalendosi della polizia giudiziaria e dei servizi sociali, sanitari e assistenziali. — _art. 473-bis.3 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Prima di procedere all'ascolto, il giudice indica i temi oggetto dell'adempimento ai genitori, agli esercenti la responsabilità genitoriale, ai rispettivi difensori e al curatore speciale, i quali possono proporre argomenti e temi di approfondimento e, su autorizzazione del giudice, partecipare all'ascolto. — _art. 473-bis.5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Nei casi previsti dal presente articolo, all'esito del procedimento il giudice trasmette gli atti al giudice tutelare competente. 173. — _art. 473-bis.7 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il minore che abbia compiuto quattordici anni, i genitori che esercitano la responsabilità genitoriale, il tutore o il pubblico ministero possono chiedere con istanza motivata al presidente del tribunale o al giudice che procede, che decide con decreto non impugnabile, la revoca del curatore per gravi inadempienze o perché mancano o sono venuti meno i presupposti per la sua nomina. 173. — _art. 473-bis.8 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi previsti dal presente articolo, all'esito del procedimento il giudice trasmette gli atti al giudice tutelare competente. — _art. 473-bis.7 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il minore che abbia compiuto quattordici anni, i genitori che esercitano la responsabilità genitoriale, il tutore o il pubblico ministero possono chiedere con istanza motivata al presidente del tribunale o al giudice che procede, che decide con decreto non impugnabile, la revoca del curatore per gravi inadempienze o perché mancano o sono venuti meno i presupposti per la sua nomina. — _art. 473-bis.8 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - A tutela dei minori il giudice può d'ufficio nominare il curatore speciale nei casi previsti dalla legge, adottare i provvedimenti opportuni in deroga all'articolo 112 e disporre mezzi di prova al di fuori dei limiti di ammissibilità previsti dal codice civile, nel rispetto del contraddittorio e del diritto alla prova contraria. — _art. 473-bis.2 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -45,14 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - DELLA DECISIONE1.- Va preliminarmente respinta l’eccezione di inammissibilità delricorso per cassazione formulata dalla resistente in quanto l’ordinanzaimpugnata «lungi dal determinare una variazione (in senso peggiorativoper il ricorrente) del regime di affidamento e collocazione dei minori», si èlimitata a confermare i provvedimenti assunti (ex art. 473 bis 22 c.p.c.)dal Giudice della separazione, a loro volta confermativi delle pronunce giàemesse sul tema dal Tribunale per i Minorenni di Bari: come affermatonella recente ordinanza di questa Corte n. — _Corte di Cassazione — civile, sez. 1, n. 32211/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- A tal riguardo, il giudice rimettente sostiene che, da un lato, il richiamo di cui al comma secondo dell’art. 473-bis c.p.c. (inserito nel Capo I “Disposizioni generali” del Titolo IV bis) alle norme previste ai titoli I e III del libro II “per quanto non disciplinato dal presente titolo” e, dall’altro, il rinvio contenuto al comma secondo dell’art.473-bis.58 c.p.c. — _Corte di Cassazione — civile, sez. U, n. 31403/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
+- Sezioni senza fonte: Documenti e dati da verificare, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 31403/2025.
 
 ## Fonti con versione
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
@@ -78,8 +79,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 473-bis.10 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.10 c.p.c. (Mediazione familiare) — testo vigente, aggiornamento archivio n.d., versione `5a5b91e4ab95786e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis10
 - Corte di Cassazione — civile, sez. 1, n. 32211/2025 (testo integrale) — versione `d455ce1c4a41fe31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132211O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 31403/2025 (testo integrale) — versione `8a4bb59e4904e4e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U31403D&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31403/2025

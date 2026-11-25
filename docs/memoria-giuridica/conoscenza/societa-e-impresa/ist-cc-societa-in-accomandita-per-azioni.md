@@ -1,6 +1,6 @@
 # Società in accomandita per azioni
 
-- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2452 c.c., art. 2453 c.c., art. 2454 c.c., art. 2455 c.c..

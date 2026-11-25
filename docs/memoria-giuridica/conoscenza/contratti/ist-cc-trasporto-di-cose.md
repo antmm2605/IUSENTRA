@@ -1,7 +1,7 @@
 # Trasporto di cose
 
-- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1683 c.c., art. 1684 c.c., art. 1685 c.c., art. 1686 c.c..
 
@@ -50,17 +50,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il primo motivo denuncia violazione e falsa applicazione degli artt. 1683e 1693 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 17107/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo la ricorrente denuncia “Violazionedell’art. 1683 c.c. in relazione all’art. — _Corte di Cassazione — civile, sez. L, n. 13920/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., nonché dell’art. 1687 cod.civ.La ricorrente censura la sentenza impugnata là dove il giudice disecondo grado ha ritenuto che i cd. — _Corte di Cassazione — civile, sez. 3, n. 25348/2025_ (passaggio letto nel testo integrale della pronuncia)
-- deduce “ violazione e falsa applicazione dei principi e delle norme in materia di debiti di valore e di rivalutazione monetaria e dell’art. 1688 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 29331/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 17107/2026, Corte di Cassazione — civile, sez. L, n. 13920/2026, Corte di Cassazione — civile, sez. 3, n. 25348/2025, Corte di Cassazione — civile, sez. 2, n. 29331/2024.
 
 ## Fonti con versione
 - art. 1683 c.c. (Indicazioni e documenti che devono essere forniti al vettore) — testo vigente, aggiornamento archivio n.d., versione `da7e0536c22b3960` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1683
@@ -88,10 +86,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 3, n. 17107/2026 (testo integrale) — versione `06a76f2f8e27fab2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317107O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 13920/2026 (testo integrale) — versione `077f235aa880c977` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L13920O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25348/2025 (testo integrale) — versione `54a107a597199d14` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025325348O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29331/2024 (testo integrale) — versione `b46fb8d051af05b4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024229331S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13920/2026, pronuncia:Corte di Cassazione — civile|17107/2026, pronuncia:Corte di Cassazione — civile|25348/2025, pronuncia:Corte di Cassazione — civile|29331/2024

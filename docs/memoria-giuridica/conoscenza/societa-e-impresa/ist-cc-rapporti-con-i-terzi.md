@@ -1,6 +1,6 @@
 # Rapporti con i terzi
 
-- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2266 c.c., art. 2267 c.c., art. 2268 c.c., art. 2269 c.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 917 del 1986 e dell’art. 2267 c.c.,nonché la nullità della sentenza per difetto di motivazione, sempreai sensi dell’art. — _Corte di Cassazione — civile, sez. 5, n. 17031/2026_ (passaggio letto nel testo integrale della pronuncia)
 - nsiderare il contestuale riferimento al pagamento delle rate del mutuo el'ulteriore materiale istruttorio, dal quale emergerebbe la destinazionedelle somme all'adempimento delle obbligazioni derivanti dalfinanziamento bancario nonché il rilievo attribuito dalla Corte territorialealla qualità di socio di Immobiliare Valmanera, sul presupposto che l'art.2268 c.c. gli consentisse di avvalersi del beneficio della preventivaescussione del patrimonio sociale.1.2. — _Corte di Cassazione — civile, sez. 3, n. 27342/2026_ (passaggio letto nel testo integrale della pronuncia)
 - .1.), così discostandosi anchedall’orientamento minoritario, che «non si configura alcunaimpossibilità di notificare al coobbligato sussidiario la cartella primadell’escussione dei beni dell’obbligato principale», aggiungendo che «èpur sempre il coobbligato beneficiato che deve far valere il beneficio(addirittura provvedendo, qualora si applichi l'art. 2268 c.c., a indicarei beni sui quali il creditore possa agevolmente soddisfarsi), al fined'impedire che inizi l'esecuzione vera e propria, oppure di bloccarladopo che sia iniziata». — _Corte di Cassazione — civile, sez. 5, n. 20674/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2293 c.c.; l’art. 2269 c.c. dispone che chi entra a far parte di unasocietà già costituita ed operante risponde con gli altri soci per leobbligazioni sociali anteriori all’acquisto della qualità di soci; l’art. — _Corte di Cassazione — civile, sez. 1, n. 27889/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In deroga a quanto previsto dall’art.2269 c.c., le parti espressamente convengono che i soci entranti non rispondano per le obbligazioni sociali anteriori all’acquisto della qualità di soci”. — _Corte di Cassazione — civile, sez. 2, n. 5052/2025_ (passaggio letto nel testo integrale della pronuncia)
-- l’espressione “iniziativa comune” ovvero “fare fronte agli impegni” nonpoteva essere giustificata da semplici legami familiari, ovverodall’interesse di estinguere un debito dei suoi soci al fine di evitare chevenisse chiesta la liquidazione coatta della quota a norma dell’art. 2270,comma 2, c.c. ma imponeva la presenza di un preciso impegnoconseguenziale all’iniziativa comune.5.3. — _Corte di Cassazione — civile, sez. 3, n. 15657/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 2271 c.c.), puòsolo far valere i suoi diritti sugli utili spettanti al socio, suo debitore,o compiere atti conservativi sulla quota, al fine di soddisfarsi quandola società sarà liquidata (art. 2270 c.c.), né, fino a che la societàdura, può chiedere la liquidazione della quota del socio (art. — _Corte di Cassazione — civile, sez. 3, n. 10620/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Invero, secondo la prospettazione impugnatoria, per principio consolidato solamente gli atti aventi rilevanza pubblica potrebbero essere acquisiti “sic et simpliciter”, mentre negli altri casi la loro acquisizione “de plano”potrebbe avvenire solo in caso di mancata contestazione e secondo l’equo apprezzamento del giudice, ex art. 2270 cod. civ. In particolare l’iter formativo della motivazione riguardante l’esistenza del contratto di affitto che i Gabrielli avrebbero posto in essere, basato solamente sulle mere dichiarazioni testimoniali, confliggeva con i principi fondamentali posti a base del procedimento acquisitivo e del principio di valutazione della prova secondo i canoni della gra — _Corte di Cassazione — civile, sez. 2, n. 1762/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 17031/2026, Corte di Cassazione — civile, sez. 3, n. 15657/2026, Corte di Cassazione — civile, sez. 3, n. 9633/2025, Corte di Cassazione — civile, sez. 2, n. 21814/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 8937/2026.
 
 ## Fonti con versione
@@ -69,12 +70,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 5, n. 17031/2026 (testo integrale) — versione `5b6bc27a57b7d4b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026517031O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27342/2026 (testo integrale) — versione `1cab853720f7840f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327342O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 20674/2026 (testo integrale) — versione `fe078a9d0978dcd1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026520674O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27889/2026 (testo integrale) — versione `98a379849b9ac5a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127889O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 5052/2025 (testo integrale) — versione `d74bdbe072e61a7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025205052O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15657/2026 (testo integrale) — versione `1e7127976a3fedaf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315657O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 10620/2026 (testo integrale) — versione `976becc7a72eb4c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310620S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 1762/2026 (testo integrale) — versione `0ed010d9b3faab6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201762O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10620/2026, pronuncia:Corte di Cassazione — civile|1762/2026, pronuncia:Corte di Cassazione — civile|15657/2026, pronuncia:Corte di Cassazione — civile|17031/2026

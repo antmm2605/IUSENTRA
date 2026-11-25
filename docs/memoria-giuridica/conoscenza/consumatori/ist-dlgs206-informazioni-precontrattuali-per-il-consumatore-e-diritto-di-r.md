@@ -1,7 +1,7 @@
 # Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali
 
-- ID: `ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r` · materia: consumatori · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 206/2005 (codice del consumo), art. 49-bis d.lgs. 206/2005 (codice del consumo), art. 50 d.lgs. 206/2005 (codice del consumo), art. 51 d.lgs. 206/2005 (codice del consumo).
 
@@ -46,7 +46,7 @@
 
 ## Prove e oneri
 - L'onere della prova relativo all'adempimento degli obblighi di informazione di cui alla presente sezione incombe sul professionista. — _art. 49 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
-- L'onere della prova relativa all'esercizio del diritto di recesso conformemente al presente articolo incombe sul consumatore. 24. — _art. 54 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'onere della prova relativa all'esercizio del diritto di recesso conformemente al presente articolo incombe sul consumatore. — _art. 54 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -55,14 +55,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- per conto della quale era stato concluso il contratto, peraltro a mezzo di utenza cellulare non privata; né alcun effetto giuridico può scaturire dal solo accordo telefonico, in assenza del perfezionamento attraverso apposita documentazione scritta, come previsto dall'art. 51, commi 6 e 7, d. Igs. 206/2005 e dall'intera disciplina di settore, con conseguente insussistenza della fattispecie di reato di sostituzione di persona, sia sotto l'aspetto oggettivo che sotto l'aspetto soggettivo, per mancata individuazione dell'interlocutore della telefonata con l'operatore del'Enel; 2.3 violazione di legge, in riferimento all'art. — _Corte di Cassazione — penale, sez. 5, n. 2431/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 49 d.lgs. 206/2005 (codice del consumo) (Obblighi di informazione nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali) — testo vigente, aggiornamento archivio n.d., versione `6b2cc6bb5d44fa6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49
@@ -83,7 +83,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — penale, sez. 5, n. 2431/2022 (testo integrale) — versione `1227b0a0cab3616c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2022502431S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|2431/2022

@@ -1,6 +1,6 @@
 # Rescissione del contratto
 
-- ID: `ist-rescissione` · materia: contratti · revisione 7 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-rescissione` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di rescissione entro un anno dalla conclusione del contratto.
@@ -47,17 +47,18 @@
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Lo squilibrio economico iniziale tra le prestazioni può rilevarecosì ai fini della rescissione del contratto a norma dell'articolo 1447 c.c., odell'articolo 1448, in considerazione dello stato di bisogno o di pericolo dialcuno dei contraenti; come può rilevare ai fini dell'annullabilità a normadell'articolo 428 c.c., del contratto stipulato da persone incapaci. — _Corte di Cassazione — civile, sez. 2, n. 15231/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ianteurbanistica che li rendeva tali, ancorché adottata dal Comune, non fossestata ancora approvata dalla Regione; un terreno poteva essere ritenutoedificabile ai fini della sua valutazione solo ove si fosse completato l’iterprocedimentale dello strumento urbanistico.Il secondo motivo è rubricato come segue: vizio di motivazione perviolazione dell’art. 1447 c.c. in relazione al 360 n° 5 c.p.c. — _Corte di Cassazione — civile, sez. 2, n. 10095/2026_ (passaggio letto nel testo integrale della pronuncia)
-- i Pietro Debora; C) dell’impossibilità di pervenire a qualsiasi conclusione probatoria per effetto della mera sussistenza di un procedimento penale nei confronti del convenuto, nascente da querela di parte, profilo, questo, che non avrebbe potuto giustificare il convincimento del giudice circa la sussistenza del pericolo idoneo alla rescissione ex art. 1447 c.c., trattandosi di processo ancora all’inizio della fase dibattimentale, senza che dal suo svolgimento potesse ritenersi raggiunta la prova della colpevolezza nei confronti di alcuno degli imputati; D) dell’acritico riferimento alle risultanze dell’espletata consulenza tecnica d’ufficio, che avrebbe sovrastimato il bene oggetto di consulenza, non ten — _Corte di Cassazione — civile, sez. 2, n. 1480/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 4L'impugnante, infine, evocando l'art. 1448 cod. civ., dubita della natura distrattiva della vendita, ancorché avvenuta ad un prezzo inferiore del 40 °A) rispetto a quello di mercato, in quanto si trattava pur sempre di un importo superiore ai costi sostenuti per la costruzione, anche tenuto conto dei difetti dell'immobile e dell'assenza di altri aspiranti compratori. — _Corte di Cassazione — penale, sez. 5, n. 38856/2026_ (passaggio letto nel testo integrale della pronuncia)
-- I convenuti, pertanto, spiegavanodomanda riconvenzionale con la quale chiedevano di dichiararsi lasimulazione assoluta della compravendita intercorsa tra le parti, larescissione del contratto per lesione ex art. 1448 c.c., nonché larisoluzione del contratto di compravendita per mancato pagamento delprezzo. — _Corte di Cassazione — civile, sez. 3, n. 24199/2026_ (passaggio letto nel testo integrale della pronuncia)
-- A fondamento della domanda i ricorrentiavevano esposto quanto segue: nel 1973 intervenne la richiamatacompravendita immobiliare tra Pasquale Cascone e Filippo Iannuccilli,impugnata da Arnaldo Cascone, in qualità di erede di Pasquale Casconedeceduto dopo pochi mesi (nel novembre 1973), ex art.1448 c.c.; eraseguita una causa lunga e complessa, definitivamente conclusasi nel2013, dopo il rigetto del ricorso per cassazione contro la sentenza dellaCorte d’Appello di Napoli che, confermando il primo grado, avevapronunciato la rescissione del contratto di compravendita; in corso dicausa sia Arnaldo Cascone che Filippo Iannuccilli erano deceduti ed era — _Corte di Cassazione — civile, sez. 2, n. 19643/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Né potrebbe assumere rilievo, trattandosi di un inconveniente di fatto, il dato dell'aver venduto l'attività ad un prezzo ridotto, tanto più a fronte del rimedio dell'azione generale di rescissione ex art. 1448 del codice civile, alla quale sarebbe stato possibile fare ricorso per recuperare l'evidente sproporzione tra il valore dell'attività commerciale e il prezzo pagato dal terzo compratore. — _Corte costituzionale, n. 90/2024_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) e di contratto rescindibile (art. 1450 cod. civ.), si giustifica, per un verso, in ragione del principio di conservazione del contratto, per l’altro in ragione della circostanza che la rettifica operata dalla parte non onerata (la cui adeguatezza, in caso di contestazione, è sottoposta al controllo del giudice: cfr. — _Corte di Cassazione — civile, sez. 3, n. 18666/2025_ (passaggio letto nel testo integrale della pronuncia)
+- ) e di contratto rescindibile ( art. 1450 cod. civ.), si giustifica, per un verso, inragione del principio di conservazione del contratto, per l’altro in ragione della circostanza che la rettifica operata dalla parte non onerata (la cui adeguatezza, in caso di contestazione, è sottoposta al controllo del giudice: c fr. — _Corte di Cassazione — civile, sez. 3, n. 16113/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 3, c.p.c., la violazione e falsa applicazione dell’art. 1450 c.c., per avere la Corte d’appello disatteso la domanda subordinata di riconduzione ad equità del contratto, sulla scorta della insufficienza della somma offerta, senza considerare che nella comparsa di costituzione del giudizio di prime cure era stato chiaramente indicato che la somma per la riconduzione ad equità poteva essere quella diversa di giust — _Corte di Cassazione — civile, sez. 2, n. 6311/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «con_rescissione»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 10095/2026, Corte di Cassazione — civile, sez. 2, n. 1480/2025, Corte di Cassazione — civile, sez. 3, n. 24199/2026, Corte di Cassazione — civile, sez. 2, n. 19643/2026, Corte di Cassazione — civile, sez. 2, n. 22333/2026, Corte di Cassazione — civile, sez. 2, n. 10095/2026.
 
 ## Fonti con versione
 - art. 1447 c.c. (Contratto concluso in stato di pericolo) — testo vigente, aggiornamento archivio n.d., versione `ab72f04c7301a5a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1447
@@ -80,11 +81,11 @@
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte costituzionale, n. 19/2025 (testo integrale) — versione `cc1:be43498eb249` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/19
 - Corte di Cassazione — civile, sez. 2, n. 15231/2026 (testo integrale) — versione `3e6bf787e4b0ebe0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215231O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 10095/2026 (testo integrale) — versione `53c138003d4ec7ba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026210095O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1480/2025 (testo integrale) — versione `515d98322e37c57d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025201480O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 38856/2026 (testo integrale) — versione `8c7dbe7d26210a27` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538856S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24199/2026 (testo integrale) — versione `8a2cdc77a54356d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324199O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19643/2026 (testo integrale) — versione `05e697f63bf9ecdb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219643O&rows=1&wt=json
+- Corte costituzionale, n. 90/2024 (testo integrale) — versione `cc1:89c33a2d193d` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/90
+- Corte di Cassazione — civile, sez. 3, n. 18666/2025 (testo integrale) — versione `9d7f1a492e1795d6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025318666O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 16113/2025 (testo integrale) — versione `df8ed842f7f1e01e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025316113S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 6311/2024 (testo integrale) — versione `6160ae54b8f66ef4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024206311O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -94,3 +95,5 @@
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cc:1450, norma:cc:1451, norma:cc:1452, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|19/2025, pronuncia:Corte di Cassazione — civile|10095/2026, pronuncia:Corte di Cassazione — civile|1480/2025, pronuncia:Corte di Cassazione — civile|15231/2026, pronuncia:Corte di Cassazione — civile|19643/2026, pronuncia:Corte di Cassazione — civile|24199/2026, pronuncia:Corte di C
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|90/2024, pronuncia:Corte di Cassazione — civile|10095/2026
+- r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16113/2025, pronuncia:Corte di Cassazione — civile|18666/2025, pronuncia:Corte di Cassazione — civile|6311/2024, pronuncia:Corte di Cassazione — civile|1480/2025, pronuncia:Corte di Cassazione — civile|19643/2026, pronuncia:Corte di Cassazione — civile|24199/2026

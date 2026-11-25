@@ -1,6 +1,6 @@
 # Pegno dei beni mobili
 
-- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2786 c.c., art. 2787 c.c., art. 2788 c.c., art. 2789 c.c..
@@ -50,8 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - da parte dellabanca del relativo controvalore di euro 311.250, avvenute nel corsodella procedura di concordato preventivo cui era stata ammessa lasocietà, nonché l’efficacia e opponibilità della clausola di estensionedel pegno contenuta nel contratto stipulato il 3 giugno 2013.La questione centrale investe il rapporto tra la disciplina del pegno,l’art. 2787 c.c., la normativa concorsuale e le regole in tema diconcordato preventivo, sullo sfondo della controversa qualificazionegiuridica dell’operazione compiuta dalla banca, qualificata dallaricorrente come escussione del pegno e dalla banca comecompensazione tra opposte posizioni creditorie. — _Corte di Cassazione — civile, sez. 3, n. 29269/2026_ (passaggio letto nel testo integrale della pronuncia)
 - si è costituito in giudizioed ha eccepito: - il difetto della legittimazione (rectius titolarità)della opponente, non risultando dimostrato che la stessa siadivenuta cessionaria del credito insinuato; - che l’atto costitutivodel pegno non ha data certa e non è, quindi, opponibile alfallimento; - che non risulta integrato il requisito richiestodall’art. 2787 c.c., sul rilievo che né l’atto costitutivo né ladocumentazione contabile allegata, peraltro privi di data certa,contengono una sufficiente indicazione del credito garantito.2.1. — _Corte di Cassazione — civile, sez. 1, n. 24674/2026_ (passaggio letto nel testo integrale della pronuncia)
 - za diinteresse della Deutsche Bank che con riguardo al rapporto tra sequestro penale e procedura diespropriazione forzata presso terzi intrapresa dall’istituto bancario sulla scorta della sentenza n.7200/2023 del Tribunale di Milano, provvisoriamente esecutiva, che – riconosciuto l’indebitooggettivo – aveva condannato Dagna Valentina ai sensi dell’art. 2789 cod. civ. alla reintegrazionedella garanzia pignoratizia lesa.1.2. — _Corte di Cassazione — penale, sez. 2, n. 13413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con l’unico mezzo del ricorso si deduce “Violazione e falsa applicazione degli artt. 2790, 2795, 1176 e 1375 c.c. in relazione al motivo di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 2316/2026_ (passaggio letto nel testo integrale della pronuncia)
 - in relazione agli artt. 2790, 1176, 2795, 1227 cod.civ., con riferimento alla omessa vendita delle azioni privilegiate Unipol che erano in via di deterioramento ed alla violazione da parte della banca del dovere impostogli quale custode delle azioni Unicredit S.p.A. — _Corte di Cassazione — civile, sez. 3, n. 29831/2024_ (passaggio letto nel testo integrale della pronuncia)
+- s.p.a., violato lo specifico obbligo di conservazione dei beni conferiti in pegno, ex art. 2790 cod. civ. (che imponeva loro di trasferire i titoli azionari in oggetto prima della comRita perdita di valore o, quantomeno, di fornire informazioni al titolare delle azioni sull'imminente rischio di insolvenza della FIN.PART., in modo tale da consentirne tempestivamente la vendita), e per non aver eseguito il contratto di pegno secondo buona fede, ex art. — _Corte di Cassazione — civile, sez. 1, n. 6549/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 2316/2026, Corte di Cassazione — civile, sez. 3, n. 18496/2024.
 
 ## Fonti con versione
 - art. 2786 c.c. (Costituzione) — testo vigente, aggiornamento archivio n.d., versione `9bd4b4ea6f8b81ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2786
@@ -84,8 +85,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 29269/2026 (testo integrale) — versione `a34455249aaf1ccb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329269S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 24674/2026 (testo integrale) — versione `c8a2753a80b078c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026124674O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 13413/2026 (testo integrale) — versione `246a2b41338afc86` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026213413S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 2316/2026 (testo integrale) — versione `c6162bab89edd71f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302316O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 29831/2024 (testo integrale) — versione `90a839d66fba5a66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329831O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 6549/2023 (testo integrale) — versione `a349856b91aac80e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023106549O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6549/2023, pronuncia:Corte di Cassazione — civile|2316/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

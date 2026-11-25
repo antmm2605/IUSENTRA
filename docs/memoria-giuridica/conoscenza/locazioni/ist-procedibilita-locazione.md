@@ -1,7 +1,7 @@
 # Condizioni di procedibilità nelle cause di locazione
 
-- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 7 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 8 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con citazione per la convalida, senza mediazione preventiva; mediazione da avviare dopo il mutamento del rito, se il giudizio prosegue nel merito; Tribunale del luogo dell'immobile.
 
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 392 del 1978, norma che, per un verso, consente al conduttore di chiedere e ottenere, in deroga alla disciplina ordinaria della risoluzione del contratto mediante il meccanismo processuale della convalida di sfratto per morosità ex art. 658 del codice di procedura civile, un ulteriore termine per sanare la morosità e, per un altro, proprio in virtù della valenza eccezionale della concessione di tale termine, pretende, come costantemente ribadito nella giurisprudenza di legittimità, che, per evitare la convalida, il conduttore sani integralmente la morosità e provveda al pagamento delle spese di un procedimento inc — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il sesto motivo viene denunciata “violazione dell'art. 658 c.p.c.come modificato dal d.lgs. — _Corte di Cassazione — civile, sez. 3, n. 11406/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il secondo motivo il ricorrente denuncia “Improcedibilità e inammissibilità della domanda di risoluzione per inadempimento introdotta con l’intimazione di sfratto per morosità - Violazione e falsa applicazione dell’art. 658 c.p.c. - Pregressa cessazione del contratto per finita locazione - Vizio di motivazione (art. — _Corte di Cassazione — civile, sez. 3, n. 32869/2025_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione al combinato disposto degli artt. 658 c.p.c., 426 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 11802/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 392 del 1978, trovi applicazione soltanto nel procedimento per convalida di sfratto (art. 658 cod. proc. civ.), mentre nell'ordinario giudizio di risoluzione del contratto per inadempimento, applicandosi la regola generale stabilita dall' art. — _Corte costituzionale, n. 3/1999_ (passaggio letto nel testo integrale della pronuncia)
 - 392, nella parte in cui, per costante interpretazione giurisprudenziale, prevede che la sanatoria giudiziale della morosità si applichi al solo procedimento per convalida di sfratto ex art. 658 del codice di procedura civile e non anche all'ordinario giudizio di risoluzione per inadempimento (nel qual caso non sarebbe dato al conduttore di adempiere l'obbligazione dopo la proposizione della domanda ai sensi del terzo comma dell'art. — _Corte costituzionale, n. 2/1992_ (passaggio letto nel testo integrale della pronuncia)
-- n.149 del 2022), aisensi del quale, in presenza di una doppia decisione conforme in fatto,il ricorso per cassazione può essere proposto esclusivamente per imotivi di cui ai numeri 1), 2), 3) e 4) del primo comma dell'articolo360;con l’ottavo motivo, la ricorrente censura la sentenza impugnataper violazione e falsa applicazione dell’art. 5 cpv. 2, ultimo periodo,d.lgs n. 28/2010 e dell’art 221 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
+- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
+- Né la moltiplicazione dei compiti affidati agli avvocati dello Stato (media-conciliazione ex art. 5 del decreto legislativo 4 marzo 2010, n. 28, recante l'«Attuazione dell'articolo 60 della legge 18 giugno 2009, n. — _Corte costituzionale, n. 133/2016_ (passaggio letto nel testo integrale della pronuncia)
+- Casso 30730/2019) eche "in tema di risoluzione del contratto di locazione di immobili urbani aduso diverso da quello abitativo, benché il criterio legale dipredeterminazione della gravità dell'inadempimento ex art. 5 della l. n.392 del 1978 non trovi diretta applicazione, esso può, comunque, essereconsiderato quale parametro di orientamento per valutare in concreto, aisensi dell'art. — _Corte di Cassazione — civile, sez. 3, n. 16285/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Con riferimento alle locazioni urbane abitative uno specifico criterio è poi dettato dall'art. 5 della legge n. 392 del 1978, che prende in considerazione il mancato pagamento del canone decorsi venti giorni dalla scadenza prevista, ovvero il mancato pagamento, nel termine previsto, degli oneri accessori quando l'importo non pagato superi quello di due mensilità del canone. — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «procedibilita_locazione»
@@ -61,6 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -74,12 +75,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
-- Corte di Cassazione — civile, sez. 3, n. 11406/2026 (testo integrale) — versione `8e574bc669a41d3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311406O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 32869/2025 (testo integrale) — versione `aa30479390b6a68c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332869O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11802/2025 (testo integrale) — versione `c12e7a4d7374785b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025311802O&rows=1&wt=json
 - Corte costituzionale, n. 3/1999 (testo integrale) — versione `cc1:78fc60d803e9` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/3
 - Corte costituzionale, n. 2/1992 (testo integrale) — versione `cc1:b6d6621394e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/2
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
+- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
+- Corte costituzionale, n. 133/2016 (testo integrale) — versione `cc1:1f14282c367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/133
+- Corte di Cassazione — civile, sez. 3, n. 16285/2026 (testo integrale) — versione `5b5ee1563b2ecee2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026316285O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -89,3 +89,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2948
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11802/2025, pronuncia:Corte di Cassazione — civile|29672/2026, pronuncia:Corte di Cassazione — civile|32869/2025

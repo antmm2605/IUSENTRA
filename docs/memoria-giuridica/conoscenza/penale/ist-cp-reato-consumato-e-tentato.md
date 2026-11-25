@@ -1,6 +1,6 @@
 # Reato consumato e tentato
 
-- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 c.p., art. 40 c.p., art. 41 c.p., art. 42 c.p..
@@ -48,10 +48,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - on nel caso di manifesta criminositàdell’ordine medesimo.Quanto alla verifica della sussistenza dell’elemento soggettivo, la Corteperviene alla conclusione che la pretesa convinzione dell’imputato di poterlegittimamente disattendere gli ordini ricevuti non fosse idonea ad escluderne lacolpevolezza.Al riguardo, il giudice di seconde cure richiama l’art. 39 cod.pen.mil.pace,secondo cui «il militare non può invocare a propria scusa l’ignoranza dei doveriinerenti al suo stato militare», tenuto conto, peraltro, della pronuncia diincostituzionalità intervenuta con sentenza n. — _Corte di Cassazione — penale, sez. 1, n. 25798/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ll'elencare in maniera tassativa e vincolante per l'interprete le "specie" di pene principali che si applicano a seguito della commissione di un fatto-reato, da un lato, fornisce il criterio di tipo nominalistico per identificare l'illecito criminale rispetto agli altri tipi di illecito previsti dall'ordinamento e, al contempo, coordinandosi con l'art. 39 cod. pen., introduce il criterio formale di individuazione delle due fattispecie tipiche di reato, i delitti e le contravvenzioni. — _Corte di Cassazione — penale, sez. 6, n. 23041/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il terzo motivo ha lamentato l’inosservanza dell’art. 39 cod. pen. in combinatodisposto con l’art. — _Corte di Cassazione — penale, sez. 1, n. 21640/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 61 del 1995 – dichiarativa della parziale incostituzionalità dell'art. 39 del codice penale militare di pace, in tema di inescusabilità dell'ignoranza dei doveri inerenti allo stato militare – anche alle ipotesi in cui l'ignoranza verta sull'eventuale presupposto normativo della fattispecie incriminatrice (nella specie, norma regolamentare che faceva obbligo alle reclute di presentarsi nei giorni stabiliti dal manifesto di chiamata). — _Corte costituzionale, n. 322/2007_ (passaggio letto nel testo integrale della pronuncia)
-- 329); che la suddetta disciplina - prosegue il giudice a quo - si riconnette alla previsione contenuta nell'art. 39 cod. pen. mil. — _Corte costituzionale, n. 141/2001_ (passaggio letto nel testo integrale della pronuncia)
-- 1173 c.c.; 1218; 2043, 2697 c.c.; art. 40 c.p.; art. — _Corte di Cassazione — civile, sez. 3, n. 29540/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 36 del codice penale in Svizzera; paragrafo 19 StGB in Austria; art. 40 del codice penale in Belgio), appare anche coerente col diritto dell'Unione europea: al riguardo, l'art. — _Corte costituzionale, n. 54/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 267, non interrompono il nesso di causalità tra l'operazione dolosa e l'evento, costituito dal fallimento della società, né la preesistenza alla condotta di una causa in sé efficiente del dissesto, valendo la disciplina del concorso causale di cui all'art. 41 cod. pen., né il fatto che l'operazione dolosa in questione abbia cagionato anche solo l'aggravamento di un dissesto già in atto, poiché la nozione di fallimento, collegata al fatto storico della sentenza che lo dichiara, è ben distinta 8da quella di dissesto, la quale ha natura economica ed implica un fenomeno in sè reversibile (Sez. — _Corte di Cassazione — penale, sez. 5, n. 39361/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., si determina una sensibile attenuazione della gravità concreta del reato, sia sul piano oggettivo che sul piano soggettivo: da un lato, infatti, l'attenuante in parola, in deroga al principio generale di cui all'art. 41 cod. pen., attribuisce rilievo al concorso di cause diverse dall'azione od omissione del colpevole, sicché il giudizio sulla gravità di tale condotta deve tenere conto del fatto che essa non è la causa esclusiva dell'evento (nella specie, ascrivibile solo in parte alla guida incauta dell'imputata, in quanto riconducibile anche al fatto illecito della vittim — _Corte costituzionale, n. 146/2023_ (passaggio letto nel testo integrale della pronuncia)
+- - un'inedita attenuante ad effetto speciale del tutto particolare perché attiene all'efficienza causale e che vale - in via eccezionale - a derogare al principio dell'equivalenza delle concause (art. 41 cod. pen.). — _Corte costituzionale, n. 88/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 9/1972: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 322/2007, Corte costituzionale, n. 141/2001, Corte di Cassazione — civile, sez. 3, n. 29540/2026, Corte di Cassazione — penale, sez. 5, n. 40358/2026, Corte costituzionale, n. 17/1995.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 29436/2026.
 
 ## Fonti con versione
@@ -87,10 +88,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 58-bis c.p. (Procedibilità per i reati commessi col mezzo della stampa) — testo vigente, aggiornamento archivio n.d., versione `b0fe4dca608fc101` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art58bis
 - Corte di Cassazione — penale, sez. 1, n. 25798/2026 (testo integrale) — versione `e1ae8ac520de9a93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026125798S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 23041/2026 (testo integrale) — versione `2af12876649a79ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026623041S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 21640/2026 (testo integrale) — versione `a72a69abff750965` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026121640S&rows=1&wt=json
-- Corte costituzionale, n. 322/2007 (testo integrale) — versione `cc1:349bb4e6560e` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/322
-- Corte costituzionale, n. 141/2001 (testo integrale) — versione `cc1:d605503815b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/141
-- Corte di Cassazione — civile, sez. 3, n. 29540/2026 (testo integrale) — versione `c55a2815d228c1a0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329540O&rows=1&wt=json
+- Corte costituzionale, n. 54/2026 (testo integrale) — versione `cc1:9dd7da9eaaf3` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/54
+- Corte di Cassazione — penale, sez. 5, n. 39361/2026 (testo integrale) — versione `30a5b264e93ceef5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539361S&rows=1&wt=json
+- Corte costituzionale, n. 146/2023 (testo integrale) — versione `cc1:b067b20ddcf9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/146
+- Corte costituzionale, n. 88/2019 (testo integrale) — versione `cc1:3246fd67ffd3` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/88
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte costituzionale|88/2019, pronuncia:Corte di Cassazione — penale|39361/2026, pronuncia:Corte costituzionale|141/2001, pronuncia:Corte costituzionale|322/2007, pronuncia:Corte di Cassazione — civile|29540/2026, pronuncia:Corte di Cassazione — penale|21640/2026

@@ -1,6 +1,6 @@
 # Procedimenti cautelari in generale
 
-- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 669-bis c.p.c., art. 669-ter c.p.c., art. 669-quater c.p.c., art. 669-quinquies c.p.c..
@@ -14,7 +14,7 @@
 ## Presupposti
 - Quando vi è causa pendente per il merito la domanda deve essere proposta al giudice della stessa. — _art. 669-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la causa pende davanti al giudice straniero, e il giudice italiano non è competente a conoscere la causa in merito, si applica il terzo comma dell'articolo 669 ter. — _art. 669-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se la controversia è oggetto di clausola compromissoria o è compromessa in arbitri anche non rituali o se è pendente il giudizio arbitrale, la domanda si propone al giudice che sarebbe stato competente a conoscere del merito, salvo quanto disposto dall'articolo 818, primo comma. 173. — _art. 669-quinquies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la controversia è oggetto di clausola compromissoria o è compromessa in arbitri anche non rituali o se è pendente il giudizio arbitrale, la domanda si propone al giudice che sarebbe stato competente a conoscere del merito, salvo quanto disposto dall'articolo 818, primo comma. — _art. 669-quinquies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, sentite le parti, omessa ogni formalità non essenziale al contraddittorio, procede nel modo che ritiene più opportuno agli atti di istruzione indispensabili in relazione ai presupposti e ai fini del provvedimento richiesto, e provvede con ordinanza all'accoglimento o al rigetto della domanda. — _art. 669-sexies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la convocazione della controparte potrebbe pregiudicare l'attuazione del provvedimento, provvede con decreto motivato assunte ove occorra sommarie informazioni. — _art. 669-sexies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -31,17 +31,17 @@
 ## Rimedi e forme
 - Il terzo comma dell'articolo 669-ter si applica altresì nel caso in cui l'azione civile è stata esercitata o trasferita nel processo penale, salva l'applicazione del comma 2 dell'articolo 316 del codice di procedura penale. — _art. 669-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - A tale udienza il giudice, con ordinanza, conferma, modifica o revoca i provvedimenti emanati con decreto. — _art. 669-sexies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Con il provvedimenti di accoglimento o di conferma ovvero con il provvedimento di modifica il giudice può imporre all'istante, valutata ogni circostanza, una cauzione per l'eventuale risarcimento dei danni. 72. — _art. 669-undecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Con il provvedimenti di accoglimento o di conferma ovvero con il provvedimento di modifica il giudice può imporre all'istante, valutata ogni circostanza, una cauzione per l'eventuale risarcimento dei danni. — _art. 669-undecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- La domanda si propone con ricorso al giudice competente. 178. — _art. 669-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda si propone con ricorso al giudice competente. — _art. 669-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Prima dell'inizio della causa di merito la domanda si propone al giudice competente a conoscere del merito. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se competente per la causa di merito è il conciliatore, la domanda si propone al tribunale. 90 Se il giudice italiano non è competente a conoscere la causa di merito, la domanda si propone al giudice, che sarebbe competente per materia o valore, del luogo in cui deve essere eseguito il provvedimento cautelare. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- A seguito della presentazione del ricorso il cancelliere forma il fascicolo d'ufficio e lo presenta senza ritardo al presidente del tribunale il quale designa il magistrato cui è affidata la trattazione del procedimento. 90. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- A seguito della presentazione del ricorso il cancelliere forma il fascicolo d'ufficio e lo presenta senza ritardo al presidente del tribunale il quale designa il magistrato cui è affidata la trattazione del procedimento. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la causa pende davanti al tribunale la domanda si propone all'istruttore oppure, se questi non è ancora designato o il giudizio è sospeso o interrotto, al presidente, il quale provvede ai sensi dell'ultimo comma dell'articolo 669-ter. — _art. 669-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
-- In tale caso l'istante deve fornire la prova del momento in cui ne è venuto a conoscenza Se la causa di merito è devoluta alla giurisdizione di un giudice straniero o ad arbitrato, ovvero se l'azione civile è stata esercitata o trasferita nel processo penale, i provvedimenti previsti dal presente articolo devono essere richiesti dal giudice che ha emanato il provvedimento cautelare, salvo quanto disposto dall'articolo 818, primo comma. 173. — _art. 669-decies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In tale caso l'istante deve fornire la prova del momento in cui ne è venuto a conoscenza Se la causa di merito è devoluta alla giurisdizione di un giudice straniero o ad arbitrato, ovvero se l'azione civile è stata esercitata o trasferita nel processo penale, i provvedimenti previsti dal presente articolo devono essere richiesti dal giudice che ha emanato il provvedimento cautelare, salvo quanto disposto dall'articolo 818, primo comma. — _art. 669-decies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - civ.”, chi edendo nelle conclusioni di “dichiarare la nullità ovvero l’annullamento” didue ordinanze e di un decreto emessi dal Giudice del lavoro del Tribunale di Catanzaro nonché di “accoglier e tutte le questioni addotte con il ricorso introduttivo ex art. 669-ter c.p.c.”, successivamente elencate, concludendo con la richiesta che “a seguito del presente ricorso, dichiari le competenze del Tribunale di Cosenza ovvero del Tribunale di Salerno”. — _Corte di Cassazione — civile, sez. L, n. 6152/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 669-ter e 669-quater del codice di procedura civile, promosso con ordinanza emessa il 13 marzo 1997 dal giudice di pace di Aversa sul ricorso proposto da Belluomo Saverio ed altri contro il Condominio "Parco Vassallo" di Aversa, iscritta al n. — _Corte costituzionale, n. 44/1998_ (passaggio letto nel testo integrale della pronuncia)
 - In tesi, la pronuncia del Tribunale non avrebbe tenuto conto del fatto che la decadenza dall'azione di illegittimità del licenziamento poteva essere rilevata d'ufficio; che l'avvocataSerra non ha patrocinato la fase decisoria del giudizio di nullità del licenziamento, avendo ella incardinato un giudizio diverso dal ricorso ex art. 669 - quater cod. proc. civ.; che tale ultimo giudizio era stato incardinato da un diverso difensore, subentrato all'avvocataSerra, il quale ha avuto esito negativo in sede di reclamo proposto dal datore di lavoro del Volpe; che le somme corrisposte al Volpe nel giudizio incardinato dall'avvocata Serra non sono state imputate al risarcimento del danno da illegittimo licenziam — _Corte di Cassazione — civile, sez. 2, n. 31666/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Costituitasi in giudizio, Lorefice Santa chiese il rigetto della domanda e, in via riconvenzionale, la condanna dell'attore al rilascio del medesimo fondo, del quale la predetta fu autorizzata al sequestro con ordinanza ex art. 669 - quater cod. proc. civ. del 30/03/2010, revocata poi in sede di reclamo con ordinanza del 21/06/2010. — _Corte di Cassazione — civile, sez. 2, n. 25624/2024_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 669-quater del codice di procedura civile, promosso dal Tribunale ordinario di Siena, in funzione di giudice del lavoro, nel procedimento vertente tra la Banca Monte dei Paschi di Siena spa e L. — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -63,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25624/2024, Corte costituzionale, n. 44/1998, Corte costituzionale, n. 26/2010, Corte di Cassazione — civile, sez. 3, n. 12064/2023, Corte costituzionale, n. 212/2020, Corte costituzionale, n. 363/2010.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 87/2021.
 
 ## Fonti con versione
@@ -88,8 +89,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. L, n. 6152/2026 (testo integrale) — versione `0e21c227ec2a4c90` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L06152O&rows=1&wt=json
 - Corte costituzionale, n. 44/1998 (testo integrale) — versione `cc1:c2c723c91736` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/44
 - Corte di Cassazione — civile, sez. 2, n. 31666/2025 (testo integrale) — versione `af553e9d38175386` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025231666S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 25624/2024 (testo integrale) — versione `f77117b01df490c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024225624O&rows=1&wt=json
+- Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|15129/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|424/1998, pronuncia:Corte di Cassazione — civile|25624/2024
+- r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte costituzionale|424/1998

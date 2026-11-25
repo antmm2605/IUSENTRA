@@ -1,7 +1,7 @@
 # Esercizio della tutela
 
-- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.c., art. 358 c.c., art. 360 c.c., art. 361 c.c..
 
@@ -50,10 +50,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - , ma - ben più radicalmente - la privazione, per tutto il tempo della sospensione, dell'intero fascio di diritti, poteri e obblighi inerenti al concetto legale di «responsabilità genitoriale», con conseguente venir meno di ogni potere di assumere decisioni "per" il figlio: comprese quelle che attengono alle sue necessità di vita quotidiana e che l'art. 357 cod. civ., nel disciplinare i poteri del tutore, indica riassuntivamente con l'espressione «cura della persona». — _Corte costituzionale, n. 102/2020_ (passaggio letto nel testo integrale della pronuncia)
 - 12 delle disposizioni sulla legge in generale, poiché, al contrario, gli artt. 357 e 414 cod. civ., in tema di poteri del tutore, già allo stato avrebbero precluso l'accoglimento della domanda, non potendosi attribuire al primo, a parere della Camera, la prerogativa di «disporre della vita del soggetto tutelato»; che, parimenti, l'art. — _Corte costituzionale, n. 334/2008_ (passaggio letto nel testo integrale della pronuncia)
-- verrebbe a "travolgere uno dei principi di politica legislativa sui quali tutta la disciplina della materia si fonda: quello della gratuità dell'ufficio tutelare"; che, quanto all'infondatezza, l'Avvocatura rileva che l'ordinanza di rimessione mette a raffronto due situazioni non assimilabili, stante la precisa differenza tra le due funzioni che l'art. 357 cod. civ. affida al tutore, quella della cura della persona e quella dell'amministrazione, con rappresentanza, del patrimonio: la seconda funzione richiede una speciale disciplina che compensi in qualche misura le deficienze che, dal punto di vista della gestione patrimoniale, può comportare la scelta del tutore nella cerchia delle persone legate all'incapa — _Corte costituzionale, n. 1073/1988_ (passaggio letto nel testo integrale della pronuncia)
-- città di Pescara, e pur vero cheavesse trovato lavoro in quella città per un breve periodo del 2021, gliulteriori elementi allegati a supporto delle proprie difese dimostravano chedal 2018 si era trasferito in Svizzera, ivi facendo ritorno.Premesso che con il primo motivo di ricorso non è richiamato ilparametro di censura, tra quelli previsti dall’art. 360 c.c., entro cui ècollocato il motivo stesso, esso risulta inammissibile.Nello svolgimento della difesa il ricorrente intende in concreto porre indiscussione le conclusioni fattuali cui è pervenuto il giudice d’appello,ritenendole insufficienti o contraddette da ulteriori elementi, che, a suo dire,avrebbero dovuto essere valorizzati.Con ciò, tuttavia, c — _Corte di Cassazione — civile, sez. 5, n. 28850/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo denuncia, sempre in relazione al nD.a ta3 p ubdbleical zione 27/09/2026primo comma dell’art. 360 c.c., violazione dell’art. — _Corte di Cassazione — civile, sez. L, n. 25864/2026_ (passaggio letto nel testo integrale della pronuncia)
-- quanto alla terza sanzione, era documentato che l’attore, afronte della richiesta del Saccotelli di integrare una relazione conl’indicazione dei motivi di cui all’art. 360 del “codice civile”, avevainviato al diretto superiore, e per conoscenza anche al CapoDipartimento, al Capo Dipartimento Risorse Umane, al DirettoreGenerale, al Capo di Gabinetto e all’Assessore al Bilancio, una mail cheadditava il banale errore di indicazione nel quale il Saccotelli era incorsoad elemento di discredito («Affermare ciò è a dir poco sconvolgente loNu — _Corte di Cassazione — civile, sez. L, n. 24868/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) o l'esercizio della tutela (art. 360 cod. civ.). — _Corte costituzionale, n. 83/2011_ (passaggio letto nel testo integrale della pronuncia)
+- effettiva la distinzione ed eventuale la discordanza tra volontà del tutore e volontà del minore che l'ordinamento prevede, in caso di opposizione di interessi tra l'uno e l'altro, la traslazione della rappresentanza dal tutore al protutore e, qualora l'opposizione di interessi sussistesse anche nei confronti di costui, ad un curatore speciale, ex art. 360 del codice civile. — _Corte costituzionale, n. 182/1988_ (passaggio letto nel testo integrale della pronuncia)
+- La disposizione era già presente nel testo originario della legge Basaglia, ricalcando l'art. 361 cod. civ., in materia di tutela del minore, ma finalizzando i poteri ufficiosi a una visione patrimonialista. — _Corte costituzionale, n. 76/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 1073/1988, Corte di Cassazione — civile, sez. 5, n. 28850/2026, Corte di Cassazione — civile, sez. L, n. 25864/2026, Corte di Cassazione — civile, sez. L, n. 24868/2026, Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 1, n. 26370/2025.
 
 ## Fonti con versione
 - art. 357 c.c. (Funzioni del tutore) — testo vigente, aggiornamento archivio n.d., versione `b57a2417c2da5c28` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art357
@@ -91,11 +91,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 382 c.c. (Responsabilità del tutore e del protutore) — testo vigente, aggiornamento archivio n.d., versione `2ec952b26f1bca5f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art382
 - Corte costituzionale, n. 102/2020 (testo integrale) — versione `cc1:501724640193` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/102
 - Corte costituzionale, n. 334/2008 (testo integrale) — versione `cc1:ef6c137b1e13` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/334
-- Corte costituzionale, n. 1073/1988 (testo integrale) — versione `cc1:1292bff789d9` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/1073
-- Corte di Cassazione — civile, sez. 5, n. 28850/2026 (testo integrale) — versione `02f83a7bb4d498d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528850O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 25864/2026 (testo integrale) — versione `bbb4cc267a875dbc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25864O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 24868/2026 (testo integrale) — versione `34ad9a85f8db200c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24868O&rows=1&wt=json
+- Corte costituzionale, n. 83/2011 (testo integrale) — versione `cc1:e6503c849c8d` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/83
+- Corte costituzionale, n. 182/1988 (testo integrale) — versione `cc1:5a8a7a27020d` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/182
+- Corte costituzionale, n. 76/2025 (testo integrale) — versione `cc1:f9805b114bcc` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/76
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte costituzionale|1073/1988, pronuncia:Corte di Cassazione — civile|24868/2026, pronuncia:Corte di Cassazione — civile|25864/2026, pronuncia:Corte di Cassazione — civile|28850/2026
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|83/2011

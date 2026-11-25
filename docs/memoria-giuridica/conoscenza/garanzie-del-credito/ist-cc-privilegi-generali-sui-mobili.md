@@ -1,6 +1,6 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
@@ -44,11 +44,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - so vada giustificata non in relazione alla dimensione della società semplice in quanto concettualmente vicina all’impresa individuale, bensì in relazione alle modalità con cui viene svolta l’attività dalla quale sorge il credito, valutando l’importanza che in essa riveste la prestazione lavorativa dell’imprenditore, che costituisce il bene a cui l’art. 2751 c.c. intende dare tutela”. — _Corte di Cassazione — civile, sez. 1, n. 35314/2023_ (passaggio letto nel testo integrale della pronuncia)
-- ri propose domanda di amissione al passivo del Fallimento di To Good Travel Italia S.r.l., società presso la quale aveva lavorato con contratto a tempo indeterminato sino al 10.6.2017, del credito di €19.512,03 per retribuzioni relative alle mensilità da marzo a giugno 2017 e di € 5.062,39 a titolo di TFR, in privilegio generale sui beni mobili ex art. 2751 c.c., depositando a suo sostegno le buste paga delle relative mensilità e la Certificazione Unica ( CU) 2018. — _Corte di Cassazione — civile, sez. 1, n. 19820/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Deve premettersi che l'originaria formulazione dell'art. 2751 del codice civile prevedeva al numero 6 il credito dell'agente per le provvigioni maturate negli ultimi sei mesi del rapporto, nonché per l'indennità di fine rapporto; previsione questa che seguiva quella analoga in favore del lavoratore subordinato e che, unitamente a quest'ultima, realizzava soltanto in parte l'intento dichiarato nella Relazione al Re (n. — _Corte costituzionale, n. 55/1996_ (passaggio letto nel testo integrale della pronuncia)
-- 4 dell'art. 2751 del codice civile aveva dato la giurisprudenza. — _Corte costituzionale, n. 130/1973_ (passaggio letto nel testo integrale della pronuncia)
-- edell’iscrizione ipotecaria del 12/03/2019 (effettuata cioè dopo l’iniziodella procedura esecutiva e, dunque, insussistente ai fini delladistribuzione); - con l’ottavo motivo denuncia: Violazione e falsaapplicazione dell’artt. 2751 bis c.c., in relazione all’artt. — _Corte di Cassazione — civile, sez. 3, n. 29266/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'Istituto previdenziale subentra nella medesimacollocazione del lavoratore, conservando intatto il privilegio di cui all'art. 2751-bis c.c. ai fini del concorso sul riparto dell'attivo.7. — _Corte di Cassazione — civile, sez. U, n. 26356/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nella specie, è stato acclarato dai giudici di merito, come detto, l'ingente debito per tributi che, a tutto concedere (e anche a non considerare i privilegi speciali di cui avrebbe potuto godere, come quello di cui all'art. 2752 cod. civ.), risultava, al momento dei pagamenti dei canoni, del tutto e reiteratamente pretermesso: il che comporta la correttezza della conclusione de qua. — _Corte di Cassazione — penale, sez. 5, n. 8099/2026_ (passaggio letto nel testo integrale della pronuncia)
+- diritti di imbarco passeggeri, corrispettivo controlli di sicurezza sui passeggeri e bagagli al seguito, corrispettivo di controllo di sicurezza dei bagagli di stiva»; - il medesimo giudice aveva in secondo luogo escluso - «ritenendolo applicabile solamente nei confronti dell'erario» - il privilegio generale di cui al terzo (già quarto) comma dell'art. 2752 del codice civile sul credito di euro 279.580,00, azionato a titolo di addizionale comunale sui diritti di imbarco dei passeggeri sugli aeromobili (d'ora in avanti, anche: addizionale comunale), prevista dall'art. — _Corte costituzionale, n. 80/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Il corretto adempimento degli obblighi tributari è altresì presidiato da una garanzia reale di ampia portata - il privilegio generale sui mobili del debitore in favore dei crediti per tributi diretti dello Stato, per imposta sul valore aggiunto e per tributi degli enti locali (art. 2752 cod. civ.) - e da più specifiche tutele cautelari, quali l'ipoteca e il sequestro conservativo, previste a favore del fisco dall'art. — _Corte costituzionale, n. 90/2018_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 2751-bis c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 167/2022); il testo va letto con le pronunce della Corte.
+- art. 2752 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 170/2013); il testo va letto con le pronunce della Corte.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 19820/2023, Corte costituzionale, n. 130/1973, Corte di Cassazione — civile, sez. 3, n. 29266/2026, Corte di Cassazione — civile, sez. 1, n. 24405/2026, Corte costituzionale, n. 167/2022, Corte costituzionale, n. 1/2020.
 
 ## Fonti con versione
 - art. 2751 c.c. (Crediti per spese funebri, d'infermità, alimenti) — testo vigente, aggiornamento archivio n.d., versione `b935b06e15f10598` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2751
@@ -71,11 +74,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 35314/2023 (testo integrale) — versione `b6a437cad1d3a973` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023135314O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 19820/2023 (testo integrale) — versione `d1ebd1fa315ff9b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023119820S&rows=1&wt=json
 - Corte costituzionale, n. 55/1996 (testo integrale) — versione `cc1:63d783b775e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/55
-- Corte costituzionale, n. 130/1973 (testo integrale) — versione `cc1:180f484d2fc6` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/130
-- Corte di Cassazione — civile, sez. 3, n. 29266/2026 (testo integrale) — versione `02dbff05136feca3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329266S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 26356/2026 (testo integrale) — versione `77658eb45e06b335` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U26356S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 8099/2026 (testo integrale) — versione `ca189e99ae32b225` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026508099S&rows=1&wt=json
+- Corte costituzionale, n. 80/2024 (testo integrale) — versione `cc1:01616b7d155f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/80
+- Corte costituzionale, n. 90/2018 (testo integrale) — versione `cc1:3529a99c4f7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/90
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24840/2026, pronuncia:Corte di Cassazione — penale|8099/2026, pronuncia:Corte costituzionale|130/1973, pronuncia:Corte di Cassazione — civile|29266/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|19820/2023, pronuncia:Corte di Cassazione — civile|24840/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

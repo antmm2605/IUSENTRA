@@ -1,6 +1,6 @@
 # Adempimento in generale
 
-- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 36 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1176 c.c., art. 1177 c.c., art. 1178 c.c., art. 1179 c.c..
@@ -49,12 +49,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3, c.p.c., la violazione efalsa applicazione degli artt. 1176, 1218, 1668, 2226 e 2230 c.c. nonché dell’art. — _Corte di Cassazione — civile, sez. 2, n. 29169/2026_ (passaggio letto nel testo integrale della pronuncia)
 - i naturacontrattuale) va individuata non già nel momento in cui la condotta delprofessionista determina l'evento dannoso, bensì da quello in cui laproduzione del danno si manifesta all'esterno, divenendo oggettivamentepercepibile e riconoscibile da chi ha interesse a farlo valere, alla streguadella diligenza da quest'ultimo esigibile ai sensi dell'art. 1176 cod. civ.,secondo standards obiettivi e in relazione alla specifica attività delprofessionista, in base ad un accertamento di fatto rimesso al giudice delmerito.Invero, nell'ambito della responsabilità contrattuale - cui, come detto, varicondotta quella professionale per l'inadempimento della prestazioned'opera intellettuale (e, dunque, anche quella del not — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Trattasi di una mera difficultas, ma sempre di una fattispecie non rappresentativa di una causa di forza maggiore e si richiede che l'imprenditore abbia osservato la normale diligenza (art. 1176 cod. civ.) ed i canoni della correttezza (art. — _Corte costituzionale, n. 439/1991_ (passaggio letto nel testo integrale della pronuncia)
 - morosi, una disparità di trattamento non sorretta da una diversità obiettiva di situazione e priva di una ragionevole giustificazione; che, infatti, qualora paghi le pigioni scadute prima dell'emissione del provvedimento di rilascio, il conduttore, pur ponendo in essere una maggiore diligenza "valutabile a suo favore, sotto il riflesso soggettivo (art. 1176 c.c.), tuttavia viene a trovarsi in uno stato di inferiorità e di minor favore" rispetto al conduttore che effettui lo stesso pagamento entro il termine assegnatogli in base al citato art. — _Corte costituzionale, n. 150/1973_ (passaggio letto nel testo integrale della pronuncia)
 - 20867/2020, che il mezzo non rispetta.Sotto altro profilo, vale la pena qui ribadire che l’obbligo di consegnare una cosaha per effetto naturale quello di custodirla (art. 1177 c.c.). — _Corte di Cassazione — civile, sez. 3, n. 15878/2026_ (passaggio letto nel testo integrale della pronuncia)
 - c.c., in punto di garanzia per i vizi e mancanza di qualità e aliud pro alio, in relazione all’art. 1177 c.c., in ordine all’obbligo di custodia, per avere la Corte di secondo grado, all’esito della qualificazione del contratto come appalto, inferito la verifica e l’accettazione dell’opera, a cura della committente, in virtù del pagamento della fattura n. — _Corte di Cassazione — civile, sez. 2, n. 34536/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 8 costituisca una mera applicazione della regola sancita dall'art. 1177 cod. civ. (per il quale l'obbligazione di consegnare una cosa determinata include quella di custodirla fino alla consegna). — _Corte costituzionale, n. 290/1987_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29169/2026, Corte di Cassazione — civile, sez. 5, n. 33190/2024, Corte di Cassazione — civile, sez. L, n. 26370/2026, Corte costituzionale, n. 329/1992, Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte costituzionale, n. 50/2010.
 
 ## Fonti con versione
 - art. 1176 c.c. (Diligenza nell'adempimento) — testo vigente, aggiornamento archivio n.d., versione `1b801c31c9831652` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1176
@@ -96,12 +97,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 29169/2026 (testo integrale) — versione `7fee1f5c15fe5109` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229169O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
 - Corte costituzionale, n. 439/1991 (testo integrale) — versione `cc1:f28c6c832f4c` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/439
 - Corte costituzionale, n. 150/1973 (testo integrale) — versione `cc1:46c5a8a446a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/150
 - Corte di Cassazione — civile, sez. 3, n. 15878/2026 (testo integrale) — versione `ddd745f86e353194` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315878O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 34536/2025 (testo integrale) — versione `37b366ce19f598bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025234536S&rows=1&wt=json
+- Corte costituzionale, n. 290/1987 (testo integrale) — versione `cc1:ce5cf5288c4f` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/290
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|290/1987, pronuncia:Corte di Cassazione — civile|29169/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

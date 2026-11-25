@@ -1,7 +1,7 @@
 # Apertura di credito bancario
 
-- ID: `ist-cc-apertura-di-credito-bancario` · materia: bancario e finanziario · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-apertura-di-credito-bancario` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1842 c.c., art. 1843 c.c., art. 1844 c.c., art. 1845 c.c..
 
@@ -43,9 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il suddetto principio è, tuttavia,utilizzabile se al conto acceda un'apertura di credito, ex art. 1842 c.c., ove ilcorrentista abbia effettuato versamenti o su conto cd. — _Corte di Cassazione — civile, sez. 1, n. 27053/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e del principiodel contraddittorio.Sotto un ulteriore profilo, censura la valutazione espressa dal Tribunale inordine alla costituzione del pegno su somme proprie della società, sostenendo cheil giudice del rinvio avrebbe erroneamente ritenuto illogica tale operazione, senzaconsiderare la causa tipica dell'apertura di credito disciplinata dall'art. 1842 cod.civ. e confondendo il tema della disponibilità patrimoniale con quello della funzionefinanziaria propria del credito commerciale. — _Corte di Cassazione — penale, sez. 5, n. 29039/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In particolare, il giudice di merito avrebbe dovuto distinguerel’ipotesi della mera apertura di credito, disciplinata dall’art. 1842 c.c., daquella dell’anticipazione su fatture con cessione dei relativi crediti. — _Corte di Cassazione — civile, sez. 5, n. 23901/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 e 4, c.p.c., la violazione e falsa applicazione degli artt. 1845,1186, 1375, 1175, 1322 c.c. in relazione agli artt. — _Corte di Cassazione — civile, sez. 1, n. 21275/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Inoltre, si censural’inesatta considerazione dell’intervenuto recesso in violazione dell’art.1845 cod. civ.; il tutto viene dedotto con riferimento all’art. — _Corte di Cassazione — civile, sez. 3, n. 9082/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 15 del contratto, poiché contraria alla norma imperativa di cui all’art. 1845 cod. civ. ed avente causa illecita exart. — _Corte di Cassazione — civile, sez. 1, n. 6512/2026_ (passaggio letto nel testo integrale della pronuncia)
 
@@ -55,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 29039/2026, Corte di Cassazione — civile, sez. 1, n. 21275/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 6512/2026.
 
 ## Fonti con versione
@@ -69,10 +68,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 6512/2026 (testo integrale) — versione `62dcb2b2bd2fa1df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026106512O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27053/2026 (testo integrale) — versione `3c80a76612361259` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127053O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 29039/2026 (testo integrale) — versione `808085058303b5be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026529039S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 23901/2026 (testo integrale) — versione `91205b5c512fe854` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026523901O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 21275/2026 (testo integrale) — versione `0319f9dde11b00ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121275O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 9082/2026 (testo integrale) — versione `e0c1317003b4d7a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309082O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21275/2026, pronuncia:Corte di Cassazione — penale|29039/2026

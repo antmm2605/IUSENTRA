@@ -1,6 +1,6 @@
 # Espropriazione di beni indivisi
 
-- ID: `ist-cpc-espropriazione-di-beni-indivisi` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-espropriazione-di-beni-indivisi` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 599 c.p.c., art. 600 c.p.c., art. 601 c.p.c..
@@ -39,10 +39,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 19319), rimane preclusa l'applicabilità sia della disciplina dell'espropriazione di quote (di cui all'art. 599 cod. proc.civ . — _Corte di Cassazione — civile, sez. 3, n. 4523/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 19319), rimane preclusa l'applicabilità sia della disciplina dell'espropriazione di quote (di cui all’art.599 c.p.c. e ss.) sia di quella contro il terzo non debitore. — _Corte di Cassazione — civile, sez. 3, n. 4525/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si disponeva il trasferimento della quota indivisa degli immobili staggiti in favore di Elena Cavalli; gli opponenti lamentavano vizi formali, tra cui la mancata notifica dell’avviso di pignoramento e dell’invito a comparire davanti al giudice dell’esecuzione ai comproprietari non esecutati, Andrea e Alessandro Denti, adempimenti prescritti dagli artt. 599 c.p.c. e 180 disp. — _Corte di Cassazione — civile, sez. 3, n. 21439/2025_ (passaggio letto nel testo integrale della pronuncia)
 - essendo avvenuto il pignoramento nella casa coniugale, i beni quivi rinvenuti dovevano ritenersi ricadenti nella comunione legale fra i coniugi, di modo che, per un verso sussisteva la sua legittimazione alla proposizione dell'opposizione quale comproprietario, per altro verso il suo diritto di eccepire il mancato ricorso alla procedura di cui all'art. 599 del codice di procedura civile per l'espropriazione dei beni indivisi. — _Corte costituzionale, n. 436/2001_ (passaggio letto nel testo integrale della pronuncia)
 - Nell’ambito del procedimentoesecutivo si innestò, quindi, il giudizio divisorio ai sensi dell’art. 600 c.p.c.in cui si costituirono, oltre al creditore procedente, altri creditori e aconclusione del quale il Tribunale di Pesaro dispose procedersi alla venditadei beni indivisi, con condanna dell’esecutato e dei comproprietari alpagamento delle spese di lite.2.- Il debitore Berloni Marcello e i comproprietari dei cespiti hannointerposto gravame che è stato — _Corte di Cassazione — civile, sez. 2, n. 19694/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1112 c.c., giacché la Cortedistrettuale avrebbe omesso di rilevare la natura endoesecutiva delladivisione ai sensi dell’art. 600 c.p.c., e, di conseguenza, avrebbe erroneamente rigettato l’eccezione di indivisibilità assoluta ex art. — _Corte di Cassazione — civile, sez. 2, n. 16074/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ., come nel caso di quello derivante a titolo di conguaglio spettante al debitore in sede endo-divisionale, accertato infatti in altro giudizio (quello divisionale instaurato ai sensi dell’art. 601 cod. proc. civ.) e avente titolo nella relativa sentenza od ordinanza ex art. — _Corte di Cassazione — civile, sez. 3, n. 2309/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -50,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 21439/2025, Corte di Cassazione — penale, sez. 3, n. 15475/2026.
 
 ## Fonti con versione
 - art. 599 c.p.c. (Pignoramento) — testo vigente, aggiornamento archivio n.d., versione `8f34fd266bc53bba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art599
@@ -59,10 +60,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - Corte di Cassazione — civile, sez. 3, n. 4523/2026 (testo integrale) — versione `aa24a252547a92a0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026304523O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 4525/2026 (testo integrale) — versione `e62230e7ae76148e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026304525O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21439/2025 (testo integrale) — versione `353ea0869f66881e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025321439O&rows=1&wt=json
 - Corte costituzionale, n. 436/2001 (testo integrale) — versione `cc1:fc6fd1aa319c` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/436
 - Corte di Cassazione — civile, sez. 2, n. 19694/2026 (testo integrale) — versione `ae36c1796a4a62d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219694O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16074/2026 (testo integrale) — versione `faef511cccc44c7c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216074O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 2309/2026 (testo integrale) — versione `1963f89ac77aca9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302309S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|21439/2025

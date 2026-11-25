@@ -1,7 +1,7 @@
 # Contratto a favore di terzi
 
-- ID: `ist-cc-contratto-a-favore-di-terzi` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-contratto-a-favore-di-terzi` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1411 c.c., art. 1412 c.c., art. 1413 c.c..
 
@@ -45,8 +45,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - cuna cautela volta apreservarli. 1.3 L’azione risarcitoria promossa dal fallimento aveva, a giudizio dellaCorte , natura contrattuale, atteso che il contratto di deposito di cosealtrui è un contratto a favore di terzo ex art. 1411 c.c., il cui fineprincipale è quello della custodia, conservazione e restituzione delle merci,con la conseguenza che titolare dell'azione risarcitoria nei confronti deldepositario per la perdita, distruzione o deterioramento delle cosedepositate è non solo il depositante, ma anche il terzo che avrebbe avutotitolo alla restituzione quale è appunto il Fa — _Corte di Cassazione — civile, sez. 1, n. 27069/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2 di 9 nella concessione rilasciata, la quale non prevedeva per alcun titolo oneri acarico del Comune, rimasto estraneo al rapporto concessorio e in assenzadei presupposti ex art. 1411 c.c., per essere solo beneficiario del servizioidrico. — _Corte di Cassazione — civile, sez. 3, n. 26070/2026_ (passaggio letto nel testo integrale della pronuncia)
-- sotto altroprofilo: violazione dell’art. 1411 c.c. ; violazione e/o falsaapplicazione dell’art. — _Corte di Cassazione — civile, sez. L, n. 23714/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Una voltaescluso, dunque, che la Corte ambrosiana – per le ragioni che si sono illustrate –sia incorsa in “omessa applicazione dell’art. 1412 cod. civ. ed erronea applicazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 25121/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 3 come contratto preliminare unilaterale a favore di terzi, alla Farmacia San Luigi fosse opponibile anche la stessa clausola compromissoria del contratto di associazione in partecipazione, ai sensi dell'art. 1413 cod. civ. ) e che comunque il riconoscimento in sede arbitrale del rimborso all'associato dell'apporto conferito fosse impeditivo dell'attribuzione dell'alternativo diritto al trasferimento della farmacia. — _Corte di Cassazione — civile, sez. 1, n. 4338/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -55,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 23714/2026, Corte di Cassazione — civile, sez. 3, n. 25121/2025.
 
 ## Fonti con versione
 - art. 1411 c.c. (Contratto a favore di terzi) — testo vigente, aggiornamento archivio n.d., versione `13379ac55080ce2d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1411
@@ -70,9 +69,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 3, n. 11101/2023 (testo integrale) — versione `191e7faaf9966889` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023311101O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27069/2026 (testo integrale) — versione `f6708ea77ca54c67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127069O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 26070/2026 (testo integrale) — versione `ad0aeb041807b786` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326070O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 23714/2026 (testo integrale) — versione `53123e30408e1ad7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L23714S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25121/2025 (testo integrale) — versione `673af1336b4016cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025325121S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 4338/2022 (testo integrale) — versione `c429449954352c58` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022104338O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23714/2026, pronuncia:Corte di Cassazione — civile|25121/2025

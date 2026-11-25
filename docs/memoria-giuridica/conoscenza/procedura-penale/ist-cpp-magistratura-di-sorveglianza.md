@@ -1,6 +1,6 @@
 # Magistratura di sorveglianza
 
-- ID: `ist-cpp-magistratura-di-sorveglianza` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-magistratura-di-sorveglianza` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 677 c.p.p., art. 678 c.p.p., art. 679 c.p.p., art. 680 c.p.p..
@@ -54,9 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - pen., bensì ladisciplina generale dettata dall'art. 677 cod. proc. pen., secondo la quale, per isoggetti detenuti, è competente il tribunale di sorveglianza che esercita lagiurisdizione sul luogo di detenzione. — _Corte di Cassazione — penale, sez. 1, n. 34988/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il pubblico ministero deve quindi attivare la conversione presso il magistrato di sorveglianza competente, il quale va individuato in base a criteri diversi, ai sensi dell'art. 677 cod. proc. pen., secondo che il condannato sia detenuto o internato, ovvero in stato di libertà: con un «altro "pericolo di stasi"», dovendo il pubblico ministero effettuare ricerche per verificare se e dove l'interessato si trovi ristretto, ovvero dove abbia la residenza o il domicilio, se libero; elementi tutti che possono, d'altronde, subire variazioni nelle m — _Corte costituzionale, n. 95/2020_ (passaggio letto nel testo integrale della pronuncia)
 - e dell'art. 677, II comma, ultimo periodo, c. p. p.) è chiaramente nel senso di agganciare e legare strettamente, sul piano territoriale, la competenza del tribunale di sorveglianza a quella del pubblico ministero che cura l'esecuzione della condanna definitiva, prevedendo espressamente che l'individuazione del tribunale di sorveglianza territorialmente competente è determinata dal luogo in cui ha — _Corte costituzionale, n. 178/2009_ (passaggio letto nel testo integrale della pronuncia)
-- – Il giudice a quo ritiene, inoltre, che la disciplina della competenza territoriale nel procedimento di sorveglianza (art. 677 del codice di procedura penale) sia priva di funzionalità, nel caso di trasferimento del detenuto, rispetto alle esigenze di accertamento dei fatti rilevanti per la soluzione della controversia di lavoro, essendo riferita al luogo di detenzione dell'interessato al momento del reclamo, e non al tempo della prestazione lavorativa, e comportando oltretutto la partecipazione al giu — _Corte costituzionale, n. 341/2006_ (passaggio letto nel testo integrale della pronuncia)
 - gli ostacoli alla vita lavorativa e di relazione frapposti dalle pene accessorie e dagli effetti penali della condanna; circostanza che varrebbe a giustificare il diverso regime procedurale rispetto all'applicazione delle misure di prevenzione e di sicurezza, alla concessione dei provvedimenti di competenza del tribunale di sorveglianza di cui all'art. 678 cod. proc. pen., nonché all'applicazione di misure ablative quali la confisca. — _Corte costituzionale, n. 74/2022_ (passaggio letto nel testo integrale della pronuncia)
-- pen., si esplicaanche in presenza di una statuizione contenuta in una sentenza divenutairrevocabile e postula l’accertamento dell’attualità della pericolosità sociale,previsto dall’art. 679 cod. proc. pen. (cfr. — _Corte di Cassazione — penale, sez. 1, n. 38696/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3, primo comma, Cost., in relazione al tertium comparationis rappresentato dall'art. 679 del codice di procedura penale, in ragione dell'«ingiustificato trattamento differenziato fra soggetti che si trovano in posizioni analoghe», e segnatamente tra persone destinatarie di misure di sicurezza e di misure di prevenzione. — _Corte costituzionale, n. 162/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen.); - sulla sua concreta esecuzione sovraintende il magistrato di sorveglianza (art. 679, comma 2, cod. proc. pen.; art. — _Corte costituzionale, n. 22/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 341/2006, Corte di Cassazione — penale, sez. 1, n. 38696/2026, Corte di Cassazione — penale, sez. 1, n. 35845/2026, Corte di Cassazione — penale, sez. 1, n. 35739/2026, Corte di Cassazione — penale, sez. 3, n. 30530/2024, Corte costituzionale, n. 382/1991.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 185/2020.
 
 ## Fonti con versione
@@ -78,9 +79,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 1, n. 34988/2026 (testo integrale) — versione `310c752f0b81dd13` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134988S&rows=1&wt=json
 - Corte costituzionale, n. 95/2020 (testo integrale) — versione `cc1:45c0efb148d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/95
 - Corte costituzionale, n. 178/2009 (testo integrale) — versione `cc1:127342393b05` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/178
-- Corte costituzionale, n. 341/2006 (testo integrale) — versione `cc1:0609c8c986fa` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/341
 - Corte costituzionale, n. 74/2022 (testo integrale) — versione `cc1:5f8b97937413` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/74
-- Corte di Cassazione — penale, sez. 1, n. 38696/2026 (testo integrale) — versione `bbe418ba4583379b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138696S&rows=1&wt=json
+- Corte costituzionale, n. 162/2024 (testo integrale) — versione `cc1:87c7611fb71b` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/162
+- Corte costituzionale, n. 22/2022 (testo integrale) — versione `cc1:39fd4f241057` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/22
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2024, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|341/2006, pronuncia:Corte di Cassazione — penale|38696/2026

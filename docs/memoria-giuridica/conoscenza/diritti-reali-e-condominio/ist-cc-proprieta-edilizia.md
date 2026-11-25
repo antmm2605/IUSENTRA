@@ -1,6 +1,6 @@
 # Proprietà edilizia
 
-- ID: `ist-cc-proprieta-edilizia` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-proprieta-edilizia` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 869 c.c., art. 870 c.c., art. 871 c.c., art. 872 c.c..
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 5406/2026, Corte di Cassazione — civile, sez. 2, n. 10959/2025, Corte di Cassazione — civile, sez. 2, n. 28235/2026.
 
 ## Fonti con versione
 - art. 869 c.c. (Piani regolatori) — testo vigente, aggiornamento archivio n.d., versione `0a6a0191cf5d631e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art869
@@ -79,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

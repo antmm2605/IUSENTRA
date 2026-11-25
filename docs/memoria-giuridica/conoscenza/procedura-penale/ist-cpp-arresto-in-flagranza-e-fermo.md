@@ -1,6 +1,6 @@
 # Arresto in flagranza e fermo
 
-- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 379 c.p.p., art. 380 c.p.p., art. 381 c.p.p., art. 382 c.p.p..
@@ -50,10 +50,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Per potere stabilire se la pena sia o meno sotto la soglia prevista, soccorre il criterio stabilito dell'art. 379 cod. proc. pen. che, con precipuo riferimento all'arresto in flagranza- sia esso obbligatorio che facoltativo- e al fermo, rimanda alla regola prevista dall'art. — _Corte di Cassazione — penale, sez. 6, n. 23496/2025_ (passaggio letto nel testo integrale della pronuncia)
 - contenuto nell'art. 379 c.p.p., ai fini dell'applicazione delle norme sull'arresto in flagranza, si deve avere riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _Corte di Cassazione — penale, sez. 2, n. 22670/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 309 del 1990 (in relazione all'art. 379 cod. proc. pen.) e all'art. — _Corte costituzionale, n. 308/1992_ (massima: fatti e motivazione della decisione non letti)
 - 169, ultimo comma, del Codice penale) ed è destinato ad incidere sulla dignità personale, giacché presuppone un giudizio di sussistenza di elementi probatori che sarebbero sufficienti ad autorizzare il rinvio a giudizio dell'imputato (art. 379 del Codice di procedura penale). — _Corte costituzionale, n. 122/1966_ (passaggio letto nel testo integrale della pronuncia)
-- Avverso la ordinanza di mancata convalida, propone ricorso percassazione il Sostituto Procuratore della Repubblica presso il Tribunale di Pisa,articolando un unico motivo, con cui deduce inosservanza degli artt. 380 cod.proc. pen. e 628 cod. — _Corte di Cassazione — penale, sez. 2, n. 36701/2026_ (passaggio letto nel testo integrale della pronuncia)
-- penit., la mera imputazione per uno dei delitti previsti dall'art. 380 del codice di procedura penale; ovvero, nell'art. — _Corte costituzionale, n. 24/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 309 del 1990 dalle ipotesi di arresto obbligatorio in flagranza di reato (art. 380, comma 2, lettera h, cod. proc. pen.). — _Corte costituzionale, n. 43/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen., per uno dei reati di cui all'art. 381 cod. proc. pen.Non sono, dunque, esclusi dai beneficiari della sanatoria e, per quantod'interesse in questa sede, dell'istituto processuale della sospensione delprocedimento penale, gli stranieri che, in presenza delle citate condizioni, dopol'ordine di allontanamento impartito loro dal Questore, siano rimasti nel territorionazionale, permanendovi per un lungo pe — _Corte di Cassazione — penale, sez. 1, n. 40695/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nei casi di cui al presente comma sono applicabili le misure previste dagli articoli 281, 282, 283 e 284 del codice di procedura penale, anche al di fuori dei limiti previsti dall'articolo 280 del medesimo codice, ed è possibile procedere all'arresto, ai sensi dell'articolo 381 del codice di procedura penale, anche al di fuori dei limiti di pena ivi previsti». — _Corte costituzionale, n. 146/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,7 +61,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- Corte costituzionale, n. 308/1992: disponibile solo la massima; fatti e motivazione non letti.
+- art. 380 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 54/1993); il testo va letto con le pronunce della Corte.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 308/1992, Corte di Cassazione — penale, sez. 2, n. 36701/2026, Corte costituzionale, n. 24/2025, Corte costituzionale, n. 88/2023, Corte costituzionale, n. 43/2024, Corte costituzionale, n. 88/2023.
 
 ## Fonti con versione
 - art. 379 c.p.p. (Determinazione della pena) — testo vigente, aggiornamento archivio n.d., versione `876f1b19d83b8361` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art379
@@ -83,10 +84,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 2, n. 16225/2026 (testo integrale) — versione `5f707812aaf8b7cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026216225S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 23496/2025 (testo integrale) — versione `8bf851783766f645` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025623496S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 22670/2024 (testo integrale) — versione `49dcaefc59430169` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024222670S&rows=1&wt=json
-- Corte costituzionale, n. 308/1992 (massima) — versione `4600916a8d531733` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/308
 - Corte costituzionale, n. 122/1966 (testo integrale) — versione `cc1:bd4a135c6b17` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/122
-- Corte di Cassazione — penale, sez. 2, n. 36701/2026 (testo integrale) — versione `5753fc0c1d41982c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026236701S&rows=1&wt=json
-- Corte costituzionale, n. 24/2025 (testo integrale) — versione `cc1:537f6584f0c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/24
+- Corte costituzionale, n. 43/2024 (testo integrale) — versione `cc1:f25f1373ff5f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/43
+- Corte di Cassazione — penale, sez. 1, n. 40695/2026 (testo integrale) — versione `8d2bafedd494935d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140695S&rows=1&wt=json
+- Corte costituzionale, n. 146/2026 (testo integrale) — versione `cc1:dba04475bb6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/146
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|40695/2026, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte costituzionale|308/1992, pronuncia:Corte di Cassazione — penale|36701/2026
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

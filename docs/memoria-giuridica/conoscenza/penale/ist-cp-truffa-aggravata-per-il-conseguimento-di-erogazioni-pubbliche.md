@@ -1,7 +1,7 @@
 # Truffa aggravata per il conseguimento di erogazioni pubbliche
 
-- ID: `ist-cp-truffa-aggravata-per-il-conseguimento-di-erogazioni-pubbliche` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-truffa-aggravata-per-il-conseguimento-di-erogazioni-pubbliche` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640-bis c.p..
 
@@ -38,7 +38,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Dario Lello avverso ilprovvedimento del 5 maggio 2026, con il quale il Tribunale monocratico aveva parzialmenterespinto la richiesta di revoca del sequestro preventivo disposto dal Giudice per le indaginipreliminari il 12 maggio 2022, mantenendo il vincolo sulla somma di euro 51.520.Il sequestro era stato disposto in relazione al reato di cui all’art. 640-bis cod. pen.,contestato a Lello per avere, quale titolare di due strutture alberghiere e in concorso con altrosoggetto, indebitamente conseguito crediti d’imposta derivanti dall’utilizzo di bonus vacanzeriferiti a beneficiari che, secondo l’ipotesi accusatoria, non avevano fruito delle corrispondentiprestazioni turistiche.Il tribunale riteneva persistente il f — _Corte di Cassazione — penale, sez. 2, n. 40427/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rrente haconseguito o meno un profitto patrimoniale e, in caso di esito positivo, dovràconfermare il vincolo cautelare nei limiti del valore del profitto personalmenteconseguito.Viceversa, ove risulti che il profitto del reato è stato conseguito in viaesclusiva dai correi, ovvero dalle società che hanno direttamente beneficiato deireati di cui all’art. 640-bis cod.pen., il sequestro nei confronti della ricorrentedovrà essere annullato.Annulla l'ordinanza impugnata e rinvia per nuovo giudizio al tribunale dilecce competente ai sensi dell'art. — _Corte di Cassazione — penale, sez. 6, n. 39655/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., della somma di euro 365.768,32 nei confronti di Massimo Pompucci, condannato con sentenza di patteggiamento per il reato di truffa ex art. 640 - bis cod. pen., contestato al capo nr. — _Corte di Cassazione — penale, sez. 6, n. 39454/2026_ (passaggio letto nel testo integrale della pronuncia)
 - R.G.G.I.P.) per truffa aggravata per il conseguimento di erogazioni pubbliche (art. 640-bis del codice penale) e, in particolare, di sovvenzioni della «cassa integrazione c.d. — _Corte costituzionale, n. 94/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 7.2.- A esito analogo conduce anche la comparazione con la fattispecie aggravata di cui all'art. 640-bis cod. pen., che prevede la pena «della reclusione da due a sette anni» «se il fatto di cui all'articolo 640 riguarda contributi, sovvenzioni, finanziamenti, mutui agevolati ovvero altre erogazioni dello stesso tipo, comunque denominate, concessi o erogati da parte dello Stato, di altri enti pubblici o delle Comunità europee». — _Corte costituzionale, n. 35/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -49,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39655/2026.
 
 ## Fonti con versione
 - art. 640-bis c.p. (Truffa aggravata per il conseguimento di erogazioni pubbliche) — testo vigente, aggiornamento archivio n.d., versione `0bec8d8105694e0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art640bis
@@ -58,10 +58,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 2, n. 40427/2026 (testo integrale) — versione `30c77941a0c262f5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240427S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 39655/2026 (testo integrale) — versione `b8f4bd6f3fd8737d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639655S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 39454/2026 (testo integrale) — versione `31313af040762e6a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639454S&rows=1&wt=json
 - Corte costituzionale, n. 94/2026 (testo integrale) — versione `cc1:12fbc1a20512` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/94
 - Corte costituzionale, n. 35/2026 (testo integrale) — versione `cc1:1d03a4a1d2e8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/35
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39655/2026

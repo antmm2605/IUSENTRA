@@ -1,6 +1,6 @@
 # Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
 
-- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in opposizione all'ordinanza-ingiunzione (art. 22 l. 689/1981, art. 6 d.lgs. 150/2011) entro trenta giorni dalla notificazione; non è un'opposizione a decreto ingiuntivo.
@@ -44,7 +44,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - In particolare: - 1)La controversia ha ad oggetto una sanzione amministrativa pecuniariairrogata che rientra nella giurisdizione ordinaria, come pacificamenteprevisto dall’art. 22 della legge n. 689/1981, non ricadendosi nella speciein un’ipotesi di giurisdizione esclusiva del giudice amministrativo:evidenzia, specificamente, che, ai sensi dell’art. — _Corte di Cassazione — civile, sez. U, n. 27426/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il Tribunale di Spoleto, in parziale accoglimentodell'opposizione ex art. 22 L. 689/1981 proposta da Proiettiavverso l'ordinanza-ingiunzione ITL n. — _Corte di Cassazione — civile, sez. L, n. 26111/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Infine, l'ordinanza non darebbe conto «del vaglio preliminare in ordine alla tempestività dell'opposizione» ai sensi dell'art. 22 della legge n. 689 del 1981, «né della delibazione del fondamento dei motivi di impugnazione, che in tale tipo di giudizio circoscrivono la res in iudicio deducta». — _Corte costituzionale, n. 95/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 6, comma 7 (concernente, appunto, le controversie ex art. 22 della legge n. 689 del 1981), «nella parte in cui non consente la proposizione del reclamo ex art. — _Corte costituzionale, n. 189/2018_ (passaggio letto nel testo integrale della pronuncia)
+- 2.- Adito con altro reclamo, avverso ordinanza di diniego della sospensione dell'efficacia esecutiva di ingiunzione di pagamento, in questo caso, di una sanzione pecuniaria irrogata dall'Agenzia delle dogane e dei monopoli, ai sensi dell'art. 22 della legge 24 novembre 1981, n. 689 (Modifiche al sistema penale), la stessa sezione del Tribunale ordinario di Napoli, in composizione collegiale, con successiva ordinanza (r.o. — _Corte costituzionale, n. 189/2018_ (passaggio letto nel testo integrale della pronuncia)
 - “Violazione o falsa applicazione dell’art.18 L. 689 del 1981 avendo il provvedimento impugnatodisconosciuto la lesione del diritto di difesa per denegatoaccesso agli accertamenti ispettivi prodromici a ordinanzaNum ero registro generale 14764/2023 i0n/2g02i6unzione e verbale di accertamento dell’ITL entrambDia ctaa rpeunbtbil icazione 02/10/2026di mo — _Corte di Cassazione — civile, sez. L, n. 26119/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 266/2022, Corte di Cassazione — civile, sez. 5, n. 25890/2026, Corte di Cassazione — civile, sez. 5, n. 25893/2026.
 
 ## Fonti con versione
 - art. 18 l. 689/1981 (Ordinanza-ingiunzione) — testo vigente, aggiornamento archivio n.d., versione `4c5daac30f42de32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1981-11-24;689~art18
@@ -71,3 +72,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:dlgs150_11:6, norma:l689:18, norma:dlgs150:6
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|173/2020, pronuncia:Corte costituzionale|189/2018, pronuncia:Corte costituzionale|95/2022, pronuncia:Corte di Cassazione — civile|26111/2026, pronuncia:Corte di Cassazione — civile|26119/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|27788/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

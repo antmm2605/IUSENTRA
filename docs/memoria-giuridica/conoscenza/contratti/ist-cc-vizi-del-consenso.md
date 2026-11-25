@@ -1,7 +1,7 @@
 # Vizi del consenso
 
-- ID: `ist-cc-vizi-del-consenso` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-vizi-del-consenso` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1427 c.c., art. 1428 c.c., art. 1429 c.c., art. 1430 c.c..
 
@@ -45,12 +45,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 58/98 TUF), in subordine, l’annullamento (per viziodel consenso ex art. 1427 c.c.) e, in ulteriore subordine, la risoluzione perinadempimento (per le omesse informazioni), dei contratti di acquistodelle descritte obbligazioni, ed ha chiesto la condanna di MPS a versargli,a titolo risarcitorio, l’importo di € 259.063,50.Parte convenuta si è opposta a tali domande; nel corso del processo diprimo grado, è intervenuto in giudizio P — _Corte di Cassazione — civile, sez. 1, n. 26479/2026_ (passaggio letto nel testo integrale della pronuncia)
 - to inammissibileperché coperta dal giudicato la domanda principale svolta da Roberto Ferrilli in via riconvenzionale nel giudizio di opposizionea decreto ingiuntivo e cioè la domanda diretta ad ottenerel’annullamento ex art. 1427 c.c. del provvedimento di pensioneemesso dall’INPS in favore dello stesso Ferrilli per vizio delconsenso dello stesso. — _Corte di Cassazione — civile, sez. L, n. 26183/2026_ (passaggio letto nel testo integrale della pronuncia)
 - fine di dimostrarel’asserita diversa volontà pattizia relativa all’ammontare dellafideiussione, peraltro dattiloscritta in tutte le sue parti con la medesimamodalità di redazione, approvata dal Rossi mediante specificasottoscrizione; era dunque da escludere la nullità e/o annullabilità e/oinefficacia del negozio fideiussorio sotto il profilo dell’art. 1427 c.c.; conriferimento, infine, agli altri profili di nullità di cui a pag. — _Corte di Cassazione — civile, sez. 1, n. 25047/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 322/1998, dell'art. 1428 c.c., nonché deiprincipi generali circa la facoltà di correzione, anche in corso di lite al finedi opporsi alla pretesa erariale, degli errori commessi nella dichiarazionedei redditi in pregiudizio del contribuente, e circa condizioni e limiti per larettifica di errori incidenti su "opzioni" della dichiarazione aventi naturanegoziale.4.1. — _Corte di Cassazione — civile, sez. 5, n. 28614/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Scelta di carattere negoziale, dichiarazione divolontà – rispetto alla quale risulta irrilevante che l’atto dovuto costituisseinvece una mera dichiarazione di scienza - che coerentemente non puòche essere oggetto di annullamento per errore determinante, cioèessenziale e riconoscibile ai sensi dell’art. 1428, cod. civ. , sotto taleprofilo, non si può ritenere, in relazione alle sanzioni, di operare alcunafondata selezione tra violazione sostanziale, formale o meramenteformale, ai fini della possibilità di proporre o meno istanza di rimborso(Cass. — _Corte di Cassazione — civile, sez. 5, n. 27121/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ilricorrente non specifica la doglianza circa i pretesi vizi, nonindica dove, come e quando avrebbe introdotto tale censura.Non appare, in proposito, sufficiente il generico richiamo all’art.1428 c.c. contenuto nel corpo e nelle conclusioni dell’atto diopposizione a decreto ingiuntivo, atteso che il richiamo a quella disposizione trovava adeguata specificazione solo in relazionealla denuncia dell’errore quale vizio d — _Corte di Cassazione — civile, sez. L, n. 26183/2026_ (passaggio letto nel testo integrale della pronuncia)
+- e 1322 c.c.), rispetto a cui sono in via di principio irrilevanti eventualierrori di calcolo da parte del somministratore (salva l’applicabilità dell’art.1430 c.c.). — _Corte di Cassazione — civile, sez. L, n. 16326/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ù piace, alla revoca di esso incarico con salvezza dell’attività pregressa fino a quella data»; - non era fondata la questione concernente la dedotta illegittimità della procedura di affidamento dell'incarico sul rilievo della rettifica dell'iniziale importo minimo garantito fissato dal bando di gara senza rinnovare l'intera procedura, in quanto l'art. 1430 c.c. prevede che l'errore di calcolo non dà luogo all’annullamento del contratto, ma solo ad una possibile rettifica; - l'errore non era stato comunque determinante del consenso perché l’iniziale quantificazione era stata per l'aggiudicatario più F i r m a t o D a : S T A L L A G I A C O M O M A R I A E m e s s o D a : C A D I F I R M A Q U A L I F I C — _Corte di Cassazione — civile, sez. 5, n. 24335/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26479/2026, Corte di Cassazione — civile, sez. L, n. 26183/2026, Corte di Cassazione — civile, sez. 1, n. 23778/2026, Corte di Cassazione — civile, sez. 3, n. 26974/2026, Corte di Cassazione — penale, sez. 7, n. 25216/2026.
 
 ## Fonti con versione
 - art. 1427 c.c. (Errore, violenza e dolo) — testo vigente, aggiornamento archivio n.d., versione `6fc6dab9b48e7034` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1427
@@ -81,11 +82,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 26479/2026 (testo integrale) — versione `9c83676ae161a88e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126479O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 26183/2026 (testo integrale) — versione `395ae574416758e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26183O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25047/2026 (testo integrale) — versione `97261ffbd528da66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125047O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28614/2026 (testo integrale) — versione `742f0353390300ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528614O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 27121/2026 (testo integrale) — versione `cdeccf23102adb75` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527121O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 16326/2026 (testo integrale) — versione `10fa34ae12562572` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L16326S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 24335/2025 (testo integrale) — versione `0ec6a91442330424` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025524335O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23778/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16326/2026, pronuncia:Corte di Cassazione — civile|24335/2025, pronuncia:Corte di Cassazione — civile|23778/2026, pronuncia:Corte di Cassazione — civile|26479/2026

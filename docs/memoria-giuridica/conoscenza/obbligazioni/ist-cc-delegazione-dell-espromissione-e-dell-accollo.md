@@ -1,6 +1,6 @@
 # Delegazione, dell'espromissione e dell'accollo
 
-- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1268 c.c., art. 1269 c.c., art. 1270 c.c., art. 1271 c.c..
@@ -47,10 +47,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 7945 del 20/04/2020 ha condivisibilmenteaffermato che nella delegatio promittendi ex art. 1268 c.c., il delegato èdirettamente obbligato verso il delegatario e questi può agire direttamenteverso il delegato, mentre nella delegatio solvendi ex art. — _Corte di Cassazione — civile, sez. 2, n. 28666/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3 c.p.c., violazione o falsa applicazione dell’art.1268 c.c., in quanto la Corte territoriale non avrebbe tenuto conto deiprecedenti giurisprudenziali in tema di delegazione cumulativa dipagamento ed avrebbe violato così l’art. — _Corte di Cassazione — civile, sez. 3, n. 26176/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ccordo si era concluso mediante scambio di proposta(la consegna della parcella) e accettazione (esecuzione del bonifico perl’accredito delle somme richieste), entrambe dotate di forma scritta, essendoirrilevante che la richiesta di bonifico fosse stata inoltrata alla banca e non ancheai destinatari: essa, infatti, è una delegazione di pagamento ex art. 1268 c.c.2.1 – Il motivo è infondato.Premessa la correttezza, in iure, della valutazione operata dalla Corte d’appello(e neppure contestata, a ben vedere, dai ricorrenti) circa la necessità della formascritta ad substantiam dell’accordo tra avvocato e cliente concernente lapattuizione dei compensi professionali, ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 15835/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1260 del codice civile) o una delegazione di pagamento (art. 1268 cod. civ.). — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
 - o diritto vivente, tale da rendere del tutto implausibile, in un nuovo caso, l'adozione di una interpretazione diversa; che, invero, l'ordine all'assicuratore di pagare direttamente al terzo danneggiato potrebbe essere configurato non come una mera forma di adempimento dell'obbligazione dell'assicuratore, bensì come una vera delegazione di debito (art. 1268 cod. civ.); e, allo stesso modo, il pagamento diretto spontaneamente deciso dall'assicuratore potrebbe essere qualificato come espromissione (art. — _Corte costituzionale, n. 59/2010_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., la violazione e falsaapplicazione degli artt. 1269 c.c. e 9 della legge n. — _Corte di Cassazione — civile, sez. 2, n. 29167/2026_ (passaggio letto nel testo integrale della pronuncia)
+- di prestazioniprevidenziali da parte del Fondo di garanzia dell’I.N.P.S.,ritenendo “inapplicabile alla delegazione di pagamento ex art.1269 cod. civ. l’estensione al trattamento pensionistico previstaesclusivamente nel caso di cessione di quota di stipendiodall’art. — _Corte di Cassazione — civile, sez. L, n. 28329/2026_ (passaggio letto nel testo integrale della pronuncia)
+- è delegata, ai sensi dell'articolo 1269 del codice civile, alla esecuzione dei pagamenti, dovuti per l'esercizio del servizio sanitario, e dei debiti, regolarmente accertati, delle Aziende sanitarie locali e delle Aziende ospedaliere individuate con deliberazione di Giunta regionale e costituisce, per tali aziende, centrale unica di pagamento. — _Corte costituzionale, n. 141/2014_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte di Cassazione — civile, sez. 2, n. 29167/2026, Corte di Cassazione — civile, sez. 2, n. 28666/2026, Corte di Cassazione — civile, sez. U, n. 27038/2026, Corte di Cassazione — civile, sez. 2, n. 24096/2026, Corte costituzionale, n. 59/2010.
 
 ## Fonti con versione
 - art. 1268 c.c. (Delegazione cumulativa) — testo vigente, aggiornamento archivio n.d., versione `03c09f3c6b2e25ae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1268
@@ -78,10 +79,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 28666/2026 (testo integrale) — versione `bfce108fdc733905` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228666O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 26176/2026 (testo integrale) — versione `3c3aac0b10f68895` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326176O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15835/2026 (testo integrale) — versione `b9bbd8fc052e99fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315835O&rows=1&wt=json
 - Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
 - Corte costituzionale, n. 59/2010 (testo integrale) — versione `cc1:e9bbe5ca2598` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/59
-- Corte di Cassazione — civile, sez. 2, n. 29167/2026 (testo integrale) — versione `4853ab1c550b7e0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229167O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28329/2026 (testo integrale) — versione `e3242121b265428b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28329O&rows=1&wt=json
+- Corte costituzionale, n. 141/2014 (testo integrale) — versione `cc1:3f6eac346b19` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/141
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|141/2014, pronuncia:Corte di Cassazione — civile|28329/2026, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte di Cassazione — civile|29167/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15835/2026
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|154/2021

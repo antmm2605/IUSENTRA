@@ -1,6 +1,6 @@
 # Clausole vessatorie
 
-- ID: `ist-clausole-vessatorie` · materia: consumatori · revisione 8 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-clausole-vessatorie` · materia: consumatori · revisione 10 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** eccezione o domanda di nullità della clausola (nullità di protezione), con il contratto che resta valido.
@@ -48,12 +48,12 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (principio di solidarietàeconomica) e dell’art. 33 d. lgs. 206/2005, per aver la Corte d’appello ritenutoche la clausola “floor” non fosse nulla o inefficace per la non effettuata verificadella sussistenza dei presupposti per l’applicazione della normativa di tuteladel consumatore.Al riguardo, i ricorrenti lamentano che la Corte territoriale ha rigettato ledomande, affermando che la clausola suddetta non poteva de — _Corte di Cassazione — civile, sez. 1, n. 27880/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3,c.p.c., violazione e falsa applicazione dell’art. 33, secondo comma, d.lgs.n. 206/2005 per il mancato riconoscimento della qualità di consumatore incapo a Gabriele Vicari, con conseguente nullità della clausola n. — _Corte di Cassazione — civile, sez. 3, n. 27601/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 6/09/2023, n.25977: «È nulla la clausola contrattuale che escluda il rimborso dei costisostenuti in caso di estinzione anticipata del contratto di finanziamento,perché determina a carico del consumatore un significativo squilibrio deidiritti e degli obblighi derivanti dal contratto, ai sensi dell'art. 33 del d.lgs.n. 206 del 2005»; Cass. — _Corte di Cassazione — civile, sez. 1, n. 27040/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1406 ed all'art. 1341 c.c.”.3. — _Corte di Cassazione — civile, sez. 3, n. 28744/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3), c.p.c.il ricorrente lamenta “violazione e falsa applicazione” dell’art. 1341 c.c. peravere la Corte territoriale ritenuto efficaci e legittime le pattuizioni contenutenelle “disposizioni finali” punto 3.1., dei SII del 2016 e del 2017, mai da luisottoscritte, nonostante l’unilaterale predisposizione della mandante ed il lorocontenuto vessatorio, poiché limitativo del diritto dell’agente di recedere dalrapporto.Il motivo è infon — _Corte di Cassazione — civile, sez. L, n. 28331/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 20, 21 e 27 dellecondizioni generali di contratto per violazione dell’art. 1341 c.c.,assumendo che esse non fossero state oggetto di valida e specificaapprovazione.Infine, in via riconvenzionale, chiedeva la condanna della concedentealla restituzione dell’importo di euro 63.000 versato a titolo di accontosul prezzo di acquisto del bene, nonché del ricavato dalla vendita o daaltra collocazione dell’immobile oggetto del contratto, p — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1679 comma 1° c.c., e quindi avente valore di fonte normativa regolamentare e non di disposizione contrattuale ex art. 1341 c.c.»; che, nel merito, la normativa censurata, limitando «la responsabilità del vettore ferroviario al solo rimborso del costo del biglietto in caso di ritardo del treno», violerebbe il principio di uguaglianza e di ragionevolezza; che essa rappresenterebbe «un anacronistico privilegio in favore del concessionario del servizio di trasporto ferroviario — _Corte costituzionale, n. 194/2014_ (passaggio letto nel testo integrale della pronuncia)
+- 741 del 1981" e soggiunge che "di detta clausola non era necessaria la specifica approvazione, prescritta dall'art. 1341 del codice civile in quanto .. — _Corte costituzionale, n. 33/1995_ (passaggio letto nel testo integrale della pronuncia)
+- e dell’art. 36, primo e terzo comma, deld.lgs. n. 206/2005, in ordine all’omesso rilievo d’ufficio dellanullità di protezione, per avere la Corte di merito mancato didichiarare la nullità della clausola penale che imponeva ilpagamento di una somma di denaro a titolo di risarcimento diimporto manifestamente eccessivo, determinando così unapresunzione di vessatorietà per il significativo squilibrio dei diri — _Corte di Cassazione — civile, sez. 2, n. 21771/2026_ (passaggio letto nel testo integrale della pronuncia)
+- si indirizza, a fronte della regola generale vigente per i contratti disciplinati dal codice civile (secondo la quale, la nullità può essere fatta valere da chiunque vi abbia interesse), giustifica la qualificazione del rimedio previsto come «nullità di protezione»; espressione questa utilizzata, in una fattispecie per molti aspetti analoga, dall'art. 36 del decreto legislativo 6 settembre 2005, n. 206 (Codice del consumo, a norma dell'art. — _Corte costituzionale, n. 52/2010_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «cons_clausole_vessatorie»
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - la regola «consumatore» richiede fatti concreti (ValueError)
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27880/2026, Corte di Cassazione — civile, sez. 3, n. 28744/2026, Corte di Cassazione — civile, sez. L, n. 28331/2026, Corte di Cassazione — civile, sez. 3, n. 28286/2026, Corte di Cassazione — civile, sez. 1, n. 27880/2026, Corte di Cassazione — civile, sez. 3, n. 15629/2026.
 
 ## Fonti con versione
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio n.d., versione `e874a59c9d01b386` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
@@ -78,12 +79,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 1, n. 27880/2026 (testo integrale) — versione `a157bf2dfec00891` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127880O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27601/2026 (testo integrale) — versione `10b56e95feeee7de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327601O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27040/2026 (testo integrale) — versione `bc511087f423aa17` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127040O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28744/2026 (testo integrale) — versione `d33ae9d00038bc21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328744O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28331/2026 (testo integrale) — versione `a56866c1e5998e6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28331O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
+- Corte costituzionale, n. 194/2014 (testo integrale) — versione `cc1:1a0722699bb8` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/194
+- Corte costituzionale, n. 33/1995 (testo integrale) — versione `cc1:967d9dd302e1` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/33
+- Corte di Cassazione — civile, sez. 2, n. 21771/2026 (testo integrale) — versione `1242b59c4d12d9b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221771S&rows=1&wt=json
+- Corte costituzionale, n. 52/2010 (testo integrale) — versione `cc1:adc5e34ae324` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/52
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -94,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|28331/2026, pronuncia:Corte di Cassazione — civile|28744/2026
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|194/2014, pronuncia:Corte costituzionale|33/1995, pronuncia:Corte di Cassazione — civile|28331/2026, pronuncia:Corte di Cassazione — civile|28744/2026
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27880/2026, pronuncia:Corte di Cassazione — civile|28286/2026

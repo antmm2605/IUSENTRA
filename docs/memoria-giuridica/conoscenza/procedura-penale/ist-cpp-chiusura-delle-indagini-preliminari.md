@@ -1,6 +1,6 @@
 # Chiusura delle indagini preliminari
 
-- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 405 c.p.p., art. 406 c.p.p., art. 407 c.p.p., art. 407-bis c.p.p..
@@ -52,11 +52,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - ossia quando ladefinizione del giudizio penale costituisce l’indispensabile antecedentelogico-giuridico dal quale dipende la decisione della causa civile.Inoltre, in virtù del principio di autonomia dei due giudizi, lasospensione presuppone la contemporanea pendenza di un processopenale, nel quale sia stata esercitata l’azione penale ai sensi dell’art.405 c.p.p. (mediante formulazione dell’imputazione o richiesta dirinvio a giudizio). — _Corte di Cassazione — civile, sez. 3, n. 28870/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo, sono stati dedotti violazione di legge in relazione all'art. 405 cod. proc. pen. e carenza di motivazione quanto al rigetto dell'eccezione di inutilizzabilità degli atti di indagine relativi all'acquisizione delle chat, delle attività di osservazione e di ogni altro atto investigativo derivato, tutti eseguiti in violazione degli artt. — _Corte di Cassazione — penale, sez. 6, n. 33635/2026_ (passaggio letto nel testo integrale della pronuncia)
 - esull’aumento della pena per la ritenuta continuazione con il reato di cui al capo 27.; 3)violazione degli artt. 405, 406 e 407 cod. proc. pen., consistente nell’erroneaapplicazione della disciplina in materia di durata delle indagini preliminari, conconseguente inutilizzabilità delle disposte intercettazioni; 4) violazione degli artt. — _Corte di Cassazione — penale, sez. 5, n. 33008/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Si è ritenuto infatti che quest'ultimo possa chiedere al giudice per le indagini preliminari l'adozione della pronuncia di non luogo a procedere ancorché l'azione penale non sia stata esercitata nei modi previsti dall'art. 405 cod. proc. pen. (Corte di cassazione, sezione quinta penale, sentenza 9 marzo-19 luglio 2016, n. — _Corte costituzionale, n. 270/2019_ (passaggio letto nel testo integrale della pronuncia)
 - È questa un'evenienza in alcun modo circoscrivibile alla fase del processo che segue all'esercizio dell'azione penale (art. 405 cod. proc. pen.) e all'assunzione della qualità di imputato (art. — _Corte costituzionale, n. 184/2015_ (passaggio letto nel testo integrale della pronuncia)
 - pen., che sancisce la titolarità esclusiva dell'azione penale in capo al pubblico ministero, e l'art. 405 cod. proc. pen., che disciplina l'esercizio dell'azione medesima, a partire dal quale si snoda una serie di atti che «ha come epilogo irrinunciabile la decisione giurisdizionale»; che strumentale all'esercizio dell'azione penale è l'attività investigativa, mediante la quale sono raccolti gli elementi che consentono di definire il fatto di reato, individuare la pe — _Corte costituzionale, n. 16/2013_ (passaggio letto nel testo integrale della pronuncia)
+- 405 e 407 e senza che per lui sia statarichiesta nessuna proroga ai sensi dell'art. 406 c.p.p. come invece è avvenuto pergli altri indagati i cui provvedimenti di iscrizione originari sono stati trasmessi epossono essere verificati.2.2.Col secondo motivo, ai sensi dell’art. — _Corte di Cassazione — penale, sez. 5, n. 15129/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- art. 405 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 121/2009); il testo va letto con le pronunce della Corte.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 33635/2026, Corte di Cassazione — penale, sez. 3, n. 23017/2026, Corte di Cassazione — penale, sez. 6, n. 39881/2026, Corte costituzionale, n. 307/2005, Corte di Cassazione — penale, sez. 7, n. 39336/2025, Corte di Cassazione — penale, sez. 5, n. 39342/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 93/2024.
 
 ## Fonti con versione
@@ -85,11 +87,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 2, n. 29095/2026 (testo integrale) — versione `97886bd18ed21ebc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026229095S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 9578/2025 (testo integrale) — versione `90f04acfa5bbace4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025509578S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28870/2026 (testo integrale) — versione `4d374c0412f55f3c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328870O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 33635/2026 (testo integrale) — versione `ad1b4189571f4135` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026633635S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 33008/2026 (testo integrale) — versione `a9d978b091b67a3c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533008S&rows=1&wt=json
 - Corte costituzionale, n. 270/2019 (testo integrale) — versione `cc1:fc1843edfd18` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/270
 - Corte costituzionale, n. 184/2015 (testo integrale) — versione `cc1:0fb840f456ff` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/184
 - Corte costituzionale, n. 16/2013 (testo integrale) — versione `cc1:ed95a8e7e7ab` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/16
+- Corte di Cassazione — penale, sez. 5, n. 15129/2026 (testo integrale) — versione `62bbe54fca56d2f7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026515129S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|15129/2026, pronuncia:Corte di Cassazione — penale|33635/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

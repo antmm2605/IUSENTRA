@@ -1,7 +1,7 @@
 # Promessa di matrimonio
 
-- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 c.c., art. 80 c.c., art. 81 c.c..
 
@@ -39,12 +39,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- dal 2006/07 al 2010/11, volte a ottenere, previo riconoscimento dell’anzianità di servizio maturata, la progressione professionale con attribuzione dello scatto triennale previsto, per il personale di ruolo, dall’art. 79 c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 21609/2023_ (passaggio letto nel testo integrale della pronuncia)
-- In ogni caso, l’aspetto delle spese necessarie per lo svolgimento della procedura rientra a pieno titolo nella valutazione di fattibilità demandata al giudice ai fini dell’omologazione del concordato minore, ex art. 80 c.c.i.i. — _Corte di Cassazione — civile, sez. 1, n. 17721/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a) e c) e/o dell'art. 80 c.c.n.I.; contesta in particolare l'affermazione della Corte di merito secondo la quale la valutazione della condotta posta in essere dal lavoratore non si discostava dalle ipotesi punite dal contratto collettivo con il licenziamento senza preavviso (art. — _Corte di Cassazione — civile, sez. L, n. 20532/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Tale contenuto della sentenza di primo grado riguardava la domanda riconvenzionale della attuale ricorrente e l'appello incidentale, non la domanda principale del Cantile, che anche in appello costituiva esercizio dell'azione di restituzione dei doni ex art.80 c.c. Invero, presupposto di tale azione è la circostanza che i doni siano stati fatti "a causa della promessa di matrimonio", cioè nella presupposizione della celebrazione del futuro matrimonio, conseguendone il diritto alla restituzione per la sola ipctesi che il matrimonio non sia stato contratto e senza alcuna rilevanza delle cause del mancato matri — _Corte di Cassazione — civile, sez. 2, n. 14968/2022_ (passaggio letto nel testo integrale della pronuncia)
 - 673946); non appare,dunque, più sostenibile che il rifiuto del consenso, ora previsto come condizione della successiva trascrizione , possa considerarsi atto contra jus; resta il diverso problema se però la fattispecie possa essere ricondotta, sia pure in via estensiva o analogica, alla previsione di cui all’art. 81 cod. civ.(promessa di matrimonio); il precedente del 1977 lo escludeva, ma ciò faceva sul rilievo, fondato sulla precedente disciplina, che il matrimonio concordatario, lungi dal potersi considerare alla stregua di mera promessa di matrimonio, costituiva atto già di per sé idoneo a fondare il «diritto dell'altro coniuge al completamento di una fattispecie i — _Corte di Cassazione — civile, sez. 3, n. 24409/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Non è un caso che l’art. 81 c.c.i.i. — _Corte di Cassazione — civile, sez. 1, n. 17721/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Osserva ancora che la libertà di contrarre matrimonio deve essere tutelata, ma non a discapito della medesima libertà dell’altro coniuge di buona fede, e che il fatto che la rottura immotivata della promessa di legge stabilisce un risarcimento nei limiti di cui all’art. 81 c.c. dimostra la rilevanza delle circostanze della fase prenegoziale del matrimonio. — _Corte di Cassazione — civile, sez. 3, n. 28390/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 21609/2023, Corte di Cassazione — civile, sez. 1, n. 17721/2025, Corte di Cassazione — civile, sez. L, n. 20532/2022, Corte di Cassazione — civile, sez. 2, n. 14968/2022, Corte di Cassazione — civile, sez. 1, n. 17721/2025.
 
 ## Fonti con versione
 - art. 79 c.c. (Effetti) — testo vigente, aggiornamento archivio n.d., versione `fc36a877afceb891` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art79
@@ -59,11 +56,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 81 c.c. (Risarcimento dei danni) — testo vigente, aggiornamento archivio n.d., versione `20fd3096d36d4233` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art81
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. L, n. 21609/2023 (testo integrale) — versione `b2ce1a10f4924533` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023L21609O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 17721/2025 (testo integrale) — versione `a5018824d4f93f39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025117721S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 20532/2022 (testo integrale) — versione `3e753a87b0f72bfa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022L20532O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 14968/2022 (testo integrale) — versione `8128854c0b0eb488` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022214968O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 24409/2025 (testo integrale) — versione `873084af3ebdccb0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025324409O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28390/2024 (testo integrale) — versione `32408e5f6bfd5d9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024328390O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28390/2024, pronuncia:Corte di Cassazione — civile|17721/2025, pronuncia:Corte di Cassazione — civile|20532/2022, pronuncia:Corte di Cassazione — civile|21609/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14968/2022

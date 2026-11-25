@@ -1,6 +1,6 @@
 # Comunicazioni e delle notificazioni
 
-- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 c.p.c., art. 137 c.p.c., art. 138 c.p.c., art. 139 c.p.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 890 del 1982, l'avviso di accertamento o liquidazione senza intermediazione dell'ufficiale giudiziario, è quella dettata dalle disposizioni sul servizio postale ordinario per la consegna dei plichi raccomandati, in quanto le disposizioni di cui alla legge citata attengono esclusivamente alla notifica eseguita dall'ufficiale giudiziario ex art. 140 del codice di procedura civile; che conseguentemente non deve essere redatta alcuna relata di notifica o annotazione specifica sull'avviso di ricevimento in ordine alla persona cui è stato consegnato il plico e l'atto pervenuto all'indirizzo del destinatario deve ritenersi ritualmente consegnato a quest'ultimo, stante la presunzione di conoscenza di cui all'art. — _Corte costituzionale, n. 104/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il primo motivo si deduce la violazione e falsa applicazionedegli artt. 136 c.p.c. e 32 del d.lgs. — _Corte di Cassazione — civile, sez. 5, n. 29506/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo di ricorso deduce la nullità della sentenza disecondo grado per violazione degli artt. 136 c.p.c. e 36 d.lgs. — _Corte di Cassazione — civile, sez. 5, n. 27984/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 267 (nel testo originario) e dell'art. 136 del codice di procedura civile, per violazione degli artt. — _Corte costituzionale, n. 279/2010_ (passaggio letto nel testo integrale della pronuncia)
-- Con il quarto motivo di ricorso, il contribuente si lamenta che laCommissione Tributaria Regionale della Liguria, ora Corte di GiustiziaTributaria di Secondo Grado della Liguria, avrebbe violato e/o fattofalsa applicazione dell'art. 137 c.p.c., dell'art. — _Corte di Cassazione — civile, sez. 5, n. 25844/2026_ (passaggio letto nel testo integrale della pronuncia)
-- lternative di notificazione: l’una, secondo le formetradizionali, l’altra operante solo se la notifica sia effettuata presso il corpomilitare ove il destinatario opera.Né coglie nel segno l’ulteriore argomento speso dai ricorrenti, secondo cui laproposta interpretazione si porrebbe addirittura quale necessaria, a fronte dellamodifica apportata all’art. 137 c.p.c. dal d.lgs. — _Corte di Cassazione — civile, sez. 3, n. 24182/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Luigi D’Orazio previste dall'art. 137 c.p.c., e quindi mediante consegna di una copiaconforme all'originale, eventualmente presso il domicilio eletto nelcorso del procedimento previsto dall'art. — _Corte di Cassazione — civile, sez. 1, n. 23703/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nei casi di cui all'articolo 16, entro trenta giorni dal deposito dell'atto cui si collega il pagamento o l'integrazione del contributo, l'ufficio notifica alla parte, ai sensi dell'articolo 137 del codice di procedura civile, l'invito al pagamento dell'importo dovuto, quale risulta dal raffronto tra il valore della causa ed il corrispondente scaglione dell'articolo 13, con espressa avvertenza che si procederà ad iscrizione a ruolo, con addebito degli interessi al saggio legale, in caso di mancato pagamento entro un mese. — _Corte costituzionale, n. 67/2019_ (passaggio letto nel testo integrale della pronuncia)
+- 890 del 1982, in quanto la successiva consegna del plico al destinatario, a cura del portiere, non avrebbe più il carattere di «operazione qualificata» ex art. 137 cod. proc. civ., ma degraderebbe a semplice consegna di corrispondenza effettuata da persona non qualificata, quale, appunto, il portiere; che, conseguentemente, non sarebbe ragionevole (ai fini dell'art. — _Corte costituzionale, n. 131/2007_ (passaggio letto nel testo integrale della pronuncia)
+- ex art. 137 cod. proc. civ. Tuttavia i tribunali per i minorenni ed anche quello di Torino "comunicano non l'intero decreto ma solo il suo dispositivo, a mente dell'art. — _Corte costituzionale, n. 1/2002_ (passaggio letto nel testo integrale della pronuncia)
+- 600 del 1973 e dell’art. 138 c.p.c., in relazioneall’art. — _Corte di Cassazione — civile, sez. 5, n. 28828/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In taleipotesi, la querela di falso non è tesa ad aggredire sic et simpliciter l’autenticitàdella sottoscrizione, bensì l’attestazione del pubblico ufficiale in essa insita, valea dire l’intervenuta consegna a mani proprie del destinatario, ex art. 138 c.p.c.,ossia dell’avvenuta apposizione della firma sulla relata ad opera di persona pertale identificatasi (Cass. — _Corte di Cassazione — civile, sez. 5, n. 26200/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- art. 147 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 75/2019); il testo va letto con le pronunce della Corte.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29506/2026, Corte di Cassazione — civile, sez. 5, n. 27984/2026, Corte costituzionale, n. 279/2010, Corte di Cassazione — civile, sez. 5, n. 25844/2026, Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte costituzionale, n. 153/2004.
 
 ## Fonti con versione
 - art. 136 c.p.c. (Comunicazioni) — testo vigente, aggiornamento archivio n.d., versione `df83efd96248e632` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art136
@@ -82,13 +84,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte costituzionale, n. 104/2019 (testo integrale) — versione `cc1:354f55de7e54` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/104
-- Corte di Cassazione — civile, sez. 5, n. 29506/2026 (testo integrale) — versione `510f54e481b36e48` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529506O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27984/2026 (testo integrale) — versione `087b7ee4cc27b61d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527984O&rows=1&wt=json
-- Corte costituzionale, n. 279/2010 (testo integrale) — versione `cc1:9d224f7ac524` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/279
-- Corte di Cassazione — civile, sez. 5, n. 25844/2026 (testo integrale) — versione `b3691bd727c02939` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525844O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24182/2026 (testo integrale) — versione `e8d63d5ddf5f3cad` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324182O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 23703/2026 (testo integrale) — versione `03b7b1ab0fc78009` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123703O&rows=1&wt=json
+- Corte costituzionale, n. 67/2019 (testo integrale) — versione `cc1:afd43a1a9955` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/67
+- Corte costituzionale, n. 131/2007 (testo integrale) — versione `cc1:7a01d1faf801` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/131
+- Corte costituzionale, n. 1/2002 (testo integrale) — versione `cc1:60f3ba9a8b80` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/1
+- Corte di Cassazione — civile, sez. 5, n. 28828/2026 (testo integrale) — versione `3c0e7fe7db85f3b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528828O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 26200/2026 (testo integrale) — versione `b70270c82b846c6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526200O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|1/2002, pronuncia:Corte costituzionale|131/2007, pronuncia:Corte costituzionale|67/2019, pronuncia:Corte di Cassazione — civile|26200/2026, pronuncia:Corte costituzionale|279/2010, pronuncia:Corte di Cassazione — civile|25844/2026, pronuncia:Corte di Cassazione — civile|27984/2026, pronuncia:Corte di Cassazione — civile|29506/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|130/2011, pronuncia:Corte di Cassazione — civile|24182/2026
+- r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28828/2026, pronuncia:Corte costituzionale|130/2011
+- r6 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

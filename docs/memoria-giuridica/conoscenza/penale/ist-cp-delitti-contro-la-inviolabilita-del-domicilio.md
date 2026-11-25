@@ -1,6 +1,6 @@
 # Delitti contro la inviolabilità del domicilio
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-del-domicilio` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-contro-la-inviolabilita-del-domicilio` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 614 c.p., art. 615 c.p., art. 615-bis c.p., art. 615-ter c.p..
@@ -45,11 +45,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - pen., e di violazione di domicilio, di cui all'art. 614, secondo comma,cod. pen., aggravata ai sensi dell'art. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo il ricorrente sostiene che la mera presenza diXXXXXX XXXXX e XXXXX XX XXXXXX sul terrazzo di un immobile altrui non siaidonea a configurare il tentativo di furto in abitazione, potendo, semmai,configurare il differente delitto di cui all’art. 614 cod. pen. E ciò in quantonessuno degli atti posti in essere dai due ragazzi sarebbe idoneo a porre pericoloil bene giuridico protetto dall’art. — _Corte di Cassazione — penale, sez. 4, n. 38769/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.) delle intercettazioni tra presenti disposte in un luogo protetto dall'art. 614 del codice penale, qual è certamente la segreteria politica del parlamentare, che integra un "domicilio" dello stesso (sentenza n. — _Corte costituzionale, n. 47/2026_ (passaggio letto nel testo integrale della pronuncia)
 - integrerebbe in effetti una violazione di domicilio ai sensi dell'art. 614 del codice penale. — _Corte costituzionale, n. 116/2023_ (passaggio letto nel testo integrale della pronuncia)
-- pen., essendo tutti incensurati, tranne uno «che, tuttavia, ha riportato un mero e irrilevante precedente di cui all'art. 614 c.p. risalente a quattordici anni addietro». — _Corte costituzionale, n. 91/2018_ (passaggio letto nel testo integrale della pronuncia)
-- giudizio di Nina Dudina per il delitto di calunnia commesso a Fossano in data 21 maggio 2018.Secondo l'ipotesi di accusa, l'imputata, con esposto-denuncia diretto alla Guardia di Finanza di Fossano, ha incolpato, pur sapendolo innocente, il maresciallo Fabio Perfetto del reato di violazione di domicilio commessa da un pubblico ufficiale di cui all'art. 615 cod. pen.; in particolare, l'imputata ha sostenuto che il maresciallo, in data 13 marzo 2018, si è introdotto clandestinamente nel capannone di Cavallermaggiore, quando invece, il militare, nell'esercizio delle sue funzioni, in veste di pubblico ufficiale e nel legittimo svolgimento di accertamenti tributari, unitamente ad altri agenti della Guardia di Fina — _Corte di Cassazione — penale, sez. 6, n. 38001/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., al pari di altre disposizioni (come l'art. 615 c.p. o l'art.615 bis c.p.) «assolve allo scopo di tutelare l’interesse alla pace, alla tranquillità ealla sicurezza dei luoghi di privata dimora che è condizione necessaria per la liberaesplicazione della personalità umana: in altri termini, il diritto riconosciuto aciascuno dall'art. — _Corte di Cassazione — penale, sez. 5, n. 10995/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., prima fra tutti la violazione di domicilio commessa da un pubblico ufficiale (art. 615 cod. pen.). — _Corte costituzionale, n. 248/2020_ (passaggio letto nel testo integrale della pronuncia)
+- hiestadi riesame avverso il decreto di sequestro probatorio emesso dal PubblicoMinistero presso il Tribunale di Genova in data 20 aprile 2026, avente ad oggettola copia forense delle memorie informatiche dei dispositivi informatici sequestratia Valerio Bottino.In particolare, il Tribunale di Genova riteneva sussistente il fumus delreato di cui all’art. 615-bis cod. pen., essendo emersi dall’attività investigativasvolta elementi indiziari dai quali desumere che Valerio Bottino, qualeamministratore della società VEGA s.a.s., avesse svolto attività abusiva diinstallazione di microspie all’interno dell’ufficio di Paolo Ravera, all’epoca dei fattidirettore amministrativo di AMT s.p.a., adeguatamente motivato il vincol — _Corte di Cassazione — penale, sez. 5, n. 37806/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 38769/2026, Corte costituzionale, n. 91/2018, Corte di Cassazione — penale, sez. 6, n. 38001/2026, Corte di Cassazione — penale, sez. 5, n. 29497/2025, Corte di Cassazione — penale, sez. 7, n. 29273/2026, Corte di Cassazione — penale, sez. 7, n. 29275/2026.
 
 ## Fonti con versione
 - art. 614 c.p. (Violazione di domicilio) — testo vigente, aggiornamento archivio n.d., versione `683a69f1f06ac974` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art614
@@ -72,11 +73,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 5, n. 40573/2026 (testo integrale) — versione `a1b64dfe092a7536` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540573S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 38769/2026 (testo integrale) — versione `57a74a214669acf7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438769S&rows=1&wt=json
 - Corte costituzionale, n. 47/2026 (testo integrale) — versione `cc1:9a5fe543013c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/47
 - Corte costituzionale, n. 116/2023 (testo integrale) — versione `cc1:9bee451ca9b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/116
-- Corte costituzionale, n. 91/2018 (testo integrale) — versione `cc1:ddc32a4c98cb` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/91
-- Corte di Cassazione — penale, sez. 6, n. 38001/2026 (testo integrale) — versione `db74f7723715517a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638001S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 10995/2026 (testo integrale) — versione `a39e1314a79b42f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026510995S&rows=1&wt=json
+- Corte costituzionale, n. 248/2020 (testo integrale) — versione `cc1:48e10b4525e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/248
+- Corte di Cassazione — penale, sez. 5, n. 37806/2026 (testo integrale) — versione `864a7931979d96fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537806S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|248/2020, pronuncia:Corte di Cassazione — penale|10995/2026, pronuncia:Corte di Cassazione — penale|37806/2026, pronuncia:Corte costituzionale|91/2018, pronuncia:Corte di Cassazione — penale|38001/2026, pronuncia:Corte di Cassazione — penale|38769/2026

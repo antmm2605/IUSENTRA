@@ -1,6 +1,6 @@
 # Apertura della successione, della delazione e dell'acquisto dell'eredità
 
-- ID: `ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 456 c.c., art. 457 c.c., art. 458 c.c., art. 459 c.c..
@@ -16,7 +16,7 @@
 - L'eredità si devolve per legge o per testamento. — _art. 457 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si fa luogo alla successione legittima se non quando manca, in tutto o in parte, quella testamentaria. — _art. 457 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'eredità si acquista con l'accettazione. — _art. 459 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Non può il chiamato compiere gli atti indicati nei commi precedenti, quando si è provveduto alla nomina di un curatore dell'eredità a norma dell'art. 528. — _art. 460 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Non può il chiamato compiere gli atti indicati nei commi precedenti, quando si è provveduto alla nomina di un curatore dell'eredità a norma dell'art. — _art. 460 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -46,10 +46,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 521 c.c., poi, «chi rinunzia all'eredità è consideratocome se non vi fosse mai stato chiamato»; con la conseguenza che, pereffetto della rinuncia, viene impedita retroattivamente - cioè a far datadall'apertura della successione (art. 456 cod. civ.) - l'assunzione diresponsabilità per i debiti facenti parte del compendio ereditario; il cheequivale ad affermare che condizione imprescindibile affinché possasostenersi l'obbligazione del chiamato a rispondere di tali debiti è chequesti abbia accettato (e, quindi, acquistato) l'eredità (Cass. — _Corte di Cassazione — civile, sez. 5, n. 17750/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ilcodice civile del 1942, recependo l’orientamento già manifestatosi indottrina e in giurisprudenza sotto la vigenza della precedentecodificazione, ha compiuto una scelta diversa, prevedendo all’art. 457 c.c.,quali uniche fonti della successione, la legge e il testamento ed escludendoindirettamente un terzo genus, rappresentato dalla successionenecessaria. — _Corte di Cassazione — civile, sez. 3, n. 29678/2026_ (passaggio letto nel testo integrale della pronuncia)
-- atiello proponevano appello deducendo, perquanto di interesse in questa sede: l’erronea formazione del progetto didivisione e delle relative quote assegnate a ciascun coerede, per mancatavalutazione del testamento olografo di Giuseppina Peccatiello, prodotto ingiudizio e con cui l’immobile sito in Battipaglia alla via Ripa 66 venivaviolazione dell’art. 457, comma 2, c.c., della disposizione testamentaria;l’erronea affermazione della tardività della produzione, in relazione allanatura del documento, cui andava data precedenza, essendo volto arappresentare la volontà della defunta, giacché comunque depositato almomento della scoperta e della pubblicazione; l’inidoneità deldisconoscimento non seguito dall’azione di a — _Corte di Cassazione — civile, sez. 2, n. 7679/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Al riguardo, si deduce che l 'apertura della successione determina la delazione dell’eredità, ossia l'offerta del patrimonio ereditario al chiamato, la quale può attuarsi, secondo l'art. 457 c.c. , per legge o per testamento. — _Corte di Cassazione — civile, sez. 5, n. 33325/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 319 del 1991, in combinato disposto con gli articoli 457, 467 e 468 del codice civile, promosso con ordinanza emessa il 1 marzo 1996 dal pretore di Lecce sul ricorso proposto da Corliano' Addolorata contro INADEL ed altri, iscritta al n. — _Corte costituzionale, n. 243/1997_ (passaggio letto nel testo integrale della pronuncia)
-- Con la disposizione sopra richiamata è ammessa, ai fini dell'attribuzione mortis causa, la sola delazione legittima: quella testamentaria è implicitamente esclusa, e correlativamente nella specie, siccome anche ritiene il giudice a quo, non trova applicazione l'art. 457 del codice civile, secondo cui "non si fa luogo alla successione legittima se non quando manca, in tutto o in parte, quella testamentaria". — _Corte costituzionale, n. 8/1972_ (passaggio letto nel testo integrale della pronuncia)
+- 2477, cit.,nell’indicare i criteri in base ai quali può ritenersi sussistente una nullità,ha specificamente evidenziato che i patti successori vietati ex art. 458 c.c.sono, da un lato, quelli aventi per oggetto una vera e propria istituzione dierede, rivestiti della forma contrattuale, e, dall'altro, quelli che abbianoper oggetto la costituzione, trasmissione o estinzione di diritti relativi a Data pubblicazione 06 — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) dell'impresa stessa, anche in deroga al divieto dei patti successori di cui all'art. 458 cod. civ. 3.5.- In definitiva, nell'ordinamento italiano, al momento dell'introduzione da parte del legislatore, con la legge finanziaria del 2007, della nuova agevolazione tributaria sul passaggio generazionale dell'azienda, dei rami aziendali, delle quote sociali e delle azioni: era stato sensibilmente ridotto in via generale il peso dell'imposta di succe — _Corte costituzionale, n. 120/2020_ (passaggio letto nel testo integrale della pronuncia)
+- otivato in modo adeguato in ordine al requisito dell'altruità della cosa sottratta, ponendo in evidenza che le due condotte di sottrazione, poste in essere il 26 e 28 agosto, furono realizzate, la prima, su un fondo acquisito in eredità dalla parte alcivile per successione al padre dei fratelli Catania (sul punto deve ricordarsi che, ai sensi dell'art. 459 cod. civ., l'eredità si acquista con l'accettazione e non vi è un effetto sospensivo legato alla proposizione di azioni ereditarie), e la seconda addirittura su un fondo acquisito da Aldo Catania per atto tra vivi nel 2009, in relazione alla cui proprietà, dunque, alcuna incertezza poteva profilarsi, tanto più che trai due fonti esiste una strada divisoria. — _Corte di Cassazione — penale, sez. 7, n. 29269/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 115 del 2002, e in aderenza alla retroattività dell'accettazione ereditaria (art. 459 cod. civ.). — _Corte costituzionale, n. 83/2021_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 7679/2026, Corte di Cassazione — civile, sez. 5, n. 33325/2025, Corte costituzionale, n. 243/1997, Corte costituzionale, n. 8/1972, Corte di Cassazione — civile, sez. 3, n. 21884/2026, Corte di Cassazione — civile, sez. 2, n. 22000/2026.
 
 ## Fonti con versione
 - art. 456 c.c. (Apertura della successione) — testo vigente, aggiornamento archivio n.d., versione `589936cdf8ffb8e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art456
@@ -75,10 +76,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 3, n. 19214/2026 (testo integrale) — versione `d53132234824e207` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319214O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 17750/2026 (testo integrale) — versione `e69a216b31292f47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026517750O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 29678/2026 (testo integrale) — versione `4cdcde24d589ef26` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329678O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 7679/2026 (testo integrale) — versione `357177d8ebe73f76` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026207679O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 33325/2025 (testo integrale) — versione `c2d82e209d153335` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025533325O&rows=1&wt=json
-- Corte costituzionale, n. 243/1997 (testo integrale) — versione `cc1:7f476d9edd11` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/243
-- Corte costituzionale, n. 8/1972 (testo integrale) — versione `cc1:5a3ab4319778` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/8
+- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
+- Corte costituzionale, n. 120/2020 (testo integrale) — versione `cc1:9d4edfb8d45c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/120
+- Corte di Cassazione — penale, sez. 7, n. 29269/2026 (testo integrale) — versione `0819a4a97121e21d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026729269O&rows=1&wt=json
+- Corte costituzionale, n. 83/2021 (testo integrale) — versione `cc1:ae979fec1898` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/83
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — civile|22000/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — penale|29269/2026, pronuncia:Corte costituzionale|243/1997, pronuncia:Corte costituzionale|8/1972, pronuncia:Corte di Cassazione — civile|33325/2025, pronuncia:Corte di Cassazione — civile|7679/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|22000/2026

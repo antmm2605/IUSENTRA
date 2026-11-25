@@ -1,6 +1,6 @@
 # Eredità giacente
 
-- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 528 c.c., art. 529 c.c., art. 530 c.c., art. 531 c.c..
@@ -41,11 +41,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 346/90 quanto all’imposta di successione)] ovvero di far nominare uncuratore dell'eredità giacente (art. 528 c.c.). — _Corte di Cassazione — civile, sez. 5, n. 27768/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Pertanto, per la stessa Corte, come correttamenterichiesto (anche in subordine) dallo stesso ricorrente nell’atto diappello, ai fini della regolare instaurazione del procedimento,previa nomina di un curatore dell’eredità giacente ai sensidell’art. 528 c.c., il contraddittorio doveva essere integrato neiconfronti di detto curatore, e provvedeva quindi nei sensi di cuial dispositivo di sentenza sopra trascritto.10. — _Corte di Cassazione — civile, sez. L, n. 26118/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1101/2011R.G.E..L’attore domandò, inoltre, la restituzione del medesimo bene al padreRenato e allo zio Giovanni che lo possedevano, nonché la revoca dellanomina del curatore dell'eredità giacente, per carenza dei requisiti ex art.528 c.c.Si costituì in giudizio con comparsa di intervento volontario, la societàTrevi Finance S.p.A. — _Corte di Cassazione — civile, sez. 2, n. 20400/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in cui si adisce il tribunale per la nomina del curatore dell'eredità giacente, per cui l'istante verrebbe ad accollarsi l'alea connessa all'eventualità di una damnosa hereditas, rischiando di essere esposto alla paradossale sopravvenienza di un pregiudizio conseguente all'assunzione di un'iniziativa diretta (secondo l'intenzione del legislatore: art. 528 cod. civ.) alla tutela di un interesse personale, con la conseguenza che sarebbe precluso l'esercizio meditato e ponderato del diritto di difesa; che nel giudizio è intervenuto il Presidente del Consiglio dei ministri, rappresentato e difeso dall'Avvocatura generale dello Stato, chiedendo che la questione venga dichiarata inammissibile o comunque infondata. — _Corte costituzionale, n. 446/2007_ (passaggio letto nel testo integrale della pronuncia)
 - Pertanto, deve essere dichiaratad’ufficio la nullità dell’ordinanza peressere stata pronunciata in difetto di contraddittorio quanto meno dell’eredità giacente il cui Curatore, ai sensi dell'art. 529 cod. civ. , seppure non rappresentante in senso proprio del chiamato all'eredità, è comunque legittimato sia attivamente che passivamente in tutte le cause che riguardano l'eredità e il cui svolgimento rientra negli scopi che la sua attività è destinata a realizzarein rapporto agli interessi che ne rappresentano il presupposto, durante il periodo di giacenz — _Corte di Cassazione — civile, sez. 2, n. 5781/2026_ (passaggio letto nel testo integrale della pronuncia)
 - del compendio appreso dalla procedura sul fondamento dell’originario sequestro – in capo all’Agenzia Nazionale e per essa all’Amministratore giudiziale – alla stregua di un’amministrazione “in incertam personam” (o per conto di chi spetta), secondo uno schema analogo a quello predicato dal diritto civile classico in rapporto all’eredità giacente (art. 529 cod. civ.). — _Corte di Cassazione — civile, sez. 5, n. 11487/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Gli obblighi del curatore dell'eredità giacente, elencati dall'art. 529 cod. civ., descrivono un'attività molteplice, talora complessa, poiché egli deve procedere all'inventario dell'eredità, esercitarne e promuoverne le ragioni, rispondere alle istanze proposte contro la medesima, amministrarla, depositare presso le casse postali o un istituto di credito designato dal tribunale il denaro che si trova nell'eredità o si ritrae d — _Corte costituzionale, n. 83/2021_ (passaggio letto nel testo integrale della pronuncia)
+- Deve osservarsi, in proposito, che è espressamente previsto per il curatore della eredità giacente proprio l’onere di promuovere la necessaria autorizzazione (art. 530 cod. civ.) per il pagamento dei debiti ereditari, dei quali è nel possesso (per tale dovendosi intendersi la relazione con i beni, che debbono formare oggetto di inventario, sicuramente a fini fiscali). — _Corte di Cassazione — civile, sez. 5, n. 28869/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Deve osservarsi, in proposito, che è espressamente previsto per il curatore della eredità giacente proprio l’onere di promuovere la necessaria autorizzazione (art. 530 cod. civ.) per il pagamento dei debiti ereditari, dei quali è nel possesso (per tale dovendosiintendersi la relazione con i beni, che debbono formare oggetto di inventario, sicuramente a fini fiscali). — _Corte di Cassazione — civile, sez. 5, n. 27081/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 26118/2026, Corte di Cassazione — civile, sez. 2, n. 20400/2026, Corte costituzionale, n. 446/2007.
 
 ## Fonti con versione
 - art. 528 c.c. (Nomina del curatore) — testo vigente, aggiornamento archivio n.d., versione `25f79cead813db83` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art528
@@ -64,11 +65,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 2907 c.c. (Attività giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `0679c3ac40a00ed7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2907
 - Corte di Cassazione — civile, sez. 5, n. 27768/2026 (testo integrale) — versione `67646b2d9168e096` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527768O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26118/2026 (testo integrale) — versione `2056feb2069c80da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26118O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20400/2026 (testo integrale) — versione `74aa11f5cb877c5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220400O&rows=1&wt=json
-- Corte costituzionale, n. 446/2007 (testo integrale) — versione `cc1:a9797cbec97f` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/446
 - Corte di Cassazione — civile, sez. 2, n. 5781/2026 (testo integrale) — versione `8828cd188fa37230` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026205781O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 11487/2023 (testo integrale) — versione `4dfc070005de8fc5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023511487O&rows=1&wt=json
+- Corte costituzionale, n. 83/2021 (testo integrale) — versione `cc1:ae979fec1898` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/83
+- Corte di Cassazione — civile, sez. 5, n. 28869/2024 (testo integrale) — versione `a61dd17b135fbd94` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024528869O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 27081/2024 (testo integrale) — versione `1a972eb2e09d0dda` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024527081O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte costituzionale|446/2007
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27081/2024, pronuncia:Corte di Cassazione — civile|28869/2024, pronuncia:Corte di Cassazione — civile|20400/2026, pronuncia:Corte di Cassazione — civile|26118/2026

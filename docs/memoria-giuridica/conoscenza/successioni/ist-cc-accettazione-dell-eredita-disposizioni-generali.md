@@ -1,7 +1,7 @@
 # Accettazione dell'eredità: disposizioni generali
 
-- ID: `ist-cc-accettazione-dell-eredita-disposizioni-generali` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-accettazione-dell-eredita-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 470 c.c., art. 471 c.c., art. 472 c.c., art. 473 c.c..
 
@@ -14,7 +14,7 @@
 ## Presupposti
 - L'eredità può essere accettata puramente e semplicemente o col beneficio d'inventario. — _art. 470 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si possono accettare le eredità devolute ai minori e agli interdetti, se non col beneficio d'inventario, osservate le disposizioni degli articoli 321 e 374. — _art. 471 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I minori emancipati e gli inabilitati non possono accettare le eredità, se non col beneficio d'inventario; osservate le disposizioni dell'art. 394. — _art. 472 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I minori emancipati e gli inabilitati non possono accettare le eredità, se non col beneficio d'inventario; osservate le disposizioni dell'art. — _art. 472 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'accettazione delle eredità devolute alle persone giuridiche o ad associazioni, fondazioni ed enti non riconosciuti non può farsi che col beneficio d'inventario. — _art. 473 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'accettazione può essere espressa o tacita. — _art. 474 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -50,10 +50,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 522 c.c.: in presenza di più chiamati, i quali non avevano ancora né accettato, né rinunziato, non era possibile stabilire alcuna quota divisionale sulla base del quale ripartire il credito; c) violazione e falsa applicazione degli artt. 470, 484, 486, 490 e 491 c.c., perché la Corte d’appello aveva erroneamente ritenuto che Trasmondi Maria avesse agito in proprio e non per conto della massa ereditaria. — _Corte di Cassazione — civile, sez. 2, n. 19318/2025_ (passaggio letto nel testo integrale della pronuncia)
 - e 115, comma 1, c.p.c., omesso accertamento della sussistenza di patto successorio, falsa applicazione dell’art. 470 c.c., errata declaratoria dell’improcedibilità dell’azione di riduzione domandata dall’erede subentrato in rappresentazione”: la Corte d’appello ha accertato che Andrea Mazza è erede legittimo della de cuius Angela Mazza e ha dichiarato l’improcedibilità dell’azione di riduzione per omessa accettazione con beneficio di inventario, sebbene Andrea Mazza — _Corte di Cassazione — civile, sez. 2, n. 18069/2025_ (passaggio letto nel testo integrale della pronuncia)
-- RAGIONI DELLA DECISIONE 1.Il primo motivo di ricorso, nel denunciare la violazione degli artt. 471 e 484 cod. civ. in relazione all’art. — _Corte di Cassazione — civile, sez. U, n. 31310/2024_ (passaggio letto nel testo integrale della pronuncia)
-- - la violazione degli artt. 471 e 484 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 34852/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 9514 del 2017, citata dai ricorrenti, che tratta della diversa questione della mancanza dell’inventario nel caso di eredità devoluta alle persone giuridiche (art. 473 cod.civ.). — _Corte di Cassazione — civile, sez. U, n. 31310/2024_ (passaggio letto nel testo integrale della pronuncia)
 - L'Istituto Ciechi il 6.10.1988 deliberava di accettare l'eredità con beneficio d'inventario (come imposto per le persone giuridiche dall'art. 473 cod. civ.), ed ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 450/2024_ (passaggio letto nel testo integrale della pronuncia)
+- La disposizione non si applica agli enti, che pure sono tenuti ad accettare con beneficio di inventario (art. 473 c.c.), esclusione che trova giustificazione nel fatto che questi ultimi, pur non essendo esonerati dall’obbligo di redigere l’inventario nel termine perentorio di legge, non possono divenire - in alcun caso e senza limiti di tempo - eredi puramente e semplicemente, essendo imposta, in caso di inottemperanza alla disposizione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 34852/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 127, e dell'articolo 473 del codice civile») ed è stato semplificato il meccanismo del riconoscimento degli enti quali persone giuridiche, che ha inciso anche sulla disciplina relativa alle modifiche dello statuto e dell'atto costitutivo, ai sensi degli artt. — _Corte costituzionale, n. 152/2024_ (passaggio letto nel testo integrale della pronuncia)
+- dell’eredità rinunciata da parte del rinunciante, cheautomaticamente si realizza quando tale accettazione non preclusa, persé, dalla rinuncia sia validamente ed efficacemente compiuta, secondo leregole della forma dell’accettazione dell’eredità, che come noto, è possibilemediante qualsivoglia inequivoca manifestazione di volontà, espressa otacita (art. 474 del codice civile). — _Corte di Cassazione — civile, sez. 1, n. 9289/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 31310/2024, Corte di Cassazione — civile, sez. 2, n. 34852/2023, Corte di Cassazione — civile, sez. U, n. 31310/2024, Corte costituzionale, n. 199/2002, Corte di Cassazione — civile, sez. 2, n. 5474/2025, Corte di Cassazione — civile, sez. 3, n. 7420/2026.
 
 ## Fonti con versione
 - art. 470 c.c. (Accettazione pura e semplice e accettazione col beneficio d'inventario) — testo vigente, aggiornamento archivio n.d., versione `a97ddc41946e0ecb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art470
@@ -85,9 +86,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 3, n. 7995/2024 (testo integrale) — versione `0cb04d1de162cd25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024307995O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 19318/2025 (testo integrale) — versione `d4207e88fd80bd56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025219318O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 18069/2025 (testo integrale) — versione `6b9ccfc7493d5a7e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025218069O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 31310/2024 (testo integrale) — versione `dd108729d0bd0be1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U31310S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 34852/2023 (testo integrale) — versione `6bf612e16f6a70b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023234852I&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 450/2024 (testo integrale) — versione `a63dbe6847c659be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024200450O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 34852/2023 (testo integrale) — versione `6bf612e16f6a70b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023234852I&rows=1&wt=json
+- Corte costituzionale, n. 152/2024 (testo integrale) — versione `cc1:2ebc1aa1339d` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/152
+- Corte di Cassazione — civile, sez. 1, n. 9289/2026 (testo integrale) — versione `a5d2663852b690a3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026109289O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|152/2024
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9289/2026, pronuncia:Corte di Cassazione — civile|31310/2024

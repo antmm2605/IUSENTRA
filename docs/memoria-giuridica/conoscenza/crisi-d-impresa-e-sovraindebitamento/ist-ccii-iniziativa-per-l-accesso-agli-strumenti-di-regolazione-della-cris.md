@@ -1,6 +1,6 @@
 # Iniziativa per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 d.lgs. 14/2019 (CCII), art. 38 d.lgs. 14/2019 (CCII), art. 39 d.lgs. 14/2019 (CCII).

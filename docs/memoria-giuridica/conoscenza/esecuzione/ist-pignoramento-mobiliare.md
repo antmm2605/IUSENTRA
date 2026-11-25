@@ -1,6 +1,6 @@
 # Pignoramento mobiliare presso il debitore
 
-- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'ufficiale giudiziario di pignoramento mobiliare, poi iscrizione a ruolo e istanza di vendita.
@@ -40,12 +40,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e art. 513 cod. proc. civ. nella parte in cui il decreto impugnato ha ritenuto il medesimo immobile sito a Roncade (TV) luogo riferibile alla società fallita nonostante la stessa non avesse, al momento del fallimento, titolo per poterne godere o disporre. — _Corte di Cassazione — civile, sez. 1, n. 14384/2025_ (passaggio letto nel testo integrale della pronuncia)
 - «nel senso che individua il luogo dove si trovano le cose mobili ex art. 513 cod. proc. civ., con conseguente necessità dell'incardinazione dell'esecuzione presso il giudice di quel luogo». — _Corte costituzionale, n. 343/2006_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 513, primo e secondo comma, del codice di procedura civile, promosso con ordinanza emessa il 23 agosto 1993 dal Pretore di Benevento nel procedimento civile vertente tra Viola Marinella e Muccillo Pasquale ed altro, iscritta al n. — _Corte costituzionale, n. 189/1994_ (passaggio letto nel testo integrale della pronuncia)
 - Si deve ricordare a questo riguardo che il creditore non può proporsi di procedere a pignoramento mobiliare presso il debitore se non nella casa dello stesso o negli altri luoghi a lui appartenenti, giusta le puntuali disposizioni dell'art. 513 c.p.c. che disciplinano la ricerca delle cose da pignorare, e che incertezze non sono possibili nemmeno per il pignoramento immobiliare (art. — _Corte costituzionale, n. 84/1973_ (passaggio letto nel testo integrale della pronuncia)
 - mobiliare e fallimentare”ritenuti muniti di fede privilegiata» quando, invece per costantegiurisprudenza l’efficacia probatoria privilegiata si estende allaprovenienza del documento dallo stesso pubblico ufficiale ed alledichiarazioni delle parti e non agli apprezzamenti e alle valutazioni delverbalizzante.3 Il terzo motivo oppone violazione degli artt. 518 e 115 c.p.c., inrelazione dell’art. — _Corte di Cassazione — civile, sez. 1, n. 27069/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La circostanza che l'ingiunzione non sia stata fatta personalmente al legale rappresentante della società debitrice sottoposta a procedura esecutiva è agli effetti civili del tutto irrilevante in linea con la normativa del codice di procedura civile che all'art. 518 cod. proc. civ. prevede che l'ingiunzione possa essere rivolta anche alle persone indicate nell'art. — _Corte di Cassazione — penale, sez. 6, n. 25015/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 514 del codice di procedura civile e degli articoli da 2-bis a 2-octies della legge 31 maggio 1965, n. — _Corte costituzionale, n. 414/1997_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 514 del codice di procedura civile, promosso con ordinanza emessa il 26 aprile 1990 dal Pretore di Bergamo nella procedura esecutiva promossa dalla s.r.l. — _Corte costituzionale, n. 492/1990_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «es_pignoramento_mobiliare»
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 14384/2025, Corte di Cassazione — penale, sez. 6, n. 25015/2026, Corte di Cassazione — civile, sez. 1, n. 13023/2026, Corte costituzionale, n. 379/2005.
 
 ## Fonti con versione
 - art. 513 c.p.c. (Ricerca delle cose da pignorare) — testo vigente, aggiornamento archivio n.d., versione `d6b2fd7db533d88a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art513
@@ -60,15 +61,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 497 c.p.c. (Cessazione dell'efficacia del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0243d50b16d61f1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art497
 - art. 514 c.p.c. (Cose mobili assolutamente impignorabili) — testo vigente, aggiornamento archivio n.d., versione `65c069613eaf18a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art514
 - art. 481 c.p.c. (Cessazione dell'efficacia del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `b51670fb94010269` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art481
-- Corte di Cassazione — civile, sez. 1, n. 14384/2025 (testo integrale) — versione `1de0013bafb1c53e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025114384O&rows=1&wt=json
 - Corte costituzionale, n. 343/2006 (testo integrale) — versione `cc1:ced262ac7754` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/343
 - Corte costituzionale, n. 189/1994 (testo integrale) — versione `cc1:c5e0473849b0` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/189
 - Corte costituzionale, n. 84/1973 (testo integrale) — versione `cc1:8cbc180ffad2` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/84
 - Corte di Cassazione — civile, sez. 1, n. 27069/2026 (testo integrale) — versione `f6708ea77ca54c67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127069O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 25015/2026 (testo integrale) — versione `a0be43d9924e0922` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026625015S&rows=1&wt=json
+- Corte costituzionale, n. 414/1997 (testo integrale) — versione `cc1:fdd2a4f5f3c5` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/414
+- Corte costituzionale, n. 492/1990 (testo integrale) — versione `cc1:9c6fa7cc5c29` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/492
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14384/2025, pronuncia:Corte di Cassazione — civile|27069/2026, pronuncia:Corte di Cassazione — penale|25015/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte di Cassazione — civile|14384/2025, pronuncia:Corte di Cassazione — penale|25015/2026

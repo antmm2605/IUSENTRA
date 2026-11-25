@@ -1,6 +1,6 @@
 # Assenza e morte presunta
 
-- ID: `ist-cpc-assenza-e-morte-presunta` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-assenza-e-morte-presunta` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.59 c.p.c., art. 473-bis.60 c.p.c., art. 473-bis.61 c.p.c., art. 473-bis.62 c.p.c..
@@ -29,9 +29,9 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Giudice e rito
-- I provvedimenti indicati nell'articolo 48 del codice civile sono pronunciati dal tribunale in camera di consiglio su ricorso degli interessati, sentito il pubblico ministero. 173. — _art. 473-bis.59 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I provvedimenti indicati nell'articolo 48 del codice civile sono pronunciati dal tribunale in camera di consiglio su ricorso degli interessati, sentito il pubblico ministero. — _art. 473-bis.59 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente del tribunale fissa con decreto l'udienza per la comparizione davanti a sé o ad un giudice da lui designato del ricorrente e di tutte le persone indicate nel ricorso a norma del primo comma, e stabilisce il termine entro il quale la notificazione deve essere fatta a cura del ricorrente. — _art. 473-bis.60 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il giudice interroga le persone comparse sulle circostanze che ritiene rilevanti, assume, quando occorre, ulteriori informazioni e quindi riferisce in camera di consiglio per i provvedimenti del tribunale, che questo pronuncia con sentenza. 173. — _art. 473-bis.60 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice interroga le persone comparse sulle circostanze che ritiene rilevanti, assume, quando occorre, ulteriori informazioni e quindi riferisce in camera di consiglio per i provvedimenti del tribunale, che questo pronuncia con sentenza. — _art. 473-bis.60 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tribunale provvede in camera di consiglio sulle domande per apertura di atti di ultima volontà e per immissione nel possesso temporaneo dei beni dell'assente, quando sono proposte da coloro che sarebbero eredi legittimi. — _art. 473-bis.61 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -70,3 +70,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

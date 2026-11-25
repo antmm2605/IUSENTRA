@@ -1,7 +1,7 @@
 # Regolamento di confini
 
-- ID: `ist-regolamento-confini` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-regolamento-confini` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per regolamento di confini (o per apposizione di termini).
 
@@ -50,15 +50,12 @@
 - Conseguentemente, escludeva il ricorso al criterio residualedelle risultanze catastali, che secondo l'ultimo comma dell'art. 950 c.c.valeva solo in mancanza di altri elementi identificativi dei confini nei titolidi acquisto. Avverso AB s.r.l. — _Corte di Cassazione — civile, sez. 2, n. 27619/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Conclude osservando come l'intervento operato dalla legge impugnata non abbia determinato una modifica delle circoscrizioni dei Comuni di Magomadas e Tresnuraghes, bensì «una ridefinizione dei confini che richiama l'azione di ridefinizione dei confini tra proprietà private di cui all'art. 950 del codice civile». — _Corte costituzionale, n. 21/2018_ (passaggio letto nel testo integrale della pronuncia)
 - vanza sia perché la Corte di Cassazione, per ben due volte, ha annullato il provvedimento del Tribunale del riesame di Campobasso in relazione alla mancanza del periculum, sia perché il Tribunale del riesame non ha considerato le argomentazioni difensive circa la decisività dell'intestazione catastale dei beni in sequestro, anche alla stregua dell'art. 950 cod. civ. che, in caso di incertezza sui confini, ed in mancanza di altre prove, assume come dirimente proprio la intestazione catastale. — _Corte costituzionale, n. 370/2008_ (passaggio letto nel testo integrale della pronuncia)
-- civ., il confine tra la particella 362 deiconvenuti e quella degli attori, venisse ordinata ex art. 951 cod.civ. alla parte diligente l’apposizione immediata di termini lapideicon spese da sostenersi in egual misura tra le parti e pronunciata lacondanna alla restituzione della porzione risultata ex adversodetenuta e al pagamento della somma di euro 100,00 per ognigiorno di ritardo ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 14016/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale determinava il confine tra le due proprietà secondo la linea posta a mt 3,90 verso il lago, oltre il villino di proprietà della convenuta, che condannava all’eliminazione delle porte e finestre aperte sulla facciata del suo immobile prospicienti la proprietà dell’attore; rigettava la domanda ex art. 951 cod. civ. spiegata dall’attoreValle, nonché le domande riconvenzionali della Scannapieco. — _Corte di Cassazione — civile, sez. 2, n. 31844/2025_ (passaggio letto nel testo integrale della pronuncia)
-- n.149 del 2022), aisensi del quale, in presenza di una doppia decisione conforme in fatto,il ricorso per cassazione può essere proposto esclusivamente per imotivi di cui ai numeri 1), 2), 3) e 4) del primo comma dell'articolo360;con l’ottavo motivo, la ricorrente censura la sentenza impugnataper violazione e falsa applicazione dell’art. 5 cpv. 2, ultimo periodo,d.lgs n. 28/2010 e dell’art 221 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «dr_regolamento_confini»
 
 ## Limiti e lacune dichiarate
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 14016/2026, Corte di Cassazione — civile, sez. 2, n. 31844/2025, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019.
 
 ## Fonti con versione
 - art. 950 c.c. (Azione di regolamento di confini) — testo vigente, aggiornamento archivio n.d., versione `3543f04343c434ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art950
@@ -83,9 +80,6 @@
 - Corte di Cassazione — civile, sez. 2, n. 27619/2026 (testo integrale) — versione `831741a105e7ca44` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227619O&rows=1&wt=json
 - Corte costituzionale, n. 21/2018 (testo integrale) — versione `cc1:70829a5f5527` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/21
 - Corte costituzionale, n. 370/2008 (testo integrale) — versione `cc1:dd286856ed1a` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/370
-- Corte di Cassazione — civile, sez. 2, n. 14016/2026 (testo integrale) — versione `a28e0952e0e7fdcc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214016O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 31844/2025 (testo integrale) — versione `0dedd459dae4a961` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025231844O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -96,3 +90,5 @@
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|14016/2026, pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte di Cassazione — civile|27638/2026, pronuncia:Corte di Cassazione — civile|31844/2025, pronuncia:Corte costituzionale|97/2019, pron
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29672/2026
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14016/2026, pronuncia:Corte di Cassazione — civile|31844/2025

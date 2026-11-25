@@ -1,6 +1,6 @@
 # Diritto di recesso del consumatore
 
-- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione esplicita di recesso (anche con il modulo tipo) entro il termine.
@@ -34,7 +34,7 @@
 - La domanda si propone mediante citazione a comparire a udienza fissa. — _art. 163 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Prove e oneri
-- L'onere della prova relativa all'esercizio del diritto di recesso conformemente al presente articolo incombe sul consumatore. 24. — _art. 54 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'onere della prova relativa all'esercizio del diritto di recesso conformemente al presente articolo incombe sul consumatore. — _art. 54 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - data di conclusione e di consegna (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:codcons:52, norma:codcons:54, norma:codcons:57, norma:dlgs206:52, norma:dlgs206:54
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

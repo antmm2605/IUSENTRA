@@ -1,7 +1,7 @@
 # Associazioni di tipo mafioso anche straniere
 
-- ID: `ist-cp-associazioni-di-tipo-mafioso-anche-straniere` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-associazioni-di-tipo-mafioso-anche-straniere` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416-bis c.p., art. 416-bis.1 c.p..
 
@@ -41,11 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 30531 del 2023, non smentito dalleargomentazioni difensive.Individuava, infine, le date di consumazione dei reati oggetto dellasentenza della Corte di appello di Milano del 17.10.2016, precisandoche: i reati di cui agli artt. 416-bis cod. pen. e 74 d.P.R. — _Corte di Cassazione — penale, sez. 1, n. 40692/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto alle esigenzecautelari, richiamata la condotta intimidatoria assunta dal ricorrente nei confrontidegli operatori di Polizia Giudiziaria in occasione di un giudizio direttissimo (n.4170/2024 RGNR), dal quale era stato poi assolto, nonché la precedentedetenzione per il delitto di cui all’art. 416-bis cod. pen., e valutata l’età(superiore ai 70 anni), l’occasionalità dell’apporto fornito al clan di ‘ndrangheta,la rotazione delle posizioni apicali all’interno del Gruppo degli Zingari e leproblematiche di salute del ricorrente, valutava come adeguata a fronteggiare leesigenze cautelari la misura gradata degli arresti domiciliari.2.Avverso l’ordinanza propo — _Corte di Cassazione — penale, sez. 1, n. 40694/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Conl’aggravante di essere commesso il fatto da persona appartenente al gruppocriminale mafioso di cui al capo A) avente le caratteristiche indicate dall’art. 416-bis cod. pen., nonché con l’aggravante di cui all’art. — _Corte di Cassazione — penale, sez. 1, n. 40701/2026_ (passaggio letto nel testo integrale della pronuncia)
-- spese di giustizia prevede, infatti, che «[p]er i soggetti già condannati con sentenza definitiva per i reati di cui agli articoli 416-bis del codice penale, 291-quater del testo unico di cui al decreto del Presidente della Repubblica 23 gennaio 1973, n. — _Corte costituzionale, n. 55/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 136 del 2017, per il reato ex art. 416-bis cod. pen.) o non fondate (sentenza n. — _Corte costituzionale, n. 173/2024_ (passaggio letto nel testo integrale della pronuncia)
 - stupefacenti, parificandola a quella prevista dall'art. 416-bis cod. pen. In tale pronuncia, si è posta in evidenza proprio la natura "aperta" della figura criminosa in questione, che la rendeva nettamente eterogenea rispetto al sodalizio di stampo mafioso, al contrario ben connotato sul piano criminologico e sociologico. — _Corte costituzionale, n. 138/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -54,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40692/2026, Corte di Cassazione — penale, sez. 1, n. 40694/2026, Corte costituzionale, n. 55/2026, Corte costituzionale, n. 173/2024.
 
 ## Fonti con versione
 - art. 416-bis c.p. (Associazioni di tipo mafioso anche straniere) — testo vigente, aggiornamento archivio n.d., versione `026724df7c351fce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art416bis
@@ -63,12 +60,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 1, n. 40692/2026 (testo integrale) — versione `a5936c1433c4b0e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140692S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40694/2026 (testo integrale) — versione `3cbf7b3346bf4381` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140694S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40701/2026 (testo integrale) — versione `23b9d258c4e5210a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140701S&rows=1&wt=json
-- Corte costituzionale, n. 55/2026 (testo integrale) — versione `cc1:654a136bcd2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/55
-- Corte costituzionale, n. 173/2024 (testo integrale) — versione `cc1:b561eccb8f5f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/173
 - Corte costituzionale, n. 138/2024 (testo integrale) — versione `cc1:b3a448dc96c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/138
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|173/2024, pronuncia:Corte costituzionale|55/2026, pronuncia:Corte di Cassazione — penale|40692/2026, pronuncia:Corte di Cassazione — penale|40694/2026

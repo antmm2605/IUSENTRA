@@ -1,6 +1,6 @@
 # Procedimento (ricorso per cassazione)
 
-- ID: `ist-cpp-procedimento-ricorso-per-cassazione` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-procedimento-ricorso-per-cassazione` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p.p., art. 611 c.p.p., art. 612 c.p.p., art. 613 c.p.p..
@@ -44,12 +44,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Qualificato l’atto di appello come ricorso per cassazione, il ricorso deveessere dichiarato inammissibile.Ed invero, ai sensi dell'art. 613 cod. proc. pen., l'atto di ricorso, le memoriee i motivi nuovi devono essere sottoscritti, a pena di inammissibilità, da difensoriiscritti nell'albo speciale della Corte di cassazione, cosicché il ricorso, sottoscrittoda difensore non abilitato, è inammissibile.Secondo la consolidata giurisprudenza di legittimità, inoltre, è inammissibileil ricorso per cassazione — _Corte di Cassazione — penale, sez. 7, n. 40705/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.), è stato avvisato dell’udienza del 5 novembre 2026, ai sensi dell’art.610 cod. proc. pen., dalla polizia giudiziaria mediante avviso trasmesso al suoindirizzo PEC alessandro.gabriell@pec.it. — _Corte di Cassazione — penale, sez. 1, n. 40449/2026_ (passaggio letto nel testo integrale della pronuncia)
-- I ricorsi congiunti risultano pertanto inammissibili.La relativa pronuncia, ai sensi dell'art. 610 cod. proc. pen., comma 5-bis cod. — _Corte di Cassazione — penale, sez. 5, n. 40458/2026_ (passaggio letto nel testo integrale della pronuncia)
 - la sentenza del 12/01/2026 della Corte d'appello di Napoliudita la relazione svolta dal Consigliere Carmine Russo;Ritenuto in fatto e considerato in dirittoRilevato che Emanuele Criscuolo e Salvatore Marramao ricorrono percassazione contro il provvedimento indicato in intestazione;Rilevato che si procede de plano ai sensi del comma 5-bis dell’art. 610 cod.proc. pen., perché è stata impugnata una sentenza emessa ai sensi dell’art. — _Corte di Cassazione — penale, sez. 7, n. 40375/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 544-548 c.p.p.; atti preliminari alla decisione del ricorso per Cassazione, art. 610 c.p.p.), non è invece giuridicamente ipotizzabile per il giudizio dibattimentale una fase che non sia quella in cui lo stesso è per l'appunto pervenuto». — _Corte costituzionale, n. 262/2009_ (passaggio letto nel testo integrale della pronuncia)
-- Ne consegue il rigetto del ricorso e la condanna al pagamento delle speseprocessuali.Nulla è invece dovuto in relazione alle spese della parte civile, attesa latardività del deposito della relativa memoria, avvenuto oltre il termine di 15 giorniprima dell’udienza stabilito dall’art. 611 cod. proc. pen. P.Q.MRigetta il ricorso e condanna il ricorrente al pagamento delle speseprocessuali. — _Corte di Cassazione — penale, sez. 5, n. 40671/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Matteo Conz del Foro di Padova;letta la memoria difensiva depositata ai sensi dell’art. 611 cod. proc. pen.dall’Avv. — _Corte di Cassazione — penale, sez. 7, n. 40713/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Tale disciplina - che è radicalmente diversa da quella dei procedimenti relativi all'esecuzione di mandati di arresto europei non caratterizzati da profili di consensualità -, contemplando un termine per la decisione di sette giorni dalla ricezione degli atti, renderebbe evidentemente inapplicabile il modello processuale ordinario di cui all'art. 611 cod. proc. pen., «che presuppone una diversa articolazione temporale». — _Corte costituzionale, n. 39/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 267 del 1942, richiamando una diversa decisione del Tribunale diCivitavecchia prodotta in appello, e chiede la sospensione dell’esecuzione dellestatuizioni civili ai sensi dell’art. 612 cod. proc. pen., assumendo la sproporzionedella provvisionale rispetto al credito dell’originario istante per il fallimento.4. — _Corte di Cassazione — penale, sez. 5, n. 38163/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 4908del 31/01/2013) e che detta esecutività non poteva essere sospesadalla Corte di cassazione, in quanto «la Corte di Cassazione ha sì ilpotere di sospendere ai sensi dell’art. 612 cod. proc. pen. l’esecuzionedella condanna civile, ma non anche la parte che inerisce al ristorodelle spese processuali sostenute dalla parte civile …».12. — _Corte di Cassazione — civile, sez. 3, n. 25298/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La questione è stata sollevata in relazione ad un ricorso proposto dalla persona offesa dal reato personalmente e non mediante il ministero di un difensore iscritto nell'apposito albo, come l'art. 613 cod. proc. pen. esige a pena di inammissibilità. — _Corte costituzionale, n. 186/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40449/2026, Corte di Cassazione — penale, sez. 5, n. 40458/2026, Corte di Cassazione — penale, sez. 5, n. 40671/2026, Corte di Cassazione — penale, sez. 7, n. 40713/2026, Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte costituzionale, n. 214/2013.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 80/2011.
 
 ## Fonti con versione
@@ -66,12 +67,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 613 c.p.p. (Difensori) — testo vigente, aggiornamento archivio n.d., versione `b65f43449940f086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art613
 - art. 614 c.p.p. (Dibattimento) — testo vigente, aggiornamento archivio n.d., versione `4c2642cad05a774f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art614
 - Corte di Cassazione — penale, sez. 7, n. 40705/2026 (testo integrale) — versione `b65524efd492632b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740705O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40449/2026 (testo integrale) — versione `bcb1caf3ad8efcd4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140449S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40458/2026 (testo integrale) — versione `7574a0b2781b5139` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540458O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 40375/2026 (testo integrale) — versione `273cd7f7fc63a9c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740375O&rows=1&wt=json
 - Corte costituzionale, n. 262/2009 (testo integrale) — versione `cc1:e2c3bd8c3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/262
-- Corte di Cassazione — penale, sez. 5, n. 40671/2026 (testo integrale) — versione `40d41006b577891d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540671S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 40713/2026 (testo integrale) — versione `018db6b00f072b73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740713O&rows=1&wt=json
+- Corte costituzionale, n. 39/2025 (testo integrale) — versione `cc1:a78a2749e5e0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/39
+- Corte di Cassazione — penale, sez. 5, n. 38163/2026 (testo integrale) — versione `ca339b24dca93a29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538163S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 25298/2026 (testo integrale) — versione `b2369c7e984e3899` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325298I&rows=1&wt=json
+- Corte costituzionale, n. 186/2000 (testo integrale) — versione `cc1:8a9e82bb665e` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/186
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|39/2025, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38163/2026, pronuncia:Corte di Cassazione — penale|40449/2026, pronuncia:Corte di Cassazione — penale|40458/2026, pronuncia:Corte di Cassazione — penale|40713/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|186/2000, pronuncia:Corte di Cassazione — penale|40671/2026

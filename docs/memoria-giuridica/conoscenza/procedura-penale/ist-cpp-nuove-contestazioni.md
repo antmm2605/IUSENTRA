@@ -1,7 +1,7 @@
 # Nuove contestazioni
 
-- ID: `ist-cpp-nuove-contestazioni` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-nuove-contestazioni` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 516 c.p.p., art. 517 c.p.p., art. 518 c.p.p., art. 519 c.p.p..
 
@@ -47,10 +47,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - he, senza incidere sulla suastoricità, sia volta a rendere quello riportato nell'imputazione conforme a quantorisulta dagli atti e, quindi, è noto all'imputato, non preclude al giudice dipronunciarsi sullo stesso, né gli impone di restituire gli atti al pubblico ministero,in quanto non costituisce modifica dell'imputazione, rilevante ai sensi dell'art.516 cod. proc. pen.» (Sez. — _Corte di Cassazione — penale, sez. 1, n. 40612/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Si tratterebbe di un fatto diverso per causa, modalità econtesto, non previamente contestato ai sensi dell’art. 516 cod. proc. pen., conviolazione del diritto di difesa e nullità ex art. — _Corte di Cassazione — penale, sez. 2, n. 38080/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La pronuncia ha, infatti, riguardato la questione di legittimità costituzionale del combinato disposto dell'art. 516 del codice di procedura penale e dell'art. — _Corte costituzionale, n. 45/2024_ (passaggio letto nel testo integrale della pronuncia)
-- In questo modo, il giudice a quo mostra di ritenere che la nozione di «fatto diverso» (impiegata, quanto alle nuove contestazioni dibattimentali, nell'art. 516 cod. proc. pen.) equivalga a (o si presti a ricomprendere) quella di «fatto diversamente circostanziato» (presa in considerazione dal successivo art. — _Corte costituzionale, n. 16/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Non è in discussione il potere del PM sancito dall'art. 517 cod.proc.pen., ma se tale potere è da ritenersi precluso o comunque esaurito, allorchè la nuova contestazione interviene in un momento in cui il reato è già estinto (e non potrebbe quindi "rivivere" ) ovvero quando, come nel caso di specie, l'azione penale non è più proseguibile (Sez. — _Corte di Cassazione — penale, sez. 7, n. 33773/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2.1.- Non è fondata, anzitutto, l'eccezione secondo cui le questioni sarebbero irrilevanti dal momento che, nell'ambito del giudizio abbreviato, il pubblico ministero non potrebbe comunque procedere alla contestazione di nuove circostanze aggravanti ai sensi dell'art. 517 cod. proc. pen. Contrariamente a quanto sembra ipotizzare l'interveniente, infatti, il giudice a quo non mira a riaprire l'udienza e a sollecitare il pubblico ministero a procedere, in quella sede, alla contestazione di nuove circostanze aggravanti - ciò che, secondo la giurisprudenza di legittimità (Corte di cassazione, sezioni unite penali, sentenza 18 aprile 2 — _Corte costituzionale, n. 230/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Non rientra, perciò, in tale nozione la mancata contestazione di un'aggravante, la quale implica non già una modifica dell'imputazione originaria, ma l'aggiunta ad essa di un elemento accessorio, non necessario ai fini della sussistenza del reato (l'art. 517 cod. proc. pen. qualifica, infatti, tale ipotesi come contestazione «suppletiva») (ex plurimis, Corte di cassazione, sezione prima penale, sentenza 12 maggio-18 giugno 2015, n. — _Corte costituzionale, n. 16/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Conseguentemente,sarebbero state violate le disposizioni di cui all’art. 518 cod. proc. pen., conconseguente nullità ex art. — _Corte di Cassazione — penale, sez. 5, n. 39307/2026_ (passaggio letto nel testo integrale della pronuncia)
+- A tal fine è stato chiarito che lalocuzione "fatto nuovo", di cui all'art. 518 cod. proc. pen., denota un accadimentoassolutamente difforme da quello contestato, e l'emergere in dibattimento diaccuse in nessun modo rintracciabili nel decreto di rinvio o di citazione a giudizio.Per "fatto diverso" - che, ai sensi dell'art. — _Corte di Cassazione — penale, sez. 2, n. 38080/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- art. 517 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 265/1994); il testo va letto con le pronunce della Corte.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 45/2024, Corte costituzionale, n. 16/2022, Corte costituzionale, n. 230/2022, Corte costituzionale, n. 146/2022, Corte di Cassazione — penale, sez. 4, n. 40224/2026, Corte costituzionale, n. 184/2014.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 28/2023.
 
 ## Fonti con versione
@@ -73,10 +75,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 28/2015 (testo integrale) — versione `cc1:f560137f9f71` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/28
 - Corte di Cassazione — penale, sez. 1, n. 40612/2026 (testo integrale) — versione `1541c8d6655d217d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140612S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 38080/2026 (testo integrale) — versione `43a1d2b832a2ad7d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238080S&rows=1&wt=json
-- Corte costituzionale, n. 45/2024 (testo integrale) — versione `cc1:092c3bb68d76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/45
-- Corte costituzionale, n. 16/2022 (testo integrale) — versione `cc1:ba3aeb0be14c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/16
 - Corte di Cassazione — penale, sez. 7, n. 33773/2026 (testo integrale) — versione `9d6b09ea930aff79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026733773S&rows=1&wt=json
-- Corte costituzionale, n. 230/2022 (testo integrale) — versione `cc1:4f6047dd1712` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/230
+- Corte costituzionale, n. 16/2022 (testo integrale) — versione `cc1:ba3aeb0be14c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/16
+- Corte di Cassazione — penale, sez. 5, n. 39307/2026 (testo integrale) — versione `43cbd1f08b32857c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539307S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39307/2026, pronuncia:Corte costituzionale|230/2022, pronuncia:Corte costituzionale|45/2024
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

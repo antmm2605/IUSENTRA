@@ -1,6 +1,6 @@
 # Sentenza (ricorso per cassazione)
 
-- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 615 c.p.p., art. 616 c.p.p., art. 617 c.p.p., art. 618 c.p.p..
@@ -51,11 +51,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il ricorso, trattato con rito cartolare all'udienza del 26 novembre 2025, è stato definito all'udienza del 2 febbraio 2026 a seguito di differimento della deliberazione, ai sensi dell'art. 615 cod. proc. pen. CONSIDERATO IN DIRITTO 1. — _Corte di Cassazione — penale, sez. 6, n. 9425/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Alla inammissibilità dei ricorsi segue - ai sensi dell'art. 615 cod. proc. pen. - la condanna dei ricorrenti al pagamento delle spese del procedimento e di una somma in favore della Cassa delle ammende, che si stima equo fissare in tremila euro, non ravvisandosi assenza di colpa nella determinazione della causa di inammissibilità (vedi Corte Costit., sent. — _Corte di Cassazione — penale, sez. 6, n. 21317/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Ettore GRENCI, che ha concluso, nell'interesse di tutti gli imputati, per l'accoglimento dei rispettivi ricorsi; disposto il rinvio per la deliberazione, ai sensi dell'art. 615 cod. proc. pen., all'udienza del 12 dicembre 2024; RITENUTO IN FATTO 1. — _Corte di Cassazione — penale, sez. 1, n. 13795/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Conclusivamente, il ricorso deve essere rigettato.Alla decisione consegue, ex art. 616 cod. proc. pen., la condanna dellaricorrente al pagamento delle spese processuali. — _Corte di Cassazione — penale, sez. 1, n. 40674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sulla base delle considerazioni che precedono, la Corte ritienepertanto che il ricorso debba essere dichiarato inammissibile, con conseguenteonere per il ricorrente, ai sensi dell'art. 616 cod. proc. pen., di sostenere lespese del procedimento. — _Corte di Cassazione — penale, sez. 3, n. 40683/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In conclusione, all’inammissibilità del ricorso consegue la condanna delricorrente al pagamento delle spese processuali nonché della somma di eurotremila in favore della Cassa delle ammende, ex art. 616 cod. proc. pen., che siritiene equa, valutati i profili di colpa nella determinazione della causa diinammissibilità emergenti dal ricorso nei termini innanzi evidenziati (Corte cost.,sent. — _Corte di Cassazione — penale, sez. 4, n. 40629/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 186 del 2000, pur non sovrapponibile a quello ora in esame, che dichiarò costituzionalmente illegittimo l'art. 616 del codice di procedura penale, nella parte in cui non prevedeva che la Corte di cassazione, in caso di inammissibilità del ricorso, possa non pronunciare la condanna in favore della cassa delle ammende, a carico della parte privata che abbia proposto il ricorso senza versare in colpa nella determinazione della causa di inammissibilità. — _Corte costituzionale, n. 16/2018_ (passaggio letto nel testo integrale della pronuncia)
+- 186 del 2000, a dichiarare l'illegittimità costituzionale dell'art. 616 del codice di procedura penale nella parte in cui non prevedeva che la Corte di cassazione possa non pronunciare la condanna in favore della cassa delle ammende, nell'ipotesi del ricorso dichiarato inammissibile, a carico della parte privata che non versasse in colpa nella determinazione della causa di inammissibilità. — _Corte costituzionale, n. 78/2002_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -63,6 +63,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- art. 616 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 186/2000); il testo va letto con le pronunce della Corte.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 21317/2025, Corte di Cassazione — penale, sez. 3, n. 40683/2026, Corte costituzionale, n. 374/1995, Corte costituzionale, n. 7/1988, Corte costituzionale, n. 26/1973, Corte di Cassazione — penale, sez. 2, n. 39542/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 37166/2026, Corte costituzionale, n. 445/2007.
 
 ## Fonti con versione
@@ -85,11 +87,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 132/2026 (testo integrale) — versione `cc1:ef525cac4a68` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/132
 - Corte costituzionale, n. 32/2007 (testo integrale) — versione `cc1:5312bfc0db95` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/32
 - Corte di Cassazione — penale, sez. 6, n. 9425/2026 (testo integrale) — versione `536f163c63545c4d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026609425S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 21317/2025 (testo integrale) — versione `6df0b96fab3a99a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025621317S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 13795/2025 (testo integrale) — versione `9b9109e11fbfbddf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025113795S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40674/2026 (testo integrale) — versione `4b88866a43105aa0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140674S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 40683/2026 (testo integrale) — versione `e30b8cc457497109` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340683S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 40629/2026 (testo integrale) — versione `05c7436ea12a5d2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440629S&rows=1&wt=json
+- Corte costituzionale, n. 16/2018 (testo integrale) — versione `cc1:f677ad3fc746` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/16
+- Corte costituzionale, n. 78/2002 (testo integrale) — versione `cc1:89d56021eec7` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/78
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|16/2018, pronuncia:Corte costituzionale|78/2002, pronuncia:Corte di Cassazione — penale|21317/2025, pronuncia:Corte di Cassazione — penale|40683/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

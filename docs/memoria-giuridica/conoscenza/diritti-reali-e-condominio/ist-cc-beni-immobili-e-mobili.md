@@ -1,6 +1,6 @@
 # Beni immobili e mobili
 
-- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 812 c.c., art. 813 c.c., art. 814 c.c., art. 815 c.c..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 4, e art. 812 c.c. » - harimarcato che proprio l'art. — _Corte di Cassazione — civile, sez. 5, n. 27159/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La qualifica-zione di tali impianti quali immobili era inoltre coerente con la nozionefornita dall’art. 812 cod. civ. e dall’art. — _Corte di Cassazione — civile, sez. 5, n. 22189/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 827 del 1924, il quale prevede che diritti e azioni, a norma del codice civile, sono considerati come beni mobili (la categoria dei beni mobili è determinata dal terzo comma dell'art. 812 cod. civ. per esclusione, cosicché sono considerati mobili tutti i beni che non possono essere qualificati come immobili ai sensi dei primi due commi del medesimo articolo). — _Corte costituzionale, n. 59/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Occorrerebbe inoltre aver riguardo all'art. 812 del codice civile che, ponendo la distinzione fra beni immobili e mobili, evidentemente esclude che fra i primi possano comprendersi le cose mobili ancorché strutturalmente connesse al suolo. — _Corte costituzionale, n. 162/2008_ (passaggio letto nel testo integrale della pronuncia)
 - e viene pertanto ad integrare i generali principi codicistici; che in particolare, l'interpretazione riduttiva, che escludeva dai benefici della legislazione vincolistica gli immobili non riconducibili al concetto di costruzione, può considerarsi superata con il venir meno della contingente normativa di cui alle leggi speciali; che, a termini dell'art. 812 del codice civile, anche la porzione di terreno deve qualificarsi come immobile ed all'attività in essa svolta va raccordata la tutela predisposta dal titolo I, capo II, della citata legge n. — _Corte costituzionale, n. 596/1987_ (passaggio letto nel testo integrale della pronuncia)
-- n.5/2003 (non impugnata), va rammentato che, ai sensi dell’art.813 cod.civ., alla nomina degli arbitri deve seguire l’accettazione di tutti gli arbitri componenti il collegio perché solo da quel momento si realizza la costituzione dell’organo giudicante e si instaura il rapporto parti –arbitri -. — _Corte di Cassazione — civile, sez. 1, n. 23498/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Si è affermato che se un bene mobile, pur dovendosi iscrivere in pubblici registri, non è stato invece iscritto, ai sensi dell'art. 815 cod. civ. si applica l'art. — _Corte di Cassazione — civile, sez. 2, n. 4189/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Sul punto, la Corte territoriale ha anche opportunamente precisato che, pur dovendosi l’autoveicolo iscrivere nei pubblici registri, ove non sia stato ancora iscritto, ai sensi dell'art. 815 c.c., è oggetto di acquisto da parte del possessore di buona fede secondo le modalità di cui all'art. — _Corte di Cassazione — civile, sez. 2, n. 35013/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 27159/2026, Corte di Cassazione — civile, sez. 1, n. 23498/2023, Corte di Cassazione — civile, sez. 3, n. 27406/2024, Corte di Cassazione — civile, sez. 2, n. 38804/2021, Corte di Cassazione — civile, sez. 6, n. 33345/2021, Corte di Cassazione — civile, sez. 5, n. 27305/2026.
 - 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 11479/2026, Corte di Cassazione — civile, sez. 1, n. 23444/2025, Corte di Cassazione — civile, sez. 5, n. 26770/2026.
 
 ## Fonti con versione
@@ -75,12 +76,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 5, n. 27159/2026 (testo integrale) — versione `b01a932b9bb807c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527159O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 22189/2026 (testo integrale) — versione `c87613503b3990c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522189O&rows=1&wt=json
 - Corte costituzionale, n. 59/2024 (testo integrale) — versione `cc1:df645d17f8a7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/59
 - Corte costituzionale, n. 162/2008 (testo integrale) — versione `cc1:20da81680cee` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/162
 - Corte costituzionale, n. 596/1987 (testo integrale) — versione `cc1:c66bfe2f68a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/596
-- Corte di Cassazione — civile, sez. 1, n. 23498/2023 (testo integrale) — versione `7231e5557d7eeb56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023123498O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 4189/2024 (testo integrale) — versione `8a27449ce2c7644a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024204189O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 35013/2023 (testo integrale) — versione `ea37bca5cdced873` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023235013O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|35013/2023, pronuncia:Corte di Cassazione — civile|4189/2024, pronuncia:Corte di Cassazione — civile|23498/2023, pronuncia:Corte di Cassazione — civile|27159/2026

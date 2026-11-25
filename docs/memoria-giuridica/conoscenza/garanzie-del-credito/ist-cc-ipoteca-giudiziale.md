@@ -1,7 +1,7 @@
 # Ipoteca giudiziale
 
-- ID: `ist-cc-ipoteca-giudiziale` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-ipoteca-giudiziale` · materia: garanzie del credito · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2818 c.c., art. 2819 c.c., art. 2820 c.c..
 
@@ -41,9 +41,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 2216,comma 2 c.c., da liquidare successivamente, con possibilità diiscrizione, diretta e immediata, di ipoteca giudiziale ex art.2818 c.c.23.8. — _Corte di Cassazione — civile, sez. L, n. 28751/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2817 c.c., né è ad essa assimilabile, mancando unpreesistente atto negoziale il cui adempimento il legislatore abbia intesogarantire; essa, peraltro, neppure può accostarsi all'ipoteca giudizialedisciplinata dall'art. 2818 c.c., con lo scopo di rafforzare l'adempimento diuna generica obbligazione pecuniaria ed avente titolo in un provvedimentodel giudice, in quanto quella in esame si fonda su di un provvedimentoamministrativo (cfr. — _Corte di Cassazione — civile, sez. 5, n. 25112/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Solo la pronuncia di condanna, a differenza di quella di accertamento, costituisce titolo esecutivo idoneo a ottenere sia la soddisfazione coattiva del credito che l'adozione di misure cautelari, quale l'ipoteca giudiziale ex art. 2818 del codice civile. — _Corte costituzionale, n. 177/2017_ (passaggio letto nel testo integrale della pronuncia)
-- uzione, questione di legittimità costituzionale dell'articolo 317-bis del codice civile «nella parte in cui non prevede che il decreto emesso dal Tribunale per i minorenni in esito a tale procedimento e contenente un obbligo di pagamento di somme di denaro per il mantenimento di figli naturali costituisca titolo per iscrivere ipoteca giudiziale ex art. 2818 c. c.»; che, come il rimettente premette, T. — _Corte costituzionale, n. 6/2012_ (passaggio letto nel testo integrale della pronuncia)
-- e quarto comma, del codice di procedura civile, nella parte in cui non prevede che i provvedimenti pronunciati dal presidente del tribunale in sede di comparizione personale dei coniugi e quelli successivi, emessi dal giudice istruttore, di revoca o di modifica degli stessi, costituiscano titolo per l'iscrizione di ipoteca giudiziale ai sensi dell'art. 2818 del codice civile; che la Corte rimettente è investita dell'esame di un gravame avverso una sentenza della Corte di appello di Roma che, confermando la sentenza di primo grado, aveva dichiarato l'illegittimità di una iscrizione ipotecaria effettuata in forza del provvedimento presidenziale di separazione dei coniugi e di quello successivo reso dal giudice istruttor — _Corte costituzionale, n. 272/2002_ (passaggio letto nel testo integrale della pronuncia)
 - Il deposito del lodo, peraltro, si ricollega, oltre che alla sua esecutività (ed attitudine all'iscrizione ipotecaria, in virtù dell'art. 2819 c.c.) anche alla sua trascrivibilità, e conseguente efficacia anche verso terzi (v. — _Corte di Cassazione — civile, sez. 1, n. 2840/2025_ (passaggio letto nel testo integrale della pronuncia)
+- ; il deposito del lodo, peraltro, si ricollega, oltre che alla sua esecutività (e attitudine all'iscrizione ipotecaria, in virtù dell'art. 2819 cod. civ. ) anche alla sua trascrivibilità e conseguente efficacia anche verso terzi; sono concesse, contro il lodo, anche la revocazione straordinaria e l'opposizione di terzo, sia ordinaria sia revocatoria; si è concentrata nella Corte d' a ppello la competenza funzionale a conoscere dell'impugnazione per nullità, estesa, oltre che all'inosservanza del pr — _Corte di Cassazione — civile, sez. 1, n. 3899/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 6/2012, Corte costituzionale, n. 272/2002.
 
 ## Fonti con versione
 - art. 2818 c.c. (Provvedimenti da cui deriva) — testo vigente, aggiornamento archivio n.d., versione `e903fac1c50bd214` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2818
@@ -66,9 +66,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. L, n. 28751/2026 (testo integrale) — versione `5032e0c2aab88b72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28751S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 25112/2026 (testo integrale) — versione `afe8f9c9cc08bcba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525112O&rows=1&wt=json
 - Corte costituzionale, n. 177/2017 (testo integrale) — versione `cc1:a8fc62469b40` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/177
-- Corte costituzionale, n. 6/2012 (testo integrale) — versione `cc1:9982bc6c8176` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/6
-- Corte costituzionale, n. 272/2002 (testo integrale) — versione `cc1:e8ddcbd3d8b1` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/272
 - Corte di Cassazione — civile, sez. 1, n. 2840/2025 (testo integrale) — versione `2b71d08c7029e21e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025102840O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 3899/2024 (testo integrale) — versione `194670d9a85d7600` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024103899S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3899/2024, pronuncia:Corte costituzionale|272/2002, pronuncia:Corte costituzionale|6/2012

@@ -1,7 +1,7 @@
 # Mora del creditore
 
-- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1206 c.c., art. 1207 c.c., art. 1208 c.c., art. 1209 c.c..
 
@@ -44,11 +44,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Si èaggiunto che l'Istituto, ove la domanda sia accolta, forniràl'ordinaria cooperazione creditoria (art. 1206 c.c.) nel riceverei pagamenti, con salvezza di opporre eventuali ragioni ostativea tale ricezione, non pregiudicata dalla sentenza in quanto resinter alios acta, senza che tale mera eventualità rendaaddirittura necessaria la sua partecipazione al giudizio.L'assicurato ha, dal canto suo, la possibilità di rimuovere ogniincertezza convenendo in giudizio — _Corte di Cassazione — civile, sez. L, n. 28751/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3c.p.c., si fa valere la violazione dell’art. 1206 c.c., in relazioneall’art. — _Corte di Cassazione — civile, sez. L, n. 22651/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale del «combinato disposto» degli artt. 1206, 1207 e 1217 del codice civile, promosso dalla Corte d'appello di Roma, sezione lavoro, nel procedimento instaurato da Telecom Italia spa contro Alfonso Fiore, con ordinanza del 2 ottobre 2017, iscritta al n. — _Corte costituzionale, n. 29/2019_ (passaggio letto nel testo integrale della pronuncia)
 - Da un lato, invero, questa norma costituzionale riguarda le garanzie processuali e non quelle sostanziali; dall'altro, il creditore non incorre nella mora quando non riceve il pagamento per un motivo legittimo (art. 1206 cod. civ.). — _Corte costituzionale, n. 379/2000_ (passaggio letto nel testo integrale della pronuncia)
 - (costituita dall'intimazione al creditoredi ricevere la cosa nelle forme stabilite per gli atti giudiziari) rappresenta l'unicomezzo per la costituzione in mora del creditore per provocarne i relativi effetti(art. 1207 cod. civ.), l'adozione da parte del conduttore di altre modalità aventiPag. — _Corte di Cassazione — civile, sez. 3, n. 17802/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) e a risarcire i danni patiti dal lavoratore (art. 1207 cod. civ.). — _Corte costituzionale, n. 29/2019_ (passaggio letto nel testo integrale della pronuncia)
+- civ, che consegue alrifiuto dell'offerta; inoltre è agli atti il verbale dell'offerta reale effettuatadall'ufficiale giudiziario UNEP del Tribunale di Napoli Nord presso il domicilio dellaparte offesa in data 30 luglio 2024, nel rispetto delle forme previste dall'art.1208 cod. civ..3. — _Corte di Cassazione — penale, sez. 3, n. 31894/2026_ (passaggio letto nel testo integrale della pronuncia)
+- nismo di deflazioneprocessuale, destinato ad operare nei soli casi in cui la persona offesa non aderiscaspontaneamente a un accordo transattivo.Ciò posto, centrale risulta il ruolo attribuito al giudice, il quale, sentite leparti, è chiamato a verificare la congruità della somma offerta dall’imputato, anchenelle forme dell’offerta reale di cui all’art. 1208 cod. civ., svolgendo una funzionedi composizione tra le contrapposte posizioni dell’imputato e della persona offesa(Sez. — _Corte di Cassazione — penale, sez. 2, n. 21089/2026_ (passaggio letto nel testo integrale della pronuncia)
+- È indiscusso, infatti, che l'offerta sia stata formulata, che però sia stata rifiutata, perché ritenuta inadeguata, e che l'imputato non abbia proceduto ad offerta reale, nelle forme dell'art. 1208, cod. civ., così come prevede l'art. — _Corte di Cassazione — penale, sez. 7, n. 20841/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 22651/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 29/2019, Corte di Cassazione — civile, sez. 2, n. 10109/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 19923/2026.
 
 ## Fonti con versione
@@ -79,10 +80,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. L, n. 28751/2026 (testo integrale) — versione `5032e0c2aab88b72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28751S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 22651/2026 (testo integrale) — versione `3341cfb34648aa8f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L22651O&rows=1&wt=json
-- Corte costituzionale, n. 29/2019 (testo integrale) — versione `cc1:411c446a7074` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/29
 - Corte costituzionale, n. 379/2000 (testo integrale) — versione `cc1:c886bddcc770` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/379
 - Corte di Cassazione — civile, sez. 3, n. 17802/2026 (testo integrale) — versione `f6962e297f9c9e7c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317802S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 31894/2026 (testo integrale) — versione `4526c038005403d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026331894S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 21089/2026 (testo integrale) — versione `3f6d84b155bcb942` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026221089S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 20841/2026 (testo integrale) — versione `3c8730a847f2c67b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026720841O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|20841/2026, pronuncia:Corte di Cassazione — penale|21089/2026, pronuncia:Corte di Cassazione — penale|31894/2026, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte di Cassazione — civile|22651/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

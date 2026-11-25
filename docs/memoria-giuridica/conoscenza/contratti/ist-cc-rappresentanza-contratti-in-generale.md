@@ -1,7 +1,7 @@
 # Rappresentanza (contratti in generale)
 
-- ID: `ist-cc-rappresentanza-contratti-in-generale` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rappresentanza-contratti-in-generale` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1387 c.c., art. 1388 c.c., art. 1389 c.c., art. 1390 c.c..
 
@@ -49,12 +49,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5 StatutoADER ed art. 1387 c.c.2.1. — _Corte di Cassazione — civile, sez. 5, n. 22668/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 in relazione all’art. 1388c.c."; in sintesi, lamenta che la corte d'appello abbia erroneamenteescluso la rappresentanza materiale e la riferibilità della consegna dellechiavi al Comune. — _Corte di Cassazione — civile, sez. 3, n. 26884/2026_ (passaggio letto nel testo integrale della pronuncia)
-- violazionee falsa applicazione degli artt. 1388 e 1704 c.c. e dell’art. — _Corte di Cassazione — civile, sez. 3, n. 26144/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., alla violazione e/o falsa applicazione dell'art. 1389 c.c. e degli artt. — _Corte di Cassazione — civile, sez. 2, n. 33368/2022_ (passaggio letto nel testo integrale della pronuncia)
-- civ., nonché in relazione agli artt. 1389 cod. civ. e 112 cod. — _Corte di Cassazione — civile, sez. 6, n. 26871/2022_ (passaggio letto nel testo integrale della pronuncia)
 - degli artt. 1391, 1404 e 2901 cod.civ. per mancata valutazione dello stato soggettivo di5 di 18 consapevolezza della ricorrenza del consilium fraudis in capo al promissario acquirente all’atto della stipulazione del preliminare enon in capo al solo terzo nominat — _Corte di Cassazione — civile, sez. 3, n. 10171/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ui interessa), esseredesunta, secondo le circostanze, anche dall’allegazione di averegià adempiuto l’obbligazione, poiché l’assunto dell’avvenuto pa-gamento implica, di regola, il riconoscimento dell’esistenza deldebito (salvo che emerga in modo chiaro ed inequivocabile ilcontrario).Il diverso principio relativo alla forma della procura, di cuiall’art. 1392 c.c., non elimina la possibilità che l’efficacia delnegozio concluso dal rappresentante senza poteri derivi da suc-cessiva ratifica, ove questa, per la natura dell’affare e dell’og-getto della transazione, non sia soggetta a forma scritta ad sub-stantiam e sia desumibile da condotte univoche del dominus.2.4 Il tribunale non ha fatto corretta applicazio — _Corte di Cassazione — civile, sez. 3, n. 22778/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 22668/2026, Corte di Cassazione — civile, sez. 3, n. 26884/2026, Corte di Cassazione — civile, sez. 3, n. 26144/2026, Corte di Cassazione — civile, sez. 2, n. 33368/2022, Corte di Cassazione — civile, sez. 6, n. 26871/2022, Corte di Cassazione — civile, sez. 3, n. 9214/2026.
 
 ## Fonti con versione
 - art. 1387 c.c. (Fonti della rappresentanza) — testo vigente, aggiornamento archivio n.d., versione `a6dcdc91bb1532a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1387
@@ -85,12 +82,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 5, n. 22668/2026 (testo integrale) — versione `92e5e46c3f7b2187` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522668O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 26884/2026 (testo integrale) — versione `d992dbd704c5f7e1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326884O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 26144/2026 (testo integrale) — versione `c2dd82b3a9db48a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326144O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 33368/2022 (testo integrale) — versione `1ba4551760fc7e8c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022233368S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 26871/2022 (testo integrale) — versione `a68b942a77749151` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022626871O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 10171/2026 (testo integrale) — versione `535db57cfbb30272` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310171O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 22778/2026 (testo integrale) — versione `93ff690e376ccb3e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322778O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22778/2026, pronuncia:Corte di Cassazione — civile|9214/2026, pronuncia:Corte di Cassazione — civile|22668/2026, pronuncia:Corte di Cassazione — civile|26144/2026, pronuncia:Corte di Cassazione — civile|26871/2022, pronuncia:Corte di Cassazione — civile|26884/2026, pronuncia:Corte di Cassazione — civile|33368/2022
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9214/2026

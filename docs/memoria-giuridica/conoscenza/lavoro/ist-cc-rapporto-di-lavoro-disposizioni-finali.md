@@ -1,6 +1,6 @@
 # Rapporto di lavoro: disposizioni finali
 
-- ID: `ist-cc-rapporto-di-lavoro-disposizioni-finali` · materia: lavoro · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-rapporto-di-lavoro-disposizioni-finali` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2126 c.c., art. 2127 c.c., art. 2128 c.c., art. 2129 c.c..
@@ -40,11 +40,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Riteneva, peraltro, chequanto percepito nel periodo fosse comunque giustificatodall’attività effettivamente svolta, non versandosi in ipotesi di illiceità della causa o dell’oggetto del contratto, in relazioneall’art. 2126 c.c.8. — _Corte di Cassazione — civile, sez. L, n. 28836/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 55del 29.1.2007 e dell’art. 2126 c.c.2. — _Corte di Cassazione — civile, sez. L, n. 28843/2026_ (passaggio letto nel testo integrale della pronuncia)
 - le riforma della sentenzadi primo grado, in virtù della quale quel ripristino è avvenuto,lascia comunque fermi gli obblighi che nel periodo di ripristinosono insorti a carico delle parti, tra cui l’obbligo di corrisponderela retribuzione quale corrispettivo dell’obbligo di rendere laprestazione lavorativa, secondo il principio generale dettatodall'art. 2126 c.c. teso ad evitare che la portata retroattiva dellapronuncia di riforma arrechi ingiustificati arricchimenti deldatore di lavoro.12. — _Corte di Cassazione — civile, sez. L, n. 28750/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'illegittimità costituzionale della disposizione impugnata non pregiudica, in virtù di quanto dispone l'art. 2126 del codice civile, i diritti dei lavoratori interessati che abbiano svolto le attività previste dai contratti in questione. — _Corte costituzionale, n. 61/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 10.2.- Parimenti, si annovera tra le tutele specifiche e particolarmente incisive, che escludono la ripetizione dell'indebito, la previsione di cui all'art. 2126 cod. civ., riferita a una prestazione di natura retributiva. — _Corte costituzionale, n. 8/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 3097 del 17 febbraio 2004), in linea generale, con riguardo al rapporto di lavoro subordinato privato, la dissociazione fra il soggetto che ha proceduto all’assunzione del lavoratore e l’effettivo beneficiario della prestazione, in forza del principio generale che si desume dall’art.2127 c.c. e dalla legge n. — _Corte di Cassazione — civile, sez. L, n. 1471/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 1369, sulla traccia dell'art. 2127 c.c., che sancisce il divieto di interposizione nel lavoro a cottimo, pone a disposizione del lavoratore un'azione intesa a modificare il rapporto di lavoro sostituendo al datore di lavoro originario colui che dà vita all'interposizione; azione che, rientrando nella categoria generale delle azioni costitutive disciplinate nell'art. — _Corte costituzionale, n. 192/1983_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 4350). Tale fattispecie rientra nella sfera di applicazione dell'articolo 2126 c.c., che riconosce al lavoratore il diritto al trattamento retributivo e alla contribuzione previdenziale per il tempo in cui il rapporto stesso ha avuto materiale esecuzione. 5.3 Sospensione dal servizio Nel caso in cui il datore di lavoro sospenda il dipendente, a seguito della definizione del procedimento disciplinare riavviato o riaperto, e il per — _INPS, messaggio n. 2161 del 29/05/2018_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -60,6 +60,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 28843/2026, Corte di Cassazione — civile, sez. 2, n. 27352/2024.
 
 ## Fonti con versione
 - art. 2126 c.c. (Prestazione di fatto con violazione di legge) — testo vigente, aggiornamento archivio n.d., versione `df77472d6a22e9d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2126
@@ -72,11 +73,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 199/2020 (testo integrale) — versione `cc1:19543d87c9ad` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/199
 - Corte costituzionale, n. 49/2000 (testo integrale) — versione `cc1:a868b6cc7587` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/49
 - Corte di Cassazione — civile, sez. L, n. 28836/2026 (testo integrale) — versione `3b53add02c3a9bf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28836S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28843/2026 (testo integrale) — versione `6a9d98168c036216` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28843O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 28750/2026 (testo integrale) — versione `357d21363082f6f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28750O&rows=1&wt=json
 - Corte costituzionale, n. 61/2023 (testo integrale) — versione `cc1:09cdb53b53d3` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/61
 - Corte costituzionale, n. 8/2023 (testo integrale) — versione `cc1:937867318a01` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/8
 - Corte di Cassazione — civile, sez. L, n. 1471/2024 (testo integrale) — versione `e082ce797a2084cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024L01471O&rows=1&wt=json
+- Corte costituzionale, n. 192/1983 (testo integrale) — versione `cc1:8f5189d19154` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/192
 - INPS, messaggio n. 2161 del 29/05/2018 (documento di prassi) — versione `8991057dce70f32a` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2018.05.messaggio-numero-2161-del-29-05-2018_9642.html
 - INPS, circolare n. 47 del 16/03/2018 (documento di prassi) — versione `7db6b422234c0865` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2018.03.circolare-numero-47-del-16-03-2018_6253.html
 - INPS, messaggio n. 28660 del 09/12/2009 (documento di prassi) — versione `3f26fca60d5c06d2` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2009.12.messaggio-numero-28660-del-09-12-2009_9996.html
@@ -86,3 +87,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|192/1983, pronuncia:Corte di Cassazione — civile|28843/2026

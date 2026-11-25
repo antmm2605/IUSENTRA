@@ -1,7 +1,7 @@
 # Ipoteca volontaria
 
-- ID: `ist-cc-ipoteca-volontaria` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-ipoteca-volontaria` · materia: garanzie del credito · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2821 c.c., art. 2822 c.c., art. 2823 c.c., art. 2824 c.c..
 
@@ -44,10 +44,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - civ.), in quanto il titolo per l'iscrizione è costituito -come si è visto - da un atto amministrativo e non da un provvedimento del giudice; 3) all'ipoteca volontaria (art. 2821 cod. civ.), la quale presuppone l'adesione del debitore (tra le tante, Cass., 01/03/2012, n. — _Corte di Cassazione — civile, sez. 5, n. 29111/2025_ (passaggio letto nel testo integrale della pronuncia)
 - uente assorbimento del primo e del secondo motivo; 2) nel caso di specie la curatela fallimentare non aveva fornito nessun elemento di prova, nemmeno presuntivo, tale da far ritenere che il contratto di finanziamento -dal quale scaturiva il debito restitutorio a garanzia del quale era stata successivamente concessa ipoteca volontaria,ai sensi dell’art. 2821 c.c. - fosse inesistente e che, conseguentemente, fosse simulato il detto atto di concessione di ipoteca; 3) la curatela si era invero limitata ad affermare che l’iscrizione ipotecaria accesa in favore del De Cesare era“più che sospetta” ed aveva affermato poi che tale carattere sospetto derivava dal fatto che negli atti (preliminare e definitivo) inte — _Corte di Cassazione — civile, sez. 1, n. 30150/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., stabilisce che il consenso del creditore, che impone al Conservatore di provvedere alla cancellazione, deve seguire le forme prescritte dagli artt. 2821, 2835 e 2837 cod. civ., e deve, perciò, essere rilasciato, anche attraverso dichiarazione unilaterale, ma non attraverso testamento, per atto pubblico o scrittura privata, a pena di nullità (art. — _Corte di Cassazione — civile, sez. 2, n. 36923/2022_ (passaggio letto nel testo integrale della pronuncia)
 - civ.) o su bene altrui (art. 2822 cod.civ.).Nessun generale divieto di cessione è, dunque, previsto per i crediti fu-turi (sul che si veda Cass., sez. — _Corte di Cassazione — civile, sez. 1, n. 29186/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ., oltre che ai sensi dell’art. 2822 cod. civ.,in quanto i beni risultavano in parte altrui, ossia per la porzione di fabbricatoe di pertinenza ricadente sulla strada vicinale fiume Lao e sulle particelle nn.693 - 696 - 798 intestate alla società Pino s.r.l..3. — _Corte di Cassazione — civile, sez. 1, n. 25519/2026_ (passaggio letto nel testo integrale della pronuncia)
 - chi non è proprietario non può dare il consenso all’iscrizione di ipoteca sulla proprietà di un bene non suo , ma può dare il consenso all’iscrizione di ipoteca sul diritto di superficie di un bene sul quale vanta il medesimo diritto e che la norma contenuta n ell ’ articolo 2822 c.c. esprime un principio generale , secondo il quale se l’ipoteca sul diritto di superficie è concessa da chi non è titolare di questo dirittol’ ipoteca potrà essere validamente presa solo quando il diritto di superficie verrà acquistato dal concedente. — _Corte di Cassazione — civile, sez. 3, n. 20529/2024_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) e dell'i-poteca su bene futuro (art. 2823 cod. civ.) o su bene altrui (art. — _Corte di Cassazione — civile, sez. 1, n. 29186/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 36923/2022, Corte di Cassazione — civile, sez. 3, n. 20529/2024, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte costituzionale, n. 311/1988.
 
 ## Fonti con versione
 - art. 2821 c.c. (Concessione d'ipoteca) — testo vigente, aggiornamento archivio n.d., versione `df47cf40282b4cce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2821
@@ -71,10 +72,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 29111/2025 (testo integrale) — versione `a2e72cf442bbc476` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025529111O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 30150/2024 (testo integrale) — versione `939a4f67e4754663` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024130150O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 36923/2022 (testo integrale) — versione `91462bb5a6e05e9c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022236923O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 29186/2026 (testo integrale) — versione `8b75a5b4a0e9df2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129186O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25519/2026 (testo integrale) — versione `9f336d51574008a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125519O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 20529/2024 (testo integrale) — versione `2d5866ef4d39d0f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024320529O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|36923/2022

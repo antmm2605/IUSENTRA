@@ -1,7 +1,7 @@
 # Modificazioni dell'atto costitutivo (società a responsabilità limitata)
 
-- ID: `ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2480 c.c., art. 2481 c.c., art. 2481-bis c.c., art. 2481-ter c.c..
 
@@ -40,12 +40,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- sul presupposto dell’immedesimazione organica ed in virtù della straordinarietà dell’atto di pagamento del compenso dell’amministratore; i) secondo quanto previsto dallo statuto sociale dell’Alimentitaliani srl, mai modificato nelle forme di legge (e segnatamente con le forme e nei modi di cui all’art. 2480 c.c.), agli amministratori della società spettava solo il rimborso spese o una indennità annuale, se deliberata dai soci, ma non il compenso mensile deliberato dall’assemblea ed effettivamente versato; ii) la corresponsione di compensi mensili in favore del ricorrente era, quindi, privo di una valida fonte giustificativa; iii) ne conseguiva che tale pa — _Corte di Cassazione — civile, sez. 1, n. 23217/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Ne consegue che la sentenza impugnata non incorre in alcuna violazione degli artt. 2480 e 2479-bis cod. civ., non avendo mai messo in discussione de la modifica ampliativa dell'oggetto sociale non sia avvenuta nelle forme previste dal codice civile. — _Corte di Cassazione — penale, sez. 5, n. 13299/2025_ (passaggio letto nel testo integrale della pronuncia)
 - le modificazioni dell’atto costitutivo – tra cui evidentemente la modifica (avvenuta nel 2007) della “denominazione sociale” – devono ai sensi dell’art. 2480 cod.civ. risultare da deliberazione assembleare verbalizzata da notaio,cioè verbalizzata nella forma dell’atto pubblico. — _Corte di Cassazione — civile, sez. 6, n. 2338/2023_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione anche all’art.2481 cod. civ. il motivo appare manifestamente infondato perché l’art.2482 quater cod. — _Corte di Cassazione — civile, sez. 6, n. 11234/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Con il terzo motivo si denuncia la violazione degli artt. 2481-bis c.c.,147, comma 1, lett. — _Corte di Cassazione — civile, sez. 2, n. 23365/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In tal senso, il primo giudice ha rilevato che l’impugnazione, se diretta a far valere la violazione delle disposizioni normative del diritto di opzione, delle modalità di sottoscrizione del capitale inoptatoex art. 2481-bis c.c. e del divieto di modificazione delle quote di partecipazione in caso di riduzione del capitale per perdite, avrebbe potuto integrare al più un’ipotesi di annullabilità secondo il primo comma e, come tale, risultava tardiva per essere decorso il termine decadenziale di proposizione di novanta giorni. — _Corte di Cassazione — civile, sez. 1, n. 32224/2025_ (passaggio letto nel testo integrale della pronuncia)
+- avere, in concorso col Mecheroni, aggravato il dissesto della società contabilizzando compensi a favore dello stesso Zana, per la sua attività di amministratore, per un importo di euro 770.000,00, causando una perdita di euro 867.212,00, facendo ridurre il capitale al di sotto del minimo legale ed omettendo di adottare i provvedimenti doverosi ex articolo 2482 cod. civ.; (4) 110 cod. — _Corte di Cassazione — penale, sez. 5, n. 33465/2024_ (passaggio letto nel testo integrale della pronuncia)
+- In tal senso, con riguardo alle società a responsabilità limitata, ladisciplina di cui agli artt. 2482-bis- 2485 cod. civ. impone agli amministratori, incaso di perdite qualificate, la convocazione dell’assemblea per la determinazionedel ripristino del capitale ovvero della messa in liquidazione della società stessa odella sua trasformazione. — _Corte di Cassazione — penale, sez. 5, n. 40460/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 23217/2025, Corte di Cassazione — civile, sez. 6, n. 11234/2022, Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — penale, sez. 5, n. 26293/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 21188/2026.
 
 ## Fonti con versione
@@ -65,12 +65,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2482-ter c.c. (Riduzione del capitale al disotto del minimo legale) — testo vigente, aggiornamento archivio n.d., versione `f9e50fa60152aeef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2482ter
 - art. 2482-quater c.c. (Riduzione del capitale per perdite e diritti dei soci) — testo vigente, aggiornamento archivio n.d., versione `7d1a3a5360079161` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2482quater
 - art. 2483 c.c. (Emissione di titoli di debito) — testo vigente, aggiornamento archivio n.d., versione `1ff4536b4e030029` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2483
-- Corte di Cassazione — civile, sez. 1, n. 23217/2025 (testo integrale) — versione `7b93139b374fc4c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025123217O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 13299/2025 (testo integrale) — versione `7a36390ab94c16b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025513299S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 6, n. 2338/2023 (testo integrale) — versione `97d6bb8025d9d8f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023602338O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 11234/2022 (testo integrale) — versione `54d176c7cbf60fc2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022611234O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 23365/2026 (testo integrale) — versione `efae8c905629a735` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026223365S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 32224/2025 (testo integrale) — versione `695fdb9a7e486c20` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132224O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 33465/2024 (testo integrale) — versione `aad3645d0109ca15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024533465S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 40460/2026 (testo integrale) — versione `d4ed0685d0f06568` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540460S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33465/2024, pronuncia:Corte di Cassazione — penale|40460/2026, pronuncia:Corte di Cassazione — civile|11234/2022, pronuncia:Corte di Cassazione — civile|23365/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23217/2025

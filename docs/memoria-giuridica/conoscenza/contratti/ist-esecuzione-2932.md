@@ -1,7 +1,7 @@
 # Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
 
-- ID: `ist-esecuzione-2932` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-esecuzione-2932` · materia: contratti · revisione 11 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione ex art. 2932 c.c. con trascrizione della domanda (mediazione obbligatoria se diritti reali).
 
@@ -51,12 +51,8 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n si era resa parte attivanel convocare la controparte presso un notaio, né aveva offerto lacontroprestazione.La Corte d’appello di Torino, adita da Elettrica Impianti S.r.l., hariformato la sentenza del Tribunale, rimproverando al primo giudice dinon avere considerato che l’attrice non aveva proposto una domandadi esecuzione in forma specifica ex art. 2932 c.c., ma aveva propostoun’ordinaria azione di adempimento, volta a ottenere la condanna altrasferimento secondo le condizioni pattuite. — _Corte di Cassazione — civile, sez. 2, n. 29297/2026_ (passaggio letto nel testo integrale della pronuncia)
-- omandando, previo accertamentodell’inadempimento del convenuto e dell’obbligo di questi di sostenere glioneri di urbanizzazione, il contributo di costruzione e le garanzie fideiussorierichiesti dal Comune di Trapani per la stipula della convenzione urbanisticae il rilascio del titolo abilitativo, l’emissione della sentenza costitutiva aisensi dell’art. 2932 c.c. di trasferimento del lotto in favore di GiuseppeBlunda s.a.s., previo pagamento del saldo del prezzo; chiedeva inoltre lariduzione del corrispettivo ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 29165/2026_ (passaggio letto nel testo integrale della pronuncia)
-- orso dellaspesa sostenuta per eliminazione dei vizi, oltre alle spese per latinteggiatura.Il Tribunale di Palermo ha accolto l’eccezione di prescrizione propostadai convenuti, rigettando conseguentemente la domanda, che è statainvece accolta dalla Corte d’appello di Palermo.La Corte d’appello, dopo avere richiamato le vicende relative allacausa ex art. 2932 c.c., ha chiarito che Parrino aveva proposto ladomanda non nella qualità di proprietario, ma di promissarioacquirente, in quanto tale legittimato a proporre l’azione di cui all’art.1490 c.c. — _Corte di Cassazione — civile, sez. 2, n. 29037/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.1.- Il Tribunale di Roma espone che pende innanzi a sé un giudizio instaurato dalla Italteco Costruzioni srl con domanda trascritta nei confronti della REV Gestione Crediti spa, diretta ad ottenere il trasferimento di un immobile a norma dell'art. 2932 cod. civ. Il giudice a quo informa che la società convenuta ha proposto ricorso in via d'urgenza ai sensi dell'art. — _Corte costituzionale, n. 143/2022_ (passaggio letto nel testo integrale della pronuncia)
-- dall'Avvocatura generale dello Stato, il quale ha chiesto che le questioni siano dichiarate non fondate; che il Tribunale ordinario di Tivoli, con le tre ordinanze di analogo tenore indicate in epigrafe (la prima, relativa ad un giudizio nel quale l'attore chiede una sentenza costitutiva di trasferimento in suo favore di un immobile, ai sensi dell'art. 2932 del codice civile; la seconda, concernente una domanda diretta a sentir dichiarare la cessazione degli effetti civili di un matrimonio, nonché lo scioglimento della comunione dell'immobile destinato a casa coniugale; la terza, inerente ad una causa promossa per accertare la responsabilità della convenuta per il mancato pagamento di una somma, in relazione alla vend — _Corte costituzionale, n. 156/2013_ (passaggio letto nel testo integrale della pronuncia)
-- L'ordinanza è stata resa nel corso di un giudizio civile promosso contro una società ed i suoi soci, per ottenere una sentenza che, ai sensi dell'art. 2932 cod. civ., producesse gli effetti del contratto che i convenuti si erano obbligati a concludere, per trasferire all'attore un compendio immobiliare appartenente alla società. — _Corte costituzionale, n. 523/2002_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 2652, 2653 e 2668 del codice civile, promosso dal Tribunale ordinario di Roma, in composizione monocratica, nel procedimento vertente tra REV Gestione Crediti spa e Italteco Costruzioni srl, con ordinanza del 7 aprile 2021, iscritta al n. — _Corte costituzionale, n. 143/2022_ (passaggio letto nel testo integrale della pronuncia)
+- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «caparra_confirmatoria»
@@ -68,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Questioni interpretative.
 - Questione della regola caparra_confirmatoria non riportata (senza norma citata): «Manca l'importo della caparra: senza di esso non si calcolano domanda, valore e procedibilità.»
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte di Cassazione — civile, sez. 2, n. 29165/2026, Corte di Cassazione — civile, sez. 2, n. 29037/2026, Corte costituzionale, n. 143/2022, Corte costituzionale, n. 156/2013, Corte costituzionale, n. 523/2002.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 31870/2026.
 
 ## Fonti con versione
@@ -94,12 +91,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 29297/2026 (testo integrale) — versione `c51bbc2803db4522` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229297O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29165/2026 (testo integrale) — versione `5fc94a3224d6e475` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229165O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29037/2026 (testo integrale) — versione `5874f2e0079ba063` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229037I&rows=1&wt=json
 - Corte costituzionale, n. 143/2022 (testo integrale) — versione `cc1:1a1a4a5e5c5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/143
-- Corte costituzionale, n. 156/2013 (testo integrale) — versione `cc1:874d5781d400` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/156
-- Corte costituzionale, n. 523/2002 (testo integrale) — versione `cc1:17104858035b` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/523
+- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -111,3 +104,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|156/2013
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|523/2002, pronuncia:Corte di Cassazione — civile|29037/2026, pronuncia:Corte di Cassazione — civile|29165/2026, pronuncia:Corte di Cassazione — civile|29297/2026

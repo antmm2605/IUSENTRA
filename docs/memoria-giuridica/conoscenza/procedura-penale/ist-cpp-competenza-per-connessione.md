@@ -1,6 +1,6 @@
 # Competenza per connessione
 
-- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 c.p.p., art. 13 c.p.p., art. 14 c.p.p., art. 15 c.p.p..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Avverso la sentenza ha proposto ricorso il Procuratore Generale presso laCorte di appello di Catania, deducendo, con un unico articolato motivo, un erroredi diritto e un errore nell’applicazione delle norme processuali.Secondo il ricorrente, la Corte di appello aveva erroneamente escluso laconnessione qualificata tra i reati ai sensi dell’art. 12 cod. proc. pen., in violazionedei principi di diritto enunciati dalle Sezioni unite “Cavallo”.2.1. — _Corte di Cassazione — penale, sez. 6, n. 39681/2026_ (passaggio letto nel testo integrale della pronuncia)
 - itroverebbero applicazione solo nel caso in cui si chieda il riconoscimento dellacontinuazione ai fini della determinazione della pena, mentre nel caso di specie –in cui la continuazione costituisce il presupposto per la messa alla prova –dovrebbero trovare applicazione “i criteri originari che servono a determinare lacompetenza per connessione ex art.12 cod.proc.pen.”.Invero, l’oggetto della valutazione demandata al giudice del dibattimento – ecioè la sussistenza della continuazione -non muta a seconda della finalità dellarichiesta, sicchè non è corretto sostenere che, nel caso di specie, l’onere diallegazione degli elementi a supporto dell’individuazione del medesimo disegnocriminoso sarebbe meno pregnante di — _Corte di Cassazione — penale, sez. 6, n. 39538/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o Patrignani, pericolo che già il Giudice per le indagini preliminari del Tribunale di Civitavecchia aveva escluso, e sulla sussistenza del detto pericolo unicamente in riferimento al capo 4) della rubrica, non contestato a Piero Patrignani, ma non avrebbe speso alcuna argomentazione in ordine al profilo, ugualmente rilevante, della connessione ex art. 12 c.p.p. tra il delitto del capo 1) della rubrica (contestato al ricorrente in concorso con Sbrega Fabio e Baldoni Cristina) e il delitto del capo 4) della rubrica (contestato a Fabio Sbrega e Gennaro Mugnano). — _Corte di Cassazione — penale, sez. 6, n. 38244/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.), nonché l'indagato o l'imputato in procedimento connesso ai sensi dell'art. 12 cod. proc. pen., ovvero per reato collegato ai sensi dell'art. — _Corte costituzionale, n. 157/2025_ (passaggio letto nel testo integrale della pronuncia)
 - te rileva, peraltro, come «non appaiano manifestamente infondate, almeno in questa fase e salva una più approfondita valutazione che potrà essere abilitata solo dalla rimozione dell'ostacolo di inammissibilità da parte della Corte adita», le denunciate violazioni del riparto di attribuzioni, per insussistenza di effettive ragioni di connessione ex art. 12 cod. proc. pen. idonee a giustificare l'instaurazione di un simultaneus processus innanzi al tribunale collegiale. — _Corte costituzionale, n. 225/2023_ (passaggio letto nel testo integrale della pronuncia)
 - esupposto che essi rientrino tutti nella sua competenza (vuoi in base alle regole in tema di competenza per materia o per territorio, vuoi per effetto della disciplina derogatoria dettata in tema di connessione); che l'ipotesi dei reati commessi da più persone in danno reciproco non rientra tra i casi di connessione previsti, in via generale, dall'art. 12 cod. proc. pen.: essa è annoverata, invece – tanto dal codice di rito (art. — _Corte costituzionale, n. 68/2009_ (passaggio letto nel testo integrale della pronuncia)
+- ione deriverebbero dalla disciplina della connessione tra reati comuni e reati militari: giacché, qualora l'appartenente alle Forze armate sia imputato di un reato militare connesso con un reato comune più grave, ma comunque compreso tra quelli per i quali è prevista la composizione monocratica del tribunale, egli verrebbe giudicato, in forza dell'art. 13 cod. proc. pen., non più dal giudice militare collegiale, ma dal giudice ordinario, con rito ed in composizione monocratici; che, inoltre, avendo il citato art. — _Corte costituzionale, n. 204/2001_ (passaggio letto nel testo integrale della pronuncia)
+- pen., dunque, deriva dalla incompetenza funzionale della Corte di appello di Catanzaro, per essere invece competente la Corte di assise di appello della medesima città, originariamente competente per connessione ex art. 15 cod. proc. pen. Una volta dichiarata la nullità parziale della prima sentenza e una volta regrediti gli atti, la competenza funzionale avrebbe dovuto rimanere identica a quella individuata nel primo giudizio. — _Corte di Cassazione — penale, sez. 1, n. 45785/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39681/2026, Corte di Cassazione — penale, sez. 6, n. 38244/2026, Corte di Cassazione — penale, sez. 1, n. 34122/2026, Corte costituzionale, n. 96/2004, Corte costituzionale, n. 34/2001, Corte costituzionale, n. 2/2022.
 
 ## Fonti con versione
 - art. 12 c.p.p. (Casi di connessione) — testo vigente, aggiornamento archivio n.d., versione `fa2badb3cc115c5a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art12
@@ -62,12 +63,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 15 c.p.p. (Competenza per materia determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `f2a4512b1cf748c6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art15
 - art. 16 c.p.p. (Competenza per territorio determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `711102eb93c3af36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art16
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- Corte di Cassazione — penale, sez. 6, n. 39681/2026 (testo integrale) — versione `b610196f1152b310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639681S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 39538/2026 (testo integrale) — versione `5535fbfa08ac2d36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639538S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 38244/2026 (testo integrale) — versione `af5c660491805bd1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638244S&rows=1&wt=json
 - Corte costituzionale, n. 157/2025 (testo integrale) — versione `cc1:30178c1d0d4b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/157
 - Corte costituzionale, n. 225/2023 (testo integrale) — versione `cc1:54cd6d6a9c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/225
 - Corte costituzionale, n. 68/2009 (testo integrale) — versione `cc1:218bcb84b28c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/68
+- Corte costituzionale, n. 204/2001 (testo integrale) — versione `cc1:e067fdf4dd8a` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/204
+- Corte di Cassazione — penale, sez. 1, n. 45785/2024 (testo integrale) — versione `fbf6ec19e5956c43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024145785S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|204/2001, pronuncia:Corte di Cassazione — penale|39681/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|45785/2024, pronuncia:Corte di Cassazione — penale|38244/2026

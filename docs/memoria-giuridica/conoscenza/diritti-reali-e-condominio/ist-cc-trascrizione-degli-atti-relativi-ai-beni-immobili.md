@@ -1,7 +1,7 @@
 # Trascrizione degli atti relativi ai beni immobili
 
-- ID: `ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 40 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2643 c.c., art. 2644 c.c., art. 2645 c.c., art. 2645-bis c.c..
 
@@ -55,11 +55,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - lle tabellemillesimali in esso indicate per la mancata partecipazione alla sua formazione daparte degli aventi diritto o per il difetto di rappresentanza dei soggetti chel’avevano sottoscritto; l’inopponibilità alla Nano Bleu del Consorzio e del suoRegolamento e delle tabelle millesimali in esso indicate anche per mancatatrascrizione ai sensi dell’art. 2643 c.c.; in subordine, la nullità delle clausole delregolamento che limitavano la partecipazione alle assemblee delSupercondominio (o del Consorzio, se ritenuto esistente) dei proprietari deisingoli immobili al cui servizio era posta la Strada Sotterranea che avevanoinvece diritto di parteciparvi tutti (e, in particolare, la Nano Bleu); la nullità delrego — _Corte di Cassazione — civile, sez. 2, n. 28451/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o poi alla ritenuta inopponibilità del regolamento del CondominioIldegarda ai condomini Isadora, ad avviso del ricorrente il giudice diappello avrebbe dovuto verificare se la trascrizione nel lontano 1977 delregolamento Ildegarda avesse comportato la conoscenza del predetto attoda parte del condomino Condominio Isadora, sulla base del dispostodell’art. 2643 c.c. e tenuto conto che l’atto in questione non era mai statoimpugnato da quest’ultimo.4. — _Corte di Cassazione — civile, sez. 2, n. 24774/2026_ (passaggio letto nel testo integrale della pronuncia)
 - I crediti edilizi sono negoziabili e trasferibili tra i soggetti interessati, previa trascrizione ai sensi dell'art. 2643 del codice civile. — _Corte costituzionale, n. 50/2017_ (passaggio letto nel testo integrale della pronuncia)
-- Il generico richiamo all'articolo 2643 cod. civ., operato dall'articolo 155-quater cod. — _Corte costituzionale, n. 47/2011_ (passaggio letto nel testo integrale della pronuncia)
 - Gli atti di asservimento in questione non sono inclusi nell’elenco di quelli soggetti a trascrizione, di cui agli artt. 2643 e 2645 del codice civile, mentre la legge 24 marzo 1989, n. — _Corte costituzionale, n. 318/2009_ (passaggio letto nel testo integrale della pronuncia)
 - 4, c.c., i contratti e iprovvedimenti che costituiscono o modificano il diritto di abitazionesono soggetti alla formalità della trascrizione nei Registri Immobiliari.La regola generale di risoluzione dei conflitti tra più acquirenti didiritti reali o tra titolari di diritti reali di godimento e creditoripignoranti è dettata dall’art. 2644 c.c., richiamato dall’art. — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Esclude, pertanto, che l'estinzione del diritto, derivante dall'espropriazione del bene, possa di per sé comportare la cancellazione della trascrizione dell'atto costitutivo, «dato che non vi è alcuna ragione di eliminare l'effetto delineato dall'art. 2644 c.c. connesso a tale trascrizione». — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L’art. 2644 cod. civ. disciplina gli effetti della trascrizione. — _Corte costituzionale, n. 318/2009_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -67,6 +67,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24774/2026, Corte costituzionale, n. 47/2011, Corte di Cassazione — civile, sez. 3, n. 28137/2026, Corte costituzionale, n. 318/2009, Corte di Cassazione — civile, sez. 1, n. 13632/2024.
 
 ## Fonti con versione
 - art. 2643 c.c. (Atti soggetti a trascrizione) — testo vigente, aggiornamento archivio n.d., versione `6e418ad78b0354d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2643
@@ -108,12 +109,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — penale, sez. 6, n. 31870/2026 (testo integrale) — versione `e2875e35aa84b2e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026631870S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28451/2026 (testo integrale) — versione `65fc5fd445e928b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228451O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24774/2026 (testo integrale) — versione `02a813274af03015` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224774O&rows=1&wt=json
 - Corte costituzionale, n. 50/2017 (testo integrale) — versione `cc1:c3902273b4d6` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/50
-- Corte costituzionale, n. 47/2011 (testo integrale) — versione `cc1:5fe540226bac` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/47
 - Corte costituzionale, n. 318/2009 (testo integrale) — versione `cc1:b7245bb1367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/318
 - Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
+- Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|177/2005, pronuncia:Corte costituzionale|47/2011, pronuncia:Corte di Cassazione — civile|24774/2026
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|177/2005

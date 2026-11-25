@@ -1,6 +1,6 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
@@ -44,11 +44,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 17 marzo 2020 prevede che: ‹‹Al fine dicontenere gli effetti negativi dell’emergenza epidemiologica da Covid-19, in tutto il territorio nazionale è sospesa, per la durata di sei mesia decorrere dalla data di entrata in vigore della legge di conversionedel presente decreto, ogni procedura esecutiva per il pignoramentoimmobiliare, di cui all’articolo 555 del codice di procedura civile, cheabbia ad oggetto l’abitazione principale del debitore››.Particolarità di tale sospensione è data dalla necessità di verificarela situazione contemplata dalla norma quale presupposto e, cioè, ilfatto che il bene staggito costituisca abitazione principale deldebitore, spettando il relativo potere di accertamento al giudicedell’esecuzione.La sosp — _Corte di Cassazione — civile, sez. 3, n. 13093/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 7; art.2645-bis c.c.), occasionalmente richiamati in altri settori dell’ordinamento(art. 555 c.p.c.; art. — _Corte di Cassazione — civile, sez. 1, n. 12863/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., degli artt. 555 cod. proc. civ. e 2826 cod. — _Corte di Cassazione — civile, sez. 3, n. 2679/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 176, nella parte in cui prevede che «È inefficace ogni procedura esecutiva per il pignoramento immobiliare, di cui all'articolo 555 del codice di procedura civile, che abbia ad oggetto l'abitazione principale del debitore, effettuata dal 25 ottobre 2020 alla data di entrata in vigore della legge di conversione del presente decreto», ossia al 25 dicembre 2020. — _Corte costituzionale, n. 87/2022_ (passaggio letto nel testo integrale della pronuncia)
 - convertito, ha stabilito che, «[a]l fine di contenere gli effetti negativi dell'emergenza epidemiologica da COVID-19, in tutto il territorio nazionale è sospesa, per la durata di sei mesi a decorrere dalla data di entrata in vigore della legge di conversione del presente decreto, ogni procedura esecutiva per il pignoramento immobiliare, di cui all'articolo 555 del codice di procedura civile, che abbia ad oggetto l'abitazione principale del debitore». — _Corte costituzionale, n. 213/2021_ (passaggio letto nel testo integrale della pronuncia)
 - 18 del 2020, come convertito, che sospende in tutto il territorio nazionale «ogni procedura esecutiva per il pignoramento immobiliare, di cui all'articolo 555 del codice di procedura civile, che abbia ad oggetto l'abitazione principale del debitore», il rinnovo della delega non avrebbe potuto essere disposto prima di tale data, trattandosi di un atto esecutivo finalizzato alla liquidazione del bene. — _Corte costituzionale, n. 128/2021_ (passaggio letto nel testo integrale della pronuncia)
+- esigibile; di inesistenza di notifica dell’atto di pignoramento, nonché di carenza di legittimazione attiva del creditore procedente certamente non costituiscono “ipotesi di chiusura anticipata del processo” comportando semmai una ipotesi di estinzione per “mancata valida apertura del processo” ovvero per inefficacia originaria del pignoramento ex art. 557 cod. proc. civ.». — _Corte di Cassazione — civile, sez. 3, n. 32817/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Fatti di causa Nel corso di un processo esecutivo per espropriazione immobi- liare promosso da Alessandra Giannetta nei confronti di Ga- briele Luppi e Angela Teresa Sartori, il giudice dell’esecuzione ha rilevato d’ufficio, alla prima udienza utile, l’inefficacia del pi- gnoramento, ai sensi dell’art. 557, ultimo comma, c.p.c., per avere il creditore procedente depositato, all’atto dell'iscrizione a ruolo, nel termine di quindici giorni dalla consegna da parte dell’ufficiale giudiziario dell’atto di pignoramento notificato, le copie dell’atto di precetto e dell’atto di pignoramento prive dell’attestazione di conformità agli originali (il titolo esecutivo ne era invece m — _Corte di Cassazione — civile, sez. 3, n. 28513/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «es_pignoramento_immobiliare»
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12863/2026, Corte di Cassazione — civile, sez. 3, n. 2679/2026, Corte di Cassazione — civile, sez. 3, n. 15153/2025, Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte costituzionale, n. 191/2016.
 
 ## Fonti con versione
 - art. 555 c.p.c. (Forma del pignoramento immobiliare) — testo vigente, aggiornamento archivio n.d., versione `c9fd4f7925e6b374` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art555
@@ -66,11 +67,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 497 c.p.c. (Cessazione dell'efficacia del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0243d50b16d61f1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art497
 - art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
 - Corte di Cassazione — civile, sez. 3, n. 13093/2026 (testo integrale) — versione `7c8ed46de39c5638` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313093O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 12863/2026 (testo integrale) — versione `5bf71aebbcac3c12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112863O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 2679/2026 (testo integrale) — versione `cba41a629a08d052` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302679O&rows=1&wt=json
 - Corte costituzionale, n. 87/2022 (testo integrale) — versione `cc1:2bb00af69685` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/87
 - Corte costituzionale, n. 213/2021 (testo integrale) — versione `cc1:6b1ccac4afa5` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/213
 - Corte costituzionale, n. 128/2021 (testo integrale) — versione `cc1:272770722cfd` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/128
+- Corte di Cassazione — civile, sez. 3, n. 32817/2025 (testo integrale) — versione `1ae3614554004eb7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332817O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28513/2025 (testo integrale) — versione `f66f1688b467345b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025328513S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -78,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:26, pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|2679/2026
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28513/2025, pronuncia:Corte di Cassazione — civile|32817/2025, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|2679/2026
+- r7 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

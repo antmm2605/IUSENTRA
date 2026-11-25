@@ -1,6 +1,6 @@
 # Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
 
-- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 d.lgs. 546/1992, art. 53 d.lgs. 546/1992, art. 54 d.lgs. 546/1992, art. 55 d.lgs. 546/1992.
@@ -30,7 +30,7 @@
 - Dal 1° gennaio 2027 la disciplina dell'art. 61 d.lgs. 546/1992 è ripresa dall'art. 115 d.lgs. 175/2024 (TU giustizia tributaria) («Norme applicabili»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 115 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Il presidente fissa con decreto la trattazione della istanza di sospensione per la prima camera di consiglio utile e comunque non oltre il trentesimo giorno dalla presentazione della medesima istanza, disponendo che ne sia data comunicazione alle parti almeno cinque giorni liberi prima . 52. — _art. 52 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il presidente fissa con decreto la trattazione della istanza di sospensione per la prima camera di consiglio utile e comunque non oltre il trentesimo giorno dalla presentazione della medesima istanza, disponendo che ne sia data comunicazione alle parti almeno cinque giorni liberi prima . — _art. 52 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il ricorso può essere proposto avverso. — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -38,7 +38,7 @@
 ## Giudice e rito
 - La sentenza della corte di giustizia tributaria di primo grado può essere appellata alla corte di giustizia tributaria di secondo grado competente a norma dell'articolo 4, comma. — _art. 52 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso in appello contiene l'indicazione della corte di giustizia tributaria di primo e secondo grado a cui è diretto, dell'appellante e delle altre parti nei cui confronti è proposto, gli estremi della sentenza impugnata, l'esposizione sommaria dei fatti, l'oggetto della domanda ed i motivi specifici dell'impugnazione. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
-- Subito dopo il deposito del ricorso in appello, la segreteria della corte di giustizia tributaria di secondo grado chiede alla segreteria della commissione provinciale la trasmissione del fascicolo del processo, che deve contenere copia autentica della sentenza. 49. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Subito dopo il deposito del ricorso in appello, la segreteria della corte di giustizia tributaria di secondo grado chiede alla segreteria della commissione provinciale la trasmissione del fascicolo del processo, che deve contenere copia autentica della sentenza. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - La corte di giustizia tributaria di secondo grado rimette la causa alla commissione provinciale che ha emesso la sentenza impugnata nei seguenti casi: 49 a) quando dichiara la competenza declinata o la giurisdizione negata dal primo giudice; b) quando riconosce che nel giudizio di primo grado il contraddittorio non è stato regolarmente costituito o integrato; c) quando riconosce che la sentenza impugnata, erroneamente giudicando, ha dichiarato estinto il processo in sede di reclamo contro il provvedimento presidenziale; d) quando riconosce che il collegio della corte di giustizia tributaria di primo grado non era legittimamente composto; e) quando manca la sottoscrizione della sentenza da parte del giudice di primo grado. — _art. 59 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al di fuori dei casi previsti al comma precedente la corte di giustizia tributaria di secondo grado decide nel merito previamente ordinando, ove occorra, la rinnovazione di atti nulli compiuti in primo grado. — _art. 59 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -53,11 +53,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 4, c.p.c., la violazione e la falsa applicazione dell’art. 52 d.lgs.n. 546 del 1992 poiché la sentenza impugnata ha erroneamente ritenutoche il motivo d’appello concernente la violazione del contraddittoriopreventivo andasse disatteso per la genericità delle censure ad essosottese, inidonee ad individuare uno specifico vizio della sentenzaappellata.4. — _Corte di Cassazione — civile, sez. 5, n. 29043/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 112 e 324 c.p.c.,dell’art. 52 del d. Lgs. n. 546 del 1992 e dell’art. — _Corte di Cassazione — civile, sez. 5, n. 20167/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 546 del 1992 edell’art. 52 del d.lgs. n. 546 del 1992, in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 17980/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 24 Cost., perché «il potere di determinare la proroga dei [termini] processuali fa capo ad un soggetto che ha come proprio compito istituzionale esser parte del processo», cioè, per quanto attiene alla vicenda in esame, la «competente direzione regionale» del Lazio, ossia il soggetto che «ha provveduto ad autorizzare l'appello ai sensi dell'art. 52 del d.lgs. n. 546/1992». — _Corte costituzionale, n. 56/2009_ (passaggio letto nel testo integrale della pronuncia)
-- 1, comma 2, 36, comma 2, e 4, art. 53 e 54, deldecreto legislativo n. 546/1992, in relazione all'art. — _Corte di Cassazione — civile, sez. 5, n. 29348/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 14908) la specificità dei motivi di appello, prescritta dall’art. 53 deld.lgs. n. 546 del 1992, non era esclusa dalla riproposizione delle ragioni edelle argomentazioni già poste a fondamento del ricorso introduttivo delgiudizio quando queste ex se esprimevano le ragioni di critica dellapronuncia appellata nel suo intero contenuto.3. — _Corte di Cassazione — civile, sez. 5, n. 29145/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 53, comma 2, secondo periodo, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 121/2016_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'articolo 53, comma 2, secondo periodo, del decreto legislativo 31 dicembre 1992, n. 546, (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'articolo 30 della legge 30 dicembre 1991, n. — _Corte costituzionale, n. 141/2011_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 53, comma 2, secondo periodo, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'articolo 30 della legge 30 dicembre 1991, n. — _Corte costituzionale, n. 17/2011_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 602 del 1973. In particolare, il danno grave ed irreparabile va v alutato in relazione all’ammontare ed alla scadenza delle rate in cui può essere dilazionato il debito. 9.6 Autorizzazione all’appello D: L’art. 52 comma 2 del D.Lgs. n. 546 del 1992 preved e che gli uffici devono essere previamente autorizzati alla proposizione dell’appe llo principale dal responsabile del servizio del contenzioso della competente Direzione regionale. Talvolta gli uffici citano gli estremi dell’autoriz zazione ma omettono di allegarla. — _Agenzia delle Entrate, circolare n. 12 del 12/03/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -71,6 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 20167/2026, Corte di Cassazione — civile, sez. 5, n. 17980/2026, Corte di Cassazione — civile, sez. 5, n. 29348/2026, Corte di Cassazione — civile, sez. 5, n. 28862/2026, Corte di Cassazione — civile, sez. 5, n. 24571/2026, Corte di Cassazione — civile, sez. 5, n. 29022/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 36/2025.
 
 ## Fonti con versione
@@ -97,11 +98,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 d.lgs. 175/2024 (TU giustizia tributaria) (Norme applicabili) — testo vigente, aggiornamento archivio 24/11/2026, versione `2bf828954ce3d58a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art115
 - art. 19 d.lgs. 546/1992 (Atti impugnabili e oggetto del ricorso) — testo vigente, aggiornamento archivio 21/11/2026, versione `96a6e88003c62a98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art19
 - Corte di Cassazione — civile, sez. 5, n. 29043/2026 (testo integrale) — versione `c1e8666917a666c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529043O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 20167/2026 (testo integrale) — versione `c9407cf1e41076a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026520167O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 17980/2026 (testo integrale) — versione `72db8bdbb3b8b5d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026517980O&rows=1&wt=json
 - Corte costituzionale, n. 56/2009 (testo integrale) — versione `cc1:5f91e96d9f39` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/56
-- Corte di Cassazione — civile, sez. 5, n. 29348/2026 (testo integrale) — versione `71eca9963dc5556e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529348O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 29145/2026 (testo integrale) — versione `b5c494aed4140c57` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529145O&rows=1&wt=json
+- Corte costituzionale, n. 121/2016 (testo integrale) — versione `cc1:4962cbe02cdb` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/121
+- Corte costituzionale, n. 141/2011 (testo integrale) — versione `cc1:bc5d8e810f01` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/141
+- Corte costituzionale, n. 17/2011 (testo integrale) — versione `cc1:cb526932620e` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/17
 - Agenzia delle Entrate, circolare n. 12 del 12/03/2010 (documento di prassi) — versione `33547163eeda5a92` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/marzo-2010
 - Agenzia delle Entrate, circolare n. 56 del 24/09/2008 (documento di prassi) — versione `6e9932d04f1761ce` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2008/settembre-2008
 - Agenzia delle Entrate, circolare n. 45 del 13/06/2008 (documento di prassi) — versione `8e99e8eff6cd8208` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2008/giugno-2008
@@ -109,3 +110,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|121/2016, pronuncia:Corte costituzionale|141/2011, pronuncia:Corte costituzionale|17/2011, pronuncia:Corte di Cassazione — civile|17980/2026, pronuncia:Corte di Cassazione — civile|20167/2026, pronuncia:Corte di Cassazione — civile|29348/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

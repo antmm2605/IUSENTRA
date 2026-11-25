@@ -1,6 +1,6 @@
 # Misure cautelari personali: disposizioni generali
 
-- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 272 c.p.p., art. 273 c.p.p., art. 274 c.p.p., art. 275 c.p.p..
@@ -46,12 +46,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Questa Corte non può tuttavia esimersi dal rilevare che difettano perentrambi i delitti le condizioni di applicabilità della misura di cui all’art. 273 cod.proc. pen. in quanto tali reati, allo stato degli atti, risulterebbero già prescritti almomento di adozione del provvedimento cautelare da parte del G.i.p.1.3. — _Corte di Cassazione — penale, sez. 2, n. 40429/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., alla luce dell’art. 272 cod. proc. pen.In particolare, censura il percorso argomentativo del Tribunale in punto diesigenza cautelare di cui all’art. — _Corte di Cassazione — penale, sez. 2, n. 38349/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'art. 272 cod. proc. pen., collocato in apertura del libro quarto, esprime il principio di legalità cautelare e stabilisce che non solo la libertà personale ma tutte le libertà della persona possono essere limitate con misure cautelari soltanto nei casi e nei modi previsti dalla legge. — _Corte di Cassazione — penale, sez. 4, n. 34136/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo, si denuncia la manifesta illogicità dellamotivazione e la violazione degli artt. 272, 273 e 276 cod. proc. pen., sostenendoche l’aggravamento della misura cautelare dagli arresti domiciliari alla custodia incarcere sarebbe stato disposto ex art. — _Corte di Cassazione — penale, sez. 2, n. 22912/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La Corte - allora chiamata a pronunciarsi, tra l'altro, sulla legittimità costituzionale dell'art. 272 del codice di procedura penale del 1930, nella parte in cui limitava «l'operatività dei termini massimi della custodia preventiva alla sola fase istruttoria» e consentiva che, dopo la chiusura dell'istruzione, la custodia non fosse soggetta ad alcun limite - nell'accogliere la questione muove dalla constatazione che con l'art. — _Corte costituzionale, n. 299/2005_ (passaggio letto nel testo integrale della pronuncia)
 - Fungendo, pertanto, da meccanismo di "chiusura" della disciplina dei termini, la previsione di cui qui si tratta era e resta "autonoma" rispetto al corpo dell'articolo nel quale si trova inserita, al punto che la stessa - una volta che nel nuovo codice venivano scissi i vari contenuti del precedente articolo 272 c.p.p. in una pluralità di articoli - sarebbe stata meglio collocata in una disposizione a sé stante. — _Corte costituzionale, n. 292/1998_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 272 del codice di procedura penale, promosso con ordinanza emessa il 4 luglio 1977 dal Tribunale di Livorno nel procedimento a carico di Coletta Mario, iscritta al n. — _Corte costituzionale, n. 333/1985_ (passaggio letto nel testo integrale della pronuncia)
+- pen., violazione degli artt. 273 cod. proc. pen. e vizio di motivazione inrelazione ai gravi indizi di colpevolezza per il reato di cui all'art. — _Corte di Cassazione — penale, sez. 2, n. 40578/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3.- La disposizione investita dalla richiesta di referendum abrogativo concorre a definire le esigenze cautelari che operano, congiuntamente ai «gravi indizi di colpevolezza» di cui all'art. 273 cod. proc. pen., quali condizioni generali di applicabilità delle misure cautelari personali di cui al Titolo I del Libro IV del codice di procedura penale. — _Corte costituzionale, n. 57/2022_ (passaggio letto nel testo integrale della pronuncia)
+- attribuiva al giudice chiamato a convalidare l'arresto il potere di applicare misure cautelari allorché sussistessero le condizioni previste dall'art. 273 cod. proc. pen. e taluna delle esigenze cautelari di cui all'art. — _Corte costituzionale, n. 137/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 38349/2026, Corte di Cassazione — penale, sez. 2, n. 22912/2026, Corte costituzionale, n. 333/1985, Corte di Cassazione — penale, sez. 2, n. 40576/2026, Corte costituzionale, n. 122/2020, Corte di Cassazione — penale, sez. 2, n. 40578/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 40163/2026.
 
 ## Fonti con versione
@@ -75,12 +76,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 2, n. 40429/2026 (testo integrale) — versione `4650a63f4010e684` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240429S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 38349/2026 (testo integrale) — versione `5bd0658a9ad2f994` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238349S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 34136/2026 (testo integrale) — versione `dd18dc702795f9bb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026434136O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 22912/2026 (testo integrale) — versione `8888b421a717144a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026222912S&rows=1&wt=json
 - Corte costituzionale, n. 299/2005 (testo integrale) — versione `cc1:e27eaada497e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/299
 - Corte costituzionale, n. 292/1998 (testo integrale) — versione `cc1:1f80a77239a8` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/292
-- Corte costituzionale, n. 333/1985 (testo integrale) — versione `cc1:89c36551b262` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/333
+- Corte di Cassazione — penale, sez. 2, n. 40578/2026 (testo integrale) — versione `98f934e56f91c702` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240578S&rows=1&wt=json
+- Corte costituzionale, n. 57/2022 (testo integrale) — versione `cc1:3ac04dc40ea7` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/57
+- Corte costituzionale, n. 137/2020 (testo integrale) — versione `cc1:06122f61bda5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/137
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|40578/2026, pronuncia:Corte costituzionale|333/1985, pronuncia:Corte di Cassazione — penale|22912/2026, pronuncia:Corte di Cassazione — penale|38349/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

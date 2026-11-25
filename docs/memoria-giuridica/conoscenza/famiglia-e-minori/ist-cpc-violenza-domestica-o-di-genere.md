@@ -1,6 +1,6 @@
 # Violenza domestica o di genere
 
-- ID: `ist-cpc-violenza-domestica-o-di-genere` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-violenza-domestica-o-di-genere` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.40 c.p.c., art. 473-bis.41 c.p.c., art. 473-bis.42 c.p.c., art. 473-bis.43 c.p.c..
@@ -12,7 +12,7 @@
 - «Il giudice mi ha proposto la mediazione familiare, ma lui mi ha picchiata.»
 
 ## Presupposti
-- Le disposizioni previste dalla presente sezione si applicano nei procedimenti in cui siano allegati abusi familiari o condotte di violenza domestica o di genere poste in essere da una parte nei confronti dell'altra o dei figli minori. 173. — _art. 473-bis.40 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le disposizioni previste dalla presente sezione si applicano nei procedimenti in cui siano allegati abusi familiari o condotte di violenza domestica o di genere poste in essere da una parte nei confronti dell'altra o dei figli minori. — _art. 473-bis.40 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso indica, oltre a quanto previsto dagli articoli 473-bis.12 e 473-bis.13, gli eventuali procedimenti, definiti o pendenti, relativi agli abusi o alle violenze. — _art. 473-bis.41 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può abbreviare i termini fino alla metà, e compie tutte le attività previste dalla presente sezione anche d'ufficio e senza alcun ritardo. — _art. 473-bis.42 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice e i suoi ausiliari tutelano la sfera personale, la dignità e la personalità della vittima e ne garantiscono la sicurezza, anche evitando, se opportuno, la contemporanea presenza delle parti. — _art. 473-bis.42 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

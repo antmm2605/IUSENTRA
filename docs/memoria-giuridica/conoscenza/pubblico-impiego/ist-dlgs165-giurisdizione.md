@@ -1,6 +1,6 @@
 # Giurisdizione
 
-- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 63 d.lgs. 165/2001, art. 63-bis d.lgs. 165/2001, art. 64 d.lgs. 165/2001.
@@ -54,9 +54,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 360 c.p.c., violazione/falsa applicazione dell’art.37 c.p.c., e dell’art. 63, comma 4, del d.lgs. n.165/2001.La statuizione in punto di giurisdizione è censurata nel merito inquanto basata sull’erroneo presupposto dell’intervenutaapprovazione della graduatoria, poggiato su un apparatoargomentativo «confuso, apparente ed insufficiente».Si insiste, inoltre, sull’assunto, mutuato da Cass. — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Rispetto al tema del contratto collettivo applicabile, varicordato che l’art. 63 del d.lgs. n. 165 del 2001 consente didenunciare direttamente nel giudizio di cassazione laNum ero registro generale 23336/2022 v9/i2o02l6azione o la falsa applicazione dei contratti cDoaltlae tptuivbib licazione 10/11/2026nazionali del pubblico impiego privatizzato, il che implica chela Corte possa conoscere le ques — _Corte di Cassazione — civile, sez. L, n. 28818/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 23 e ripresa nell’art. 63, comma 2,d.lgs. n. 165 del 2001, modificato dal d.lgs. — _Corte di Cassazione — civile, sez. L, n. 28820/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Secondo il ricorrente, infatti, tale parametro sarebbe rappresentato dalla «ultima retribuzione di riferimento per il calcolo del trattamento di fine rapporto», come testualmente prescritto dall'art. 63, comma 2, terzo periodo, del d.lgs. n. 165 del 2001, da determinarsi sulla base dell'art. — _Corte costituzionale, n. 144/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 63, comma 2, secondo periodo (recte: terzo periodo), del decreto legislativo 30 marzo 2001, n. 165 (Norme generali sull'ordinamento del lavoro alle dipendenze delle amministrazioni pubbliche), come modificato dall'art. — _Corte costituzionale, n. 144/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Nel caso in esame - avuto riguardo a quanto previsto dall'art. 63, comma 1, del d.lgs. n. 165 del 2001, che assegna alla cognizione del giudice ordinario le controversie aventi ad oggetto il conferimento e la revoca dell'incarico dirigenziale - non può ritenersi implausibile la motivazione con cui il giudice ordinario ha ritenuto la sua giurisdizione anche in relazione alle controversie risarcitorie connesse all'accertamento della illegittimità del — _Corte costituzionale, n. 81/2010_ (passaggio letto nel testo integrale della pronuncia)
-- Se, infatti, ai sensi dell’art. 63 del d.lgs. 165/2001, sono devolute al giudice ordinario tutte le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni, incluse le controversie concernenti l'assunzione al lavoro, anche la presente controversia verte sulla pretesa lesione del diritto all’assunzione del ricorrente, su cui sussiste la giurisdizione del giudice ordi — _CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 64, comma 5, del d.lgs. n. 165 del 2001 offrirebbe un argomento a favore dell'ammissibilità dell'intervento, in quanto accorderebbe alle organizzazioni sindacali firmatarie dei contratti collettivi la facoltà di intervenire nel giudizio anche oltre il termine previsto dall'art. — _Corte costituzionale, n. 178/2015_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -67,6 +67,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1831/2026, Corte di Cassazione — civile, sez. L, n. 9543/2026, Corte di Cassazione — civile, sez. L, n. 9545/2026, Corte di Cassazione — civile, sez. L, n. 9547/2026, Corte costituzionale, n. 195/2016.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 318/2013.
 
 ## Fonti con versione
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
@@ -78,7 +80,9 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte di Cassazione — civile, sez. L, n. 28820/2026 (testo integrale) — versione `b47884f968bc2a89` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28820S&rows=1&wt=json
 - Corte costituzionale, n. 144/2025 (testo integrale) — versione `cc1:815d58e197fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/144
 - Corte costituzionale, n. 81/2010 (testo integrale) — versione `cc1:bee9b5f108b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/81
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026 (testo integrale) — versione `95cc87f6788c0b49` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602723&nomeFile=202603418_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 178/2015 (testo integrale) — versione `cc1:f39fb10df220` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/178
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|178/2015, pronuncia:CdS GIURISDIZIONALE - ROMA|202603418/2026

@@ -1,6 +1,6 @@
 # Privilegi: disposizioni generali
 
-- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2745 c.c., art. 2746 c.c., art. 2747 c.c., art. 2748 c.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - roso rispetto delle scelte economico-politiche riservate alla sfera di discrezionalità del legislatore, in quanto esso avrebbe la finalità di dare più completa attuazione al fondamentale principio di uguaglianza nella materia dei privilegi, in linea con quanto recentemente deciso da questa Corte in merito all'estensione della disciplina di cui all'art. 2749 cod. civ. a tutti i crediti privilegiati anche in sede di procedure concorsuali. — _Corte costituzionale, n. 113/2004_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 12 e 14 delle preleggi e degli articoli 2745cod. civ. e 9, comma 5, d.lgs. — _Corte di Cassazione — civile, sez. 1, n. 29595/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 123 e dell’art. 2745 C.C., in tema di natura privilegiata delcredito vantato da Invitalia S.p.a. — _Corte di Cassazione — civile, sez. 1, n. 20232/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il quarto mezzo denuncia infine “violazione e falsa applicazione dell’art.2745 c.c., sotto il profilo del mancato riconoscimento del privilegio in considerazione della causa del credito”. — _Corte di Cassazione — civile, sez. 1, n. 1177/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ivatori diretti (e assimilati), agli artigiani e ai soci di società ed enti cooperativi di produzione e lavoro, un privilegio generale sui beni mobili del soggetto in favore del quale avevano prestato la propria attività per determinati crediti sorti entro un certo lasso temporale (individuato, in coerenza con il principio di legalità sancito dall'art. 2745 cod. civ. che presidia l'individuazione dei crediti privilegiati, per ciascuno di essi dalla stessa norma) sul modello di quanto inizialmente previsto per i lavoratori subordinati con la legge 30 aprile 1969, n. — _Corte costituzionale, n. 167/2022_ (passaggio letto nel testo integrale della pronuncia)
 - A presidio di tale meccanismo, è posto il principio di legalità, in forza del quale solo la legge può incidere, in base ad una nuova valutazione assiologica, sull'ordine di valori espresso dalla regola della par condicio creditorum, selezionando le cause del credito che, ai sensi dell'art. 2745 cod. civ., rappresentino la ragione giustificatrice della creazione di nuovi privilegi (sentenza n. — _Corte costituzionale, n. 101/2022_ (passaggio letto nel testo integrale della pronuncia)
 - La rilevata disparità di trattamento apparirebbe irragionevole anche alla luce della considerazione che, ai sensi dell'art. 2745 del codice civile, il privilegio è accordato dalla legge a crediti reputati meritevoli di maggiore tutela, per la loro rilevanza sociale e giuridica: considerazione valevole tanto più in rapporto ai crediti da lavoro dipendente, relativamente ai quali la Corte costituzionale ha già reputato ingiustificata la disparità di trattamento rispetto ai crediti ipotecari, i — _Corte costituzionale, n. 94/2015_ (passaggio letto nel testo integrale della pronuncia)
+- Il privilegio legale ex art 44 comma 2° TUB, avendo ad oggetto non tutti i beni mobili del debitore – come il privilegio generale disciplinato dall’art. 2746 c.c. - ma solo determinati beni (ovvero quelli analiticamente indicati dalla predetta norma del TUB) che fanno parte dell’azienda dell’impresa che richiede il finanziamento agrario, è, senz’altro, un privilegio di natura speciale. — _Corte di Cassazione — civile, sez. 1, n. 31585/2024_ (passaggio letto nel testo integrale della pronuncia)
+- - Oltre a tutto l'innovazione contraddirebbe il principio dell'art. 2746 cod. civ. (non compreso tra le norme impugnate), il quale esclude la possibilità di privilegi generali sui beni immobili. — _Corte costituzionale, n. 287/1991_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29595/2026, Corte di Cassazione — civile, sez. 1, n. 1177/2026, Corte di Cassazione — civile, sez. 5, n. 22642/2024, Corte costituzionale, n. 195/1994.
 
 ## Fonti con versione
 - art. 2745 c.c. (Fondamento del privilegio) — testo vigente, aggiornamento archivio n.d., versione `a04779425eade02b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2745
@@ -72,12 +73,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 113/2004 (testo integrale) — versione `cc1:71685d3f90f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/113
-- Corte di Cassazione — civile, sez. 1, n. 29595/2026 (testo integrale) — versione `5a00e31d3a94501b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129595S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 20232/2026 (testo integrale) — versione `0563c47d17901cdb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120232S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 1177/2026 (testo integrale) — versione `addac4a99664ba08` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026101177O&rows=1&wt=json
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 - Corte costituzionale, n. 101/2022 (testo integrale) — versione `cc1:0954c156d91f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/101
 - Corte costituzionale, n. 94/2015 (testo integrale) — versione `cc1:696e10569ff2` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/94
+- Corte di Cassazione — civile, sez. 1, n. 31585/2024 (testo integrale) — versione `ef6b740081d3096d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024131585O&rows=1&wt=json
+- Corte costituzionale, n. 287/1991 (testo integrale) — versione `cc1:8da09f8d2c4e` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/287
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|287/1991, pronuncia:Corte di Cassazione — civile|31585/2024, pronuncia:Corte di Cassazione — civile|1177/2026, pronuncia:Corte di Cassazione — civile|29595/2026

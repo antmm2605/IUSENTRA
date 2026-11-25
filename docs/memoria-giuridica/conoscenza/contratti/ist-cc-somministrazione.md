@@ -1,7 +1,7 @@
 # Somministrazione
 
-- ID: `ist-cc-somministrazione` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-somministrazione` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1559 c.c., art. 1560 c.c., art. 1561 c.c., art. 1562 c.c..
 
@@ -46,11 +46,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - fabbricazione o produzione di beni edaveva dato istruzioni per la corretta esecuzione, in tal modo utilizzando, l’appaltatrice, materiale di fatto provenienteN umero sezionale 184/2026 dall’impresa ordinante; 4) è un rapporto di durata ai senDsait a pubblicazione 04/06/2026dell’art. 1559 c.c. a tempo indetermianto, con fornitura acadenza periodica delle singole prestazioni, nel quale gliintervalli temporali costituiscono espressione della cadenzaperiodica delle singole prestazioni oggetto di contratto; e, aisensi dell’art. — _Corte di Cassazione — civile, sez. L, n. 17880/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 112, 167, 183, 633 e 645 c.p.c., nonché degli artt. 1559 e 2043c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 12272/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1.9 Si è anche puntualizzato che l’obbligo di compilazione della scheda non sussiste nell’ipotesi in cui la fornitura del carburante avvenga nell’àmbito di un contratto di «netting» , fattispecie negoziale riconducibile alla somministrazione di beni di cui all’art.1559 c.c. (cfr. — _Corte di Cassazione — civile, sez. 5, n. 30511/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 128), il canone di depurazione «ha perso la propria natura tributaria e rappresenta il parziale corrispettivo di una prestazione complessa correlata all'approvvigionamento idrico, civilisticamente ricollegabile alla disciplina del contratto di somministrazione regolato dall'art. 1559 c.c.»; che, ad avviso del rimettente, «il rapporto sinallagmatico prevede necessariamente la corrispettività delle prestazioni ed in mancanza, il contratto, ai sensi dell'art. — _Corte costituzionale, n. 262/2006_ (passaggio letto nel testo integrale della pronuncia)
-- Con il terzo motivo il ricorrente denunzia la violazione e falsaapplicazione dell'art. 1560 c.c., assumendo che la Corte territorialeavrebbe disatteso il criterio del «normale fabbisogno» previsto dalladisposizione richiamata, aderendo immotivatamente all'ipotesi di calcolopiù sfavorevole all'utente tra quelle elaborate dal C.T.U., fondatasull'utilizzo della pompa trifase, sull'applicazione delle tabelle utilizzate daEnel Distribuzione e sull — _Corte di Cassazione — civile, sez. 3, n. 25865/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 54/1936, nonché dell’art. 1560 cod. civ. e dell’art. — _Corte di Cassazione — civile, sez. 1, n. 22961/2025_ (passaggio letto nel testo integrale della pronuncia)
+- , che non prevede particolari rigorismi di forma, lasciando alla volontà delle parti ampia libertàe il contratto in esame , è caratterizzato in base alla periodicità e continuità delle prestazioni in funzione del fabbisogno del somministrato, elementi presenti nel rapporto contrattuale intercorso tra le parti,e che l’art. 1560 c.c. secondo cui in ipotesi di mancata pattuizione sull’entità della somministrazione, questa si intende corrispondente al fabbisogno della parte avente diritto; contesta che la Corte d’appello abbia negato la riconducibilità del rapporto in esame a quel tipo contrattuale per non esservi stata la prova della predeterminazione del fabbisogno del sommini — _Corte di Cassazione — civile, sez. 3, n. 33412/2024_ (passaggio letto nel testo integrale della pronuncia)
+- l’eventuale indeterminatezza della clausola che prevedeva la tariffa agevolata potrebbe rilevare in teoria ai fini della nullità dell’oggetto per indeterminatezza, ma non sul piano del petitum sostanziale ai fini della giurisdizione; -) sia perché all’eventuale indeterminatezza della tariffa dovuta al somministrante sopperiscono le previsioni dell’art. 1561 c.c.. — _Corte di Cassazione — civile, sez. U, n. 24343/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 360, comma 1 n.3 c.p.c.” la“violazione e/o falsa applicazione degli artt. 1561, 1564- 1565, 1567, 1568 e 1569 c.c., 1175 e 1375 c.c.”;in particolare, la corte territoriale non avrebbe tenuto conto del fatto che la predeterminazione e quantificazione del prezzo sarebbe elemento assolutamente anodino e non significativo ; difatti, l’art. — _Corte di Cassazione — civile, sez. 3, n. 33412/2024_ (passaggio letto nel testo integrale della pronuncia)
+- In mancanza di accordo sul prezzo dei contratti di fornitura periodica, l’art. 1561 cod. civ. richiama l’art. — _Corte di Cassazione — civile, sez. 2, n. 4524/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 12272/2026, Corte costituzionale, n. 262/2006, Corte di Cassazione — civile, sez. 3, n. 25865/2026, Corte di Cassazione — civile, sez. 1, n. 22961/2025, Corte di Cassazione — civile, sez. 3, n. 20187/2025.
 
 ## Fonti con versione
 - art. 1559 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `a8c79ff2df2fee35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1559
@@ -78,11 +79,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. L, n. 17880/2026 (testo integrale) — versione `f8f15a80a30fc32f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17880O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 12272/2026 (testo integrale) — versione `6026fe0ac0d601c4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026312272O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 30511/2025 (testo integrale) — versione `86de0703ea11f841` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025530511O&rows=1&wt=json
-- Corte costituzionale, n. 262/2006 (testo integrale) — versione `cc1:86db43c3ac5c` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/262
-- Corte di Cassazione — civile, sez. 3, n. 25865/2026 (testo integrale) — versione `fb12093ef41e7c82` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325865O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22961/2025 (testo integrale) — versione `a3d677ed7af154cc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025122961O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 33412/2024 (testo integrale) — versione `2ae4740c9c8511c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024333412O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 24343/2025 (testo integrale) — versione `57b3a25a093070d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U24343O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 4524/2022 (testo integrale) — versione `89584f64f2f29dd5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022204524O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24343/2025, pronuncia:Corte di Cassazione — civile|33412/2024, pronuncia:Corte di Cassazione — civile|4524/2022, pronuncia:Corte costituzionale|262/2006, pronuncia:Corte di Cassazione — civile|12272/2026, pronuncia:Corte di Cassazione — civile|22961/2025, pronuncia:Corte di Cassazione — civile|25865/2026

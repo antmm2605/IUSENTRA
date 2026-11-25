@@ -1,6 +1,6 @@
 # Professioni intellettuali
 
-- ID: `ist-cc-professioni-intellettuali` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-professioni-intellettuali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2229 c.c., art. 2230 c.c., art. 2231 c.c., art. 2232 c.c..
@@ -50,11 +50,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il motivo è fondato.È già stato enunciato il principio secondo il quale, nella categoria delleprofessioni intellettuali, solo quelle determinate dalla legge (art. 2229,comma 1, c.c.) sono tipizzate e assoggettate all’iscrizione in albi ed elenchi;all’infuori di queste, vi sono non solo professioni intellettuali caratterizzateper il loro specifico contenuto, ma anche prestazioni di contenutoprofessionale o intellettuale non specificamente caratterizzate, che benpossono essere oggetto di lavoro autonomo; con la conseguenza chep — _Corte di Cassazione — civile, sez. 2, n. 27464/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c.).6.- Con il quarto motivo lamenta violazione e/o la falsaapplicazione degli artt. 2229 c.c., 16, r.d. — _Corte di Cassazione — civile, sez. L, n. 26761/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) la Cassalamenta violazione e/o falsa applicazione dell’art. 2229 cod. civ., art. — _Corte di Cassazione — civile, sez. L, n. 26653/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 30 del 2006 e l'art. 2229 cod. civ. riserverebbero allo Stato l'individuazione dei requisiti e dei titoli per l'esercizio della professione solo in quanto essi siano necessari per detto esercizio; ove tale vincolo non ricorra, essendo le attività in questione di fatto liberamente svolte, non sarebbe precluso al legislatore regionale individuare queste ultime, evidenziando, al fine d — _Corte costituzionale, n. 138/2009_ (passaggio letto nel testo integrale della pronuncia)
 - […] Le associazioni rappresentative di professionisti che non esercitano attività regolamentate o tipiche di professioni disciplinate ai sensi dell'articolo 2229 del codice civile, se in possesso dei requisiti e nel rispetto delle condizioni prescritte dalla legge per il conseguimento della personalità giuridica, possono essere riconosciute dalla regione nel cui àmbito territoriale si esauriscono le relative finalità statutarie»; all'art. — _Corte costituzionale, n. 443/2007_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo si deduce violazione e falsa applicazionedegli artt. 2230 c.c. ss. — _Corte di Cassazione — civile, sez. 2, n. 17643/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1669 c.c., la garanzia per vizi e/o difformitàcostruttive, che il committente avesse fatto valere nei confrontidel professionista intellettuale incaricato della direzione dei lavoriaffidati all’impresa edile, era soggetta, ai sensi degli artt. 2230 e2946 c.c., all’ordinaria prescrizione decennale, periodo nondecorso all’epoca dell’inizio della lite.3.– Avverso la sentenza d’appello hanno proposto separatiricorsi per cassazione, rispettivamente affidati a sette e cinquemotivi, Andrea Maria Morandi e Andrea Banda.Ha resistito avverso entrambi i ricorsi, con separaticontroricorsi, Angelo della Bona, quale — _Corte di Cassazione — civile, sez. 2, n. 16396/2026_ (passaggio letto nel testo integrale della pronuncia)
+- il principio di uguaglianza, in quanto dalla stessa scaturisce per l'imputato che non abbia richiesto ovvero abbia addirittura rifiutato l'assistenza del difensore di ufficio, l'insorgenza di una obbligazione pecuniaria del tutto analoga a quella cui è assoggettato l'imputato che abbia invece stipulato col professionista un contratto a norma dell'art. 2230 del codice civile. — _Corte costituzionale, n. 144/1995_ (passaggio letto nel testo integrale della pronuncia)
+- 8450 del24/3/2023, nel caso di lavoratore autonomo, nella specie meccanico, ciòche rileva al fine del riconoscimento del corrispettivo per il lavoro prestato,è la conclusione del contratto di lavoro autonomo, anche nella formatacita, giacché la nullità prevista dall'art. 2231 c.c. ricorre soltanto quandola prestazione espletata dal professionista rientri tra quelle riservate in viaesclusiva ad una determinata categoria professionale, il cui esercizio siasubordinato per legge all'iscrizione in apposito albo o ad abilitazione. — _Corte di Cassazione — civile, sez. 2, n. 18947/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 26761/2026, Corte di Cassazione — civile, sez. L, n. 26653/2026, Corte di Cassazione — civile, sez. 2, n. 17643/2026, Corte di Cassazione — civile, sez. 2, n. 21232/2026, Corte di Cassazione — civile, sez. 3, n. 17704/2026, Corte di Cassazione — civile, sez. 3, n. 16924/2026.
 
 ## Fonti con versione
 - art. 2229 c.c. (Esercizio delle professioni intellettuali) — testo vigente, aggiornamento archivio n.d., versione `dab473c0155ec96f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2229
@@ -83,11 +84,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 184/2024 (testo integrale) — versione `cc1:c78835047e0f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/184
 - Corte di Cassazione — civile, sez. 2, n. 27464/2026 (testo integrale) — versione `e1514b369f5cc208` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227464O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26761/2026 (testo integrale) — versione `c823646704c2e3e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26761O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26653/2026 (testo integrale) — versione `a94ab8f05fd6e1d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26653O&rows=1&wt=json
 - Corte costituzionale, n. 138/2009 (testo integrale) — versione `cc1:afe999eccf64` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/138
 - Corte costituzionale, n. 443/2007 (testo integrale) — versione `cc1:3425088ed980` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/443
-- Corte di Cassazione — civile, sez. 2, n. 17643/2026 (testo integrale) — versione `a8f4b903340f67e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217643O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 16396/2026 (testo integrale) — versione `83fa25711022106b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216396S&rows=1&wt=json
+- Corte costituzionale, n. 144/1995 (testo integrale) — versione `cc1:b3f1c3a658cb` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/144
+- Corte di Cassazione — civile, sez. 2, n. 18947/2026 (testo integrale) — versione `8f4827cd3555a0c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218947O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|144/1995, pronuncia:Corte di Cassazione — civile|16396/2026, pronuncia:Corte di Cassazione — civile|21232/2026, pronuncia:Corte di Cassazione — civile|17643/2026, pronuncia:Corte di Cassazione — civile|26653/2026, pronuncia:Corte di Cassazione — civile|26761/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18947/2026, pronuncia:Corte di Cassazione — civile|21232/2026

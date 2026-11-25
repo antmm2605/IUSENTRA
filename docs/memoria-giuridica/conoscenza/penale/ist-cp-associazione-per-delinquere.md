@@ -1,7 +1,7 @@
 # Associazione per delinquere
 
-- ID: `ist-cp-associazione-per-delinquere` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-associazione-per-delinquere` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416 c.p..
 
@@ -41,8 +41,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il delitto di cui all’art. 416 cod. pen. sarebbe stato ascritto al ricorrentesulla sola base della ritenuta (e contestata) partecipazione ai reati satellite, cosìdi fatto duplicando semplicemente la contestazione di autoriciclaggio, senzaalcuna verifica del vincolo associativo, del programma criminoso e della strutturaorganizzativa e senza elementi a conforto della militanza di Shengfeng — _Corte di Cassazione — penale, sez. 2, n. 40435/2026_ (passaggio letto nel testo integrale della pronuncia)
-- tutti del foro di Catania - si associa alleconclusioni del codifensore presente e insiste per la declaratoria diinammissibilità o, in subordine, per il rigetto del ricorso del P.m.RITENUTO IN FATTO1.E’ impugnata l’ordinanza adottata dalla Corte di appello di Catania nelgiudizio avente a oggetto il delitto di associazione per delinquere di cui all’art.416 cod. pen. contestato ai ricorrenti in relazione al presunto rilascio fraudolentodi diplomi di maturità da parte di istituti scolastici paritari mediante laproduzione di documentazione ideologicamente falsa attestante percorsiscolastici fittizi, per gli anni scolastici 2013/2014 e 2014/2015).1.1. — _Corte di Cassazione — penale, sez. 5, n. 40365/2026_ (passaggio letto nel testo integrale della pronuncia)
 - o fra il delitto di associazione per delinquere e il concorso di persone nelreato continuato è rappresentato dal carattere dell’accordo criminoso, che, nelconcorso, è occasionale e limitato, in quanto volto alla sola commissione di piùreati ispirati da un medesimo disegno criminoso, mentre, ai fini dellaconfigurabilità della fattispecie di cui all’art. 416 cod. pen., deve essere stabile efinalizzato alla costituzione o al sostegno di una struttura collettiva idonea allarealizzazione di un programma delittuoso indeterminato, condiviso tra i partecipi,con permanenza del vincolo associativo anche dopo la commissione dei singolireati; elementi che possono essere provati anche attraverso la valutazione deireati sc — _Corte di Cassazione — penale, sez. 2, n. 40159/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 74, il quale prevede che «[s]e l'associazione è costituita per commettere i fatti descritti dal comma 5 dell'articolo 73, si applicano il primo e il secondo comma dell'articolo 416 del codice penale». — _Corte costituzionale, n. 138/2024_ (passaggio letto nel testo integrale della pronuncia)
 - pen., dalla contestazione ad alcuni degli imputati del delitto di associazione per delinquere di cui all'art. 416 del codice penale, attribuito al tribunale in composizione collegiale dall'art. — _Corte costituzionale, n. 225/2023_ (passaggio letto nel testo integrale della pronuncia)
@@ -54,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40435/2026, Corte di Cassazione — penale, sez. 5, n. 40365/2026.
 
 ## Fonti con versione
 - art. 416 c.p. (Associazione per delinquere) — testo vigente, aggiornamento archivio n.d., versione `455dd4c61b9de9be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art416
@@ -62,8 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 2, n. 40435/2026 (testo integrale) — versione `728bdf6a7b0a43a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240435S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40365/2026 (testo integrale) — versione `442420b6749c1815` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540365S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 40159/2026 (testo integrale) — versione `ef4d3be0ad4361c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240159S&rows=1&wt=json
 - Corte costituzionale, n. 138/2024 (testo integrale) — versione `cc1:b3a448dc96c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/138
 - Corte costituzionale, n. 225/2023 (testo integrale) — versione `cc1:54cd6d6a9c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/225
@@ -71,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40365/2026, pronuncia:Corte di Cassazione — penale|40435/2026

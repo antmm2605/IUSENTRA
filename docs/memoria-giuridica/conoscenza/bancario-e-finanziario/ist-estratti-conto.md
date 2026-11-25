@@ -1,7 +1,7 @@
 # Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
 
-- ID: `ist-estratti-conto` · materia: bancario e finanziario · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-estratti-conto` · materia: bancario e finanziario · revisione 9 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta ex art. 119, comma 4, TUB; contestazione scritta degli estratti conto.
 
@@ -45,14 +45,14 @@
 - Il terzo motivo è infondato, essendo corretta la sentenza impugnata inquanto conforme all’orientamento, affermato più volte da questa Corte- alquale il collegio intende dare continuità- a tenore del quale, a norma dell’art.1832 cc, la mancata tempestiva contestazione dell'estratto conto da partedel correntista nel termine previsto dall'art. 1832 cod. civ.rendeinoppugnabili gli accrediti e gli addebiti solo sotto il profilo meramentecontabile, e non preclude pertanto la contestazione della validità edell'efficacia dei rapporti obbligatori da cui essi derivino (Cass., n.6514/2007; n. — _Corte di Cassazione — civile, sez. 1, n. 28803/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- fall., art. 119 D.Lgs. n. 385/1993 (T.U.B.), 1175e 1375 c.c., nonché dell’art. — _Corte di Cassazione — civile, sez. 1, n. 28503/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 119 del decreto legislativo 1° settembre 1993, n. 385 (Testo unico delle leggi in materia bancaria e creditizia) stabilisce, al comma 1, che «[n]ei contratti di durata i soggetti indicati nell'art. — _Corte costituzionale, n. 170/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 14,ove sono riportate le contestate movimentazioni contabiliasseritamente estrapolate dall’estratto conto), l’opposta, in ossequioall’art. 1832 c.c. avrebbe dovuto produrre gli estratti del c/c 14373, C.C. — _Corte di Cassazione — civile, sez. 3, n. 24277/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., letto in combinato disposto con gli artt. 1832 e 1422 cod. civ. La natura di norma di interpretazione autentica della disposizione in esame comporterebbe, ad avviso dell'istituto di credito, la infondatezza delle censure di cui all'ordinanza di rimessione. — _Corte costituzionale, n. 78/2012_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «ban_documenti_estratti»
 
 ## Limiti e lacune dichiarate
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28503/2026, Corte costituzionale, n. 78/2012.
 
 ## Fonti con versione
 - art. 119 d.lgs. 385/1993 (TUB) (Comunicazioni periodiche alla clientela) — testo vigente, aggiornamento archivio n.d., versione `056a83c20da6a6a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art119
@@ -69,9 +69,8 @@
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte di Cassazione — civile, sez. 1, n. 28803/2026 (testo integrale) — versione `f8eb62dca3ff4fbd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128803O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28503/2026 (testo integrale) — versione `b948b9ff612947ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128503O&rows=1&wt=json
+- Corte costituzionale, n. 170/2023 (testo integrale) — versione `cc1:be5674b9c9cd` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/170
 - Corte di Cassazione — civile, sez. 3, n. 24277/2026 (testo integrale) — versione `b3c3dc6ca6cab174` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324277O&rows=1&wt=json
-- Corte costituzionale, n. 78/2012 (testo integrale) — versione `cc1:546f2629ef64` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/78
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -82,3 +81,4 @@
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|24277/2026, pronuncia:Corte di Cassazione — civile|28803/2026
 - r7 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28503/2026
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|28503/2026

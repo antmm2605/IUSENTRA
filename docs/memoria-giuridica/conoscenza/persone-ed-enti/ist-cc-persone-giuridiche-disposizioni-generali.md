@@ -1,7 +1,7 @@
 # Persone giuridiche: disposizioni generali
 
-- ID: `ist-cc-persone-giuridiche-disposizioni-generali` · materia: persone ed enti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-persone-giuridiche-disposizioni-generali` · materia: persone ed enti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 11 c.c., art. 13 c.c..
 
@@ -39,17 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ale 23327/2026rilievo del giudice di prime cure secondo il quale poiché il secondo contratto era stato prorogato una sola volta, già prima facie non si poneva alcuna questione circa il numeromassimo di proroghe; f) in ogni caso, nella sequenza contrattuale oggetto di causa, nonera dato riscontrare alcuna violazione dell’art. 11 c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 23327/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 11 c.c. incombinato disposto con gli artt. — _Corte di Cassazione — civile, sez. L, n. 12416/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ex art. 11 cod. civ.). — _Corte costituzionale, n. 512/1988_ (passaggio letto nel testo integrale della pronuncia)
-- per motivazione apparente, apodittica edincomprensibile con specifico riferimento: sub a) alla questione dellapresunta invalidità/inesistenza della domanda dei permessi studioretribuiti (ex art. 13 C.C.N.L. — _Corte di Cassazione — civile, sez. L, n. 17057/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 23327/2026, Corte di Cassazione — civile, sez. L, n. 12416/2026, Corte costituzionale, n. 512/1988, Corte di Cassazione — civile, sez. L, n. 17057/2026.
 
 ## Fonti con versione
 - art. 11 c.c. (Persone giuridiche pubbliche) — testo vigente, aggiornamento archivio n.d., versione `af312a2d4f3bef6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art11
@@ -62,10 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. L, n. 23327/2026 (testo integrale) — versione `919655b50bbc71e5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L23327O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 12416/2026 (testo integrale) — versione `25aafdf235b0e704` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L12416O&rows=1&wt=json
-- Corte costituzionale, n. 512/1988 (testo integrale) — versione `cc1:8b031869a973` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/512
-- Corte di Cassazione — civile, sez. L, n. 17057/2026 (testo integrale) — versione `936a5ab0287e2bba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17057O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|512/1988, pronuncia:Corte di Cassazione — civile|12416/2026, pronuncia:Corte di Cassazione — civile|17057/2026, pronuncia:Corte di Cassazione — civile|23327/2026

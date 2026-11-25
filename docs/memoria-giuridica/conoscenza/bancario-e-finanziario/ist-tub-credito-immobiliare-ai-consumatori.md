@@ -1,6 +1,6 @@
 # Credito immobiliare ai consumatori
 
-- ID: `ist-tub-credito-immobiliare-ai-consumatori` · materia: bancario e finanziario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-tub-credito-immobiliare-ai-consumatori` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120-quinquies d.lgs. 385/1993 (TUB), art. 120-sexies d.lgs. 385/1993 (TUB), art. 120-septies d.lgs. 385/1993 (TUB), art. 120-octies d.lgs. 385/1993 (TUB).
@@ -14,7 +14,7 @@
 - Nel presente capo, l'espressione: a) « Codice del consumo » indica il decreto legislativo 6 settembre 2005, n. 206 ; b) «consumatore» indica una persona fisica che agisce per scopi estranei all'attività imprenditoriale, commerciale, artigianale o professionale eventualmente svolta; c) «contratto di credito» indica un contratto di credito con cui un finanziatore concede o si impegna a concedere a un consumatore un credito sotto forma di dilazione di pagamento, di prestito o di altra facilitazione finanziaria, quando il credito è garantito da un'ipoteca sul diritto di proprietà o su altro diritto reale avente a oggetto beni immobili residenziali o è finalizzato all'acquisto o alla conservazione del diritto di proprietà su un terreno o su un immobile edificato o progettato; d) «costo totale del credito» indica gli interessi e tutti gli altri costi, incluse le commissioni, le imposte e le al — _art. 120-quinquies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel costo totale del credito sono inclusi anche i costi relativi a servizi accessori connessi con il contratto di credito, compresi i premi assicurativi, se la conclusione di un contratto avente ad oggetto tali servizi è un requisito per ottenere il credito, o per ottenerlo alle condizioni offerte. — _art. 120-quinquies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono inoltre inclusi i costi della valutazione dei beni se essa è necessaria per ottenere il credito. — _art. 120-quinquies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Il finanziatore e l'intermediario del credito, nell'ambito delle attività disciplinate dal presente capo: a) si comportano con diligenza, correttezza, e trasparenza, tenendo conto dei diritti e degli interessi dei consumatori; b) basano la propria attività sulle informazioni rilevanti riguardanti la situazione del consumatore, su ogni bisogno particolare che questi ha comunicato, su ipotesi ragionevoli con riguardo ai rischi cui è esposta la situazione del consumatore per la durata del contratto di credito. 70. — _art. 120-septies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il finanziatore e l'intermediario del credito, nell'ambito delle attività disciplinate dal presente capo: a) si comportano con diligenza, correttezza, e trasparenza, tenendo conto dei diritti e degli interessi dei consumatori; b) basano la propria attività sulle informazioni rilevanti riguardanti la situazione del consumatore, su ogni bisogno particolare che questi ha comunicato, su ipotesi ragionevoli con riguardo ai rischi cui è esposta la situazione del consumatore per la durata del contratto di credito. — _art. 120-septies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Fermo restando quanto previsto dalla parte II, titolo III, del Codice del consumo , gli annunci pubblicitari relativi a contratti di credito sono effettuati in forma corretta, chiara e non ingannevole. — _art. 120-octies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

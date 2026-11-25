@@ -1,6 +1,6 @@
 # Delitti contro l'ambiente
 
-- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 452-bis c.p., art. 452-bis.1 c.p., art. 452-ter c.p., art. 452-quater c.p..
@@ -44,10 +44,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - coop.Agricola), da sostanze prive di tracciabilità, contenenti, fra l’altro, residui (solidi)dell’attività di frantoio.All’indagato è altresì contestato l’articolo 452-bis cod. pen., ossia il delitto diinquinamento ambientale, commesso – nella prospettazione dell’organoinquirente - mediante sversamento terreno e nei corsi d’acqua (fosso Pratacci efiume Esino, di cui il primo è affluente) del digestato, in quantità e con modalitàtali da cagionare un deterioramento significativo e misurabile delle matriciambientali, consistente — _Corte di Cassazione — penale, sez. 3, n. 38764/2026_ (passaggio letto nel testo integrale della pronuncia)
 - All’indagato è altresì contestato l’articolo 452-bis cod. pen., ossia ildelitto di inquinamento ambientale, commesso – nella prospettazione dell’organoinquirente - mediante sversamento sul terreno e nei corsi d’acqua (fosso Prataccie fiume Esino, di cui il primo è affluente) del digestato, in quantità e conmodalità tali da cagionare un deterioramento significativo e misurabile dellematrici ambientali, consist — _Corte di Cassazione — penale, sez. 3, n. 38765/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In secondo luogo, ad avviso del rimettente, si potrebbe far riferimento all'art. 452-ter cod. pen., che prevede anch'esso un delitto aggravato dall'evento: la morte o le lesioni come conseguenza dell'inquinamento ambientale. — _Corte costituzionale, n. 120/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Tra le plurime imputazioni contestate figurano il delitto di disastro ambientale aggravato previsto dall'art. 452-quater c.p. e gli illeciti amministrativi ai sensi del d.lgs. — _Corte di Cassazione — penale, sez. 3, n. 22855/2026_ (passaggio letto nel testo integrale della pronuncia)
 - decadimento dello stato o della qualità degli stessi, in 4misura tale da diminuirne in modo apprezzabile il valore, chiarendo, peraltro, che non assume rilievo l'eventuale reversibilità del fenomeno inquinante, se non come uno degli elementi di distinzione tra il delitto in esame e quello, più severamente punito, del disastro ambientale di cui all'art. 452-quater cod. pen. (Sez. — _Corte di Cassazione — penale, sez. 3, n. 17576/2026_ (passaggio letto nel testo integrale della pronuncia)
 - lterazione dell'equilibrio di un ecosistema la cui eliminazione risulti particolarmente onerosa e conseguibile solo con provvedimenti eccezionali; 3) l'offesa alla pubblica incolumità in ragione della rilevanza del fatto per l'estensione della compromissione o dei suoi effetti lesivi ovvero per il numero delle persone offese o esposte a pericolo» (art. 452-quater cod. pen.). — _Corte costituzionale, n. 5/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 300») e relativo a plurime ipotesi di reato, tra cui il delitto di disastro ambientale aggravato previsto dall'art. 452-quater del codice penale; - che il 5 gennaio 2023 è stato emanato il d.l. — _Corte costituzionale, n. 38/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 120/2026, Corte di Cassazione — penale, sez. 3, n. 25902/2025, Corte costituzionale, n. 113/2024.
 
 ## Fonti con versione
 - art. 452-bis c.p. (Inquinamento ambientale) — testo vigente, aggiornamento archivio n.d., versione `e8f9ec6d12bf58ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art452bis
@@ -79,10 +80,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 3, n. 38764/2026 (testo integrale) — versione `6918cd7c45686b49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338764S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 38765/2026 (testo integrale) — versione `cd912d734bda26af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338765S&rows=1&wt=json
-- Corte costituzionale, n. 120/2026 (testo integrale) — versione `cc1:537990e55adb` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/120
 - Corte di Cassazione — penale, sez. 3, n. 22855/2026 (testo integrale) — versione `ddef3fca2eafbaa9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026322855S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 17576/2026 (testo integrale) — versione `b0af8c00fde3e60b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026317576S&rows=1&wt=json
 - Corte costituzionale, n. 5/2026 (testo integrale) — versione `cc1:42568ec492e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/5
+- Corte costituzionale, n. 38/2025 (testo integrale) — versione `cc1:1ee84822c94c` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/38
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte costituzionale|120/2026

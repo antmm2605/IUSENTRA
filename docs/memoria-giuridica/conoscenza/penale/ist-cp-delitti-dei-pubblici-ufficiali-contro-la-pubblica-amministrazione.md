@@ -1,6 +1,6 @@
 # Delitti dei pubblici ufficiali contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p., art. 314-bis c.p., art. 316 c.p., art. 316-bis c.p..
@@ -12,7 +12,7 @@
 
 ## Presupposti
 - Il pubblico ufficiale o l'incaricato di un pubblico servizio, che, avendo per ragione del suo ufficio o servizio il possesso o comunque la disponibilità di denaro o di altra cosa mobile altrui, se ne appropria, è punito con la reclusione da quattro anni a dieci anni e sei mesi. — _art. 314 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si applica la pena della reclusione da sei mesi a tre anni quando il colpevole ha agisto al solo scopo di fare uso momentaneo della cosa, e questa, dopo l'uso momentaneo, è stata immediatamente restituita. 281. — _art. 314 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si applica la pena della reclusione da sei mesi a tre anni quando il colpevole ha agisto al solo scopo di fare uso momentaneo della cosa, e questa, dopo l'uso momentaneo, è stata immediatamente restituita. — _art. 314 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Fuori dei casi previsti dall'articolo 314, il pubblico ufficiale o l'incaricato di un pubblico servizio, che, avendo per ragione del suo ufficio o servizio il possesso o comunque la disponibilità di denaro o di altra cosa mobile altrui, li destina ad un uso diverso da quello previsto da specifiche disposizioni di legge o da atti aventi forza di legge dai quali non residuano margini di discrezionalità e intenzionalmente procura a sé o ad altri un ingiusto vantaggio patrimoniale o ad altri un danno ingiusto, è punito con la reclusione da sei mesi a tre anni. La pena è della reclusione da sei mesi a quattro anni quando il fatto offende gli interessi finanziari dell'Unione europea e l'ingiusto vantaggio patrimoniale o il danno ingiusto sono superiori ad euro 100.000. — _art. 314-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il pubblico ufficiale o l'incaricato di un pubblico servzio, il quale, nell'esercizio delle funzioni o del servizio, giovandosi dell'errore altrui, riceve o ritiene indebitamente, per sé o per un terzo, denaro od altra utilità, è punito con la reclusione da sei mesi a tre anni. La pena è della reclusione da sei mesi a quattro anni quando il fatto offende gli interessi finanziari dell'Unione europea e il danno o il profitto sono superiori a euro 100.000. — _art. 316 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, estraneo alla pubblica amministrazione, avendo ottenuto dallo Stato o da altro ente pubblico o dalle Comunità europee contributi, sovvenzioni , finanziamenti, mutui agevolati o altre erogazioni dello stesso tipo, comunque denominate, destinati alla realizzazione di una o più finalità, non li destina alle finalità previste , è punito con la reclusione da sei mesi a quattro anni. — _art. 316-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -27,7 +27,7 @@
 - Tale richiesta deve essere redatta in forma scritta ed il termine di trenta giorni decorrere dalla ricezione della richiesta stessa . — _art. 328 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Con la sentenza di condanna per i reati previsti dagli articoli 314, 317, 318, 319, 319-ter, 319-quater, 320, 321 e 322-bis, è sempre ordinato il pagamento di una somma equivalente al prezzo o al profitto del reato a titolo di riparazione pecuniaria in favore dell'amministrazione lesa dalla condotta del pubblico ufficiale o dell'incaricato di un pubblico servizio, restando impregiudicato il diritto al risarcimento del danno. 399. — _art. 322-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Con la sentenza di condanna per i reati previsti dagli articoli 314, 317, 318, 319, 319-ter, 319-quater, 320, 321 e 322-bis, è sempre ordinato il pagamento di una somma equivalente al prezzo o al profitto del reato a titolo di riparazione pecuniaria in favore dell'amministrazione lesa dalla condotta del pubblico ufficiale o dell'incaricato di un pubblico servizio, restando impregiudicato il diritto al risarcimento del danno. — _art. 322-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -47,8 +47,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - In via preliminare, si osserva come, nel caso di specie, non possa porsialcun problema in punto di prevedibilità e attuazione del contraddittorio, attesoche, da un lato, la contestazione originaria indicava gli elementi costitutivi anchedella distinta figura delittuosa di cui all’art. 314 cod. pen. e, dall’altro, la diversaqualificazione giuridica è stata sollecitata dal Pubblico Ministero con i motivi diimpugnazione e così eliminando alla radice il rischio di compressione olimitazione del diritto al contraddittorio, anche alla luce del principio affermato daCorte EDU 11 dicembre 2007, Drassich c. — _Corte di Cassazione — penale, sez. 2, n. 39530/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.), per avere concordato l'emissione del decreto di espulsione di Osama Almasri ed il successivo trasferimento in Libia mediante un volo della Compagnia Aeronautica Italiana (CAI) spa; nonché - con riferimento ai soli Ministro Piantedosi e sottosegretario Mantovano - peculato (art. 314 cod. pen.), per la distrazione dell'aereo dall'utilizzo cui era destinato e l'appropriazione del carburante necessario per il volo di rimpatrio di Osama Almasri; - che il 5 agosto 2025 il Collegio ha formulato alla Camera dei deputati richiesta di autorizzazione a procedere nei confronti delle persone sottoposte a indagine ai sensi dell'art. — _Corte costituzionale, n. 190/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.), per avere concordato l'emissione del decreto di espulsione di Osama Almasri ed il successivo trasferimento in Libia mediante un volo della Compagnia Aeronautica Italiana spa; e di peculato (art. 314 cod. pen.), per la distrazione dell'aereo dall'utilizzo cui era destinato e l'appropriazione del carburante necessario per il volo di rimpatrio di Osama Almasri; che il 5 agosto 2025 il Collegio per i reati ministeriali ha richiesto alla Camera dei deputati l'autorizzazione a procedere, ai sensi dell'art. — _Corte costituzionale, n. 122/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 10, comma 1, lettere a), b) e c), dello stesso decreto legislativo, deve essere applicata nel giudizio a quo, relativo a un provvedimento di sospensione dalla carica di un sindaco condannato in primo grado per il delitto di peculato di cui all'art. 314 cod. pen., compreso nell'elenco di cui al citato art. — _Corte costituzionale, n. 230/2021_ (passaggio letto nel testo integrale della pronuncia)
 - tononché della presunta inutilità dell’autocarro, viceversa giustificata dallaprospettiva di ampliamento dell’area cargo, poi non realizzata.Al più, in presenza di un interesse privato concorrente sovrapponibileall’interesse pubblico sincrono e sovrapponibile, i fatti potrebbero essere sussuntinel reato di abuso e, allo stato, nel reato di cui all’art. 314-bis cod. pen.Motivo n. — _Corte di Cassazione — penale, sez. 6, n. 39080/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ione deldenaro pubblico al soddisfacimento degli interessi privati dell'agente e a quelli, concomitanti,istituzionali dell'ente avrebbe dovuto inquadrarsi nell’abuso d'ufficio prima dell'abrogazionedella relativa norma incriminatrice; quindi, anche al fine di delimitare l’area applicativa delreato di indebita distrazione di danaro o cose mobili ex art. 314-bis cod. pen., ha ribadito chesolo le c.d. — _Corte di Cassazione — penale, sez. 6, n. 19923/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 314 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 230/2021, Corte di Cassazione — penale, sez. 2, n. 14982/2026, Corte di Cassazione — penale, sez. 1, n. 36327/2026, Corte di Cassazione — penale, sez. 2, n. 9843/2026, Corte di Cassazione — penale, sez. 6, n. 37743/2026, Corte di Cassazione — penale, sez. 7, n. 37024/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 433/1998, Corte costituzionale, n. 232/2021.
 
 ## Fonti con versione
@@ -94,8 +96,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 2, n. 39530/2026 (testo integrale) — versione `2188640f0fa3175b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239530S&rows=1&wt=json
 - Corte costituzionale, n. 190/2026 (testo integrale) — versione `cc1:b6b03eccd47c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/190
 - Corte costituzionale, n. 122/2026 (testo integrale) — versione `cc1:60deb089a9a4` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/122
-- Corte costituzionale, n. 230/2021 (testo integrale) — versione `cc1:63cd0f2031ec` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/230
 - Corte di Cassazione — penale, sez. 6, n. 39080/2026 (testo integrale) — versione `b2ebec3c2cc1d40a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639080S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 19923/2026 (testo integrale) — versione `3e3db585fd92164f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026619923S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|19923/2026, pronuncia:Corte costituzionale|230/2021
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

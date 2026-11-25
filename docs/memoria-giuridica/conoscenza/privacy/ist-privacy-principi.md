@@ -1,6 +1,6 @@
 # Principi
 
-- ID: `ist-privacy-principi` · materia: privacy · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-privacy-principi` · materia: privacy · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-ter d.lgs. 196/2003, art. 2-quater d.lgs. 196/2003, art. 2-quinquies d.lgs. 196/2003, art. 2-sexies d.lgs. 196/2003.
@@ -43,7 +43,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 83 del Regolamento Ue 2016/679, dell’art. 2-ter, commi 1 e 3 deld.lgs. 196/2003, in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 15626/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, lettera b) del Regolamento, richiamato dall’art. 2-ter d.lgs. n. 196/2003, nel testo vigente all’epoca in cui si è verificata la vicendache ha condotto all’irrogazione della sanzione, vale a dire prima dellamodifica intervenuta con d.l. — _Corte di Cassazione — civile, sez. 2, n. 15625/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 679/2016, nonché dell’art. 2 ter e sexies del d.lgs. n.196/2003 (Codice in materia di protezione di dati personali); ii) in assenza di preventivo consenso e, pertanto, illegittimamente, non rientrando le operazioni di trattamento oggetto di causa nel novero di quelle “necessarie” alla cura del paziente, ai sensi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 6067/2025_ (passaggio letto nel testo integrale della pronuncia)
 - ia).Il motivo è infondato.Il trattamento oggetto di causa risulta essere avvenuto da parte dell’INPSper l'esecuzione di un compito svolto nel pubblico interesse o connessoall'esercizio di pubblici poteri di cui era investito il titolare del trattamento.In proposito, il Garante ha inquadrato il suddetto interesse pubblico nellaprevisione di cui all’art. 2-sexies, comma 2, lettere l) e m) d.lgs. n.196/2003, riguardanti, rispettivamente, le «attività di controllo eispettive» e quelle di «concessione, liquidazione, modifica e revoca dibenefici economici, agevolazioni, elargizioni, altri emolumenti eabilitazioni».L’acquisizione finalizzata all’esecuzione dei controlli di secondo livello hariguardato i dati anagrafici di deputati e amministratori region — _Corte di Cassazione — civile, sez. 2, n. 15625/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 5, 9, 14 e 35 del Regolamento(UE) 2016/679 e dell’art. 2 sexies del d.lgs. n.196/2003 (Codice in materia di protezione di dati personali); aveva, pertanto, ordinato all’Azienda Sanitaria Friuli Centrale di procedere, entro novanta giorni dalla notifica del provvedimento, alla cancellazione dei dati risultati dall’elaborazione delle informazioni presenti nelle banche dati aziendali e di pagare la sanzione amministrativa di euro 55.0 — _Corte di Cassazione — civile, sez. 1, n. 6067/2025_ (passaggio letto nel testo integrale della pronuncia)
@@ -55,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 15625/2026.
 
 ## Fonti con versione
 - art. 2-ter d.lgs. 196/2003 (Base giuridica per il trattamento di dati personali effettuato per l'esecuzione di un compito di interesse pubblico o connesso all'esercizio di pubblici poteri) — testo vigente, aggiornamento archivio 21/11/2026, versione `9d7a7e425237b799` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2ter
@@ -69,10 +69,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 140-bis d.lgs. 196/2003 (Forme alternative di tutela) — testo vigente, aggiornamento archivio 21/11/2026, versione `f7e80cf5e516308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art140bis
 - Corte di Cassazione — civile, sez. 2, n. 15626/2026 (testo integrale) — versione `62fe34b747aa38cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215626S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 15625/2026 (testo integrale) — versione `b7f64dcfebf8051c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215625S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 6067/2025 (testo integrale) — versione `b5649ecbefd3c19e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025106067O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 15625/2026 (testo integrale) — versione `b7f64dcfebf8051c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215625S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 34152/2024 (testo integrale) — versione `cb1f3cb74d31be52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024334152O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15625/2026, pronuncia:Corte di Cassazione — civile|15626/2026, pronuncia:Corte di Cassazione — civile|34152/2024, pronuncia:Corte di Cassazione — civile|6067/2025
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

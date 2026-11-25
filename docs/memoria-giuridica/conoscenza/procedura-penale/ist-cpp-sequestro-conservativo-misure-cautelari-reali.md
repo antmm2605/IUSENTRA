@@ -1,6 +1,6 @@
 # Sequestro conservativo (misure cautelari reali)
 
-- ID: `ist-cpp-sequestro-conservativo-misure-cautelari-reali` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-sequestro-conservativo-misure-cautelari-reali` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316 c.p.p., art. 317 c.p.p., art. 318 c.p.p., art. 319 c.p.p..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il quinto motivo di ricorso lamenta violazione di legge quanto agli artt. 316 e 323 cod. proc. pen. e vizio di motivazione contestando l'assenza dei presupposti per la conversione del sequestro preventivo in sequestro conservativo, non avendo chiarito se manchino ab origine garanzie patrimoniali ovvero se vi sia rischio di dispersione, condizioni ineludibili per la conversione disposta. — _Corte di Cassazione — penale, sez. 5, n. 38856/2026_ (passaggio letto nel testo integrale della pronuncia)
-- violazione degli artt. 316 cod. proc. pen. con riferimento all’art. — _Corte di Cassazione — penale, sez. 2, n. 34266/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il sequestro conservativo può essere imposto dal giudice del merito suun bene, ai sensi dell'art. 316 cod. proc. pen., «se vi è fondata ragione diritenere che manchino o si disperdano le garanzie per il pagamento della penapecuniaria, delle spese di procedimento e di ogni altra somma dovuta all'erariodello Stato».La riforma introdotta con il d.lgs. — _Corte di Cassazione — penale, sez. 1, n. 31544/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 e 24 della Costituzione; che il rimettente premette che il pubblico ministero, a seguito del rigetto di un'istanza di sequestro conservativo dei beni mobili e immobili di due imputati, presentata ai sensi degli artt. 316 e seguenti cod. proc. pen., aveva proposto appello contro tale provvedimento, eccependo in subordine, ove il tribunale avesse ritenuto inammissibile il gravame, l'illegittimità costituzionale dell'art. — _Corte costituzionale, n. 426/1998_ (passaggio letto nel testo integrale della pronuncia)
 - 316"), poiché per la conversione del sequestro preventivo in conservativo è prevista l'emissione da parte del giudice di un nuovo provvedimento, valutati i presupposti di cui all'art. 316 cod. proc. pen; che la non trascrivibilità precluderebbe al sequestro preventivo il raggiungimento dello scopo per il quale è previsto dalla legge (evitare che la disponibilità di una cosa pertinente al reato aggravi o protragga le conseguenze del reato o agevoli la commissione di altri reati), poiché la semplice esecuzione nelle forme previste per il sequestro — _Corte costituzionale, n. 48/1998_ (passaggio letto nel testo integrale della pronuncia)
 - l'anno 1992; Visto l'atto di intervento del Presidente del Consiglio dei ministri; Udito nella camera di consiglio del 1° aprile 1992 il Giudice relatore Francesco Paolo Casavola; Ritenuto che nel corso di un procedimento penale disciplinato dalla normativa vigente anteriormente al nuovo codice, il Tribunale di Milano aveva concesso, ai sensi dell'art. 316 del codice di procedura penale, il sequestro conservativo sugli immobili degli imputati e che, decidendo sulla richiesta di riesame, il Tribunale della Libertà, dichiarata inammissibile tale misura - non essendo previsto il citato art. — _Corte costituzionale, n. 214/1992_ (passaggio letto nel testo integrale della pronuncia)
+- riserva in via esclusiva al PubblicoMinistero la legittimazione a richiedere il sequestro conservativo, mentre ilsuccessivo art. 317 cod. proc. pen. disciplina il procedimento da seguire. — _Corte di Cassazione — penale, sez. 4, n. 16221/2026_ (passaggio letto nel testo integrale della pronuncia)
+- (per prevenire aggravamento conseguenze reato);c) sequestro penale conservativo (art.317 c.p.p.), sequestro penaleprobatorio (art.253 c.p.p.); d) sequestro amministrativo, d.P.R. — _Corte di Cassazione — civile, sez. U, n. 11417/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'individuazione specifica dei beni da apprendere può concretamente essere demandata alla fase esecutiva (che è qui affidata, ai sensi dell'art. 317, comma 3, cod. proc. pen., all'ufficiale giudiziario), dovendo il provvedimento impositivo limitarsi a determinare, anche solo in termini approssimativi, sulla base di dati oggettivi, il quantum del credito risarcitorio da garantire (Sez. — _Corte di Cassazione — penale, sez. 5, n. 24904/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 38856/2026, Corte di Cassazione — penale, sez. 2, n. 34266/2026, Corte costituzionale, n. 426/1998, Corte costituzionale, n. 63/1972, Corte di Cassazione — penale, sez. 6, n. 22099/2026, Corte costituzionale, n. 429/1998.
 
 ## Fonti con versione
 - art. 316 c.p.p. (Presupposti ed effetti del provvedimento) — testo vigente, aggiornamento archivio n.d., versione `6dbc48ac114a88c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art316
@@ -64,12 +65,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 319 c.p.p. (Offerta di cauzione) — testo vigente, aggiornamento archivio n.d., versione `1fa60873b35d9771` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art319
 - art. 320 c.p.p. (Esecuzione sui beni sequestrati) — testo vigente, aggiornamento archivio n.d., versione `ea95de6ee3dc6ada` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art320
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- Corte di Cassazione — penale, sez. 5, n. 38856/2026 (testo integrale) — versione `8c7dbe7d26210a27` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538856S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 34266/2026 (testo integrale) — versione `c3577dc29881af0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234266S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 31544/2026 (testo integrale) — versione `c7e25a411dc6dee6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026131544S&rows=1&wt=json
-- Corte costituzionale, n. 426/1998 (testo integrale) — versione `cc1:751f9f5f70e7` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/426
 - Corte costituzionale, n. 48/1998 (testo integrale) — versione `cc1:52c6c6f45906` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/48
 - Corte costituzionale, n. 214/1992 (testo integrale) — versione `cc1:6d90010707db` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/214
+- Corte di Cassazione — penale, sez. 4, n. 16221/2026 (testo integrale) — versione `39c7867fa65b5b8e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026416221S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 11417/2026 (testo integrale) — versione `11a0e38af9317e02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U11417S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 24904/2025 (testo integrale) — versione `e62efae0ec17e1b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025524904S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — penale|16221/2026, pronuncia:Corte di Cassazione — penale|24904/2025, pronuncia:Corte costituzionale|426/1998, pronuncia:Corte di Cassazione — penale|34266/2026, pronuncia:Corte di Cassazione — penale|38856/2026

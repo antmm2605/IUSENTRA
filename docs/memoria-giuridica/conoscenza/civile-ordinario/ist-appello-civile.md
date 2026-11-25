@@ -1,6 +1,6 @@
 # Atto di appello civile
 
-- ID: `ist-appello-civile` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-appello-civile` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in appello con motivi specifici per capo.
@@ -30,7 +30,7 @@
 - L'appello si propone con citazione motivata in modo chiaro, sintetico e specifico: per ciascun motivo, a pena di inammissibilità, va individuato il capo impugnato con le censure in fatto e le violazioni di legge. — _art. 342 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- È inappellabile la sentenza che il giudice ha pronunciato secondo equità a norma dell'art. 114. Le sentenze del giudice di pace pronunciate secondo equità a norma dell'articolo 113, secondo comma, sono appellabili esclusivamente per violazione delle norme sul procedimento, per violazione di norme costituzionali o comunitarie ovvero dei principi regolatori della materia. 117. — _art. 339 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- È inappellabile la sentenza che il giudice ha pronunciato secondo equità a norma dell'art. 114. Le sentenze del giudice di pace pronunciate secondo equità a norma dell'articolo 113, secondo comma, sono appellabili esclusivamente per violazione delle norme sul procedimento, per violazione di norme costituzionali o comunitarie ovvero dei principi regolatori della materia. — _art. 339 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Appello civile: non sono ammessi nuovi mezzi di prova né nuovi documenti, salvo che la parte dimostri di non averli potuti proporre o produrre in primo grado per causa a lei non imputabile. — _art. 345 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -45,18 +45,19 @@
 - e diVenezia quale foro erariale.L’appellante aderì all’eccezione e il Tribunale di Padova dichiarò la propriaincompetenza, rimettendo la causa al Tribunale di Venezia.Quest’ultimo, reputandosi a sua volta incompetente, ha sollevato d’ufficioconflitto di competenza davanti a questa Corte, ritenendo che lacompetenza andasse individuata ai sensi dell’art. 341 c.p.c., a mente delquale l’appello era da attribuirsi al tribunale nella cui circoscrizione avevasede il giudice che aveva pronunciato la sentenza, e non ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ex art. 341 c.p.c.).8. — _Corte di Cassazione — civile, sez. 3, n. 29409/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., laviolazione dell’art. 342 cod. proc. civ., censurando lasentenza impugnata per avere ritenuto ammissibilel’appello proposto dalla società.Sostiene, in sintesi, che l’appello non avrebbe individuatoin modo specifico i capi della decisione di primo gradocensurati e non avrebbe contrapposto alle ragioni postedal Tribunale a fondamento della decisione una criticaidonea a dimostrarne l’erronei — _Corte di Cassazione — civile, sez. L, n. 29270/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per violazione o falsa applicazione dell'art.339 c.p.c. Si sostiene che la Almanura, nell'atto di opposizione adecreto ingiuntivo, avesse rimesso al giudice la determinazione delquantum in via equitativa, con conseguente inappellabilità sulpunto della sentenza di primo grado e inammissibilità del motivod'appello relativo alla quantificazione del credito. — _Corte di Cassazione — civile, sez. 2, n. 29542/2026_ (passaggio letto nel testo integrale della pronuncia)
-- che con riferimento a detta ipotesi prevale sul dispostodell’art. 339 cod. proc. civ..4. — _Corte di Cassazione — civile, sez. 3, n. 28046/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ò la propria competenza ratione lociin favore del Giudice di pace di Patti;avverso tale pronuncia dispiegò appello la compagnia assicuratrice,contestando, in via preliminare, la dichiarata competenza;la decisione in epigrafe ha dichiarato l’inammissibilità dell’appello;per quanto ancora d’interesse, il Tribunale di Patti, premesso cheai sensi dell’art. 339 cod. proc. civ. le sentenze del Giudice di pacepronunciate secondo equità sono appellabili solo «per violazione dellenorme sul procedimento, per violazione di norme costituzionali ocomunitarie ovvero dei princìpi regolatori della materia» ha ritenutoche «nessuno dei motivi di appello articolati dalla Zurich può essereinquadrato nelle ipotesi previste dalla dispos — _Corte di Cassazione — civile, sez. 3, n. 24562/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 339, terzo comma, del codice di procedura civile, promosso dal Tribunale ordinario di Napoli, in composizione monocratica, nel procedimento vertente tra C. — _Corte costituzionale, n. 304/2012_ (passaggio letto nel testo integrale della pronuncia)
+- della legge tutela i soggetti più deboli, la previsione di un grado in più di giudizio di merito non lede, di per sé, gli interessi di questi, i quali, ricorrendone le condizioni, possono avvalersi del gratuito patrocinio; che, inoltre, le sentenze del giudice di pace pronunciate secondo equità, per effetto della sostituzione del terzo comma dell'art. 339 cod. proc. civ. disposta dall'art. — _Corte costituzionale, n. 139/2008_ (passaggio letto nel testo integrale della pronuncia)
+- B) si evidenzia anche il mancato rispetto del termine dicui agli artt. 325, 326 e 327 c.p.c.Infatti, ove anche si voglia sostenere che sia applicabile il terminelungo di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28413/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ata di pubblicazione della sentenzae quella della notificazione del ricorso per cassazione (qualeemerge dalla relata di notificazione dello stesso) assicuracomunque lo scopo, cui tende la norma citata, di consentire algiudice dell’impugnazione, sin dal momento del deposito delricorso, di accertarne la tempestività in relazione al termine di cuiall’art. 325, comma 2°, c.p.c. (Cass. — _Corte di Cassazione — civile, sez. 1, n. 28268/2026_ (passaggio letto nel testo integrale della pronuncia)
+- che la sentenza impugnata è stata notificata, ma non ha prodotto lacopia della stessa munita delle relazioni di notificazione, in tal modoimpedendo alla Corte la verifica della tempestività dell’impugnazione.Il termine di 60 giorni previsto dall’art. 325 c.p.c., in tale ipotesi, vaconteggiato a decorrere dalla data di pubblicazione della decisioneimpugnata, che nella specie è avvenuta il 26.2.2024. — _Corte di Cassazione — civile, sez. 2, n. 28276/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «civ_appello»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. L, n. 29270/2026, Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte di Cassazione — civile, sez. 3, n. 28046/2026, Corte costituzionale, n. 93/2018, Corte costituzionale, n. 74/2005.
 
 ## Fonti con versione
 - art. 339 c.p.c. (Appellabilità delle sentenze) — testo vigente, aggiornamento archivio n.d., versione `0d89355652eae1fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art339
@@ -75,12 +76,12 @@
 - art. 341 c.p.c. (Giudice dell'appello) — testo vigente, aggiornamento archivio n.d., versione `d3a70ba21106f7a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art341
 - Corte di Cassazione — civile, sez. 3, n. 29405/2026 (testo integrale) — versione `7ca0c6068636064d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329405O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29409/2026 (testo integrale) — versione `073a2915e3e9b677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329409O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29270/2026 (testo integrale) — versione `6e639f8dfa9c0645` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29270O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29542/2026 (testo integrale) — versione `bbaa788af3f198dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229542O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28046/2026 (testo integrale) — versione `555078b9b80b78f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328046O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 24562/2026 (testo integrale) — versione `ee50fe2fef91c31b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324562O&rows=1&wt=json
 - Corte costituzionale, n. 304/2012 (testo integrale) — versione `cc1:4c02f1e01a94` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/304
+- Corte costituzionale, n. 139/2008 (testo integrale) — versione `cc1:326439f95523` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/139
+- Corte di Cassazione — civile, sez. 2, n. 28413/2026 (testo integrale) — versione `def30439bbd8966a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228413O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28268/2026 (testo integrale) — versione `3538f83c3f829d64` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128268O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 28276/2026 (testo integrale) — versione `557bf2017798c6d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228276O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +91,5 @@
 - r5 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|304/2012, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|28046/2026, pronuncia:Corte di Cassazione — civile|28409/2026, pronuncia:Corte di Cassazione — civile|29270/2026, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pr
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026, pronuncia:Corte di Cassazione — civile|28046/2026, pronuncia:Corte di Cassazione — civile|29270/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29542/2026
+- r9 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

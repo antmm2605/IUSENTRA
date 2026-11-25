@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio: disposizioni comuni ai capi precedenti
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.p..
 
@@ -40,12 +40,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- inosservanza o erronea applicazione dell’art. 649 cod. pen.: era statoviolato il principio del ne bis in idem sostanziale, posto che Santoro era stato trattoa giudizio avanti l’autorità giudiziaria vicentina ed il processo si era concluso consentenza n. — _Corte di Cassazione — penale, sez. 2, n. 38059/2026_ (passaggio letto nel testo integrale della pronuncia)
 - relazione alla mancata valutazione dell’atto diremissione della querela prodotto in sede di appello, atteso che talemanifestazione di volontà da parte della persona offesa non risulta produttiva dialcun effetto giuridico con riguardo al regime di procedibilità dei reati contestatiin rubrica all’imputato;considerato, invero, che il terzo comma dell’art. 649 cod. pen., secondo ilquale «le disposizioni di questo articolo non si applicano ai delitti preveduti dagliarticoli 628, 629 e 630 e ad ogni altro delitto contro il patrimonio che siacommesso con violenza alle persone», introduce una deroga alla causa dipunibilità ed al regime di procedibilità a querela di parte previsti dai primi duecommi del medesimo artic — _Corte di Cassazione — penale, sez. 7, n. 37591/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sotto altro profilo si deduce la violazione dell'art. 649 cod. pen.; i fatti per cui si procede sarebbero stati già giudicati in separato procedimento conclusosi con sentenza di condanna n. — _Corte di Cassazione — penale, sez. 6, n. 32864/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 649, terzo comma, del codice penale, promosso dalla Corte d'appello di Torino, sezione quarta penale, nel procedimento penale a carico di A. — _Corte costituzionale, n. 162/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 120 del 2023) e per entrambe non trova applicazione la causa di non punibilità di cui all'art. 649 cod. pen. Per quanto attiene alla disciplina processuale, da un lato, è previsto l'arresto facoltativo in flagranza di reato per entrambi i reati (art. — _Corte costituzionale, n. 44/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 649 del codice penale, promosso dal Tribunale ordinario di Napoli, nona sezione penale, nel procedimento penale a carico di A. — _Corte costituzionale, n. 63/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 38059/2026, Corte di Cassazione — penale, sez. 6, n. 32864/2026, Corte costituzionale, n. 162/2026, Corte costituzionale, n. 63/2025.
 
 ## Fonti con versione
 - art. 649 c.p. (Non punibilità e querela della persona offesa, per fatti commessi a danno di congiunti) — testo vigente, aggiornamento archivio n.d., versione `9f964e7aeeae9bf9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art649
@@ -63,12 +60,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 2, n. 38059/2026 (testo integrale) — versione `451035a0b35de735` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238059S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 37591/2026 (testo integrale) — versione `3221f27bc42005c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737591O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 32864/2026 (testo integrale) — versione `3f6b7ba7f194f2d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026632864S&rows=1&wt=json
-- Corte costituzionale, n. 162/2026 (testo integrale) — versione `cc1:487f6f45c1fa` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/162
 - Corte costituzionale, n. 44/2026 (testo integrale) — versione `cc1:1566830fd2f1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/44
-- Corte costituzionale, n. 63/2025 (testo integrale) — versione `cc1:b2e347cf09ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/63
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte di Cassazione — penale|32864/2026, pronuncia:Corte di Cassazione — penale|38059/2026

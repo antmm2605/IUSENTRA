@@ -1,6 +1,6 @@
 # Negoziazione assistita familiare
 
-- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** convenzione di negoziazione assistita da almeno un avvocato per parte e trasmissione dell'accordo al pubblico ministero.
@@ -45,7 +45,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- , ritenendo che l’autenticazione certificata dagli avvocati fosse sufficiente a rendere trascrivibile l’atto in forza di quanto previsto dall’art.6 DL 132/2014, che equipara gli accordi in esame aiprovvedimenti che definiscono i procedimenti di separazione personale, per i quali non è richiesta alcuna ulteriore autenticazione delle sottoscrizioni ai fini della loro trascrivibilità. — _Corte di Cassazione — civile, sez. 2, n. 23851/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 111 della Costituzione per la violazione dell’art. 6 D.L. n. 132/2014 “Convezione di negoziazione assistita da uno o più avvocati per le soluzioni consensuali di separazione personale, di cessazione degli effetti civili o di scioglimento del matrimonio, di modifica delle condizioni di separazione o di divorzio”. — _Corte di Cassazione — civile, sez. 2, n. 23851/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Era stato sottolineato come l’art. 6 della legge n. 162/2014 di conversione del d.l. n. 132/2014 attribuisca all’accordo raggiunto in sede di negoziazione i medesimi effetti dei provvedimenti giudiziali di definizione della crisi coniugale, dovendosi quindi reputare che il procedimento de quo abbia natura di condizione di procedibilità. — _Corte di Cassazione — civile, sez. 2, n. 3888/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

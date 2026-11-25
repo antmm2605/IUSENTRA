@@ -1,7 +1,7 @@
 # Autotutela tributaria
 
-- ID: `ist-autotutela-tributaria` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-autotutela-tributaria` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di autotutela (obbligatoria nei casi di manifesta illegittimità), senza sospensione del termine per il ricorso.
 
@@ -39,9 +39,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tale esito ha trovato conferma nell’art. 10-quater, comma 2, l. n.212 del 2000, introdotto con il d.lgs. — _Corte di Cassazione — civile, sez. 5, n. 16203/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 37 del 1997 e, oggi,dall’art. 10-quater, comma 1, l. n. 212 del 2000 annovera vizi sia formalisia sostanziali. — _Corte di Cassazione — civile, sez. 5, n. 15370/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 37 del 1997, oggi contemplatodall’art. 10 quater della legge n. 212 del 2000), il contribuentepotrebbe comunque opporsi con un’opposizione all’esecuzione nel casoin cui, pagati gli importi della prima cartella, l’amministrazione ponessein esecuzione anche la seconda cartella per ottenere in tutto o in parteil pagamento di somme relative alla stessa imposta (cioè allo stessotitolo) già versate.Con riferimento, poi, alla dog — _Corte di Cassazione — civile, sez. 5, n. 14341/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -50,18 +48,17 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Regola di Lex «trib_autotutela»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 16203/2026, Corte di Cassazione — civile, sez. 5, n. 15370/2026, Corte di Cassazione — civile, sez. 5, n. 14341/2026.
 
 ## Fonti con versione
 - art. 10-quater l. 212/2000 (Autotutela obbligatoria) — testo vigente, aggiornamento archivio n.d., versione `98d219dd4d1fa1a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-07-27;212~art10quater
 - art. 10-quinquies l. 212/2000 (Autotutela facoltativa) — testo vigente, aggiornamento archivio n.d., versione `93f27b6658fa0301` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-07-27;212~art10quinquies
 - art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
-- Corte di Cassazione — civile, sez. 5, n. 16203/2026 (testo integrale) — versione `aca2032d6b750cd7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516203S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 15370/2026 (testo integrale) — versione `a1f5f19a68d209b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515370O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 14341/2026 (testo integrale) — versione `08736bac447aac6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514341O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:24 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs546:2, pronuncia:Corte di Cassazione — civile|14341/2026, pronuncia:Corte di Cassazione — civile|15370/2026, pronuncia:Corte di Cassazione — civile|16203/2026
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14341/2026, pronuncia:Corte di Cassazione — civile|15370/2026, pronuncia:Corte di Cassazione — civile|16203/2026

@@ -1,6 +1,6 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..
@@ -12,7 +12,7 @@
 - «Il giudice ha ordinato di chiamare in causa anche il condominio.»
 
 ## Presupposti
-- Per intervenire nel processo a norma dell'articolo 105, il terzo deve costituirsi depositando una comparsa formata a norma dell'articolo 167 con i documenti e la procura. 173 Il cancelliere dà notizia dell'intervento alle altre parti. 173. — _art. 267 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per intervenire nel processo a norma dell'articolo 105, il terzo deve costituirsi depositando una comparsa formata a norma dell'articolo 167 con i documenti e la procura. 173 Il cancelliere dà notizia dell'intervento alle altre parti. — _art. 267 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La chiamata di un terzo nel processo a norma dell'art. 107 può essere ordinata in ogni momento dal giudice istruttore per una udienza che all'uopo egli fissa. — _art. 270 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -23,7 +23,7 @@
 - Il convenuto che intenda chiamare un terzo in causa deve, a pena di decadenza, farne dichiarazione nella comparsa di risposta e contestualmente chiedere al giudice istruttore lo spostamento della prima udienza allo scopo di consentire la citazione del terzo nel rispetto dei termini dell'articolo 163-bis. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La citazione è notificata al terzo a cura del convenuto. 173 Ove, a seguito delle difese svolte dal convenuto nella comparsa di risposta, sia sorto l'interesse dell'attore a chiamare in causa un terzo, l'attore deve, a pena di decadenza, chiederne l'autorizzazione al giudice istruttore nella memoria di cui all'articolo 171-ter, primo comma, numero. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La citazione è notificata al terzo a cura dell'attore entro il termine perentorio stabilito dal giudice. 173 La parte che chiama in causa il terzo deve depositare la citazione notificata entro il termine previsto dall'articolo 165, e il terzo deve costituirsi a norma dell'articolo 166. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nell'ipotesi prevista dal terzo comma restano ferme per le parti le preclusioni maturate anteriormente alla chiamata in causa del terzo e i termini indicati dall'articolo 171-ter decorrono nuovamente rispetto all'udienza fissata per la citazione del terzo. 173. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nell'ipotesi prevista dal terzo comma restano ferme per le parti le preclusioni maturate anteriormente alla chiamata in causa del terzo e i termini indicati dall'articolo 171-ter decorrono nuovamente rispetto all'udienza fissata per la citazione del terzo. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - I mezzi per impugnare le sentenze, oltre al regolamento di competenza nei casi previsti dalla legge, sono: l'appello, il ricorso per cassazione, la revocazione e l'opposizione di terzo. — _art. 323 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -49,7 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - R.G., avente ad oggetto (tra le altre) lemedesime questioni sollevate con il ricorso qui in esame e, inparticolare, le questioni connesse all’intervento principale di unterzo in un processo in cui siano già maturare le preclusioniassertorie e istruttorie, da risolvere alla luce della correttainterpretazione dell’art. 268 c.p.c.;rilevato che, in considerazione della particolare rilevanzanomofilattica di tali questioni, nel citato processo iscritto al n.31111/2020 R.G. — _Corte di Cassazione — civile, sez. 1, n. 25835/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 268, primo comma, del codice di procedura civile, promosso dal Tribunale di Pordenone, nel procedimento civile vertente tra la Baratto Spedizioni s.r.l. — _Corte costituzionale, n. 331/2008_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 268, secondo comma, del codice di procedura civile, promosso con ordinanza del 14 febbraio 2003 dal Tribunale di Lodi nel procedimento civile vertente tra Cinzia Bernardelli ed altri contro Anna Bernardelli ed altri, iscritta al n. — _Corte costituzionale, n. 215/2005_ (passaggio letto nel testo integrale della pronuncia)
-- s.r.l.4.- Osservava la Corte che la violazione dell’art. 269 cod. proc. civ.,dedotta dall’appellante, era infondata.Era vero, infatti, che, qualora l’opponente a decreto ingiuntivo, intendachiamare in giudizio un terzo, è tenuto a pena di decadenza a richiedere laprescritta autorizzazione al Giudice ai sensi dell'art. — _Corte di Cassazione — civile, sez. 1, n. 25054/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 269, secondo comma, del codice di procedura civile, promossi con ordinanze del 14 maggio 2002 dal Tribunale di Sassari nel procedimento civile vertente tra la Curatela fall.to Dis. — _Corte costituzionale, n. 117/2003_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 25054/2026, Corte di Cassazione — civile, sez. 5, n. 24267/2026, Corte di Cassazione — civile, sez. 1, n. 22232/2026, Corte costituzionale, n. 67/2023, Corte di Cassazione — civile, sez. 2, n. 14117/2026, Corte costituzionale, n. 230/1998.
 
 ## Fonti con versione
 - art. 267 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1cbdcbeadda51779` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art267!vig=2022-10-17
@@ -76,8 +77,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 1, n. 25835/2026 (testo integrale) — versione `82c6ec3fa2cf77cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125835I&rows=1&wt=json
 - Corte costituzionale, n. 331/2008 (testo integrale) — versione `cc1:a89ef440f256` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/331
 - Corte costituzionale, n. 215/2005 (testo integrale) — versione `cc1:864e4be0c312` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/215
-- Corte di Cassazione — civile, sez. 1, n. 25054/2026 (testo integrale) — versione `4f08147eb7726286` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125054O&rows=1&wt=json
+- Corte costituzionale, n. 117/2003 (testo integrale) — versione `cc1:85354907a187` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/117
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|117/2003, pronuncia:Corte di Cassazione — civile|25054/2026

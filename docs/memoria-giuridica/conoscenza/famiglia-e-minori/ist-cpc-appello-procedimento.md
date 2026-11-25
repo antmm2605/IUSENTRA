@@ -1,6 +1,6 @@
 # Appello (procedimento)
 
-- ID: `ist-cpc-appello-procedimento` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-appello-procedimento` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.30 c.p.c., art. 473-bis.31 c.p.c., art. 473-bis.32 c.p.c., art. 473-bis.33 c.p.c..
@@ -12,9 +12,9 @@
 - «Voglio contestare anche io la sentenza di divorzio dopo l'appello dell'altro.»
 
 ## Presupposti
-- L'appello si propone con ricorso, che deve contenere le indicazioni previste dall'articolo 342. 173. — _art. 473-bis.30 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'appello si propone con ricorso, che deve contenere le indicazioni previste dall'articolo 342. — _art. 473-bis.30 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'appellato deve costituirsi almeno trenta giorni prima dell'udienza, mediante deposito della comparsa di costituzione, nella quale deve esporre le sue difese in modo chiaro e specifico. — _art. 473-bis.32 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il pubblico ministero interviene in giudizio depositando le proprie conclusioni almeno dieci giorni prima dell'udienza. 173. — _art. 473-bis.33 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il pubblico ministero interviene in giudizio depositando le proprie conclusioni almeno dieci giorni prima dell'udienza. — _art. 473-bis.33 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La trattazione dell'appello è collegiale. — _art. 473-bis.34 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -23,17 +23,17 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 ## Termini
 - Il presidente della corte di appello, entro cinque giorni dal deposito del ricorso, nomina il relatore e fissa l'udienza di comparizione e trattazione e il termine entro il quale l'appellante deve provvedere alla notificazione del ricorso e del decreto all'appellato. — _art. 473-bis.31 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nella stessa comparsa l'appellato può, a pena di decadenza, proporre appello incidentale. — _art. 473-bis.32 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'appellante può depositare una memoria di replica entro il termine perentorio di venti giorni prima dell'udienza, e l'appellato può a sua volta replicare con memoria da depositare entro il termine perentorio di dieci giorni prima. 173. — _art. 473-bis.32 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'appellante può depositare una memoria di replica entro il termine perentorio di venti giorni prima dell'udienza, e l'appellato può a sua volta replicare con memoria da depositare entro il termine perentorio di dieci giorni prima. — _art. 473-bis.32 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Giudice e rito
 - Il giudice dell'appello può adottare i provvedimenti di cui agli articoli 473-bis.15 e 473-bis.22. Il reclamo previsto dall'articolo 473-bis.24 si propone alla stessa corte di appello, che decide in diversa composizione. — _art. 473-bis.34 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Ove non sia possibile comporre altro collegio specializzato in materia di stato delle persone, minorenni e famiglie, la corte trasmette senza indugio gli atti alla corte di appello più vicina, individuata tenuto conto della distanza chilometrica ferroviaria, e se del caso marittima, tra i capoluoghi dei distretti. Se ammette nuove prove, dà con ordinanza i provvedimenti per la loro assunzione, per la quale può delegare il relatore. 178. — _art. 473-bis.34 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ove non sia possibile comporre altro collegio specializzato in materia di stato delle persone, minorenni e famiglie, la corte trasmette senza indugio gli atti alla corte di appello più vicina, individuata tenuto conto della distanza chilometrica ferroviaria, e se del caso marittima, tra i capoluoghi dei distretti. Se ammette nuove prove, dà con ordinanza i provvedimenti per la loro assunzione, per la quale può delegare il relatore. — _art. 473-bis.34 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
-- Il divieto di nuove domande ed eccezioni e di nuovi mezzi di prova previsto dall'articolo 345 si applica limitatamente alle domande aventi ad oggetto diritti disponibili. 173. — _art. 473-bis.35 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il divieto di nuove domande ed eccezioni e di nuovi mezzi di prova previsto dall'articolo 345 si applica limitatamente alle domande aventi ad oggetto diritti disponibili. — _art. 473-bis.35 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -70,3 +70,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

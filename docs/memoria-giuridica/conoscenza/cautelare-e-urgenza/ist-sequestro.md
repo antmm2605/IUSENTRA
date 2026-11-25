@@ -1,6 +1,6 @@
 # Sequestro conservativo e giudiziario
 
-- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 11 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro al giudice competente per il merito.
@@ -44,12 +44,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Soggezione, peraltro, che non incontra neppure i limiti previsti dal codice di procedura civile, dal momento che, secondo la giurisprudenza di questa Corte, il mancato rispetto del termine perentorio di giorni trenta per l'esecuzione del sequestro conservativo di cui all'art. 675 cod. proc. civ. non determina la decadenza del provvedimento emesso dal G.i.p., sia perché il richiamo alle "forme previste dal codice di procedura civile" contenuto nell'art. — _Corte di Cassazione — penale, sez. 5, n. 43389/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Luigi D’Orazio Si premette che in data 8/10/2015 il Comune di Mazzarrone hachiesto, in corso di causa, il sequestro conservativo dei beni ex art.671 c.p.c.Il presidente del tribunale ha fissato l’udienza al 4/11/2015 conprovvedimento del 14/10/2015.È stata tentata una prima notifica il 20/10/2015, ma l’ufficialegiudiziario ha riportato la dichiarazione di terzi presenti nell’immobilein ordine al decesso di Maria Tidona.All’udienza del 4/11/2015 il difensore di Maria Tidona non hadichiarato alcunché ( — _Corte di Cassazione — civile, sez. 1, n. 8579/2026_ (passaggio letto nel testo integrale della pronuncia)
-- potrebbe essere esclusa per il sol fatto che sia possibile richiedere il sequestro conservativo dei beni del datore di lavoro inadempiente (art. 671 del codice di procedura civile), in quanto il ricorrente dovrebbe dimostrare «dati di fatto ulteriori», riguardanti il fondato timore di perdere la garanzia del proprio credito. — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
 - civ., che prevedono l'obbligo degli alimenti anche a carico degli ascendenti naturali; all'art. 671 cod. proc. civ., che regola il sequestro conservativo, mezzo di tutela della garanzia patrimoniale di portata generale, applicabile, ricorrendone le condizioni, anche nelle controversie tra genitori naturali per questioni concernenti il mantenimento dei figli. — _Corte costituzionale, n. 99/1997_ (passaggio letto nel testo integrale della pronuncia)
 - 3, 29, 30 e 31 della Costituzione, poiché il coniuge in difficoltà si troverebbe nella concreta impossibilità di ottenere il sequestro durante la fase istruttoria, non potendosi neppure applicare la norma generale di cui all'art. 671 cod. proc. civ., dal momento che il sequestro conservativo si fonda su presupposti del tutto differenti. — _Corte costituzionale, n. 258/1996_ (passaggio letto nel testo integrale della pronuncia)
 - civ., il Tribunale di Parma, in composizionecollegiale, ha rigettato il reclamo proposto dalla Società Agricola Ulisseavverso il provvedimento con il quale il giudice designato del medesimoTribunale, in composizione monocratica, in accoglimento del ricorsocautelare ex art.670 cod. proc. civ., proposto dalla Società AgricolaMontauro s.r.l., aveva autorizzato quest’ultima a procedere alsequestro giudiziario del compendio costituente il ramo d’aziendaconcesso in affitto alla prima.Il Tribunale di Parma, confermando il giudizio del primo giudicecirca la sussistenza dei due presupposti dell’invocato provvedimentocautelare, ha reputato suss — _Corte di Cassazione — civile, sez. 3, n. 25967/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 23620 dell’11 novembre 2011 (in una controversia tributariariguardante la contabilizzazione o meno ai fini IRPEG/ILOR dei canonilocativi riscossi, invece, dal custode) al custode di immobile sottoposto asequestro giudiziario civile ex art.670 c.p.c., essendo un privato che inseguito al provvedimento del giudice viene incaricato di un pubblico ufficiotemporaneo, che deve esercitare, imparzialmente, come "longa manus"degli organi giudiziari, ancorché con una certa autonomia (si è ritenuto,respingendosi un ricorso dell’Agenzia delle Entrate, che, essendo i fruttidell'immobile, assoggettato a seq — _Corte di Cassazione — civile, sez. U, n. 11417/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il custode-amministratore assume(nell'ambito dei sequestri e in particolare di quello giudiziario civileex art. 670 c.p.c.) la figura giuridica di ausiliario di giustizia,essendo un privato che in seguito al provvedimento del giudiceviene occasionalmente incaricato di un pubblico ufficio temporaneo,che deve esercitare, imparzialmente, come "longa manus" degliorgani giudiziari, ancorché con una certa autonomia.Tale concezione va inquadrata in quella più vasta del titol — _Corte di Cassazione — civile, sez. 5, n. 8420/2026_ (passaggio letto nel testo integrale della pronuncia)
+- , che lo avevano acquistatosuccessivamente insieme a Santo Cummaudo, estraneo alla pattuizione,mentre la confermò con riguardo al risarcimento dei danni.Successivamente al passaggio in giudicato della suddetta pronuncia, KatiaMarchini chiese, in data 22/01/2007, e ottenne in sede di reclamo ex art.669-terdecies c.p.c., il sequestro conservativo ex art. 669-ter c.p.c., deibeni di Tindaro Molica e Filippo Nastasi fino alla concorrenza di lire714.000.000, e, successivamente, in data 18/06/2007, citò in giudizio imedesimi davanti al Tribunale di Siracusa, sezione distaccata di Augusta,perché, previa risoluzione del preliminare del 19/10/1979 per loro fatto e — _Corte di Cassazione — civile, sez. 2, n. 17523/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «sequestro_conservativo»
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 25/1992, Corte di Cassazione — civile, sez. L, n. 6152/2026, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — civile, sez. 2, n. 5984/2026.
 
 ## Fonti con versione
 - art. 671 c.p.c. (Sequestro conservativo) — testo vigente, aggiornamento archivio 05/03/2026, versione `f2d2a0674576a1f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art671
@@ -71,12 +72,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 669-ter c.p.c. (Competenza anteriore alla causa) — testo vigente, aggiornamento archivio 05/03/2026, versione `9b0478d3ab076db9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669ter
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — penale, sez. 5, n. 43389/2023 (testo integrale) — versione `a3fcb999398085ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023543389S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 8579/2026 (testo integrale) — versione `22347cd7530e511d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108579O&rows=1&wt=json
-- Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
 - Corte costituzionale, n. 99/1997 (testo integrale) — versione `cc1:3d86221a81cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/99
 - Corte costituzionale, n. 258/1996 (testo integrale) — versione `cc1:b060d4defd6b` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/258
 - Corte di Cassazione — civile, sez. 3, n. 25967/2026 (testo integrale) — versione `29eb80fada079c39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325967O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 11417/2026 (testo integrale) — versione `11a0e38af9317e02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U11417S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 8420/2026 (testo integrale) — versione `baa487110ecec81d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508420O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 17523/2026 (testo integrale) — versione `621252b5f0ff491f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217523O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -88,3 +89,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|28542/2026
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|8420/2026, pronuncia:Corte di Cassazione — civile|8579/2026
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte costituzionale|154/2021

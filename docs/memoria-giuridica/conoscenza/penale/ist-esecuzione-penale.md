@@ -1,6 +1,6 @@
 # Esecuzione penale e incidente di esecuzione
 
-- ID: `ist-esecuzione-penale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-esecuzione-penale` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza al giudice dell'esecuzione (art. 666 c.p.p.) o al tribunale di sorveglianza per le misure alternative.
@@ -46,15 +46,17 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - 651945).Ciò qualunque ne sia la fonte e, quindi, a prescindere dalla natura delcredito e anche se questo è la conseguenza della condanna al pagamento di unapena pecuniaria, essendo a tal fine sufficiente la produzione dell'ordine diesecuzione emesso dal pubblico ministero ai sensi dell'art. 656 cod. proc. pen.,trattandosi di mera entrata patrimoniale dello Stato, suscettibile di riscossionemediante ruolo (Sez. — _Corte di Cassazione — penale, sez. 1, n. 40625/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ne richiamata, il Procuratore generale non abbia sospeso l’ordine diesecuzione e trasmesso gli atti al magistrato di sorveglianza per ledeterminazioni in ordine all’esecuzione della pena presso il domicilio, dovendotale procedura attivarsi anche nel caso in cui il condannato, nei cui confronti siastata sospesa l’esecuzione della pena ai sensi dell’art. 656 cod. proc. pen., nonabbia richiesto alcuna misura alternativa.2.2Con il secondo motivo ha denunciato vizio di motivazione in relazione aldisconoscimento dei presupposti della continuazione.Ha censurato la decisione del Tribunale di Rovereto, dolendosi dell’omessoriscontro dell’anelato vincolo a dispetto dell’omogeneità e della contiguitàtemporale tra i reati, det — _Corte di Cassazione — penale, sez. 1, n. 40477/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 656, comma 4-bis, ultimo periodo, del codice di procedura penale, promosso dalla Corte di cassazione, prima sezione penale, nel procedimento penale a carico di S. — _Corte costituzionale, n. 203/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ispirata da esigenze deflattive e di razionalizzazione procedimentale, osservando altresì che la spinta psicologica insita nel meccanismo della liberazione anticipata non sarebbe intaccata, alla luce delle coeve modifiche all'art. 656 del codice di procedura penale, in forza delle quali l'ordine di esecuzione deve ora indicare le detrazioni di pena che potranno essere conseguite a titolo di liberazione anticipata; che - aggiunge l'Avvocatura dello Stato - le modifiche regolamentari attuative della novella recata dal d.l. — _Corte costituzionale, n. 187/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 656, comma 9, lettera a), del codice di procedura penale e dell'art. — _Corte costituzionale, n. 68/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rrevocabile il 29 novembre 2024), rideterminando la penacomplessiva in anni quattro, mesi sei di reclusione ed euro 22.000 di multa.2.Avverso l'ordinanza propone ricorso per cassazione il Procuratoredella Repubblica presso il Tribunale di Napoli Nord deducendo, con un unicomotivo, la violazione di legge, per inosservanza o erronea applicazionedell'art. 665, comma 4, cod. proc. pen.Il ricorrente deduce l’incompetenza del Tribunale di Napoli Nord,dovendo ritenersi la competenza del giudice dell’esecuzione del Tribunale diSanta Maria C.V. — _Corte di Cassazione — penale, sez. 1, n. 38949/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., l'art. 665 cod. proc. pen., il quale stabilisce che, nel procedimento penale, competente a conoscere dell'esecuzione di un provvedimento è il giudice che lo ha deliberato. — _Corte costituzionale, n. 172/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 237 e 238): ossia al giudice individuato dall'art. 665 cod. proc. pen., quanto alle pene inflitte dal giudice professionale, e dall'art. — _Corte costituzionale, n. 95/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_esecuzione»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
+- art. 666 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 529/1990); il testo va letto con le pronunce della Corte.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 187/2026, Corte di Cassazione — penale, sez. 1, n. 38949/2026, Corte di Cassazione — penale, sez. 3, n. 40602/2026, Corte di Cassazione — penale, sez. 1, n. 40451/2026.
 
 ## Fonti con versione
 - art. 665 c.p.p. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `6b5777c560d33a1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art665
@@ -65,12 +67,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Corte di Cassazione — penale, sez. 1, n. 40625/2026 (testo integrale) — versione `2a61c9d8bf6b7542` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140625S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40477/2026 (testo integrale) — versione `5abea59bcdce2243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140477S&rows=1&wt=json
 - Corte costituzionale, n. 203/2026 (testo integrale) — versione `cc1:9279343f318a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/203
-- Corte costituzionale, n. 187/2026 (testo integrale) — versione `cc1:1c9e4ae91f21` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/187
 - Corte costituzionale, n. 68/2026 (testo integrale) — versione `cc1:dd5bc439a48d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/68
-- Corte di Cassazione — penale, sez. 1, n. 38949/2026 (testo integrale) — versione `9371082467623a03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138949S&rows=1&wt=json
+- Corte costituzionale, n. 172/2023 (testo integrale) — versione `cc1:f1de9cc602c9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/172
+- Corte costituzionale, n. 95/2020 (testo integrale) — versione `cc1:45c0efb148d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/95
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|187/2026, pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026, pronuncia:Corte di Cassazione — penale|38651/2026, pronuncia:Corte di Cassazione — penale|38949/2026, pronuncia:Corte di Cassazione — penale|39327/2026, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|172/2023, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte costituzionale|187/2026, pronuncia:Corte di Cassazione — penale|38949/2026
+- r6 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

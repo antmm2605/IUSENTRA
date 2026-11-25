@@ -1,7 +1,7 @@
 # Guida dei veicoli e conduzione degli animali
 
-- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 285/1992 (codice della strada), art. 116 d.lgs. 285/1992 (codice della strada), art. 116-bis d.lgs. 285/1992 (codice della strada), art. 117 d.lgs. 285/1992 (codice della strada).
 
@@ -15,7 +15,7 @@
 - Ai minori che hanno compiuto diciassette anni e che sono titolari di patente di guida di categoria A1 o B1, è consentita, a fini di esercitazione, la guida di autoveicoli di massa complessiva a pieno carico non superiore a 3,5 t, con esclusione del traino di qualunque tipo di rimorchio, e comunque nel rispetto dei limiti di potenza specifica riferita alla tara di cui all'articolo 117, comma 2-bis, purché accompagnati da un conducente titolare di patente di guida di categoria B o superiore da almeno dieci anni, previo rilascio di un'apposita autorizzazione da parte del competente ufficio del Dipartimento per i trasporti, la navigazione ed i sistemi informativi e statistici, su istanza presentata al medesimo ufficio dal genitore o dal legale rappresentante del minore. — _art. 115 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il veicolo adibito a tale guida deve essere munito di un apposito contrassegno recante le lettere alfabetiche "GA". Chiunque viola le disposizioni del presente comma è punito con la sanzione amministrativa pecuniaria di cui al comma 9 dell'articolo 122. — _art. 115 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nelle ipotesi di guida di cui al comma 1-bis, se il minore non ha a fianco l'accompagnatore indicato nell'autorizzazione, si applicano le sanzioni amministrative previste dall'articolo 122, comma 8, primo e secondo periodo. — _art. 115 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Fatto salvo quanto previsto dall'articolo 126, comma 12, chiunque guida veicoli o conduce animali e non si trovi nelle condizioni richieste dal presente articolo è soggetto, salvo quanto disposto nei successivi commi, alla sanzione amministrativa del pagamento di una somma da € 87 a € 344 . Qualora trattasi di veicoli di cui al comma 1, lettera e), numero 4), ovvero di veicoli per la cui guida è richiesta la carta di qualificazione del conducente, è soggetto alla sanzione amministrativa del pagamento di una somma da € 158 a € 638 . 163. — _art. 115 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Fatto salvo quanto previsto dall'articolo 126, comma 12, chiunque guida veicoli o conduce animali e non si trovi nelle condizioni richieste dal presente articolo è soggetto, salvo quanto disposto nei successivi commi, alla sanzione amministrativa del pagamento di una somma da € 87 a € 344 . Qualora trattasi di veicoli di cui al comma 1, lettera e), numero 4), ovvero di veicoli per la cui guida è richiesta la carta di qualificazione del conducente, è soggetto alla sanzione amministrativa del pagamento di una somma da € 158 a € 638 . — _art. 115 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, avendo la materiale disponibilità di veicoli o di animali, ne affida o ne consente la condotta a persone che non si trovino nelle condizioni richieste dal presente articolo è soggetto alla sanzione amministrativa del pagamento di una somma da € 42 a € 173 se si tratta di veicolo o alla sanzione amministrativa del pagamento di una somma da € 26 a € 102. — _art. 115 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -56,9 +56,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Avverso la sentenza della Corte di appello ha proposto ricorso per cassazione il difensore di Francesco Pagano, affidando l'impugnazione a un unico motivo, con il quale denuncia inosservanza ed erronea applicazione dell'art. 116, comma 15, d.lgs. n. 285 del 1992, ai sensi dell'art. — _Corte di Cassazione — penale, sez. 4, n. 40011/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 67), «limitatamente alle parole "In tal caso, le ipotesi aggravate sono da ritenersi fattispecie autonome di reato" (in via generale o, in subordine, con riguardo al solo reato ex art. 116 co. 15 d.lgs. 285/1992)», e, in via consequenziale, dell'art. — _Corte costituzionale, n. 154/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 3, con la quale è stata dichiarata l'illegittimità dell'art. 116, comma 13, del d.lgs. n. 285 del 1992, nel testo all'epoca vigente, nella parte in cui assoggettava a sanzione penale colui che, munito di patente di categoria B, C o D, guidasse un veicolo per il quale era richiesta la patente di categoria A, affermava che, a séguito di tale pronuncia, la guida di motocicli, per cui è richiesta la patente di tipo A, non costituisce più reato; che, di — _Corte costituzionale, n. 176/2007_ (passaggio letto nel testo integrale della pronuncia)
+- La Corte territoriale rigettava, in particolare, il motivo di appello concernente il reato di cui all'art. 116, comma 15, d.lgs. 30 aprile 1992, n. 285, contestato al capo c), rilevando che Francesco Pagano era stato sorpreso, il 27 aprile 2022, alla guida del ciclomotore senza avere conseguito la patente, entro il biennio dalla precedente contestazione del medesimo illecito amministrativo, avvenuta il 14 gennaio 2022. — _Corte di Cassazione — penale, sez. 4, n. 40011/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Sicolo Marco, a mezzo del difensore di fiducia, propone ricorso per cassazione avverso la sentenza con cui la Corte d'appello di Bari in data 3 ottobre 2025 ha confermato la sentenza con cui il locale Tribunale lo aveva ritenuto colpevole del reato di cui all'art. 116, comma 15, d.lgs 30 aprile 1992 n. 285, condannandolo alla pena di mesi tre di arresto ed Euro 1200,00 di ammenda. — _Corte di Cassazione — penale, sez. 7, n. 39010/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -66,6 +65,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 116 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 3/1997); il testo va letto con le pronunce della Corte.
+- art. 120 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 354/1998, Corte cost. n. 427/2000, Corte cost. n. 239/2003); il testo va letto con le pronunce della Corte.
+- art. 126-bis d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 27/2005); il testo va letto con le pronunce della Corte.
+- art. 130 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 354/1998, Corte cost. n. 427/2000, Corte cost. n. 239/2003); il testo va letto con le pronunce della Corte.
+- art. 134 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 110/1996); il testo va letto con le pronunce della Corte.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39038/2026, Corte costituzionale, n. 154/2025, Corte costituzionale, n. 183/2024, Corte costituzionale, n. 176/2007.
 
 ## Fonti con versione
 - art. 115 d.lgs. 285/1992 (codice della strada) (Requisiti per la guida dei veicoli e la conduzione di animali) — testo vigente, aggiornamento archivio 21/11/2026, versione `8d8f6e77a2f695cc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art115
@@ -98,8 +103,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 138 d.lgs. 285/1992 (codice della strada) (Veicoli e conducenti delle Forze armate) — testo vigente, aggiornamento archivio 21/11/2026, versione `3bc33a611250fba4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art138
 - art. 139 d.lgs. 285/1992 (codice della strada) (Patente di servizio per il personale abilitato allo svolgimento di compiti di polizia stradale) — testo vigente, aggiornamento archivio 21/11/2026, versione `a95eae73b6d07424` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art139
 - Corte di Cassazione — penale, sez. 4, n. 40011/2026 (testo integrale) — versione `81a799833dd3cf53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440011S&rows=1&wt=json
-- Corte costituzionale, n. 154/2025 (testo integrale) — versione `cc1:f30cd659f84b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/154
-- Corte costituzionale, n. 176/2007 (testo integrale) — versione `cc1:242a17f302e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/176
+- Corte di Cassazione — penale, sez. 7, n. 39010/2026 (testo integrale) — versione `90a1c58f286c40e3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739010O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39010/2026, pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|176/2007
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

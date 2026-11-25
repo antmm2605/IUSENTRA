@@ -1,7 +1,7 @@
 # Accertamento con adesione
 
-- ID: `ist-adesione` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-adesione` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di accertamento con adesione prima dell'impugnazione.
 
@@ -18,7 +18,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Nel caso di avviso di accertamento o di rettifica, ovvero atto di recupero, per i quali si applica il contraddittorio preventivo, il contribuente può formulare istanza di accertamento con adesione, indicando il proprio recapito, anche telefonico, entro trenta giorni dalla comunicazione dello schema di atto di cui all'articolo 6-bis, comma 3, della legge 27 luglio 2000, n. 212. — _art. 6 d.lgs. 218/1997_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso di avviso di accertamento o di rettifica, ovvero atto di recupero, per i quali si applica il contraddittorio preventivo, il contribuente può formulare istanza di accertamento con adesione, indicando il proprio recapito, anche telefonico, entro trenta giorni dalla comunicazione dello schema di atto di cui all'articolo 6-bis, comma 3, della legge 27 luglio 2000, n. — _art. 6 d.lgs. 218/1997_ (frase esatta del testo vigente (ancora letterale controllata))
 - Entro quindici giorni dalla ricezione dell'istanza di cui ai commi 2 e 2-bis, l'ufficio, anche telefonicamente o telematicamente, formula al contribuente l'invito a comparire. — _art. 6 d.lgs. 218/1997_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -42,11 +42,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 600 del1973; alla violazione dell’invito al contraddittorio di cui all’art. 6, comma4, del d.lgs. n. 218 del 1997; alla violazione del diritto di difesa delcontribuente garantito dall’art. — _Corte di Cassazione — civile, sez. 5, n. 27182/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In altre parole, in tema di accertamento con adesione ai sensidell'art. 6 del d.lgs. n. 218 del 1997, la presentazione dell'istanza didefinizione, così come il protrarsi nel tempo della relativa procedura,non toglie efficacia all'accertamento, ma sterilizza per novanta giorni iltermine d'impugnazione, decorsi i quali, senza che sia stataperfezionata la definizione consensuale, l'avviso di accertamento, inassenza di tempestiva impugnazione, divien — _Corte di Cassazione — civile, sez. 5, n. 24569/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L’istituto dell’accertamento con adesione è disciplinato dall’art. 6del D.Lgs. 19 giugno 1997, n. 218 (riformulazione del vecchio art. — _Corte di Cassazione — civile, sez. 5, n. 24569/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 546/1992, risultavano sospesi dallatempestiva presentazione dell’istanza di adesione, disciplinata dall’art. 6,comma 4, d.lgs. n. 218/1997.Va rammentato che l’art. — _Corte di Cassazione — civile, sez. 5, n. 22574/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 111, «I comma ultima parte» (recte: secondo comma, ultimo periodo), Cost., in quanto, nel caso in cui sia formulata istanza di accertamento con adesione, al periodo di novanta giorni di sospensione dei termini per l'impugnazione dell'atto previsto dall'art. 6 del d.lgs. n. 218 del 1997 - cui potrebbe sommarsi la sospensione di quarantacinque giorni nel periodo feriale - si aggiungerebbe il termine di sessanta giorni previsto per la presentazione del reclamo e, «in caso di silenzio dell'A.F. — _Corte costituzionale, n. 98/2014_ (passaggio letto nel testo integrale della pronuncia)
-- L'impugnazione dell'atto comporta rinuncia all'istanza»); che, infatti, tale errore del rimettente non impedisce di individuare nell'art. 6, comma 3, del d.lgs. n. 218 del 1997 la disposizione effettivamente oggetto della questione, tenuto conto del tenore complessivo dell'ordinanza; che l'eccezione di inammissibilità sollevata dall'Avvocatura generale dello Stato, sul rilievo che nell'ordinanza di rimessione non sarebbe indicata la disciplina ritenuta "ragionevole", non è fondata, perché il rimettente ha chiaramente ded — _Corte costituzionale, n. 140/2011_ (passaggio letto nel testo integrale della pronuncia)
-- 24 e 111 Cost., deducendo la omessa valutazione degli elementi giustificativi del ritardo da parte del giudice di appello, che sarebbero ravvisabili nella non tempestiva risposta negativa data dall’Ufficio alla proposta di accertamento con adesione, in prossimità della scadenza dello spatium di 90 giorni previsto dall’art. 12 del D Lgs. n. 218/1997. — _Corte di Cassazione — civile, sez. 5, n. 29076/2025_ (passaggio letto nel testo integrale della pronuncia)
+- atibile» con l'accertamento con adesione e a questo è applicabile la sospensione dei termini nel periodo feriale, può verificarsi che, nel caso in cui sia formulata istanza di accertamento con adesione, al periodo di novanta giorni di sospensione dei termini per l'impugnazione dell'atto davanti alla commissione tributaria provinciale previsto dall'art. 6 del d.lgs. 19 giugno 1997, n. 218 (Disposizioni in materia di accertamento con adesione e di conciliazione giudiziale), cui potrebbe sommarsi la sospensione di quarantacinque giorni nel periodo feriale, potrebbe aggiungersi il termine di sessanta giorni previsto dalla disposizione impugnata per la presentazione del reclamo e, «in caso di silenzio dell'A.F. — _Corte costituzionale, n. 98/2014_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 12, comma 2 [recte: 6, comma 3], del decreto legislativo 19 giugno 1997, n. 218 (Disposizioni in materia di accertamento con adesione e di conciliazione giudiziale), promosso con ordinanza del 24 maggio 2010 dalla Commissione tributaria provinciale di Milano nei cinque giudizi riuniti vertenti tra Diana Mortara, Stefania e Daniele Zevi, quali eredi di Giorgio Zevi, e l'Agenzia delle entrate, ufficio di Milano 3, iscritta al n — _Corte costituzionale, n. 140/2011_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - In tale ipotesi i termini per impugnare l’avviso di accertamento si calcolano comunque in 150 giorni dalla data di notifica dell’accertamento? 9   Risposta La presentazione dell’istanza ai sensi dell’art. 6 del decreto legislativo n. 218 del 1997 produce, in via preliminare, la sospensione del termine di impugnazione per un periodo di 90 giorni. Il mancato perfezionamento della definizione ai sensi dell’art. — _Agenzia delle Entrate, circolare n. 1 del 15/02/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -57,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 140/2011, Corte di Cassazione — civile, sez. 5, n. 29076/2025, Corte di Cassazione — civile, sez. 5, n. 29078/2025.
 
 ## Fonti con versione
 - art. 6 d.lgs. 218/1997 (Istanza del contribuente) — testo vigente, aggiornamento archivio n.d., versione `b55ab17f7c5abc36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-06-19;218~art6
@@ -66,7 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 5, n. 22574/2026 (testo integrale) — versione `241cc7b0b5d64a8b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522574O&rows=1&wt=json
 - Corte costituzionale, n. 98/2014 (testo integrale) — versione `cc1:650366e797c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 - Corte costituzionale, n. 140/2011 (testo integrale) — versione `cc1:d3a291ef7cd9` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/140
-- Corte di Cassazione — civile, sez. 5, n. 29076/2025 (testo integrale) — versione `f85e272c9a952892` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025529076O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 1 del 15/02/2013 (documento di prassi) — versione `cbe452ac878b42cc` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2013/febbraio-2013
 - Agenzia delle Entrate, circolare n. 4 del 16/02/2009 (documento di prassi) — versione `1b464b0347a0e5e6` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2009/febbraio-2009
 
@@ -75,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:dlgs218:12
 - r3 · 25/11/2026 12:33 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 1/2013, prassi:Agenzia delle Entrate|Circolare 4/2009, pronuncia:Corte costituzionale|140/2011, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|22574/2026, pronuncia:Corte di Cassazione — civile|24569/2026, pronuncia:Corte di Cassazione — civile|27182/2026, pronuncia:Corte di Cassazione — civile|29076/2025
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29076/2025

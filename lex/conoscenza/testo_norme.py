@@ -47,11 +47,36 @@ def _corpo(testo: str) -> str:
     return t[m.end():].strip() if m else t
 
 
+_NOTA_ABROGAZIONE = re.compile(r"ha disposto \(con l'art\. [\w ,.-]{1,40}?\) l'abrogazione del presente articolo"
+                               r"(?P<limite>\s*\"?limitatamente[^\"]{0,120}\"?)?(?!\s*\S*\s*Tale abrogazione non)", re.I)
+
+
+@lru_cache(maxsize=4096)
+def abrogazione_nelle_note(chiave: str) -> str:
+    """Abrogazione dell'articolo riportata SOLO nelle note di aggiornamento di Normattiva (il testo resta stampato, come
+    per gli artt. 1, 3 e 12-26 l. 392/1978 abrogati dall'art. 14 l. 431/1998 per le locazioni abitative): la nota letta,
+    o vuoto. Una nota che rinvia o nega l'abrogazione («Tale abrogazione non è stata riproposta») non conta."""
+    from lex.harness.norme import testo_norma
+
+    t = testo_norma(chiave)
+    if t is None:
+        return ""
+    m = re.search(r"-{5,}|AGGIORNAMENTO \(", t.testo)
+    note = t.testo[m.start():] if m else ""
+    for a in _NOTA_ABROGAZIONE.finditer(note):
+        seguito = note[a.end():a.end() + 60]
+        if re.search(r"Tale abrogazione non|proroga", seguito + note[max(0, a.start() - 80):a.start()], re.I):
+            continue
+        inizio = note.rfind("AGGIORNAMENTO", 0, a.start())
+        return " ".join(note[inizio if inizio >= 0 else a.start():a.end()].split())[:300]
+    return ""
+
+
 def frasi(chiave: str) -> list[Frase]:
     from lex.harness.norme import testo_norma
 
     t = testo_norma(chiave)
-    if t is None or not t.vigente:
+    if t is None or not t.vigente or abrogazione_nelle_note(chiave):
         return []
     corpo = _corpo(t.testo)
     # Commi numerati («1. … 2. …») e, dentro il comma, frasi chiuse dal punto seguito da maiuscola.
@@ -64,7 +89,10 @@ def frasi(chiave: str) -> list[Frase]:
             if re.search(r"ABROGAT|SOPPRESS|NON PIU' PREVIST", f) or len(f) < 25:
                 continue
             leggibile = accenti(" ".join(_SEGNI.sub(" ", f).split())).strip(" ;,")
-            if len(leggibile) < 25:
+            # Numeri delle note di Normattiva rimasti a fine frase («… dell'industria. 117.»): non sono parole della norma.
+            leggibile = re.sub(r"(?<=[.;:])\s+\d{1,3}\.?$", "", leggibile)
+            # Frammento che comincia con la minuscola (resto di una rubrica o di un elenco): non è una frase della norma.
+            if len(leggibile) < 25 or leggibile[:1].islower():
                 continue
             if not leggibile.endswith((".", ":", ";")):
                 leggibile += "."

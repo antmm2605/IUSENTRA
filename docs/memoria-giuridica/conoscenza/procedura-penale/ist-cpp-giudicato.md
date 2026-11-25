@@ -1,6 +1,6 @@
 # Giudicato
 
-- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648 c.p.p., art. 649 c.p.p., art. 650 c.p.p., art. 651 c.p.p..
@@ -14,7 +14,7 @@
 ## Presupposti
 - Se vi è stato ricorso per cassazione, la sentenza è irrevocabile dal giorno in cui è pronunciata l'ordinanza o la sentenza che dichiara inammissibile o rigetta il ricorso. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'imputato prosciolto o condannato con sentenza o decreto penale divenuti irrevocabili non può essere di nuovo sottoposto a procedimento penale per il medesimo fatto, neppure se questo viene diversamente considerato per il titolo, per il grado o per le circostanze, salvo quanto disposto dagli articoli 69 comma 2 e 345. — _art. 649 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se ciò nonostante viene di nuovo iniziato procedimento penale, il giudice in ogni stato e grado del processo pronuncia sentenza di proscioglimento o di non luogo a procedere, enunciandone la causa nel dispositivo. 287. — _art. 649 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se ciò nonostante viene di nuovo iniziato procedimento penale, il giudice in ogni stato e grado del processo pronuncia sentenza di proscioglimento o di non luogo a procedere, enunciandone la causa nel dispositivo. — _art. 649 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La stessa efficacia ha la sentenza irrevocabile di assoluzione pronunciata a norma dell'articolo 442, se la parte civile ha accettato il rito abbreviato. — _art. 652 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La sentenza penale irrevocabile di assoluzione . . . ha efficacia di giudicato nel giudizio per responsabilità disciplinare davanti alle pubbliche autorità quanto all'accertamento che il fatto non sussiste o non costituisce illecito penale ovvero che l'imputato non lo ha commesso. — _art. 653 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -47,11 +47,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Ne consegue — si legge nel ricorso — che il titolo esecutivo non era ancora completo e che, pertanto, non era maturata l'irrevocabilità formale ex art. 648 cod. proc. pen. che presuppone sia l'accertamento di responsabilità che la determinazione della pena. — _Corte di Cassazione — penale, sez. 5, n. 38861/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo si denunciano vizio di violazione di legge inriferimento agli artt. 648 cod. proc. pen., 146 e 147 cod. — _Corte di Cassazione — penale, sez. 1, n. 37205/2026_ (passaggio letto nel testo integrale della pronuncia)
-- caratteristiche è qualificato comeprocessualmente esistente, esso è anche idoneo, fino alla pronuncia del giudicedell’impugnazione, cui deve essere necessariamente trasmesso, ad impedirel’irrevocabilità della sentenza di condanna e, quindi, la formazione del titoloesecutivo nei termini invocati dal ricorrente, trovando applicazione il dispostodall’art. 648 cod. proc. pen. a mente del quale «sono irrevocabili le sentenzepronunciate in giudizio contro le quali non è ammessa impugnazione diversadalla revisione. — _Corte di Cassazione — penale, sez. 1, n. 36014/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 348 del codice abrogato, qui non si fa più cenno a proscioglimento "pronunciato in giudizio", ma è sfuggito evidentemente al Tribunale rimettente che il successivo art. 648 del codice di procedura penale vigente chiarisce che sono irrevocabili "le sentenze pronunciate in giudizio", contro le quali non è ammessa impugnazione diversa dalla revisione o, se l'impugnazione è ammessa, quando è inutilmente decorso il termine per proporla. — _Corte costituzionale, n. 432/1990_ (passaggio letto nel testo integrale della pronuncia)
 - lata al divieto di bis inidem, copre esclusivamente "il dedotto" e non anche "il deducibile", ossia lequestioni proponibili, ma non dedotte o non valutate nemmeno implicitamente.Si tratta di principi operanti anche in tema di decisioni adottate dalTribunale di sorveglianza rispetto alle quali il principio generale dell'ordinamento,esplicitato dall'art. 649 cod. proc. pen. per il giudizio di cognizione, trovaapplicazione, in forza dell'art. — _Corte di Cassazione — penale, sez. 1, n. 40619/2026_ (passaggio letto nel testo integrale della pronuncia)
 - diinammissibilità» fosse rimesso alla competente sezione penale per la discussionee la decisione nel merito;ritenuto che i motivi di ricorso sono manifestamente infondati;ritenuto, anzitutto, che la Corte territoriale ha correttamente escluso laricorrenza del ne bis in idem, poiché – nei reati di falso – l’identità del fattorilevante ai fini dell’art. 649 cod. proc. pen. va necessariamente riferita al singolodocumento oggetto di falsificazione;considerato, in tale prospettiva, che il «fatto» non coincide con la meracondotta unitaria o contestuale dell’agente, bensì con la specifica attività dicontraffazione o alterazione riferita a ciascun documento, il quale costituisce, perla sua individualità materiale e funzio — _Corte di Cassazione — penale, sez. 7, n. 39936/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 649 del codice di procedura penale e dell'art. — _Corte costituzionale, n. 118/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La disposizione è finalizzata a garantire, anche nella fase esecutiva, l'applicazione del principio generale del ne bis in idem, che trova diretta espressione nell'art. 649, comma 1, cod. proc. pen., a mente del quale «[l]'imputato prosciolto o condannato con sentenza o decreto penale divenuti irrevocabili non può essere di nuovo sottoposto a procedimento penale per il medesimo fatto, neppure se questo viene diversamente considerato per il titolo, per il grado o per le circostanze [...]». — _Corte costituzionale, n. 27/2026_ (passaggio letto nel testo integrale della pronuncia)
+- domandavano che venisse sollevata questione di legittimità costituzionale dell'art. 649 cod. proc. pen. In secondo luogo, sempre le istanti adducevano che l'ordine di demolizione fosse incompatibile con successivi provvedimenti adottati dal Comune interessato. — _Corte costituzionale, n. 7/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 37205/2026, Corte di Cassazione — penale, sez. 1, n. 36014/2026, Corte costituzionale, n. 432/1990, Corte di Cassazione — penale, sez. 1, n. 39123/2026, Corte di Cassazione — civile, sez. 1, n. 22605/2026, Corte di Cassazione — civile, sez. 3, n. 19337/2026.
 
 ## Fonti con versione
 - art. 648 c.p.p. (Irrevocabilità delle sentenze e dei decreti penali) — testo vigente, aggiornamento archivio n.d., versione `61783682f20a5a32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art648
@@ -73,11 +74,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 6, n. 27100/2026 (testo integrale) — versione `a90cd4b662e937b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026627100S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 38861/2026 (testo integrale) — versione `7addf6a1d3ec0092` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538861S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 37205/2026 (testo integrale) — versione `76292038ff478c46` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137205S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 36014/2026 (testo integrale) — versione `9fa22bc113325337` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136014S&rows=1&wt=json
-- Corte costituzionale, n. 432/1990 (testo integrale) — versione `cc1:7fe38964ac6b` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/432
 - Corte di Cassazione — penale, sez. 1, n. 40619/2026 (testo integrale) — versione `b1a4af1d50d9b980` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140619S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 39936/2026 (testo integrale) — versione `c09a077555c0c055` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739936O&rows=1&wt=json
+- Corte costituzionale, n. 118/2026 (testo integrale) — versione `cc1:e45dc786f287` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/118
+- Corte costituzionale, n. 27/2026 (testo integrale) — versione `cc1:cc1a22e5da99` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/27
+- Corte costituzionale, n. 7/2023 (testo integrale) — versione `cc1:3d80db5493f9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/7
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|432/1990, pronuncia:Corte di Cassazione — penale|37205/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|36014/2026

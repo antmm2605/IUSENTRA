@@ -1,7 +1,7 @@
 # Arricchimento senza causa
 
-- ID: `ist-cc-arricchimento-senza-causa` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-arricchimento-senza-causa` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2041 c.c., art. 2042 c.c..
 
@@ -40,11 +40,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - e inquanto accertamento in fatto, di un’attività del tutto estranea all’oggettodel subappalto, di un diverso contratto o di un’opera autonoma, ma dimaggiori lavorazioni svolte nello stesso cantiere e in relazione allamedesima commessa.Né l’esito cambia tenendo conto della domanda subordinata diarricchimento ingiustificato.La domanda subordinata ex art. 2041 c.c. non determina automaticamentela competenza del giudice ordinario.È vero che l’azione di arricchimento ha fonte legale e, astrattamente, non èuna domanda contrattuale. — _Corte di Cassazione — civile, sez. 3, n. 29649/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 99, 112e 115 c.p.c., nonché dell'art. 2041 c.c., in relazione all'art. — _Corte di Cassazione — civile, sez. 2, n. 29530/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per violazione o falsaapplicazione dell'art. 2041 c.c. e, altresì, la violazione dell'art. — _Corte di Cassazione — civile, sez. 2, n. 29542/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 16864) al sorgere di crediti da arricchimento senza giusta causa ex art. 2041 cod. civ. (Corte di cassazione, sezione terza civile, ordinanza 7 giugno 2018, n. — _Corte costituzionale, n. 7/2026_ (passaggio letto nel testo integrale della pronuncia)
-- non sarebbe invocabile nelle controversie in cui la domanda sia volta ad ottenere il solo adempimento dell'obbligazione contrattuale di cui sia controversa l'entità, o la soddisfazione di crediti indennitari o restitutori non connessi all'adempimento, come nella fattispecie ex art. 2041 cod. civ. Ad avviso dell'interveniente, nel caso di specie l'accertamento richiesto dalla ricorrente nel giudizio principale involge «molteplici fatti (anche delle condizioni sociali e patrimoniali delle parti) che non si conciliano con la finalità dell'istituto» in esame e può richiedere una valutazione, anche d'ufficio, di carattere equitativo, ai sensi d — _Corte costituzionale, n. 222/2023_ (passaggio letto nel testo integrale della pronuncia)
 - e 27008/2024,citate) hanno chiarito che, ai fini del rispetto della regola disussidiarietà di cui all'art. 2042 c.c., la domanda di ingiustificatoarricchimento (avanzata autonomamente ovvero in viasubordinata rispetto ad altra domanda principale) è proponibileove la diversa azione - sia essa fondata sul contratto ovvero suuna specifica disposizione di legge ovvero ancora su clausolagenerale - si riveli carente ab origine del titolo giustificativo,restando viceve — _Corte di Cassazione — civile, sez. 2, n. 29542/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Violazione e/o falsa applicazione dell’art.2042 c.c.».La Corte d’appello avrebbe errato nel reputare insussistente ilrequisito della sussidiarietà di cui all’art. — _Corte di Cassazione — civile, sez. 1, n. 27862/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +50,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29530/2026, Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte costituzionale, n. 222/2023.
 
 ## Fonti con versione
 - art. 2041 c.c. (Azione generale di arricchimento) — testo vigente, aggiornamento archivio n.d., versione `c979cad313918f1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2041
@@ -65,10 +64,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 409/2002 (testo integrale) — versione `cc1:3a506bbbc296` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/409
 - Corte di Cassazione — civile, sez. 3, n. 29649/2026 (testo integrale) — versione `00b41ff3c6d04afa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329649O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29530/2026 (testo integrale) — versione `2c19edfc49731c99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229530O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29542/2026 (testo integrale) — versione `bbaa788af3f198dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229542O&rows=1&wt=json
 - Corte costituzionale, n. 7/2026 (testo integrale) — versione `cc1:01f8e20f1ac5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/7
-- Corte costituzionale, n. 222/2023 (testo integrale) — versione `cc1:55f585203088` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/222
+- Corte di Cassazione — civile, sez. 2, n. 29542/2026 (testo integrale) — versione `bbaa788af3f198dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229542O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27862/2026 (testo integrale) — versione `c72fc21dd7489305` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127862O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27862/2026, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|29530/2026

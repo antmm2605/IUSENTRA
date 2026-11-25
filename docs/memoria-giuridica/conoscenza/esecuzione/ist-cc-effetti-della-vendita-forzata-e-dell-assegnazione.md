@@ -1,6 +1,6 @@
 # Effetti della vendita forzata e dell'assegnazione
 
-- ID: `ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2919 c.c., art. 2920 c.c., art. 2921 c.c., art. 2922 c.c..
@@ -44,12 +44,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il primo motivo di ricorso.Col primo motivo è denunciata la violazione dell’art. 2919 c.c..La tesi del ricorrente si può così riassumere:-) l’art. — _Corte di Cassazione — civile, sez. 3, n. 27450/2026_ (passaggio letto nel testo integrale della pronuncia)
 - itore pignorante chirografario ed agliintervenuti possono essere opposte le cessioni ultratriennali solo setrascritte prima del pignoramento mentre quelle non trascritte, ma aventidata certa anteriore al pignoramento, solo se per periodi infratriennali edentro il termine di un anno dal pignoramento (art.2918 c.c.).In forza del principio di cui all’art.2919 c.c. e della conseguente regolagenerale di sostanziale equiparazione -ai fini dell'opponibilità degli attidispositivi del debitore esecutato (e di quello il cui debito sia assistito dagaranzia ipotecaria) - delle posizioni di creditore pignorante eaggiudicatario, il regime di cui all’art.2924 c.c. — _Corte di Cassazione — civile, sez. 3, n. 9300/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e all’art. 2919 c.c. per avere la Corteterritoriale da una parte erroneamente ritenuto efficace il pignoramentoimmobiliare pur essendo stato trascritto successivamente al deposito dell’istanzadi vendita; dall’altra per non aver ritenuto il procedimento estinto per inerzia del N. — _Corte di Cassazione — civile, sez. 3, n. 7676/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2.2.- Nel merito, l'Avvocatura generale osserva che i conflitti tra l'aggiudicatario e i terzi titolari di diritti minori sono regolati dagli artt. 2919, 2913, 2914, 2915 e 2916 cod. civ., mentre le formalità indicate nell'art. — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 619 c.p.c., in sua pendenza; che,tuttavia, ciò non era avvenuto, ma comunque, per il combinato disposto degli artt. 2920 c.c. e 620 c.p.c., il terzo proprietario può esercitare l’azione ordinaria per l’accertamento della proprietà dei beni mobili assegnati al creditore procedente in malafede. — _Corte di Cassazione — civile, sez. 3, n. 13362/2023_ (passaggio letto nel testo integrale della pronuncia)
 - (il quale conferma la natura derivativa della vendita forzata), la succitata disposizione va letta unitamente all’art. 2920 cod. civ., che –dettando per l’esecuzione su cosa mobile la regola secondo cui «coloro che avevano la proprietà o altri diritti reali su di essa, ma non hanno fatto valere le loro ragioni sulla somma ricavata dall’esecuzione, non possono farle valere nei confronti dell’acquirente di buona fede, né possono ripetere dai creditori la somma distribuita» – letto — _Corte di Cassazione — civile, sez. 3, n. 27677/2022_ (passaggio letto nel testo integrale della pronuncia)
+- o dell’opposizione e chiamòin causa il creditore procedente (Banca Nazionale del Lavoro), il creditoreintervenuto (Banca di Credito Cooperativo “ Alto Tirreno della Calabria”) ed ilcustode giudiziario (Sabrina Sorace).Nei loro confronti chiese che, in caso di accoglimento dell’opposizione, i terzichiamati in causa fossero condannati, ai sensi dell’art. 2921 c.c., a restituirgliil prezzo pagato per l’aggiudicazione e risarcirgli i danni “morali epatrimoniali”.Sabrina Sorace contestò la domanda e chiamò in causa il proprio assicuratoredella responsabilità civile (Unipolsai s.p.a.) per essere garantita in caso disoccombenza.3. — _Corte di Cassazione — civile, sez. 3, n. 27450/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Non v’è dubbio, invero, che: - la garanzia dell’esistenza del credito ceduto,cui è tenuto il cedente (anche se si tratta, come può evincersi dall’art. 2921 c.c., del Fallimento: art. — _Corte di Cassazione — civile, sez. 1, n. 1463/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 27450/2026, Corte costituzionale, n. 151/2026, Corte di Cassazione — civile, sez. 2, n. 6964/2026, Corte di Cassazione — civile, sez. 1, n. 6804/2026, Corte di Cassazione — civile, sez. 3, n. 27654/2026.
 
 ## Fonti con versione
 - art. 2919 c.c. (Effetto traslativo della vendita forzata) — testo vigente, aggiornamento archivio n.d., versione `0b11862596d59a06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2919
@@ -71,12 +72,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2928 c.c. (Assegnazione di crediti) — testo vigente, aggiornamento archivio n.d., versione `b706ce953f4a1b01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2928
 - art. 2929 c.c. (Nullità del processo esecutivo) — testo vigente, aggiornamento archivio n.d., versione `896f6391c8f58504` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2929
 - art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
-- Corte di Cassazione — civile, sez. 3, n. 27450/2026 (testo integrale) — versione `93aa0196299fb7d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327450O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 9300/2026 (testo integrale) — versione `51f4734d10f5c460` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309300O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 7676/2026 (testo integrale) — versione `983a9bfd8e15b55a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307676O&rows=1&wt=json
-- Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
 - Corte di Cassazione — civile, sez. 3, n. 13362/2023 (testo integrale) — versione `6b7a09963ade1366` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023313362O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27677/2022 (testo integrale) — versione `c817086d3e1771e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022327677S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 27450/2026 (testo integrale) — versione `93aa0196299fb7d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327450O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 1463/2026 (testo integrale) — versione `a9c84b2d8feb10a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026101463S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6964/2026, pronuncia:Corte costituzionale|151/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1463/2026, pronuncia:Corte di Cassazione — civile|6964/2026

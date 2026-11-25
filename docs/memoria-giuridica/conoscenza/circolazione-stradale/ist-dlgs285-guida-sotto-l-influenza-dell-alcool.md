@@ -1,6 +1,6 @@
 # Guida sotto l'influenza dell'alcool
 
-- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 186 d.lgs. 285/1992 (codice della strada).
@@ -51,7 +51,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Violazione o erronea applicazione dell'art. 186, comma 2, d. Igs 285/1992 e 533 cod. — _Corte di Cassazione — penale, sez. 7, n. 40268/2026_ (passaggio letto nel testo integrale della pronuncia)
+- per il reato di guida in stato di ebbrezza, il giudice possa non di meno applicare la sanzione amministrativa accessoria della sospensione della patente di guida, anche se l'art. 186 del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada) richiede testualmente una sentenza di condanna o di applicazione della pena su richiesta delle parti, mentre in generale, con una sentenza di proscioglimento, il giudice non applica la sanzione amministrativa. — _Corte costituzionale, n. 173/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,10 +59,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 38293/2026, Corte di Cassazione — penale, sez. 7, n. 38301/2026, Corte costituzionale, n. 166/2025, Corte costituzionale, n. 16/2022.
 
 ## Fonti con versione
 - art. 186 d.lgs. 285/1992 (codice della strada) (Guida sotto l'influenza dell'alcool) — testo vigente, aggiornamento archivio 21/11/2026, versione `1e8ee0ded6b77839` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art186
-- Corte di Cassazione — penale, sez. 7, n. 40268/2026 (testo integrale) — versione `42fbc963d7bab4a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740268O&rows=1&wt=json
+- Corte costituzionale, n. 173/2022 (testo integrale) — versione `cc1:c5edbdd398e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/173
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|173/2022, pronuncia:Corte di Cassazione — penale|40268/2026

@@ -1,6 +1,6 @@
 # Servizi di pagamento
 
-- ID: `ist-tub-servizi-di-pagamento` · materia: bancario e finanziario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-tub-servizi-di-pagamento` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 126-bis d.lgs. 385/1993 (TUB), art. 126-quater d.lgs. 385/1993 (TUB), art. 126-quinquies d.lgs. 385/1993 (TUB), art. 126-sexies d.lgs. 385/1993 (TUB).
@@ -19,7 +19,7 @@
 
 ## Eccezioni e tranelli
 - In deroga all'articolo 127, comma 1, le parti possono accordarsi nel senso che le previsioni del presente capo non si applicano, interamente o parzialmente, se l'utilizzatore di servizi di pagamento non è un consumatore, né una micro-impresa. Resta fermo in ogni caso quanto stabilito dal regolamento (UE) 2015/751 del Parlamento europeo e del Consiglio, del 29 aprile 2015, dal regolamento (UE) 2021/1230 del Parlamento europeo e del Consiglio, del 14 luglio 2021, e dal regolamento (UE) 2024/886 del Parlamento europeo e del Consiglio, del 13 marzo 2024 . — _art. 126-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Non si applica l'articolo 59-quater, comma 1, lettere a), b), d), e), f), g), s), t), v), z) e aa), del codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206. 119. — _art. 126-quater d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Non si applica l'articolo 59-quater, comma 1, lettere a), b), d), e), f), g), s), t), v), z) e aa), del codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206. — _art. 126-quater d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - I soggetti, diversi da un consumatore, che accettino in pagamento moneta elettronica possono regolare in via contrattuale con l'emittente di moneta elettronica le condizioni del rimborso loro spettante nei suoi confronti, anche in deroga al comma 1. — _art. 126-novies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
@@ -70,3 +70,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

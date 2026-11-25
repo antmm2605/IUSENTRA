@@ -1,7 +1,7 @@
 # Impossibilità sopravvenuta
 
-- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1463 c.c., art. 1464 c.c., art. 1465 c.c., art. 1466 c.c..
 
@@ -45,8 +45,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - le di Firenze.In via subordinata e riconvenzionale aveva chiesto, qualora il con-tratto concluso tra le parti con lettera di commessa dell'11 maggio2020 non fosse stato ritenuto già risolto, la declaratoria di risoluzionedello stesso per grave inadempimento di VIGNOLBAGS SRL oppurel'accertamento della liberazione dell'Amministrazione ai sensi dell'art.1463 c.c., per l'impossibilità oggettiva di utilizzare le mascherine og-getto della fornitura, in quanto sottoposte a sequestro penale, con con-seguente accertamento dell'insussistenza di somme dovute alla societàopposta.Costituitasi nel giudizio di opposizione, VIGNOLBAGS SRL avevacontestato la sussistenza dei presupposti della sospensione, deducendoSez. — _Corte di Cassazione — civile, sez. 1, n. 29361/2026_ (passaggio letto nel testo integrale della pronuncia)
 - erale delle Camere di commercio, giusto l’art.20, comma 1, della legge n.580/93) determina l’impossibilitàgiuridica sopravvenuta della prestazione e comporta e giustifica la risoluzione anticipata del rapporto secondo l’art. 1463 c.c. (trale più recenti, Cass. — _Corte di Cassazione — civile, sez. L, n. 29223/2026_ (passaggio letto nel testo integrale della pronuncia)
 - requisiti di idoneità morale cui la norma censurata subordina la possibilità di svolgimento dell'attività dedotta nel contratto di collaborazione coordinata e continuativa, è circostanza idonea a determinare l'impossibilità sopravvenuta della prestazione, sub specie di impossibilità giuridica, cui consegue la risoluzione del rapporto contrattuale (art. 1463 del codice civile). — _Corte costituzionale, n. 152/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Nel giudizio davanti al giudice del lavoro di Roma - prosegue il giudice a quo - si era costituito il MEF, negando la configurabilità di un rapporto subordinato di pubblico impiego e rilevando che la disposizione legislativa che aveva soppresso il SECIT costituiva una causa sopravvenuta d'impossibilità totale della prestazione, ai sensi dell'art. 1463 cod. civ., ed in ogni caso segnalando l'entrata in vigore, sin dal 6 ottobre 2010, dell'art. — _Corte costituzionale, n. 160/2013_ (passaggio letto nel testo integrale della pronuncia)
-- 1559 c.c.»; che, ad avviso del rimettente, «il rapporto sinallagmatico prevede necessariamente la corrispettività delle prestazioni ed in mancanza, il contratto, ai sensi dell'art. 1463 c.c., è nullo per impossibilità originaria o sopravvenuta dell'oggetto e, quindi, il somministrato ha diritto alla ripetizione di quanto già corrisposto oltre al risarcimento del danno»; che il giudice a quo aggiunge che «il soggetto che non è in grado di eseguire la prestazione dovuta non può richiedere la controprestazione (nel caso di specie invio f — _Corte costituzionale, n. 262/2006_ (passaggio letto nel testo integrale della pronuncia)
 - 1258 c.c.); particolarmenteconfacente a questa ipotesi risulta essere l’art. 1464 c.c., che contemplaun margine di tutela conservativa nell’attribuire all’altra parte il “diritto auna corrispondente riduzione della prestazione da essa dovuta”, salvoconsentirle il recesso dal contratto “qualora non abbia un interesseapprezzabile all’adempimento parziale”.Infine, l’ordinamento prende in considerazione l’ipotesi della“impossibilità sol — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -55,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 160/2013, Corte costituzionale, n. 262/2006, Corte costituzionale, n. 90/1984, Corte di Cassazione — civile, sez. 3, n. 690/2025, Corte di Cassazione — civile, sez. 5, n. 31488/2023, Corte di Cassazione — civile, sez. 5, n. 31477/2023.
 
 ## Fonti con versione
 - art. 1463 c.c. (Impossibilità totale) — testo vigente, aggiornamento archivio n.d., versione `3829f3215cc4c38a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1463
@@ -71,9 +70,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29223/2026 (testo integrale) — versione `c716287c200309b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29223O&rows=1&wt=json
 - Corte costituzionale, n. 152/2022 (testo integrale) — versione `cc1:c8fb48025d60` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/152
-- Corte costituzionale, n. 160/2013 (testo integrale) — versione `cc1:2f09921d6f8b` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/160
-- Corte costituzionale, n. 262/2006 (testo integrale) — versione `cc1:86db43c3ac5c` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/262
 - Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24691/2022, pronuncia:Corte costituzionale|160/2013, pronuncia:Corte costituzionale|262/2006
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24691/2022

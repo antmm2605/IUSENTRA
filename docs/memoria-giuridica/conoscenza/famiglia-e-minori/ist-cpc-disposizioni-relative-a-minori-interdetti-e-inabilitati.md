@@ -1,6 +1,6 @@
 # Disposizioni relative a minori interdetti e inabilitati
 
-- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.64 c.p.c., art. 473-bis.65 c.p.c., art. 473-bis.66 c.p.c..
@@ -22,7 +22,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Non sono soggetti alla prescrizione i diritti indisponibili e gli altri diritti indicati dalla legge. — _art. 2934 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
-- Il tribunale, se non crede di revocare l'autorizzazione o disporre una nuova vendita su prezzo base inferiore, autorizza la vendita a trattative private. 173. — _art. 473-bis.66 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il tribunale, se non crede di revocare l'autorizzazione o disporre una nuova vendita su prezzo base inferiore, autorizza la vendita a trattative private. — _art. 473-bis.66 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - I provvedimenti relativi ai minori, agli interdetti e agli inabilitati sono pronunciati dal tribunale in camera di consiglio, salvo che la legge disponga altrimenti. — _art. 473-bis.64 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,3 +59,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

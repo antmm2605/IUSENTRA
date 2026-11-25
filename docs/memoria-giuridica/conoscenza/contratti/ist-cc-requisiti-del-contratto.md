@@ -1,7 +1,7 @@
 # Requisiti del contratto
 
-- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1325 c.c..
 
@@ -40,7 +40,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - vuto riguardoalla qualità delle parti, richieda o meno la fissazione di un terminecerto nel caso quello pattuito sia sine die – nella specie ilpagamento del corrispettivo dell’appalto, dipendentedall’erogazione di un contributo da parte di un terzo – senza chetale incertezza determini l’invalidità del contratto, non essendo iltermine, a norma dell’art. 1325 c.c., elemento essenziale di esso(Cass. — _Corte di Cassazione — civile, sez. 2, n. 29167/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to, ovvero dalla illiceità degli stessi; che tale previsione avrebbe subordinato gli effetti del contratto di locazione all'esistenza di un requisito estraneo successivo alla manifestazione di volontà delle parti e alla formazione del contratto, individuando un ulteriore elemento costitutivo del contratto, oltre a quelli codificati e previsti dall'art. 1325 cod. civ.; che la previsione della sanzione della nullità, collegata alla violazione di un incombente di natura fiscale, pare al rimettente irragionevole, nella misura in cui determina la caducazione del contratto per effetto dell'omissione di un adempimento di natura tributaria imposto ad entrambe le parti, successivo alla formazione del sinallagma contrat — _Corte costituzionale, n. 420/2007_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -48,6 +47,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 420/2007.
 
 ## Fonti con versione
 - art. 1325 c.c. (Indicazione dei requisiti) — testo vigente, aggiornamento archivio n.d., versione `81bc442867e08ebf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1325
@@ -61,7 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 26/2003 (testo integrale) — versione `cc1:6e273019ab68` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/26
 - Corte di Cassazione — civile, sez. 2, n. 29167/2026 (testo integrale) — versione `4853ab1c550b7e0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229167O&rows=1&wt=json
-- Corte costituzionale, n. 420/2007 (testo integrale) — versione `cc1:24d4be82f06d` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/420
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|420/2007

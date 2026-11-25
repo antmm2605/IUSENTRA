@@ -1,7 +1,7 @@
 # Accordi di ristrutturazione, convenzione di moratoria e accordi su crediti tributari e contributivi
 
-- ID: `ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 57 d.lgs. 14/2019 (CCII), art. 58 d.lgs. 14/2019 (CCII), art. 59 d.lgs. 14/2019 (CCII), art. 60 d.lgs. 14/2019 (CCII).
 
@@ -52,7 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 267/1942, la cui formulazione letterale coincide con l'art. 59 del d.lvo. n. 14/2019, anticipandone, pertanto, l'entrata in vigore ordinaria, formalmente prevista per il 15 luglio 2022. — _Corte di Cassazione — civile, sez. 1, n. 6662/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -62,7 +62,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 
 ## Fonti con versione
 - art. 57 d.lgs. 14/2019 (CCII) (Accordi di ristrutturazione dei debiti) — testo vigente, aggiornamento archivio 21/11/2026, versione `735ff6b35fb5d61a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art57
@@ -73,8 +73,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 62 d.lgs. 14/2019 (CCII) (Convenzione di moratoria) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cadb6a95ae37a6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art62
 - art. 63 d.lgs. 14/2019 (CCII) (Transazione su crediti tributari e contributivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `ae0b7e5dde7d36c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art63
 - art. 64 d.lgs. 14/2019 (CCII) (Effetti degli accordi di ristrutturazione sulla disciplina societaria e sui contratti in caso di concessione di misure protettive) — testo vigente, aggiornamento archivio 21/11/2026, versione `e74d2383457c8ccf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64
-- Corte di Cassazione — civile, sez. 1, n. 6662/2026 (testo integrale) — versione `5c8f960139ba7b98` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026106662O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6662/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6662/2026

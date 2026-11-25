@@ -1,7 +1,7 @@
 # Opposizione alla richiesta di archiviazione
 
-- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova.
 
@@ -41,12 +41,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - 34, comma 2, del codice di procedura penale, nella parte in cui non prevede l'incompatibilità del GIP a partecipare al giudizio di opposizione alla richiesta di archiviazione «di cui all'art. 410 cod. proc. pen.» dopo che, nel rigettare una richiesta di emissione di decreto penale di condanna, si sia espresso in merito alla sussistenza di una causa di non punibilità, per contrasto con gli artt. — _Corte costituzionale, n. 93/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Sostiene chel’espressione «esprimo volontà querelatoria» avrebbe dovuto essere valutata nelcontesto complessivo delle denunce, tenendo conto della contestuale rinuncia dellepersone offese a ricevere l’avviso previsto dall’art. 408 cod. proc. pen. Contestaaltresì l’affermazione della procedibilità d’ufficio del reato di cui al capo H), chereato, assunto come violazione più grave, inciderebbe sull’intero accordosanzionatorio. — _Corte di Cassazione — penale, sez. 5, n. 39342/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Esso,infatti, non accerta l’insussistenza del reato, ma si limita a rilevare che gli elementiacquisiti non consentono di formulare una ragionevole previsione di condanna,secondo la regola di giudizio fissata dall’art. 408 cod. proc. pen. come modificatodal d.lgs. — _Corte di Cassazione — penale, sez. 2, n. 37542/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Si tratta della medesima regola prevista dall'art. 408 cod. proc. pen., nella formulazione modificata dall'art. — _Corte costituzionale, n. 179/2024_ (passaggio letto nel testo integrale della pronuncia)
 - pen., sarebbe nullo se emesso senza l'osservanza della speciale procedura prevista al comma 1-bis di detta norma (che presuppone una richiesta in tal senso del pubblico ministero e l'avviso all'indagato e alla persona offesa), non essendo le disposizioni generali contenute negli artt. 408 e seguenti cod. proc. pen. idonee a garantire il contraddittorio dell'indagato e della persona offesa sulla configurabilità della causa di non punibilità (sono richiamate Corte di cassazione, sezione sesta penale, sentenza 16 gennaio-13 febbraio 2018, n. — _Corte costituzionale, n. 116/2023_ (passaggio letto nel testo integrale della pronuncia)
-- di un diritto di carattere civile; la causa riguardava una denuncia per lesioni e molestie produttive di danni risarcibili; la querelante, oltre a chiedere la punizione del colpevole, aveva manifestato la sua intenzione di costituirsi parte civile nel procedimento penale e aveva chiesto di essere avvisata dell'eventuale archiviazione ai sensi dell'art. 408 del codice di procedura penale. — _Corte costituzionale, n. 249/2020_ (passaggio letto nel testo integrale della pronuncia)
 - pen.), opposizione che, a sua volta, può essere proposta solo dalla persona offesa, ai sensi dell'art. 410 cod. proc. pen. Poiché il reclamo di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 40560/2026_ (passaggio letto nel testo integrale della pronuncia)
+- , adottando unaricostruzione del fatto radicalmente diversa e mai prospettata dall'organorequirente, che non aveva messo in dubbio la falsità ideologica della sentenza, sullaquale la parte offesa non ha potuto esprimere le proprie doglianze incontraddittorio; in tal modo, l'ordinanza avrebbe svuotato di contenuto il rimediooppositivo previsto dall'art. 410 cod. proc. pen. che presuppone invece il confrontodel Giudice per le indagini preliminari tra la richiesta del P.M. — _Corte di Cassazione — penale, sez. 5, n. 37820/2026_ (passaggio letto nel testo integrale della pronuncia)
+- I familiari del deceduto, nella qualità di persone offese dal reato, hanno presentato opposizione contro la richiesta di archiviazione ai sensi dell'art. 410 cod. proc. pen. e, venuti a conoscenza dell'identità del giudice che aveva fissato l'udienza in camera di consiglio, hanno proposto la dichiarazione di ricusazione. — _Corte costituzionale, n. 132/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Esso è infatti limitato, ai sensi dell'art. 410, comma 1, cod. proc. pen., alla verifica che l'opponente abbia indicato indagini suppletive pertinenti al caso concreto, senza potersi estendere a valutazioni anticipate di merito, stante il carattere tassativo delle ragioni di inammissibilità. — _Corte costituzionale, n. 59/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3 e 112 Cost.,dell'art. 409 cod. proc. pen., per non aver previsto che il giudice per le indaginipreliminari possa ordinare al pubblico ministero, quando questi non vi abbia giàprovveduto, di iscrivere nel registro di cui all'art. — _Corte di Cassazione — penale, sez. 5, n. 37820/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_opposizione_archiviazione»
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 39342/2026, Corte di Cassazione — penale, sez. 2, n. 37542/2026, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 249/2020, Corte di Cassazione — penale, sez. 1, n. 35196/2026, Corte di Cassazione — penale, sez. 5, n. 34289/2026.
 
 ## Fonti con versione
 - art. 408 c.p.p. (Richiesta di archiviazione per infondatezza della notizia di reato) — testo vigente, aggiornamento archivio n.d., versione `0dac6e79eddbc0bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art408
@@ -62,15 +63,16 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte costituzionale, n. 93/2024 (testo integrale) — versione `cc1:70803e4a8c39` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/93
-- Corte di Cassazione — penale, sez. 5, n. 39342/2026 (testo integrale) — versione `1948f8f0a42c2be0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539342O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 37542/2026 (testo integrale) — versione `66cf0578a8dad90e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237542S&rows=1&wt=json
-- Corte costituzionale, n. 179/2024 (testo integrale) — versione `cc1:ea10694f5078` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/179
 - Corte costituzionale, n. 116/2023 (testo integrale) — versione `cc1:9bee451ca9b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/116
-- Corte costituzionale, n. 249/2020 (testo integrale) — versione `cc1:72234554c206` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/249
 - Corte di Cassazione — penale, sez. 6, n. 40560/2026 (testo integrale) — versione `242ea5b009958b1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640560S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 37820/2026 (testo integrale) — versione `6b57f91fd667f8be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537820S&rows=1&wt=json
+- Corte costituzionale, n. 132/2026 (testo integrale) — versione `cc1:ef525cac4a68` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/132
+- Corte costituzionale, n. 59/2026 (testo integrale) — versione `cc1:64b48638aa17` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/59
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpp:409
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:6, pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|179/2024, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|93/2024, pronuncia:Corte di Cassazione — penale|37542/2026, pronuncia:Corte di Cassazione — penale|39342/2026, pronuncia:Corte di Cassazione — penale|40560/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|35196/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte costituzionale|179/2024, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte di Cassazione — penale|37542/2026, pronuncia:Corte di Cassazione — penale|39342/2026
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|35196/2026

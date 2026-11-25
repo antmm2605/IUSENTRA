@@ -1,7 +1,7 @@
 # Forma e degli effetti della donazione
 
-- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 782 c.c., art. 783 c.c., art. 784 c.c., art. 785 c.c..
 
@@ -48,12 +48,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - riconoscimento del suo diritto alla revoca per sopravvenienza dei figli(salva l’opponibilità della decisione che non è questione oggetto di questo giudizio): la questione permane perché, a differenza del fondo patrimoniale, la donazione obnuziale, come precisato anche da questa Corte, non viene meno per sopravvenuto scioglimento del matrimonio; l'art. 785 secondo comma cod. civ., infatti, laddove prevede la caducazione delle donazioni obnuziali a seguito dell'annullamento del matrimonio, non trova applicazione per il caso del suo scioglimento, poiché questo non elide ilvincolo coniugale per vizi inerenti al suo momento genetico, ma ne presuppone la validità, limitandosi a rimuoverne gli effetti per vicende sopravvenute ed — _Corte di Cassazione — civile, sez. 2, n. 1950/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Francesco Graziano.1.- Maggi Fiorella convenne in giudizio, dinanzi al Tribunale di Pavia,Accomando Graziano, da anni intimo amico, al fine di far accertare edichiarare la nullità per difetto di forma, ex artt. 782 e 2699 c.c., di due donazioni di denaro da lei eseguite in favore del secondo, destinate percomune volontà alla ristrutturazione di un immobile di proprietà delbeneficiario, mediante: 1) trasferimento del controvalore di fondiobbligaz — _Corte di Cassazione — civile, sez. 2, n. 20233/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il ricorrente non considera che l’atto non è statoqualificato dal giudice d’appello quale donazione diretta, quindi,soggetta ai requisiti di forma di cui agli artt. 782 c.c. e 48 dellalegge n. — _Corte di Cassazione — civile, sez. 2, n. 18482/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2, 3 e 41 della Costituzione; che tale questione è stata proposta da un notaio chiamato a redigere un atto pubblico di donazione, a norma dell'art. 782 cod. civ.; che il soggetto rimettente svolge numerosi argomenti a favore della propria legittimazione a sollevare questione incidentale di legittimità costituzionale, in applicazione degli artt. — _Corte costituzionale, n. 52/2003_ (passaggio letto nel testo integrale della pronuncia)
-- 9450/2024).Con il sesto motivo si contesta la sentenza impugnata per «violazionedell’art.783 c.c. in relazione all’art.260 co.1. — _Corte di Cassazione — civile, sez. 3, n. 11486/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, n.1929 del 28 gennaio 2026).Per di più, nella fattispecie Maria Rosaria Della Mura è litisconsortenecessaria, in quanto il giudizio di divisione deve svolgersi, ai sensi dell’art.784 c.c., a pena di nullità, con la partecipazione di tutti i condividenti, la cuiqualità di litisconsorti necessari permane in ogni stato e grado del processo,indipendentemente dall’attività e dal comportamento processuale di ciascunaparte, e anche se oggetto del giudizio di impugnazione siano esclusivamentei conguagli (Cass., Sez. — _Corte di Cassazione — civile, sez. 2, n. 27732/2026_ (passaggio letto nel testo integrale della pronuncia)
-- E’ pacifico il principio che il giudizio di divisione debba svolgersi, ai sensidell’art. 784 cod. civ., a pena di nullità, con la partecipazione di tutti i condividenti, la cui qualità di litisconsorti necessari permane in ogni stato e grado del processo, indipendentemente dall’attività e dal comportamento processuale di ciascuna parte (Cass. — _Corte di Cassazione — civile, sez. 2, n. 12407/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 76 della Costituzione: ciò in quanto detto decreto sarebbe stato viziato da eccesso di delega legislativa, per avere ecceduto i limiti di materia fissati dall'art.27 della legge delegante n.230 del 1950, in relazione alle donazioni valide ad evitare il provvedimento di esproprio, avendo ritenuto tali solo quelle prevedute dall'art. 785 del codice civile fatte in riguardo di un matrimonio "futuro e determinato", contrariamente al generico disposto del citato art. — _Corte costituzionale, n. 160/1975_ (passaggio letto nel testo integrale della pronuncia)
+- 20 della legge stralcio è conforme all'art. 785 Cod. civ. nel richiedere che le donazioni siano fatte in riguardo di un matrimonio determinato e futuro, secondo l'intento del legislatore di salvare la efficacia delle donazioni compiute per facilitare la formazione di nuove famiglie e non già di quelle compiute a favore di famiglie già costituite. — _Corte costituzionale, n. 31/1960_ (passaggio letto nel testo integrale della pronuncia)
+- 27 della legge delegante in relazione alle donazioni valide ad evitare il provvedimento di esproprio, per avere ritenuto tali solo quelle prevedute dall'art. 785 Cod. civ., e cioè fatte "in riguardo di un determinato futuro matrimonio"; 4) avrebbe ecceduto, sotto altro profilo, i limiti fissati dal detto art. — _Corte costituzionale, n. 73/1958_ (passaggio letto nel testo integrale della pronuncia)
+- In via subordinata, laMandini chiese fosse respinta la domanda di divisione, previoaccertamento che la compravendita costituiva un negotium mixtumcon donazione prevalente, nullo per difetto di forma, ovvero daannullare ex art. 787 c.c. per errore sul motivo, ovvero ancora, darevocare per ingratitudine ex art. — _Corte di Cassazione — civile, sez. 2, n. 24534/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20233/2026, Corte di Cassazione — civile, sez. 2, n. 18482/2026, Corte costituzionale, n. 52/2003, Corte di Cassazione — civile, sez. 3, n. 11486/2026, Corte di Cassazione — civile, sez. 2, n. 27732/2026, Corte di Cassazione — civile, sez. 2, n. 12407/2025.
 
 ## Fonti con versione
 - art. 782 c.c. (Forma della donazione) — testo vigente, aggiornamento archivio n.d., versione `57c62ce1506e0430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art782
@@ -89,12 +88,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 19114/2026 (testo integrale) — versione `4728d1a0c3ee81c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219114O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1950/2026 (testo integrale) — versione `8d1a37c3e448b309` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201950O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20233/2026 (testo integrale) — versione `d8d4c395aff9f5fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220233O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18482/2026 (testo integrale) — versione `ae3d688850570ada` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218482O&rows=1&wt=json
-- Corte costituzionale, n. 52/2003 (testo integrale) — versione `cc1:ef9619108463` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/52
-- Corte di Cassazione — civile, sez. 3, n. 11486/2026 (testo integrale) — versione `5c9b0b7afaef8fa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311486O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27732/2026 (testo integrale) — versione `2c77f7e109d6ff48` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227732O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12407/2025 (testo integrale) — versione `1130fa78131a48fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025212407O&rows=1&wt=json
+- Corte costituzionale, n. 160/1975 (testo integrale) — versione `cc1:19fc8b5d1989` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/160
+- Corte costituzionale, n. 31/1960 (testo integrale) — versione `cc1:4df8ec402beb` — https://www.cortecostituzionale.it/scheda-pronuncia/1960/31
+- Corte costituzionale, n. 73/1958 (testo integrale) — versione `cc1:e4b0dc58a9a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1958/73
+- Corte di Cassazione — civile, sez. 2, n. 24534/2026 (testo integrale) — versione `91e781911da90ed9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224534O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|31/1960, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|24534/2026, pronuncia:Corte costituzionale|52/2003, pronuncia:Corte di Cassazione — civile|11486/2026, pronuncia:Corte di Cassazione — civile|12407/2025, pronuncia:Corte di Cassazione — civile|27732/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18482/2026, pronuncia:Corte di Cassazione — civile|20233/2026

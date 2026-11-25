@@ -1,6 +1,6 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpa-impugnazioni-in-generale` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpa-impugnazioni-in-generale` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.a., art. 92 c.p.a., art. 93 c.p.a., art. 94 c.p.a..
@@ -52,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - vando conferma la sentenza di primo grado, seppure con diversa motivazione (non rigetto nel merito del ricorso ma inammissibilità dell’azione risarcitoria proposta per mancanza delle condizioni preliminari per la proposizione della domanda risarcitoria). Le spese del grado di appello seguono la soccombenza, in applicazione del principio di cui all’art. 91 c.p.a., per come richiamato espressamente dall’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 2457/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 11 c.p.c., dovendosi però ritenere che, ai fini della formazione del giudicato, da cui decorre il detto termine, sia necessario il decorso del termine di sei mesi dalla pubblicazione (art. 92 c.p.a.), in difetto di notifica. — _Corte di Cassazione — civile, sez. 2, n. 10224/2024_ (passaggio letto nel testo integrale della pronuncia)
 - dopo il deposito del ricorso in riassunzione), essendo la sentenza del TAR Salerno, di declinatoria della giurisdizione, passata in giudicato il 21/7/2016, nell’ordinario termine semestrale previsto dall’art.92, comma 3, d.lgs. 104/2010 . — _Corte di Cassazione — civile, sez. 1, n. 9871/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Nell'argomentare ciò, tuttavia, il rimettente trascura un aspetto rilevante della fattispecie processuale al suo esame, ossia che l'ordinanza cautelare adottata nel giudizio a quo, in quanto di rigetto della relativa domanda, è soggetta allo specifico regime definito dall'art. 92, comma 5, secondo periodo, cod. proc. amm. In una lettura sistematica della disciplina del processo amministrativo dettata del codice, tale disposizione, contenuta nel Libro III sulle «[i]mpugnazioni», e segnatamente nel suo Titolo I dedicato alle «[i]mpugnazioni in generale», è di decisiva rilevanza anche nell'interpretazione delle regole relative alla verifica della competenza territoria — _Corte costituzionale, n. 81/2022_ (passaggio letto nel testo integrale della pronuncia)
 - 119, comma 2, c.p.a., in combinato disposto con l’art. 92 c.p.a., a mente del quale la proposizione del ricorso in appello è sottoposta al dimezzamento dei termini ordinari laddove la controversia sia afferente ad una delle materie elencate dal comma 1, tra le quali ricadono, alla lett. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6730/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 37 c.p.a., violazione dell’art. 92 c.p.a.; III - error in iudicando per erronea individuazione del momento in cui si sarebbe rivelata la soccombenza, violazione del termine per proporre il ricorso per revocazione; errata pronuncia sulla tempestività del ricorso sotto altro profilo, violazione dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 278/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 81/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 3909/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2426/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 762/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4412/2026, Corte di Cassazione — civile, sez. U, n. 17250/2022.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 824/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 508/2026.
 
 ## Fonti con versione
@@ -77,8 +78,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 2457/2026 (testo integrale) — versione `0fcd30ee6953c81b` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202500945&nomeFile=202602457_11.html&subDir=Provvedimenti
 - Corte di Cassazione — civile, sez. 2, n. 10224/2024 (testo integrale) — versione `02030716e82b074b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024210224O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 9871/2023 (testo integrale) — versione `7e2a56d5e5951899` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023109871O&rows=1&wt=json
-- Corte costituzionale, n. 81/2022 (testo integrale) — versione `cc1:791243fd89b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/81
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 6730/2026 (testo integrale) — versione `9ea3e8a764b909a9` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202601121&nomeFile=202606730_11.html&subDir=Provvedimenti
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 278/2026 (testo integrale) — versione `abba16c1787f31fe` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202502061&nomeFile=202600278_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600278/2026, pronuncia:Corte costituzionale|81/2022
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

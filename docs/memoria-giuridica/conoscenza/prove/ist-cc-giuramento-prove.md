@@ -1,6 +1,6 @@
 # Giuramento (prove)
 
-- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2736 c.c., art. 2737 c.c., art. 2738 c.c., art. 2739 c.c..
@@ -40,11 +40,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - decisorio: infatti, in virtùdell’art. 2736 cod. civ., se una parte deferisce all’altra il giuramento su circostanzefavorevoli alla parte chiamata a giurare, la controversia non può che essere definita insenso favorevole alla parte che giura (Sez. — _Corte di Cassazione — penale, sez. 5, n. 11020/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare la ricorrente espone che tenuto conto del diverso tenore [degli artt.2737 e 2731 cod. civ.] deve ritenersi che le condizioni di capacità richieste dall’art. — _Corte di Cassazione — civile, sez. 2, n. 1520/2024_ (passaggio letto nel testo integrale della pronuncia)
 - e l'art. 2737 c.c. (che per la capacità di deferire o riferire il giuramento rinvia all'art. — _Corte di Cassazione — civile, sez. U, n. 25442/2023_ (passaggio letto nel testo integrale della pronuncia)
 - e l’art. 2737 c.c. (che per la capacità di deferire o riferire il giuramento rinvia all’art. — _Corte di Cassazione — civile, sez. 1, n. 33400/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Se è stato prestato il giuramento, l’altra parte non è infatti ammessa a provare il contrario (art. 2738 c.c.) e il giudice di merito -purché il contenuto del giuramento abbia il carattere della decisorietà in ordine al thema decidendum oggetto della controversia - deve sempre disporre ilgiuramento anche se i fatti con esso dedotti siano stati già accertati o esclusi in base alle risultanze probatorie (così, ex multis, Cass.n. — _Corte di Cassazione — civile, sez. 2, n. 1240/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Rilevato che il Tribunale di Isernia accoglieva per quanto di ragione la domanda proposta da Domenico Ricci nei confronti di Nicola Carlo Di Salvo a titolo di risarcimento di danni per falso giuramento ai sensi dell'art. 2738 cod. civ.; il giuramento decisorio in oggetto era stato pronunciato da Di Salvo nell'ambito di un giudizio intercorso tra lo stesso e il Condominio "La Rotonda", con la chiamata in causa del precedente amministratore Ricci, che aveva deferito il giuramento, avente ad oggetto il pagamento di somme per lavori di manutenzione straordinaria e di rifacimento del — _Corte di Cassazione — civile, sez. 3, n. 21596/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Entrambi i giudici hanno invocato la violazione del principio di eguaglianza ed hanno, all'uopo, rilevato che la norma denunziata distingue perché il codice civile abrogato dava effetto relativo al giuramento suppletorio mentre oggi l'articolo 2738 del codice civile vigente dà la medesima efficacia al giuramento suppletorio e a quello decisorio, per entrambi non ammettendo alcuna prova in contrario. — _Corte costituzionale, n. 7/1972_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 382/1995: disponibile solo la massima; fatti e motivazione non letti.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 1520/2024, Corte costituzionale, n. 490/1995, Corte costituzionale, n. 63/1966, Corte di Cassazione — civile, sez. 1, n. 18720/2026, Corte di Cassazione — civile, sez. 2, n. 12577/2026, Corte costituzionale, n. 382/1995.
 
 ## Fonti con versione
 - art. 2736 c.c. (Specie) — testo vigente, aggiornamento archivio n.d., versione `dcd82ea3a8b5951e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2736
@@ -62,11 +62,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte di Cassazione — penale, sez. 5, n. 11020/2026 (testo integrale) — versione `a8709ec45dbc9163` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026511020S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1520/2024 (testo integrale) — versione `d2880eac6856fe7b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201520O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 25442/2023 (testo integrale) — versione `c1e31eb4ced5d97d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U25442S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 33400/2022 (testo integrale) — versione `7212ef81efb60fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022133400I&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1240/2026 (testo integrale) — versione `7627289543ec7538` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201240S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 21596/2025 (testo integrale) — versione `1efca9ca1015f31f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025321596O&rows=1&wt=json
+- Corte costituzionale, n. 7/1972 (testo integrale) — versione `cc1:6205495021ea` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/7
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|7/1972, pronuncia:Corte di Cassazione — civile|1520/2024

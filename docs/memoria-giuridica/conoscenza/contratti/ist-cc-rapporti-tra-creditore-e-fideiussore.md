@@ -1,7 +1,7 @@
 # Rapporti tra creditore e fideiussore
 
-- ID: `ist-cc-rapporti-tra-creditore-e-fideiussore` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-tra-creditore-e-fideiussore` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1944 c.c., art. 1945 c.c., art. 1946 c.c., art. 1947 c.c..
 
@@ -42,9 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 112,115, 1956-1957 per avere la Corte distrettuale affermato l’insussistenza diuna rinuncia al beneficio della preventiva escussione del debitoreprincipale, ai sensi dell’art. 1944 c.c., senza tuttavia considerare che ilmotivo di appello investiva anche l’onere del creditore di coltivare con ladovuta diligenza le iniziative esperibili nei confronti del debitore principalee la nullità della rinuncia alla preventiva escussione.Si lamenta poi che erroneamente sarebbe stato escluso il danno per gliillegittimi addebiti.Il primo è info — _Corte di Cassazione — civile, sez. 1, n. 28837/2026_ (passaggio letto nel testo integrale della pronuncia)
 - per violazione dellanorma di diritto ex art. 1944 c.c. per aver assunto, in modo illogico econtraddittorio, il difetto del beneficio di preventiva escussione a favoredei fideiussori e per violazione della norma di diritto ex artt. — _Corte di Cassazione — civile, sez. 1, n. 27921/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 17 giugno 2022, n.19693, così massimata: «Il contratto autonomo di garanzia si caratterizza,rispetto alla fideiussione, per l'assenza dell'accessorietà della garanzia, de-rivante dall'esclusione della facoltà del garante di opporre al creditore leeccezioni spettanti al debitore principale, in deroga all'art. 1945 c.c., e dallaconseguente preclusione del debitore a chiedere che il garante opponga alcreditore garantito le eccezioni nascenti dal rapporto principale, nonchédalla proponibilità di tali eccezioni al garante successivamente al pagamentoeffettuato da quest'ultimo»), ricorda nelle pagine 5 e ss. — _Corte di Cassazione — civile, sez. 1, n. 29102/2026_ (passaggio letto nel testo integrale della pronuncia)
 - iguardava un contratto di appalto ed eccepìl’improcedibilità della domanda per mancato esperimento del tentativo diconciliazione, l’incompetenza territoriale del giudice adito per nullità dellarelativa clausola derogatoria, non specificamente approvata, nonché ladecadenza, la nullità o l’inesistenza delle obbligazioni azionate, anche aisensi degli artt. 1945 e 1957 c.c. Allianz s.p.a. — _Corte di Cassazione — civile, sez. 3, n. 28202/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 10 delle fideiussioni, per cui, in presenza di più fideiussori,ciascuno risponde dell’intero ammontare del debito, entro il limitedell’importo garantito.Va considerato che la cofideiussione, ai sensi dell’art. 1946 c.c., ricorrequando più persone prestano fideiussione per il medesimo debitore e agaranzia del medesimo debito, e postula un collegamento tra leobbligazioni fideiussorie sorretto dal comune intento dei garanti digarantire congiuntamente lo stesso debito, senza che la circostanza che le — _Corte di Cassazione — civile, sez. 3, n. 27342/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Giusta principio consolidato “in tema di cofideiussione, ex art.1946 c.c., al cofideiussore che ha pagato l'intero spetta neiconfronti degli altri un diritto che è suscettibile di dupliceinquadramento: come di surroga, ex artt. — _Corte di Cassazione — civile, sez. 3, n. 7076/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -55,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28837/2026, Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte di Cassazione — civile, sez. U, n. 5889/2026, Corte di Cassazione — civile, sez. 1, n. 25387/2023, Corte di Cassazione — civile, sez. 3, n. 242/2025, Corte di Cassazione — civile, sez. 1, n. 30505/2023.
 
 ## Fonti con versione
 - art. 1944 c.c. (Obbligazione del fideiussore) — testo vigente, aggiornamento archivio n.d., versione `509c8b1ddd690657` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1944
@@ -69,12 +68,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 28837/2026 (testo integrale) — versione `004eb22c03c76159` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128837O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27921/2026 (testo integrale) — versione `c09d7ea90426626f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127921O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29102/2026 (testo integrale) — versione `e2a228abfdb5a872` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129102O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28202/2026 (testo integrale) — versione `ce29ece5c2b7d816` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328202O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27342/2026 (testo integrale) — versione `1cab853720f7840f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327342O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 7076/2026 (testo integrale) — versione `c239f6a14d0f87f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307076O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25387/2023, pronuncia:Corte di Cassazione — civile|5889/2026, pronuncia:Corte di Cassazione — civile|28837/2026, pronuncia:Corte di Cassazione — civile|29102/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25387/2023, pronuncia:Corte di Cassazione — civile|5889/2026

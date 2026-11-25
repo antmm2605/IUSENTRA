@@ -1,6 +1,6 @@
 # Delitti colposi di comune pericolo
 
-- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p., art. 450 c.p., art. 451 c.p., art. 452 c.p..
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 34486/2024, Corte di Cassazione — penale, sez. 4, n. 4195/2026, Corte di Cassazione — penale, sez. 4, n. 28793/2023, Corte di Cassazione — penale, sez. 3, n. 16903/2026, Corte di Cassazione — penale, sez. 3, n. 10068/2026, Corte costituzionale, n. 220/2022.
 
 ## Fonti con versione
 - art. 449 c.p. (Delitti colposi di danno) — testo vigente, aggiornamento archivio n.d., versione `54ebb5b25e53c8df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art449
@@ -74,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

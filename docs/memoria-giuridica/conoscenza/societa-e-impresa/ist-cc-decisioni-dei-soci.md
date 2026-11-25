@@ -1,7 +1,7 @@
 # Decisioni dei soci
 
-- ID: `ist-cc-decisioni-dei-soci` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-decisioni-dei-soci` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2479 c.c., art. 2479-bis c.c., art. 2479-ter c.c..
 
@@ -42,12 +42,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con la compravendita delle quote societarie (art. 2479 cod.civ.), il cessionario continua, naturalmente, l’attività della società in cui èsubentrato come socio ed i debiti della società gravano su di essa con totale liberazione del soggetto che ha ceduto la partecipazione, anchesenza — _Corte di Cassazione — civile, sez. 5, n. 28495/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con la compravendita delle quote societarie (art. 2479 cod.civ.), il cessionario continua, naturalmente, l’attività della società in cui èsubentrato come socio ed i debiti della società gravano su di essa contotale liberazione del soggetto che ha ceduto la partecipazione, anchesenza il consenso dei creditori. — _Corte di Cassazione — civile, sez. 5, n. 28482/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Omessa, insufficiente o contraddittoria motivazione inrelazione alla pronuncia di “nullità” del contratto per assenza di preventivaapprovazione da parte dell’assemblea, che doveva al più essere sanzionatacon l’annullabilità dello stesso, non opponibile al terzo acquirente Tris.Si reitera la tesi che l’eventuale violazione dell’art. 2479 c.c. avrebbe dovutodeterminare, al più, la sanzione dell’annullabilità o della mera irregolarità.Il motivo è inammissibile in quanto il ricorso per cassazione, avendo adoggetto censure espressamente e tassativamente previste dall'art. — _Corte di Cassazione — civile, sez. 3, n. 24244/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In un sistema che assegna all'autonomia privata un ruolo di cruciale importanza (art. 2479 cod. civ.), le società a responsabilità limitata, pur provviste di personalità giuridica, possono mutuare dalle società di persone alcuni tratti caratteristici dei modelli organizzativi. — _Corte costituzionale, n. 262/2015_ (passaggio letto nel testo integrale della pronuncia)
 - 1335 c.c., a differenza, ad esempio, di quanto si legge nell’art.2479- bis c.c. per l’assemblea della s.r.l.: cfr. — _Corte di Cassazione — civile, sez. 2, n. 23547/2026_ (passaggio letto nel testo integrale della pronuncia)
-- «Primo motivo: Omesso esame circa un fatto decisivo delgiudizio oggetto di discussione in relazione all’art. 2479 ter c.c. e78 c.p.c. — _Corte di Cassazione — civile, sez. 1, n. 29240/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 5, C.P.C.).», deducendo che laCorte territoriale avrebbe omesso di pronunciarsi sul motivo diappello con cui a sua volta denunciava l’omessa pronuncia daparte del Tribunale sulla domanda, formulata dalla società in viasubordinata, di assegnazione, ai sensi dell’art. 2479-ter, primocomma, cod. civ., di un termine non superiore a centottantagiorni per l’adozione di una nuova decisione idonea ad eliminarela causa di invalidità.Osserva la Corte che, effettivamente, sussiste l’omessapronuncia sul motivo di appello, ma, alla luce dei principi dieconomia processuale e della ragionevole durata del processo dicui all'art. — _Corte di Cassazione — civile, sez. 1, n. 17688/2026_ (passaggio letto nel testo integrale della pronuncia)
+- NAM COSTRUZIONI S.r.l., in qualità di creditrice di MDCOSTRUZIONI S.r.l., società successivamente estinta in data 4 febbraio2013, ha impugnato nel 2008 ex art. 2479-ter cod. civ. la delibera di approvazione del bilancio e il bilancio della predetta al 31 dicembre 2007,deducendone la nullità della delibera e del bilancio per violazione delprincipio di veridicità e per illiceità, non essendo stato ripo — _Corte di Cassazione — civile, sez. 1, n. 7162/2026_ (passaggio letto nel testo integrale della pronuncia)
+- aveva eccepito in via preliminare la decadenza della controparte dall'impugnazione della delibera assembleare per decorrenza del termine di novanta giorni stabilito dall'art. 2479-ter del codice civile. — _Corte costituzionale, n. 223/2013_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28495/2026, Corte di Cassazione — civile, sez. 5, n. 28482/2026, Corte costituzionale, n. 262/2015, Corte di Cassazione — civile, sez. 1, n. 29240/2026.
 
 ## Fonti con versione
 - art. 2479 c.c. (Decisioni dei soci) — testo vigente, aggiornamento archivio n.d., versione `a276703e547ee095` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2479
@@ -65,12 +65,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 5, n. 28495/2026 (testo integrale) — versione `b2ede0b73cad0488` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528495O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28482/2026 (testo integrale) — versione `c99d45c41db7c5d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528482O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 24244/2026 (testo integrale) — versione `477ef26e4ec48785` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324244O&rows=1&wt=json
-- Corte costituzionale, n. 262/2015 (testo integrale) — versione `cc1:ab0ccad87ea6` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/262
 - Corte di Cassazione — civile, sez. 2, n. 23547/2026 (testo integrale) — versione `5bae7c858884bce1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026223547S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29240/2026 (testo integrale) — versione `b4dd6248499b6320` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129240O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 17688/2026 (testo integrale) — versione `174d8c21e54c050b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026117688O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 7162/2026 (testo integrale) — versione `eb720dd98f28c043` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107162O&rows=1&wt=json
+- Corte costituzionale, n. 223/2013 (testo integrale) — versione `cc1:8c344138dd69` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/223
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|7162/2026, pronuncia:Corte costituzionale|262/2015, pronuncia:Corte di Cassazione — civile|28482/2026, pronuncia:Corte di Cassazione — civile|28495/2026, pronuncia:Corte di Cassazione — civile|29240/2026

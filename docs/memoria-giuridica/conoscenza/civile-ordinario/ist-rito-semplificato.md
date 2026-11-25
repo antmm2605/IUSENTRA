@@ -1,6 +1,6 @@
 # Procedimento semplificato di cognizione (art. 281-decies)
 
-- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-decies c.p.c., art. 281-undecies c.p.c., art. 281-duodecies c.p.c., art. 281-terdecies c.p.c..
@@ -26,7 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il procedimento semplificato di cognizione si usa quando i fatti di causa non sono controversi, oppure la domanda è fondata su prova documentale, è di pronta soluzione o richiede un'istruzione non complessa; nelle cause in cui il tribunale giudica in composizione monocratica la domanda può sempre essere proposta in questa forma. Si introduce con ricorso. — _art. 281-decies c.p.c.; art. 281-undecies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Quando i fatti di causa non sono controversi, oppure quando la domanda è fondata su prova documentale, o è di pronta soluzione o richiede un'istruzione non complessa, il giudizio è introdotto nelle forme del procedimento semplificato. Nelle sole cause in cui il tribunale giudica in composizione monocratica, il giudizio può essere introdotto nelle forme del procedimento semplificato anche se non ricorrono i presupposti di cui al primo comma. 178 . Le disposizioni di cui al primo e al secondo comma si applicano anche alle opposizioni previste dagli articoli 615, primo comma, 617, primo comma, e 645. 178. — _art. 281-decies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando i fatti di causa non sono controversi, oppure quando la domanda è fondata su prova documentale, o è di pronta soluzione o richiede un'istruzione non complessa, il giudizio è introdotto nelle forme del procedimento semplificato. Nelle sole cause in cui il tribunale giudica in composizione monocratica, il giudizio può essere introdotto nelle forme del procedimento semplificato anche se non ricorrono i presupposti di cui al primo comma. 178 . Le disposizioni di cui al primo e al secondo comma si applicano anche alle opposizioni previste dagli articoli 615, primo comma, 617, primo comma, e 645. — _art. 281-decies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:281terdecies
 - r7 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

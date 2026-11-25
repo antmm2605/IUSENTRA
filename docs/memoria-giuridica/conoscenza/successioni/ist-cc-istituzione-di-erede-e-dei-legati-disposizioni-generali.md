@@ -1,7 +1,7 @@
 # Istituzione di erede e dei legati: disposizioni generali
 
-- ID: `ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.c., art. 625 c.c., art. 626 c.c., art. 627 c.c..
 
@@ -44,12 +44,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il settimo motivo di ricorso, si deduce la nullità della sentenza per omessa pronuncia sulla domanda subordinata di annullamento dei testamentiper violazione degli artt. 624 c.c., 1427 c.c. — _Corte di Cassazione — civile, sez. 2, n. 8641/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e in ulteriore subordine l’annullamento del testamento per captazione della volontà della testatrice da parte della figliaPatrizia ex art. 624 cod. civ. Si è costituita la convenuta Patrizia Merlano, chiedendo il rigetto della domanda e in via subordinata chie dendo che, accertate le donazioni della madre ai figli Claudio e Fulvia, si dichiarasseche nessun diritto avevano gli stessi nei suoi confronti. — _Corte di Cassazione — civile, sez. 2, n. 5045/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo denuncia la violazione degli artt. 624, 2727, e 2729 c.c. Sostiene il ricorrente che la sussistenza del dolo emergeva da una pluralità di indizi indebitamente svalutati dalla Corte di merito, posto che: a) Lawrence Fattori aveva ottenuto dal testamento successivo un rilevante vantaggio economico; b) il testatore era, nel 2013, totalmente infermo, completamente dipendente dal figlio e temeva di esser abba — _Corte di Cassazione — civile, sez. 2, n. 706/2024_ (passaggio letto nel testo integrale della pronuncia)
 - nteressi dei figli di primo letto, se poteva avere un'apparenza di veridicità per le più antiche legislazioni, appariva in gran parte inconsistente e ormai superato una volta introdotto l'istituto della quota disponibile e della riserva ereditaria e data la possibilità di impugnare le disposizioni testamentarie affette di violenza, dolo od errore (art. 624 codice civile). — _Corte costituzionale, n. 153/1979_ (passaggio letto nel testo integrale della pronuncia)
 - La Corte d'appello, seppure richiami gli insegnamenti della Suprema corte sulla interpretazione del testamento, ha risolto infine la questione sottoposta al suo esame esclusivamente sulla base della scheda, senza verificare se l'incertezza sull'oggetto della disposizione non potesse essere superata altrimenti, ex art. 625 c.c. In particolare, essa, pur menzionando un precedente testamento, ha poi di fatto ignorato tale elemento, in base alla considerazione, di per sé non rilevante, che il testamento successivo era in parte diverso. — _Corte di Cassazione — civile, sez. 6, n. 35821/2021_ (passaggio letto nel testo integrale della pronuncia)
-- richiama l’art. 626 c.c. (Cass. — _Corte di Cassazione — civile, sez. 2, n. 12268/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Volontà, la quale deve soccombere nel solo caso preveduto dall’art. 626 cod. civ. (motivo illecito che è stato causa esclusiva della disposizione testamentaria). — _Corte di Cassazione — civile, sez. 2, n. 25116/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 8641/2024, Corte di Cassazione — civile, sez. 2, n. 5045/2024, Corte di Cassazione — civile, sez. 2, n. 706/2024, Corte di Cassazione — civile, sez. 2, n. 12268/2025, Corte di Cassazione — civile, sez. 2, n. 8733/2023, Corte di Cassazione — civile, sez. 2, n. 28829/2024.
 
 ## Fonti con versione
 - art. 624 c.c. (Violenza, dolo, errore) — testo vigente, aggiornamento archivio n.d., versione `63b281bc9a467a7e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art624
@@ -68,12 +66,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 630 c.c. (Disposizioni a favore dei poveri) — testo vigente, aggiornamento archivio n.d., versione `11deae4db875e000` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art630
 - art. 631 c.c. (Disposizioni rimesse all'arbitrio del terzo) — testo vigente, aggiornamento archivio n.d., versione `74d2cfa46ac6f3bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art631
 - art. 632 c.c. (Determinazione di legato per arbitrio altrui) — testo vigente, aggiornamento archivio n.d., versione `07b8d4c353459923` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art632
-- Corte di Cassazione — civile, sez. 2, n. 8641/2024 (testo integrale) — versione `29bc8a825ef0f527` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024208641O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 5045/2024 (testo integrale) — versione `60487b4b458d88d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024205045O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 706/2024 (testo integrale) — versione `b0ae73c388a1dab0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024200706O&rows=1&wt=json
 - Corte costituzionale, n. 153/1979 (testo integrale) — versione `cc1:9d22621368da` — https://www.cortecostituzionale.it/scheda-pronuncia/1979/153
 - Corte di Cassazione — civile, sez. 6, n. 35821/2021 (testo integrale) — versione `3b48cba74c21b2d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021635821O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12268/2025 (testo integrale) — versione `5b7fb8f2834d8ad0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025212268S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 25116/2024 (testo integrale) — versione `5142d5781c67dd25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024225116O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25116/2024, pronuncia:Corte di Cassazione — civile|12268/2025, pronuncia:Corte di Cassazione — civile|706/2024, pronuncia:Corte di Cassazione — civile|8641/2024
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5045/2024

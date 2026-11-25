@@ -1,7 +1,7 @@
 # Riciclaggio
 
-- ID: `ist-cp-riciclaggio` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-riciclaggio` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648-bis c.p..
 
@@ -41,7 +41,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - non vi è alcun rapporto di “presupposizione”, sicché nonopera la clausola di esclusione di cui all’art. 648-bis cod. pen., relativa a chiabbia concorso nel reato, con la conseguenza che il partecipe all’associazione perdelinquere risponde anche del delitto di riciclaggio dei beni acquisiti attraverso larealizzazione dei reati-fine del sodalizio criminoso (Sez. — _Corte di Cassazione — penale, sez. 2, n. 40435/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Accanto al condannato corrispondente «ad un modello di agente tipico [...] abbastanza delineato», assimilabile sostanzialmente all'autore del reato di cui all'art. 648-bis del codice penale (riciclaggio), rispetto al quale la presunzione legale di accumulo di ricchezza illecita manterrebbe un «certo fondamento», si porrebbe la «stragrande maggioranza» dei condannati per il delitto in questione, costituita da soggetti in rapporto ai quali la presunzione non avrebbe ragione di operare. — _Corte costituzionale, n. 33/2018_ (passaggio letto nel testo integrale della pronuncia)
 - pen.) e di riciclaggio (art. 648-bis cod. pen.); che inoltre – ai sensi degli artt. — _Corte costituzionale, n. 12/2010_ (passaggio letto nel testo integrale della pronuncia)
-- 241 del 2006 indica, tra i casi tassativi di inapplicabilità dell'indulto, quello in cui la pena sia stata inflitta per il delitto di cui all'art. 648-bis cod. pen. (riciclaggio), «limitatamente all'ipotesi che la sostituzione riguardi denaro, beni o altre utilità provenienti dal delitto di sequestro di persona a scopo di estorsione o dai delitti concernenti la produzione o il traffico di sostanze stupefacenti o psicotrope»; che, ad avviso del giudice a quo, non vi sarebbe peraltro ragione per trattare divers — _Corte costituzionale, n. 103/2009_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -49,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 103/2009.
 
 ## Fonti con versione
 - art. 648-bis c.p. (Riciclaggio) — testo vigente, aggiornamento archivio n.d., versione `a1b9af4508719f7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648bis
@@ -60,7 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 2, n. 40435/2026 (testo integrale) — versione `728bdf6a7b0a43a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240435S&rows=1&wt=json
 - Corte costituzionale, n. 33/2018 (testo integrale) — versione `cc1:03d1b472f890` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/33
 - Corte costituzionale, n. 12/2010 (testo integrale) — versione `cc1:3c13654b442b` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/12
-- Corte costituzionale, n. 103/2009 (testo integrale) — versione `cc1:6a813996d5f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/103
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|103/2009

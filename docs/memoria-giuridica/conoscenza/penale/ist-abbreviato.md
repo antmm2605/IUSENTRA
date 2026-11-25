@@ -1,7 +1,7 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-abbreviato` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).
 
@@ -47,16 +47,20 @@
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - rimessione di querela, per la per lacostituzione di parte civile nonché di visionare il fascicolo e di estrarne copia,presentare memorie, proporre appelli, ricorsi ed ogni altra impugnazione nonchéper la redazione di memorie e motivi e deposito degli stessi, il tutto anche in caso dimia contumacia, richiedere, se del caso, il giudizio abbreviato (art. 438 cod. proc.pen.) o l'applicazione di pena su richiesta della parte (art. — _Corte di Cassazione — penale, sez. 5, n. 36365/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., con il quale deduceabnormità strutturale e funzionale dell’ordinanza impugnata per la violazione delmodello legale previsto per l’accesso al giudizio abbreviato semplice, e violazionedi legge per inosservanza degli artt. 438, commi 5 e 5-bis, e 458, commi 1, 2-bis,e 2-ter cod. proc. pen.La disciplina di accesso al giudizio abbreviato a seguito di emissione deldecreto di giudizio immediato è stata novellata dal d. — _Corte di Cassazione — penale, sez. 6, n. 32113/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il rimettente precisa che l'imputato è stato tratto a giudizio per rispondere, unitamente ad altre persone, del delitto di rissa aggravata; all'udienza di comparizione predibattimentale il difensore dell'imputato ha chiesto che il giudizio fosse definito ai sensi dell'art. 438 cod. proc. pen., subordinatamente ad integrazione probatoria, costituita da una perizia volta ad accertare la capacità di intendere e di volere del medesimo al momento del fatto. — _Corte costituzionale, n. 64/2026_ (passaggio letto nel testo integrale della pronuncia)
-- iminare allorquando il giudice rimettente non era chiamato a decidere sulla responsabilità degli imputati, si è affermato: «[i]nnanzitutto, il rimettente ha sollevato tale questione nel corso dell'udienza preliminare, omettendo di indicare se gli imputati avessero formulato la richiesta di definizione del giudizio con il rito abbreviato di cui all'art. 438 del codice di procedura penale o con il cosiddetto patteggiamento, ai sensi dell'art. — _Corte costituzionale, n. 127/2025_ (passaggio letto nel testo integrale della pronuncia)
 - L'irragionevolezza della sperequazione apparirebbe ancor più evidente nel caso in cui l'imputato opti per il rito abbreviato cosiddetto condizionato, di cui all'art. 438, comma 5, cod. proc. pen. In tale ipotesi, vengono infatti incluse nel bagaglio conoscitivo del giudice una o più prove, la cui assunzione determinerebbe un inevitabile allungamento dei tempi processuali (richiedendo non di rado la celebrazione di più udienze). — _Corte costituzionale, n. 83/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen.Lamenta il ricorrente come il giudice dell ’esecuzione, nellarideterminazione della pena, non abbia tenuto in conto né calcolato la riduzioneper il rito, di cui all’art. 442 cod. proc. pen.; pertanto, la pena complessivamentedeterminata e comprensiva della riduzione per il rito avrebbe dovuto essere diquindici anni, due mesi e venticinque giorni.2.2 Con il secondo motivo lamenta violazione degli artt. — _Corte di Cassazione — penale, sez. 1, n. 40476/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 442, comma 2-bis, e 676, comma 3-bis, del codice di procedura penale, promosso dal Giudice per le indagini preliminari del Tribunale ordinario di Nola, in funzione di giudice dell'esecuzione, nel procedimento penale a carico di L. — _Corte costituzionale, n. 87/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 442, comma 2-bis, del codice di procedura penale, promosso dal Giudice per le indagini preliminari del Tribunale ordinario di Nola, in funzione di giudice dell'esecuzione, nel procedimento penale a carico di A. — _Corte costituzionale, n. 208/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 103 (Modifiche al codice penale, al codice di procedura penale e all'ordinamento penitenziario), modificando il comma 2 dell'art. 442 cod. proc. pen., ha stabilito per il giudizio abbreviato una diminuzione premiale della pena della metà quando si procede per una contravvenzione, senza operare un parallelo adeguamento del comma 1 dell'art. — _Corte costituzionale, n. 83/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_abbreviato»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- art. 438 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 169/2003); il testo va letto con le pronunce della Corte.
+- art. 442 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 210/2013); il testo va letto con le pronunce della Corte.
+- art. 443 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 320/2007, Corte cost. n. 274/2009); il testo va letto con le pronunce della Corte.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 64/2026, Corte costituzionale, n. 127/2025, Corte di Cassazione — penale, sez. 1, n. 40476/2026, Corte di Cassazione — penale, sez. 4, n. 40200/2026, Corte di Cassazione — penale, sez. 1, n. 39911/2026, Corte costituzionale, n. 2/2025.
 
 ## Fonti con versione
 - art. 438 c.p.p. (Presupposti del giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `f55d21855e4f813d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art438
@@ -71,13 +75,15 @@
 - Corte di Cassazione — penale, sez. 1, n. 35000/2026 (testo integrale) — versione `fe23a395a4917a1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026135000S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 36365/2026 (testo integrale) — versione `24e626a748eb405e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536365S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 32113/2026 (testo integrale) — versione `15c461357762d552` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026632113S&rows=1&wt=json
-- Corte costituzionale, n. 64/2026 (testo integrale) — versione `cc1:c10427745330` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/64
-- Corte costituzionale, n. 127/2025 (testo integrale) — versione `cc1:4a73662064b4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/127
 - Corte costituzionale, n. 83/2024 (testo integrale) — versione `cc1:6ea70aff1af8` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/83
-- Corte di Cassazione — penale, sez. 1, n. 40476/2026 (testo integrale) — versione `78e7314caddc4b74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140476S&rows=1&wt=json
+- Corte costituzionale, n. 87/2026 (testo integrale) — versione `cc1:696ee2238751` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/87
+- Corte costituzionale, n. 208/2024 (testo integrale) — versione `cc1:52a3fb064484` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/208
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:441, norma:cpp:441bis, norma:cpp:443, norma:cpp:6, pronuncia:Corte costituzionale|127/2021, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte costituzionale|83/2024, pronuncia:Corte di Cassazione — penale|32113/2026, pronuncia:Corte di Cassazione — penale|35000/2026, pronuncia:Corte di Cassazione — penale|36365/2026, pronuncia:C
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|87/2026, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte di Cassazione — penale|40476/2026
+- r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

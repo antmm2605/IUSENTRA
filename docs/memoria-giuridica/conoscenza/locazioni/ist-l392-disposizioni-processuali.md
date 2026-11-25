@@ -1,6 +1,6 @@
 # Disposizioni processuali
 
-- ID: `ist-l392-disposizioni-processuali` · materia: locazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-l392-disposizioni-processuali` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 45 l. 392/1978, art. 54 l. 392/1978, art. 55 l. 392/1978, art. 56 l. 392/1978.
@@ -24,11 +24,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Nelle ipotesi di cui all'articolo 55, per il caso in cui il conduttore non provveda al pagamento nel termine assegnato, la data dell'esecuzione non può essere fissata oltre sessanta giorni dalla scadenza del termine concesso per il pagamento. — _art. 56 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- È nulla la clausola con la quale le parti stabiliscono che le controversie relative alla determinazione del canone siano decise da arbitri. 25. — _art. 54 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il pagamento, nei termini di cui ai commi precedenti, esclude la risoluzione del contratto. — _art. 55 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Qualunque forma abbia il provvedimento di rilascio, il locatore e il conduttore possono, in qualsiasi momento e limitatamente alla data fissata per l'esecuzione, proporre al tribunale in composizione collegiale l'opposizione di cui all' articolo 6, comma 4, della legge 9 dicembre 1998, n. 431. — _art. 56 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualunque forma abbia il provvedimento di rilascio, il locatore e il conduttore possono, in qualsiasi momento e limitatamente alla data fissata per l'esecuzione, proporre al tribunale in composizione collegiale l'opposizione di cui all' articolo 6, comma 4, della legge 9 dicembre 1998, n. — _art. 56 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -40,10 +39,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
+- 14, prima serie speciale, dell'anno 1987; Udito nella camera di consiglio del 14 ottobre 1987 il Giudice relatore Vincenzo Caianiello; Ritenuto che nel corso di un giudizio promosso ex art. 45 della legge 27 luglio 1978, n. 392 il Pretore di Roma con ordinanza in data 22 gennaio 1987 (reg. — _Corte costituzionale, n. 486/1987_ (passaggio letto nel testo integrale della pronuncia)
 - gettato l’ impugnazione proposta dal locatore, condannandolo alle spese del grado; la Corte territoriale ha osservato che, se , da un lato, il tardivo pagamento dei canoni non escludeva l’inadempimento della conduttrice (atteso che, in tema di locazione per uso diverso, non trova applicazione la disciplina della sanatoria della morosità di cui all’art. 55 della legge n. 392/1978, la cui operatività è circoscritta alle locazioni per uso abitativo), dall’altro lato, tuttavia, neppure trovava applicazione, in ordine al giudizio di gravità dicui all’art.1455 cod. — _Corte di Cassazione — civile, sez. 3, n. 23658/2025_ (passaggio letto nel testo integrale della pronuncia)
 - La specialità della norma si ravvisa proprio nella previsione della debenza della rivalutazione, automatica ed ipso iure, sulle somme dovute dall’affittuario (con la peculiare decorrenza stabilita) in aggiunta ai frutti civili normalmente prodotti dalle stesse, ovvero gli interessi dalle scadenze dei canoni: diversamente da quanto prescrittodall’art. 55 della legge n. 392 del 1978 il quale, per la sanatoria giudiziale della morosità per canoni di locazione, impone al conduttore unicamente il pagamento degli interessi legali maturati sulle pigioni. — _Corte di Cassazione — civile, sez. 3, n. 22327/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Luigi La Battaglia - Consigliere - CC – 2 5 /0 6 /20 25 Oggetto Locazione di immobile ─ Sfratto per morosità ─ Rigetto in appello della domanda di risoluzione per ritenuta sanatoria ex art. 55 l. n. 392 del 1978 ─ Ricorso per cassazione della conduttrice ─ Pretesa destinazione dell’immobile ad uso non abitativo ─ Interesse ad impugnare ─ Fattispecie Rilevato che: Filomena Imparato intimò alla Living Roma S.r.l. — _Corte di Cassazione — civile, sez. 3, n. 18538/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice rimettente riferisce che, nell'ambito di un procedimento per convalida di sfratto per morosità, il conduttore aveva ottenuto il termine cosiddetto di grazia di cui all'art. 55 della legge n. 392 del 1978 e, nel rispetto dello stesso, aveva pagato i canoni e gli accessori, ma non anche le spese processuali comprese nell'importo complessivo fissato dal giudice. — _Corte costituzionale, n. 205/2021_ (passaggio letto nel testo integrale della pronuncia)
 - Alla prima udienza, i conduttori non hanno proposto opposizione alla convalida, ma hanno chiesto e ottenuto il termine cosiddetto di grazia di cui all'art. 55 della legge n. 392 del 1978 per sanare la morosità e provvedere al pagamento delle spese legali. — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
 - L'art. 55 della legge n. 392 del 1978 stabilisce, per quanto qui rileva: «La morosità del conduttore nel pagamento dei canoni o degli oneri di cui all'articolo 5 può essere sanata in sede giudiziale [...]. — _Corte costituzionale, n. 192/2014_ (passaggio letto nel testo integrale della pronuncia)
 
@@ -53,6 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 54 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 236/1987, Corte costituzionale, n. 205/2021, Corte di Cassazione — civile, sez. 3, n. 22166/2023, Corte costituzionale, n. 183/2001.
 
 ## Fonti con versione
 - art. 45 l. 392/1978 (Ricorso al giudice) — testo vigente, aggiornamento archivio 21/11/2026, versione `28bfc4e9cbb009a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art45
@@ -60,12 +61,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 55 l. 392/1978 (Termine per il pagamento dei canoni scaduti) — testo vigente, aggiornamento archivio n.d., versione `f73bb6aabb2fee78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art55
 - art. 56 l. 392/1978 (Modalità per il rilascio) — testo vigente, aggiornamento archivio 21/11/2026, versione `79143dff6861ac22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art56
 - art. 57 l. 392/1978 (Esenzioni fiscali ed onorari professionali) Gli atti, i documenti ed i provvedimenti relativi alle controversie in materia di locazione il cui valore non eccede le lire 600.000, nonché i provvedimenti di cui all'articolo 44, sono esenti dall'imposta di bollo e di registro; negli stessi casi gli onorari di avvocato e procuratore sono ridotti alla metà. È abrogata ogni altra disposizione incompatibile con la presente legge) — testo vigente, aggiornamento archivio 21/11/2026, versione `8f9e2b418b98ab1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art57
+- Corte costituzionale, n. 486/1987 (testo integrale) — versione `cc1:9eab17436c81` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/486
 - Corte di Cassazione — civile, sez. 3, n. 23658/2025 (testo integrale) — versione `6a4cf4fe65dc5748` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025323658O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 22327/2025 (testo integrale) — versione `5a67f7e6cfa15d45` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025322327O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 18538/2025 (testo integrale) — versione `a6fe054189697ab2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025318538O&rows=1&wt=json
-- Corte costituzionale, n. 205/2021 (testo integrale) — versione `cc1:5651109f55f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/205
 - Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
 - Corte costituzionale, n. 192/2014 (testo integrale) — versione `cc1:fa0f9bc6d576` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/192
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|486/1987, pronuncia:Corte costituzionale|205/2021
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Ricorso al giudice per violazione dei dati personali
 
-- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale (rito del lavoro) del luogo del titolare o dell'interessato.
 
@@ -42,27 +42,25 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- c.p.p., individua un criterio dideterminazione della competenza territoriale prevalente rispetto a quellodi cui all’art. 152 del d.lgs. n. 196 del 2003, nonché agli altri previsti dalcodice di procedura civile (Sez. — _Corte di Cassazione — civile, sez. 3, n. 13531/2026_ (passaggio letto nel testo integrale della pronuncia)
 - il Tribunale, disattesa l’eccezione preliminare della Banca d’Italia di inammissibilità del ricorso per violazione dell’art. 152 d. lgs. n. 196/2003 e dell’art. — _Corte di Cassazione — civile, sez. L, n. 23566/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 69 del 2009: il regime di rilevazione della incompetenza per il convenuto, pertanto, con riferimento a qualsiasi specie di competenza e, dunque, anche a quella territoriale inderogabile qual è quella del consumatore ex art. 152 del d.lgs. n. 196 del 2003, era quello indicato dall'art. — _Corte di Cassazione — civile, sez. 2, n. 14385/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Non si ravvisa l'esercizio, da parte del Garante, di un potere radicalmente diverso da quello attribuito dalla legge, bensì il puntuale esercizio di un potere specificamente attribuito allo stesso da un atto dell'Unione europea, direttamente applicabile nell'ordinamento italiano, la cui verifica è affidata al giudice ordinario, ai sensi dell'art. 152 del d.lgs. n. 196 del 2003. — _Corte costituzionale, n. 164/2022_ (massima: fatti e motivazione della decisione non letti)
+- 2016/679/UE, la cui verifica è affidata, nell'ordinamento italiano, al giudice ordinario, ai sensi dell'art. 152 del decreto legislativo 30 giugno 2003, n. 196 (Codice in materia di protezione dei dati personali recante disposizioni per l'adeguamento dell'ordinamento nazionale al regolamento (UE) n. — _Corte costituzionale, n. 164/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 689 (Modifiche al sistema penale), l'art. 152 del decreto legislativo 30 giugno 2003, n. 196 (Codice in materia di protezione dei dati personali), come recepiti nel decreto legislativo 1º settembre 2011, n. — _Corte costituzionale, n. 266/2014_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «priv_ricorso_giudice»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
-- Corte costituzionale, n. 164/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 13531/2026, Corte di Cassazione — civile, sez. 2, n. 14385/2024, Corte costituzionale, n. 20/2019.
 
 ## Fonti con versione
 - art. 79 Reg. UE 2016/679 (Ricorso giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `54190b13058105e8` — 
 - art. 82 Reg. UE 2016/679 (Diritto al risarcimento) — testo vigente, aggiornamento archivio n.d., versione `e9e84dff5c92b2ed` — 
 - art. 152 d.lgs. 196/2003 (Autorità giudiziaria ordinaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `0896b01850b9e75b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art152
 - art. 10 d.lgs. 150/2011 ((Delle controversie in materia di applicazione delle disposizioni in materia di protezione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `8f7b677c2be2c8fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art10
-- Corte di Cassazione — civile, sez. 3, n. 13531/2026 (testo integrale) — versione `297ddd567127e762` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313531O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 23566/2025 (testo integrale) — versione `ef5d9908c73b0a6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L23566O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 14385/2024 (testo integrale) — versione `214cd15631f44fbe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024214385S&rows=1&wt=json
-- Corte costituzionale, n. 164/2022 (massima) — versione `22b9bfd2ca0ae3fb` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/164
+- Corte costituzionale, n. 164/2022 (testo integrale) — versione `cc1:3fa7fe33f116` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/164
+- Corte costituzionale, n. 266/2014 (testo integrale) — versione `cc1:c14d23597acb` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/266
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -70,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte di Cassazione — civile|13531/2026, pronuncia:Corte di Cassazione — civile|14385/2024, pronuncia:Corte di Cassazione — civile|23566/2025
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|13531/2026, pronuncia:Corte di Cassazione — civile|14385/2024

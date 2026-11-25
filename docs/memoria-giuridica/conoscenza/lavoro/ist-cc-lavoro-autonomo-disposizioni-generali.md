@@ -1,6 +1,6 @@
 # Lavoro autonomo: disposizioni generali
 
-- ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2222 c.c., art. 2223 c.c., art. 2224 c.c., art. 2225 c.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n.773/82.Con il secondo motivo di ricorso, Giuseppe Rigolli deduceviolazione dell’art.2222 c.c., falsa applicazione delloart.5 dello Statuto della Cassa e dell’art.2697 c.c.Sostiene che, a prescindere dalla illegittimità dell’art.5dello Statuto, l’attività svolta non poteva qualificarsicome libero-professionale, poiché svolta gratuitamentesenza i caratteri della libera professione essendo ilricorrente dipendente e svolgendo l’attività di geo — _Corte di Cassazione — civile, sez. L, n. 29024/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo la ricorrente deduce la violazione e falsa applicazionedegli artt. 2222, 2226, 2230-2232, 1362 e 2697 c.c. e 115 c.p.c., inrelazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 27464/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 c.p.c.-è dedotta la violazione degli artt. 2222 e 2094 c.c. e dell’art.112 c.p.c.4.1. — _Corte di Cassazione — civile, sez. L, n. 26864/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Quest'ultimo costituisce, infatti, un'area residuale del lavoro autonomo, riconducibile alla definizione contenuta nell'art. 2222 del codice civile. — _Corte costituzionale, n. 234/2022_ (passaggio letto nel testo integrale della pronuncia)
 - 1 del 2020 - ha esteso il privilegio al credito per rivalsa IVA a tutti i rapporti di lavoro autonomo rientranti nella nozione di cui all'art. 2222 cod. civ., escludendo irragionevolmente gli agenti di commercio, che pure sono lavoratori autonomi. — _Corte costituzionale, n. 167/2022_ (passaggio letto nel testo integrale della pronuncia)
 - che la disparità di trattamento che, quanto alla garanzia della retribuzione, si viene in tal modo a determinare tra prestatori d'opera intellettuale e non intellettuale, risulta «palesemente irragionevole, attesa l'omogeneità delle categorie di soggetti (e di crediti) messe a confronto e riconducibili allo stesso tipo contrattuale delineato dall'art. 2222 cod. civ.». — _Corte costituzionale, n. 101/2022_ (passaggio letto nel testo integrale della pronuncia)
+- […]»;d) «in ogni caso» non essendo previsto un termine per l’adempimentodell’obbligo assunto da Enel Green Power, il Comune avrebbe potuto, maricorre qui la figura dell’onere e dunque avrebbe dovuto, fissare un congruotermine per l’esecuzione ai sensi dell’art. 2224 c.c. trascorso il qualesarebbe stato possibile recedere dalla convenzione e chiedere ilrisarcimento;e) il Comune aveva, per la prima volta, sollecitato la consegna dellaprogettazione solo con lettera 24 maggio 2011;f) con lettera 27 settembre 2011 - successiva ad un incontro avvenutoil 6 settembre 2011 - la società, contestando la richiesta del Comune, — _Corte di Cassazione — civile, sez. 1, n. 14473/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Quand'anche poi si ritenesse possibile il ricorso al criterio generale di liquidazione dei compensi per prestazioni d'opera o servizi, fissato nell'art. 2225 del codice civile, la retribuzione resterebbe incompatibile col principio di uguaglianza, perché necessariamente ridotta di un terzo in applicazione dell'art. — _Corte costituzionale, n. 192/2015_ (passaggio letto nel testo integrale della pronuncia)
+- per non aver denunciato i difetti nel termine diun anno dalla loro scoperta, e comunque la prescrizione dell’azione, nonchédecaduto dall’azione contrattuale di inadempimento per non averdenunciato i vizi entro 8 giorni dalla scoperta ex art. 2226 c.c., azione daritenersi comunque prescritta per decorso dell’anno dal termine dellaprestazione.2. — _Corte di Cassazione — civile, sez. 2, n. 25638/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - l titolare di APE sociale, il cui accesso al beneficio viene certificato nel 2024, decade dall’indennità ove: - svolga attività di lavoro dipendente o autonomo; - svolga lavoro autonomo occasionale da cui derivino redditi superiori al limite di 5.000 euro lordi annui. Si specifica, al riguardo, che il lavoratore autonomo occasionale, ai sensi dell’articolo 2222 del codice civile, è colui il quale si obbliga a compiere verso un corrispettivo un’opera o un servizio, con lavoro prevalentemente proprio, senza vincolo di subordinazione e senza alcun coordinamento con il committente; l’esercizio dell’attività, peraltro, deve essere del tutto occasionale, senza i requisiti dell’abitualità e della professionalità (cfr. — _INPS, circolare n. 35 del 20/02/2024_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29024/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte di Cassazione — civile, sez. L, n. 26864/2026, Corte di Cassazione — civile, sez. 2, n. 5878/2025, Corte di Cassazione — civile, sez. 2, n. 28415/2026, Corte di Cassazione — civile, sez. L, n. 19957/2026.
 - 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 4573/2026, Corte di Cassazione — civile, sez. 2, n. 4574/2026, Corte di Cassazione — civile, sez. 2, n. 33649/2024.
 
 ## Fonti con versione
@@ -71,15 +72,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2227 c.c. (Recesso unilaterale dal contratto) — testo vigente, aggiornamento archivio n.d., versione `e6ae1173f78f2a13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2227
 - art. 2228 c.c. (Impossibilità sopravvenuta dell'esecuzione dell'opera) — testo vigente, aggiornamento archivio n.d., versione `d59c8ee898633e0d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2228
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — civile, sez. L, n. 29024/2026 (testo integrale) — versione `fd70113bf3c82b0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29024O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27464/2026 (testo integrale) — versione `e1514b369f5cc208` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227464O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26864/2026 (testo integrale) — versione `75558afc6b7c2160` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26864S&rows=1&wt=json
 - Corte costituzionale, n. 234/2022 (testo integrale) — versione `cc1:2100fe7eb3b2` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/234
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 - Corte costituzionale, n. 101/2022 (testo integrale) — versione `cc1:0954c156d91f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/101
+- Corte di Cassazione — civile, sez. 1, n. 14473/2026 (testo integrale) — versione `2e54ff568820237f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026114473O&rows=1&wt=json
+- Corte costituzionale, n. 192/2015 (testo integrale) — versione `cc1:7e2e1d62e232` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/192
+- Corte di Cassazione — civile, sez. 2, n. 25638/2026 (testo integrale) — versione `111969711a75c259` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225638O&rows=1&wt=json
 - INPS, circolare n. 35 del 20/02/2024 (documento di prassi) — versione `b6076e83ca8c5246` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2024.02.circolare-numero-35-del-20-02-2024_14481.html
 - INPS, circolare n. 88 del 31/10/2023 (documento di prassi) — versione `c939ee66fa93dc2c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.10.circolare-numero-88-del-31-10-2023_14306.html
 - INPS, circolare n. 83 del 03/10/2023 (documento di prassi) — versione `4f94540b0da7089c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.10.circolare-numero-83-del-03-10-2023_14284.html
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|192/2015, pronuncia:Corte di Cassazione — civile|14473/2026, pronuncia:Corte di Cassazione — civile|26864/2026, pronuncia:Corte di Cassazione — civile|29024/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25638/2026, pronuncia:Corte di Cassazione — civile|27464/2026

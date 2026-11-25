@@ -1,6 +1,6 @@
 # Atto di precetto
 
-- ID: `ist-precetto` · materia: esecuzione · revisione 8 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-precetto` · materia: esecuzione · revisione 10 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 480 c.p.c., art. 481 c.p.c., art. 479 c.p.c., art. 474 c.p.c..
@@ -16,7 +16,7 @@
 - Il precetto diventa inefficace se entro novanta giorni dalla notificazione non è iniziata l'esecuzione; l'esecuzione inizia con il pignoramento. — _art. 481 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- Le sentenze, i provvedimenti e gli altri atti dell'autorità giudiziaria, nonché gli atti ricevuti da notaio o da altro pubblico ufficiale, per valere come titolo per l'esecuzione forzata, ai sensi dell'articolo 474, per la parte a favore della quale fu pronunciato il provvedimento o stipulata l'obbligazione, o per i suoi successori, devono essere rilasciati in copia attestata conforme all'originale o in duplicato informatico , salvo che la legge disponga altrimenti. 178. — _art. 475 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le sentenze, i provvedimenti e gli altri atti dell'autorità giudiziaria, nonché gli atti ricevuti da notaio o da altro pubblico ufficiale, per valere come titolo per l'esecuzione forzata, ai sensi dell'articolo 474, per la parte a favore della quale fu pronunciato il provvedimento o stipulata l'obbligazione, o per i suoi successori, devono essere rilasciati in copia attestata conforme all'originale o in duplicato informatico , salvo che la legge disponga altrimenti. — _art. 475 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Il precetto consiste nell'intimazione di adempiere l'obbligo risultante dal titolo esecutivo entro un termine non minore di dieci giorni, salva l'autorizzazione di cui all'articolo 482, con l'avvertimento che, in mancanza, si procederà a esecuzione forzata. — _art. 480 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -43,8 +43,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 479 c.p.c.alla notificazione del titolo esecutivo e contemporaneamente allafunzione riservata dall’art. 480 c.p.c., alla notificazione del precetto,cumulando le funzioni di entrambi tali atti, sicché non è necessario indetta ipotesi procedere alla separata notificazione della sentenza da cuiscaturisce il credito»;− tale statuizione non si limita a escludere la necessità dellanotificazione della sentenza munita di formula esecutiva, mapresuppone logicamente e g — _Corte di Cassazione — civile, sez. 3, n. 27670/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ressi dell'aggiudicatario e dell'occupante espropriato e di fissare, sulla base di tale vaglio, un termine per l'inizio dell'esecuzione - creerebbe una ingiustificata disparità di trattamento tra l'espropriato che abita l'immobile, il quale resta sottoposto al potere dell'aggiudicatario di agire in executivis nel termine di 10 giorni previsto dall'art. 480 del codice di procedura civile, ed il conduttore per il quale la legge 27 luglio 1978, n. — _Corte costituzionale, n. 36/1988_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 480 del codice di procedura civile, promosso con ordinanza emessa il 29 gennaio 1977 dal Giudice conciliatore di Palermo nel procedimento civile vertente tra Alia Giuseppe e s.p.a. — _Corte costituzionale, n. 62/1985_ (passaggio letto nel testo integrale della pronuncia)
-- La sentenza impugnata ha, poi, ritenuto sussistente la scientiadecoctionis in base a una serie di elementi indiziari (formulazione diistanza immediata di esecuzione forzata ex art. 482 cod. proc. civ.,n. — _Corte di Cassazione — civile, sez. 1, n. 26007/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a dimora oppure (per glienti) la sede, verificata la regolarità dell’istanza, munito deltitolo esecutivo e del precetto, procede alla ricerca con modalitàtelematiche dei beni da pignorare.Nel caso in cui la richiesta di ricerca telematica preceda lanotifica del precetto o quando ancora non sia spirato il terminedilatorio di dieci giorni di cui all’art. 482 c.p.c., è mantenuta laprevisione relativa alla necessità dell’autorizzazione da parte delPresidente del Tribunale, posto che in tali casi occorre valutareanche il presupposto dell’urgenza.5. — _Corte di Cassazione — civile, sez. L, n. 24518/2026_ (passaggio letto nel testo integrale della pronuncia)
+- edito fatto valere - ricollegata ad una serie di atti privilegiati oppure alla positiva valutazione in ordine all'esistenza del «pericolo di grave pregiudizio nel ritardo» - risulta altresì confermata dalla possibilità ulteriore, prevista dall'ultimo comma dello stesso articolo, di autorizzare l'esecuzione senza l'osservanza del termine di cui all'art. 482 cod. proc. civ. Tale esigenza cautelare, una volta instauratosi il giudizio di opposizione, trova il suo logico limite nella possibilità che ai sensi del denunciato art. — _Corte costituzionale, n. 200/1996_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «termini_precetto»
@@ -52,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26007/2026, Corte costituzionale, n. 37/1973, Corte costituzionale, n. 159/1969, Corte di Cassazione — civile, sez. 3, n. 17651/2025, Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 3, n. 29412/2026.
 
 ## Fonti con versione
 - art. 480 c.p.c. (Forma del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `8d05fb17defb2bf1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art480
@@ -71,8 +72,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 27670/2026 (testo integrale) — versione `ebe0e5a9f4f3b125` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327670O&rows=1&wt=json
 - Corte costituzionale, n. 36/1988 (testo integrale) — versione `cc1:aeebeb265113` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/36
 - Corte costituzionale, n. 62/1985 (testo integrale) — versione `cc1:6c3f910f6d08` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/62
-- Corte di Cassazione — civile, sez. 1, n. 26007/2026 (testo integrale) — versione `cf4538666957a816` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126007O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 24518/2026 (testo integrale) — versione `c0ba528f61df423b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24518O&rows=1&wt=json
+- Corte costituzionale, n. 200/1996 (testo integrale) — versione `cc1:380b06721f55` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/200
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -83,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:474, norma:cpc:475, norma:cpc:477, norma:cpc:478, norma:cpc:615
 - r7 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|200/1996, pronuncia:Corte di Cassazione — civile|26007/2026
+- r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

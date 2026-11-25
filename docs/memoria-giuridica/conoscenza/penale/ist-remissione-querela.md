@@ -1,7 +1,7 @@
 # Remissione della querela
 
-- ID: `ist-remissione-querela` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-remissione-querela` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di remissione all'autorità procedente (o a un ufficiale di polizia giudiziaria) e accettazione del querelato.
 
@@ -45,16 +45,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il reato di cui all'imputazione, così come ritenuto dai giudici di merito,procedibile a querela, deve essere, pertanto, dichiarato estinto ai sensi e per glieffetti dell’art. 152 cod. pen., non emergendo dall’analisi delle sentenze dimerito elementi perché si possa e si debba pronunciare una sentenza diproscioglimento dell’ imputato ai sensi dell’art. — _Corte di Cassazione — penale, sez. 5, n. 40471/2026_ (passaggio letto nel testo integrale della pronuncia)
 - imo comma,nonché dal secondo comma, numero 1), limitatamente ai fatti commessi su coseesposte per necessità o per consuetudine o per destinazione alla pubblica fede, aisensi dell'articolo 625, primo comma, numero 7), il delitto è punibile a quereladella persona offesa”; deve essere pertanto pronunciata sentenza di estinzionedel reato ai sensi dell’art. 152 cod. pen., posto che è intervenuta remissione diquerela con relativa accettazione, come da verbali prodotti in atti.2. — _Corte di Cassazione — penale, sez. 2, n. 39695/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., deve rilevarsi che il reato è estinto ai sensidell’art. 152 cod. pen.;4. — _Corte di Cassazione — penale, sez. 7, n. 38774/2026_ (passaggio letto nel testo integrale della pronuncia)
-- A presidio della tutela di soggetti deboli a qualsiasi titolo, è stata, infatti, esplicitamente posta la previsione dell'art. 152, quarto comma, cod. pen., che esclude l'applicazione del precedente terzo comma, numero 1), in caso di persone offese minorenni, incapaci o in condizioni di particolare vulnerabilità ai sensi dell'art. — _Corte costituzionale, n. 164/2024_ (passaggio letto nel testo integrale della pronuncia)
 - a querela, il legislatore ha inteso valorizzare il ricorso alla sanzione penale come extrema ratio, così da perseguire finalità di natura deflativa, incentivando al contempo condotte di tipo riparatorio e risarcitorio, anch'esse idonee a produrre l'estinzione del reato per il fatto di integrare una delle ipotesi di remissione tacita della querela (art. 152 cod. pen.) e di estendere l'ambito di applicazione delle cause di estinzione già esistenti (come nel caso delle condotte riparatorie previste dall'art. — _Corte costituzionale, n. 151/2023_ (passaggio letto nel testo integrale della pronuncia)
-- io, tale intervenuta remissione non potrebbe ritenersi efficace, con la necessità di pronunciarsi nel merito, anche contrariamente alle reali intenzioni delle parti originarie; che, secondo il giudice a quo, la questione sarebbe senz'altro rilevante, poiché l'unica persona offesa ha chiesto espressamente di potersi giovare dell'istituto di cui all'art. 152 cod. pen., senza una decisione nel merito della causa penale; che l'illegittimità della disposizione censurata sarebbe evidente prendendo a termine di raffronto l'art. — _Corte costituzionale, n. 220/2018_ (passaggio letto nel testo integrale della pronuncia)
+- 281326); - che, pertanto, deve emettersi declaratoria di estinzione del reato per remissione di querela, con condanna del querelato alle spese processuali ai sensi dell'art. 340 cod. proc. pen.; PQM Annulla senza rinvio P.Q.MMaria Ter a Belmonte DEPOSITATA IN CANCEI ERIA 18 N''26 FunZ• ziano Motrzì Sanas 2 — _Corte di Cassazione — penale, sez. 7, n. 40536/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 281326); - che, pertanto, deve emettersi declaratoria di estinzione del reato per remissione di querela, con condanna del querelato alle spese processuali ai sensi dell'art. 340 del codice di procedura penale; P.Q. — _Corte di Cassazione — penale, sez. 7, n. 34509/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_remissione_querela»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 38774/2026, Corte costituzionale, n. 164/2024, Corte costituzionale, n. 220/2018, Corte di Cassazione — penale, sez. 2, n. 37178/2026, Corte costituzionale, n. 451/1999, Corte costituzionale, n. 211/1995.
 
 ## Fonti con versione
 - art. 152 c.p. (Remissione della querela) — testo vigente, aggiornamento archivio n.d., versione `e1776bcb6189d67a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152
@@ -65,10 +65,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 5, n. 40471/2026 (testo integrale) — versione `f9ccb4ebd7a871ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540471S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 39695/2026 (testo integrale) — versione `89c56b7d7cca7383` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239695S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 38774/2026 (testo integrale) — versione `45b4913f9c3db40e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738774S&rows=1&wt=json
-- Corte costituzionale, n. 164/2024 (testo integrale) — versione `cc1:2ce0403f2e74` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/164
 - Corte costituzionale, n. 151/2023 (testo integrale) — versione `cc1:d2fd5b80773a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/151
-- Corte costituzionale, n. 220/2018 (testo integrale) — versione `cc1:124ef16a93d6` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/220
+- Corte di Cassazione — penale, sez. 7, n. 40536/2026 (testo integrale) — versione `cdf8ec795238f74c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740536S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 34509/2026 (testo integrale) — versione `0e63976cb740986c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026734509S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -76,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:24 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6, pronuncia:Corte costituzionale|151/2023, pronuncia:Corte costituzionale|164/2024, pronuncia:Corte costituzionale|220/2018, pronuncia:Corte di Cassazione — penale|38774/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40471/2026
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|34509/2026, pronuncia:Corte di Cassazione — penale|37178/2026, pronuncia:Corte di Cassazione — penale|40536/2026, pronuncia:Corte costituzionale|164/2024, pronuncia:Corte costituzionale|220/2018, pronuncia:Corte di Cassazione — penale|38774/2026
+- r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37178/2026

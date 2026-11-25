@@ -1,7 +1,7 @@
 # Impossibilità sopravvenuta per causa non imputabile al debitore
 
-- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1256 c.c., art. 1257 c.c., art. 1258 c.c., art. 1259 c.c..
 
@@ -45,10 +45,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 21 avevano inteso farsi carico del rischio connesso alla pendenza delprocedimento amministrativo conclusosi sfavorevolmente e avevanocercato di raggiungere un accordo transattivo, pur senza riuscirci; e) lafattispecie era sussumibile nella previsione dell’art. 1256 c.c.; f) almomento in cui era stata emessa la sentenza del Consiglio di Stato, la merceancora non era diventata di proprietà dell’acquirente, con la conseguenzache la prestazione, da allora, era divenuta impossibile e l’acquirente non erapiù tenuta a versare il corrispettivo; g) la previsione contenuta nellaclausola 2.8 del contratto-quadro del 29.9 (r — _Corte di Cassazione — civile, sez. 2, n. 28607/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1379 c.c.,dovendosi contenere detto vincolo di inalienabilità nel lasso temporaledi 80 anni, tenuto conto dell’impianto complessivo dell’atto, edovendosi indagare se ricorresse l’applicabilità dell’art. 1256 c.c.(valutazione della impossibilità ad adempiere rispetto alla prestazioneaddotta in obbligazione o solo ai meri interessi attuali dei contraenti), e comunque un interesse meritevole di tutela nell’ambito dell’economiadel co — _Corte di Cassazione — civile, sez. 3, n. 28137/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e art. 1256 c.c.) e di non scarsa importanza (ex art. — _Corte costituzionale, n. 248/2013_ (passaggio letto nel testo integrale della pronuncia)
 - In un primo tempo, la Cassazione aveva ritenuto che l'arresto e la conseguente detenzione andassero inquadrati fra le cause d'impossibilità sopravvenuta della prestazione atte a risolvere il rapporto ipso iure, indipendentemente da ogni manifestazione di recesso ad opera del datore di lavoro: in applicazione del primo comma dell'art. 1256 cod. civ., per cui "l'obbligazione si estingue, quando, per una causa non imputabile al debitore, la prestazione diventa impossibile". — _Corte costituzionale, n. 90/1984_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 1257 c.c., avendo la Corte territorialefatto riferimento alla formulazione letterale della sola clausolacontenuta nell’art. — _Corte di Cassazione — civile, sez. 3, n. 28137/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il secondo motivo è infondato.Deve premettersi che la disciplina dell’impossibilità sopravvenutaè dettata nel contesto dei modi di estinzione dell’obbligazione diversidall’adempimento ex art. 1257 c.c., mentre gli artt. — _Corte di Cassazione — civile, sez. 1, n. 8699/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Vi è, poi, l’ipotesi della “impossibilità parziale” dellaprestazione, in relazione alla quale la disciplina generale delleobbligazioni consente al debitore di liberarsi “eseguendo la prestazioneper la parte che è rimasta possibile” (art. 1258 c.c.); particolarmenteconfacente a questa ipotesi risulta essere l’art. — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 4993 del 2019, a tenore delle quali, «Qualoraun soggetto, qualificandosi come cessionario di un credito o come beneficiario di un contratto a favore di terzi o come creditore subentrato nei diritti del debitore ai sensi dell'art. 1259 cod. civ., faccia valere il credito ceduto, la prestazione prevista a suo favoreo i detti diritti, convenendo in giudizio anziché - come pure gli è consentito - rispettivamente, soltanto il debitore ceduto, il promittente, il terzo responsabile verso il suo debitore, anche il creditore cedente, lo stipulante, il debitore cui assuma di essere subentrato, la — _Corte di Cassazione — civile, sez. 1, n. 2411/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 248/2013, Corte di Cassazione — civile, sez. 3, n. 28137/2026, Corte di Cassazione — civile, sez. 3, n. 15589/2025.
 
 ## Fonti con versione
 - art. 1256 c.c. (Impossibilità definitiva e impossibilità temporanea) — testo vigente, aggiornamento archivio n.d., versione `881109b19af0d809` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1256
@@ -71,9 +72,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 28607/2026 (testo integrale) — versione `146a2fdb31bc560f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228607O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28137/2026 (testo integrale) — versione `a06801c60d166042` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328137O&rows=1&wt=json
-- Corte costituzionale, n. 248/2013 (testo integrale) — versione `cc1:a6fe7b61049b` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/248
 - Corte costituzionale, n. 90/1984 (testo integrale) — versione `cc1:aa6f2c06de50` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/90
 - Corte di Cassazione — civile, sez. 1, n. 8699/2026 (testo integrale) — versione `a73b44deba6e268b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108699O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 2411/2025 (testo integrale) — versione `14f7e71051265d35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025102411O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15589/2025, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte costituzionale|248/2013
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2411/2025, pronuncia:Corte di Cassazione — civile|15589/2025

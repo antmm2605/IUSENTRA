@@ -1,7 +1,7 @@
 # Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 329 d.lgs. 14/2019 (CCII), art. 330 d.lgs. 14/2019 (CCII), art. 331 d.lgs. 14/2019 (CCII), art. 332 d.lgs. 14/2019 (CCII).
 
@@ -45,8 +45,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Chiarito da tempo (ed ora esplicitato nell’art. 329 comma 2 n. 2 d. lgs.14/2019,Codice della crisi d'impresa e dell'insolvenza) che l’evento in rilievo ècostituito dal fatto sostanziale del dissesto e non da quello formale del fallimento,la giurisprudenza ha altresì evidenziato come, nel quadro del principio diequivalenza tra le cause concorrenti, dovesse riconoscersi pari rilievo allacausazione originaria del dissesto medesi — _Corte di Cassazione — penale, sez. 5, n. 27406/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 267/1942, il quale sanzionava coloro che avevano cagionato, con dolo o per effetto di operazioni dolose, il "fallimento" della società, e non il "dissesto": termine introdotto, invece , dall'art. 329, comma 2, lett. b) , d . l gs. 14/2019. — _Corte di Cassazione — penale, sez. 5, n. 39782/2025_ (passaggio letto nel testo integrale della pronuncia)
 - La norma incriminatrice, vigente al momento del fatto, individua l’evento del reato nel dato formale del “fallimento”,non nell’evento naturalistico del dissesto, termine impiegato invece, con effetto novativo , ne l nuovo testo del l’art. 329 d. lgs. n. 14 del 2019, di talché esulerebbero dalla fattispecie tipica le ipotesi di aggravamento del dissesto,vale a dire tutti i casi in cui la condotta dell’agente abbia concorso a cagionare il dissesto,senza esserne la causa unica. — _Corte di Cassazione — penale, sez. 5, n. 24692/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -55,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 27406/2026, Corte di Cassazione — penale, sez. 5, n. 39782/2025.
 
 ## Fonti con versione
 - art. 329 d.lgs. 14/2019 (CCII) (Fatti di bancarotta fraudolenta) — testo vigente, aggiornamento archivio 21/11/2026, versione `9e50e512b02b8564` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art329
@@ -73,10 +72,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 5, n. 27406/2026 (testo integrale) — versione `2ff8e85fc37a4142` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026527406S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 39782/2025 (testo integrale) — versione `e149dd063332d638` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025539782S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 24692/2025 (testo integrale) — versione `769c11ac180e8a90` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025524692S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — penale|24692/2025, pronuncia:Corte di Cassazione — penale|27406/2026, pronuncia:Corte di Cassazione — penale|39782/2025
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|27406/2026, pronuncia:Corte di Cassazione — penale|39782/2025

@@ -1,7 +1,7 @@
 # Delitti contro gli animali
 
-- ID: `ist-cp-delitti-contro-gli-animali` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-gli-animali` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 544-bis c.p., art. 544-ter c.p., art. 544-quater c.p., art. 544-quinquies c.p..
 
@@ -44,9 +44,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - bbraio 2026 la Corte di appello di Catania, in parziale riforma della decisione emessa dal Tribunale di Catania il 7 aprile 2023, ha riconosciuto a Furnari Rosario le circostanze attenuanti generiche e ha rideterminato la pena in mesi tre e giorni dieci di reclusione, confermando nel resto l'affermazione di responsabilità per il delitto di cui all'art. 544- bis cod. pen., contestato per avere, senza necessità e sparando con una carabina ad aria compressa, cagionato la morte del gatto di proprietà di Cannavò Venera Daniela, in Calatabiano il 13 marzo 2020. — _Corte di Cassazione — penale, sez. 7, n. 37473/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1RITENUTO IN FATTO Dopo che il Tribunale di Barcellona Pozzo di Gotto aveva dichiarato, con sentenza pronunziata in data 27 novembre 2024, la penale responsabilità di Truscello Giuseppe in ordine al reato di cui all'art. 544-bis cod. pen. per avere "per crudeltà ovvero senza necessita" ucciso, in data 6 giugno 2019, con due colpi di fucile da caccia due cani di proprietà di tale Mondello Salvatore e lo aveva condannato, escluse le circostanze attenuanti generiche, alla pena ritenuta di giustizia, la Corte di appello di Messina, con sentenza pronunziata a sua volta in data 13 marzo — _Corte di Cassazione — penale, sez. 3, n. 33957/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La Corte di appello ha, invero, osservato che la nonnecessità dell’uccisione dei cani, che qualifica il fatto ai sensi dell’art. 544-bis cod.pen., discende dall’inattualità del pericolo dei cani della persona offesa edall’esperibilità di soluzioni meno lesive, di mero contenimento degli animali.Ritiene, dunque, il Collegio che i Giudici abbiano ben governato il principio per ilquale in tema di uccisione o maltrattamento di animali, la crudeltà si identifica conl'inflizione all'animale di gr — _Corte di Cassazione — penale, sez. 3, n. 29766/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e all'art. 544-ter cod. pen., condannandolo alla pena di giorni venti di arresto ed C 8000,00 di ammenda in relazione alle contravvenzioni e a C 4000,00 di multa per il delitto, oltre alle statuizioni civili in favore del Comune di Messina. — _Corte di Cassazione — penale, sez. 7, n. 37478/2026_ (passaggio letto nel testo integrale della pronuncia)
-- r le caratteristiche etologiche,determinando un sovraffollamento e compressione dello spazio vitale, dei qualidue erano stati sottoposti alla amputazione bilaterale dei padiglioni auricolari ealtri due si presentavano in precarie condizioni di salute, sussistendo il fumuscommissi delicti e il periculum in mora in relazione ai al delitto di cui all’art. 544-ter cod. pen.Secondo il Tribunale del riesame, dovevano essere condivise parte dellecensure sollevate dalla ricorrente: in particolare il sequestro si incentrava sullatotalità dei cani presenti della struttura, senza distinguere quelli di proprietàdell'indagata da quelli appartenenti a terzi; al fine di procedere a sequestro viera stato un utilizzo sproporziona — _Corte di Cassazione — penale, sez. 3, n. 32889/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., e a quelle di cui alle lettere h), i) e j) in relazione al delitto di cui all'art. 544-ter cod. pen. - non genera di per sé risultati incompatibili con l'art. — _Corte costituzionale, n. 121/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Con sentenza emessa in data 08/05/2024, la Corte di appello di Messina confermava la sentenza emessa dal GUP del Tribunale di Messina 21/11/2023, che aveva condannato Andrea Borgia per i delitti di cui all'articolo 544-quinquies e 340 cod. pen. alla pena di anni 1 e mesi 4 di reclusione ed C 52.000 di multa. — _Corte di Cassazione — penale, sez. 3, n. 39492/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Avendo, come detto, la Coco presentato appello avverso il provvedimento del 10 febbraio 2025, il Tribunale, quale giudice dell'appello cautelare, ha rilevato, quanto alla istanza volta alla restituzione alla Coco dei capi di bestiame, che, sebbene l'art. 544 -sexies cod. pen. preveda quale deroga alla confisca obbligatoria dei capi di bestiame in caso di condanna per il reato ex art. — _Corte di Cassazione — penale, sez. 3, n. 10849/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 37478/2026, Corte di Cassazione — penale, sez. 3, n. 32889/2026, Corte costituzionale, n. 121/2023, Corte di Cassazione — penale, sez. 3, n. 50493/2023, Corte di Cassazione — penale, sez. 3, n. 32184/2025, Corte di Cassazione — penale, sez. 3, n. 29434/2025.
 
 ## Fonti con versione
 - art. 544-bis c.p. (Uccisione di animali) — testo vigente, aggiornamento archivio n.d., versione `1d6b5def951f61eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art544bis
@@ -70,9 +70,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 7, n. 37473/2026 (testo integrale) — versione `3d4a8144eea019cc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737473O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 33957/2026 (testo integrale) — versione `d8ad279c03a66b04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333957S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 29766/2026 (testo integrale) — versione `0f6661deb6f05b4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026329766S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 37478/2026 (testo integrale) — versione `b11271f15ae01c96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737478O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 32889/2026 (testo integrale) — versione `304a644e454e55a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026332889S&rows=1&wt=json
-- Corte costituzionale, n. 121/2023 (testo integrale) — versione `cc1:e0c11158cd10` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/121
+- Corte di Cassazione — penale, sez. 3, n. 39492/2024 (testo integrale) — versione `0c6b60e1e56b79d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024339492S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 10849/2026 (testo integrale) — versione `e075f0153579ca2b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026310849S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|10849/2026, pronuncia:Corte di Cassazione — penale|39492/2024, pronuncia:Corte costituzionale|121/2023, pronuncia:Corte di Cassazione — penale|32889/2026, pronuncia:Corte di Cassazione — penale|37478/2026

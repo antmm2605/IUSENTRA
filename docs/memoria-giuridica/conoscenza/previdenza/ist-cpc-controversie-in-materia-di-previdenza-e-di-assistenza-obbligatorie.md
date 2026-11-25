@@ -1,6 +1,6 @@
 # Controversie in materia di previdenza e di assistenza obbligatorie
 
-- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 40 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 442 c.p.c., art. 443 c.p.c., art. 444 c.p.c., art. 445 c.p.c..
@@ -48,10 +48,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Con ricorso ex art. 442 c.p.c., Massimo Leone proponevDaat a pubblicazione 22/09/2026opposizione avverso la delibera di rigetto del ricorso contro lacartella di pagamento n. — _Corte di Cassazione — civile, sez. L, n. 25678/2026_ (passaggio letto nel testo integrale della pronuncia)
 - anticipata) e proprio in virtù del petitum sostanziale dellacontroversia, discende la giurisdizione del giudice ordinario, in specie ai sensidell’art. 442 c.p.c., non rilevando affatto la prospettazione dell’assicuratoricorrente.14. — _Corte di Cassazione — civile, sez. U, n. 25565/2026_ (passaggio letto nel testo integrale della pronuncia)
-- con ricorso ai sensi dell'art. 442 del codice di procedura civile, contenente istanza per cautela d'urgenza ex art. — _Corte costituzionale, n. 158/2023_ (passaggio letto nel testo integrale della pronuncia)
 - a per materia del giudice adito, assumendo che la competenza a decidere sulla domanda cautelare spetterebbe al «Giudice del Lavoro del Tribunale di Pordenone»: ciò in quanto le cause concernenti le prestazioni erogate nell'ambito del servizio sanitario nazionale rientrerebbero tra le controversie in materia di previdenza e assistenza obbligatoria (art. 442 cod. proc. civ.), devolute dall'art. — _Corte costituzionale, n. 221/2019_ (passaggio letto nel testo integrale della pronuncia)
 - 3 Cost., sotto il profilo della irragionevole disparità di trattamento nei riguardi di tutte le altre controversie in materia di prestazioni di previdenza e assistenza obbligatorie, di cui agli artt. 442 e seguenti, cod. proc. civ., nonché rispetto alle altre controversie d'invalidità non richiamate dall'art. — _Corte costituzionale, n. 243/2014_ (passaggio letto nel testo integrale della pronuncia)
-- a diversa prestazione della pensione sociale.1.2.– Con il secondo motivo, il ricorrente censura l’ordinanza peraver applicato a una domanda di accertamento negativo dell’indebitoassistenziale dedotto dall’Istituto una condizione di procedibilitàinscindibilmente connessa, per contro, alle pretese avanzate dalprivato, con conseguente violazione dell’art. 443 cod. proc. civ. edell’art. — _Corte di Cassazione — civile, sez. L, n. 29306/2026_ (passaggio letto nel testo integrale della pronuncia)
+- fattispecie concreta, per cui «nelle controversie inmateria di previdenza e assistenza obbligatorie la questione diprocedibilità della domanda giudiziaria in relazione al preventivoesaurimento del procedimento amministrativo è sottratta alladisponibilità delle parti e rimessa al potere - dovere del giudice delmerito, da esercitarsi, ai sensi dell'art. 443 c.p.c., commNaum e2ro, resgoisltroo generale 14639/2025 nella prima udienza di discussione, sicché ove la improcedibilità, ancorché segnalata, non venga rilevata dal giudice entro Ddaetat ptuobb licazione 02/06/2026termine, la relativa questione non può essere riproposta neisuccessivi gradi de — _Corte di Cassazione — civile, sez. L, n. 17415/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nel rappresentare che in sede di appello la lavoratrice ha lamentato l'errata applicazione da parte del Tribunale dell'art. 443 del codice di procedura civile «che non prevede la dichiarazione diretta di improcedibilità ma l'assegnazione di un termine», la Corte di appello di Reggio Calabria afferma che, ritenendo «[p]alesemente fondata questa argomentazione», «deve sostituirsi al primo giudice nella valutazione dell'insieme delle domande». — _Corte costituzionale, n. 45/2021_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - ecessaria gradualità in ragione della complessità del processo - l’utilizzo esclusivo del canale telematico per la presentazione delle principali domande di prestazioni/servizi. In relazione a quanto sopra, a partire dal 21 febbraio 2011 l’istanza relativa ai ricorsi amministrativi, in particolare per le ipotesi che rientrano nella previsione dell’articolo 443 c.p.c., “ La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non e' procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi — _INPS, circolare n. 32 del 10/02/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -65,6 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 158/2023, Corte di Cassazione — civile, sez. L, n. 29306/2026, Corte costituzionale, n. 82/1992, Corte di Cassazione — civile, sez. L, n. 20059/2026, Corte costituzionale, n. 66/2002, Corte di Cassazione — civile, sez. L, n. 31215/2024.
 
 ## Fonti con versione
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
@@ -99,10 +100,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 469 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `bbd0c3838e2c7eca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art469
 - Corte di Cassazione — civile, sez. L, n. 25678/2026 (testo integrale) — versione `e025d947171551d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25678O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 25565/2026 (testo integrale) — versione `f38e8ade70880527` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U25565O&rows=1&wt=json
-- Corte costituzionale, n. 158/2023 (testo integrale) — versione `cc1:b939e702e5b5` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/158
 - Corte costituzionale, n. 221/2019 (testo integrale) — versione `cc1:e56c17be07a8` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/221
 - Corte costituzionale, n. 243/2014 (testo integrale) — versione `cc1:4cbe53d86cae` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/243
-- Corte di Cassazione — civile, sez. L, n. 29306/2026 (testo integrale) — versione `4d3ab0a5e638be28` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29306O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 17415/2026 (testo integrale) — versione `d00cefec4cf19547` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17415O&rows=1&wt=json
+- Corte costituzionale, n. 45/2021 (testo integrale) — versione `cc1:e89dc83aa6f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/45
 - INPS, circolare n. 32 del 10/02/2011 (documento di prassi) — versione `2a19059f86e9848c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.02.circolare-numero-32-del-10-02-2011_5613.html
 - INPS, circolare n. 42 del 17/02/2025 (documento di prassi) — versione `76ee5dda022d420e` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2025.02.circolare-numero-42-del-17-02-2025_14832.html
 - INPS, messaggio n. 4490 del 30/12/2024 (documento di prassi) — versione `93e0cf5763ca6a86` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2024.12.messaggio-numero-4490-del-30-12-2024_14758.html
@@ -110,3 +111,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte costituzionale|158/2023, pronuncia:Corte di Cassazione — civile|29306/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

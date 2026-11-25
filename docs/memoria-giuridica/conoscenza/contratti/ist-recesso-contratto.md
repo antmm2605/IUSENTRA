@@ -1,7 +1,7 @@
 # Recesso dal contratto
 
-- ID: `ist-recesso-contratto` · materia: contratti · revisione 7 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-contratto` · materia: contratti · revisione 8 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso alla controparte, nei limiti pattuiti.
 
@@ -43,12 +43,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 24 edell’art. 1373 c.c. (art. — _Corte di Cassazione — civile, sez. 1, n. 27915/2026_ (passaggio letto nel testo integrale della pronuncia)
 - in unoall’articolo 1373 C.C. – Violazione degli articoli 1175 e 1375 c.c.»,deducendosi la facoltà di recesso, anche da parte del cliente, nonchéquella di modificare l’assetto contrattuale. — _Corte di Cassazione — civile, sez. 1, n. 27922/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il secondo motivo deduce violazione di legge e vizio di motivazione inrelazione all'art. 1385 cod. civ. e agli artt. — _Corte di Cassazione — penale, sez. 5, n. 40367/2026_ (passaggio letto nel testo integrale della pronuncia)
 - la caparra confirmatoria. Nessun ricorso incidentale è stato spiegato dall’odiernacontroricorrente avverso le statuizioni con cui la Corte d’appelloha: A) escluso che vi fossero le condizioni per esercitare ilrecesso ex art. 1385 c.c., a cura dell’avente causa delpromissario acquirente (recte l’inadempimento grave imputabilea colpa del promittente alienante: Cass. — _Corte di Cassazione — civile, sez. 2, n. 29148/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il promissario acquirente versò unacaparra confirmatoria di euro 5.000,00 e, in seguito, due acconti percomplessivi euro 15.000,00; con lettera del 22 maggio 2013 esercitò ilrecesso ai sensi dell’art. 1385 c.c.Con ricorso ex art. — _Corte di Cassazione — civile, sez. 2, n. 27237/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice rimettente rammenta, altresì, come le enunciazioni in tema di riduzione della clausola penale siano state estese anche alla caparra confirmatoria disciplinata all'art. 1385 cod. civ., avendo questa Corte affermato che, in caso di evidente sproporzione di quest'ultima pattuizione, il giudice è legittimato a rilevarne d'ufficio la nullità ex art. — _Corte costituzionale, n. 109/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «recesso_contratto»
@@ -56,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte di Cassazione — penale, sez. 5, n. 40367/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013.
 
 ## Fonti con versione
 - art. 1373 c.c. (Recesso unilaterale) — testo vigente, aggiornamento archivio 29/04/2026, versione `26c008b6f84a9832` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1373
@@ -67,12 +65,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 27915/2026 (testo integrale) — versione `81bd64d93152f9dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127915O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27922/2026 (testo integrale) — versione `5ff72aeabcdc558a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127922O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40367/2026 (testo integrale) — versione `8fe407c580f9fc4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540367S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29148/2026 (testo integrale) — versione `ca593440a87857e7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229148O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27237/2026 (testo integrale) — versione `a6f22713cf9e86ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227237O&rows=1&wt=json
-- Corte costituzionale, n. 109/2026 (testo integrale) — versione `cc1:99486f8d3c2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/109
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -82,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:05 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|27915/2026, pronuncia:Corte di Cassazione — civile|27922/2026, pronuncia:Corte costituzionale|248/2013, pronuncia:Corte costituzionale|77/2014
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte di Cassazione — civile|27915/2026, pronuncia:Corte di Cassazione — penale|40367/2026

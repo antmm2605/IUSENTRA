@@ -1,6 +1,6 @@
 # Termini (atti processuali)
 
-- ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 152 c.p.c., art. 153 c.p.c., art. 154 c.p.c., art. 155 c.p.c..
@@ -42,9 +42,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Si tratta di un termineprocessuale perentorio, in quanto espressamente stabilito a pena didecadenza in ossequio all’art. 152 c.p.c., e perciò non prorogabilesalva la rimessione in termini ex art. — _Corte di Cassazione — civile, sez. 1, n. 28034/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 4 CCII, inrelazione all’art. 152 c.p.c. sostenendo che il termine per ildeposito della proposta non sarebbe perentorio e che l’art. — _Corte di Cassazione — civile, sez. 1, n. 27604/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In tal senso, essi richiamano, da un lato, il disposto dell’art.152 c.p.c. che, al secondo comma, prescrive che i termini stabiliti dalla leggesono ordinatori, tranne che la legge stessa li dichiari espressamente perentorie, dall’altro, la giurisprudenza (non meglio dettagliata) secondo la quale, inalternativa alla espressa indicazione di legge, la perentorietà di un termine puòricavarsi solo ed esclusivamente dalla indi — _Corte di Cassazione — civile, sez. 1, n. 25137/2026_ (passaggio letto nel testo integrale della pronuncia)
-- non contenga alcuna previsione circa le conseguenze derivanti dalla predetta omissione, dichiara di aderire alla tesi che consente al convenuto la reiterazione della propria istanza, in quanto, in assenza di una espressa previsione legislativa, ex art. 152 cod. proc. civ., sarebbe possibile solo la fissazione di termini di natura ordinatoria, ulteriormente prorogabili ai sensi dell'art. — _Corte costituzionale, n. 117/2003_ (passaggio letto nel testo integrale della pronuncia)
-- 32, terzo comma, della stessa legge, sostiene che detto termine dovrebbe considerarsi ordinatorio in base all'art. 152 cod. proc. civ. - secondo cui i termini sono ordinatori salvo che la legge li dichiari espressamente perentori e chiede alla Corte di sollevare di fronte a se stessa questione di legittimità costituzionale del combinato disposto dei predetti artt. — _Corte costituzionale, n. 99/2000_ (passaggio letto nel testo integrale della pronuncia)
 - - La disciplina dei termini processuali (vale a dire, dei limiti di tempo assegnati a un soggetto per il compimento di un atto processuale) è contenuta, per il processo civile, negli artt. 152-155 cod. proc. civ. e, per il processo penale, negli artt. — _Corte costituzionale, n. 40/2000_ (passaggio letto nel testo integrale della pronuncia)
+- 602 del 1973 (nel rilievo che il ragionevole bilanciamento degliinteressi pubblici e privati è comunque assicurato dalla facoltà per ilcontribuente di richiedere la rimessione in termini, ex art. 153 c.p.c., ovedimostri, anche sulla base di idonei elementi presuntivi, di non aver avutoconoscenza effettiva dell'atto per causa a lui non imputabile) (Cass.28/05/2020, n. — _Corte di Cassazione — civile, sez. 5, n. 29677/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La stessa ha poi esaminato lasussistenza di indici relativi all’imputabilità dell’errore commesso in sede diiscrizione a ruolo, questione propria del diverso istituto della rimessione intermini previsto dalla disposizione generale dell’art. 153 cod. proc. civ.,peraltro neppure citata e, comunque, non pertinente al caso di specie.4. — _Corte di Cassazione — civile, sez. 3, n. 29405/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 117/2003, Corte costituzionale, n. 99/2000, Corte costituzionale, n. 74/2026, Corte costituzionale, n. 127/2004, Corte costituzionale, n. 117/2000, Corte costituzionale, n. 174/2013.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 3/2015, Corte costituzionale, n. 117/2003.
 
 ## Fonti con versione
@@ -63,9 +64,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 28034/2026 (testo integrale) — versione `4d5f71b281f0df0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128034O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27604/2026 (testo integrale) — versione `b6bb712560bc9c4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127604O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25137/2026 (testo integrale) — versione `23374e47c0a6c70d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125137O&rows=1&wt=json
-- Corte costituzionale, n. 117/2003 (testo integrale) — versione `cc1:85354907a187` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/117
-- Corte costituzionale, n. 99/2000 (testo integrale) — versione `cc1:e7edae18e1bb` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/99
 - Corte costituzionale, n. 40/2000 (testo integrale) — versione `cc1:0deff444dde5` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/40
+- Corte di Cassazione — civile, sez. 5, n. 29677/2026 (testo integrale) — versione `dc6a253779f49586` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529677O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 29405/2026 (testo integrale) — versione `7ca0c6068636064d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329405O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29677/2026, pronuncia:Corte costituzionale|99/2000
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte costituzionale|117/2003

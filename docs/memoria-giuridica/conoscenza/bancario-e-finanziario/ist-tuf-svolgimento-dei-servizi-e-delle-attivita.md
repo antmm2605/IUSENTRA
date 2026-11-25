@@ -1,7 +1,7 @@
 # Svolgimento dei servizi e delle attività
 
-- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 58/1998 (TUF), art. 21-bis d.lgs. 58/1998 (TUF), art. 22 d.lgs. 58/1998 (TUF), art. 23 d.lgs. 58/1998 (TUF).
 
@@ -30,7 +30,7 @@
 - Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
-- Nei casi di inosservanza della forma prescritta, il contratto è nullo. 73. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi di inosservanza della forma prescritta, il contratto è nullo. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - È nulla ogni pattuizione di rinvio agli usi per la determinazione del corrispettivo dovuto dal cliente e di ogni altro onere a suo carico. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono nulli i contratti conclusi in violazione della presente disposizione. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al servizio di gestione di portafogli si applicano le seguenti regole: a) il cliente può impartire istruzioni vincolanti in ordine alle operazioni da compiere; b) il cliente può recedere in ogni momento dal contratto, fermo restando il diritto di recesso del prestatore del servizio ai sensi dell' articolo 1727 del codice civile ; c) la rappresentanza per l'esercizio dei diritti di voto inerenti agli strumenti finanziari in gestione può essere conferita al prestatore del servizio con procura da rilasciarsi per iscritto e per più assemblee, in deroga all'articolo 2372, secondo comma, del codice civile . — _art. 24 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,9 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 11522/1998.Sul punto la Corte ha osservato che la domanda propostadall’investitore era correttamente fondata sulla disciplina dettatadall’art. 21 del D. Lgs. n. 58/1998 e dalle disposizioni regolamentariconcernenti gli obblighi degli intermediari finanziari, rilevando chel’attività svolta da POSTE ITALIANE era consistita nell’intermediazionerelativa alla vendita delle quote del fondo immobiliare e che,pertanto, risultava inconferente il richiamo alla disciplina dettata dalRegolamento Consob n. — _Corte di Cassazione — civile, sez. 1, n. 26546/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice rimettente illustra i termini della controversia riportando le conclusioni dell'atto di citazione notificato il 13 gennaio 2019, con il quale l'attore aveva convenuto Intesa Sanpaolo spa per sentir dichiarare l'invalidità o l'inefficacia, per violazione degli obblighi informativi di cui all'art. 21 del d.lgs. n. 58 del 1998 e all'art. — _Corte costituzionale, n. 225/2022_ (passaggio letto nel testo integrale della pronuncia)
-- sibilità ditenerne conto ai fini della liquidazione del risarcimento per genericità delladeduzione da parte della Banca, osservando che, invece, in tema diresponsabilità contrattuale, spetta al danneggiato la prova dell'esistenzadel danno lamentato (a tale principio si conforma anche la disciplinaspeciale in materia di intermediazione finanziaria, art. 23, co. 6, d.lgs. n.58/1998), per cui non incombeva alla convenuta Banca l'onere di dedurree provare che i titoli conservavano ancora un residuo valore di mercato,ma spettava agli attori la dimostrazione del pregiudizio concretamentesubito, cioè l'avvenuta perdita dell'intero capitale investito nell'acquistodei titoli, in conseguenza dell'impossibilità di ottenerne, del tutt — _Corte di Cassazione — civile, sez. 1, n. 26477/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 898).Rilevava infatti che “in tema d'intermediazione finanziaria, il requisitodella forma scritta del contratto-quadro, posto a pena di nullità (azionabiledal solo cliente) dall'art. 23 del d.lgs. n. 58 del 1998, andava inteso non insenso strutturale, ma funzionale, avuto riguardo alla finalità di protezionedell'investitore assunta dalla norma, sicché tale requisito doveva ritenersirispettato ove il contratto fosse redatto per iscritto e ne fosse consegnatauna copia al cliente, ed era sufficiente che vi fosse la sottoscrizione diquest'ultimo, e non anche — _Corte di Cassazione — civile, sez. 1, n. 26250/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il Tribunale di Lucca dichiarava, da un lato, la nullità del contratto originario, ritenendolo uno strumento finanziario che avrebbe richiesto la previa conclusione di un «contratto quadro» o «contratto generale di investimento», ai sensi dell'art. 23 del decreto legislativo 24 febbraio 1998, n. 58 (Testo unico delle disposizioni in materia di intermediazione finanziaria, ai sensi degli articoli 8 e 21 della legge 6 febbraio 1996, n. — _Corte costituzionale, n. 32/2024_ (passaggio letto nel testo integrale della pronuncia)
 - one al primo profilo, sono state stabilite puntuali regole di condotta che si sostanziano nella previsione di obblighi di informazione cui sono tenuti i «soggetti abilitati»; in relazione alla forma, è imposto, sempre per fini di protezione e a pena di nullità, che può essere fatta valere solo dal cliente, l'obbligo di rispettare la forma scritta (art. 23 del d.lgs. n. 58 del 1998); in relazione al contenuto è prevista la nullità di «ogni pattuizione di rinvio agli usi per la determinazione del corrispettivo dovuto dal cliente e di ogni altro onere a suo carico» (citato art. — _Corte costituzionale, n. 52/2010_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -63,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 1, n. 26477/2026.
 
 ## Fonti con versione
 - art. 21 d.lgs. 58/1998 (TUF) (Criteri generali) — testo vigente, aggiornamento archivio n.d., versione `e2849a8b57518fdf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art21
@@ -83,11 +83,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 26546/2026 (testo integrale) — versione `8efa541139dbd900` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126546O&rows=1&wt=json
-- Corte costituzionale, n. 225/2022 (testo integrale) — versione `cc1:3e338d2aeea7` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/225
-- Corte di Cassazione — civile, sez. 1, n. 26477/2026 (testo integrale) — versione `c3bf104cdbd3039c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126477O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 26250/2026 (testo integrale) — versione `654ddb5a713a4a43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126250O&rows=1&wt=json
+- Corte costituzionale, n. 32/2024 (testo integrale) — versione `cc1:08ca6dab3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/32
 - Corte costituzionale, n. 52/2010 (testo integrale) — versione `cc1:adc5e34ae324` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/52
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|225/2022, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|26477/2026, pronuncia:Corte di Cassazione — civile|26546/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|32/2024
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|225/2022, pronuncia:Corte di Cassazione — civile|26477/2026

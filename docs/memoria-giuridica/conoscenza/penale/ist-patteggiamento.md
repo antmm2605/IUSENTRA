@@ -1,6 +1,6 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-patteggiamento` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.
@@ -46,16 +46,17 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - ti Simone, nato il 02/08/2002 a Catania avverso la sentenza del 21/04/2026 del Giudice per le indagini preliminari del Tribunale di Siracusa visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dalla Consigliera Maria Silvia Giorgi OSSERVA Rilevato che con la sentenza in epigrafe, il Tribunale di Siracusa applicava ex art. 444 cod. proc. pen. all'imputato la pena di anni quattro di reclusione ed € 18.000 di multa in relazione al reato di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 40642/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ungaro Loris, nato il 13/08/1976 a Brescia avverso la sentenza del 28/04/2026 del Giudice dell'udienza preliminare del Tribunale di Brescia visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dalla Consigliera Maria Silvia Giorgi OSSERVA Rilevato che con la sentenza in epigrafe, il Tribunale di Siracusa applicava ex art. 444 cod. proc. pen. all'imputato la pena di anni tre e mesi sei di reclusione ed C 17.800 di multa in relazione al reato di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 40643/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 155 e successive modificazioni; b) risultino segnalati ai fini dellanon ammissione nel territorio nazionale; c) risultino condannati anche consentenza non definitiva, compresa quella pronunciata ai sensi dell'art. 444 cod.proc. pen. per uno dei reati indicati al comma 10, lettera c) del citato art. — _Corte di Cassazione — penale, sez. 1, n. 40695/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.1.- Il giudice rimettente riferisce che, in data 18 marzo 2025, veniva pronunciata - all'esito di un'indagine concernente una rilevante attività di trasporto e spaccio di stupefacente, che aveva condotto anche al sequestro di un'autovettura - sentenza ex art. 444 del codice di procedura penale nei confronti di M. — _Corte costituzionale, n. 166/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 340 del 2017 emessa ai sensi dell'art. 444 del codice di procedura penale dal Giudice dell'udienza preliminare del Tribunale di Arezzo nei confronti di F. — _Corte costituzionale, n. 123/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 5.2.- Ciò premesso in termini generali, in relazione alla pena del lavoro di pubblica utilità sostitutivo (che il giudice della cognizione può disporre, nel pronunciare sentenza di condanna, o anche in caso di applicazione della pena su richiesta delle parti, ai sensi dell'art. 444 cod. proc. pen., quando ritiene di dover determinare la durata della pena detentiva entro il limite di tre anni: si veda l'art. — _Corte costituzionale, n. 114/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 438 c.p.p.); richiesta di applicazione pena (art. 446 c.p.p.); richiesta di giudizio immediato (art. — _Corte di Cassazione — penale, sez. 5, n. 2072/2026_ (passaggio letto nel testo integrale della pronuncia)
+- termine a difesa, comportando «la sospensione del dibattimento - non ancora aperto - fino all'udienza immediatamente successiva alla scadenza del termine», non impedirebbe al giudicabile «di formulare la richiesta di applicazione della pena, potendo questa essere avanzata, anche nell'ipotesi in questione [...] fino al normale termine previsto dall'art. 446 cod. proc. pen., e cioè fino alla dichiarazione di apertura del dibattimento». — _Corte costituzionale, n. 243/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pen_patteggiamento»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40695/2026, Corte costituzionale, n. 166/2026, Corte costituzionale, n. 222/2001, Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte costituzionale, n. 83/2024, Corte costituzionale, n. 232/2021.
 
 ## Fonti con versione
 - art. 444 c.p.p. (Applicazione della pena su richiesta) — testo vigente, aggiornamento archivio n.d., versione `34ab1661137f95cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art444
@@ -68,13 +69,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Corte costituzionale, n. 58/2001 (testo integrale) — versione `cc1:f85f08231f8b` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/58
 - Corte di Cassazione — penale, sez. 6, n. 40642/2026 (testo integrale) — versione `88b19105e1424e29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640642O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 40643/2026 (testo integrale) — versione `ffc6beeefb0f4528` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640643O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40695/2026 (testo integrale) — versione `8d2bafedd494935d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140695S&rows=1&wt=json
-- Corte costituzionale, n. 166/2026 (testo integrale) — versione `cc1:d3c78f612796` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/166
 - Corte costituzionale, n. 123/2026 (testo integrale) — versione `cc1:92a88eaba73f` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/123
 - Corte costituzionale, n. 114/2026 (testo integrale) — versione `cc1:41786c58a280` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/114
+- Corte di Cassazione — penale, sez. 5, n. 2072/2026 (testo integrale) — versione `b9b5ea1c6e9693c9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026502072S&rows=1&wt=json
+- Corte costituzionale, n. 243/2022 (testo integrale) — versione `cc1:ce5f2f1abb24` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/243
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpp:4, norma:cpp:445, norma:cpp:447, norma:cpp:448, norma:cpp:6, pronuncia:Corte costituzionale|114/2026, pronuncia:Corte costituzionale|123/2026, pronuncia:Corte costituzionale|166/2026, pronuncia:Corte costituzionale|58/2001, pronuncia:Corte di Cassazione — penale|40642/2026, pronuncia:Corte di Cassazione — penale|40643/2026, pronuncia:Corte di Cassazione — penale|40695/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|2072/2026, pronuncia:Corte costituzionale|166/2026, pronuncia:Corte di Cassazione — penale|40695/2026
+- r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

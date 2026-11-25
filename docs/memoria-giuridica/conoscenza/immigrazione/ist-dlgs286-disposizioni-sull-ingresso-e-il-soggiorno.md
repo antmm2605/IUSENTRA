@@ -1,6 +1,6 @@
 # Disposizioni sull'ingresso e il soggiorno
 
-- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 d.lgs. 286/1998, art. 4-bis d.lgs. 286/1998, art. 4-ter d.lgs. 286/1998, art. 5 d.lgs. 286/1998.
@@ -50,12 +50,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- essità delricongiungimento, essendo finalizzati a contrarre il matrimonio, all'epoca ancoranon celebrato; in secondo luogo ha precisato che il ricorrente, essendo statoespulso perché socialmente pericoloso, non avrebbe probabilmente mai ottenutoil rilascio di un permesso di soggiorno per ricongiungimento familiare, stantel'ostatività prevista dall'art. 4, comma 3, ultimo periodo, d.lgs. n. 286/1998. — _Corte di Cassazione — penale, sez. 1, n. 31543/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 132 del 2018), in ipotesi di condanna del cittadinostraniero, privo di legami familiari, per i reati previsti dall'art. 4,comma 3, del d. lgs. n. 286 del 1998, non opera alcun automatismoostativo al rilascio del rinnovo medesimo e non ricorre la presunzioneassoluta di pericolosità sociale del richiedente, che deve essere,invece, accertata in concreto e all'attualità, in applicazione delprincipio di ordine generale e sistematico, anche di fonte unionale,secondo cui nella disciplina dell'immigrazione, a f — _Corte di Cassazione — civile, sez. 1, n. 22869/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 88 del 2023, pur stabilendo una condizione ostativa identica a quella oggetto delle questioni poste nel presente giudizio, nondimeno riguarda il rinnovo del permesso di soggiorno e non l'emersione del lavoro irregolare e la possibile stipula di contratti di lavoro; inoltre, si riferisce al procedimento amministrativo disciplinato dagli artt. 4, comma 3, e 5, comma 5, del d.lgs. n. 286 del 1998 e non a quello regolato dal censurato art. — _Corte costituzionale, n. 43/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il ricorso, in primo grado, era stato respinto, ai sensi dell'art. 4, comma 3, del d.lgs. n. 286 del 1998, a causa della condanna per un «reato ostativo, pertanto automaticamente preclusivo al rilascio del rinnovo». — _Corte costituzionale, n. 88/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 1276 del 12 settembre 2023, il Tar per il Veneto ha rigettato il ricorso sulla base della seguente motivazione: - “ Viene in rilievo il combinato disposto di cui agli artt. 4 e 5 d.lgs. n. 286 del 1998: l’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ha respinto il ricorso, ritenendo la condanna riportata dal ricorrente di per sé ostativa al rilascio del permesso di soggiorno, poiché afferente a reati previsti dall’articolo 380, commi 1 e 2, del codice di procedura penale, richiamato dall’art. 4, comma 3, del D.lgs. n. 286/1998, non avendo lo straniero indicato la sussistenza di effettivi legami familiari sul territorio nazionale e non costituendo il solo svolgimento di una regolare attività lavorativa elemento idoneo a dimostrare l’assenza di pericolosità sociale e ad impedire il diniego del titolo. Il primo giudice ha poi respinto anche la censura relativa alla violazi — _CdS GIURISDIZIONALE - ROMA, sentenza n. 3785/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 88 del 2023, con cui è stata dichiarata l'illegittimità costituzionale dell'art. 4, comma 3, del decreto legislativo 25 luglio 1998, n. 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero), nella parte in cui condizionava il rinnovo del permesso di soggiorno in favore dello straniero all'assenza di condanne per il reato di cui all'art. — _Corte costituzionale, n. 43/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 4, comma 3 (recte: del combinato disposto degli artt. 4, comma 3, e 5, comma 5), del decreto legislativo 25 luglio 1998, n. 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero), promossi dal Consiglio di Stato, sezione terza, con ordinanze del 1° luglio e del 23 giugno 2022, iscritte, rispettivamente, ai numeri 97 e 99 del registro ordinanze 2022, e pubblicate nella Gazzetta Ufficiale della Repubblica n. — _Corte costituzionale, n. 88/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 9 e dell'art. 4-bis del decreto legislativo 25 luglio 1998, n. 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero). — _Corte costituzionale, n. 25/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 20 e 21 CDFUE, «nella parte in cui esclude dalla prestazione del reddito di cittadinanza i titolari di permesso unico lavoro ex art. 5 c. 8.1 d.lgs. 286/1998 o di permesso di soggiorno di almeno un anno ex art. — _Corte costituzionale, n. 19/2022_ (passaggio letto nel testo integrale della pronuncia)
+- ne anagrafica, sia per le ragioni esposte nel punto precedente, sia perché, se la stessa temporaneità fosse incompatibile con l'iscrizione anagrafica, allora bisognerebbe escludere dalla registrazione molti altri stranieri regolari, titolari di permessi di durata limitata, che potrebbero non essere rinnovati (quali, ad esempio, quelli previsti all'art. 5, comma 3-bis, del d.lgs. n. 286 del 1998). — _Corte costituzionale, n. 186/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -63,6 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 9 d.lgs. 286/1998: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 306/2008, Corte cost. n. 11/2009); il testo va letto con le pronunce della Corte.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 31543/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3785/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 452/2026, Corte costituzionale, n. 186/2020, Corte di Cassazione — penale, sez. 1, n. 30357/2026.
 
 ## Fonti con versione
 - art. 4 d.lgs. 286/1998 (Ingresso nel territorio dello Stato (Legge 6 marzo 1998, n. 40, art. 4) — testo vigente, aggiornamento archivio n.d., versione `aa3aa00b42da499b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art4
@@ -76,12 +78,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 9 d.lgs. 286/1998 ([AVVISO: l'articolo è stato oggetto di dichiarazioni di illegittimità costituzionale riportate nelle note (Corte cost. n. 306/2008, n. 11/2009)) — testo vigente, aggiornamento archivio n.d., versione `9d1788b3a12fac92` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art9
 - art. 9-bis d.lgs. 286/1998 (Stranieri in possesso di un permesso di soggiorno UE per soggiornanti di lungo periodo rilasciato da altro Stato membro) — testo vigente, aggiornamento archivio n.d., versione `8c19469ee7224c67` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art9bis
 - art. 9-ter d.lgs. 286/1998 (Status di soggiornante di lungo periodo-CE per i titolari di Carta blu UE) — testo vigente, aggiornamento archivio n.d., versione `bfc87bbeb9e3324e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art9ter
-- Corte di Cassazione — penale, sez. 1, n. 31543/2026 (testo integrale) — versione `0952298a18989f32` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026131543S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 22869/2026 (testo integrale) — versione `5e716c1dc5daf32b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122869O&rows=1&wt=json
 - Corte costituzionale, n. 43/2024 (testo integrale) — versione `cc1:f25f1373ff5f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/43
 - Corte costituzionale, n. 88/2023 (testo integrale) — versione `cc1:fb20386e6ba6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/88
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026 (testo integrale) — versione `f3cbb59e545c5a3f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202402552&nomeFile=202603819_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 3785/2026 (testo integrale) — versione `7971d7985f4b4845` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202407662&nomeFile=202603785_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 25/2025 (testo integrale) — versione `cc1:213d0e961e33` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/25
+- Corte costituzionale, n. 19/2022 (testo integrale) — versione `cc1:4576250e21d9` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/19
+- Corte costituzionale, n. 186/2020 (testo integrale) — versione `cc1:0acddb3cddbb` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/186
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|19/2022, pronuncia:Corte costituzionale|25/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202603785/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202603819/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte di Cassazione — penale|31543/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

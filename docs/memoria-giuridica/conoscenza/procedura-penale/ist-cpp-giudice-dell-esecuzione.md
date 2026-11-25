@@ -1,6 +1,6 @@
 # Giudice dell'esecuzione
 
-- ID: `ist-cpp-giudice-dell-esecuzione` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-giudice-dell-esecuzione` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 665 c.p.p., art. 666 c.p.p., art. 667 c.p.p., art. 668 c.p.p..
@@ -24,7 +24,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 ## Termini
 - Se la richiesta appare manifestamente infondata per difetto delle condizioni di legge ovvero costituisce mera riproposizione di una richiesta già rigettata, basata sui medesimi elementi, il giudice o il presidente del collegio, sentito il pubblico ministero, la dichiara inammissibile con decreto motivato, che è notificato entro cinque giorni all'interessato. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tuttavia, se è detenuto o internato in luogo posto fuori della circoscrizione del giudice e non consente all'audizione mediante collegamento a distanza, l'interessato è sentito prima del giorno dell'udienza dal magistrato di sorveglianza del luogo, salvo che il giudice ritenga di disporre la traduzione. — _art. 666 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'opposizione è proposta, a pena di decadenza, entro quindici giorni dalla comunicazione o dalla notificazione dell'ordinanza. 231. — _art. 667 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'opposizione è proposta, a pena di decadenza, entro quindici giorni dalla comunicazione o dalla notificazione dell'ordinanza. — _art. 667 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - In tal caso decorre nuovamente il termine per l'impugnazione. — _art. 670 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -51,12 +51,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- rrevocabile il 29 novembre 2024), rideterminando la penacomplessiva in anni quattro, mesi sei di reclusione ed euro 22.000 di multa.2.Avverso l'ordinanza propone ricorso per cassazione il Procuratoredella Repubblica presso il Tribunale di Napoli Nord deducendo, con un unicomotivo, la violazione di legge, per inosservanza o erronea applicazionedell'art. 665, comma 4, cod. proc. pen.Il ricorrente deduce l’incompetenza del Tribunale di Napoli Nord,dovendo ritenersi la competenza del giudice dell’esecuzione del Tribunale diSanta Maria C.V. — _Corte di Cassazione — penale, sez. 1, n. 38949/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., l'art. 665 cod. proc. pen., il quale stabilisce che, nel procedimento penale, competente a conoscere dell'esecuzione di un provvedimento è il giudice che lo ha deliberato. — _Corte costituzionale, n. 172/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 237 e 238): ossia al giudice individuato dall'art. 665 cod. proc. pen., quanto alle pene inflitte dal giudice professionale, e dall'art. — _Corte costituzionale, n. 95/2020_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 665, commi 4 e 4-bis del codice di procedura penale, promosso con ordinanza emessa il 26 ottobre 1999 dal Tribunale di Gela nel procedimento di esecuzione nei confronti di M. — _Corte costituzionale, n. 240/2000_ (passaggio letto nel testo integrale della pronuncia)
 - sia che abbia provveduto irritualmente nelle forme dell'udienzacamerale ex art. 666 cod. proc. pen. - è prevista solo la facoltà di proporreopposizione, e tale deve essere riqualificato l'eventuale ricorso per cassazioneproposto avverso il suddetto provvedimento, nel rispetto del principio generaledella conservazione degli atti giuridici (Sez. — _Corte di Cassazione — penale, sez. 3, n. 40602/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il motivo,strutturato come “error in iudicando”, in realtà mira a censurare un erroreprocessuale, ossia l’adozione del provvedimento decisorio sull’opposizioneall’ordinanza emessa “de plano” senza instaurazione del contraddittorio tra le partiprevisto dall’art. 666 cod. proc. pen.2.2. — _Corte di Cassazione — penale, sez. 1, n. 40451/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 689 del 1981 prevede che il giudice competente, qualora ritenga sussistenti le condizioni per l'aggravamento o la revoca della misura, provvede nelle forme del procedimento di esecuzione, ai sensi dell'art. 666 cod. proc. pen. Il successivo art. — _Corte costituzionale, n. 149/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 666 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 529/1990); il testo va letto con le pronunce della Corte.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 38949/2026, Corte costituzionale, n. 123/2026, Corte costituzionale, n. 280/1985, Corte di Cassazione — penale, sez. 7, n. 37938/2026, Corte costituzionale, n. 177/2026, Corte costituzionale, n. 216/2019.
 - 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 39327/2026, Corte di Cassazione — penale, sez. 1, n. 38651/2026, Corte di Cassazione — penale, sez. 1, n. 39123/2026.
 
 ## Fonti con versione
@@ -79,12 +81,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 674 c.p.p. (Revoca di altri provvedimenti) — testo vigente, aggiornamento archivio n.d., versione `3ef5da40432f0128` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art674
 - art. 675 c.p.p. (Falsità di documenti) — testo vigente, aggiornamento archivio n.d., versione `aa700920a8c19261` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art675
 - art. 676 c.p.p. (Altre competenze) — testo vigente, aggiornamento archivio n.d., versione `321ad258808927d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art676
-- Corte di Cassazione — penale, sez. 1, n. 38949/2026 (testo integrale) — versione `9371082467623a03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138949S&rows=1&wt=json
 - Corte costituzionale, n. 172/2023 (testo integrale) — versione `cc1:f1de9cc602c9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/172
 - Corte costituzionale, n. 95/2020 (testo integrale) — versione `cc1:45c0efb148d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/95
 - Corte costituzionale, n. 240/2000 (testo integrale) — versione `cc1:94ffb886d0c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/240
 - Corte di Cassazione — penale, sez. 3, n. 40602/2026 (testo integrale) — versione `bc531660af4ef02e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340602S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40451/2026 (testo integrale) — versione `98d4a6fe63f506b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140451S&rows=1&wt=json
+- Corte costituzionale, n. 149/2026 (testo integrale) — versione `cc1:2f482dffeb2a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/149
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/2026, pronuncia:Corte di Cassazione — penale|38949/2026
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

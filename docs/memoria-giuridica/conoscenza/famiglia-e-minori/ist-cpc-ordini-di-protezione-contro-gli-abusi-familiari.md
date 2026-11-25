@@ -1,6 +1,6 @@
 # Ordini di protezione contro gli abusi familiari
 
-- ID: `ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.69 c.p.c., art. 473-bis.70 c.p.c., art. 473-bis.71 c.p.c., art. 473-bis.72 c.p.c..
@@ -15,7 +15,7 @@
 - Quando la condotta del coniuge o di altro convivente è causa di grave pregiudizio all'integrità fisica o morale ovvero alla libertà dell'altro coniuge o convivente, il giudice, su istanza di parte, può adottare con decreto uno o più dei provvedimenti di cui all'articolo 473-bis.70. — _art. 473-bis.69 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I medesimi provvedimenti possono essere adottati, ricorrendone i presupposti, anche quando la convivenza è cessata. — _art. 473-bis.69 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa non può essere superiore a un anno e può essere prorogata, su istanza di parte o, in presenza di minori, del pubblico ministero, soltanto se ricorrano gravi motivi per il tempo strettamente necessario. — _art. 473-bis.70 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Per quanto non previsto dal presente articolo, si applicano al procedimento, in quanto compatibili, gli articoli 737 e seguenti. Quando la condotta pregiudizievole è tenuta dalla parte che ha introdotto o nei confronti della quale è stato introdotto uno dei procedimenti disciplinati dal capo III, sezione II del presente titolo, la domanda si propone al giudice davanti a cui pende la causa, che può assumere provvedimenti aventi i contenuti indicati nell'articolo 473-bis.70. 178. — _art. 473-bis.71 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per quanto non previsto dal presente articolo, si applicano al procedimento, in quanto compatibili, gli articoli 737 e seguenti. Quando la condotta pregiudizievole è tenuta dalla parte che ha introdotto o nei confronti della quale è stato introdotto uno dei procedimenti disciplinati dal capo III, sezione II del presente titolo, la domanda si propone al giudice davanti a cui pende la causa, che può assumere provvedimenti aventi i contenuti indicati nell'articolo 473-bis.70. — _art. 473-bis.71 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - . Le norme di cui alla presente sezione si applicano, in quanto compatibili, anche nel caso in cui la condotta pregiudizievole sia stata tenuta da altro componente del nucleo familiare diverso dal coniuge, dalla parte dell'unione civile o dal convivente, ovvero nei confronti di altro componente del nucleo familiare diverso dal coniuge, dalla parte dell'unione civile o dal convivente. — _art. 473-bis.72 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -29,7 +29,7 @@
 - All'udienza il giudice conferma, modifica o revoca l'ordine di protezione. — _art. 473-bis.71 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Quando la condotta può arrecare pregiudizio ai minori, i medesimi provvedimenti possono essere adottati, anche su istanza del pubblico ministero, dal tribunale per i minorenni. 173. — _art. 473-bis.69 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando la condotta può arrecare pregiudizio ai minori, i medesimi provvedimenti possono essere adottati, anche su istanza del pubblico ministero, dal tribunale per i minorenni. — _art. 473-bis.69 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'istanza si propone, anche dalla parte personalmente, con ricorso al tribunale del luogo di residenza o di domicilio dell'istante, che provvede in camera di consiglio in composizione monocratica. — _art. 473-bis.71 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente del tribunale designa il giudice a cui è affidata la trattazione del ricorso. — _art. 473-bis.71 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Contro il decreto con cui il giudice adotta l'ordine di protezione o rigetta il ricorso, ai sensi del secondo comma, ovvero conferma, modifica o revoca l'ordine di protezione precedentemente adottato nel caso di cui al terzo comma, è ammesso reclamo al tribunale entro i termini previsti dal secondo comma dell'articolo 739. — _art. 473-bis.71 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -66,3 +66,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

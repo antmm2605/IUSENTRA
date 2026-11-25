@@ -1,6 +1,6 @@
 # Marchio
 
-- ID: `ist-cc-marchio` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-marchio` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2569 c.c., art. 2570 c.c., art. 2571 c.c., art. 2572 c.c..
@@ -47,8 +47,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - La disciplina europea dei marchi e dei segni distintivi di beni e servizi - al pari di quella codicistica (artt. 2569 e seguenti del codice civile) e di quella approntata dal codice della proprietà industriale (decreto legislativo 10 febbraio 2005, n. — _Corte costituzionale, n. 75/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Ciò perché la legge stessa, pur richiamandosi alle norme vigenti in materia, fissa alcuni principi che contrastano con i diritti attribuiti ai singoli in materia di marchi dall'art. 2569 del Codice civile, in quanto dispone che la revoca dell'autorizzazione all'uso del marchio possa venire disposta dall'assessore regionale, mentre le norme generali in materia non prevedono quale motivo di revoca la sopravvenuta mancata rispondenza dei prodotti alle qualità originarie, ed in ogni caso, affidano al giudice ogni pronuncia al riguardo. — _Corte costituzionale, n. 44/1967_ (passaggio letto nel testo integrale della pronuncia)
 - L'articolo 2570 del Codice civile, quando menziona, accanto alle imprese "associate", quelle "dipendenti", quali possibili beneficiarie di marchi collettivi ottenuti da enti o da associazioni, non presuppone la sussistenza di un rapporto di dipendenza di indole pubblicistica, ma ha riguardo alle imprese create direttamente dagli enti o dalle associazioni medesime, e ad esse in tal — _Corte costituzionale, n. 44/1967_ (passaggio letto nel testo integrale della pronuncia)
-- 12 c.p.i., art. 2571del Codice Civile)”.Le ricorrenti censurano la sentenza impugnata per avereerroneamente richiamato, nell’ambito del giudizio sul preuso localerivendicato dai controricorrenti, una norma non più vigente, ovvero l’art. — _Corte di Cassazione — civile, sez. 1, n. 21954/2026_ (passaggio letto nel testo integrale della pronuncia)
-- oposito, che le presunzionidevono presentare gli attributi della gravità, precisione e concordanzae postulano l’esistenza di un legame di necessità causale tale che il fattoda provare sia desumibile da quello noto come conseguenzaragionevolmente possibile secondo un criterio di normalità giuridica.Terzo motivo: violazione o falsa applicazione dell’art. 2571 c.c. incombinato disposto con l’art. — _Corte di Cassazione — civile, sez. 1, n. 21231/2026_ (passaggio letto nel testo integrale della pronuncia)
+- amente alle emittenti locali, una posizione di privilegio che non vale solo per le situazioni a venire, ma anche con riguardo a quelle pregresse, trascurando del tutto l'eventuale preuso del marchio da parte dell'emittenza locale; diritto di preuso che il legislatore assicura sia nell'ipotesi di preventiva utilizzazione del marchio non registrato (art. 2571 cod. civ.), sia, a maggior ragione, in quella di concessione in licenza del marchio registrato ai sensi dell'art. — _Corte costituzionale, n. 206/2009_ (passaggio letto nel testo integrale della pronuncia)
+- 23 del Codice della Proprietà Industriale (Trasferimento del marchio) e dell’art. 2573 del Codice Civile (Trasferimento del marchio), ex art. — _Corte di Cassazione — civile, sez. 1, n. 5866/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21954/2026, Corte di Cassazione — civile, sez. 1, n. 21231/2026, Corte di Cassazione — civile, sez. 1, n. 9216/2026, Corte di Cassazione — civile, sez. 1, n. 21855/2025, Corte di Cassazione — civile, sez. 1, n. 9293/2024, Corte costituzionale, n. 206/2009.
 
 ## Fonti con versione
 - art. 2569 c.c. (Diritto di esclusività) — testo vigente, aggiornamento archivio n.d., versione `92274b67b922793b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2569
@@ -75,8 +76,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 2, n. 37165/2024 (testo integrale) — versione `6fb58bff68db6bce` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024237165S&rows=1&wt=json
 - Corte costituzionale, n. 75/2023 (testo integrale) — versione `cc1:6f5cbaa03328` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/75
 - Corte costituzionale, n. 44/1967 (testo integrale) — versione `cc1:d3953c48d6d9` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/44
-- Corte di Cassazione — civile, sez. 1, n. 21954/2026 (testo integrale) — versione `5457274038ff0a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121954O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 21231/2026 (testo integrale) — versione `0fb601a281450415` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121231O&rows=1&wt=json
+- Corte costituzionale, n. 206/2009 (testo integrale) — versione `cc1:d496fcab07d7` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/206
+- Corte di Cassazione — civile, sez. 1, n. 5866/2024 (testo integrale) — versione `85aaa002c3b78901` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024105866O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|206/2009, pronuncia:Corte di Cassazione — civile|21231/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5866/2024, pronuncia:Corte di Cassazione — civile|21954/2026

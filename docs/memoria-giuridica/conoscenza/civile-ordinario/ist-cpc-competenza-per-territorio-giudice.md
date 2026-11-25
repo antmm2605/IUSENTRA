@@ -1,6 +1,6 @@
 # Competenza per territorio (giudice)
 
-- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 c.p.c., art. 19 c.p.c., art. 20 c.p.c., art. 21 c.p.c..
@@ -44,12 +44,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Secondo la giurisprudenza di legittimità nei procedimenti camerali a carattere contenzioso il giudice competente andrebbe individuato in base al criterio generale di cui all'articolo 18 del codice di procedura civile, sì che l'omessa previsione d'uno specifico criterio per la individuazione del giudice competente - nell'ipotesi in cui il ricorrente non abbia fissa dimora - creerebbe una ingiustificata disparità di trattamento, con violazione degli articoli 3 e 24 della Costituzione. — _Corte costituzionale, n. 161/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- nei confronti di una funzionaria pubblica percomportamenti tenuti nell’esercizio delle funzioni amministrative pressola Regione Basilicata; sosteneva, quindi, che, ai sensi degli artt. 18 e 20c.p.c., il foro competente era quello di Potenza, poiché ella avevaresidenza e domicilio in Potenza e poiché l’obbligazione risarcitoriasarebbe sorta in Potenza, presso la sede della Regione, ove la convenutasvolgeva le funzioni di R.U.P.; Data pubblicazion — _Corte di Cassazione — civile, sez. 3, n. 29421/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 20c.p.c., anche a quelli generali, stabiliti nell'art. 18 c.p.c. e, per lepersone giuridiche, con riferimento ai criteri di collegamento indicatinell'art. — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
 - recuperatoria avverso la cartella esattoriale dallaquale non sia identificabile il luogo dell’illecito, trova applica-zione, ai fini dell’individuazione del giudice competente, il forogenerale delle persone fisiche ex art. 18 c.p.c.» (Cass., Sez. — _Corte di Cassazione — civile, sez. 3, n. 27788/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 18 del codice di procedura civile, promosso con ordinanza del 14 luglio 2006 dal Giudice di pace di Taranto nel procedimento civile vertente tra Giuseppe Stano e Edilverbera s.n.c. — _Corte costituzionale, n. 224/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 25 della Costituzione, che tutela il diritto a non essere distolto dal giudice naturale, sarebbe violato, in quanto nel processo civile il foro generale delle persone fisiche, a norma dell'art. 18 del codice di procedura civile, è quello della residenza del convenuto e - se anche quella norma prevede che la legge possa disporre diversamente - le relative disposizioni sono soggette al limite della ragionevolezza; che l'art. — _Corte costituzionale, n. 193/2003_ (passaggio letto nel testo integrale della pronuncia)
-- 413 c.p.c., non coincide con quello previsto invia generale dal primo comma dell'art. 19 c.p.c. per le personegiuridiche, dovendosi far necessariamente riferimento alla sedeeffettiva della società; "sicché il ricorrente che adisca il giudice del luogo dove ha sede legale la società, ha l'onere di dimostrareche tale — _Corte di Cassazione — civile, sez. L, n. 28345/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In base al combinato disposto degli artt. 19 del codice di procedura civile e 46, secondo comma, del codice civile, infatti, il foro generale delle persone giuridiche, comprese le società, è rappresentato, indifferentemente, dal luogo ove esse hanno la sede legale ovvero da quello ove hanno la sede effettiva. — _Corte costituzionale, n. 194/2005_ (passaggio letto nel testo integrale della pronuncia)
+- Alla prima udienza di comparizione del 10/02/2026, dopo unatrattazione dedicata alla sola questione di competenza, il Tribunale,con ordinanza del 24/03/2026, ha rigettato l'eccezione, ritenendoapplicabile l'art. 20 cod. proc. civ. nonostante l'eventuale litigiosità eilliquidità del credito, e ha disposto la prosecuzione del giudizio.L’ordinanza è così motivata: «Esaminate le note di trattazione scrittadepositate dalle parti ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 29647/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 15; affermava, inoltre, che, aisensi dell’art. 20 c.p.c., per le cause relative a obbligazioni daresponsabilità extracontrattuale erano competenti anche il giudice delluogo in cui l’obbligazione era sorta o doveva essere eseguita, i quali,nella specie, erano da individuarsi in Potenza, poiché la condottaaddebitata era stata posta in essere nell’esercizio delle funzioni presso laRegione Basilicata e il f — _Corte di Cassazione — civile, sez. 3, n. 29421/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3 e 5, c.p.c., la violazione o falsaapplicazione degli artt. 20 c.p.c. e 1182 c.c., per avere la Corte dimerito individuato il foro competente sulla scorta del riferimentoal luogo in cui il contratto reale di mutuo si era perfezionato,sebbene il presunto obbligo restitutorio non fosse risultatosupportato da alcun riscontro probatorio.Osserva l’istante che la qualificazione giuridica del rapportointervenuto tra le par — _Corte di Cassazione — civile, sez. 2, n. 29255/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29421/2026, Corte costituzionale, n. 224/2008, Corte costituzionale, n. 193/2003, Corte di Cassazione — civile, sez. L, n. 28345/2026, Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte di Cassazione — civile, sez. 1, n. 25429/2026.
 
 ## Fonti con versione
 - art. 18 c.p.c. (Foro generale delle persone fisiche) — testo vigente, aggiornamento archivio 05/03/2026, versione `edfe283095fec60d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art18
@@ -77,12 +78,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte costituzionale, n. 161/2000 (testo integrale) — versione `cc1:188b1492dc1a` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/161
-- Corte di Cassazione — civile, sez. 3, n. 29421/2026 (testo integrale) — versione `e5c4b97653b069f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329421O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27788/2026 (testo integrale) — versione `29d5fac98c9704a9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327788O&rows=1&wt=json
-- Corte costituzionale, n. 224/2008 (testo integrale) — versione `cc1:2894f6cd4977` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/224
-- Corte costituzionale, n. 193/2003 (testo integrale) — versione `cc1:b9e3dc248cf2` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/193
-- Corte di Cassazione — civile, sez. L, n. 28345/2026 (testo integrale) — versione `2d057bb66b43778f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28345O&rows=1&wt=json
+- Corte costituzionale, n. 194/2005 (testo integrale) — versione `cc1:926c62ba7ba2` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/194
+- Corte di Cassazione — civile, sez. 3, n. 29647/2026 (testo integrale) — versione `cfecf6c9a49ebd6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329647O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 29421/2026 (testo integrale) — versione `e5c4b97653b069f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329421O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 29255/2026 (testo integrale) — versione `a9cf38b9c3640c65` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229255O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte costituzionale|224/2008
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|194/2005, pronuncia:Corte di Cassazione — civile|29255/2026, pronuncia:Corte di Cassazione — civile|29647/2026, pronuncia:Corte costituzionale|193/2003, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|28345/2026

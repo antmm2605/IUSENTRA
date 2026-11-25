@@ -1,6 +1,6 @@
 # Rinunzia all'eredità
 
-- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 519 c.c., art. 520 c.c., art. 521 c.c., art. 522 c.c..
@@ -14,14 +14,14 @@
 ## Presupposti
 - Chi rinunzia all'eredità è considerato come se non vi fosse mai stato chiamato. — _art. 521 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il rinunziante è solo, l'eredità si devolve a coloro ai quali spetterebbe nel caso che egli mancasse. — _art. 522 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nelle successioni testamentarie, se il testatore non ha disposto una sostituzione e se non ha luogo il diritto di rappresentazione, la parte del rinunziante si accresce ai coeredi a norma dell'art. 674, ovvero si devolve agli eredi legittimi a norma dell'art. 677. — _art. 523 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nelle successioni testamentarie, se il testatore non ha disposto una sostituzione e se non ha luogo il diritto di rappresentazione, la parte del rinunziante si accresce ai coeredi a norma dell'art. 674, ovvero si devolve agli eredi legittimi a norma dell'art. — _art. 523 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se taluno rinunzia, benché senza frode, a un'eredità con danno dei suoi creditori, questi possono farsi autorizzare ad accettare l'eredità in nome e luogo del rinunziante, al solo scopo di soddisfarsi sui beni ereditari fino alla concorrenza dei loro crediti. — _art. 524 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Fino a che il diritto di accettare l'eredità non è prescritto contro i chiamati che vi hanno rinunziato, questi possono sempre accettarla, se non è già stata acquistata da altro dei chiamati, senza pregiudizio delle ragioni acquistate da terzi sopra i beni dell'eredità. — _art. 525 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La rinunzia all'eredità deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni. 112a La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finché, a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente. — _art. 519 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il rinunziante può tuttavia ritenere la donazione o domandare il legato a lui fatto sino alla concorrenza della porzione disponibile, salve le disposizioni degli articoli 551 e 552. — _art. 521 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nelle successioni legittime la parte di colui che rinunzia si accresce a coloro che avrebbero concorso col rinunziante, salvo il diritto di rappresentazione e salvo il disposto dell'ultimo comma dell'art. 571. — _art. 522 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nelle successioni legittime la parte di colui che rinunzia si accresce a coloro che avrebbero concorso col rinunziante, salvo il diritto di rappresentazione e salvo il disposto dell'ultimo comma dell'art. — _art. 522 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Il diritto dei creditori si prescrive in cinque anni dalla rinunzia. — _art. 524 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 17476/2026, Corte di Cassazione — civile, sez. 2, n. 4954/2026, Corte di Cassazione — civile, sez. 5, n. 24651/2026, Corte di Cassazione — civile, sez. 5, n. 24651/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 24651/2026.
 
 ## Fonti con versione
@@ -84,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

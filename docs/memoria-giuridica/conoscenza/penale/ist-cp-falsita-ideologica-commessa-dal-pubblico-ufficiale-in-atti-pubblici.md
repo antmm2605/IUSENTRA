@@ -1,6 +1,6 @@
 # Falsità ideologica commessa dal pubblico ufficiale in atti pubblici
 
-- ID: `ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 479 c.p..
@@ -11,7 +11,7 @@
 - «Il notaio ha dichiarato nell'atto che ero presente, ma io quel giorno non c'ero.»
 
 ## Presupposti
-- Il pubblico ufficiale, che, ricevendo o formando un atto nell'esercizio delle sue funzioni, attesta falsamente che un fatto è stato da lui compiuto o è avvenuto alla sua presenza, o attesta come da lui ricevute dichiarazioni a lui non rese, ovvero omette o altera dichiarazioni da lui ricevute, o comunque attesta falsamente fatti dei quali l'atto è destinato a provare la verità, soggiace alle pene stabilite nell'articolo 476. 86. — _art. 479 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il pubblico ufficiale, che, ricevendo o formando un atto nell'esercizio delle sue funzioni, attesta falsamente che un fatto è stato da lui compiuto o è avvenuto alla sua presenza, o attesta come da lui ricevute dichiarazioni a lui non rese, ovvero omette o altera dichiarazioni da lui ricevute, o comunque attesta falsamente fatti dei quali l'atto è destinato a provare la verità, soggiace alle pene stabilite nell'articolo 476. — _art. 479 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -62,3 +62,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|223/2015
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|223/2015

@@ -1,6 +1,6 @@
 # Arbitro Bancario Finanziario (ABF)
 
-- ID: `ist-abf` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-abf` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo alla banca e, senza risposta soddisfacente, ricorso all'Arbitro Bancario Finanziario.
@@ -49,6 +49,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 218/2011.
 
 ## Fonti con versione
 - art. 128-bis d.lgs. 385/1993 (TUB) (Risoluzione delle controversie) — testo vigente, aggiornamento archivio n.d., versione `2a2f1de4643063d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art128bis
@@ -65,3 +66,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:bdiabf:I.4, norma:bdiabf:VI.1
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

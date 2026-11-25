@@ -1,7 +1,7 @@
 # Misure interdittive
 
-- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.p., art. 288 c.p.p., art. 289 c.p.p., art. 289-bis c.p.p..
 
@@ -42,11 +42,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - esso il Tribunale di Roma avversol’ordinanza di rigetto emessa dal Giudice per le indagini preliminari del TribunaleRoma e ha applicato ad Antonio Palmisano, Luigi Ianovale, Valerio Carollo eRocco Quaranta, in ordine ai reati di falso a loro rispettivamente ascritti, lamisura cautelare interdittiva della sospensione dal pubblico ufficio di cui all’art.289 cod. proc. pen. per la durata di mesi otto.2. — _Corte di Cassazione — penale, sez. 5, n. 31469/2026_ (passaggio letto nel testo integrale della pronuncia)
-- el codice di procedura penale, nella parte in cui non prevedono "la inapplicabilità della regola sulla incapacità a tenere l'udienza preliminare nel medesimo procedimento anche per il giudice che, durante le indagini, abbia adottato un provvedimento di carattere del tutto interlocutorio quale la fissazione dell'interrogatorio preventivo di cui all'art. 289, comma 2, cod. proc. pen., non seguita poi dall'assunzione in concreto dell'adempimento da parte dello stesso giudice-persona fisica"; che, a parere del giudice a quo - avendo il legislatore "abbandonato la regola della incompatibilità assoluta" a tenere l'udienza preliminare per il giudice che abbia esercitato funzioni di giudice per le indagini preliminari, in tutta una — _Corte costituzionale, n. 406/2002_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 289 del codice di procedura penale, promossi con due ordinanze emesse il 25 febbraio 1999 dal giudice per le indagini preliminari presso il Tribunale di Reggio Calabria nei procedimenti penali a carico di C.D. — _Corte costituzionale, n. 229/2000_ (passaggio letto nel testo integrale della pronuncia)
 - autelari di natura tutt'affatto diversa rispetto a quelle che costituiscono il fondamento delle misure adottabili dal giudice nel corso del procedimento penale, ancorché il contenuto della misura possa per avventura coincidere (è il caso della misura interdittiva della sospensione dall'esercizio di un pubblico ufficio o servizio, disciplinata dall'art. 289 cod. proc. pen.). — _Corte costituzionale, n. 206/1999_ (passaggio letto nel testo integrale della pronuncia)
-- scritto al ricorrente, ha ciò non di meno adottato un provvedimento che gli inibisce l'esercizio di uffici direttivi anche per imprese o attività estranee a rapporti con la Pubblica Amministrazione; osserva che per altri indagati nel medesimo procedimento, nella stessa situazione del Della Gatta, era stata ritenuta sufficiente la misura di cui all'art. 289-bis cod. proc. pen.. — _Corte di Cassazione — penale, sez. 2, n. 16998/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 646/1982, in sostituzione della misura degli arresti domiciliari, la misura interdittiva del divieto di contrattare con la pubblica amministrazione per la durata di mesi dieci a norma dell'art. 289 bis cod.proc.pen. 2. — _Corte di Cassazione — penale, sez. 2, n. 8994/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen., e del divieto temporaneo di contrattare con la Pubblica Amministrazione di cui all'art. 289-bis, cod. proc. pen. per la durata di anni uno, si sia resa assolutamente necessaria alla luce dell'articolato quadro indiziario, che delinea una molteplicità di reati particolarmente gravi, denotanti una notevole capacità criminale in capo agli imputati. — _Corte di Cassazione — penale, sez. 3, n. 42250/2023_ (passaggio letto nel testo integrale della pronuncia)
+- dell’Agenzia delle Entrate e la risposta del M.E.F.ad interrogazioni parlamentari, con cui veniva chiarita la corretta interpretazionedelle norme amministrative e tributarie.Inoltre, costituirebbero fatti sopravvenuti sia la sostituzione della misuracautelare personale degli arresti domiciliari applicata al Colla con quellainterdittiva di cui all’art. 290 cod. proc. pen., che la nomina di un amministratoregiudiziario; ulteriore elemento nuovo sarebbe costituito, poi, dalla rielaborazionecontabile della difesa, non oggetto di valutazione nel procedimento di riesame.2.2. — _Corte di Cassazione — penale, sez. 2, n. 38347/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 406/2002, Corte costituzionale, n. 229/2000, Corte di Cassazione — penale, sez. 2, n. 16998/2024, Corte di Cassazione — penale, sez. 2, n. 40437/2026, Corte di Cassazione — penale, sez. 6, n. 27573/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 33122/2026.
 
 ## Fonti con versione
@@ -66,11 +66,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 568 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `72d3484b28515b94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art568
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 5, n. 31469/2026 (testo integrale) — versione `a8c37418f568a170` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531469S&rows=1&wt=json
-- Corte costituzionale, n. 406/2002 (testo integrale) — versione `cc1:358c75b8f074` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/406
-- Corte costituzionale, n. 229/2000 (testo integrale) — versione `cc1:9371c978fdb5` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/229
 - Corte costituzionale, n. 206/1999 (testo integrale) — versione `cc1:58afbfd167f5` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/206
-- Corte di Cassazione — penale, sez. 2, n. 16998/2024 (testo integrale) — versione `5aa3135aba324636` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024216998S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 8994/2024 (testo integrale) — versione `10a8626699bcd901` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024208994S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 42250/2023 (testo integrale) — versione `8b0c9e557de13f23` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023342250S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 38347/2026 (testo integrale) — versione `c769d093bafa8573` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238347S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38347/2026, pronuncia:Corte di Cassazione — penale|42250/2023, pronuncia:Corte costituzionale|229/2000, pronuncia:Corte costituzionale|406/2002
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16998/2024

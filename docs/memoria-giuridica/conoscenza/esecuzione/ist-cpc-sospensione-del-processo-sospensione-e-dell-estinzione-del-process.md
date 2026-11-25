@@ -1,6 +1,6 @@
 # Sospensione del processo (sospensione e dell'estinzione del processo)
 
-- ID: `ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 623 c.p.c., art. 624 c.p.c., art. 624-bis c.p.c., art. 625 c.p.c..
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 13095/2026, Corte costituzionale, n. 306/2007, Corte di Cassazione — civile, sez. 3, n. 27675/2026, Corte di Cassazione — civile, sez. 3, n. 1477/2026, Corte di Cassazione — civile, sez. 3, n. 5532/2026, Corte di Cassazione — civile, sez. 3, n. 9674/2024.
 
 ## Fonti con versione
 - art. 623 c.p.c. (Limiti della sospensione) — testo vigente, aggiornamento archivio n.d., versione `ce155b27804f434a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art623
@@ -72,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

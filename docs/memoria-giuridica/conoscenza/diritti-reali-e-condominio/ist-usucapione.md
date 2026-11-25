@@ -1,7 +1,7 @@
 # Usucapione
 
-- ID: `ist-usucapione` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-usucapione` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per accertamento dell'usucapione (trascrizione della sentenza o del verbale).
 
@@ -49,12 +49,11 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con questaarticolata censura, Alidor attinge la statuizione con la quale la Cortedistrettuale ha ritenuto illegittimo l’ampliamento del proprio edificio daessa realizzato nel 1993-1994.Con il quinto motivo, la ricorrente lamenta altresì la violazione ofalsa applicazione dell’art. 1158 c.c. e la nullità della sentenza perviolazione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28284/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La sorte dei diritti reali minori dipende - nella fattispecie acquisitiva dell'usucapione ordinaria - dalle caratteristiche concrete del possesso e dal suo essere incompatibile o meno con la permanenza di diritti reali minori (si pensi a ipoteche o a servitù), nonostante l'estinzione del pregresso diritto dominicale (art. 1158 del codice civile). — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
 - inaria necessaria per ottenere le variazioni catastali, il legislatore ha voluto instaurare una procedura breve, di facile attuazione, e poco costosa, che - affiancata da agevolazioni fiscali - consente di ottenere in breve tempo il riconoscimento del diritto di proprietà, acquistato in forza di un titolo idoneo, oppure per usucapione a sensi dell'art. 1158 del Codice civile. — _Corte costituzionale, n. 103/1969_ (passaggio letto nel testo integrale della pronuncia)
-- 43563 del 5/7/2022,Albanese, non mass.) secondo il quale il possesso da parte del terzo di buonafede, acquirente di un veicolo a non domino, non determina l'acquisto finoall'integrale decorso del termine decennale previsto dall'art. 1159 cod. civ. perl'usucapione dei beni mobili e, pertanto, non può ottenere la restituzione delveicolo in sequestro perché non è titolare di un diritto reale su tale bene diprovenienza delittuosa con conseguente carenza di interesse all'impugnazionedel provvedimento del Tribunale.Ne consegue – secondo il ricorrente – che poiché il diritto reale diproprietà sull — _Corte di Cassazione — penale, sez. 2, n. 34560/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 771 c.c., poiché il divieto didonazione dei beni futuri ricomprende tutti gli atti perfezionati primache il loro oggetto entri a comporre il patrimonio del donante; taledonazione, tuttavia, è idonea ai fini dell'usucapione decennale previstadall'art. 1159 c.c., poiché il requisito, richiesto da questa norma,dell'esistenza di un titolo che legittimi l'acquisto della proprietà o dialtro diritto reale di godimento, che sia stato debitamente trascritto,deve essere inteso nel senso che il titolo, tenuto conto della sostanzae della forma del negozio, deve essere suscettibile in astratto, e non inconcreto, di — _Corte di Cassazione — civile, sez. 2, n. 24684/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Analogamente, nell'usucapione abbreviata, il destino dei diritti reali minori è condizionato da quanto si evince dal titolo astrattamente idoneo al trasferimento, che può far salvi diritti reali minori, benché venga meno il precedente titolo dominicale (art. 1159 cod. civ.). — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
+- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «dr_usucapione»
@@ -63,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28284/2026, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019.
 
 ## Fonti con versione
 - art. 1158 c.c. (Usucapione dei beni immobili) — testo vigente, aggiornamento archivio n.d., versione `5f4798dbc5e6ae18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1158
@@ -81,11 +81,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 28284/2026 (testo integrale) — versione `93291884844491b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228284O&rows=1&wt=json
 - Corte costituzionale, n. 160/2024 (testo integrale) — versione `cc1:6977d3a5dae7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/160
 - Corte costituzionale, n. 103/1969 (testo integrale) — versione `cc1:65fd04f46b8c` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/103
-- Corte di Cassazione — penale, sez. 2, n. 34560/2026 (testo integrale) — versione `4789c95418954729` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234560S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 24684/2026 (testo integrale) — versione `63c5d4dfafee1f83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224684S&rows=1&wt=json
+- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -96,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|24684/2026, pronuncia:Corte di Cassazione — civile|28284/2026, pronuncia:Corte di Cassazione — penale|34560/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28205
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28284/2026
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|34560/2026

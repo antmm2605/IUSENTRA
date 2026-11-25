@@ -1,7 +1,7 @@
 # Difensore
 
-- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 96 c.p.p., art. 97 c.p.p., art. 98 c.p.p., art. 99 c.p.p..
 
@@ -48,12 +48,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - In senso contrario, va osservato che l'art. 99, comma 1, cod. proc. pen. stabilisce, come regola generale, che «[a]l difensore competono le facoltà e i diritti che la legge riconosce all'imputato, a meno che essi siano riservati personalmente a quest'ultimo». — _Corte costituzionale, n. 263/2017_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tanchi ha articolato un unico motivo per violazione di legge in relazioneagli artt. 96 cod. proc. pen., 24 e 111 Cost. — _Corte di Cassazione — penale, sez. 1, n. 37213/2026_ (passaggio letto nel testo integrale della pronuncia)
-- DiGristina Dario, nella qualità di legale rappresentante della predetta società»).Sostiene che una più corretta applicazione dell’art. 96 cod. proc. pen., allaluce dei più recenti approdi cui è giunta la giurisprudenza di legittimità ed inun’ottica interpretativa che privilegi la sostanza alla forma, avrebbe dovutocondurre il Tribunale distrettuale a ritenere che è nella qualità di legalerappresentante della società che il Di Gristina subisce il sequestro e, pertanto,che è sempre in detta veste cos — _Corte di Cassazione — penale, sez. 1, n. 34734/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 40 citato, quanto alla difesa di ufficio, e dall'art. 96 cod. proc. pen. per la difesa fiduciaria (atteso il generale rinvio, nei limiti di compatibilità, per il procedimento relativo agli illeciti ammnistrativi dipendenti da reato, alle disposizioni del codice di procedura penale operato dall'art. — _Corte di Cassazione — penale, sez. 3, n. 29622/2026_ (passaggio letto nel testo integrale della pronuncia)
-- n suoimpedimento, come possibile tramite gli strumenti telematici.Il Tribunale, pertanto, preso atto che la nomina risultava essere statacomunicata al difensore di fiducia, e che questi era ingiustificatamente assente,ha legittimamente svolto l'udienza alla presenza del difensore di ufficio già inaula, da ritenere ovviamente nominato ai sensi dell'art. 97, comma 4, cod. proc.pen.L'affermazione del ricorrente dell'essere stata l'udienza svolta in assenza deldifensore è, quindi, manifestamente infondata, in quanto questi era presente e,benché la sua funzione quale difensore di ufficio nominato ai sensi dell'art. — _Corte di Cassazione — penale, sez. 1, n. 40612/2026_ (passaggio letto nel testo integrale della pronuncia)
 - né difatto, sicché correttamente ha nominato un difensore di ufficio al quale hanotificato l’avviso di fissazione dell’udienza e, in assenza di quest’ultimo, unsostituto di ufficio nominato ai sensi dell’art. 97 cod. proc. pen.3. — _Corte di Cassazione — penale, sez. 1, n. 37213/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 270971).Ne consegue che, al di fuori dell’ipotesi specificamente contemplata dallarichiamata disposizione, e in assenza di una nomina fiduciaria validamenteconferita nel corso dell’esecuzione e riferibile a tale fase processuale, deveritenersi pienamente legittimo il ricorso alla designazione di un difensore d’ufficioai sensi dell’art. 97 cod. proc. pen.3. — _Corte di Cassazione — penale, sez. 1, n. 34735/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 391 del codice di procedura penale; in caso di assenza del difensore, la nomina del difensore d'ufficio ai sensi dell'art. 97 cod. proc. pen.; la garanzia dell'ascolto dell'interessato che ne faccia richiesta, anche tramite il difensore. — _Corte costituzionale, n. 157/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 97, comma 4, del codice di procedura penale, promosso con ordinanza del 3 maggio 2005 dal Tribunale di Lecce, nel procedimento penale a carico di M. — _Corte costituzionale, n. 419/2006_ (passaggio letto nel testo integrale della pronuncia)
+- 24, comma terzo,Cost., in osservanza del quale l’art. 98 cod. proc. pen. prevede la disciplina delpatrocinio dei non abbienti a spese dello Stato (in tal senso, nel pronunciarsi inmerito alla fattispecie di cui all’art. — _Corte di Cassazione — penale, sez. 4, n. 38111/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 37213/2026, Corte di Cassazione — penale, sez. 1, n. 34734/2026, Corte di Cassazione — penale, sez. 1, n. 40612/2026, Corte costituzionale, n. 185/2012, Corte costituzionale, n. 136/1968, Corte di Cassazione — penale, sez. 2, n. 32833/2025.
 
 ## Fonti con versione
 - art. 96 c.p.p. (Difensore di fiducia) — testo vigente, aggiornamento archivio n.d., versione `0646f9287f5100f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art96
@@ -79,11 +80,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 4, n. 33677/2026 (testo integrale) — versione `3fc8b93b662c3dcf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026433677S&rows=1&wt=json
 - Corte costituzionale, n. 263/2017 (testo integrale) — versione `cc1:49ce53d973c2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/263
-- Corte di Cassazione — penale, sez. 1, n. 37213/2026 (testo integrale) — versione `738f5c0dd54dcd36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137213S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 34734/2026 (testo integrale) — versione `2533cc72b608672e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134734S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 29622/2026 (testo integrale) — versione `31d074dc1fc531e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026329622S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40612/2026 (testo integrale) — versione `1541c8d6655d217d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140612S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 37213/2026 (testo integrale) — versione `738f5c0dd54dcd36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137213S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 34735/2026 (testo integrale) — versione `f2911ab896dd133a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134735S&rows=1&wt=json
+- Corte costituzionale, n. 157/2026 (testo integrale) — versione `cc1:72cbdcde9f13` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/157
+- Corte costituzionale, n. 419/2006 (testo integrale) — versione `cc1:52b1b1323335` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/419
+- Corte di Cassazione — penale, sez. 4, n. 38111/2026 (testo integrale) — versione `377aad24136e7907` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438111S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2026, pronuncia:Corte costituzionale|419/2006, pronuncia:Corte di Cassazione — penale|34734/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38111/2026, pronuncia:Corte di Cassazione — penale|40612/2026

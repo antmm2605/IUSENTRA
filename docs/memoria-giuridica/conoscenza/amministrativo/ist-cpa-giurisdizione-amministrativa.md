@@ -1,6 +1,6 @@
 # Giurisdizione amministrativa
 
-- ID: `ist-cpa-giurisdizione-amministrativa` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpa-giurisdizione-amministrativa` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 c.p.a., art. 8 c.p.a., art. 9 c.p.a., art. 10 c.p.a..
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - zione nonsia stato eccepito in primo grado, né sia stato oggetto di specifico motivo diappello, deve ritenersi maturato, sul punto, il giudicato implicito sullaRGN 20405/2025 6 6/2026 giurisdizione, stante la preclusione di cui all'art. 9 c.p.a., che regola ladeduzione delle questioni di giurisdizione nell'ambito delle specifiche normeprocessuali che strutturano il rito del relativo plesso giurisdizionale (Sez. — _Corte di Cassazione — civile, sez. U, n. 25141/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 546 edell’art. 7 c.p.a. in relazione all’art. — _Corte di Cassazione — civile, sez. U, n. 29466/2026_ (passaggio letto nel testo integrale della pronuncia)
-- un collegamento forte con l’esercizio del potere.Pertanto, anche quando il privato lamenta la lesione della proprialibertà di autodeterminazione negoziale, la relativa controversiarisarcitoria non può che rientrare nella giurisdizione esclusiva che siestende, oltre che ai comportamenti amministrativi (in base allaprevisione generale contenuta nell’art. 7 c.p.a.), anche alle‘controversie risarcitorie’.In breve, la stretta connessione che viene creandosi tral’affidamento del privato, l’esercizio del potere amministrativo e lanatura amministrativa (non materiale) del comportamento da cuiscaturisce l’affidamento tutelabile trovano una base normativa nelcodice dei contratti.Tale connessione non si manifesta s — _Corte di Cassazione — civile, sez. U, n. 25318/2026_ (passaggio letto nel testo integrale della pronuncia)
 - dalla suddetta previsione, si è contestualmente «riespansa la giurisdizione del giudice amministrativo», sul presupposto che «l'inclusione nell'elenco ISTAT ha natura provvedimentale, cui si contrappone, in capo agli enti coinvolti, una situazione giuridica di interesse legittimo», ambito riferibile alla giurisdizione amministrativa ai sensi dell'art. 7 dell'Allegato 1 (Codice del processo amministrativo) al decreto legislativo 2 luglio 2010, n. — _Corte costituzionale, n. 39/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Tale potere, se ben può essere esercitato nei confronti delle pubbliche amministrazioni di cui all'art. 7 cod. proc. amm., inciderebbe invece in maniera eccessiva sull'autonomia costituzionalmente garantita alla Camera. — _Corte costituzionale, n. 65/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Tale eccezione, secondo il rimettente, sarebbe priva di fondamento, perché l'Ordine ha esercitato un potere autoritativo di per sé sufficiente a radicare la giurisdizione del giudice amministrativo, ai sensi dell'art. 7 del codice del processo amministrativo. — _Corte costituzionale, n. 16/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 4702/2020, emessa in carenza di potere giurisdizionale: violazione del principio della separazione dei poteri dello Stato e dei limiti della giurisdizione amministrativa ex art. 7 c.p.a. e 34, comma 2, c.p.a.. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7008/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 10589, che così recita: « Il codice del processo amministrativo presuppone il carattere soggettivo della giurisdizione e la natura sostanziale degli interessi ivi dedotti (art. 7 c.p.a.). — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4828/2026_ (passaggio letto nel testo integrale della pronuncia)
+- one della controversia in riferimento a due dei sei motivi di revoca posti a fondamento dell'atto, mentre il ricorso sarebbe inammissibile con riferimento agli altri quattro motivi del medesimo provvedimento; che d'altra parte, trattandosi di questioni delle quali il giudice conosce in via principale, sarebbe esclusa la possibilità - ai sensi dell'art. 8 del codice del processo amministrativo - di conoscere degli altri motivi del provvedimento in via incidentale; che sarebbe da escludere, altresì, un'interpretazione dell'atto impugnato come entità unica, non scomponibile in ragione della molteplicità delle ragioni poste a base dell'unica determinazione; ciò porterebbe, infatti, ad un'«evidente aporia costituita dall'assenza di tutela c — _Corte costituzionale, n. 19/2016_ (passaggio letto nel testo integrale della pronuncia)
+- o, può sollevare il conflitto;ritenendosi, dunque, necessario che si sia in presenza di una stessadomanda, riproposta dinanzi al giudice ad quem, e che si configuri unaprosecuzione del processo nel quale la prima pronuncia sulla giurisdizioneè stata resa, perché, altrimenti, il giudice amministrativo deve limitarsi astatuire sulla giurisdizione ex art. 9 c.p.a. non ostandovi la precedentestatuizione di declinatoria della giurisdizione (Cass. — _Corte di Cassazione — civile, sez. U, n. 27292/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 29466/2026, Corte di Cassazione — civile, sez. U, n. 25318/2026, Corte costituzionale, n. 16/2023, Corte di Cassazione — civile, sez. U, n. 18803/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5995/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5897/2026.
 - 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. U, n. 25587/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4966/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4595/2026.
 
 ## Fonti con versione
@@ -72,12 +73,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. U, n. 24843/2026 (testo integrale) — versione `387213609b8b9722` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24843O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 25261/2026 (testo integrale) — versione `ace4234784cf9e9c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U25261O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. U, n. 25141/2026 (testo integrale) — versione `29df27cdf21b4144` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U25141O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 29466/2026 (testo integrale) — versione `6a2b9c893ef364d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29466O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 25318/2026 (testo integrale) — versione `1a485e34a9ebfd04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U25318O&rows=1&wt=json
 - Corte costituzionale, n. 39/2026 (testo integrale) — versione `cc1:4bf0ed8b1475` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/39
 - Corte costituzionale, n. 65/2024 (testo integrale) — versione `cc1:1cf0b678dda3` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/65
-- Corte costituzionale, n. 16/2023 (testo integrale) — versione `cc1:c9deacda614b` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/16
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7008/2026 (testo integrale) — versione `cfea83e57264f353` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202100981&nomeFile=202607008_11.html&subDir=Provvedimenti
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 4828/2026 (testo integrale) — versione `12951b61470dd19c` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202504514&nomeFile=202604828_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 19/2016 (testo integrale) — versione `cc1:b8d795664bc9` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/19
+- Corte di Cassazione — civile, sez. U, n. 27292/2026 (testo integrale) — versione `97b68244398d9e72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27292O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604828/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605897/2026, pronuncia:Corte costituzionale|19/2016, pronuncia:Corte costituzionale|16/2023, pronuncia:Corte di Cassazione — civile|25318/2026, pronuncia:Corte di Cassazione — civile|29466/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605897/2026

@@ -1,7 +1,7 @@
 # Società semplice: disposizioni generali
 
-- ID: `ist-cc-societa-semplice-disposizioni-generali` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-societa-semplice-disposizioni-generali` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2251 c.c., art. 2252 c.c..
 
@@ -40,9 +40,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2.- Il primo motivo del ricorso di Leonardo Foderà deduce simultaneamente la violazione e falsa applicazione dell’art. 2251 c.c. e segg., degli artt. — _Corte di Cassazione — civile, sez. 2, n. 6627/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il potere di concorrere alla modifica dei patti sociali va dunqueegli solo può essere considerato socio ed in conformità con quanto previstodall'art. 2252 c.c., che conferisce il potere di modificare i patti sociali ai soci,laddove l'inciso «se non è convenuto diversamente» si riferisce alla regolaunanimistica e non alla competenza.3.24. — _Corte di Cassazione — civile, sez. 5, n. 7619/2026_ (passaggio letto nel testo integrale della pronuncia)
-- impugnata e del “regolamento elettorale” con tale delibera adottato, in applicazione degli articoli 2252, 1418 e 1421 c.c. La parte deduce che la nullità del regolamento elettorale e della delibera del C.d.A. — _Corte di Cassazione — civile, sez. 1, n. 24755/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 3 C.P.C.» deducendo che la Corte di appello avrebbe errato nell’ applicare analogicamente l ’art. 2252 cod. civ. a modifiche all’ oggetto sociale non formali, bensì connesse all’attività concretamentesvolta dalla società. — _Corte di Cassazione — civile, sez. 1, n. 16504/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -51,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 6627/2026, Corte di Cassazione — civile, sez. 5, n. 7619/2026, Corte di Cassazione — civile, sez. 1, n. 24755/2024.
 
 ## Fonti con versione
 - art. 2251 c.c. (Contratto sociale) — testo vigente, aggiornamento archivio n.d., versione `ed92ce046ce5b201` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2251
@@ -64,10 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 6627/2026 (testo integrale) — versione `511de7f5d15a064d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026206627S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 7619/2026 (testo integrale) — versione `f4cdfa20d8cc0d3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026507619O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 24755/2024 (testo integrale) — versione `6c166ec8610c9580` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024124755O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 16504/2024 (testo integrale) — versione `92d3fe214b33832b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024116504O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24755/2024, pronuncia:Corte di Cassazione — civile|6627/2026, pronuncia:Corte di Cassazione — civile|7619/2026

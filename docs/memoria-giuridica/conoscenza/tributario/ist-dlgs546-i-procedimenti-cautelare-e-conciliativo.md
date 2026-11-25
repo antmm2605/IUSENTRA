@@ -1,7 +1,7 @@
 # I procedimenti cautelare e conciliativo
 
-- ID: `ist-dlgs546-i-procedimenti-cautelare-e-conciliativo` · materia: tributario · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-i-procedimenti-cautelare-e-conciliativo` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 47 d.lgs. 546/1992, art. 47-bis d.lgs. 546/1992, art. 47-ter d.lgs. 546/1992, art. 48 d.lgs. 546/1992.
 
@@ -14,7 +14,7 @@
 - L 176 del 4 luglio 1991, e successive modificazioni, se ad essa non sia stata già deferita la questione di validità dell'atto comunitario contestato. — _art. 47-bis d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del comma 1 si applicano anche quando la domanda cautelare è proposta innanzi al giudice monocratico. — _art. 47-ter d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice decide con sentenza in forma semplificata quando ravvisa la manifesta fondatezza, inammissibilità, improcedibilità o infondatezza del ricorso. — _art. 47-ter d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
-- La motivazione della sentenza può consistere in un sintetico riferimento al punto di fatto o di diritto ritenuto risolutivo ovvero, se del caso, a un precedente conforme. 52. — _art. 47-ter d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- La motivazione della sentenza può consistere in un sintetico riferimento al punto di fatto o di diritto ritenuto risolutivo ovvero, se del caso, a un precedente conforme. — _art. 47-ter d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se in pendenza del giudizio le parti raggiungono un accordo conciliativo, presentano istanza congiunta sottoscritta personalmente o dai difensori per la definizione totale o parziale della controversia. — _art. 48 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -53,15 +53,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- 4.- Nel corso del giudizio, con nota depositata in cancelleria l'11 maggio 2017, la Commissione tributaria regionale di Venezia ha trasmesso a questa Corte copia dell'accordo conciliativo del 16 marzo 2017, con cui le parti del processo principale hanno posto fine alla controversia ai sensi dell'art. 48 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 264/2017_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Venendo ai motivi di ricorso, con la prima doglianza si deduce lanullità della sentenza e del procedimento per «violazione e falsaapplicazione degli artt. 47 e 52 del d.lgs. n. 546/1992, in relazioneall’art. — _Corte di Cassazione — civile, sez. 5, n. 24571/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Questa tutela - complementare, nell'insieme, e senza sovrapposizioni - della giurisdizione tributaria e della giurisdizione ordinaria c'è, in particolare, quanto al potere cautelare di sospensione della riscossione: come il giudice tributario, sempre che abbia giurisdizione, può sospendere l'esecuzione ai sensi dell'art. 47 del d.lgs. 546 del 1992 quando dall'atto impugnato può derivare al ricorrente un danno grave ed irreparabile, così il giudice (ordinario) dell'esecuzione - ove sia egli, e non il giudice tributario, ad avere la giurisdizione - può sospendere l'esecuzione quando ricorrano gravi motivi e vi sia fondato pericolo di grave e irreparabile danno (art. — _Corte costituzionale, n. 114/2018_ (passaggio letto nel testo integrale della pronuncia)
 - situazione dei contribuenti in ragione di un mero dato quantitativo che non troverebbe riscontro in altri istituti del diritto tributario; che la violazione del menzionato parametro risulterebbe anche dal fatto che il contribuente potrebbe invocare la tutela cautelare solo a seguito della proposizione del ricorso giurisdizionale, dal momento che l'art. 47 del d.lgs. n. 546 del 1992 consente di ottenere la sospensione dell'esecuzione dell'atto impugnato solo a condizione che il contribuente si sia costituito nel giudizio sul merito dell'atto stesso, come si evince sia dal comma 1 dell'art. — _Corte costituzionale, n. 38/2017_ (passaggio letto nel testo integrale della pronuncia)
 - Finanziario, ex art. 47 bis e ss.del d.lgs. n. 546 del 1992 ; s i rendeva disponibile ad offrite cauzioni e garanzie, avanzando ipotesi di conciliazione tributaria ex art. — _Corte di Cassazione — civile, sez. 5, n. 16167/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ., censura la sentenza impugnata per violazione dell'art. 47 -bis, commi 5 e 7, del d.lgs. n. 546 del 1992, per non avere il Presidente della CTR, al termine dell'udienza pubblica di discussione, né redatto, né sottoscritto, né dato lettura del dispositivo della sentenza qui impugnata. — _Corte di Cassazione — civile, sez. 5, n. 20173/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Roberto Succio - 4 Resiste l’Agenzia delle Entrate con controricorso.In data 21 e 22 settembre 2026 la contribuente e, poi, l’Agenzia delleentrate hanno depositato atto di conciliazione della controversia ex art. 48d.lgs. n. 546 del 1992.Ragioni della decisioneCome è noto, il comma 4-bis dell’art. — _Corte di Cassazione — civile, sez. 5, n. 28823/2026_ (passaggio letto nel testo integrale della pronuncia)
+- s.r.l.) ha depositato un’istanza di cessazionedalla materia del contendere, in ragione dell’accordo conciliativo ex art. 48d.lgs. n. 546/1992, raggiunto dalle parti in data 28/5/2026.RAGIONI DELLA DECISIONE1. — _Corte di Cassazione — civile, sez. 5, n. 28423/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Alla mediazione si applicano le disposizioni dell'art. 48 del d.lgs. n. 546 del 1992 sulla conciliazione giudiziale, in quanto compatibili (ultimo periodo del comma 8). — _Corte costituzionale, n. 98/2014_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 48, comma 4, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 110/2013_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - ito di ulteriori atti e documenti qualora intervengano fatti nuovi. A tal fine si ricorda che il collegamento telematic o con la banca dati delle Commissioni tributarie consente di rilevare tempest ivamente i depositi di ulteriori atti e documenti della controparte. Qualora il contribuente abbia richiesto la sospensi one dell’esecuzione dell’atto (art. 47 del D.Lgs. n. 546 del 1992), l’U fficio prende posizione al riguardo in sede di controdeduzioni o con separate memorie, valutando l’opportunità di chiedere che la sospensione sia su bordinata alla prestazione di idonea garanzia. Per quanto riguarda i ricorsi per cassazione notifi cati dai contribuenti si rinvia alle istruzioni di cui alle note prott. — _Agenzia delle Entrate, circolare n. 26 del 20/05/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -76,8 +76,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 264/2017: disponibile solo la massima; fatti e motivazione non letti.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 24571/2026, Corte costituzionale, n. 114/2018, Corte costituzionale, n. 65/2018, Corte di Cassazione — civile, sez. 5, n. 20173/2022, Corte di Cassazione — civile, sez. 5, n. 28653/2026, Corte di Cassazione — civile, sez. 5, n. 28182/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 23008/2026.
 
 ## Fonti con versione
@@ -95,12 +95,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 99 d.lgs. 175/2024 (TU giustizia tributaria) (Conciliazione fuori udienza) — testo vigente, aggiornamento archivio 24/11/2026, versione `4e34e7990edc5272` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art99
 - art. 100 d.lgs. 175/2024 (TU giustizia tributaria) (Conciliazione in udienza) — testo vigente, aggiornamento archivio 24/11/2026, versione `3db1dc1bc1591c82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art100
 - art. 102 d.lgs. 175/2024 (TU giustizia tributaria) (Definizione e pagamento delle somme dovute) — testo vigente, aggiornamento archivio 24/11/2026, versione `8e1160c69e639a08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art102
-- Corte di Cassazione — civile, sez. 5, n. 24571/2026 (testo integrale) — versione `c4431e4ddc1e69dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524571O&rows=1&wt=json
-- Corte costituzionale, n. 114/2018 (testo integrale) — versione `cc1:499010218436` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/114
+- Corte costituzionale, n. 264/2017 (testo integrale) — versione `cc1:6976526062cf` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/264
 - Corte costituzionale, n. 38/2017 (testo integrale) — versione `cc1:304e1663f32f` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/38
 - Corte di Cassazione — civile, sez. 5, n. 16167/2025 (testo integrale) — versione `c7385508f439b33f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025516167I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 20173/2022 (testo integrale) — versione `0ab2ea8aed070f55` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022520173O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28823/2026 (testo integrale) — versione `6045557add73fd8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528823O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 28423/2026 (testo integrale) — versione `bcb3f912e3c7fd37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528423O&rows=1&wt=json
+- Corte costituzionale, n. 98/2014 (testo integrale) — versione `cc1:650366e797c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
+- Corte costituzionale, n. 110/2013 (testo integrale) — versione `cc1:c174e5c55d7d` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/110
 - Agenzia delle Entrate, circolare n. 26 del 20/05/2010 (documento di prassi) — versione `e8ce8b5bd8452a8f` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/maggio-2010
 - Agenzia delle Entrate, circolare n. 12 del 12/03/2010 (documento di prassi) — versione `33547163eeda5a92` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/marzo-2010
 - Agenzia delle Entrate, circolare n. 24 del 15/05/2009 (documento di prassi) — versione `4a80bb7154668d47` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2009/maggio-2009
@@ -110,3 +111,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|264/2017, pronuncia:Corte costituzionale|65/2018, pronuncia:Corte di Cassazione — civile|28423/2026, pronuncia:Corte di Cassazione — civile|20173/2022, pronuncia:Corte di Cassazione — civile|24571/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|110/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|65/2018

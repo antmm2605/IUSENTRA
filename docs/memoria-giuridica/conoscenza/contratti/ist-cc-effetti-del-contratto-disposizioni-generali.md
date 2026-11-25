@@ -1,6 +1,6 @@
 # Effetti del contratto: disposizioni generali
 
-- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1372 c.c., art. 1373 c.c., art. 1374 c.c., art. 1375 c.c..
@@ -46,10 +46,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - “Per qualsiasi controversia derivante dal presente contratto, che nonsia stato possibile definire direttamente e bonariamente tra le Parti, saràdevoluta alla competenza di un collegio arbitrale composto di tre membri[...] L’arbitrato avrà natura rituale [...] e avrà sede a Reggio Emilia”.Il contratto si è sciolto per mutuo consenso, ai sensi dell’art. 1372 c.c., el’accordo risolutorio non ha disciplinato gli aspetti economici delleprestazioni già eseguite.Busisi ha quindi agito, davanti al Tribunale di Reggio Emilia, per ottenere ilpagamento di € 656.680,23, prospettando, in via principale, la condanna diBSA al pagamento dell’equivalente economico delle prestazioni ulteriorieseguite; in via subordinata, — _Corte di Cassazione — civile, sez. 3, n. 29649/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'accordo aziendale - come in generale il contratto - «ha forza di legge tra le parti» e la sua efficacia può essere estesa a terzi solo nei «casi previsti dalla legge» (art. 1372 del codice civile). — _Corte costituzionale, n. 52/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 824, che ha reso esecutiva tale delibera; che al Tribunale ricorrente vengono altresì richieste la disapplicazione di entrambi i richiamati atti, la condanna della Camera dei deputati all'esatto adempimento delle obbligazioni contrattuali assunte, ai sensi dell'art. 1372 del codice civile, nonché ogni altro provvedimento che si renda necessario, ai sensi dell'art. — _Corte costituzionale, n. 57/2017_ (passaggio letto nel testo integrale della pronuncia)
 - È bene in proposito ricordare che, pur non potendosi escludere che il principio per cui il contratto ha forza di legge tra le parti (art. 1372 del codice civile) possa subire limitazioni da fonte esterna, e quindi non necessariamente consensuali, non è consentito che la fonte normativa sopravvenuta incida irragionevolmente su un diritto acquisito attraverso un contratto regolarmente stipulato secondo la disciplina al momento vigente. — _Corte costituzionale, n. 108/2016_ (passaggio letto nel testo integrale della pronuncia)
-- 24 edell’art. 1373 c.c. (art. — _Corte di Cassazione — civile, sez. 1, n. 27915/2026_ (passaggio letto nel testo integrale della pronuncia)
 - in unoall’articolo 1373 C.C. – Violazione degli articoli 1175 e 1375 c.c.»,deducendosi la facoltà di recesso, anche da parte del cliente, nonchéquella di modificare l’assetto contrattuale. — _Corte di Cassazione — civile, sez. 1, n. 27922/2026_ (passaggio letto nel testo integrale della pronuncia)
+- contratti pubblici integrerebbe il contratto d'appalto ai sensi dell'art. 1374 cod. civ. e, da un altro lato, l'insorgenza di sopravvenienze tali da stravolgere l'intima essenza del contratto potrebbe in ogni caso condurre all'attivazione degli ordinari rimedi civilistici a tutela dell'appaltatore. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 1374 cod. civ. individuerebbe del resto, in via generale, l'equità come fonte integrativa del contratto. — _Corte costituzionale, n. 70/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 57/2017, Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte costituzionale, n. 109/2026, Corte di Cassazione — civile, sez. 3, n. 2791/2025.
 
 ## Fonti con versione
 - art. 1372 c.c. (Efficacia del contratto) — testo vigente, aggiornamento archivio n.d., versione `ec3ad6424efee492` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1372
@@ -79,10 +80,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 3, n. 29649/2026 (testo integrale) — versione `00b41ff3c6d04afa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329649O&rows=1&wt=json
 - Corte costituzionale, n. 52/2023 (testo integrale) — versione `cc1:972752255f87` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/52
-- Corte costituzionale, n. 57/2017 (testo integrale) — versione `cc1:33b526fb5bfd` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/57
 - Corte costituzionale, n. 108/2016 (testo integrale) — versione `cc1:06682d33a01d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/108
-- Corte di Cassazione — civile, sez. 1, n. 27915/2026 (testo integrale) — versione `81bd64d93152f9dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127915O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 27922/2026 (testo integrale) — versione `5ff72aeabcdc558a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127922O&rows=1&wt=json
+- Corte costituzionale, n. 109/2021 (testo integrale) — versione `cc1:b07a53fc6d07` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/109
+- Corte costituzionale, n. 70/2000 (testo integrale) — versione `cc1:aef63646e91c` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/70
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte di Cassazione — civile|27915/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|70/2000, pronuncia:Corte costituzionale|57/2017

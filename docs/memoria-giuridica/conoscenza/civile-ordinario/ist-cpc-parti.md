@@ -1,7 +1,7 @@
 # Parti
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..
 
@@ -40,12 +40,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3, c.p.c., la violazione e falsa applicazione degli artt. 75 c.p.c.;8, comma 11, Legge n. — _Corte di Cassazione — civile, sez. 1, n. 29299/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo del ricorso principale si denuncia laviolazione e/o falsa applicazione dell’art. 75 cod. proc. civ., inrapporto all’art. — _Corte di Cassazione — civile, sez. L, n. 20890/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 75, commi primo e secondo, e 300 del codice di procedura civile, promosso dal Tribunale ordinario di Padova, in funzione di giudice del lavoro, nel procedimento vertente tra E. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Risulta, altresì, sacrificato il diritto della parte civile (la quale, anche ammessa la possibilità di trasferimento dell'azione in sede civile, deve soggiacere alla sospensione prevista dal comma 3 dell'art. 75 del codice di procedura civile). — _Corte costituzionale, n. 24/2004_ (massima: fatti e motivazione della decisione non letti)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 75 e 300 del codice di procedura civile, promosso con ordinanza emessa il 18 dicembre 1991 dal Tribunale di Padova nel procedimento civile vertente tra Vivian Nadia, Pessarello Luigina ed altri, iscritta al n. — _Corte costituzionale, n. 468/1992_ (passaggio letto nel testo integrale della pronuncia)
-- O GUERRA, con domiciliazione digitale ex lege;-ricorrente-controALLIANZ S.P.A., in persona del legale rappresentante pro tempore, per laquale sta in giudizio ex art. 77 c.p.c. la ITAS MUTUA, rappresentata edifesa dall’avvocato ROBERTO SABBATINI, con domiciliazione digitale exlege;-controricorrente-nonché controZONA GIACOMO;-intimato- avverso la sentenza del Tribunale di Pesaro n. — _Corte di Cassazione — civile, sez. 3, n. 26959/2026_ (passaggio letto nel testo integrale della pronuncia)
+- so la casa comunale, senza alcuna cautela intesa ad evitarne l'ostensione del contenuto a terzi, determinerebbe, sotto il profilo della tutela del diritto alla riservatezza, una ingiustificata disparità di trattamento in danno della persona di cui non siano conosciuti la residenza, la dimora o il domicilio, in assenza del procuratore previsto dall'art. 77 cod. proc. civ.; che, per altro verso, l'art. — _Corte costituzionale, n. 310/2005_ (passaggio letto nel testo integrale della pronuncia)
+- Nominato ai sensi dell’art. 78 c.p.c. l’avv. — _Corte di Cassazione — civile, sez. 1, n. 27074/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 468 del 1992), talora riferite all'art. 78 cod. proc. civ., nella parte in cui non consente la nomina di un curatore speciale a difesa dell'incapace naturale (ordinanza n. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
+- civ., si desume, nelle procedure disciplinate da tale norma, il carattere di parti non soltanto di entrambi i genitori, ma anche del minore, con la necessità del contraddittorio nei suoi confronti, previa nomina, se del caso, di un curatore speciale, ai sensi dell'art. 78 del codice di procedura civile; che, in particolare, nella sentenza n. — _Corte costituzionale, n. 301/2011_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 24/2004: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. L, n. 20890/2026, Corte costituzionale, n. 24/2004, Corte di Cassazione — civile, sez. 3, n. 26959/2026, Corte di Cassazione — civile, sez. U, n. 27039/2026, Corte di Cassazione — civile, sez. 5, n. 26489/2026.
 
 ## Fonti con versione
 - art. 75 c.p.c. (Capacità processuale) — testo vigente, aggiornamento archivio n.d., versione `1d2c05cfe6ac38dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art75
@@ -68,13 +68,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- Corte di Cassazione — civile, sez. 1, n. 29299/2026 (testo integrale) — versione `6ad878d9ad8902e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129299O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 20890/2026 (testo integrale) — versione `10d0f10034aa5504` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20890O&rows=1&wt=json
 - Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte costituzionale, n. 24/2004 (massima) — versione `b3b696874fe19f28` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/24
 - Corte costituzionale, n. 468/1992 (testo integrale) — versione `cc1:3edcf099bbd7` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/468
-- Corte di Cassazione — civile, sez. 3, n. 26959/2026 (testo integrale) — versione `902a4ae59355cce4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326959O&rows=1&wt=json
+- Corte costituzionale, n. 310/2005 (testo integrale) — versione `cc1:73135ef9c54c` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/310
+- Corte di Cassazione — civile, sez. 1, n. 27074/2026 (testo integrale) — versione `ce9557f2ae550c49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127074O&rows=1&wt=json
+- Corte costituzionale, n. 301/2011 (testo integrale) — versione `cc1:69936ac2ee29` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/301
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|310/2005, pronuncia:Corte di Cassazione — civile|22473/2026, pronuncia:Corte di Cassazione — civile|27039/2026, pronuncia:Corte costituzionale|24/2004, pronuncia:Corte di Cassazione — civile|20890/2026, pronuncia:Corte di Cassazione — civile|29299/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|83/2011, pronuncia:Corte di Cassazione — civile|22473/2026, pronuncia:Corte di Cassazione — civile|26959/2026, pronuncia:Corte di Cassazione — civile|27039/2026
+- r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27074/2026, pronuncia:Corte costituzionale|83/2011

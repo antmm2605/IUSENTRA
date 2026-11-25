@@ -1,6 +1,6 @@
 # Assegnazione e della vendita (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.c., art. 530 c.p.c., art. 531 c.p.c., art. 532 c.p.c..
@@ -16,7 +16,7 @@
 - Il giudice dell'esecuzione dispone la vendita senza incanto o tramite commissionario dei beni pignorati. — _art. 532 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando gli atti sono restituiti a norma del periodo precedente, il giudice, se non vi sono istanze a norma dell'articolo 540-bis, dispone la chiusura anticipata del processo esecutivo, anche quando non sussistono i presupposti di cui all'articolo 164-bis delle disposizioni di attuazione del presente codice. Se il valore delle cose risulta da listino di borsa o di mercato, la vendita non può essere fatta a prezzo inferiore al minimo ivi segnato. — _art. 532 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il commissionario assicura agli interessati la possibilità di esaminare, anche con modalità telematiche, le cose poste in vendita almeno tre giorni prima della data fissata per l'esperimento di vendita e non può consegnare la cosa all'acquirente prima del pagamento integrale del prezzo. — _art. 533 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Quando la vendita deve essere fatta ai pubblici incanti, il giudice dell'esecuzione, col provvedimento di cui all'art. 530, stabilisce il giorno, l'ora e il luogo in cui deve eseguirsi, e ne affida l'esecuzione al cancelliere o all'ufficiale giudiziario o a un istituto all'uopo autorizzato. 90 Nello stesso provvedimento il giudice dell'esecuzione può disporre che, oltre alla pubblicità prevista dal primo comma dell'art. 490, sia data anche una pubblicità straordinaria a norma del comma terzo dello stesso articolo. 90. — _art. 534 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando la vendita deve essere fatta ai pubblici incanti, il giudice dell'esecuzione, col provvedimento di cui all'art. 530, stabilisce il giorno, l'ora e il luogo in cui deve eseguirsi, e ne affida l'esecuzione al cancelliere o all'ufficiale giudiziario o a un istituto all'uopo autorizzato. 90 Nello stesso provvedimento il giudice dell'esecuzione può disporre che, oltre alla pubblicità prevista dal primo comma dell'art. 490, sia data anche una pubblicità straordinaria a norma del comma terzo dello stesso articolo. — _art. 534 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - In caso contrario, dichiara l'estinzione del procedimento, salvo che non siano da completare le operazioni di vendita . — _art. 540-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -35,7 +35,7 @@
 - In ogni caso fornisce prova di avere effettuato la pubblicità disposta dal giudice . 148 Il compenso al commissionario è stabilito dal giudice dell'esecuzione con decreto. — _art. 533 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando, nel corso delle operazioni di vendita, insorgono difficoltà il professionista delegato o il commissionario possono rivolgersi al giudice dell'esecuzione, il quale provvede con decreto. — _art. 534-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso non sospende le operazioni di vendita, salvo che il giudice dell'esecuzione, concorrendo gravi motivi, disponga la sospensione. — _art. 534-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Sul reclamo di cui al secondo comma, il giudice dell'esecuzione provvede con ordinanza, avverso la quale è ammessa l'opposizione ai sensi dell'articolo 617. 173. — _art. 534-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sul reclamo di cui al secondo comma, il giudice dell'esecuzione provvede con ordinanza, avverso la quale è ammessa l'opposizione ai sensi dell'articolo 617. — _art. 534-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Egli è tenuto in ogni caso a documentare le operazioni di vendita mediante certificato, fattura o fissato bollato in doppio esemplare, uno dei quali deve essere consegnato al cancelliere col prezzo ricavato dalla vendita, nel termine stabilito dal giudice dell'esecuzione nel suo provvedimento. Qualora la vendita non avvenga nel termine fissato a norma dell'articolo 532, secondo comma, il commissionario restituisce gli atti in cancelleria e fornisce prova dell'attività specificamente svolta in relazione alla tipologia del bene per reperire potenziali acquirenti. — _art. 533 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 530 c.p.p., comma 2, ossia per insufficienza o contraddittorietà della prova che il fatto sussista, non fanno invece stato nell’odierno giudizio civile: e, nel caso in esame, la sentenza in questione è stata per l’appunto pronunciata ai sensi del secondo comma dell’art. 530 c.p.c. (v. — _Corte di Cassazione — civile, sez. 1, n. 30533/2025_ (passaggio letto nel testo integrale della pronuncia)
-- sparte la considerazione della presa in considerazione della sola “attività svolta dal Berlese” – a fronte di un complesso indiziario ben più nutrito che, invece, come detto, assume piena rilevanza nel giudizio tributario – la sola “compatibilità”, sufficiente all’assoluzione in sede penale in forza del canone dell’“oltre ogni ragionevole dubbio” (art. 530 cod. proc. civ.), non è affatto decisivo in sede tributaria, dove incombe sull’utilizzatore delle fatture la prova di esistenza e, oltre, inerenza delle prestazioni. — _Corte di Cassazione — civile, sez. 5, n. 5340/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Inoltre l'art. 530 cod. proc. civ., inserito nel contesto sull'assegnazione e la vendita nell'ambito dell'espropriazione mobiliare presso il debitore, prevede un'udienza per l'audizione delle parti successiva all'istanza di vendita e assegnazione e anteriore al conseguente provvedimento. — _Corte costituzionale, n. 407/2000_ (passaggio letto nel testo integrale della pronuncia)
 - 518, comma 3, c.p.c.); e, dall'altra, che al debitore esecutato è comunicato il decreto di fissazione dell'udienza per la vendita o l'assegnazione del bene pignorato (art. 530 c.p.c.). — _Corte costituzionale, n. 68/1994_ (passaggio letto nel testo integrale della pronuncia)
 - L'ordine di vendita contemporaneamente impartito dal pretore viene, a sua volta, equiparato al provvedimento con cui il giudice (ai sensi dell'art. 530 c.p.c.) dispone la vendita dei beni pignorati, nell'ordinario procedimento di esecuzione mobiliare. — _Corte costituzionale, n. 37/1973_ (passaggio letto nel testo integrale della pronuncia)
 - 492 del 1990 e 60 del 1971), mentre la norma non vieterebbe l'esecuzione forzata mediante vendita da parte di un commissionario abilitato a tale commercio (art. 532 del codice di procedura civile), con le cautele prescritte dalla legge. — _Corte costituzionale, n. 326/2000_ (passaggio letto nel testo integrale della pronuncia)
+- 4 cpc, nella parte in cui il giudice dell’opposizione ha affermato l’inutilizzabilità della rettifica senza far comprendere se detta inutilizzabilità dipendesse dal fatto che essa era stata ritenuta tardiva (in quanto successiva all’udienza ex art. 533 c.p.c.) ovvero inammissibile a causa dei motivi per i quali era stata resa. — _Corte di Cassazione — civile, sez. 3, n. 29059/2025_ (passaggio letto nel testo integrale della pronuncia)
+- I l debitore è , dunque, destinato ad essere custode del bene pignorato non per tutto il corso della procedura, come nel precedente sistema, ma solo limitatamente alla faseiniziale; quando si passa a quella liquidativa, la custodia dei beni pignorati è attribuitadal giudice ad un istituto autorizzato, di cui al primo co mma dell'art. 534 c.p.c., oppure, nel caso di delega delle operazioni di vendita, al professionista delegato. — _Corte di Cassazione — civile, sez. 3, n. 15678/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30533/2025, Corte di Cassazione — civile, sez. 5, n. 5340/2024, Corte di Cassazione — civile, sez. 1, n. 30203/2025, Corte di Cassazione — civile, sez. 2, n. 16517/2024, Corte di Cassazione — civile, sez. 2, n. 15832/2024, Corte costituzionale, n. 118/1967.
 
 ## Fonti con versione
 - art. 529 c.p.c. (Istanza di assegnazione o di vendita) — testo vigente, aggiornamento archivio n.d., versione `8bbacb94c6e98073` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art529
@@ -78,13 +79,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 539 c.p.c. (Vendita o assegnazione degli oggetti d'oro e d'argento) — testo vigente, aggiornamento archivio n.d., versione `5e3e88dd98190d22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art539
 - art. 540 c.p.c. (Pagamento del prezzo e rivendita) — testo vigente, aggiornamento archivio n.d., versione `a786fab6005c3055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art540
 - art. 540-bis c.p.c. (Integrazione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0f025b7d40c4293f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art540bis
-- Corte di Cassazione — civile, sez. 1, n. 30533/2025 (testo integrale) — versione `f0ba288349634096` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130533S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 5340/2024 (testo integrale) — versione `3b38e67c0a5a6e40` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024505340O&rows=1&wt=json
 - Corte costituzionale, n. 407/2000 (testo integrale) — versione `cc1:f06f192b61fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/407
 - Corte costituzionale, n. 68/1994 (testo integrale) — versione `cc1:956d492a9d88` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/68
 - Corte costituzionale, n. 37/1973 (testo integrale) — versione `cc1:6720354c0846` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/37
 - Corte costituzionale, n. 326/2000 (testo integrale) — versione `cc1:7301ea095232` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/326
+- Corte di Cassazione — civile, sez. 3, n. 29059/2025 (testo integrale) — versione `ceb08fb16ad05eb2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025329059O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 15678/2024 (testo integrale) — versione `14a21d90c3c81c97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024315678S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29059/2025, pronuncia:Corte di Cassazione — civile|30203/2025, pronuncia:Corte di Cassazione — civile|30533/2025, pronuncia:Corte di Cassazione — civile|5340/2024
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15678/2024, pronuncia:Corte di Cassazione — civile|30203/2025

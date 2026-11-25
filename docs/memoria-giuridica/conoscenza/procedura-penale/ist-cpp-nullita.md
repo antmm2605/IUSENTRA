@@ -1,6 +1,6 @@
 # Nullità
 
-- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.p.p., art. 178 c.p.p., art. 179 c.p.p., art. 180 c.p.p..
@@ -51,10 +51,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 103, ed al numero chiusodelle nullità deducibili secondo la previsione dell'art. 177 cod. proc. pen. Lacategoria dell'abnormità è riferibile alle sole situazioni in cui l'ordinamento nonappresti altri rimedi idonei per rimuovere il provvedimento giudiziale, che sia fontedi un pregiudizio altrimenti insanabile per le situazioni soggettive delle parti: "la suaeccezionalità e residualità nel panorama delle forme di tutela accessibili impone didistin — _Corte di Cassazione — penale, sez. 5, n. 37820/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 103 del 2017), sia rispetto al numero chiuso delle nullità deducibili a termini dell'art. 177 cod. proc. pen., aggiungendo che la stessa risulta riferibile alle sole situazioni in cui l'ordinamento non abbia apprestato altri rimedi idonei per rimuovere il provvedimento giudiziale, fonte di un pregiudizio altrimenti insanabile per le situazioni soggettive delle parti. — _Corte di Cassazione — penale, sez. 4, n. 37112/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tale sistema è imperniato attorno al principio di tassatività delle nullità (art. 177 cod. proc. pen.): un principio che è, esso stesso, il frutto di un delicato bilanciamento che coinvolge, tra l'altro, la necessità di tutelare in maniera effettiva i diritti processuali dell'imputato e l'esigenza di assicurare la capacità del processo medesimo di pervenire, entro un termine ragionevole, ad accertamenti in linea di principio definitivi, anche rela — _Corte costituzionale, n. 2/2022_ (passaggio letto nel testo integrale della pronuncia)
-- pen.; che, allo stato - secondo il giudice a quo - nessuna di dette richieste potrebbe essere accolta: non la prima, per il principio di tassatività delle nullità (art. 177 cod. proc. pen.), posto che l'art. — _Corte costituzionale, n. 149/2014_ (passaggio letto nel testo integrale della pronuncia)
 - pen.", ma che da essa non consegue "direttamente sanzione di nullità, ex art. 177 cod. proc. pen.", in assenza di "prevista sanzione specifica, e non potendo rientrare il caso nella previsione d'ordine generale di cui all'art. — _Corte costituzionale, n. 101/1997_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo lamenta la violazione di legge, con riferimentoall'art. 178 cod. proc. pen.L'aggravamento è stato disposto de plano, senza fissare l'udienza cameralee così impedendo l'esercizio dei diritti difensivi, in violazione dell'art. — _Corte di Cassazione — penale, sez. 1, n. 39116/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., nè la nullità del processo del grado successivo, non rientrando tra le nullità di cui all'art. 178 cod. proc. pen.; l'unico effetto dell'omissione è quello di non fare decorrere il termine per l'impugnazione incidentale della parte privata, ove consentita (Sez. — _Corte di Cassazione — penale, sez. 7, n. 38549/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La violazione del contraddittorio derivante dalla mancata fissazione diudienza si risolve in una nullità assoluta ed insanabile ai sensi dell’art. 179 cod.proc. pen.E’ stato infatti affermato che: «Quando è proposta opposizione control'ordinanza adottata senza formalità dal giudice dell'esecuzione ai sensi dell'art.667, comma quarto, cod. — _Corte di Cassazione — penale, sez. 1, n. 40451/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 39119), determinerebbe una «limitazione alla capacità del giudice», la cui violazione costituirebbe «causa di nullità assoluta ai sensi dell'art. 179 cod. proc. pen., in relazione all'art. — _Corte costituzionale, n. 67/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 2/2022, Corte costituzionale, n. 149/2014, Corte di Cassazione — penale, sez. 1, n. 39116/2026, Corte costituzionale, n. 142/2009, Corte costituzionale, n. 256/2003, Corte costituzionale, n. 2/2022.
 
 ## Fonti con versione
 - art. 177 c.p.p. (Tassativà) — testo vigente, aggiornamento archivio n.d., versione `4bb4e00279a5baad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art177
@@ -79,10 +80,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 419/1998 (testo integrale) — versione `cc1:d58ab2d2b656` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/419
 - Corte di Cassazione — penale, sez. 5, n. 37820/2026 (testo integrale) — versione `6b57f91fd667f8be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537820S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 37112/2026 (testo integrale) — versione `a921fedcdf81db5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026437112S&rows=1&wt=json
-- Corte costituzionale, n. 2/2022 (testo integrale) — versione `cc1:29370691a058` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/2
-- Corte costituzionale, n. 149/2014 (testo integrale) — versione `cc1:576cef0060ea` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/149
 - Corte costituzionale, n. 101/1997 (testo integrale) — versione `cc1:862b0a416102` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/101
-- Corte di Cassazione — penale, sez. 1, n. 39116/2026 (testo integrale) — versione `a20f2840bebd6871` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139116S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 38549/2026 (testo integrale) — versione `09c8b3116be7a823` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738549O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 40451/2026 (testo integrale) — versione `98d4a6fe63f506b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140451S&rows=1&wt=json
+- Corte costituzionale, n. 67/2025 (testo integrale) — versione `cc1:8e051d33984f` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/67
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38549/2026, pronuncia:Corte di Cassazione — penale|40451/2026, pronuncia:Corte costituzionale|149/2014, pronuncia:Corte di Cassazione — penale|39116/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2025, pronuncia:Corte costituzionale|2/2022

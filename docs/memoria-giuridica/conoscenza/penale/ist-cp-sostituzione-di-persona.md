@@ -1,7 +1,7 @@
 # Sostituzione di persona
 
-- ID: `ist-cp-sostituzione-di-persona` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-sostituzione-di-persona` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 494 c.p..
 
@@ -37,9 +37,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Avverso la sentenza di proscioglimento ricorre il Procuratore generalepresso la Corte di appello di Firenze, affidandosi a tre motivi.2.1 Con il primo motivo lamenta violazione di legge per erronea applicazionedell’art. 494 cod. pen., per l’introduzione di requisiti non previsi (la necessità diun «datore di lavoro reale preesistente» e di una «sostituzione» in senso stretto)e la conseguente indebita esclusione di tipicità.La pubblica accusa deduce che la Corte di appello ha confermatol’assoluzione dal capo A, affermando che la qualifica di “datore di lavoro” noncostituirebbe q — _Corte di Cassazione — penale, sez. 3, n. 40203/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., così qualificato ilfatto di sostituzione di persona (art. 494 cod. pen.) contestato con l’atto diesercizio dell’azione penale, perché il fatto non è previsto dalla legge come reato.2. — _Corte di Cassazione — penale, sez. 2, n. 39663/2026_ (passaggio letto nel testo integrale della pronuncia)
-- di TARANTO dato avviso alle parti; udita la relazione svolta dal Consigliere MICHELE CUOCO;RITENUTO IN FATTO e CONSIDERATO IN DIRITTO - che Luigi Pignatelli ricorre avverso la sentenza con la quale la Corte di appello di Lecce che ha sostanzialmente confermato la condanna pronunciata in primo grado per il reato di cui all'art.494 cod. pen. (riformata solo in termini di trattamento sanzionatorio); - che il primo motivo di ricorso - che denunzia vizio di motivazione e violazione di legge quanto alla riconducibilità del fatto all'imputato - è indeducibile in quanto, postulando una rivalutazione degli elementi di prova utilizzati dai giudici di merito, si risolve nella pedissequa reiter — _Corte di Cassazione — penale, sez. 7, n. 39607/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -47,6 +45,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 40203/2026, Corte di Cassazione — penale, sez. 7, n. 39607/2026.
 
 ## Fonti con versione
 - art. 494 c.p. (Sostituzione di persona) — testo vigente, aggiornamento archivio n.d., versione `69fcb307e6e577ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art494
@@ -55,9 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 3, n. 40203/2026 (testo integrale) — versione `fb76f608acd4791c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340203S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 39663/2026 (testo integrale) — versione `8d1aab4aa5c87c7d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239663S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39607/2026 (testo integrale) — versione `48f797ac1fb204da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739607O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39607/2026, pronuncia:Corte di Cassazione — penale|40203/2026

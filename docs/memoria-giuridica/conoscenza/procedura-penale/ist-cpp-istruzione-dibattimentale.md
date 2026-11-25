@@ -1,6 +1,6 @@
 # Istruzione dibattimentale
 
-- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p.p., art. 497 c.p.p., art. 498 c.p.p., art. 499 c.p.p..
@@ -47,11 +47,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 3.1 In particolare, con riguardo al primo motivo la Corte di merito ha fornito una logica e coerente motivazione a foglio 4 della sentenza laddove ha evidenziato che l'esame dell'imputato doveva essere necessariamente assunto al termine dell'assunzione delle prove richieste dal PM, nel rispetto dell'ordine fissato dall'art. 496 cod. proc. pen. mentre l'imputato risultò assente all'udienza fissata per rendere esame. — _Corte di Cassazione — penale, sez. 7, n. 33310/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Con un quarto motivo, deduce il vizio di inosservanza di norme processuali, in relazione all'art. 496 cod. proc. pen. Sostiene che la Corte di appello avrebbe violato l'art. — _Corte di Cassazione — penale, sez. 5, n. 26887/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 151 citato, considerato che, come evidenziato dallo stesso rimettente, le nuove prove erano state nella specie richieste dal pubblico ministero; con conseguente applicazione del normale ordine di assunzione, previsto dall'art. 496 cod. proc. pen.; che, alla luce di quanto precede, entrambe le questioni vanno dichiarate manifestamente inammissibili. — _Corte costituzionale, n. 92/2006_ (passaggio letto nel testo integrale della pronuncia)
-- e con il giuramento ai sensi dell'art.497 cod. proc. pen., tema poi riproposto con il terzo motivo di ricorso. — _Corte di Cassazione — penale, sez. U, n. 9788/2025_ (passaggio letto nel testo integrale della pronuncia)
 - e, in particolare, con l'assistenza del difensore, previo avvertimento della facoltà di non rispondere e in assenza dell'impegno di cui all'art. 497, comma 2, cod. proc. pen. Il detto mezzo di prova sarebbe però inutilizzabile per essere stato escusso Giuseppe Santelia con le formalità e le garanzie previste dall'art. — _Corte di Cassazione — penale, sez. 4, n. 41198/2024_ (passaggio letto nel testo integrale della pronuncia)
 - e la dichiarazione di impegno prescritta dall'art. 497 cod. proc. pen. per l'imputato in procedimento connesso o collegato che non si avvalga della facoltà di non rispondere riguardano esclusivamente la posizione del dichiarante «non coinvolto nello stesso fatto». — _Corte di Cassazione — penale, sez. U, n. 30016/2024_ (passaggio letto nel testo integrale della pronuncia)
+- civ., estendendo in tal modo al testimone nel processo civile la formula del giuramento prevista dall'art. 497 cod. proc. pen., “segno questo che, almeno sotto qualche profilo, il processo civile ed il processo penale non sono forse così drasticamente incomparabili, come invece ritenuto dalla Corte nella citata ordinanza n. — _Corte costituzionale, n. 500/2002_ (passaggio letto nel testo integrale della pronuncia)
+- teste sull'importanza religiosa, se credente, e morale del giuramento" e gli legge la seguente formula: "Consapevole della responsabilità che con il giuramento assumete davanti a Dio, se credente, e agli uomini, giurate di dire la verità, null'altro che la verità" e non prevede che il teste debba pronunciare, così come avviene nel processo penale (art. 497, comma 2, del codice di procedura penale), la seguente formula: "Consapevole della responsabilità morale e giuridica che assumo con la mia deposizione, mi impegno a dire tutta la verità e a non nascondere nulla di quanto è a mia conoscenza", oltreché nella parte in cui prevede che il testimone pronunci le parole "lo giuro". — _Corte costituzionale, n. 149/1995_ (passaggio letto nel testo integrale della pronuncia)
+- E allorché si tratti di prove dichiarative, l'assunzione avverrà a questo punto secondo le regole proprie del dibattimento (art. 498 cod. proc. pen. e seguenti), le quali garantiscono alla difesa quel ruolo protagonistico che essa non potrebbe svolgere ove le prove fossero assunte ai sensi dell'art. — _Corte costituzionale, n. 58/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 26887/2024, Corte costituzionale, n. 92/2006, Corte di Cassazione — penale, sez. U, n. 9788/2025, Corte costituzionale, n. 330/1994, Corte di Cassazione — penale, sez. 2, n. 17639/2026, Corte di Cassazione — penale, sez. 2, n. 39557/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 29378/2026, Corte costituzionale, n. 182/2021.
 
 ## Fonti con versione
@@ -86,11 +87,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 515 c.p.p. (Allegazione di atti al fascicolo per il dibattimento) — testo vigente, aggiornamento archivio n.d., versione `7c57c808c12daa5e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art515
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 7, n. 33310/2025 (testo integrale) — versione `67b9f91b95ece5f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025733310O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 26887/2024 (testo integrale) — versione `0357de1aefa1a124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024526887S&rows=1&wt=json
-- Corte costituzionale, n. 92/2006 (testo integrale) — versione `cc1:a44885e0b3d9` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/92
-- Corte di Cassazione — penale, sez. U, n. 9788/2025 (testo integrale) — versione `10de09b897240540` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025U09788S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 41198/2024 (testo integrale) — versione `ca3b6d73b7b8fb33` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024441198S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. U, n. 30016/2024 (testo integrale) — versione `315f6550e1bcd956` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024U30016S&rows=1&wt=json
+- Corte costituzionale, n. 500/2002 (testo integrale) — versione `cc1:ad7f8748ecd7` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/500
+- Corte costituzionale, n. 149/1995 (testo integrale) — versione `cc1:f27717ec05bd` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/149
+- Corte costituzionale, n. 58/2026 (testo integrale) — versione `cc1:20a22b83b875` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/58
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|149/1995, pronuncia:Corte costituzionale|500/2002, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte costituzionale|92/2006, pronuncia:Corte di Cassazione — penale|26887/2024, pronuncia:Corte di Cassazione — penale|9788/2025

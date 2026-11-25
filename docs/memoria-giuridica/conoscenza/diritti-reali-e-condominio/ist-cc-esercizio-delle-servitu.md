@@ -1,7 +1,7 @@
 # Esercizio delle servitù
 
-- ID: `ist-cc-esercizio-delle-servitu` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-delle-servitu` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1063 c.c., art. 1064 c.c., art. 1065 c.c., art. 1066 c.c..
 
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- - Il secondo motivo denuncia la violazione e falsa applicazione degli artt. 1063, 1064, 1065, 1067, 2644, 2697 c.c. Si articolano i seguenti profili di censura: violazione dell'art. — _Corte di Cassazione — civile, sez. 2, n. 1462/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò detto, con il primo motivo di ricorso, si lamenta l’omesso esame del contenuto dell’atto di divisione del 10/3/2011, intercorso tra il donante e Muolo Giustina, e la conseguente violazione dell’art.1063 cod. civ., in relazione all'art. — _Corte di Cassazione — civile, sez. 2, n. 27787/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Rosamaria Aloi spiegava actio confessoria servitutis dinanzi al Tribunale diPatti per ottenere l’accertamento della servitù di acquedotto perdestinazione del padre di famiglia e il riconoscimento delle relative facoltàex art. 1064 c.c. a favore del proprio terreno, sito in Montagnareale, e acarico del confinante fondo di proprietà di Santi Zappalà, per la porzionediritto entrambi i confinanti. — _Corte di Cassazione — civile, sez. 2, n. 27557/2026_ (passaggio letto nel testo integrale della pronuncia)
 - è in- fondata: il titolare della servitù di passaggio ha diritto di transitare sul fondo servente, ma non di occupare stabilmente una porzione del fondo medesimo mediante l'apposizione di barriere che ne impedi- scano l'utilizzo da parte dei proprietari; gli accessori della servitù (art. 1064 c.c.)devono essere funzionali all'esercizio della medesima nei limiti del contenuto e non possono estender la oltre l’ oggetto di quest’ultima(così, tra le altre, Cass. — _Corte di Cassazione — civile, sez. 2, n. 1462/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il Giudice di rinvio avrebbe erroneamenteritenuto che un ipotetico futuro esercizio più intenso del diritto dipassaggio carrabile sulla stradella pedonale e carrabile già realizzata dallaVenezia 32, che potrebbe invece, tutt’al più, rilevare in un separatogiudizio in cui si invocasse l’applicazione dell’art. 1065 c.c., costituisse undanno ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 9247/2026_ (passaggio letto nel testo integrale della pronuncia)
-- proc.civ., il ricorrente sostiene la violazione e falsa applicazione del principiodel “minimo mezzo”, espresso dall’art. 1065 cod. civ., anche inrelazione ai principi di ragionevolezza, proporzionalità, correttezza,leale collaborazione e buona fede di cui agli artt. — _Corte di Cassazione — civile, sez. 2, n. 7675/2026_ (passaggio letto nel testo integrale della pronuncia)
+- di unaservitù di passaggio, e la conseguente esperibilità delle azioni di reintegrazione o manutenzione, postulano il riscontro di innovazioni sul fondo servente che si traducano in una privazione o menomazione delle utilità del fondo dominante, rispetto a quelle in precedenza godute (con riferimento alla pratica dell'anno precedente, a norma dell'art. 1066 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 33074/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 15971/2011, secondo cui non è necessario in tema di azione di spoglio che il possesso abbia durata ultrannuale, dovendo “considerarsi che la disposizione dell'art. 1066 c.c., secondo cui nelle questioni di possesso delle servitù si ha riguardo alla pratica dell'anno precedente, indica solo i criteri che debbono essere seguiti per risolvere nelle cause possessorie le controversie relative alla misura ed alle modalità della servitù, ma non subordina la tutela possessoria alla durata ultrannuale del potere di fatto corri — _Corte di Cassazione — civile, sez. 2, n. 12386/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a finestra del bagno delsecondo piano); ciò è stato ritenuto sufficiente per applicare, per ilprincipio iura novit curia, la disciplina locale sulle distanze legali da paretifinestrate, senza bisogno di espletare la prova testimoniale di usucapionedelle servitù di veduta che il Godino aveva comunque articolato.Quanto alla lamentata violazione dell’art. 1067 c.c., il secondo motivo èinammissibile ex art. — _Corte di Cassazione — civile, sez. 2, n. 26411/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 1462/2026, Corte di Cassazione — civile, sez. 2, n. 27787/2025, Corte di Cassazione — civile, sez. 2, n. 7675/2026, Corte di Cassazione — civile, sez. 2, n. 31567/2022, Corte di Cassazione — civile, sez. 2, n. 6629/2026, Corte di Cassazione — civile, sez. 2, n. 26045/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 14308/2026.
 
 ## Fonti con versione
@@ -76,11 +77,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 1462/2026 (testo integrale) — versione `adfcf6d0ded3b13a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201462O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27787/2025 (testo integrale) — versione `36a9879e372073c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025227787O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27557/2026 (testo integrale) — versione `9bb27b49e44362b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227557O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 1462/2026 (testo integrale) — versione `adfcf6d0ded3b13a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201462O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 9247/2026 (testo integrale) — versione `9226727dc3b04e52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026209247O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 7675/2026 (testo integrale) — versione `78f0b70bb280ad11` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026207675O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 33074/2025 (testo integrale) — versione `9746ead50e279ecc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025233074O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 12386/2025 (testo integrale) — versione `0db19a5679c7ce5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025212386O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 26411/2026 (testo integrale) — versione `98754a32908b1031` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226411S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12386/2025, pronuncia:Corte di Cassazione — civile|26411/2026, pronuncia:Corte di Cassazione — civile|33074/2025, pronuncia:Corte di Cassazione — civile|27787/2025, pronuncia:Corte di Cassazione — civile|7675/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

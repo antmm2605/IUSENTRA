@@ -1,6 +1,6 @@
 # Amministrazione di sostegno
 
-- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 404 c.c., art. 405 c.c., art. 406 c.c., art. 407 c.c..
@@ -55,7 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - I rimedi successivi sono, dunque, correlati al compimento di specifici atti; e tuttavia l'incapacità di intendere o di volere è nozione estremamente lata, che potrebbe riguardare non solo una condizione transitoria del soggetto, presente al momento dell'atto, ma potrebbe essere anche indice di uno stato di infermità (artt. 404, 414 e 415 cod. civ.) o di una «menomazione fisica o psichica» (art. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
 - el codice civile, accanto ai tradizionali istituti dell'interdizione e dell'inabilitazione, l'innovativo istituto della amministrazione di sostegno, a vantaggio della «persona che, per effetto di una infermità ovvero di una menomazione fisica o psichica, si trova nella impossibilità, anche parziale o temporanea, di provvedere ai propri interessi» (art. 404 cod. civ.), sono sorte alcune difficoltà di coordinamento con la preesistente disciplina codicistica. — _Corte costituzionale, n. 114/2019_ (passaggio letto nel testo integrale della pronuncia)
 - senza delle disposizionianticipate di trattamento (DAT) di cui all'articolo 4, o ilrappresentante legale della persona minore rifiuti le cure propostee il medico ritenga invece che queste siano appropriate enecessarie, la decisione è rimessa al giudice tutelare su ricorso delrappresentante legale della persona interessata o dei soggetti di cuiagli articoli 406 e seguenti del codice civile o del medico o delrappresentante legale della struttura sanitaria».Si tratta quindi di una procedura in esito alla quale si adottaun provvedimento che incide sul diritto personalissimo alla sceltadei trattamenti sanitari e sul diritto -dovere dei genitori dirappresentare il minore anche nelle scelte attinenti alle cure.2.4.- Come si rende evidente — _Corte di Cassazione — civile, sez. 1, n. 2549/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Ma,mentre nel primo (imperniato sulla centralità statica del diritto dominicale),la detta nozione è indissolubilmente legata ai due concetti della materialità e dell’idoneità a formare oggetto di proprietà(art. 406 cod. civ. 1865: “Tuttele cose che possono formare oggetto di proprietà P.U. — _Corte di Cassazione — civile, sez. 3, n. 27406/2024_ (passaggio letto nel testo integrale della pronuncia)
+- lismo” (evocato nelle memorie del pubblico ministero) tra amministrazione di sostegno e la “dichiarazione di fallimento (ora liquidazione giudiziale)” stante “la logica peculiare del processo fallimentare”, osserva che gli interrogativi oggetto del rinvio pregiudiziale non troverebbe una risposta dirimente neppure nel disposto del comma terzo dell’art. 407 c.c., là dove si prevede che il giudice tutelare “in caso di mancata comparizione provvede comunque sul ricorso”. — _Corte di Cassazione — civile, sez. U, n. 31403/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -63,6 +63,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 27406/2024, Corte costituzionale, n. 57/1970, Corte costituzionale, n. 262/2016, Corte costituzionale, n. 150/1977, Corte costituzionale, n. 66/1977.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 111/2025.
 
 ## Fonti con versione
@@ -83,8 +84,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
 - Corte costituzionale, n. 114/2019 (testo integrale) — versione `cc1:c62a7084b780` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/114
 - Corte di Cassazione — civile, sez. 1, n. 2549/2025 (testo integrale) — versione `eecae788fd3f150e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025102549O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27406/2024 (testo integrale) — versione `f24331a7c58613cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024327406S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 31403/2025 (testo integrale) — versione `8a4bb59e4904e4e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U31403D&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — civile|27406/2024

@@ -1,6 +1,6 @@
 # Conciliazione in materia di lavoro (artt. 410-412-ter)
 
-- ID: `ist-conciliazione-lavoro` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-conciliazione-lavoro` · materia: lavoro · revisione 7 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** conciliazione in sede protetta (commissione presso l'Ispettorato, sede sindacale o prevista dai contratti collettivi); impugnazione scritta delle rinunce invalide entro sei mesi; Tribunale in funzione di giudice del lavoro.
@@ -44,12 +44,12 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- in relazione agli artt.2113 cod. civ. e 36 Cost. — _Corte di Cassazione — civile, sez. L, n. 29367/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò contrastacon la consolidata giurisprudenza, secondo cui le conciliazioniassistite ex art. 2113 c.c. hanno efficacia anche in relazione adiritti futuri o eventuali».Il secondo motivo denuncia: «Nullità della sentenza per carenzadi motivazione e violazione dell’art. — _Corte di Cassazione — civile, sez. L, n. 29372/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2220/2020, il Tribunale di Bari ha revocatoentrambi i decreti ingiuntivi, ritenendo che la dichiarazionedell'11.5.2015 avesse valenza abdicativa e che le provvigioni,in quanto diritti disponibili, non fossero soggette al regime diimpugnazione ex art. 2113 c.c.4. — _Corte di Cassazione — civile, sez. L, n. 28015/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ.), quella che sottopone a un particolare regime le rinunzie e le transazioni aventi ad oggetto diritti del prestatore di lavoro (art. 2113 cod. civ.), e, per contro, l'applicabilità della nuova disciplina della compromettibilità in arbitri in materia societaria, (art. — _Corte costituzionale, n. 460/2006_ (passaggio letto nel testo integrale della pronuncia)
 - 12, comma 2, ultimo periodo, apportano una grave ed irragionevole deroga ad un fondamentale principio di tutela del lavoratore (art. 2113 cod. civ.), con conseguente pregiudizio del ruolo costituzionale della Provincia nella materia della tutela del lavoro. — _Corte costituzionale, n. 384/2005_ (passaggio letto nel testo integrale della pronuncia)
 - civ., nonché la disciplina dell'art. 2113 cod. civ. in materia di rinunce e transazioni, che fa decorrere il termine di decadenza per l'impugnazione dalla cessazione del rapporto: in questo quadro la norma denunciata sarebbe, in parte qua, irragionevole, tanto più considerando - secondo l'insegnamento della sentenza n. — _Corte costituzionale, n. 369/2001_ (passaggio letto nel testo integrale della pronuncia)
+- e dell’art. 412 ter c.p.c., censurando lasentenza impugnata per avere ritenuto che la violazione delle disposizioni del c.c.n.l.Logistica, Trasporto, Merci e Spedizione relative alle modalità di svolgimento dellaprocedura di conciliazione in sede sindacale, non comportasse la invalidità ex art. — _Corte di Cassazione — civile, sez. L, n. 12056/2026_ (passaggio letto nel testo integrale della pronuncia)
+- l’esperimento del tentativo di conciliazione in sede amministrativa; al successivo comma 6 ha così statuito: l’articolo 412-ter del codice di procedura civile è sostituito dal seguente: Art. — _Corte di Cassazione — civile, sez. L, n. 31008/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 4”) direttaa dimostrare la notificazione del tentativo di conciliazione ex art. 410c.p.c. asseritamente avvenuta nel luglio 2009, né erano state dedottevalide ragioni per l’acquisizione del documento in appello ai sensidell’art. — _Corte di Cassazione — civile, sez. 3, n. 7759/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 2015. Tenuto conto che il Ministero del Lavoro e delle politiche sociali, con nota del 12 febbraio 2016, ha precisato che ” la NASpI non spetta al soggetto disoccupato in seguito a risoluzione consensuale del rapporto di lavoro con datore di lavoro avente meno di quindici dipendenti intervenuta nell'ambito del tentativo di conciliazione di cui all'articolo 410 c.p.c. ”, la cessazione del rapporto di lavoro intervenuta a seguito di risoluzione consensuale ai sensi dell’articolo 410 c.p.c. — _INPS, circolare n. 40 del 19/03/2020_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -64,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29367/2026, Corte di Cassazione — civile, sez. L, n. 29372/2026, Corte di Cassazione — civile, sez. L, n. 28015/2026, Corte di Cassazione — civile, sez. L, n. 5043/2026, Corte di Cassazione — civile, sez. L, n. 12056/2026, Corte costituzionale, n. 272/2012.
 
 ## Fonti con versione
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
@@ -77,12 +78,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
-- Corte di Cassazione — civile, sez. L, n. 29367/2026 (testo integrale) — versione `fab5f32b28a95db1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29367O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29372/2026 (testo integrale) — versione `6816d681f28fc306` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29372O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28015/2026 (testo integrale) — versione `a6ac0e18789e11f9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28015O&rows=1&wt=json
 - Corte costituzionale, n. 460/2006 (testo integrale) — versione `cc1:73ffa534eb68` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/460
 - Corte costituzionale, n. 384/2005 (testo integrale) — versione `cc1:d7bbbe6de556` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/384
 - Corte costituzionale, n. 369/2001 (testo integrale) — versione `cc1:b0fb623087c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/369
+- Corte di Cassazione — civile, sez. L, n. 12056/2026 (testo integrale) — versione `af4afda2304cef9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L12056O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 31008/2025 (testo integrale) — versione `14924e28c3c9c30d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L31008S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 7759/2026 (testo integrale) — versione `490601e1d2324fde` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307759O&rows=1&wt=json
 - INPS, circolare n. 40 del 19/03/2020 (documento di prassi) — versione `5c678fb420d0bf5c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2020.03.circolare-numero-40-del-19-03-2020_11218.html
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 - INPS, circolare n. 88 del 31/10/2023 (documento di prassi) — versione `c939ee66fa93dc2c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.10.circolare-numero-88-del-31-10-2023_14306.html
@@ -95,3 +96,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2964
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:409, norma:cpc:412, norma:cpc:412quater, prassi:INPS|Circolare 40/2020, prassi:INPS|Circolare 70/2023, prassi:INPS|Circolare 88/2023, prassi:INPS|Messaggio 1389/2023, prassi:INPS|Messaggio 635/2023, pronuncia:Corte costituzionale|369/2001, pronuncia:Corte costituzionale|384/2005, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|28015/2026, pronuncia:Corte d
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12056/2026, pronuncia:Corte di Cassazione — civile|31008/2025, pronuncia:Corte di Cassazione — civile|28015/2026, pronuncia:Corte di Cassazione — civile|29367/2026, pronuncia:Corte di Cassazione — civile|29372/2026
+- r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7759/2026

@@ -1,7 +1,7 @@
 # Diritti nascenti dall'usufrutto
 
-- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 981 c.c., art. 982 c.c., art. 983 c.c., art. 984 c.c..
 
@@ -46,12 +46,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- in relazione agli articoli 981 c.c., 999 c.c. — _Corte di Cassazione — civile, sez. 3, n. 33396/2025_ (passaggio letto nel testo integrale della pronuncia)
 - ex art. 981 c.c. , dettato per l'usufrutto ma applicabile anche al diritto d'uso, in forza del rinvio di cui all'art. — _Corte di Cassazione — civile, sez. 5, n. 28426/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Rientrano, altresì, tra le facoltà -come contenuto del diritto di usufrutto - quella di possedere la cosa (ad immagine di diritto reale minore), intesa come facoltà di conservare o pretendere il possesso (art. 982 cod. civ.). — _Corte di Cassazione — civile, sez. 2, n. 1314/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il quinto motivo di ricorso è così rubricato: violazione degli artt. 982 e 1140 c.c. Si censura la sentenza nella parte in cui ha affermato che in caso di trasferimento della nuda proprietà e contestuale costituzione del diritto di usufrutto il possesso del bene spetterebbe al nudo proprietario, quale premessa per concludere nel senso della usucapibilità della nuda proprietà dell'immobile. — _Corte di Cassazione — civile, sez. 2, n. 9476/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Con sentenza non definitiva, il Tribunale di Agrigento accolse le domande attoree e la domanda riconvenzionale ex art. 983 c.c., limitatamente al quinquennio antecedente alla stessa. — _Corte di Cassazione — civile, sez. 2, n. 31398/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 105, comma 2°, c.p.c., volto a sostenere le ragioni del nudo proprietario alla conservazione del suo immobile, anche quando le opere realizzate a distanza illegittima abbiano riguardato sopravvenute accessioni sulle quali si sia esteso il godimento spettante all'usufruttuario in conformità all'art. 983 c.c. (Cass. — _Corte di Cassazione — civile, sez. 2, n. 33108/2021_ (passaggio letto nel testo integrale della pronuncia)
+- 540, comma 2, “per omesso riconoscimento e computo del diritto di uso e di abitazione”, dell’art. 984 c.c. “per omessa esclusione del computo dei frutti sul bene gravato dai diritti di uso e abitazione”, dell’art. — _Corte di Cassazione — civile, sez. 2, n. 20635/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 33396/2025, Corte di Cassazione — civile, sez. 2, n. 9476/2022, Corte di Cassazione — civile, sez. 2, n. 31398/2025, Corte di Cassazione — civile, sez. 2, n. 31400/2025, Corte di Cassazione — civile, sez. 2, n. 31669/2025, Corte di Cassazione — civile, sez. 2, n. 28202/2023.
 
 ## Fonti con versione
 - art. 981 c.c. (Contenuto del diritto di usufrutto) — testo vigente, aggiornamento archivio n.d., versione `ce2ead66a00a548f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art981
@@ -86,12 +85,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 3, n. 33396/2025 (testo integrale) — versione `0c0b66420d56f070` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333396O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28426/2025 (testo integrale) — versione `7ecf60aca41b3be5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025528426O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1314/2024 (testo integrale) — versione `ee4533d8165aa475` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201314O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9476/2022 (testo integrale) — versione `01887ab7f4207f5b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022209476S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 31398/2025 (testo integrale) — versione `930e7b33efa1ccdd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025231398S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 33108/2021 (testo integrale) — versione `b71c244ce35e46f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021233108O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 20635/2025 (testo integrale) — versione `635a8943537a4e5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025220635O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20635/2025, pronuncia:Corte di Cassazione — civile|28202/2023, pronuncia:Corte di Cassazione — civile|31398/2025, pronuncia:Corte di Cassazione — civile|33396/2025, pronuncia:Corte di Cassazione — civile|9476/2022
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28202/2023

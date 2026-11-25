@@ -1,7 +1,7 @@
 # Interpretazione del contratto
 
-- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1362 c.c., art. 1363 c.c., art. 1364 c.c., art. 1365 c.c..
 
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - L’art. 1365 c.c. permette di estendere il patto acasi non espressamente indicati soltanto quando, secondoragione, essi presentino una sufficiente omogeneità con quelliesemplificati.La ricorrente non individua quale specifica espressione dellaclausola sia stata interpretata in contrasto con il suo significato,quale previsione sia stata isolata dal complesso dell’ac — _Corte di Cassazione — civile, sez. L, n. 29133/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 112c.p.c., dell'art. 1362 c.c., dell'art. — _Corte di Cassazione — civile, sez. 3, n. 29666/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o periodico del canone di locazionerelativo al rapporto dedotto in giudizio, per l’assorbente ragionecostituita dall’assenza dei presupposti previsti dallo stesso decreto delluglio 2004 per l’applicazione della rivalutazione Istat;con il secondo motivo, il ricorrente principale censura la sentenzaimpugnata per violazione e falsa applicazione degli artt. 1362-1371 c.c.(in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 26, 79 e 80, legge n.392/78; degli artt. 1362-1363, 1414, 1417-1418, 2727 e 2729 c.c.;degli artt. — _Corte di Cassazione — civile, sez. 3, n. 29676/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ.) e l'interpretazione del negozio giuridico (art. 1362 cod. civ.), che valorizza il comportamento successivo delle parti, con ciò includendo la valutazione degli elementi extratestuali. — _Corte costituzionale, n. 158/2020_ (passaggio letto nel testo integrale della pronuncia)
-- - Nel nuovo codice di procedura penale, osserva il rimettente, la querela si configura come un atto negoziale, cui si applicano le regole interpretative dettate dagli artt. 1362 e seguenti del codice civile e carente, dunque, di particolari requisiti di forma, essendo proponibile anche oralmente o a mezzo di procuratore speciale; la sottoscrizione del dichiarante sarebbe, tuttavia, un requisito essenziale, il cui difetto impedirebbe (come nel codice abrogato) l'efficacia dell'atto. — _Corte costituzionale, n. 287/1995_ (passaggio letto nel testo integrale della pronuncia)
-- 1362 c.c., dell'art. 1363 c.c., dell'art. — _Corte di Cassazione — civile, sez. 3, n. 29666/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1362 c.c.), nonché lascorrettezza dell’interpretazione complessiva attribuita ai terminidell’atto negoziale (ex art. 1363 c.c.) , oltre alla violazione del principiodella ragionevole estensione dell’indicazione esemplificativa (ex art.1365 c.c.), dei canoni interpretativi della buona fede (art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1363 c.c.) , oltre alla violazione del principiodella ragionevole estensione dell’indicazione esemplificativa (ex art.1365 c.c.), dei canoni interpretativi della buona fede (art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1363 c.c.) , oltre alla violazione del principiodella ragionevole estensione dell’indicazione esemplificativa (ex art.1365 c.c.), dei canoni interpretativi della buona fede (art. 1366 c.c.),delle pratiche generali interpretative (art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
+- e, in caso di loro insufficienza, a quelli interpretativi integrativi previstidall'art. 1366 c.c. all'art. — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
+- resenta è una mera interpretazione alternativaa quella adottata dal giudice di merito, e non rivela alcun vizioin iure; tanto più che il criterio dell’interpretazione letterale,unito a quello dell’interpretazione complessiva, ha caratterepreminente, nell’individuazione della volontà negoziale, mentreil giudice può avvalersi del criterio di cui all'art. 1367 c.c.,avente carattere sussidiario ed integrativo, solo qualora non sia stato in condizione di individuare il comune intento delle parti,o nell’atto unilaterale la volontà del dichiarante, attraversol'utilizzazione delle pred — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte costituzionale, n. 287/1995, Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 3, n. 29666/2026.
 
 ## Fonti con versione
 - art. 1362 c.c. (Intenzione dei contraenti) — testo vigente, aggiornamento archivio n.d., versione `f044e737be2071bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1362
@@ -77,11 +78,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. L, n. 29133/2026 (testo integrale) — versione `fa20bb05ca60e003` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29133O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29666/2026 (testo integrale) — versione `534fa2494048fa83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329666O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29674/2026 (testo integrale) — versione `eae93b47699e70f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329674O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29676/2026 (testo integrale) — versione `a54bb8daad9bfb5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329676O&rows=1&wt=json
 - Corte costituzionale, n. 158/2020 (testo integrale) — versione `cc1:b0528d21c0fb` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/158
-- Corte costituzionale, n. 287/1995 (testo integrale) — versione `cc1:69458c84ba40` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/287
+- Corte di Cassazione — civile, sez. 3, n. 29674/2026 (testo integrale) — versione `eae93b47699e70f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329674O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte costituzionale|287/1995, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte di Cassazione — civile|29676/2026

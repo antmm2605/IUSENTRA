@@ -1,6 +1,6 @@
 # Sanzioni civili
 
-- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 185 c.p., art. 186 c.p., art. 187 c.p., art. 188 c.p..
@@ -45,12 +45,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., all'art. 185 cod. pen. e agli artt. — _Corte di Cassazione — penale, sez. 6, n. 38923/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 47 del 1948, il quale pure prevede, oggi, che «[n]el caso di diffamazione commessa col mezzo della stampa, la persona offesa può chiedere, oltre il risarcimento dei danni ai sensi dell'art. 185 del Codice penale, una somma a titolo di riparazione. — _Corte costituzionale, n. 108/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Tale norma si raccorda, infatti, in via sistematica, all'art. 185 cod. pen., il quale stabilisce, al primo comma, che «[o]gni reato obbliga alle restituzioni, a norma delle leggi civili» e, al secondo comma, che «[o]gni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole e le persone che, a norma delle leggi civili, debbono rispondere per il fatto di lui». — _Corte costituzionale, n. 72/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ebbe proprio il diritto del danneggiato di agire direttamente contro la compagnia assicurativa a far sì che quest'ultima, a seguito della sua chiamata nel processo su richiesta dell'imputato, assuma dal punto di vista processuale, oltre che sostanziale, la veste giuridica di soggetto civilmente responsabile per il fatto dell'imputato ai sensi dell'art. 185 cod. pen., suscettibile di venir condannato, in solido con quest'ultimo, al risarcimento dei danni arrecati alle parti civili. — _Corte costituzionale, n. 182/2023_ (passaggio letto nel testo integrale della pronuncia)
 - La pubblicazione della sentenza prevista dall'art. 186 cod. pen., avendo natura di sanzione civile e non di pena accessoria, può, poi, essere disposta a carico del colpevole, per riparare il danno non patrimoniale, solo a seguito di domanda della parte civile (Sez. — _Corte di Cassazione — penale, sez. 3, n. 16684/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), non lo consentono per il reato di insubordinazione con violenza previsto dall'art. 186, primo comma, del codice penale militare di pace. — _Corte costituzionale, n. 188/1996_ (passaggio letto nel testo integrale della pronuncia)
+- 543, ove, ancora su "richiesta della parte civile", è prevista la "pubblicazione della sentenza di condanna a norma dell'art. 186 del codice penale". — _Corte costituzionale, n. 443/1990_ (passaggio letto nel testo integrale della pronuncia)
+- 3, c.p.c., degli artt.187 c.p., 2055, 1292, 1306 e 2909 c.c., contestando l’assunto dellaCorte di appello circa l’unicità del fatto e del danno nonché laconseguente configurabilità di una duplicità risarcitoria. — _Corte di Cassazione — civile, sez. 1, n. 25082/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- art. 188 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 98/1998); il testo va letto con le pronunce della Corte.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 38923/2026, Corte costituzionale, n. 188/1996, Corte costituzionale, n. 327/1991, Corte di Cassazione — penale, sez. 1, n. 31544/2026, Corte di Cassazione — penale, sez. 1, n. 22790/2026, Corte di Cassazione — penale, sez. 1, n. 16693/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 3, n. 2942/2026.
 
 ## Fonti con versione
@@ -75,12 +77,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 196 c.p. (Obbligazione civile per le multe e le ammende inflitte a persona dipendente) — testo vigente, aggiornamento archivio n.d., versione `c8369b81fd5d1445` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art196
 - art. 197 c.p. (Obbligazione civile delle persone giuridiche per il pagamento delle multe e delle ammende) — testo vigente, aggiornamento archivio n.d., versione `b8faf68c82b6f52e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art197
 - art. 198 c.p. (Effetti dell'estinzione del reato o della pena sulle obbligazioni civili) — testo vigente, aggiornamento archivio n.d., versione `b5a0de0a95afef14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art198
-- Corte di Cassazione — penale, sez. 6, n. 38923/2026 (testo integrale) — versione `1a12867e2ad54da4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638923S&rows=1&wt=json
 - Corte costituzionale, n. 108/2026 (testo integrale) — versione `cc1:9783b471db0c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/108
 - Corte costituzionale, n. 72/2026 (testo integrale) — versione `cc1:ac643d0e7e5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/72
 - Corte costituzionale, n. 182/2023 (testo integrale) — versione `cc1:18c9b1e9da5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/182
 - Corte di Cassazione — penale, sez. 3, n. 16684/2025 (testo integrale) — versione `2458541a22abc20d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025316684S&rows=1&wt=json
-- Corte costituzionale, n. 188/1996 (testo integrale) — versione `cc1:c00835f3350b` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/188
+- Corte costituzionale, n. 443/1990 (testo integrale) — versione `cc1:5ab4f4e6a929` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/443
+- Corte di Cassazione — civile, sez. 1, n. 25082/2026 (testo integrale) — versione `b87f95e2795b8721` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125082O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|443/1990, pronuncia:Corte di Cassazione — civile|25082/2026, pronuncia:Corte costituzionale|188/1996, pronuncia:Corte di Cassazione — penale|38923/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

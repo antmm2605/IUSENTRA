@@ -1,6 +1,6 @@
 # Vendita e dell'assegnazione
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 501 c.p.c., art. 502 c.p.c., art. 503 c.p.c., art. 504 c.p.c..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Non a caso, del resto, l’art. 501 cod. proc. civ. prescrive –sottolinea il ricorrente – che l’istanza di vendita vada “depositata dopo dieci giorni dal pignoramento (notificato e trascritto, nel caso di pignoramento immobiliare), ma entro 45 giorni (art. — _Corte di Cassazione — civile, sez. 3, n. 21859/2024_ (passaggio letto nel testo integrale della pronuncia)
-- in Fallimento, avverso un decreto - dichiarato nullo all'esito dell'opposizione - di assegnazione immediata di beni pignorati ex art. 501 cod. proc. civ.; - che il primo motivo denuncia - ai sensi dell'art. — _Corte di Cassazione — civile, sez. 3, n. 4046/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo d'impugnazione il ricorrente deduce la «violazione del combinato disposto di cui all'art. 501 c.p.c., 502 c.p.c., 505, primo comma e secondo comma, c.p.c., 506 c.p.c., 507 c.p.c., 529 c.p.c., 530, primo, secondo, terzo, quarto e quinto comma, c.p.c., 532, primo e secondo comma, c.p.c., 534 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 35004/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Il presupposto di tale “rivoluzione” va certamente individuato nella previsione del comma secondo dell’art. 503 c.p.c.[come introdotto dall ’ art. — _Corte di Cassazione — civile, sez. 3, n. 21860/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 119 del 2016), che ha novellato l'art. 503 c.p.c., inserendovi il comma 2, recante secondo attenta dottrina una "norma a contenuto impossibilel, può anche convenirsi sulla natura processuale del termine in discorso, perché esso si innesta in una scansione sub-procedimentale tesa alla pro vocatio ad offerendum (che inizia con l'ordinanza di vendita con incanto, cui segue la pubblicazione dell'avvi — _Corte di Cassazione — civile, sez. 3, n. 18421/2022_ (passaggio letto nel testo integrale della pronuncia)
 - noramento – dallaItalfondiario S.p.A., quale mandataria della Castello Finance s.r.l.,cessionaria dei crediti vantati nei confronti dell’esecutato da diversiistituti di credito.Nel corso dell’espropriazione si svolsero, in contraddittorio tra ilPerlini e Italfondiario, alcuni subprocedimenti (per la cessazione dellavendita forzata fatta a lotti ex art. 504 cod. proc. civ. e per la riduzionedel pignoramento ex art. — _Corte di Cassazione — civile, sez. 3, n. 13090/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ., la cessazionedella vendita forzata effettuata in più lotti ex art. 504 cod. proc. civ.,la limitazione dell’espropriazione promossa dal creditore ipotecario exart. — _Corte di Cassazione — civile, sez. 3, n. 12985/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 8 della Tariffa,contemplando tra i provvedimenti giudiziari assoggettati ad imposta diregistro anche «i provvedimenti di aggiudicazione e quelli di assegnazione,equiparandoli ai provvedimenti di definizione del giudizio», ha intesoriferirsi specificamente all'istituto previsto dall'art. 505 c.p.c. e dagli artt.529, 539, 552 e ss. — _Corte di Cassazione — civile, sez. 5, n. 9195/2026_ (passaggio letto nel testo integrale della pronuncia)
+- to nella procedura esecutiva immobiliare che la società aveva intrapreso recuperando quell’immobile al patrimonio del proprio debitore, era quella di chiedere l’assegnazione del bene in proprietà ad un prezzo non inferiore alle spese di esecuzione e al valore dei crediti privilegiati anteriori a quello del pignorante, possibilità attribuitale dall’art. 506 c.p.c. L’articolo 506 c.p.c., relativo al valore minimo per l'assegnazione, prevede infattiche l'assegnazione può essere fatta solo per un valore non inferiore alle spese di esecuzione e ai crediti aventi diritto a prelazione anteriori a quello dell'offerente. — _Corte di Cassazione — civile, sez. 3, n. 25076/2024_ (passaggio letto nel testo integrale della pronuncia)
+- (quale procuratore speciale di Penelope SPV s.r.l.), ex art. 506 c.p.c. Con provvedimento del 18.3.2018, il giudice dell’esecuzione dichiarò l’istanza inammissibile, in quanto presentata oltre il termine di dieci giorni prima della vendita, fissato dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21860/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 21859/2024, Corte di Cassazione — civile, sez. 3, n. 4046/2023, Corte di Cassazione — civile, sez. 3, n. 35004/2022, Corte di Cassazione — civile, sez. 3, n. 21860/2024, Corte di Cassazione — civile, sez. 2, n. 9539/2026, Corte di Cassazione — civile, sez. 5, n. 9197/2026.
 
 ## Fonti con versione
 - art. 501 c.p.c. (Termine dilatorio del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `4808d458e0af7063` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art501
@@ -65,12 +66,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 507 c.p.c. (Forma dell'assegnazione) — testo vigente, aggiornamento archivio n.d., versione `88eb8fbe5524efcc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art507
 - art. 508 c.p.c. (Assunzione di debiti da parte dell'aggiudicatario o dell'assegnatario) — testo vigente, aggiornamento archivio n.d., versione `efeed28cdccc9416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art508
 - art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
-- Corte di Cassazione — civile, sez. 3, n. 21859/2024 (testo integrale) — versione `efc22e4f34588881` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321859S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 4046/2023 (testo integrale) — versione `2e571869fbfb1de9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023304046O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 35004/2022 (testo integrale) — versione `24397df0792c6ca9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022335004O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21860/2024 (testo integrale) — versione `a07ae7dcfc87b5b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321860S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 18421/2022 (testo integrale) — versione `2d1e2c4e53ec79b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022318421S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 13090/2026 (testo integrale) — versione `cd98fc68382e1f79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313090O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 12985/2026 (testo integrale) — versione `7998b317960664b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026312985O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 9195/2026 (testo integrale) — versione `2fb3b4e89fdca56f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509195O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 25076/2024 (testo integrale) — versione `aa4bbdf55bb50e86` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024325076O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 21860/2024 (testo integrale) — versione `a07ae7dcfc87b5b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321860S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12985/2026, pronuncia:Corte di Cassazione — civile|25076/2024, pronuncia:Corte di Cassazione — civile|9195/2026, pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|35004/2022, pronuncia:Corte di Cassazione — civile|4046/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|21859/2024

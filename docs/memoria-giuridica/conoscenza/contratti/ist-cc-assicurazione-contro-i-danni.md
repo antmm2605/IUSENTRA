@@ -1,6 +1,6 @@
 # Assicurazione contro i danni
 
-- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1904 c.c., art. 1905 c.c., art. 1906 c.c., art. 1907 c.c..
@@ -52,11 +52,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - izza percui è processo ascrive alla Pellegrino la qualità non già di contraente, ma diportatore del rischio oggetto del contratto (cioè di persona dalla cui esistenza invita - ovvero dal cui licenziamento - dipendeva l’insorgere del dirittoall’indennizzo); ad IBL Banca quella di contraente/beneficiaria (titolaredell’interesse esposto al rischio ex art. 1904 c.c.) e alla Compagnia quella – N. — _Corte di Cassazione — civile, sez. 3, n. 22135/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - rilevante ai fini della stipulazione del contratto”,che era quello di garantirsi una completa copertura per il fatto illecito dei propriamministratori, chiunque fosse il destinatario delle richieste risarcitorie.Aggiunge la ricorrente che detto interesse, per quanto condizione di validità delcontratto ai sensi dell’art. 1904 c.c., non sarebbe stato neppure preso inconsiderazione dal giudice d’appello.4.2 – Il motivo è inammissibile.Esso è strutturato come conseguenza dei due precedenti (specialmente delprimo), a sostegno della interpretazione della nota clausola, ma in sensoalternativo a quello fatto proprio dal giudice d’appello.Peraltro, nel rigettare l’afferente motivo — _Corte di Cassazione — civile, sez. 3, n. 18458/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ualificazione delrapporto assicurativo dedotto in controversia.Il contenuto oggettivo del contratto in parola – per come accertatodal giudice di merito – consiste nella copertura dei danni causati (ancheda incendio) all’impianto di miscelazione concesso dalla contraenteIn un contratto del genere, la qualità di assicurato – individuata, amente dell’art. 1904 cod. civ., in base alla titolarità dell’interessecontrario all’avverarsi del rischio garantito – va senza dubbio attribuitaalla società di leasing: l’interesse esposto al rischio del perimento o deldanneggiamento dell’impianto è, infatti, soltanto quello del proprietariodel bene, mentre l’utilizzatore è portatore di un diverso interesse almantenimento dell’ — _Corte di Cassazione — civile, sez. 3, n. 18485/2026_ (passaggio letto nel testo integrale della pronuncia)
-- con riferimento all’art. 1905 c.c.La Corte d’appello avrebbe erroneamente sussunto sotto i tre caratteri individuatori della presunzione (gravità, precisione econcordanza) fatti concreti non rispondenti a quei requisiti, visto chenel corso del giudizio sareb — _Corte di Cassazione — civile, sez. 3, n. 19282/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Mentre la rendita INAIL costituisce «un trattamento economico che soddisfa la medesima perdita al cui ristoro è volta la disciplina del danno civilistico» - tanto che gli importi corrisposti a titolo di rendita, a favore del danneggiato, vanno detratti dal risarcimento complessivo dovuto dal terzo danneggiante, ai sensi dell'art. 1905 del codice civile, utilizzando lo «strumento del defalco» -, la pensione di reversibilità «trae il suo fondamento nel vincolo solidaristico e non nella necessità di rimuovere le conseguenze dannose prodotte dal fatto illecito del terzo». — _Corte costituzionale, n. 100/2022_ (passaggio letto nel testo integrale della pronuncia)
 - (b") avrebbe privato di ogni efficacia il contratto, dal momento che se per "scoppio" si fosse inteso solo quello causato da una pressione eccedente quella normale di esercizio, mai nessuno scoppio sarebbe stato indennizzabile: l'anomala pressione di esercizio, infatti, avrebbe costituito un vizio intrinseco della cosa assicurata, del quale già l'art. 1906 c.c. escludeva l'indennizzabilità. — _Corte di Cassazione — civile, sez. 3, n. 31345/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 3 c.p.c., per violazione e ( o ) falsa applicazione delle norme e dei principi in tema di perizia contrattuale con riferimento agli asseriti limiti del mandato rispetto alla questione della sottoassicurazione ex art. 1907 c.c. Il motivo è incentrato sull’avere la Corte d’Appello ritenuto che costituirebbe “questione giuridica”, esclusa dal mandato ai periti R.g. — _Corte di Cassazione — civile, sez. 3, n. 3487/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Un’assicurazione contro i danni potrebbe essere indifferentemente stipulata a valore pieno o in sottoassicurazione (art. 1907 c.c.);e la seconda eventualità non sarebbe certo uno “squilibrio” del contratto, ma una libera pattuizione delle partiespressamente prevista e consentita dalla legge. — _Corte di Cassazione — civile, sez. 3, n. 33402/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18458/2026, Corte di Cassazione — civile, sez. 3, n. 19282/2026, Corte di Cassazione — civile, sez. 3, n. 19283/2026.
 
 ## Fonti con versione
 - art. 1904 c.c. (Interesse all'assicurazione) — testo vigente, aggiornamento archivio n.d., versione `55096c9927d4e783` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1904
@@ -87,11 +88,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 3, n. 22135/2026 (testo integrale) — versione `b9c4e5b144297603` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322135O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 18458/2026 (testo integrale) — versione `d514f2e6878cf9c9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318458O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 18485/2026 (testo integrale) — versione `b0947975bb25f458` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318485O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 19282/2026 (testo integrale) — versione `c737b0ec4cf5beba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319282O&rows=1&wt=json
 - Corte costituzionale, n. 100/2022 (testo integrale) — versione `cc1:cb564b22beed` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/100
 - Corte di Cassazione — civile, sez. 3, n. 31345/2022 (testo integrale) — versione `37204d8566b0a1b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022331345S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 3487/2025 (testo integrale) — versione `3040e4a6748164c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025303487O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 33402/2024 (testo integrale) — versione `b5c1ca94d4c11522` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024333402S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33402/2024, pronuncia:Corte di Cassazione — civile|3487/2025, pronuncia:Corte di Cassazione — civile|18458/2026, pronuncia:Corte di Cassazione — civile|19282/2026

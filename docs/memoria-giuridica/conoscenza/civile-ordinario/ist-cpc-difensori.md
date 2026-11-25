@@ -1,6 +1,6 @@
 # Difensori
 
-- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 82 c.p.c., art. 83 c.p.c., art. 84 c.p.c., art. 85 c.p.c..
@@ -40,12 +40,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Questa Corte, poi, ha già chiarito che per effetto del principiodella cosiddetta perpetuatio dell'ufficio di difensore (di cui èespressione l'art. 85 c.p.c.), l'estinzione dell'agente della riscossione,Riscossione Sicilia S.p.A. — _Corte di Cassazione — civile, sez. 5, n. 26602/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- LLA DECISIONE 1.Deve innanzitutto disattendersi l’eccezione di inammissibilità del ricorso sollevata dalla difesa della controricorrente in ragione di un asserito conflittodi interessi tra le due ricorrenti che non consentirebbe loro di avvalersi del medesimo patrocinio erarial e , con conseguente difetto di rappresentanzatecnica e violazione dell’art. 82 c.p.c. La Panariello discorre apoditticamente di interessi confliggenti di cui sarebberoportatori i due enti , ma non chiarisce in cosa consisterebbe il conflitto,cheinvero va radicalmente escluso anche in considerazione della pienaconvergenza degli interessi delle due ricorrenti, l’una titolare dei crediti tributari di cui si controverte, l’altra indica — _Corte di Cassazione — civile, sez. 5, n. 6329/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La deroga, che riguarda la capacità processuale, senza interferire sulle norme inerenti alla facoltà della parte dotata di tale capacità di stare in giudizio personalmente ovvero al suo onere di avvalersidel ministero o dell’assistenza di un difensore (art. 82 cod. proc. civ.), è circoscritta alla fase processuale per la quale è dettata. — _Corte di Cassazione — civile, sez. 3, n. 33921/2025_ (passaggio letto nel testo integrale della pronuncia)
 - (vigente ratione temporis) e dei principi generali desumibili dall'art. 82 c.p.c., hanno titolo a stare in giudizio senza l'ausilio di un difensore abilitato, e non essendo tali disposizioni suscettibili di interpretazione estensiva, in quanto poste in deroga all'obbligo generale della difesa tecnica (cfr. — _Corte di Cassazione — civile, sez. 5, n. 32073/2025_ (passaggio letto nel testo integrale della pronuncia)
 - La parte intimata, comparsa in giudizio, può, senza il patrocinio prescritto in generale dall'art. 82 cod. proc. civ., compiere personalmente, nel procedimento di convalida, tipici atti defensionali, che normalmente appartengono all'attività della difesa tecnica mediante un procuratore legalmente esercente. — _Corte costituzionale, n. 205/2021_ (passaggio letto nel testo integrale della pronuncia)
 - 10, a tenore del quale la liquidazione delle spese e competenze legali della parte vittoriosa nelle cause previste dall'art. 82, comma 1, cod. proc. civ. - e cioè in quelle instaurabili dinanzi al giudice di pace, il cui valore non ecceda la somma di euro 1.100,00 e per le quali è ammessa la facoltà delle parti di stare in giudizio personalmente - non può superare, nel caso in cui la parte stessa sia stata assistita e rappresentata da un difensore, il valore della domanda. — _Corte costituzionale, n. 157/2014_ (passaggio letto nel testo integrale della pronuncia)
-- razione sorgeva per le parti nella fase successiva al fallimento del tentativo di conciliazione, ritenendo legittimo, giustificato ed opportuno il «divieto di assistenza del difensore» nella prima fase presidenziale ovvero quella del tentativo di conciliazione; che il rimettente rileva quindi come il legislatore del 2005 (rimuovendo l'exceptio all'art. 82 cod. proc. civ. e rendendo l'assistenza «obbligatoria») abbia determinato una lesione al principio affermato nella richiamata giurisprudenza costituzionale; e ritiene che l'art. — _Corte costituzionale, n. 26/2012_ (passaggio letto nel testo integrale della pronuncia)
+- da ragione giustificativa il trattamento differenziato, costituito dall'onere del difensore di certificare anche la data di conferimento della procura a ricorrere per cassazione, previsto dalla norma censurata come onere ulteriore rispetto a quanto stabilito per la generalità dei ricorsi proposti in sede di legittimità dal combinato disposto degli artt. 83 e 365 del codice di procedura civile. — _Corte costituzionale, n. 13/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 82 del codice di procedura civile) - sarebbe "generalizzata" la regola che consente di stare in giudizio col ministero di un difensore munito, indifferentemente, di procura generale o speciale (art. 83 del codice di procedura civile). — _Corte costituzionale, n. 82/1996_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 6329/2026, Corte costituzionale, n. 26/2012, Corte di Cassazione — civile, sez. 2, n. 29539/2026, Corte di Cassazione — civile, sez. 3, n. 29581/2026, Corte di Cassazione — civile, sez. L, n. 29428/2026, Corte di Cassazione — civile, sez. 5, n. 29290/2026.
 
 ## Fonti con versione
 - art. 82 c.p.c. (Patrocinio) — testo vigente, aggiornamento archivio n.d., versione `fa85e82a43fc49d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art82
@@ -63,12 +64,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 87 c.p.c. (Assistenza degli avvocati e del consulente tecnico) — testo vigente, aggiornamento archivio n.d., versione `b079963bd570ed9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art87
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - Corte di Cassazione — civile, sez. 5, n. 26602/2026 (testo integrale) — versione `a13051e1cd5f6869` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526602O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 6329/2026 (testo integrale) — versione `e84ceddd92053c8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026506329O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 33921/2025 (testo integrale) — versione `7bc2ab51f842a5c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333921O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 32073/2025 (testo integrale) — versione `44653f2761e23ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025532073O&rows=1&wt=json
 - Corte costituzionale, n. 205/2021 (testo integrale) — versione `cc1:5651109f55f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/205
 - Corte costituzionale, n. 157/2014 (testo integrale) — versione `cc1:38303de069f3` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/157
-- Corte costituzionale, n. 26/2012 (testo integrale) — versione `cc1:bcfc8cfa8b0b` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/26
+- Corte costituzionale, n. 13/2022 (testo integrale) — versione `cc1:d708a568bfff` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/13
+- Corte costituzionale, n. 82/1996 (testo integrale) — versione `cc1:f1178c9185dc` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/82
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte costituzionale|26/2012
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|82/1996, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|6329/2026

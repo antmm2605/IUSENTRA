@@ -1,7 +1,7 @@
 # Scioglimento della società
 
-- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2272 c.c., art. 2273 c.c., art. 2274 c.c., art. 2275 c.c..
 
@@ -42,12 +42,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 110 c.p.c., art. 2272 c.c. e art 2260 co. — _Corte di Cassazione — civile, sez. 1, n. 27917/2026_ (passaggio letto nel testo integrale della pronuncia)
-- di un’attivitàimprenditoriale non più attuale - decorresse dalla dichiarazione difallimento di Profumerie Bellezza s.r.l., intervenuta il 18.11.2020, cheavrebbe «reso nota ai terzi la cessazione dell’attività d’impresa dellasocietà di fatto» e comportato la sua immediata estinzione, per effettodell’impossibilità giuridica dell’oggetto sociale, ex art. 2272 c.c., nonché loscioglimento del rapporto sociale con la socia Lucia Nocera.1.1. — _Corte di Cassazione — civile, sez. 1, n. 24256/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Primo motivo: «violazione degli articoli 2272 c.c., 2289c.c. — _Corte di Cassazione — civile, sez. 1, n. 20552/2026_ (passaggio letto nel testo integrale della pronuncia)
 - sia all'art.2274 cod. civ. - senza dubbio operante pur sul terreno delle società personali. — _Corte di Cassazione — civile, sez. 1, n. 34336/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Il ricorso contesta “violazione e falsa applicazione degli artt.2275 c.c., 88 c.p.c. — _Corte di Cassazione — civile, sez. 2, n. 28031/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 360, comma 1, n., c.p.c., ed in particolare con riferimento agli artt. 2275 c.c. e 75 c.p.c. — _Corte di Cassazione — civile, sez. 1, n. 16467/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 662, se ne ricorrono i presupposti; il conto economico deve essere redatto, per le società, in conformità alle risultanze del conto della gestione prescritto dall'articolo 2277 del codice civile.» L’art. — _Corte di Cassazione — civile, sez. 5, n. 248/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27917/2026, Corte di Cassazione — civile, sez. 1, n. 24256/2026, Corte di Cassazione — civile, sez. 1, n. 20552/2026, Corte di Cassazione — civile, sez. 2, n. 28031/2025, Corte di Cassazione — civile, sez. 1, n. 16467/2024, Corte di Cassazione — civile, sez. 2, n. 32637/2023.
 
 ## Fonti con versione
 - art. 2272 c.c. (Cause di scioglimento) — testo vigente, aggiornamento archivio n.d., versione `ea82b4cab586ead4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2272
@@ -69,12 +66,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2281 c.c. (Restituzione dei beni conferiti in godimento) — testo vigente, aggiornamento archivio n.d., versione `d7d07e550723ad04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2281
 - art. 2282 c.c. (Ripartizione dell'attivo) — testo vigente, aggiornamento archivio n.d., versione `def0daa2166510c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2282
 - art. 2283 c.c. (Ripartizione di beni in natura) — testo vigente, aggiornamento archivio n.d., versione `ecea2fb7578b8fac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2283
-- Corte di Cassazione — civile, sez. 1, n. 27917/2026 (testo integrale) — versione `273943a607cbee00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127917O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 24256/2026 (testo integrale) — versione `259cf3cafa5b3fb3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026124256O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 20552/2026 (testo integrale) — versione `c8fc2119e2478b91` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120552O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 34336/2022 (testo integrale) — versione `4a161bcfad94fbb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022134336O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28031/2025 (testo integrale) — versione `c49b0bd16afedb7c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025228031O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 16467/2024 (testo integrale) — versione `333ad74445002a34` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024116467O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 248/2026 (testo integrale) — versione `3f7c1f24ed7ae775` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026500248O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|16467/2024, pronuncia:Corte di Cassazione — civile|20552/2026, pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|27917/2026, pronuncia:Corte di Cassazione — civile|28031/2025

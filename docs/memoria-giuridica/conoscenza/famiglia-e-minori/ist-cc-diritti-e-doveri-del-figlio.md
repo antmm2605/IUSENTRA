@@ -1,6 +1,6 @@
 # Diritti e doveri del figlio
 
-- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 315 c.c., art. 315-bis c.c., art. 316 c.c., art. 316-bis c.c..
@@ -33,7 +33,7 @@
 - Il figlio ha diritto di crescere in famiglia e di mantenere rapporti significativi con i parenti. — _art. 315-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il figlio minore che abbia compiuto gli anni dodici, e anche di età inferiore ove capace di discernimento, ha diritto di essere ascoltato in tutte le questioni e le procedure che lo riguardano. — _art. 315-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I genitori di comune accordo stabiliscono la residenza abituale del minore e adottano le scelte relative alla sua istruzione ed educazione. 322 In caso di contrasto su questioni di particolare importanza, tra le quali quelle relative alla residenza abituale e all'istituto scolastico del figlio minorenne, ciascuno dei genitori può ricorrere senza formalità al giudice indicando i provvedimenti che ritiene più idonei. 322 Il giudice, sentiti i genitori e disposto l'ascolto del figlio minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento, tenta di raggiungere una soluzione concordata e, ove questa non sia possibile, adotta la soluzione che ritiene più adeguata all'interesse del figlio. 322 Il genitore che ha riconosciuto il figlio esercita la responsabilità genitoriale su di lui. — _art. 316 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'opposizione è regolata dalle norme che disciplinano il procedimento relativo allo stato delle persone, ai minorenni e alle famiglie. 322 Le parti ed il terzo debitore possono sempre chiedere, con le medesime forme, la modificazione e la revoca del provvedimento. 322. — _art. 316-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'opposizione è regolata dalle norme che disciplinano il procedimento relativo allo stato delle persone, ai minorenni e alle famiglie. 322 Le parti ed il terzo debitore possono sempre chiedere, con le medesime forme, la modificazione e la revoca del provvedimento. — _art. 316-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni. — _art. 473-bis c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -52,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 8.3.- In parallelo alla considerazione della centralità dell'interesse del minore, si è venuta delineando, strettamente correlata allo stesso, l'affermazione dell'unicità dello stato di figlio, quale principio ispiratore della riforma della filiazione, introdotta nel biennio 2012-2013, compendiato dal nuovo art. 315 cod. civ. per cui «[t]utti i figli hanno lo stesso stato giuridico». — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 219»), si configura, infatti, un unico status filiationis (art. 315 cod. civ.), il che non rende più necessario correlare tale status alla coppia di genitori uniti in matrimonio per poter assicurare all'adottato la più ampia protezione giuridica (sentenza n. — _Corte costituzionale, n. 33/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 7.1.1.- «Tutti i figli hanno lo stesso stato giuridico», recita il nuovo art. 315 cod. civ., e lo stato giuridico di figlio è il fulcro da cui si diramano i legami familiari, accomunati dal medesimo stipite (art. — _Corte costituzionale, n. 79/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 8 CEDU, nonchédegli artt. 315-bis, 336-bis e 337 octies c.c. e del nuovo art. — _Corte di Cassazione — civile, sez. 1, n. 30767/2025_ (passaggio letto nel testo integrale della pronuncia)
 - sieme di diritti in capo al figlio, articolati dal legislatore, per l'appunto, nel «diritto di essere mantenuto, educato, istruito e assistito moralmente dai genitori, nel rispetto delle sue capacità, delle sue inclinazioni naturali e delle sue aspirazioni»; nel «diritto di crescere in famiglia e di mantenere rapporti significativi con i parenti» (art. 315-bis cod. civ.) e nel «diritto di mantenere un rapporto equilibrato e continuativo con ciascuno dei genitori, di ricevere cura, educazione, istruzione e assistenza morale da entrambi e di conservare rapporti significativi con gli ascendenti e con i parenti di ciascun ramo genitoriale» (art. — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 1, comma 8, l'art. 315-bis cod. civ. che stabilisce il diritto del figlio di essere mantenuto, educato, istruito e assistito moralmente dai genitori, secondo le sue capacità e inclinazioni, e ciò anche in attuazione degli artt. — _Corte costituzionale, n. 71/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30767/2025, Corte di Cassazione — civile, sez. 1, n. 25421/2025, Corte di Cassazione — civile, sez. 1, n. 24719/2025, Corte di Cassazione — civile, sez. 3, n. 27111/2025, Corte di Cassazione — civile, sez. 1, n. 2881/2023.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 9066/2023.
 
 ## Fonti con versione
@@ -98,8 +99,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
 - Corte costituzionale, n. 33/2025 (testo integrale) — versione `cc1:f4b00f8d6670` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/33
 - Corte costituzionale, n. 79/2022 (testo integrale) — versione `cc1:3416ac730222` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/79
-- Corte di Cassazione — civile, sez. 1, n. 30767/2025 (testo integrale) — versione `303b0458e341ee67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130767O&rows=1&wt=json
+- Corte costituzionale, n. 71/2024 (testo integrale) — versione `cc1:813e6a29ffb7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/71
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|30767/2025
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

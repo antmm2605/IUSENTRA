@@ -1,7 +1,7 @@
 # Annullamento e della rescissione in materia di divisione
 
-- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 761 c.c., art. 762 c.c., art. 763 c.c., art. 764 c.c..
 
@@ -48,10 +48,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - ovvero annullamento perviolenza o dolo ai sensi dell’art. 761 c.c.2.1. — _Corte di Cassazione — civile, sez. 2, n. 12807/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Con citazione in data 6-8 novembre 2008 GINO VALLOTTO formulava innanzi al Tribunale di Venezia domanda alternativa di annullamento per errore ex art. 761 c.c. o di rescissione ex art. — _Corte di Cassazione — civile, sez. 2, n. 18369/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Nel caso in esame la domanda delle attrici va ricondottaall’art. 762 c.c., che ammette il supplemento della divisione qualora sianostati omessi uno o più beni ereditari. — _Corte di Cassazione — civile, sez. 2, n. 12807/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Secondo la Corte d’appello, nel caso di scoperta di ulteriori beni, è possibile procedere ad un supplemento di divisione, ai sensi dell’art.762 c.c., ma, nel caso di specie, l’esistenza dei conti correnti era nota al momento dell’apertura della successione e la collazione delle somme oggetto di donazione riguardava beni non più esistenti nel patrimonio del de cuius. — _Corte di Cassazione — civile, sez. 2, n. 9869/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 3930/1980), e che la mancata inclusione del casotto meridionale tra i beni indicati nell'atto di divisione degli eredi di Manzo Francesco non é di per sé significativa dell'uscita di quel bene dalla massa ereditaria, posto che per tale ipotesi l'art. 762 cod. civ. si limita a prevedere la possibilità del supplemento di divisione, non attribuendo alcun significato di implicita esclusione dalla massa da dividere al fatto che un bene non sia stato ricompreso in un atto di divisione tra gli eredi. — _Corte di Cassazione — civile, sez. 2, n. 33356/2023_ (passaggio letto nel testo integrale della pronuncia)
 - 597/95) terminò con ordinanza cheaveva recepito l’esito dell’estrazione a sorte dei due lotti formati dal c.t.u.Sciotti Sergio, ritenendo di aver ottenuto porzione dell’immobile di valoreinferiore di oltre un quarto rispetto alla quota di sua spettanza, adì ilTribunale di Velletri con l’azione di rescissione di cui all’art. 763 c.c. Con la sentenza n. — _Corte di Cassazione — civile, sez. 2, n. 22491/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 16-01-2024 -4- pretesa di rescindere un atto equiparabile alla divisone ex art.764 c.c. Infatti, mancavano delle clausole che denotassero la volontà di correlare i due negozi, e la mera coincidenza cronologica degli atti non permetteva di sostenere che con gli stessi le parti avessero inteso produrre effetti ulteriori e diversi da quelli propri del singolo negozio posto in essere. — _Corte di Cassazione — civile, sez. 2, n. 2064/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — civile, sez. 2, n. 28197/2026, Corte di Cassazione — civile, sez. 2, n. 32722/2024, Corte costituzionale, n. 15/2021.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 23580/2024.
 
 ## Fonti con versione
@@ -80,6 +81,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 2, n. 9869/2025 (testo integrale) — versione `ff1b2999a764ef15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209869S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 33356/2023 (testo integrale) — versione `5e9679d648c5c76f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023233356O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 22491/2026 (testo integrale) — versione `95f57eaa4b1524cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222491O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 2064/2024 (testo integrale) — versione `c9459e4e172598f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024202064O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2064/2024, pronuncia:Corte di Cassazione — civile|12807/2026
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12807/2026

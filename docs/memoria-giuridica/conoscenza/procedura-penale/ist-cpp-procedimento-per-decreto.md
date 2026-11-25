@@ -1,6 +1,6 @@
 # Procedimento per decreto
 
-- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 459 c.p.p., art. 460 c.p.p., art. 461 c.p.p., art. 462 c.p.p..
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 36537/2026, Corte di Cassazione — penale, sez. 4, n. 36540/2026, Corte costituzionale, n. 127/2001, Corte costituzionale, n. 225/1993, Corte di Cassazione — penale, sez. 3, n. 14594/2023, Corte di Cassazione — penale, sez. 5, n. 17793/2022.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 38564/2025.
 
 ## Fonti con versione
@@ -80,3 +81,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

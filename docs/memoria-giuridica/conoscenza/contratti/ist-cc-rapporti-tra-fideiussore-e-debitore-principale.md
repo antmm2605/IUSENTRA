@@ -1,7 +1,7 @@
 # Rapporti tra fideiussore e debitore principale
 
-- ID: `ist-cc-rapporti-tra-fideiussore-e-debitore-principale` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-tra-fideiussore-e-debitore-principale` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1949 c.c., art. 1950 c.c., art. 1951 c.c., art. 1952 c.c..
 
@@ -48,8 +48,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - easing, dopo aver segnalato la morosità, risolveva ilcontratto di leasing in data 13 aprile 2018.Successivamente alla risoluzione, DPH: dapprima, in data 27giugno 2018, provvedeva a versare ad Unicredit l’intero importorichiesto di € 993.978,21; poi, ritenendo di aver adempiuto in base alla“Garanzia 1”, agiva in regresso contro la debitrice BJ (ex art. 1949 c.c.)ed escuteva la “Garanzia 2” contro MI; infine, registrato il rifiuto delleconvenute, citava quest’ultime dinanzi al Tribunale di Milano.Il giudice di primo grado rigettava: - sia le domande, svolte in via principale da DPH, — _Corte di Cassazione — civile, sez. 3, n. 25302/2026_ (passaggio letto nel testo integrale della pronuncia)
 - o di regresso ex art. 1950 c.c.” (cfr.Cass. — _Corte di Cassazione — civile, sez. 1, n. 28023/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Tale ultima azione - in base ai principi generali in tema di azione di garanzia personale (art. 1950 del codice civile), non derogati dall'art. — _Corte costituzionale, n. 164/2017_ (passaggio letto nel testo integrale della pronuncia)
-- Nel merito l'Avvocatura nega la pretesa disparità di trattamento rilevando che "sia nel caso di debitore principale singolo (art. 1950 cod.civ.), sia nel caso di più debitori principali obbligati tra di loro in solido (art. — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia)
-- 3 e 5, c.p.c.; travisamento di un fatto decisivo per il giudizio che èstato oggetto di discussione tra le parti; applicabilità dell’art. 1951 cod.civ. al rapporto di godimento tra Agenzia del Demanio e Iacoponi e aicriteri di liquidazione”.Il ricorrente incidentale si duole che la Corte d’appello abbiaerroneamente escluso l’applicabilità dell’art. — _Corte di Cassazione — civile, sez. 3, n. 23475/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ingiustificata disparità di trattamento tra obbligato singolare e obbligato solidale, nonché tra obbligati solidali: e ciò perché, mentre nel caso di unico obbligato principale, questi non può subire pregiudizi della fideiussione anche se la ignora", dovendo in ogni caso, il fideiussore avvertirlo prima di pagare, in modo che egli possa tutelarsi (art. 1952 cod.civ.), invece nel caso di coobbligati solidali, come quello di specie, quando il contratto di fideiussione sia stato stipulato da uno solo di essi "il condebitore estraneo al contratto, ignaro della prestata fideiussione, non ha diritto di essere avvertito dal fideiussore prima di pagare, in quanto egli nel contratto non è considerato debitore principa — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 128/1990, Corte di Cassazione — civile, sez. 3, n. 23475/2026, Corte di Cassazione — civile, sez. 3, n. 9095/2026, Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte di Cassazione — civile, sez. 3, n. 12144/2026, Corte di Cassazione — civile, sez. 3, n. 29052/2026.
 
 ## Fonti con versione
 - art. 1949 c.c. (Surrogazione del fideiussore nei diritti del creditore) — testo vigente, aggiornamento archivio n.d., versione `25d397cb6614d79c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1949
@@ -73,7 +73,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 1, n. 28023/2026 (testo integrale) — versione `41bb68a29ef32843` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128023O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25302/2026 (testo integrale) — versione `f0231ed349ba0143` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325302O&rows=1&wt=json
 - Corte costituzionale, n. 164/2017 (testo integrale) — versione `cc1:9af0f4693cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/164
-- Corte di Cassazione — civile, sez. 3, n. 23475/2026 (testo integrale) — versione `e5bd8dc36f7ae07c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323475O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29052/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23475/2026, pronuncia:Corte di Cassazione — civile|29052/2026
+- r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

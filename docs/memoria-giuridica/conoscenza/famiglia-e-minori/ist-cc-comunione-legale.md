@@ -1,6 +1,6 @@
 # Comunione legale
 
-- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.c., art. 178 c.c., art. 179 c.c., art. 180 c.c..
@@ -46,11 +46,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - ia non si erasciolta per via negoziale; ulteriore elemento a sostegno della ricostruzionepredetta era rappresentato dalla previsione nel contratto di acquisto del1989 di un prezzo versato dall’acquirente Benoni Pietro ai venditori, oltrealla mancata previsione in tale contratto di una clausola volta ad evitarela produzione degli effetti di cui all’art. 177 c.c. a beneficio della mogliedel predetto. — _Corte di Cassazione — civile, sez. 2, n. 24232/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.Con un primo motivo la ricorrente ricorda i fatti nel loro svolgimento e ladocumentazione prodotta e lamenta violazione dell'articolo 177 del codice civile,norma la cui applicabilità alla fattispecie concreta esimerebbe, in tesi difensiva, daqualunque dimostrazione circa l’interesse ad agire e alla provenienza lecita dellasomma di denaro rinvenuta e posta in sequestro dalla p.g., profilo di ordine se-condario cui, però, ci si duole, fa riferimento argomentativo la motivazione dell'or-dinanza impugnat — _Corte di Cassazione — penale, sez. 4, n. 26678/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ., Pierpaolo Trapin ha lamentato laviolazione e falsa applicazione degli artt. 177, 178, 179 e 934 cod. civ.,per avere la Corte incluso nella comunione legale de residuo la porzionedi edificio ottenuta dalla ristrutturazione del preesistente rustico efienile adibita a sede della sua azienda Agritur, laddove invece taleporzione costituirebbe suo bene personale ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 21412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), bensì a un effetto giuridico non previsto da questo articolo, né da alcun'altra norma positiva, consistente nella "quiescenza temporanea" del regime di comunione, ossia nella provvisoria sospensione della vis adquisitiva ad esso attribuita dall'art.177 cod. civ.; che, prospettata in questi termini, la questione, prima che infondata, è inammissibile, perché postula una sentenza che introduca nella disciplina della comunione legale dei beni un nuovo istituto normativo, in merito al quale lo stesso giudice a quo riconosce necessaria una valutazione di opportunità, anche per quanto riguarda le varie possibili — _Corte costituzionale, n. 795/1988_ (passaggio letto nel testo integrale della pronuncia)
 - 618 sub 1 quale bene in comunionelegale de residuo ex art. 178 cod. civ. invece che bene personale exart. — _Corte di Cassazione — civile, sez. 2, n. 21412/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In tema di comunione legale, l'art. 178 c.c. disciplina laparticolare condizione dei beni acquistati dal coniuge per essere destinatiall'impresa da lui gestita e costituita dopo il matrimonio, i quali sonosoggetti al regime della comunione legale de residuo, ossia ristretta ai solibeni sussistenti al momento dello scioglimento della comunione, sicchénon opera per tali acquisti il meccanismo — _Corte di Cassazione — civile, sez. 5, n. 15246/2026_ (passaggio letto nel testo integrale della pronuncia)
+- della norma impugnata comporterebbe l'applicazione della legge italiana la quale, con riferimento ai rapporti patrimoniali tra i coniugi, prevede, in linea generale, il regime della comunione dei beni, regime al quale sarebbe sottoposto l'immobile oggetto della controversia, non potendosi questo ricondurre nell'ambito dei beni personali di cui all'art. 179 del codice civile. — _Corte costituzionale, n. 254/2006_ (passaggio letto nel testo integrale della pronuncia)
+- In particolare, ha ritenuto la corte territoriale non legittimato il lavoratore ma al più il coniuge ad impugnare la capitalizzazione richiesta per far valere il difetto di consenso del coniuge quale atto di straordinaria amministrazione ex articolo 180 codice civile. — _Corte di Cassazione — civile, sez. L, n. 29302/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 26678/2026, Corte costituzionale, n. 795/1988, Corte di Cassazione — civile, sez. 2, n. 34323/2025, Corte di Cassazione — civile, sez. 2, n. 21412/2026, Corte di Cassazione — civile, sez. 2, n. 13857/2026, Corte di Cassazione — civile, sez. 2, n. 11599/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 73/1958.
 
 ## Fonti con versione
@@ -86,10 +87,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 76/1983 (testo integrale) — versione `cc1:424e53ce476e` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/76
 - Corte di Cassazione — civile, sez. 2, n. 24232/2026 (testo integrale) — versione `5b2ec901c92b4556` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224232O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 26678/2026 (testo integrale) — versione `2cfc4cf19cacf1b7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026426678S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 21412/2026 (testo integrale) — versione `0f2a372ef3088fa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221412S&rows=1&wt=json
-- Corte costituzionale, n. 795/1988 (testo integrale) — versione `cc1:eefe00f13313` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/795
 - Corte di Cassazione — civile, sez. 5, n. 15246/2026 (testo integrale) — versione `079d667396b6e424` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515246O&rows=1&wt=json
+- Corte costituzionale, n. 254/2006 (testo integrale) — versione `cc1:84b9758b43e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/254
+- Corte di Cassazione — civile, sez. L, n. 29302/2024 (testo integrale) — versione `530b875582e92d81` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024L29302O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34323/2025, pronuncia:Corte costituzionale|795/1988, pronuncia:Corte di Cassazione — penale|26678/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|29302/2024, pronuncia:Corte di Cassazione — civile|34323/2025

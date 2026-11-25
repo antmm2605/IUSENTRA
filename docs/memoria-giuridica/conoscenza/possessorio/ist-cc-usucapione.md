@@ -1,6 +1,6 @@
 # Usucapione
 
-- ID: `ist-cc-usucapione` · materia: possessorio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-usucapione` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1158 c.c., art. 1159 c.c., art. 1159-bis c.c., art. 1160 c.c..
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con questaarticolata censura, Alidor attinge la statuizione con la quale la Cortedistrettuale ha ritenuto illegittimo l’ampliamento del proprio edificio daessa realizzato nel 1993-1994.Con il quinto motivo, la ricorrente lamenta altresì la violazione ofalsa applicazione dell’art. 1158 c.c. e la nullità della sentenza perviolazione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28284/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La sorte dei diritti reali minori dipende - nella fattispecie acquisitiva dell'usucapione ordinaria - dalle caratteristiche concrete del possesso e dal suo essere incompatibile o meno con la permanenza di diritti reali minori (si pensi a ipoteche o a servitù), nonostante l'estinzione del pregresso diritto dominicale (art. 1158 del codice civile). — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
 - inaria necessaria per ottenere le variazioni catastali, il legislatore ha voluto instaurare una procedura breve, di facile attuazione, e poco costosa, che - affiancata da agevolazioni fiscali - consente di ottenere in breve tempo il riconoscimento del diritto di proprietà, acquistato in forza di un titolo idoneo, oppure per usucapione a sensi dell'art. 1158 del Codice civile. — _Corte costituzionale, n. 103/1969_ (passaggio letto nel testo integrale della pronuncia)
-- 43563 del 5/7/2022,Albanese, non mass.) secondo il quale il possesso da parte del terzo di buonafede, acquirente di un veicolo a non domino, non determina l'acquisto finoall'integrale decorso del termine decennale previsto dall'art. 1159 cod. civ. perl'usucapione dei beni mobili e, pertanto, non può ottenere la restituzione delveicolo in sequestro perché non è titolare di un diritto reale su tale bene diprovenienza delittuosa con conseguente carenza di interesse all'impugnazionedel provvedimento del Tribunale.Ne consegue – secondo il ricorrente – che poiché il diritto reale diproprietà sull — _Corte di Cassazione — penale, sez. 2, n. 34560/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 771 c.c., poiché il divieto didonazione dei beni futuri ricomprende tutti gli atti perfezionati primache il loro oggetto entri a comporre il patrimonio del donante; taledonazione, tuttavia, è idonea ai fini dell'usucapione decennale previstadall'art. 1159 c.c., poiché il requisito, richiesto da questa norma,dell'esistenza di un titolo che legittimi l'acquisto della proprietà o dialtro diritto reale di godimento, che sia stato debitamente trascritto,deve essere inteso nel senso che il titolo, tenuto conto della sostanzae della forma del negozio, deve essere suscettibile in astratto, e non inconcreto, di — _Corte di Cassazione — civile, sez. 2, n. 24684/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Analogamente, nell'usucapione abbreviata, il destino dei diritti reali minori è condizionato da quanto si evince dal titolo astrattamente idoneo al trasferimento, che può far salvi diritti reali minori, benché venga meno il precedente titolo dominicale (art. 1159 cod. civ.). — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Un., n.20867/2020).Considerazioni non dissimili valgono per quanto concerne la normativa intema di usucapione - e ciò anche prescindendosi da quanto osservato daicontroricorrenti in ordine alla mancata riproposizione, in sede di gravame,della domanda di cui all’art. 1159-bis c.c. - avendo la Corte d’appello richiamato e applicato i seguenti principi di diritto più volte affermati, inmateria, in sede di legittimità:- chi agisce in giudizio per essere dichiarato proprietario di un bene,affermando di — _Corte di Cassazione — civile, sez. 2, n. 26073/2026_ (passaggio letto nel testo integrale della pronuncia)
+- uesta Corte hanno affermato, sia pure ai fini della disciplina del possesso, che l'azienda, quale complesso dei beni organizzati per l'esercizio dell'impresa, deve essere considerata come «un bene distinto dai singoli componenti», suscettibile di essere unitariamente posseduto e, nel concorso degli altri elementi indicati dalla legge, usucapito ex art. 1160 c.c. (Cass., Sez. — _Corte di Cassazione — civile, sez. 5, n. 33969/2021_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28284/2026, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — civile, sez. 2, n. 22038/2026, Corte di Cassazione — civile, sez. 2, n. 16959/2026, Corte di Cassazione — civile, sez. 2, n. 31397/2025.
 
 ## Fonti con versione
 - art. 1158 c.c. (Usucapione dei beni immobili) — testo vigente, aggiornamento archivio n.d., versione `5f4798dbc5e6ae18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1158
@@ -78,11 +79,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 28284/2026 (testo integrale) — versione `93291884844491b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228284O&rows=1&wt=json
 - Corte costituzionale, n. 160/2024 (testo integrale) — versione `cc1:6977d3a5dae7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/160
 - Corte costituzionale, n. 103/1969 (testo integrale) — versione `cc1:65fd04f46b8c` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/103
-- Corte di Cassazione — penale, sez. 2, n. 34560/2026 (testo integrale) — versione `4789c95418954729` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234560S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 24684/2026 (testo integrale) — versione `63c5d4dfafee1f83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224684S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 26073/2026 (testo integrale) — versione `25bfe18b1af19fde` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226073O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 33969/2021 (testo integrale) — versione `f4291cb81173e9a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021533969O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26073/2026, pronuncia:Corte di Cassazione — civile|28284/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33969/2021, pronuncia:Corte di Cassazione — penale|34560/2026

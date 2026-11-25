@@ -1,7 +1,7 @@
 # Vendita con riserva della proprietà
 
-- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1523 c.c., art. 1524 c.c., art. 1525 c.c., art. 1526 c.c..
 
@@ -42,7 +42,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 16, avente ad oggetto l’esercizio di ristorante,trattoria, pizzeria, bar e pasticceria, per il prezzo di €140.000,00, di cui € 101.129,54 a titolo di avviamento ed e38.870,46 per le attrezzature cedute.Tale atto di cessione era caratterizzato, in particolare, da dueclausole: a) il patto di riservato dominio ex art. 1523 c.c.,essendo stato pattuito il pagamento del prezzo a rate; b) laclausola risolutiva espressa ex art. — _Corte di Cassazione — civile, sez. 5, n. 26628/2026_ (passaggio letto nel testo integrale della pronuncia)
 - prevedespecifiche forme di pubblicità, oltre all’scrizione nel registro delle imprese: ciò concorda con quanto previsto in punto di opponibilità ai terzi dalterzo comma dell’art.1524 c.c., che fa riferimento all’applicabilità delledisposizioni relative ai pubblici registri , e comporta che per dirimereeventuali conflitti tra i successivi aventi causa della medesima azienda ènecessario fare riferimento alla disciplina pubblicistica prevista dal registrodelle imprese, a vantaggio, nel caso di specie, di Erika Service s.r.l.Peraltro, — _Corte di Cassazione — civile, sez. 2, n. 17495/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Viene osservato cheil giudice di appello è tenuto a procedere al rilievo officioso di una nullitàcontrattuale nonostante sia mancata la rilevazione in primo grado el'eccezione di nullità sia stata sollevata in sede di gravame.Col quarto motivo che, per ragioni di connessione, può esaminarsiunitamente al terzo, si denuncia la violazione dell’art. 1525 c.c.. — _Corte di Cassazione — civile, sez. 1, n. 7158/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3, c.p.c., la violazione e falsa applicazione degli artt. 1525 e 1456, secondo comma, c.c., per avere la Corte distrettuale confermato la pronuncia di risoluzione di diritto del contratto, alla stregua della integrazione dell’inadempimento contemplato nella clausola risolutiva espressa, benché non potesse darsi luogo alla risoluzione del contratto nel caso di mancato pagamento di una sola rata che non avesse superato l’ottava parte del — _Corte di Cassazione — civile, sez. 2, n. 28260/2024_ (passaggio letto nel testo integrale della pronuncia)
 - qualevenditrice e Alberto Fontana compratore.Per quanto interessa in questa sede, il Tribunale di Vicenza, aditodalla venditrice, nel pronunziare la risoluzione per inadempimento delcompratore nel pagamento dell’ultima rata del prezzo, ha fattoapplicazione dell’art. 1526 c.c.: il venditore avrebbe dovuto restituirele rate già pagate, ma aveva diritto all’equo compenso per l’uso dellacosa. — _Corte di Cassazione — civile, sez. 2, n. 29159/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 15 del contratto per violazione dell’art.1526 c.c. Conriferimento poi alla posizione di Fazioli, fideiussore per i due contrattidi leasing, gli opponenti eccepirono la nullità della fideiussione sia exart. — _Corte di Cassazione — civile, sez. 3, n. 28739/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -53,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 7158/2026, Corte di Cassazione — civile, sez. 3, n. 28261/2026.
 
 ## Fonti con versione
 - art. 1523 c.c. (Passaggio della proprietà e dei rischi) — testo vigente, aggiornamento archivio n.d., versione `0dbb8d256726ce11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1523
@@ -63,10 +63,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - Corte di Cassazione — civile, sez. 5, n. 26628/2026 (testo integrale) — versione `b03f6e3a38348239` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526628O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 17495/2026 (testo integrale) — versione `cb5d5051604b5503` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217495O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 7158/2026 (testo integrale) — versione `84c035ead064d845` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107158O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28260/2024 (testo integrale) — versione `1fb1e72e2ab6e1ef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024228260O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29159/2026 (testo integrale) — versione `ba82d88d90f5311d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229159O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28739/2026 (testo integrale) — versione `ce68f5c7d5c2fe21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328739O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7158/2026

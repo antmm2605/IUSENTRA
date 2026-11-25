@@ -1,7 +1,7 @@
 # Rappresentazione
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
 
@@ -44,11 +44,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 18319).Si è chiarito che il discendente legittimo o naturale(rappresentante), nel subentrare nel luogo e nel gradodell’ascendente, rappresentato, che non possa o non voglia accettarel’eredità, ex art. 467 c.c., succede direttamente al de cuius; èpacifico che avendo la rinunzia all’eredità efficacia ex tunc,retroagisce alla data della apertura della successione, con laconseguenza che il rinunziante è considerato come se non vi fossemai stato chiamato (art. — _Corte di Cassazione — civile, sez. 1, n. 8579/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli articoli 467 e 468 del codice civile, promosso con ordinanza del 7 febbraio 2005 dal Tribunale di Reggio Calabria, nel procedimento civile vertente tra Lucisano Elisa e Scagliola Francesco ed altri, iscritta al n. — _Corte costituzionale, n. 15/2006_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 467 del codice civile, nel testo anteriore alla innovazione introdotta con l'art. — _Corte costituzionale, n. 259/1993_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte di appello di Palermo denuncia appunto tale disparità di trattamento che, sotto il profilo fiscale, si verificherebbe tra discendenti dell'adottato e discendenti dei figli legittimi (che succedano al de cuius ex art. 467 cod. civ.). — _Corte costituzionale, n. 71/1976_ (passaggio letto nel testo integrale della pronuncia)
 - D’altronde l’art. 468 c.c. esprime una scelta normativa intenzionale, con cui si è inteso superare il diverso disposto del codice civile del 1865 , p oiché mentre "il progetto preliminare aveva, nella successione testamentaria, ammesso la rappresentazione anche a favore dei discendenti dell'erede o legatario "istituito", non solo se fratello o sorella, ma anche se discenden — _Corte di Cassazione — civile, sez. 2, n. 8191/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e il convenuto, Francesco Scagliola, per ciò che rileva in questa sede, aveva eccepito, in via preliminare, che nessun diritto successorio la Lucisano poteva vantare in relazione al decesso della suocera, poiché non operava nella specie l'istituto della rappresentazione, non rientrando il coniuge tra le categorie di soggetti che, alla stregua dell'art. 468 cod. civ., possono subentrare per rappresentazione in luogo del chiamato che non possa accettare l'eredità; che, con comparsa conclusionale, l'attrice aveva sollevato la questione di legittimità costituzionale degli artt. — _Corte costituzionale, n. 15/2006_ (passaggio letto nel testo integrale della pronuncia)
+- ichiesta con formazione di due grandi quote, pari ai venti quarantaduesimi per l’intero per la posizione di Nicola Froggio Francica e ai ventidue quarantaduesimi per la quota da attribuire a Raffaela Cipriani, Francesca Cipriani, Saverio Silvagni e Giuseppe Silvagni, nel cui ambito l’attribuzione ai comunisti sarebbe dovuta avvenire per stirpi, ex art.469 c.c., non essendo mai stata oggetto di contestazione la sussistenza dei presupposti di operatività della norma richiamata. — _Corte di Cassazione — civile, sez. 2, n. 5852/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Quando ricorrono i presupposti della rappresentazione, il diritto di accrescimento rimane subordinato al fatto che il rappresentante non voglia o non possa accettare, e sempre che non vi siano ulteriori discendenti: la rappresentazione opera in infinito (art. 469 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 29146/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 467 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
+- art. 468 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 377/1994.
 
 ## Fonti con versione
 - art. 467 c.c. (Rappresentazione) — testo vigente, aggiornamento archivio n.d., versione `b5739492eefb866f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art467
@@ -70,10 +71,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 8579/2026 (testo integrale) — versione `22347cd7530e511d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108579O&rows=1&wt=json
-- Corte costituzionale, n. 15/2006 (testo integrale) — versione `cc1:2ea6fb8e7d20` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/15
-- Corte costituzionale, n. 259/1993 (testo integrale) — versione `cc1:01e097bacbd4` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/259
-- Corte costituzionale, n. 71/1976 (testo integrale) — versione `cc1:49f6cbbd8c32` — https://www.cortecostituzionale.it/scheda-pronuncia/1976/71
 - Corte di Cassazione — civile, sez. 2, n. 8191/2024 (testo integrale) — versione `7391f5c2035434f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024208191O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 5852/2025 (testo integrale) — versione `f05476d385050c15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025205852O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 29146/2022 (testo integrale) — versione `89a9fdc331cbebca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022229146S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29146/2022, pronuncia:Corte di Cassazione — civile|5852/2025, pronuncia:Corte costituzionale|259/1993, pronuncia:Corte costituzionale|71/1976
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|15/2006
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Persona offesa dal reato (reo e della persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
@@ -44,12 +44,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Difetto di valida querela ai sensi dell’art. 120 cod. pen.Osserva la difesa del ricorrente di avere lamentato nella propria memoriadifensiva l’insussistenza della circostanza aggravante di cui al comma 3 dell’art.640-ter cod. — _Corte di Cassazione — penale, sez. 2, n. 39509/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.); considerato che l'unico motivo di ricorso - con il quale si denuncia la violazione degli artt. 120, cod. pen. e 129, cod. — _Corte di Cassazione — penale, sez. 7, n. 37028/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 120 del codice penale militare di pace, promosso con ordinanza emessa il 29 settembre 1999 dal giudice per le indagini preliminari presso il Tribunale militare di Torino, iscritta al n. — _Corte costituzionale, n. 263/2000_ (passaggio letto nel testo integrale della pronuncia)
-- ista specializzata di settore nel 1976 — senza enunciare i motivi percui l’esperto del ramo «avrebbe attinto a una pubblicazione così isolatae remota, a tutti gli effetti qualificabile come hidden knowledge».Inoltre, il Giudice distrettuale avrebbe mancato di considerare che, inforza del criterio di ripartizione dell’onere della prova dettato dall’art.121 c.p.i., non era Exergy a dover dimostrare che quella anteriorità nonaveva influenzato il successivo sviluppo della tecnica: era piuttostoTurboden, a fronte di precise contestazioni di Exergy, a dover provareche lo studio in questione aveva influenzato la tecnica successiva.Il mezzo di censura riguarda il brevetto IT ‘510: ha ritenuto laCorte di appello — _Corte di Cassazione — civile, sez. 1, n. 21230/2026_ (passaggio letto nel testo integrale della pronuncia)
 - avi o gravissime in conseguenza di un sinistro stradale, non porrebbe invece la vittima in condizione di «soggezione» all'autore del reato, sicché non si giustificherebbe la necessità di una tutela rafforzata della persona offesa, la quale, ove impossibilitata a sporgere personalmente querela, potrebbe farlo attraverso gli strumenti previsti dagli artt. 121 cod. pen. e 77 del codice di procedura penale. — _Corte costituzionale, n. 248/2020_ (passaggio letto nel testo integrale della pronuncia)
 - Le ulteriori disposizioni riguardanti gli infermi di mente o non si riferiscono all'imputato (art. 121 del codice penale che prevede l'esercizio del diritto di querela ad opera di un curatore speciale quando la persona offesa sia inferma di mente e non vi è chi ne abbia la rappresentanza o chi la esercita si trovi in conflitto di interesse con il rappresentato; art. — _Corte costituzionale, n. 137/1981_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 122 del codice penale militare di pace, promosso con ordinanza emessa il 4 ottobre 1991 dal Giudice per le indagini preliminari presso il Tribunale militare di Padova nel procedimento penale a carico di Palazzo Antonio ed altri, iscritta al n. — _Corte costituzionale, n. 299/1992_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art.122 c.p.m.p., promosso con ordinanza emessa il 15 luglio 1987 dalla Corte Militare di Appello di Roma nel procedimento penale a carico di Basile Vincenzo ed altro, iscritta al n.778 del registro ordinanze 1987 e pubblicata nella Gazzetta Ufficiale della Repubblica n. — _Corte costituzionale, n. 901/1988_ (passaggio letto nel testo integrale della pronuncia)
+- Il principio è conseguenziale a quello affermato dall'art. 123 cod. pen., secondo cui la querela si estende di diritto a tutti coloro che hanno commesso il reato, e ciò anche senza, ed eventualmente contro, la volontà del querelante (Sez. — _Corte di Cassazione — penale, sez. 5, n. 22535/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 0001383693, ossia del medesimo brevetto in contestazionenel presente procedimento;- ne consegue che un siffatto accertamento giudiziale ha acquisitoautorità di cosa giudicata;- orbene, ai sensi dell’art. 123 c.p.i. — _Corte di Cassazione — civile, sez. 1, n. 7224/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte costituzionale, n. 263/2000, Corte di Cassazione — civile, sez. 1, n. 21230/2026, Corte di Cassazione — penale, sez. 7, n. 24378/2026, Corte di Cassazione — penale, sez. 2, n. 13579/2026.
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -71,12 +72,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 129 c.p. (Irrevocabilità ed estensione della richiesta) — testo vigente, aggiornamento archivio n.d., versione `cd707754f730397d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art129
 - art. 130 c.p. (Istanza della persona offesa) — testo vigente, aggiornamento archivio n.d., versione `04f717720e71978b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art130
 - art. 131 c.p. (Reato complesso. Procedibilità di ufficio) — testo vigente, aggiornamento archivio n.d., versione `1b8d65369826d764` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131
-- Corte di Cassazione — penale, sez. 2, n. 39509/2026 (testo integrale) — versione `6befd4b154eac2f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239509S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 37028/2026 (testo integrale) — versione `221a54a2464ded93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737028O&rows=1&wt=json
-- Corte costituzionale, n. 263/2000 (testo integrale) — versione `cc1:5d6cac2a338e` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/263
-- Corte di Cassazione — civile, sez. 1, n. 21230/2026 (testo integrale) — versione `382a89cf07b79b6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121230O&rows=1&wt=json
 - Corte costituzionale, n. 248/2020 (testo integrale) — versione `cc1:48e10b4525e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/248
 - Corte costituzionale, n. 137/1981 (testo integrale) — versione `cc1:80cf7aebb3ae` — https://www.cortecostituzionale.it/scheda-pronuncia/1981/137
+- Corte costituzionale, n. 299/1992 (testo integrale) — versione `cc1:0506c7e19ab4` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/299
+- Corte costituzionale, n. 901/1988 (testo integrale) — versione `cc1:51d53d933226` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/901
+- Corte di Cassazione — penale, sez. 5, n. 22535/2026 (testo integrale) — versione `a20969cfda4e93ad` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026522535S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 7224/2026 (testo integrale) — versione `20b301029362c09a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107224O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte costituzionale|901/1988, pronuncia:Corte di Cassazione — penale|22535/2026, pronuncia:Corte costituzionale|263/2000, pronuncia:Corte di Cassazione — civile|21230/2026, pronuncia:Corte di Cassazione — penale|37028/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7224/2026, pronuncia:Corte di Cassazione — penale|39509/2026

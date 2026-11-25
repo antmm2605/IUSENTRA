@@ -1,6 +1,6 @@
 # Imputato
 
-- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 c.p.p., art. 61 c.p.p., art. 62 c.p.p., art. 63 c.p.p..
@@ -29,7 +29,7 @@
 ## Rimedi e forme
 - La qualità di imputato si conserva in ogni stato e grado del processo, sino a che non sia più soggetta a impugnazione la sentenza di non luogo a procedere, sia divenuta irrevocabile la sentenza di proscioglimento o di condanna o sia divenuto esecutivo il decreto penale di condanna. — _art. 60 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La qualità di imputato si riassume in caso di revoca della sentenza di non luogo a procedere e qualora sia disposta la revisione del processo oppure la riapertura dello stesso a seguito della rescissione del giudicato o di accoglimento della richiesta prevista dall'articolo 628-bis . — _art. 60 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Prima che abbia inizio l'interrogatorio, la persona deve essere avvertita che: a)le sue dichiarazioni potranno sempre essere utilizzate nei suoi confronti; b) salvo quanto disposto dall'articolo 66, comma 1, ha facoltà di non rispondere ad alcuna domanda, ma comunque il procedimento seguirà il suo corso; c) se renderà dichiarazioni su fatti che concernono la responsabilità di altri, assumerà, in ordine a tali fatti, l'ufficio di testimone, salve le incompatibilità previste dall'articolo 197 e le garanzie di cui all'articolo 197-bis. 302. — _art. 64 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Prima che abbia inizio l'interrogatorio, la persona deve essere avvertita che: a)le sue dichiarazioni potranno sempre essere utilizzate nei suoi confronti; b) salvo quanto disposto dall'articolo 66, comma 1, ha facoltà di non rispondere ad alcuna domanda, ma comunque il procedimento seguirà il suo corso; c) se renderà dichiarazioni su fatti che concernono la responsabilità di altri, assumerà, in ordine a tali fatti, l'ufficio di testimone, salve le incompatibilità previste dall'articolo 197 e le garanzie di cui all'articolo 197-bis. — _art. 64 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La sentenza non impedisce l'esercizio dell'azione penale per il medesimo fatto e contro la medesima persona, qualora successivamente si accerti che la morte dell'imputato è stata erroneamente dichiarata. — _art. 69 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Contro l'ordinanza possono ricorrere per cassazione il pubblico ministero, l'imputato e il suo difensore nonché il curatore speciale nominato all'imputato. — _art. 71 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -46,12 +46,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- In conclusione, sottraendosi l’ordinanza impugnata ai vizi di legittimità denunziati, il ricorso va rigettato, condannandosi il ricorrente, ai sensi dell’art. 60 cod. proc. pen., al pagamento delle spese processuali. — _Corte di Cassazione — penale, sez. 2, n. 2235/2026_ (passaggio letto nel testo integrale della pronuncia)
 - D'altra parte, il divieto di rappresentanza di cui si discute, nell'indicare a suo fondamento la qualità di imputato in un procedimento penale assunta dal rappresentante legale dell'ente, non può che fare riferimento alla stessa nozione di imputato in un procedimento penale e alle regole che la sovrintendono, le quali si ricavano dall'art. 60 cod. proc. pen., applicabile, in tema di responsabilità da reato degli enti, in forza del generale rinvio di cui all'art. — _Corte di Cassazione — penale, sez. 2, n. 16932/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 07/08/1992, n 185) nella parte in cui non prevede che qualora i beni appartengano a terzi questi siano legittimati ad intervenire nel procedimento ovvero siano parti necessarie del procedimento con conseguente obbligo della pubblica accusa, ovvero del giudice di merito di citarli in giudizio, nonché dell'art. 60 cod. proc. pen. laddove non prevede, oltre all'imputato, quale parte processuale anche il terzo proprietario del bene di cui viene chiesta la confisca con estensione allo stesso di ogni garanzia, diritto e facoltà prevista a favore dell'imputato per violazione degli artt. — _Corte di Cassazione — penale, sez. 1, n. 39710/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Al riguardo, l'art. 60, comma 1, del vigente codice di procedura penale, dispone che assume la qualità di «imputato» colui nei confronti del quale è esercitata l'azione penale e, di conseguenza, prima di tale momento, il soggetto nei cui confronti sono svolti accertamenti penali ricopre il ruolo di «indagato». — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Ancora una volta, il riferimento testuale è qui soltanto all'imputato, e dunque a colui nei cui confronti è stata esercitata l'azione penale ai sensi dell'art. 60, comma 1, cod. proc. pen. Ciò non escluderebbe, in verità, la possibilità di estendere in via ermeneutica alla persona sottoposta alle indagini il diritto di rinunciare alla prescrizione. — _Corte costituzionale, n. 41/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Il principio di ragionevolezza sarebbe, inoltre, compromesso perché la preclusione in parola, essendo ancorata alla sola pendenza del carico, opererebbe in virtù del «mero esercizio dell'azione penale da parte del P.M., ex art. 60 c.p.p., in assenza di qualsivoglia vaglio da parte dell'organo giudicante, anche di tipo sommario - quale quello espresso in sede di rinvio a giudizio o in sede di adozione di una misura cautelare personale - ovvero in assenza di una sentenza di condanna anche di primo grado». — _Corte costituzionale, n. 8/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen.) indica qualisoggetti legittimati a proporre impugnazione avverso la misura cautelare reale“l'imputato - e dunque ai sensi dell'art. 61 cod. proc. pen. anche l’indagato -, la personaalla quale le cose sono state sequestrate e quella che avrebbe diritto alla restituzione”.L'impugnazione può, pertanto, ritenersi ammissibile solo nel caso in cui taluno deisoggetti legittimati disponga anche di un interesse concreto e attuale, riconducibile allaprospettiva di vantaggio o di eliminazione di un pregiud — _Corte di Cassazione — penale, sez. 4, n. 38194/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 2235/2026, Corte di Cassazione — penale, sez. 2, n. 39104/2026, Corte di Cassazione — penale, sez. 6, n. 33526/2026, Corte costituzionale, n. 136/1995, Corte costituzionale, n. 473/1993, Corte costituzionale, n. 148/2022.
 
 ## Fonti con versione
 - art. 60 c.p.p. (Assunzione della qualità di imputato) — testo vigente, aggiornamento archivio n.d., versione `43f2597a90850c10` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art60
@@ -79,12 +80,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 73 c.p.p. (Provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `c9ea8e5b4d474b3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art73
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- Corte di Cassazione — penale, sez. 2, n. 2235/2026 (testo integrale) — versione `8a8186cb12dcc115` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026202235S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 16932/2025 (testo integrale) — versione `e85ba91094391890` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025216932S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 39710/2024 (testo integrale) — versione `05d0b01a45b20bc6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024139710S&rows=1&wt=json
 - Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
 - Corte costituzionale, n. 41/2024 (testo integrale) — versione `cc1:61a560e17f33` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/41
 - Corte costituzionale, n. 8/2024 (testo integrale) — versione `cc1:c645966c92b5` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/8
+- Corte di Cassazione — penale, sez. 4, n. 38194/2026 (testo integrale) — versione `e7b76b779cd9c662` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438194S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39104/2026, pronuncia:Corte di Cassazione — penale|2235/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39104/2026

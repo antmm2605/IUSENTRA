@@ -395,8 +395,9 @@ def test_questioni_solo_dalla_motivazione_non_dalle_difese(monkeypatch):
     q = [v for v in s["sezioni"]["questioni"]["voci"] if v.get("etichetta")]
     o = s["sezioni"]["orientamenti"]["voci"]
     assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in q] == ["400/2025"]
-    assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in o] == ["500/2025"]
-    assert all("nessuna prevalenza" in v["orientamento"] for v in q + o)
+    # Il solo racconto dei motivi della parte non è un orientamento: resta fuori e lo si dichiara fra le lacune.
+    assert o == [] and any("riferiscono solo i motivi delle parti" in x and "500/2025" in x for x in s["lacune"])
+    assert all("nessuna prevalenza" in v["orientamento"] for v in q)
 
 
 def test_campione_pubblico_impiego_lavoro_locazioni():

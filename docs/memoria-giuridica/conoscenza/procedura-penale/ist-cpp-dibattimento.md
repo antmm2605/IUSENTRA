@@ -1,7 +1,7 @@
 # Dibattimento
 
-- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 559 c.p.p., art. 560 c.p.p., art. 561 c.p.p., art. 562 c.p.p..
 
@@ -36,12 +36,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Escluso, in base alla documentazione prodotta, che il bene fosse sottoposto a pignoramento, viene meno anche la questione relativa alla nomina di custode che, ai sensi dell’art. 559 cod. proc. pen., sarebbe titolare del potere/dovere di provvedere alle opere necessarie alla gestione dell’immobile. — _Corte di Cassazione — penale, sez. 1, n. 7651/2026_ (passaggio letto nel testo integrale della pronuncia)
-- /1963 avverso la sentenza del 26/02/2025 della CORTE APPELLO di MILANOudita la relazione svolta dal Consigliere OMBRETTA DI GIOVINE; RITENUTO IN FATTO E CONSIDERATO IN DIRITTO Visti gli atti, la sentenza impugnata; esaminato il ricorso di Claudia Tavaglione, che ha proposto ricorso avverso la sentenza pronunciata dalla Corte d'appello di Milano ex art. 559 cod. proc. pen. deducendo, con un unico motivo, violazione di legge carenza di motivazione sul giudizio di colpevolezza; considerato che è ammissibile il ricorso in cassazione avverso la sentenza emessa ex art. — _Corte di Cassazione — penale, sez. 7, n. 38344/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 560 e 562, comma 2, del codice di procedura penale, promosso con ordinanza emessa il 19 maggio 1998 dal pretore di Treviso, sezione distaccata di Vittorio Veneto, nei procedimenti penali riuniti a carico di M. — _Corte costituzionale, n. 118/2000_ (passaggio letto nel testo integrale della pronuncia)
-- La preclusione temporale posta dall'art. 560 cod. proc. pen. all'instaurazione del giudizio abbreviato - osserva l'Avvocatura - dipende dalla peculiarità di questo, che consiste nella utilizzabilità degli atti di indagine già compiuti e nella riduzione di un terzo di pena quale corrispettivo della rinuncia alla formazione della prova in dibattimento. — _Corte costituzionale, n. 265/1994_ (passaggio letto nel testo integrale della pronuncia)
 - 438 e 440 del codice di procedura penale, col giudizio abbreviato il processo è definito all'udienza preliminare - nel procedimento pretorile, all'udienza prevista dall'art. 561 cod. proc. pen. -, sulla base della richiesta dell'imputato e con il consenso del pubblico ministero, qualora il giudice ritenga possibile definire il giudizio "allo stato degli atti". — _Corte costituzionale, n. 155/1996_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 561, commi 1 e 2, del codice di procedura penale, promosso con ordinanza emessa il 9 dicembre 1992 dal giudice per le indagini preliminari presso la Pretura di Imperia nel procedimento penale a carico di Abbo Dino ed altro, iscritta al n. — _Corte costituzionale, n. 305/1994_ (passaggio letto nel testo integrale della pronuncia)
+- 1993; Udito nella camera di consiglio del 25 gennaio 1994 il Giudice relatore Vincenzo Caianiello; Ritenuto che nel corso di un giudizio penale, nel quale l'imputato aveva richiesto il giudizio abbreviato, entro il previsto termine di quindici giorni dalla notifica del decreto di citazione, e si era quindi svolta l'udienza per il detto giudizio ex art. 561 del codice di procedura penale, ma il giudice per le indagini preliminari aveva ritenuto di non poter decidere allo stato degli atti disponendo pertanto la trasformazione del rito ai sensi dell'art. — _Corte costituzionale, n. 101/1994_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -49,6 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 7651/2026, Corte di Cassazione — penale, sez. 7, n. 38344/2025, Corte costituzionale, n. 118/2000, Corte costituzionale, n. 265/1994, Corte costituzionale, n. 101/1994, Corte costituzionale, n. 353/1990.
 
 ## Fonti con versione
 - art. 559 c.p.p. (Dibattimento) — testo vigente, aggiornamento archivio n.d., versione `12965466a1af9752` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art559
@@ -63,12 +61,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
 - art. 568 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `72d3484b28515b94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art568
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- Corte di Cassazione — penale, sez. 1, n. 7651/2026 (testo integrale) — versione `1f959f289ec4f04c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026107651S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 38344/2025 (testo integrale) — versione `69fc6d9c23f0419f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025738344O&rows=1&wt=json
-- Corte costituzionale, n. 118/2000 (testo integrale) — versione `cc1:34dbf89a3574` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/118
-- Corte costituzionale, n. 265/1994 (testo integrale) — versione `cc1:dd82c0f8750d` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/265
 - Corte costituzionale, n. 155/1996 (testo integrale) — versione `cc1:6dac732754a7` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/155
 - Corte costituzionale, n. 305/1994 (testo integrale) — versione `cc1:f889f69a696f` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/305
+- Corte costituzionale, n. 101/1994 (testo integrale) — versione `cc1:68063308f4a6` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/101
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|101/1994, pronuncia:Corte costituzionale|118/2000, pronuncia:Corte costituzionale|265/1994, pronuncia:Corte di Cassazione — penale|38344/2025, pronuncia:Corte di Cassazione — penale|7651/2026

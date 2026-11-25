@@ -1,7 +1,7 @@
 # Recesso del conduttore per gravi motivi
 
-- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comunicazione di recesso con preavviso di sei mesi (per gravi motivi o se previsto dal contratto).
 
@@ -45,15 +45,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Il contratto proseguì regolarmente,finché Sinergia, con raccomandata del 5.10.2022, comunicò di voler esercitareil diritto di recesso dal predetto contratto di locazione ai sensi dell’art. 27, comma8, della legge n. 392/1978, a far data dal 6.4.2023. — _Corte di Cassazione — civile, sez. 3, n. 25718/2026_ (passaggio letto nel testo integrale della pronuncia)
 - to, che consentiva allocatore di recedere alla prima scadenza.La decisione così adottata, infatti, è del tutto conforme alla giurisprudenza diquesta Corte e il mezzo non offre argomenti idonei a diversamente opinare.Risulta infatti evidente che la ridetta clausola – di portata chiaramentederogatoria rispetto alla disciplina vincolistica di cui all’art. 27 della legge n.392/1978 – sia stata correttamente considerata nulla dal giudice d’appello a N. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
 - vate da Accademia/Castello e da BNPriguardanti: a) l'incompetenza arbitrale per non essere contenuta laclausola arbitrale nell'atto di transazione, b) l'improcedibilità, per mancatoesperimento del procedimento di mediazione, sollevata da BNP in relazionealla domanda svolta da K-Flex s.p.a., in via subordinata, riguardantel'esercizio del recesso ex art. 27 della legge n. 392/1978; ii) quanto almerito, invece: a) riconobbe l'inadempimento tanto di BNP quanto diAccademia/Castello ma, non ritenendolo grave, non accolse la domanda di risoluzione del contratto formulata da K-Flex s.p.a., limitandosi aric — _Corte di Cassazione — civile, sez. 1, n. 25448/2026_ (passaggio letto nel testo integrale della pronuncia)
-- t'ultimo, con citazione notificata il 7 ottobre 1985, conveniva i medesimi Andreis dinanzi al Tribunale di Verona, chiedendo che "venisse dichiarata la sussistenza di un contratto di locazione di immobile ad uso non abitativo, precisamente alberghiero, con conseguente diritto a continuare nella detenzione dello stesso fino alle scadenze di cui all'art. 27 della legge n. 392 del 1978". — _Corte costituzionale, n. 294/1994_ (passaggio letto nel testo integrale della pronuncia)
-- A parere del giudice a quo la norma denunziata, che rappresenta oltretutto un novum rispetto alla previgente legislazione, sarebbe irragionevolmente discriminatoria poiché indubbiamente anche i soggetti esclusi da detto beneficio incontrano, nel reperimento di altra sistemazione, le medesime difficoltà dei conduttori di cui all'art. 27 della legge n. 392 del 1978. — _Corte costituzionale, n. 562/1989_ (passaggio letto nel testo integrale della pronuncia)
-- o la sua esigenza di destinare l'immobile ad uso abitativopersonale; 5) il conduttore aveva rilasciato l'immobile nel gennaio 2011 esostenuto spese di trasloco per 400,00 euro; 6) la locatrice non aveva peròdestinato l'immobile all'uso comunicato; 7) l'attore aveva, pertanto, dirittoal risarcimento del danno, per recesso illegittimo, ai sensi dell'art. 3, comma5, della legge n. 431/1998, peraltro inutilmente già richiesto alla locatrice.Maria Natalia Ronca si oppose alla domanda proposta nei suoi confronti.Con sentenza del 17 dicembre 2014, il Tribunale adito rigettò la domandaritenendo che, sulla scorta del contratto scritto, questo era da inquadrare«non nello schema ordinario delle locazioni ad uso abitativo di cui all'art. — _Corte di Cassazione — civile, sez. 3, n. 10834/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In forza del rinnovo automatico per ulteriori 4 anni, previstodall’art. 3 del contratto e dall’art. 2 Legge 431/1998, la disdetta ha prodottoeffetti solo dal mese di febbraio dell’anno 2016, e da questa data gliappellanti erano tenuti a rilasciare l’immobile.”Orbene, la motivazione della Corte si fonda sulla interpretazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 10800/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ionata nella dichiarazione di riscatto, sia stata considerata comunque utilmente resa nota nel corso del processo, a decadenza maturata da oltre un anno, senza invece considerare che il titolo legale della prelazione (cioè l'invio della disdetta alla prima scadenza quadriennale, finalizzato al dichiarato scopo di vendere il bene libero, di cui all'art. 3, lett. g, della legge n. 431/1998), sarebbe stato portato a conoscenza delle parti tardivamente, e senza considerare che non si poteva fare riferimento alla richiesta di riscatto contenuta nell’atto di citazione, in quanto non specifica e non completa. — _Corte di Cassazione — civile, sez. 3, n. 2282/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «loc_recesso_conduttore»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 3, n. 10834/2026.
 
 ## Fonti con versione
 - art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
@@ -62,12 +62,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 25718/2026 (testo integrale) — versione `7d4a555e2ea29d07` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325718O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25727/2026 (testo integrale) — versione `b9ee8da77c469255` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325727O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25448/2026 (testo integrale) — versione `ec1b13f490ef3e00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125448O&rows=1&wt=json
-- Corte costituzionale, n. 294/1994 (testo integrale) — versione `cc1:66d97149e226` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/294
-- Corte costituzionale, n. 562/1989 (testo integrale) — versione `cc1:0da8e97ea3de` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/562
-- Corte di Cassazione — civile, sez. 3, n. 10834/2026 (testo integrale) — versione `8de3f382dfd55577` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310834O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 10800/2026 (testo integrale) — versione `924016ab8d1867cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310800O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 2282/2026 (testo integrale) — versione `cfef9353c220d65e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302282O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis, pronuncia:Corte di Cassazione — civile|10834/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte costituzionale|562/1989
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte costituzionale|294/1994, pronuncia:Corte di Cassazione — civile|10834/2026

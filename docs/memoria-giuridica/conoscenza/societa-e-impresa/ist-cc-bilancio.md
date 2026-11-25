@@ -1,6 +1,6 @@
 # Bilancio
 
-- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2423 c.c., art. 2423-bis c.c., art. 2423-ter c.c., art. 2424 c.c..
@@ -54,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - in relazioneall’art. 2423 c.c., all’art. — _Corte di Cassazione — civile, sez. L, n. 26014/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 14 DPR600/73, l’art. 2423 bis c.c., il principio contabile OIC29 e l’art.R.G. — _Corte di Cassazione — civile, sez. 5, n. 16865/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pravvenienza passiva e non di una perdita su crediti, non ha rilevanza ai fini dellacompetenza il momento in cui ricorrano gli elementi certi e precisi aifini della deducibilità ma unicamente il dato di bilancio, prevedendol’art. 2423-bis c.c. che nella redazione del bilancio si deve tener contodelle perdite di competenza dell’esercizio, anche se conosciute dopo lachiusura di questo. — _Corte di Cassazione — civile, sez. 5, n. 16099/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 917 del 1986 e dell’art. 2423-ter c.c.4.1. — _Corte di Cassazione — civile, sez. 5, n. 18653/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ciò dimostra che l’attività ha avuto una breve durata (da gennaioa settembre 2017) e che dopo pochi mesi versava già in stato di insolvenza.A norma dell’art. 2424 c.c., il patrimonio netto è formato dal capitale sociale,dalle riserve, dagli utili o perdite portate a nuovo e dagli utili o perditadell’esercizio. — _Corte di Cassazione — civile, sez. 1, n. 28005/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 18653/2026, Corte di Cassazione — civile, sez. 1, n. 28502/2026, Corte di Cassazione — civile, sez. 5, n. 22520/2026, Corte di Cassazione — civile, sez. 5, n. 26676/2026, Corte di Cassazione — civile, sez. 1, n. 22390/2026, Corte di Cassazione — civile, sez. 5, n. 18954/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 26293/2026, Corte costituzionale, n. 328/2005.
 
 ## Fonti con versione
@@ -99,7 +100,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. L, n. 26014/2026 (testo integrale) — versione `9286ffcf3bcde344` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26014O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 16865/2026 (testo integrale) — versione `2f21d59e4cd4643a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516865O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 16099/2026 (testo integrale) — versione `20249374eed1307f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516099O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 18653/2026 (testo integrale) — versione `3bc466bee2f16d19` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518653O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28005/2026 (testo integrale) — versione `1ff0a86f338afb77` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128005O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|28005/2026, pronuncia:Corte di Cassazione — civile|3651/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|18653/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|3651/2026

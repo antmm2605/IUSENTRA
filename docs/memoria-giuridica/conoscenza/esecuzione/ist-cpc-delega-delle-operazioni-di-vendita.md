@@ -1,6 +1,6 @@
 # Delega delle operazioni di vendita
 
-- ID: `ist-cpc-delega-delle-operazioni-di-vendita` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-delega-delle-operazioni-di-vendita` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 591-bis c.p.c., art. 591-ter c.p.c..
@@ -59,6 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 43/2022.
 
 ## Fonti con versione
 - art. 591-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `7ed0daecff003bd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art591bis!vig=2022-10-17
@@ -76,3 +77,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

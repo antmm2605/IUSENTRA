@@ -1,7 +1,7 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 11 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 13 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
 
@@ -54,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Paglione propose opposizione ex art. 645 c.p.c., previachiamata in causa delle altre banche finanziatrici e delle società debitrici,lamentando il pregiudizio derivante dal PAR (alla luce di - a suo dire -estenuanti trattative pluriennali esitate nell’accettazione di unfinanziamento ben inferiore a quanto necessario per il ripianamento deidebiti, con successivo fallimento delle società del grupp — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 218 (Modifica dell'articolo 645 e interpretazione autentica dell'articolo 165 del codice di procedura civile in materia di opposizione al decreto ingiuntivo), promosso dal Tribunale ordinario di Benevento nel procedimento vertente tra Pennino Costruzioni s.r.l. — _Corte costituzionale, n. 92/2014_ (passaggio letto nel testo integrale della pronuncia)
 - 218 (Modifica dell'articolo 645 e interpretazione autentica dell'articolo 165 del codice di procedura civile in materia di opposizione a decreto ingiuntivo). — _Corte costituzionale, n. 131/2013_ (passaggio letto nel testo integrale della pronuncia)
-- osizione a decreto ingiuntivo i termini di costituzione dell'opponente e dell'opposto sono automaticamente ridotti alla metà in caso di effettiva assegnazione all'opposto di un termine a comparire inferiore a quello legale, ma si precisa pure che tale effetto automatico è conseguenza del solo fatto che l'opposizione sia stata proposta, in quanto l'art. 645 cod. proc. civ. prevede che, in ogni caso di opposizione, i termini a comparire siano ridotti a metà; che, pertanto, il rimettente dubita della legittimità costituzionale degli artt. — _Corte costituzionale, n. 35/2013_ (passaggio letto nel testo integrale della pronuncia)
+- proposta con atto di citazioneè comunque da reputare utilmente esperita qualora la citazione siastata notificata entro il termine di quaranta giorni, di cui all’art. 641cod. proc. civ., decorrente da quello della notificazione delprovvedimento monitorio opposto. Ciò posto, la Corte di merito ha dichiarato inammissibili entrambele opposizioni proposte da Giorgio Malavasi, per un verso giudicandoletardive — _Corte di Cassazione — civile, sez. 3, n. 29281/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «opposizione_decreto_ingiuntivo»
@@ -65,7 +65,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- art. 641 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 303/1986); il testo va letto con le pronunce della Corte.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 35/2013, Corte di Cassazione — civile, sez. 1, n. 22847/2026, Corte costituzionale, n. 220/2016, Corte costituzionale, n. 242/2013, Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte costituzionale, n. 266/2019.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -91,7 +92,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
 - Corte costituzionale, n. 92/2014 (testo integrale) — versione `cc1:9ae8d0a440ad` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/92
 - Corte costituzionale, n. 131/2013 (testo integrale) — versione `cc1:09f47ed257d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/131
-- Corte costituzionale, n. 35/2013 (testo integrale) — versione `cc1:4727c274abbd` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/35
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -105,3 +105,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|35/2013
+- r13 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

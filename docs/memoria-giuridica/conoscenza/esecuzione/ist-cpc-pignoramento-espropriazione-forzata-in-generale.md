@@ -1,6 +1,6 @@
 # Pignoramento (espropriazione forzata in generale)
 
-- ID: `ist-cpc-pignoramento-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-pignoramento-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 491 c.p.c., art. 492 c.p.c., art. 492-bis c.p.c., art. 493 c.p.c..
@@ -49,12 +49,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e dell’art.491 c.p.c. (art. — _Corte di Cassazione — civile, sez. 5, n. 23195/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 484 c.p.c.) ed il difensoredell’imputato valuta poi se sussistono questioni preliminari da sollevare ediscutere (art. 491 c.p.c.), prima dell’apertura del dibattimento.2.3. — _Corte di Cassazione — civile, sez. 2, n. 16946/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2943, comma 1, c.c., laprescrizione è interrotta, tra l'altro, dalla notificazione dell'atto conil quale si inizia un giudizio, anche esecutivo; ed è altrettanto notoche, ai sensi dell'art. 491 c.p.c., il processo esecutivo ha inizio colpignoramento, e che la notifica del precetto - atto prodromicoall'esecuzione forzata, ma non atto dell'esecuzione forzata in sensoproprio - ha efficacia interruttiva istantanea ma non permanente,ex art. — _Corte di Cassazione — civile, sez. L, n. 15507/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La procedura esecutiva inizia con il pignoramento (art. 491 del codice di procedura civile) e quindi la disposizione censurata, laddove prevede che «[è] inefficace ogni procedura esecutiva», non può che riferirsi innanzi tutto al pignoramento e anzi essa fa espressamente riferimento al pignoramento immobiliare, eseguito ai sensi dell'art. — _Corte costituzionale, n. 87/2022_ (passaggio letto nel testo integrale della pronuncia)
 - 83 del 2015, secondo cui «[l]e disposizioni di cui agli articoli 12 e 13, comma 1, lettere d), l), m), n), si applicano esclusivamente alle procedure esecutive iniziate successivamente alla data di entrata in vigore del presente decreto»; e poiché, in base all'art. 491 cod. proc. civ., l'espropriazione forzata «si inizia col pignoramento», e, nel caso di specie, il pignoramento era stato notificato all'istituto di credito il 9 dicembre 2014 e al debitore il successivo 23 dicembre, il processo esecutivo di cui si tratta risulterebbe instaurato antecedentemente al 27 giugno 2015, data di entrata in vigore del d.l. — _Corte costituzionale, n. 12/2019_ (passaggio letto nel testo integrale della pronuncia)
-- to precisato, contro la censura sub a) del secondo gruppo, che, per concorde opinione della dottrina e della giurisprudenza, l'atto, impropriamente definito dal legislatore come sequestro, non è misura cautelare che renda necessario un giudizio di convalida ma ha, invece, natura di atto di esecuzione equiparabile al pignoramento che, ai sensi dell'art. 491 c.p.c., segna normalmente l'inizio dell'espropriazione. — _Corte costituzionale, n. 37/1973_ (passaggio letto nel testo integrale della pronuncia)
+- E’ stato anche precisato che intale forma speciale di espropriazione “l'avviso ad eleggeredomicilio o dichiarare la residenza nonché l'avvertimento dellafacoltà e dei termini per proporre istanza di conversione(previsti, rispettivamente, al secondo e terzo comma dell'art.492 c.p.c.) sono incompatibili con l'ordine di pagamento direttodi cui all'art. — _Corte di Cassazione — civile, sez. L, n. 25217/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Agli effetti penali, non può esservi dubbio che sin dal momento in cui il debitore abbia ricevuto l'ingiunzione prevista dall'art. 492 cod. proc. civ. da parte dell'ufficiale giudiziario di astenersi dal sottrarre dei beni individuati e di cui abbia la titolarità all'atto del pignoramento, ogni condotta dal medesimo posta in essere, per disperdere i predetti beni e per sottrarli alla procedura espropriativa, possa integrare il reato previsto dal comma quinto dell'art. — _Corte di Cassazione — penale, sez. 6, n. 25015/2026_ (passaggio letto nel testo integrale della pronuncia)
+- inanza, con la quale, eseguito pignoramentDoat a pubblicazione 07/08/2026presso terzi per crediti di lavoro, erano state assegnate lesomme pignorate per crediti di lavoro e liquidate le spese dilite, ha respinto il ricorso di Edilcassa Veneto con la quale sidenunziava la mancata liquidazione delle spese di lite afferential procedimento attivato ex art. 492 bis c.p.c.Il giudice dell’esecuzione aveva infatti assegnato le sommepignorate e liquidato le spese di lite, non determinandole conriferimento all'attività posta in essere, ex art. — _Corte di Cassazione — civile, sez. L, n. 24518/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 23195/2026, Corte di Cassazione — civile, sez. 2, n. 16946/2026, Corte costituzionale, n. 37/1973, Corte di Cassazione — penale, sez. 6, n. 38511/2026, Corte di Cassazione — civile, sez. 2, n. 19294/2026, Corte di Cassazione — civile, sez. 1, n. 5442/2024.
 
 ## Fonti con versione
 - art. 491 c.p.c. (Inizio dell'espropriazione) — testo vigente, aggiornamento archivio n.d., versione `864ac55402f605e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art491
@@ -74,13 +75,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 495 c.p.c. (Conversione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `b048810e0228782b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art495
 - art. 496 c.p.c. (Riduzione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `06ffd311fcfded82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art496
 - art. 497 c.p.c. (Cessazione dell'efficacia del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0243d50b16d61f1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art497
-- Corte di Cassazione — civile, sez. 5, n. 23195/2026 (testo integrale) — versione `6fabce97bb234df4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026523195O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16946/2026 (testo integrale) — versione `7b58e49edb363e7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216946O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 15507/2026 (testo integrale) — versione `af76607a8a396654` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L15507O&rows=1&wt=json
 - Corte costituzionale, n. 87/2022 (testo integrale) — versione `cc1:2bb00af69685` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/87
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
-- Corte costituzionale, n. 37/1973 (testo integrale) — versione `cc1:6720354c0846` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/37
+- Corte di Cassazione — civile, sez. L, n. 25217/2026 (testo integrale) — versione `b007eb3a21dbe29d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25217O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 25015/2026 (testo integrale) — versione `a0be43d9924e0922` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026625015S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 24518/2026 (testo integrale) — versione `c0ba528f61df423b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24518O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24518/2026, pronuncia:Corte di Cassazione — civile|25217/2026, pronuncia:Corte di Cassazione — penale|25015/2026, pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — civile|16946/2026, pronuncia:Corte di Cassazione — civile|23195/2026
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

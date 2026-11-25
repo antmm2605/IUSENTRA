@@ -1,7 +1,7 @@
 # Compensazione
 
-- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1241 c.c., art. 1242 c.c., art. 1243 c.c., art. 1244 c.c..
 
@@ -43,11 +43,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - ianticipazione ed il mandato all’incasso con patto dicompensazione previsto all’interno del contratto di contocorrente, comporta, in definitiva, che, in tale ipotesi, i rispettividebiti e crediti delle parti traggono origine da un unico rapportonegoziale, con la conseguenza che trova applicazione non lacompensazione in senso stretto prevista dagli artt. 1241 c.c. e56 l.fall. — _Corte di Cassazione — civile, sez. 1, n. 28278/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto all’affermazione di responsabilità del ricorrente per il delitto dibancarotta fraudolenta patrimoniale ascrittogli al capo A1) della rubrica, va postoin evidenza che l’art. 1241 cod. civ. stabilisce che «Quando due persone sonoobbligate l'una verso l'altra, i due debiti si estinguono per le quantitàcorrispondenti». — _Corte di Cassazione — penale, sez. 5, n. 37969/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1, legge fall., dell'art. 1241 cod.civ. e degli artt. — _Corte di Cassazione — penale, sez. 5, n. 36674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- d), 155 e 172, comma 3, del Codice della crisi d'impresa edell'insolvenza e dell'art. 1242 cod. civ.; l'erronea applicazione della disciplina sulconcorso dell'extraneus nella bancarotta prefallimentare per distrazione e il viziodi motivazione.2.4. — _Corte di Cassazione — penale, sez. 5, n. 37199/2026_ (passaggio letto nel testo integrale della pronuncia)
 - o all’eccezione di compensazione ex art.1242 c.c.), ovvero quando la parte faccia valere un diritto potestativodi impugnativa o di risoluzione che altera il titolo. — _Corte di Cassazione — civile, sez. 3, n. 26698/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Risultato che, evidentemente, il legislatore non ha inteso perseguire - come invece auspicato da più parti - per rispetto del generale principio sancito nell'art. 1242 cod. civ. La differenza di trattamento fra crediti scaduti prima del fallimento e crediti non ancora scaduti trova plausibile spiegazione nel fatto che solo con riguardo ai primi l'effetto estintivo proprio della compensazione (la quale si produce, ai sensi del citato art. — _Corte costituzionale, n. 431/2000_ (passaggio letto nel testo integrale della pronuncia)
+- civ., nonché delle norme basilari e, specificamente, dell’art. 1244 cod. civ., nonché degli usi e delle consuetudini riguardanti i pagamenti, le dilazioni e gli acconti, specialmente rispetto ai professionisti, in relazione agli artt. — _Corte di Cassazione — civile, sez. 2, n. 25430/2025_ (passaggio letto nel testo integrale della pronuncia)
+- he icontrapposti debiti e crediti scaturiscano dal medesimo titolo postulerebbeimplicitamente l'esigenza che le obbligazioni, per essere compensabili, sitrovino in relazione di corrispettività, ma tale evenienza è disarmonica conla previsione che la compensazione (in qualunque forma) si verificaqualunque sia il titolo dell'uno o dell'altro debito (art. 1246 c.c., comma 1);che la questione della impignorabilità del credito degli operatori agricoli aicontributi PAC (ai sensi del d.l. — _Corte di Cassazione — civile, sez. 2, n. 20874/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +54,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 37969/2026, Corte di Cassazione — penale, sez. 5, n. 36674/2026, Corte di Cassazione — penale, sez. 5, n. 37199/2026, Corte di Cassazione — civile, sez. 2, n. 29183/2026, Corte di Cassazione — civile, sez. 1, n. 28847/2026, Corte costituzionale, n. 259/2006.
 
 ## Fonti con versione
 - art. 1241 c.c. (Estinzione per compensazione) — testo vigente, aggiornamento archivio n.d., versione `05221c624d132412` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1241
@@ -76,11 +76,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 55/1973 (testo integrale) — versione `cc1:e73e2cac9560` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/55
 - Corte di Cassazione — civile, sez. 1, n. 28278/2026 (testo integrale) — versione `502b2924866a4807` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128278O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 37969/2026 (testo integrale) — versione `615093bda93d0967` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537969S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 36674/2026 (testo integrale) — versione `c850e91e72b2ed05` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536674S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 37199/2026 (testo integrale) — versione `cf2435cf3dd95519` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537199S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 26698/2026 (testo integrale) — versione `fd511bef3b3161c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326698O&rows=1&wt=json
 - Corte costituzionale, n. 431/2000 (testo integrale) — versione `cc1:c581924763b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/431
+- Corte di Cassazione — civile, sez. 2, n. 25430/2025 (testo integrale) — versione `4da92a9bc4c7e699` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025225430O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 20874/2026 (testo integrale) — versione `89a90675539f2088` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220874S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20874/2026, pronuncia:Corte di Cassazione — civile|25430/2025, pronuncia:Corte di Cassazione — penale|36674/2026, pronuncia:Corte di Cassazione — penale|37199/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37969/2026

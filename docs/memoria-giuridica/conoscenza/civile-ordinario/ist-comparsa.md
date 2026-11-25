@@ -1,6 +1,6 @@
 # Comparsa di costituzione e risposta
 
-- ID: `ist-comparsa` · materia: civile ordinario · revisione 7 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-comparsa` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 166 c.p.c., art. 167 c.p.c., art. 171-ter c.p.c..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - civ., in quanto finalizzata al perseguimento di esigenze di certezza essenziali, in presenza di termini stabiliti a pena di decadenza (art. 167 cod. proc. civ.), per assicurare il carattere effettivo del diritto di difesa; che la Corte ha, altresì, negato ogni contrasto con l'art. — _Corte costituzionale, n. 174/2013_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ni specie di competenza — anche territoriale inderogabile -, è onere del convenuto stesso eccepirel'incompetenza, a pena di decadenza, nella comparsa di costituzionetempestivamente depositata, cioè nel termine di cui all'art. 166 c.p.c.,cosicché qualora il convenuto abbia sollevato un'eccezione di incompetenzaterritoriale inderogabile nella comparsa di risposta depositata direttamenteall'udienza di prima comparizione ai sensi dell'art. — _Corte di Cassazione — civile, sez. 1, n. 28023/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 166 del codice di procedura civile promosso dal Tribunale ordinario di Tivoli nel procedimento vertente tra R.A. — _Corte costituzionale, n. 174/2013_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 166 del codice di procedura civile promosso dal Tribunale di Pisa – sezione distaccata di Pontedera – nel procedimento vertente tra Colangelo Giuseppe e Colangelo Salvatore, con ordinanza del 21 marzo 2008, iscritta al n. — _Corte costituzionale, n. 134/2009_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 166 codice di procedura civile, promosso con ordinanza del 1° ottobre 2004 dal Tribunale di Milano, in composizione monocratica, nel procedimento civile vertente tra M.P. — _Corte costituzionale, n. 57/2006_ (passaggio letto nel testo integrale della pronuncia)
-- , quando l'attoreallega in modo puntuale e dettagliato i fatti costitutivi della propriapretesa, il convenuto ha l'onere di prendere posizione in modochiaro e specifico su ciascuna di tali allegazioni; la contestazionegenerica e onnicomprensiva – mediante formule quali «si contestatutto quanto dedotto ex adverso» – non soddisfa l'onere impostodall'art. 167 c.p.c. e produce l'effetto della relevatio ab onereprobandi a favore dell'attore, dovendosi i fatti non specificamentecontestati ritenere ammessi senza necessità di prova (Cass., Sez.3, Sentenza n. — _Corte di Cassazione — civile, sez. 2, n. 29526/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ffermi erede in forza della scheda, non puòessere veicolata mediante mero disconoscimento o semplicerichiesta di rigetto della domanda attorea ovvero con una solaeccezione, ma deve assumere la forma di una domanda diaccertamento negativo della provenienza della scrittura, daproporre, per il convenuto, in via riconvenzionale e nei termini dicui all’art. 167 c.p.c.».3. — _Corte di Cassazione — civile, sez. 2, n. 29577/2026_ (passaggio letto nel testo integrale della pronuncia)
+- atadalle parti, dato che solo in tali casi c'é l'esigenza del giudice di stimolare ilcontraddittorio delle parti sulla questione dell'incompetenza; se invece,come nella specie, l'incompetenza é stata eccepita da una delle parti,l'altra é tenuta a prendere posizione sul punto nei propri scritti difensiviutilizzando i termini concessi dal giudice ex art. 171 ter c.p.c., senzanecessità di rilievo da parte del medesimo dell'eccezione.Nel giudizio di opposizione a decreto ingiuntivo, in cui per la particolarestruttura a contraddittorio differito del procedimento, é il creditore cheagisce in monitorio che con la sua scelta individua anche il giudicefunzionalmente competente per l'opposizione, e l'opponente, formalme — _Corte di Cassazione — civile, sez. 2, n. 25839/2026_ (passaggio letto nel testo integrale della pronuncia)
+- del 13 marzo 2025, il giudice hasottoposto alle parti la questione, rilevabile d’ufficio, dell’incompetenza pervalore e ha assegnato i termini di cui all’art. 171-ter c.p.c., differendol’udienza al 6 novembre 2025.Disposta la sostituzione di detta udienza con lo scambio di note scritte exart. — _Corte di Cassazione — civile, sez. 2, n. 25841/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il Tribunale di Verona puntualizza, inoltre, che questo provvedimento deve essere emanato obbligatoriamente, come suggerisce tanto l'uso dell'indicativo nella disposizione, quanto la circostanza che, in mancanza, le parti rischierebbero di compiere un'attività processuale inutile nelle memorie depositate prima dell'udienza, ai sensi dell'art. 171-ter cod. proc. civ., qualora fossero solo dopo disposti adempimenti preliminari funzionali a una corretta realizzazione del principio del contraddittorio. — _Corte costituzionale, n. 96/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «comparsa_risposta»
@@ -56,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte di Cassazione — civile, sez. 2, n. 29526/2026, Corte di Cassazione — civile, sez. 2, n. 29577/2026, Corte costituzionale, n. 97/2017, Corte costituzionale, n. 146/2025, Corte costituzionale, n. 67/2023.
 
 ## Fonti con versione
 - art. 166 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d63b69086fa614a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art166!vig=2022-10-17
@@ -71,11 +72,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte costituzionale, n. 174/2013 (testo integrale) — versione `cc1:a0b78ba97cb1` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/174
-- Corte di Cassazione — civile, sez. 1, n. 28023/2026 (testo integrale) — versione `41bb68a29ef32843` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128023O&rows=1&wt=json
 - Corte costituzionale, n. 134/2009 (testo integrale) — versione `cc1:b3a201dd08ba` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/134
 - Corte costituzionale, n. 57/2006 (testo integrale) — versione `cc1:f5d237557e83` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/57
-- Corte di Cassazione — civile, sez. 2, n. 29526/2026 (testo integrale) — versione `943bb8e43c6a3fee` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229526O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29577/2026 (testo integrale) — versione `40aaf6d37fe27b79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229577S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 25839/2026 (testo integrale) — versione `130bd59847e98a3a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225839O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 25841/2026 (testo integrale) — versione `27c7723e85364612` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225841O&rows=1&wt=json
+- Corte costituzionale, n. 96/2024 (testo integrale) — versione `cc1:03e12edce9ff` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/96
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +86,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25839/2026, pronuncia:Corte di Cassazione — civile|25841/2026, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|29526/2026, pronuncia:Corte di Cassazione — civile|29577/2026

@@ -1,7 +1,7 @@
 # Impugnazione della delibera condominiale (art. 1137)
 
-- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1137 c.c., art. 71-quater disp. att. c.c., art. 5 d.lgs. 28/2010.
 
@@ -45,12 +45,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il Tribunale di Torino, nellacontumacia del convenuto Condominio, aveva accolto l’impugnazioneex art. 1137 c.c. avanzata dalla condomina Imasaf S.p.a. — _Corte di Cassazione — civile, sez. 2, n. 28134/2026_ (passaggio letto nel testo integrale della pronuncia)
 - - Dall’approvazione del rendiconto annuale dell’amministratore,pertanto, per effetto della vincolatività tipica dell’atto collegialestabilita dal primo comma dell’art. 1137 c.c., discende l’insorgenza, equindi anche la prova, dell’obbligazione in base alla quale ciascunodei condomini è tenuto a contribuire alle spese ordinarie per laconservazione e la manutenzione delle parti comuni dell'edificio o perla prestazione dei servizi nell’interesse comune (Cass. — _Corte di Cassazione — civile, sez. 2, n. 28135/2026_ (passaggio letto nel testo integrale della pronuncia)
 - - La causa ha ad oggetto l’impugnazione ex art. 1137 c.c. propostadinanzi al Tribunale di Milano dai condomini Anna Adele Appiotti eCarlo Polimene (comproprietari in regime di multiproprietà e/o diproprietà turnaria di un appartamento compreso nel complessocondominiale Portorotondo Gardens) avverso una deliberadell’assemblea del 14 novembre 2010 con la quale erano statiapprovati i rendiconti e i relativi — _Corte di Cassazione — civile, sez. 2, n. 28136/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale, degli articoli 1137, 1334 e 1335 del codice civile promosso dal Giudice istruttore del Tribunale ordinario di Catania, nel procedimento vertente tra D.S.G. — _Corte costituzionale, n. 52/2014_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice rimettente ricorda che la Corte costituzionale ha già affermato (esaminando il termine di decadenza stabilito dall'art. 1137 del codice civile per l'impugnazione delle delibere dell'assemblea dei condomini) che la sospensione dei termini nel periodo feriale, disciplinata dall'art. — _Corte costituzionale, n. 268/1993_ (passaggio letto nel testo integrale della pronuncia)
 - 742 ("Sospensione dei termini processuali nel periodo feriale"), nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di 30 giorni, di cui all'ultimo comma dell'art. 1137 del codice civile, in tema di impugnazione delle delibere dell'assemblea condominiale. — _Corte costituzionale, n. 49/1990_ (passaggio letto nel testo integrale della pronuncia)
+- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «impugnazione_delibera»
@@ -58,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28134/2026, Corte costituzionale, n. 268/1993, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019.
 
 ## Fonti con versione
 - art. 1137 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c5a34de58d8757ce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1137!vig=2022-10-17
@@ -80,12 +80,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 28134/2026 (testo integrale) — versione `7b876f209a3c6f99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228134S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28135/2026 (testo integrale) — versione `ae33f4c650a43414` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228135S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28136/2026 (testo integrale) — versione `96796078334f683d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228136S&rows=1&wt=json
 - Corte costituzionale, n. 52/2014 (testo integrale) — versione `cc1:5bb5ad76c14a` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/52
-- Corte costituzionale, n. 268/1993 (testo integrale) — versione `cc1:98639ad8eadf` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/268
 - Corte costituzionale, n. 49/1990 (testo integrale) — versione `cc1:a05cab50cfee` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/49
+- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -96,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:dlgs28:8
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|268/1993
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026

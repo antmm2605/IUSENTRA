@@ -1,7 +1,7 @@
 # Illeciti commessi dagli amministratori
 
-- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2626 c.c., art. 2627 c.c., art. 2628 c.c., art. 2629 c.c..
 
@@ -44,10 +44,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - s.r.l., configuranti il reato di appropriazione indebita nonché quello di cui all’art. 2626 cod. civ., qualora si ritenga che le disposizioni patrimoniali dissimulassero la restituzione di conferimenti ai soci ovvero di ricettazione. — _Corte di Cassazione — penale, sez. 5, n. 30020/2025_ (passaggio letto nel testo integrale della pronuncia)
-- L’opponente TEDA , con atto di citazione del 2021, contestando la domanda azionata in via monitoria svolgeva tre domande riconvenzionali, in via subordinata tra loro, chiedendo accertarsi: a) l’esistenza di una società di fatto, con la conseguente impossibilità, ex art.2626 c.c., di restituzione ai soci dei conferimenti prima del procedimento di liquidazione; b) l’essere il rapporto tra le parti riconducibile, ove non ricondotto allo schema della società di fatto, ad un contratto di dominio «assoluto esercitato da JC su Teda», con conseguente applicazione dell’art.2497 septies c.c. — _Corte di Cassazione — civile, sez. 1, n. 12602/2025_ (passaggio letto nel testo integrale della pronuncia)
 - ovvero fino al suo scioglimento, in spregio al divieto di restituzione dei conferimenti ai soci di cui all’art. 2626 cod. civ.; (ii) di distribuire dividendi in violazione della disciplina stabilita dall’art. — _Corte di Cassazione — civile, sez. 1, n. 10573/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 6 del ricorso in cassazione): «Ancora non è stato correttamente interpretato ed applicato il disposto dell’art. 2627 c.c., la Corte Tributaria di secondo grado, si è genericamente limitata a dire che “il primo giudice ha illustrato i motivi alla base della decisione sicchè la censura del difetto di motivazione non può essere condivisa”(cfr. — _Corte di Cassazione — civile, sez. 5, n. 3566/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e art. 2627 c.c.). — _Corte costituzionale, n. 205/1983_ (passaggio letto nel testo integrale della pronuncia)
 - 61 del 2002) - ossia l'aggiotaggio societario (art.2628 cod. civ.), l'aggiotaggio finanziario (art. — _Corte di Cassazione — penale, sez. 5, n. 27569/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -56,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12602/2025, Corte di Cassazione — civile, sez. 5, n. 3566/2026, Corte costituzionale, n. 205/1983.
 
 ## Fonti con versione
 - art. 2626 c.c. (Indebita restituzione dei conferimenti) — testo vigente, aggiornamento archivio n.d., versione `f0a0d05ccbb134b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2626
@@ -67,11 +65,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 5, n. 30020/2025 (testo integrale) — versione `e14c321d2c22241b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025530020S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 12602/2025 (testo integrale) — versione `a29db5a429460d49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025112602O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 10573/2025 (testo integrale) — versione `706f6afdbd9aace9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025110573O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 3566/2026 (testo integrale) — versione `09ec11c8dcde228c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026503566S&rows=1&wt=json
-- Corte costituzionale, n. 205/1983 (testo integrale) — versione `cc1:8913653a9573` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/205
 - Corte di Cassazione — penale, sez. 5, n. 27569/2025 (testo integrale) — versione `5ceabff23820d9d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025527569S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|205/1983, pronuncia:Corte di Cassazione — civile|3566/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12602/2025

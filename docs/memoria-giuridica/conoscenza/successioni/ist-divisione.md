@@ -1,6 +1,6 @@
 # Divisione ereditaria (e scioglimento della comunione)
 
-- ID: `ist-divisione` · materia: successioni · revisione 8 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-divisione` · materia: successioni · revisione 10 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e poi citazione per divisione giudiziale nei confronti di tutti i condividenti.
@@ -49,12 +49,11 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- sul giudizio possessorio, èfondato.Con il quarto motivo di appello Nicola Brigandì aveva lamentato che ilgiudice di primo grado aveva applicato schematicamente la disciplinanormativa della divisione ereditaria e dello scioglimento della comunioneereditaria (art. 713 c.c. e ss.), riconoscendo la quota di 1/3 ciascuno ai tregermani Brigandì sui beni ereditari relitti da Gaetano Brigandì, decurtatida quelli venduti alla Polytecna nel 1982, ed attribuendo conguagli indenaro a favore di Pietro Brigandì e di Antonino Brigandì, ed a carico diNicola Brigandì, per la diversa estensione delle porzioni a ciascunoassegnate in — _Corte di Cassazione — civile, sez. 2, n. 26725/2026_ (passaggio letto nel testo integrale della pronuncia)
 - n.25021/2019), aggiungendo altresì che l’applicazione della nullitàanche alle comunioni di origine ereditaria si impone in ragione delfatto che la regolarità edilizia del fabbricato è una condizionedell'azione ex art. 713 c.c., sotto il profilo della "possibilitàgiuridica", non potendo la pronuncia del giudice realizzare uneffetto maggiore e diverso rispetto a quello che è consentito alleparti nell'ambito della loro autonomia negoziale.La sentenza impugnata, sul presupposto del carattere abusivo diun terzo appartamento realizzato al primo piano, ha valutato ladivisibili — _Corte di Cassazione — civile, sez. 2, n. 25955/2026_ (passaggio letto nel testo integrale della pronuncia)
-- otificato il 3.4.2024, Roberto Folgori, in qualità diconiuge superstite della de cuius Mariangela Rossella Barile, convenne ingiudizio, innanzi al Tribunale di Milano, Nunzia Muoio, Irma Serena Barilee Vincenzo Barile, rispettivamente madre e fratelli della defunta, perchiedere lo scioglimento della comunione ereditaria, la divisione giudiziale,ex art. 713 c.c. e art. — _Corte di Cassazione — civile, sez. 2, n. 24842/2026_ (passaggio letto nel testo integrale della pronuncia)
 - in luogo dell’art. 718 c.c., in assenza di alcuna ragione strutturale– non potendosi qualificare il corpo di fabbrica de quo come un villinocielo-terra, indipendente e distaccato dai limitrofi edifici –, funzionale –stante l’insussistenza di parti in comune tra le tre unità immobiliari – oeconomica – giacché un’assegnazione separata dei tre beni non avrebbecomportato conguag — _Corte di Cassazione — civile, sez. 2, n. 26885/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il terzo motivo di ricorso principale, si lamenta la violazione e/ofalsa applicazione degli artt. 718 e 720 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6CEDU in relazione alla violazione degli artt. 718 e 720 c.c. peravere la Corte territoriale omesso di pronunciarsi sui motivi diappello con i quali, ottemperando alla prescrizione di cui all’art.342, n. — _Corte di Cassazione — civile, sez. 2, n. 25955/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 720 e 722 c.c., diretti a sancire, in deroga all'art. 718 c.c., rispettivamente l'indivisibilità dei beni ereditari il cui frazionamento recherebbe pregiudizio alle ragioni della pubblica economia, e quella dei beni dichiarati indivisibili per legge nell'interesse della produzione nazionale). — _Corte costituzionale, n. 103/1985_ (passaggio letto nel testo integrale della pronuncia)
+- e art. 784 c.p.c. e l’accertamento del suo credito, pari adeuro 450.000,00 nei confronti della massa ereditaria della defunta moglie.Nunzia Muoio, Irma Serena Barile e Vincenzo Barile si costituironotardivamente ed eccepirono l’incompetenza per territorio del Tribunale diMilano e l’omessa inclusione nell’asse ereditario della quota dipartecipazione detenuta dalla d — _Corte di Cassazione — civile, sez. 2, n. 24842/2026_ (passaggio letto nel testo integrale della pronuncia)
+- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «suc_divisione»
@@ -63,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 26725/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte costituzionale, n. 5/1957, Corte di Cassazione — civile, sez. 2, n. 25820/2026.
 
 ## Fonti con versione
 - art. 713 c.c. (Facoltà di domandare la divisione) — testo vigente, aggiornamento archivio n.d., versione `ae7e2d500f88de1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art713
@@ -82,11 +82,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 26725/2026 (testo integrale) — versione `2453e8a998f1f152` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226725O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 25955/2026 (testo integrale) — versione `700382a612159a70` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225955S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24842/2026 (testo integrale) — versione `3d337c19591810f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224842O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 26885/2026 (testo integrale) — versione `bd9f143a2ceb3da8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226885O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
+- Corte costituzionale, n. 103/1985 (testo integrale) — versione `cc1:02b5356c4bd6` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/103
+- Corte di Cassazione — civile, sez. 2, n. 24842/2026 (testo integrale) — versione `3d337c19591810f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224842O&rows=1&wt=json
+- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -97,3 +97,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|26725/2026, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassa
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|26725/2026
+- r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

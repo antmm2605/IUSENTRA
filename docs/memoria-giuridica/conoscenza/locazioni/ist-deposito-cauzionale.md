@@ -1,6 +1,6 @@
 # Restituzione del deposito cauzionale e cause di locazione
 
-- ID: `ist-deposito-cauzionale` · materia: locazioni · revisione 9 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-deposito-cauzionale` · materia: locazioni · revisione 11 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1590 c.c., art. 11 l. 392/1978, art. 447-bis c.p.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n.149 del 2022), aisensi del quale, in presenza di una doppia decisione conforme in fatto,il ricorso per cassazione può essere proposto esclusivamente per imotivi di cui ai numeri 1), 2), 3) e 4) del primo comma dell'articolo360;con l’ottavo motivo, la ricorrente censura la sentenza impugnataper violazione e falsa applicazione dell’art. 5 cpv. 2, ultimo periodo,d.lgs n. 28/2010 e dell’art 221 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo denuncia «Nullità della sentenza per violazione dell’art.1, comma 11, 249/1997 in combinato disposto con l’art. 5, comma 1-bis,L.28/2010, in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 29096/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4) e con riferimento all’omesso esame di questionipregiudiziali di rito».1.1 Si assume che né il giudice di prime cure né quello del gravame sisono pronunciati in merito all’eccezione tempestivamente proposta sindall’atto di opposizione e relativa al mancato esperimento dellamediazione di cui all’art.5 d.lgs.28/2010 previsto a pena di improcedibilitàdella domanda introdotta da Unipol.1.2. — _Corte di Cassazione — civile, sez. 3, n. 28205/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 84 e dell'art. 5, comma 4, lettera a), del citato d.lgs. n. 28 del 2010, promossi dal Tribunale ordinario di Verona con ordinanze del 30 gennaio e del 23 febbraio 2018, iscritte, rispettivamente, ai numeri 62 e 98 del registro ordinanze 2018 e pubblicate nella Gazzetta Ufficiale della Repubblica numeri 16 e 27, prima serie speciale, dell'anno 2018. — _Corte costituzionale, n. 97/2019_ (passaggio letto nel testo integrale della pronuncia)
 - - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
-- S.r.l., conduttrice di un immobile di proprietà di Reteristorazione all’interno della stazione ferroviaria di Pescara PortaNuova, adì con ricorso ex art. 447-bis c.p.c. il Tribunale di Pescara,chiedendo pronunciarsi la risoluzione del contratto di locazione pergrave inadempimento della locatrice all’obbligo di mantenerel’immobile in buono stato locativo e la condanna della stessa alrisarcimento dei danni.2. — _Corte di Cassazione — civile, sez. 3, n. 28985/2026_ (passaggio letto nel testo integrale della pronuncia)
+- rito del lavoro), in quanto applicabili (art. 447-bis, primocomma, cod. proc. civ.).in relazione a tali specifiche controversie, infatti, la legge stabilisce«espressamente» (arg. — _Corte di Cassazione — civile, sez. 3, n. 28247/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1.- Nel corso di un giudizio di opposizione a decreto ingiuntivo - proposto «nelle forme ordinarie», con atto di citazione notificato alla controparte, in relazione al quale era stato però disposto il mutamento del rito, per inerenza del credito azionato a rapporto di locazione ricadente (ex art. 447-bis del codice di procedura civile) nell'ambito delle controversie per le quali è prescritto il rito speciale del lavoro (da introdursi con deposito del ricorso in cancelleria ai sensi degli articoli 409 e seguenti dello stesso codice) - l'adito Tribunale ordinario di Verona, in composizione monocratica, chiamato a pronunciarsi sull'eccezione avversaria di tardività dell'opposizion — _Corte costituzionale, n. 45/2018_ (passaggio letto nel testo integrale della pronuncia)
+- 23»; che la questione è sorta nel corso di un giudizio promosso con ricorso ex art. 447-bis del codice di procedura civile, mediante il quale un locatore ha chiesto l'accertamento della validità e dell'efficacia del contratto di locazione immobiliare per uso abitativo concluso verbalmente il 15 luglio 2002, ma non registrato entro il termine di legge, e ha chiesto la condanna del conduttore al pagamento della somma pari alla differenza tra il canone concordato e quell — _Corte costituzionale, n. 135/2016_ (passaggio letto nel testo integrale della pronuncia)
+- Il diritto alla restituzione, infatti, sorge solocome conseguenza della sentenza costitutiva che accoglie la domanda direvoca.L’art. 3 D.L. n. 132/2014, nello stabilire l'obbligo per le domande dipagamento, stabilisce che tale obbligo vale «fuori dei casi previsti [...]dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21935/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «causa_locazione»
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 133/2016, Corte di Cassazione — civile, sez. 3, n. 28985/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -74,12 +75,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29096/2026 (testo integrale) — versione `c2075017fd68bdd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329096O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28205/2026 (testo integrale) — versione `6db84d358aebecae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328205O&rows=1&wt=json
-- Corte costituzionale, n. 97/2019 (testo integrale) — versione `cc1:bb2a0eab2b56` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/97
 - Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
-- Corte di Cassazione — civile, sez. 3, n. 28985/2026 (testo integrale) — versione `e8cd4974c151d4cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328985O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28247/2026 (testo integrale) — versione `c4b908fbb0b25482` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328247O&rows=1&wt=json
+- Corte costituzionale, n. 45/2018 (testo integrale) — versione `cc1:2bc5f6ecb724` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/45
+- Corte costituzionale, n. 135/2016 (testo integrale) — versione `cc1:f93b6ee0b69a` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/135
+- Corte di Cassazione — civile, sez. 3, n. 21935/2026 (testo integrale) — versione `f05c2d6c87ffe234` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321935O&rows=1&wt=json
+- Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -91,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2948
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|135/2016, pronuncia:Corte costituzionale|45/2018, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|28247/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|28985/2026

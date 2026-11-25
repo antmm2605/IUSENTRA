@@ -1,6 +1,6 @@
 # Delitti contro l'economia pubblica
 
-- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 499 c.p., art. 500 c.p., art. 501 c.p., art. 501-bis c.p..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La novella del 1976 ha riscritto l’art. 501 cod. pen. e ha introdotto l’art. — _Corte di Cassazione — penale, sez. 3, n. 35936/2025_ (passaggio letto nel testo integrale della pronuncia)
 - aggiotaggio comune, incriminato dall'art. 501 cod. pen. (sotto la rubrica «Rialzo e ribasso fraudolento di prezzi sul pubblico mercato o nelle borse di commercio»). — _Corte di Cassazione — penale, sez. 5, n. 27569/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Neppure pertinente è il richiamo al reato ex art. 501 cod. pen., difettando il dolo specifico e gli artifizi, nonché la idoneità dei fatti a cagionare la variazione del prezzo del titolo (esclusa anche dalla missiva della Procura di Stoccarda, investita sul punto). — _Corte di Cassazione — penale, sez. 6, n. 6849/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Da un lato, infatti, essa implicherebbe una irragionevole disparità di trattamento delle false comunicazioni sociali rispetto ad altri reati di frode lesivi del medesimo interesse alla trasparenza del mercato, quali, in specie, i reati di aggiotaggio «comune» (art. 501 cod. pen.) e «speciale» (art. — _Corte costituzionale, n. 161/2004_ (passaggio letto nel testo integrale della pronuncia)
 - licarsi nelle fasi della produzione e del commercio all'ingrosso, lasciava libero il potere degli Stati membri di emanare, come aveva fatto l'Italia, gli opportuni provvedimenti per disciplinare i prezzi al minuto; che, disposta una nuova citazione in giudizio, al Grosoli veniva contestata per lo stesso fatto anche l'imputazione di aggiotaggio, ex art. 501 cod. pen.; che con ordinanza del 20 maggio 1980 (reg. — _Corte costituzionale, n. 198/1987_ (passaggio letto nel testo integrale della pronuncia)
 - Nota ancora il Tribunale come, mentre per il reato di aggiotaggio comune l'art. 501 cod. pen. richiede il dolo specifico, punendo la divulgazione di notizie false, esagerate o tendenziose solo se diretta al fine di turbare il mercato interno dei valori o delle merci, per la sussistenza del reato di aggiotaggio bancario è sufficiente il dolo generico, senza che la diversa disciplina legislativa di condotte materialmente assimilabili trovi u — _Corte costituzionale, n. 73/1983_ (passaggio letto nel testo integrale della pronuncia)
+- (Incidenti di esecuzione - impugnabilità della decisione) e dell'art. 501 bis cod. pen. (Manovre speculative su merci) promossi con quattro ordinanze emesse 1'8 marzo 1980 dal Pretore di Roma, iscritte ai nn. — _Corte costituzionale, n. 233/1983_ (passaggio letto nel testo integrale della pronuncia)
+- el resto confermata dalla stessa struttura giuridica dell'incriminazione prevista dall'articolo 506 del codice penale la quale - a differenza di quanto stabilito per la vera serrata posta in essere dal datore di lavoro che abbia dipendenti ed in perfetta simiglianza, invece, con lo sciopero per fini contrattuali compiuto dai lavoratori dipendenti (art. 502 cod. pen.) - esige per la punibilità dei piccoli esercenti che essi sospendano collettivamente - almeno in numero di tre - il lavoro. — _Corte costituzionale, n. 222/1975_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 502 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 29/1960); il testo va letto con le pronunce della Corte.
+- art. 503 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 290/1974); il testo va letto con le pronunce della Corte.
+- art. 506 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 222/1975); il testo va letto con le pronunce della Corte.
+- art. 507 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 84/1969); il testo va letto con le pronunce della Corte.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 35936/2025, Corte di Cassazione — penale, sez. 6, n. 6849/2025, Corte costituzionale, n. 84/1969, Corte di Cassazione — civile, sez. 6, n. 36134/2021, Corte costituzionale, n. 290/1974, Corte di Cassazione — penale, sez. 2, n. 40432/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 3, n. 35936/2025.
 
 ## Fonti con versione
@@ -78,12 +83,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 3, n. 35936/2025 (testo integrale) — versione `dc4d0f839d818b3e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025335936S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 27569/2025 (testo integrale) — versione `5ceabff23820d9d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025527569S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 6849/2025 (testo integrale) — versione `a5be56067fe9f467` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025606849S&rows=1&wt=json
 - Corte costituzionale, n. 161/2004 (testo integrale) — versione `cc1:bfe2971b7e58` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/161
 - Corte costituzionale, n. 198/1987 (testo integrale) — versione `cc1:eb0beddc4f70` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/198
 - Corte costituzionale, n. 73/1983 (testo integrale) — versione `cc1:c471f7e646a5` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/73
+- Corte costituzionale, n. 233/1983 (testo integrale) — versione `cc1:5c9d3ddb4e11` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/233
+- Corte costituzionale, n. 222/1975 (testo integrale) — versione `cc1:71265145fd4b` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/222
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|222/1975, pronuncia:Corte costituzionale|233/1983, pronuncia:Corte di Cassazione — penale|35936/2025, pronuncia:Corte di Cassazione — penale|6849/2025
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

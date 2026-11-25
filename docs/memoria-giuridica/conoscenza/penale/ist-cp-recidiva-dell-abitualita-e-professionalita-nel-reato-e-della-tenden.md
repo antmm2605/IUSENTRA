@@ -1,6 +1,6 @@
 # Recidiva, dell'abitualità e professionalità nel reato e della tendenza a delinquere
 
-- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
@@ -40,12 +40,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., censurando l’ordinanza che, puravendo riconosciuto il vincolo della continuazione tra i reati giudicati con le duesentenze indicate nell’istanza difensiva, ha erroneamente ritenuto il ricorrentedestinatario della circostanza aggravante della recidiva reiterata ai sensi dell’art.99, comma 4, cod. pen., mentre con riferimento al reato più grave la recidiva erastata contestata e riconosciuta, ai sensi dell’art. — _Corte di Cassazione — penale, sez. 1, n. 40677/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., oggetto del capo2) e, rideterminata la pena in anni uno di reclusione ed euro 800,00 di multa, haconfermato nel resto la condanna di Luca Caporiccio in relazione al reato di cuiagli artt. 99 cod. pen., 2, 7 l. — _Corte di Cassazione — penale, sez. 1, n. 40587/2026_ (passaggio letto nel testo integrale della pronuncia)
 - nei confronti dei condannati recidivi di cui ai capoversi dell'art. 99 cod. pen., neppure quando la recidiva, ritualmente contestata all'imputato ed applicata dal giudice, sia stata ritenuta subvalente, all'esito del giudizio di bilanciamento ex art. — _Corte di Cassazione — penale, sez. 1, n. 40415/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Andrebbe considerato, inoltre, che la recidiva di cui all'art. 99 cod. pen. (configurata come circostanza aggravante), alla luce dell'interpretazione adeguatrice della giurisprudenza costituzionale e comune e per effetto della sentenza n. — _Corte costituzionale, n. 154/2025_ (passaggio letto nel testo integrale della pronuncia)
 - e poi infliggere l'aumento di un terzo per la recidiva ex art. 99, primo comma, cod. pen. 3.- Il Tribunale di Firenze dubita della legittimità costituzionale di tale disposizione, perché, quando la recidiva "semplice", circostanza aggravante a effetto comune, concorre con una circostanza aggravante a effetto speciale o autonoma, non sarebbe consentito al giudice di applicare il criterio moderatore previsto dall'art. — _Corte costituzionale, n. 74/2025_ (passaggio letto nel testo integrale della pronuncia)
-- (Circostanza diminuente: lieve entità del fatto), prevalente sulla recidiva di cui all'art. 99, quarto comma, cod. pen. 1.1.- Il rimettente riferisce di procedere quale giudice del rinvio, nel procedimento penale nei confronti di A. — _Corte costituzionale, n. 94/2023_ (passaggio letto nel testo integrale della pronuncia)
+- pen.) e di commissione di più reati della stessa indole (art. 101 cod. pen.), ma anche attraverso il richiamo alla commissione di un reato che abbia ad oggetto condotte plurime, abituali e reiterate. — _Corte di Cassazione — penale, sez. 7, n. 36480/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen.), consentirebbe di estendere la sospensione condizionale già concessa, mentre la commissione in tempi diversi di più reati, anche della stessa indole (art. 101 cod. pen.), escluderebbe la concessione della seconda sospensione e imporrebbe la revoca della prima. — _Corte costituzionale, n. 73/1971_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40677/2026, Corte costituzionale, n. 94/2023, Corte costituzionale, n. 418/1998, Corte costituzionale, n. 244/2022, Corte costituzionale, n. 531/2000, Corte di Cassazione — penale, sez. 7, n. 34041/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 7, n. 39924/2026, Corte di Cassazione — penale, sez. 4, n. 36027/2026.
 
 ## Fonti con versione
@@ -66,12 +67,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 107 c.p. (Condanna per vari reati con una sola sentenza) — testo vigente, aggiornamento archivio n.d., versione `bda1ee8350e214e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art107
 - art. 108 c.p. (Tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `58df87d6e9f9b660` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art108
 - art. 109 c.p. (Effetti della dichiarazione di abitualità, professionalità o tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `8aa18542dc60ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art109
-- Corte di Cassazione — penale, sez. 1, n. 40677/2026 (testo integrale) — versione `08215689edec05e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140677S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40587/2026 (testo integrale) — versione `7b1520f78b46b5d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140587S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40415/2026 (testo integrale) — versione `641beab600d5b2cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140415S&rows=1&wt=json
 - Corte costituzionale, n. 154/2025 (testo integrale) — versione `cc1:f30cd659f84b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/154
 - Corte costituzionale, n. 74/2025 (testo integrale) — versione `cc1:7f4bedb5e9b7` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/74
-- Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
+- Corte di Cassazione — penale, sez. 7, n. 36480/2026 (testo integrale) — versione `7bf90934b81b86ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026736480O&rows=1&wt=json
+- Corte costituzionale, n. 73/1971 (testo integrale) — versione `cc1:1f329c4d47c2` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/73
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|36480/2026, pronuncia:Corte costituzionale|94/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|73/1971, pronuncia:Corte di Cassazione — penale|40677/2026
+- r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

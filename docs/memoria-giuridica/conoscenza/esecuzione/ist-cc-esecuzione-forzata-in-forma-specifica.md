@@ -1,7 +1,7 @@
 # Esecuzione forzata in forma specifica
 
-- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2930 c.c., art. 2931 c.c., art. 2932 c.c., art. 2933 c.c..
 
@@ -40,12 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- in relazione all’art. 2930 c.c. e agli artt. — _Corte di Cassazione — civile, sez. 3, n. 18832/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 in relazione all’art. 2930 cod. civ., agli artt. — _Corte di Cassazione — civile, sez. 3, n. 573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 360 c.p.c., commi 3 e 5, per violazione e falsa applicazione delle norme di diritto di cui agli articoli 2930 cod. civ. e agli articoli 606 e 610 c.p.c.; e per omesso esame di un fatto decisivo per il giudizio che nel corso del giudizio di appello è stato oggetto di discussione tra le parti”. — _Corte di Cassazione — civile, sez. L, n. 9362/2024_ (passaggio letto nel testo integrale della pronuncia)
-- fall.,nonché dell'art. 2931 c.c.. — _Corte di Cassazione — civile, sez. 1, n. 18396/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1668, primo comma, c.c., che le difformità o i difetti siano eliminati a spese dell'appaltatore mediante condanna da eseguirsi nelle forme previste dall'art. 2931 c.c., oppure che il prezzo sia ridotto e, in aggiunta o in alternativa, che gli venga risarcito il danno derivante dalle difformità o dai vizi. — _Corte di Cassazione — civile, sez. 2, n. 4905/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., il committente può chiedere che i difetti siano eliminati a spese dell’appaltatore mediante condanna da eseguirsi ex art. 2931 cod. civ., o che il prezzo sia ridotto e, in aggiunta o in alternativa, che gli venga risarcito il danno derivante dalle difformità e dai difetti (Cass. — _Corte di Cassazione — civile, sez. 2, n. 32996/2025_ (passaggio letto nel testo integrale della pronuncia)
+- e la disciplina dell'esecuzione in forma specifica degli obblighi di non fare prevista dall'art. 2933 cod. civ., il quale vieta che sia ordinata la distruzione di ciò che è stato fatto in violazione dell'obbligo, "se la distruzione della cosa è di pregiudizio all'economia nazionale". — _Corte costituzionale, n. 25/1992_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18832/2026, Corte di Cassazione — civile, sez. 3, n. 573/2026, Corte di Cassazione — civile, sez. L, n. 9362/2024, Corte di Cassazione — civile, sez. 1, n. 18396/2026, Corte di Cassazione — civile, sez. 2, n. 4905/2026, Corte di Cassazione — civile, sez. 2, n. 32996/2025.
 
 ## Fonti con versione
 - art. 2930 c.c. (Esecuzione forzata per consegna o rilascio) — testo vigente, aggiornamento archivio n.d., versione `620ce05e99a29ad7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2930
@@ -61,12 +57,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2933 c.c. (Esecuzione forzata degli obblighi di non fare) — testo vigente, aggiornamento archivio n.d., versione `ad0beac5dc7d557d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2933
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
-- Corte di Cassazione — civile, sez. 3, n. 18832/2026 (testo integrale) — versione `fadcc85d1b4784f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318832O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 573/2026 (testo integrale) — versione `9b2d667fe42806f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026300573S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 9362/2024 (testo integrale) — versione `056dc1d54439cd37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024L09362O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 18396/2026 (testo integrale) — versione `aed048ed8cd17c85` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118396O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 4905/2026 (testo integrale) — versione `6d80f97cbf9ebeda` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026204905O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 32996/2025 (testo integrale) — versione `e6276d6b3178fcfa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025232996S&rows=1&wt=json
+- Corte costituzionale, n. 25/1992 (testo integrale) — versione `cc1:4a8cf49e27fb` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/25
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|25/1992, pronuncia:Corte costituzionale|523/2002, pronuncia:Corte di Cassazione — civile|29165/2026, pronuncia:Corte di Cassazione — civile|29297/2026, pronuncia:Corte di Cassazione — civile|18396/2026, pronuncia:Corte di Cassazione — civile|18832/2026, pronuncia:Corte di Cassazione — civile|32996/2025, pronuncia:Corte di Cassazione — civile|4905/2026, pronuncia:Cort
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|523/2002, pronuncia:Corte di Cassazione — civile|29165/2026, pronuncia:Corte di Cassazione — civile|29297/2026

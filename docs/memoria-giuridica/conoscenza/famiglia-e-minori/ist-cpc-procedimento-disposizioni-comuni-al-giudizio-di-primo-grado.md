@@ -1,6 +1,6 @@
 # Procedimento: disposizioni comuni al giudizio di primo grado
 
-- ID: `ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.11 c.p.c., art. 473-bis.12 c.p.c., art. 473-bis.13 c.p.c., art. 473-bis.14 c.p.c..
@@ -20,19 +20,19 @@
 
 ## Eccezioni e tranelli
 - Nei casi in cui il minore sia stato collocato in una struttura comunitaria, il ricorso indica altresì il nome, il cognome, il codice fiscale e la residenza del legale rappresentante, salvo che sia necessario mantenere riservate tali indicazioni. — _art. 473-bis.13 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il terzo non può intervenire oltre il termine stabilito per la costituzione del convenuto, salvo che compaia volontariamente per l'integrazione necessaria del contraddittorio. 173. — _art. 473-bis.20 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il terzo non può intervenire oltre il termine stabilito per la costituzione del convenuto, salvo che compaia volontariamente per l'integrazione necessaria del contraddittorio. — _art. 473-bis.20 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il processo sia introdotto con ricorso del pubblico ministero, se l'attore non compare o rinuncia e il convenuto costituito non chiede che si proceda in sua assenza, il procedimento si estingue. — _art. 473-bis.21 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Le parti possono prendere visione ed estrarre copia delle relazioni e di ogni accertamento compiuto dai responsabili del servizio sociale o sanitario incaricati, trasmessi all'autorità giudiziaria, salvo che la legge non disponga diversamente. 173. — _art. 473-bis.27 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le parti possono prendere visione ed estrarre copia delle relazioni e di ogni accertamento compiuto dai responsabili del servizio sociale o sanitario incaricati, trasmessi all'autorità giudiziaria, salvo che la legge non disponga diversamente. — _art. 473-bis.27 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Se vi è stato trasferimento del minore non autorizzato e non è decorso un anno, è competente il tribunale del luogo dell'ultima residenza abituale del minore prima del trasferimento. — _art. 473-bis.11 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente, entro tre giorni dal deposito del ricorso, designa il relatore, al quale può delegare la trattazione del procedimento, e fissa l'udienza di prima comparizione delle parti assegnando il termine per la costituzione del convenuto, che deve avvenire almeno trenta giorni prima dell'udienza. — _art. 473-bis.14 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Con il medesimo decreto fissa entro i successivi quindici giorni l'udienza davanti a sé per la conferma, modifica o revoca dei provvedimenti adottati con il decreto, assegnando all'istante un termine perentorio per la notifica. 178 . L'ordinanza con cui il giudice conferma, modifica o revoca i provvedimenti adottati ai sensi del primo comma è reclamabile solo unitamente a quella prevista dall'articolo 473-bis.22. 178. — _art. 473-bis.15 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il convenuto si costituisce nel termine assegnato dal giudice, depositando comparsa di risposta che contiene le indicazioni previste, anche a pena di decadenza, dagli articoli 167 e 473-bis.12, secondo, terzo e quarto comma. 173. — _art. 473-bis.16 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Con il medesimo decreto fissa entro i successivi quindici giorni l'udienza davanti a sé per la conferma, modifica o revoca dei provvedimenti adottati con il decreto, assegnando all'istante un termine perentorio per la notifica. 178 . L'ordinanza con cui il giudice conferma, modifica o revoca i provvedimenti adottati ai sensi del primo comma è reclamabile solo unitamente a quella prevista dall'articolo 473-bis.22. — _art. 473-bis.15 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il convenuto si costituisce nel termine assegnato dal giudice, depositando comparsa di risposta che contiene le indicazioni previste, anche a pena di decadenza, dagli articoli 167 e 473-bis.12, secondo, terzo e quarto comma. — _art. 473-bis.16 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Entro venti giorni prima della data dell'udienza, l'attore può depositare memoria con cui prendere posizione in maniera chiara e specifica sui fatti allegati dal convenuto, nonché, a pena di decadenza, modificare o precisare le domande e le conclusioni già formulate, proporre le domande e le eccezioni che sono conseguenza delle difese del convenuto, indicare mezzi di prova e produrre documenti. — _art. 473-bis.17 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- I provvedimenti temporanei e urgenti possono essere modificati o revocati dal collegio o dal giudice delegato in presenza di fatti sopravvenuti o nuovi accertamenti istruttori. 173. — _art. 473-bis.23 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I provvedimenti temporanei e urgenti possono essere modificati o revocati dal collegio o dal giudice delegato in presenza di fatti sopravvenuti o nuovi accertamenti istruttori. — _art. 473-bis.23 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Per tutti i procedimenti nei quali devono essere adottati provvedimenti che riguardano un minore, è competente il tribunale del luogo in cui il minore ha la residenza abituale. — _art. 473-bis.11 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -103,3 +103,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

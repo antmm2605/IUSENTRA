@@ -1,6 +1,6 @@
 # Vendita con incanto
 
-- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 576 c.p.c., art. 577 c.p.c., art. 578 c.p.c., art. 579 c.p.c..
@@ -45,12 +45,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e da quello di consegna del bene al curatoredell’aggiudicatario, emergeva la rinuncia all’inventario conconseguente abbandono dei rimanenti oggetti;resistono con controricorso la società IVG di Roma s.r.l., il sig.Roberto Tartaglia, delegato giudiziale alle operazioni di vendita, e il sig.Livio Colizzi, notaio redattore della relazione di cui all’art. 576 cod. proc.civ.è stata proposta la definizione anticipata del giudizio, nel sensodell’inammissibilità del ricorso;il ricorrente si è opposto, chiedendo la decisione;hanno depositato memoria il ricorrente e il controricorrente Colizzi;la controricorrente IVG ha depositato nota che non può qualificarsimemoria, in difetto dei relativi requisiti di legge.Rilevato che — _Corte di Cassazione — civile, sez. 3, n. 26427/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 788 c.p.c., in uno con ladecisione di vendita dell’immobile, era soggetta alla disciplina di cui all’art.576 c.p.c.. — _Corte di Cassazione — civile, sez. 2, n. 24678/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Non occorre pronunciarsi sulle statuizioni civili ex art. 578 cod. proc. civ., poiché la parte civile, inizialmente presente, ha revocato la costituzione. — _Corte di Cassazione — penale, sez. 7, n. 14004/2025_ (passaggio letto nel testo integrale della pronuncia)
 - per procedere al trasferimento, non poteva incidere sull’antecedente termine perentorio per il pagamento del prezzo al cui rispetto era tenuta l’aggiudicatari a , onde non incorrere nelle conseguenze previste dall’ art.578 cod.proc.civ. 7-In conclusione, il ricorso va integralmente rigettato. — _Corte di Cassazione — civile, sez. 1, n. 30159/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Infondato è il secondo motivo del ricorso degli aggiudicatari,che concerne la decorrenza in caso di offerta tramite procuratore.Invero, la circostanza che l’offerta sia stata formulata tramiteprocuratore a norma dell’art. 579 c.p.c. non muta il dies a quo per ilversamento del saldo prezzo.Gli effetti dell’aggiudicazione nella vendita senza incantodecorrono invariabilmente dal momento del provvedimento giudiziale,restando del tutto irrilevante la fase successiva della nominadell’aggiudicatario definitivo, la quale non sospende né differiscel’obbligazione di pagamento del prezz — _Corte di Cassazione — civile, sez. 3, n. 14194/2026_ (passaggio letto nel testo integrale della pronuncia)
 - endita disposta dal commissario giudiziale andava assoggettata al codice di procedura civile (affermazione quantomeno discutibile, dato il tenore letterale del bando che richiedeva invece l'assoluta informalità della gara) e pur avendo ritenuto la vendita svolta con le modalità “senza incanto” e dunqueapplicabile il disposto normativo dettato dall’art. 579 cod. proc. civ. - aveva ritenuto illegittima la delega a presenziare alla gara rilasciata al Guarnaschelli, nonostante quest’ultimo avesse una procura speciale, come prescritto da quest’ultima norma,ed aveva al contrario richiesto il rilascio di una procura autenticata dal notaio. — _Corte di Cassazione — civile, sez. 1, n. 1466/2026_ (passaggio letto nel testo integrale della pronuncia)
+- vendosi, nella ricostruzione della fattispecie concreta, tenere conto che Marcello Carmine Tarantino non poteva acquistare in nome proprio gli immobili oggetto della procedura esecutiva pendente a suo carico dinanzi al T ribunale di Lecce , in quanto era, appunto, l’esecutatoe gli era, quindi, preclusa la partecipazione all ’ incanto, a norma dell’art. 579 cod. proc. civ. Giova ribadire che il fondamento dell’esperibilità dell’azione di ingiustificato arricchimento nel caso di rapporto a titolo gratuito tra l’arricchito e il terzo intermediario è stata correttamente individuata dalla sentenza impugnata anche sulla base della fattispecie tipica di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 32808/2025_ (passaggio letto nel testo integrale della pronuncia)
+- La cauzioneprevista dall'articolo 580 del codice di procedura civile è prestata alconcessionario ed è fissata, per ogni incanto, nella misura del dieci percento del prezzo base).8.4. — _Corte di Cassazione — civile, sez. 3, n. 21982/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Entro tale prospettiva si richiamano l'ipotesi dell'offerta già formulata o situazioni di fatto concretamente assimilabili (come, ad es., quella del soggetto già invitato ad una licitazione privata o che abbia già depositato cauzione ex art.580 cod. proc. civ. nella vendita all'incanto di immobili ecc.), quali inequivoci elementi indicativi della "serietà" dell'aspettativa coltivata, così da poter sicuramente ritenere integrati nei confronti di quei soggetti, in assenza di elementi patologici di evidente segno contrario (ad es., l'assenza dei requisiti di legge legittimanti l'offerta avanzata), i requis — _Corte di Cassazione — penale, sez. U, n. 30016/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26427/2026, Corte di Cassazione — penale, sez. 7, n. 14004/2025, Corte di Cassazione — civile, sez. 3, n. 14194/2026, Corte costituzionale, n. 335/2004.
 
 ## Fonti con versione
 - art. 576 c.p.c. (Contenuto del provvedimento che dispone la vendita) — testo vigente, aggiornamento archivio n.d., versione `2fa13f4f1a06fb4a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art576
@@ -80,13 +81,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 590-bis c.p.c. (Assegnazione a favore di un terzo) — testo vigente, aggiornamento archivio n.d., versione `fe5e0e3ed4d71dc8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art590bis
 - art. 591 c.p.c. (Provvedimento di amministrazione giudiziaria o di incanto) — testo vigente, aggiornamento archivio n.d., versione `3e8fedaa360694b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art591
 - art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
-- Corte di Cassazione — civile, sez. 3, n. 26427/2026 (testo integrale) — versione `0b11199210a00df1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326427O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 24678/2026 (testo integrale) — versione `86f6a11eac8af4fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224678S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 14004/2025 (testo integrale) — versione `8823aeea99a184df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025714004S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 30159/2023 (testo integrale) — versione `ccb420a48889fc25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023130159O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 14194/2026 (testo integrale) — versione `05c6299655a7f0e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026314194O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 1466/2026 (testo integrale) — versione `d5157f2b473c2f5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026101466O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 32808/2025 (testo integrale) — versione `fe06313088c481e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332808S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 21982/2026 (testo integrale) — versione `2c8ae1cf6e0616d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321982O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. U, n. 30016/2024 (testo integrale) — versione `315f6550e1bcd956` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024U30016S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21982/2026, pronuncia:Corte di Cassazione — civile|32808/2025, pronuncia:Corte di Cassazione — civile|14194/2026, pronuncia:Corte di Cassazione — penale|14004/2025
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|30016/2024, pronuncia:Corte di Cassazione — civile|26427/2026

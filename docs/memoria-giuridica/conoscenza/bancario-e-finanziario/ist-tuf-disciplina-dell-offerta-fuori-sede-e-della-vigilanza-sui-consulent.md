@@ -1,7 +1,7 @@
 # Disciplina dell'offerta fuori sede e della vigilanza sui consulenti finanziari
 
-- ID: `ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent` · materia: bancario e finanziario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 58/1998 (TUF), art. 30-bis d.lgs. 58/1998 (TUF), art. 31 d.lgs. 58/1998 (TUF), art. 31-bis d.lgs. 58/1998 (TUF).
 
@@ -17,7 +17,7 @@
 - Per tecniche di comunicazione a distanza si intendono le tecniche di contatto con la clientela, diverse dalla pubblicità, che non comportano la presenza fisica e simultanea del cliente e del soggetto offerente o di un suo incaricato. — _art. 32 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- La presente lettera non si applica alle azioni emesse da Sicav, da Sicaf e da società di partenariato . 133. — _art. 30 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
+- La presente lettera non si applica alle azioni emesse da Sicav, da Sicaf e da società di partenariato . — _art. 30 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il comma 6 non si applica alle offerte pubbliche di vendita o di sottoscrizione di azioni con diritto di voto o di altri strumenti finanziari che permettano di acquisire o sottoscrivere tali azioni, purché le azioni o gli strumenti finanziari siano negoziati in mercati regolamentati italiani o di paesi dell'Unione Europea. — _art. 30 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono fatti salvi i casi previsti dalla legge per le indagini relative a violazioni sanzionate penalmente. — _art. 31-bis d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -50,7 +50,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - della banca provare il contrario, ossia l’eserciziodi un’impresa in capo al medesimo, posto che non aveva contestato la suaqualità: dunque, alla luce di ciò, la Corte d’appello di Roma avrebbedovuto considerare il Pattaro un consumatore e ritenere il rapportodisciplinato dalla legge italiana, risiedendo egli in questo Stato; e, inapplicazione dell’art. 30, comma 7, d.lgs. n. 58/1998, dichiarare la nullitàdel contratto per la mancata previsione della facoltà di recesso in favoredell’opponente, essendo state le operazioni concluse fuori sede.Il motivo è inammissibile, in violazione dell’art. — _Corte di Cassazione — civile, sez. 1, n. 22605/2026_ (passaggio letto nel testo integrale della pronuncia)
-- era subentrata nella posizioneprocessuale della società incorporata e nei relativi obblighi.La difesa deduce, inoltre, che Fideuram s.p.a., in qualità di societàincorporante di Sanpaolo Invest SIM s.p.a., fosse tenuta a rispondere in viasolidale, ai sensi dell’art. 31, comma 3, del d.lgs. n. 58 del 1998, dei danni arrecatidal promotore finanziario. — _Corte di Cassazione — penale, sez. 2, n. 37176/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 28952/2024).Tale orientamento è stato però temperato, nel senso che è stato affermatoche la responsabilità solidale dell'intermediario, ai sensi dell'art. 31 del d.lgs.n. 58 del 1998, può essere esclusa in presenza di elementi sintomatici di unacondotta anomala dell'investitore, idonei ad evidenziarne la collusione oppurela consapevole acquiescenza alla violazione delle regole gravanti sulpromotore, il cui apprezzamento costituisce un accertamento di fatto, dacompiersi caso per caso, riservato al giudice di merito ed incensura — _Corte di Cassazione — civile, sez. 1, n. 25056/2026_ (passaggio letto nel testo integrale della pronuncia)
 - n.28952/2024 secondocui «la responsabilità solidale dell'intermediario, ai sensi dell'art. 31 deld.lgs. n. 58 del 1998, può essere esclusa in presenza di elementisintomatici di una condotta anomala dell'investitore, idonei adevidenziarne la collusione oppure la consapevole acquiescenza allaviolazione delle regole gravanti sul promotore, il cui apprezzamentocostituisce un accertamento di fatto, da compiersi caso per caso, riservatoal giudice di merito ed incensurab — _Corte di Cassazione — civile, sez. 1, n. 21087/2026_ (passaggio letto nel testo integrale della pronuncia)
 
@@ -60,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 37176/2026.
 
 ## Fonti con versione
 - art. 30 d.lgs. 58/1998 (TUF) (Offerta fuori sede) — testo vigente, aggiornamento archivio n.d., versione `7e67cb9d2d427dd2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art30
@@ -73,10 +73,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 22605/2026 (testo integrale) — versione `55a1aa3351108fa6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122605O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 37176/2026 (testo integrale) — versione `d9e6a536bd034987` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237176S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25056/2026 (testo integrale) — versione `a6675f2f994498c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125056O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 21087/2026 (testo integrale) — versione `3175f8b1589fb346` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121087O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21087/2026, pronuncia:Corte di Cassazione — civile|22605/2026, pronuncia:Corte di Cassazione — civile|25056/2026, pronuncia:Corte di Cassazione — penale|37176/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37176/2026

@@ -1,7 +1,7 @@
 # Indebita percezione di erogazioni pubbliche
 
-- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316-ter c.p..
 
@@ -41,11 +41,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Riqualificava, pertanto, i fatti ai sensi dell’art. 316-ter cod. pen. e, rilevatoche ciascun bonus aveva importo non superiore a euro 500 e costituiva una distinta percezione,inferiore alla soglia prevista dal secondo comma della disposizione, revocava il sequestro residuo,disponendo l’immediata restituzione della somma.2. — _Corte di Cassazione — penale, sez. 2, n. 40427/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il secondo motivo, violazione dell'art. 316-ter cod. pen. in quanto il residuo accredito del 13/10/2017 - pari a 398,93 euro - non supera la soglia di punibilità prevista dalla legge, essendo stata erroneamente considerata come base di calcolo l'intera annualità 2016 (pari a 5.135,70) senza considerare le erogazioni già dichiarate prescritte. — _Corte di Cassazione — penale, sez. 6, n. 39860/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nei confronti di Toni Michele Di Bella per il reato di cui all'art. 316-ter cod. pen. avendo l'indagato restituito all'Agenzia delle Entrate il denaro oggetto di indebita percezione, previo rigetto dell'eccezione relativa alla declaratoria di inutilizzabilità del verbale redatto della Guardia di Finanza il 23 giugno 2022 2.Con un unico ampio motivo di ricorso il difensore di Toni Michele Di Bella ha chiesto l'annullamento dell'impu — _Corte di Cassazione — penale, sez. 6, n. 39881/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.3.- Il giudice a quo reputa il trattamento sanzionatorio stabilito dalla norma censurata manifestamente irragionevole e sproporzionato anche in comparazione con quello previsto per le fattispecie analoghe dell'indebita percezione di erogazioni pubbliche, di cui all'art. 316-ter cod. pen., e della truffa aggravata, di cui agli artt. — _Corte costituzionale, n. 35/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.) e l'indebita percezione di erogazioni a danno dello Stato (art. 316-ter cod. pen.): reati in rapporto ai quali l'accesso al rito alternativo non incontra analoghi ostacoli; che risulterebbe violato, altresì, l'art. — _Corte costituzionale, n. 102/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 447 del 2006, la difesa erariale eccepisce preliminarmente l'inammissibilità della questione per difetto di rilevanza, in quanto il rimettente Tribunale in composizione monocratica risulterebbe all'evidenza incompetente a conoscere del reato previsto dall'art. 316-ter cod. pen., attribuito alla cognizione dell'organo collegiale, ai sensi dell'art. — _Corte costituzionale, n. 136/2008_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39860/2026, Corte di Cassazione — penale, sez. 6, n. 39881/2026, Corte costituzionale, n. 35/2026, Corte costituzionale, n. 136/2008.
 
 ## Fonti con versione
 - art. 316-ter c.p. (Indebita percezione di erogazioni pubbliche) — testo vigente, aggiornamento archivio n.d., versione `9a2235f389722157` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art316ter
@@ -62,11 +59,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 2, n. 40427/2026 (testo integrale) — versione `30c77941a0c262f5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240427S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 39860/2026 (testo integrale) — versione `47912707a90c4d5b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639860S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 39881/2026 (testo integrale) — versione `03f9e04920bb57bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639881S&rows=1&wt=json
-- Corte costituzionale, n. 35/2026 (testo integrale) — versione `cc1:1d03a4a1d2e8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/35
 - Corte costituzionale, n. 102/2017 (testo integrale) — versione `cc1:12d7b46b3da1` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/102
-- Corte costituzionale, n. 136/2008 (testo integrale) — versione `cc1:d897415ddda6` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/136
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|136/2008, pronuncia:Corte costituzionale|35/2026, pronuncia:Corte di Cassazione — penale|39860/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39881/2026

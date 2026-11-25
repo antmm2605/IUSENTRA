@@ -1,6 +1,6 @@
 # Fondo patrimoniale
 
-- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 c.c., art. 168 c.c., art. 169 c.c., art. 170 c.c..
@@ -40,12 +40,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- tenuti delledifese della contribuente, in relazione alla denuncia della mancata notificadelle prodromiche cartelle di pagamento -prodromiche alla iscrizioneipotecaria-, ritenne che l’amministrazione aveva dato prova della loro ritualenotifica; in relazione alla denuncia della impignorabilità di beni conferiti inun fondo patrimoniale, costituito ex art. 167 c.c., richiamò la giurisprudenzadi legittimità, quanto ai limiti e alle condizioni per la loro impignorabilità,concludendo per l’esclusione dal perimetro di tutela del fondo medesimo.La ricorrente ha proposto ricorso per la cassazione della sentenza,affidato a quattordici motivi, cui ha resistito l’Agenzia delle entrate –Riscossione con controricorso.A — _Corte di Cassazione — civile, sez. 5, n. 25112/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto alla lesione di legittima, l’ipotesi, onde suffragare ladenunzia di una omissione nella ricostruzione dell’asse, avrebberichiesto la proposizione di ben altra domanda.Insomma, la domanda, come riconosciuto dalla Corte d’appello,andava proposta nel termine previsto dall’art. 167 c.c., il che fadegradare a considerazioni aggiuntive, prive di incidenza sulladecisione, gli ulteriori rilievi della decisione impugnata attinente almerito della controversia. — _Corte di Cassazione — civile, sez. 2, n. 22500/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 27 della legge Sila, la difesa dei Boscarelli invoca gli artt. 167 e 172 Cod. civ., nonché il n. — _Corte costituzionale, n. 73/1958_ (passaggio letto nel testo integrale della pronuncia)
 - iteneva che il vincolo di destinazione impresso dalla costituzione del fondo patrimoniale per i bisogni della famiglia, la conseguente necessità che la sentenza facesse stato nei confronti di tutti coloro per i quali il fondo era stato costituito e la titolarità del diritto di proprietà sui beni costituenti il fondo in capo a entrambi i coniugi ex art. 168 cod. civ. comportassero, in assenza di una diversa previsione nell’atto costitutivo, che nel giudizio di revocatoria promossa dal creditore personale di uno dei coniugi fossero legittimati passivi entrambi i coniugi, ancorché l’atto fosse stipulato da uno solo di essi. — _Corte di Cassazione — civile, sez. 1, n. 11600/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 1.1 La Corte d’appello avrebbe errato nel riconoscere la legittimazione passiva a Marisa Falasca violando l’articolo 168 c.c. e richiamando “immotivatamente ed erroneamente” Cass.5678/2022, che riconosce la legittimazione passiva dei coniugi in giudizio suscitato per azione pauliana su fondo patrimoniale “anche se l’atto costitutivo sia stato stipulato da uno solo di essi”, spettando a entrambi ex articolo 168 c.c. — _Corte di Cassazione — civile, sez. 3, n. 10672/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Si denuncia, inoltre, l’illegittimitàdell’iscrizione per violazione dell’art. 169 c.c. e dell’art. — _Corte di Cassazione — civile, sez. 5, n. 25112/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 151 del 1975 introdurrebbe un'incomprensibile disparità di trattamento, pur in presenza di identiche situazioni sostanziali, rispetto al nuovo e corrispondente istituto del fondo patrimoniale che, all'art. 169 (nuova formulazione) del codice civile, consente in definitiva la libera alienazione dei beni, ove ricorra il consenso dei coniugi e non vi siano figli minori. — _Corte costituzionale, n. 18/1992_ (passaggio letto nel testo integrale della pronuncia)
+- Afondamento della contestazione, sostenne di aver conferito l’immobilein fondo patrimoniale con atto del 19 dicembre 2013 e, inoltre, che in applicazione dei criteri dell’art. 170 c.c., i beni costituiti in fondopatrimoniale non possono ritenersi né pignorabili, né suscettibili diiscrizione di ipoteca preordinata all’espropriazione ove i debiti azionatirisultano estranei ai bisogni della famiglia. — _Corte di Cassazione — civile, sez. 3, n. 26690/2026_ (passaggio letto nel testo integrale della pronuncia)
+- re del proprio nucleo familiare.In particolare, i giudici d’appello hanno ritenuto fondato il primomotivo di gravame, in punto durata del fondo patrimoniale,rilevando che la clausola 4 dell’atto costitutivo era semplicemente2 di 11Oscuramento disposto riproduttiva del disposto di cui all’art. 171, secondo comma c.c., norma pacificamente interpretata nel senso di prorogare lDaa tad pubrbalictaazio ne 24/06/2025del fondo, per il caso di annullamento, scioglimento o cessazionedegli effetti civili del matrimonio, fino alla compimento dellamaggiore età dell’ultimo figlio, e non certo nell’introdurreun’autonoma causa di cessazio — _Corte di Cassazione — civile, sez. 1, n. 16909/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 25112/2026, Corte di Cassazione — civile, sez. 5, n. 25114/2026, Corte di Cassazione — civile, sez. 2, n. 22500/2026, Corte costituzionale, n. 73/1958, Corte di Cassazione — civile, sez. 5, n. 25112/2026, Corte di Cassazione — civile, sez. 5, n. 25114/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 1950/2026.
 
 ## Fonti con versione
@@ -66,11 +66,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 5, n. 25112/2026 (testo integrale) — versione `afe8f9c9cc08bcba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525112O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 22500/2026 (testo integrale) — versione `19ffb05a43b60e57` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222500S&rows=1&wt=json
-- Corte costituzionale, n. 73/1958 (testo integrale) — versione `cc1:e4b0dc58a9a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1958/73
 - Corte di Cassazione — civile, sez. 1, n. 11600/2025 (testo integrale) — versione `18fb91d8790e0bcd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111600O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 10672/2025 (testo integrale) — versione `46ee49b748e98c3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025310672O&rows=1&wt=json
+- Corte costituzionale, n. 18/1992 (testo integrale) — versione `cc1:c9588d632c5c` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/18
+- Corte di Cassazione — civile, sez. 3, n. 26690/2026 (testo integrale) — versione `8a08054a0c934fe5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326690S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 16909/2025 (testo integrale) — versione `a33e21d69e8187e6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025116909O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|26690/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|22500/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16909/2025, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29089/2026

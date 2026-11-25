@@ -1,6 +1,6 @@
 # Procedimento e dei provvedimenti
 
-- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 374 c.p.c., art. 375 c.p.c., art. 376 c.p.c., art. 377 c.p.c..
@@ -22,15 +22,15 @@
 - Sulla rinuncia e nei casi di estinzione del processo disposta per legge la Corte provvede con ordinanza in camera di consiglio, salvo che debba decidere altri ricorsi contro lo stesso provvedimento fissati per la pubblica udienza. — _art. 391 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Le parti possono depositare sintetiche memorie illustrative non oltre dieci giorni prima dell'udienza. 173. — _art. 378 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le parti possono depositare sintetiche memorie illustrative non oltre dieci giorni prima dell'udienza. — _art. 378 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Entro quaranta giorni dalla comunicazione la parte ricorrente, con istanza sottoscritta dal difensore ... , può chiedere la decisione. — _art. 380-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il pubblico ministero può depositare le sue conclusioni scritte non oltre venti giorni prima dell'adunanza in camera di consiglio. — _art. 380-bis.1 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le parti possono depositare le loro sintetiche memorie illustrative non oltre dieci giorni prima dell'adunanza. — _art. 380-bis.1 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Provvede il presidente, con decreto, se non è stata ancora fissata la data della decisione . 152 Il decreto , l'ordinanza o la sentenza che dichiara l'estinzione può condannare la parte che vi ha dato causa alle spese. 152 Il decreto ha efficacia di titolo esecutivo se nessuna delle parti chiede la fissazione dell'udienza nel termine di dieci giorni dalla comunicazione. — _art. 391 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il primo presidente assegna i ricorsi alle sezioni unite o alla sezione semplice. 173 La parte, che ritiene di competenza delle sezioni unite un ricorso assegnato a una sezione semplice, può proporre al primo presidente istanza di rimessione alle sezioni unite, fino a quindici giorni prima dell'udienza o dell'adunanza. 173 All'udienza o all'adunanza della sezione semplice, la rimessione può essere disposta con ordinanza soltanto su richiesta del pubblico ministero o d'ufficio. 173. — _art. 376 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Dell'udienza è data comunicazione dal cancelliere al pubblico ministero e agli avvocati delle parti almeno sessanta giorni prima. 173 Il primo presidente o il presidente della sezione, quando occorre, ordina con decreto l'integrazione del contraddittorio o dispone che sia eseguita la notificazione dell'impugnazione a norma dell'articolo 332, ovvero che essa sia rinnovata. 173. — _art. 377 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il primo presidente assegna i ricorsi alle sezioni unite o alla sezione semplice. 173 La parte, che ritiene di competenza delle sezioni unite un ricorso assegnato a una sezione semplice, può proporre al primo presidente istanza di rimessione alle sezioni unite, fino a quindici giorni prima dell'udienza o dell'adunanza. 173 All'udienza o all'adunanza della sezione semplice, la rimessione può essere disposta con ordinanza soltanto su richiesta del pubblico ministero o d'ufficio. — _art. 376 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Dell'udienza è data comunicazione dal cancelliere al pubblico ministero e agli avvocati delle parti almeno sessanta giorni prima. 173 Il primo presidente o il presidente della sezione, quando occorre, ordina con decreto l'integrazione del contraddittorio o dispone che sia eseguita la notificazione dell'impugnazione a norma dell'articolo 332, ovvero che essa sia rinnovata. — _art. 377 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le domande di restituzione o di riduzione in pristino e ogni altra conseguente alla sentenza di cassazione si propongono al giudice di rinvio e, in caso di cassazione senza rinvio, al giudice che ha pronunciato la sentenza cassata. — _art. 389 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il provvedimento con il quale la Corte ha deciso la causa nel merito è, altresì, impugnabile per revocazione per i motivi di cui ai numeri 1, 2, 3 e 6 del primo comma dell'articolo 395 e per opposizione di terzo. — _art. 391-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando pronuncia la revocazione o accoglie l'opposizione di terzo, la Corte decide la causa nel merito qualora non siano necessari ulteriori accertamenti di fatto; altrimenti, pronunciata la revocazione ovvero dichiarata ammissibile l'opposizione di terzo, rinvia la causa al giudice che ha pronunciato la sentenza cassata. — _art. 391-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,8 +53,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - P.Q.MLa Corte, visto l’art. 375 cod. proc. civ., rinvia alla pubblica udienzadel giorno 28 gennaio 2027, stesso relatore.Così deciso in Roma in data 4 novembre 2026.La PresidenteMaria Acierno — _Corte di Cassazione — civile, sez. 1, n. 29374/2026_ (passaggio letto nel testo integrale della pronuncia)
 - stessi adeliminarle, anche mediante apposita azione giudiziaria».CONSIDERATO CHE:La questione di diritto posto dal primo motivo (e cioè se il promissarioacquirente possa riparare da sé i vizi dell’immobile promesso invendita, per poi rivolgersi per il rimborso al promittente) giustifica latrattazione del ricorso in pubblica udienza, ai sensi dell’art. 375 c.p.c. P.Q.Mrinvia la causa a nuovo ruolo per la fissazione in pubblica udienzadinanzi alla Seconda Sezione civile della Corte di cassazione.Così deciso in Roma, nella camera di consiglio della Seconda Sezionecivile della Corte suprema di cassazione, il 7 ottobre 2026.La PresidenteLinalisa Cavallino — _Corte di Cassazione — civile, sez. 2, n. 29037/2026_ (passaggio letto nel testo integrale della pronuncia)
 - – ed avuto riguardo alla nuovaformulazione dell’art. 375 cod. proc. civ. (che prevede la pubblicaudienza nei casi di revocazione di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 28964/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 89 (Previsione di equa riparazione in caso di violazione del termine ragionevole del processo e modifica dell'articolo 375 del codice di procedura civile), come introdotto dall'art. — _Corte costituzionale, n. 102/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 89 (Previsione di equa riparazione in caso di violazione del termine ragionevole del processo e modifica dell'articolo 375 del codice di procedura civile), si segnala - da parte degli interpreti - il termine quadriennale, desumibile dall'art. — _Corte costituzionale, n. 6/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Il Ministero resisteva con controricorso.Con istanza ex art. 376 c.p.c. veniva chiesta la riunione con il ricorsoR.G. — _Corte di Cassazione — civile, sez. 1, n. 25250/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 26 di assistenza tecnica non deriva da un difetto di conoscenza del processo oda una lesione del contraddittorio, ma dall'inerzia della parte; risultanoconseguentemente venuti meno i presupposti per ulteriori differimentidella trattazione o per la reiterazione delle comunicazioni previste dall'art.377 c.p.c. e non sussistono ragioni per disporre un nuovo rinvio dellacausa (cfr. — _Corte di Cassazione — civile, sez. 3, n. 27414/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 102/2025, Corte costituzionale, n. 97/2024, Corte costituzionale, n. 6/2024, Corte costituzionale, n. 206/2026, Corte di Cassazione — civile, sez. 1, n. 22568/2026, Corte di Cassazione — civile, sez. 1, n. 22569/2026.
 - 6 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte di Cassazione — civile, sez. U, n. 27526/2026, Corte di Cassazione — civile, sez. U, n. 27527/2026, Corte costituzionale, n. 10/2023, Corte costituzionale, n. 30/2011, Corte di Cassazione — civile, sez. 3, n. 34902/2025.
 
 ## Fonti con versione
@@ -106,9 +107,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 1, n. 29374/2026 (testo integrale) — versione `4f295ab98bdd6aba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129374I&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29037/2026 (testo integrale) — versione `5874f2e0079ba063` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229037I&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28964/2026 (testo integrale) — versione `14b7cf639ec61e74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328964O&rows=1&wt=json
-- Corte costituzionale, n. 102/2025 (testo integrale) — versione `cc1:0d4abe187bd7` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/102
-- Corte costituzionale, n. 6/2024 (testo integrale) — versione `cc1:1f752b2f9b9f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/6
+- Corte di Cassazione — civile, sez. 1, n. 25250/2026 (testo integrale) — versione `aca8ef21e5ac99b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125250O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 27414/2026 (testo integrale) — versione `4c102e9a86b490c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327414O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25250/2026, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte costituzionale|102/2025, pronuncia:Corte costituzionale|6/2024
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Diritti e degli obblighi del possessore nella restituzione della cosa
 
-- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1148 c.c., art. 1149 c.c., art. 1150 c.c., art. 1151 c.c..
 
@@ -23,7 +23,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Rimedi e forme
 - Egli, fino alla restituzione della cosa, risponde verso il rivendicante dei frutti percepiti dopo la domanda giudiziale e di quelli che avrebbe potuto percepire dopo tale data, usando la diligenza di un buon padre di famiglia. — _art. 1148 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il possessore che è tenuto a restituire i frutti indebitamente percepiti ha diritto al rimborso delle spese a norma del secondo comma dell'art. 821. — _art. 1149 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il possessore che è tenuto a restituire i frutti indebitamente percepiti ha diritto al rimborso delle spese a norma del secondo comma dell'art. — _art. 1149 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il possessore, anche se di mala fede, ha diritto al rimborso delle spese fatte per le riparazioni straordinarie. — _art. 1150 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Ha anche diritto a indennità per i miglioramenti recati alla cosa, purché sussistano al tempo della restituzione. — _art. 1150 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'indennità si deve corrispondere nella misura dell'aumento di valore conseguito dalla cosa per effetto dei miglioramenti, se il possessore è di buona fede, se il possessore è di mala fede, nella minor somma tra l'importo della spesa e l'aumento di valore. — _art. 1150 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -43,12 +43,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- one.In proposito, deduce che nella ripetizione dell’indebito oggettivo ex art.2033 c.c., il debito dell’“accipiens”, a meno che egli non sia in mala fede,produce interessi solo a seguito della proposizione di un’apposita domandagiudiziale, atteso che all’indebito si applica la tutela prevista per ilpossessore in buona fede in senso soggettivo dell’art. 1148 c.c., a normadel quale questi è obbligato a restituire i frutti soltanto della domandagiudiziale, secondo il principio per il quale gli effetti della sentenzaretroagiscono al momento della proposizione della domanda.Assume, al riguardo, che chi pretende la diversa decorrenza degli interessiha l’onere di dimostrare l’altrui mala fede e che, nella specie — _Corte di Cassazione — civile, sez. 3, n. 18605/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ., la violazione e falsa applicazione dell’art.1148 cod. civ., per avere il giudice del rinvio ritenuto che l’assenza dellaconsapevolezza della Curatela di occupare il bene di Airon RE in assenza diun valido titolo giuridico escludesse il diritto all’indennizzo sino alla data dipronuncia della nullità del contratto di locazione. — _Corte di Cassazione — civile, sez. 1, n. 16982/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il quinto motivo di ricorso denuncia la violazione degli artt. 1149 e 2697 cod. civ., in quanto la corte distrettuale ha ritenuto che la restituzione dovesse riguardare i frutti lordi e non quelli netti, senza quindi alcuna deduzione dei costi sostenuti dai percipienti analiticamente indicati dal C.T.U., malgrado il possessore tenuto a restituire i frutti indebitamente percepiti abbia diritto – a mente dell’art. — _Corte di Cassazione — civile, sez. 1, n. 5495/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Il giudice di rinvio,interpretata la domanda degli acquirenti, ne verificherà i presupposti e lamisura alla stregua dell'art. 1150 c.c., avuto riguardo all'aumento di valoreconseguito dal bene per effetto dei miglioramenti che sussistano al tempodella restituzione, all'epoca della loro esecuzione rispetto alla notificazionedella domanda di risoluzione.6. — _Corte di Cassazione — civile, sez. 2, n. 29164/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Affermò che il diritto all’indennità per imiglioramenti, previsto dall’art. 1150 c.c. presuppone un incrementorestituzione. — _Corte di Cassazione — civile, sez. 2, n. 27606/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo è rubricato come segue: violazione e/o falsaapplicazione dell’art. 1150, comma 3, c.c. ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 26044/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 2059 c.c., tra l'art. 1151 dell'abrogato codice civile e la riparazione pecuniaria, di cui ai già citati artt. — _Corte costituzionale, n. 184/1986_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18605/2026, Corte di Cassazione — civile, sez. 1, n. 5495/2022, Corte di Cassazione — civile, sez. 2, n. 26044/2026, Corte di Cassazione — civile, sez. 2, n. 23078/2022, Corte di Cassazione — civile, sez. 3, n. 11135/2026.
 
 ## Fonti con versione
 - art. 1148 c.c. (Acquisto dei frutti) — testo vigente, aggiornamento archivio n.d., versione `9c1e833b92160215` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1148
@@ -70,12 +69,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 3, n. 18605/2026 (testo integrale) — versione `a940d216138bce67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318605O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 16982/2026 (testo integrale) — versione `cf508794c24779a2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026116982O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 5495/2022 (testo integrale) — versione `354fd7d869f7558a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022105495O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29164/2026 (testo integrale) — versione `b67ce941d7036468` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229164O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27606/2026 (testo integrale) — versione `24ce4fc4554c0750` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227606O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26044/2026 (testo integrale) — versione `2e1ea002ea78fa3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226044O&rows=1&wt=json
+- Corte costituzionale, n. 184/1986 (testo integrale) — versione `cc1:ca5a58d00716` — https://www.cortecostituzionale.it/scheda-pronuncia/1986/184
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|184/1986, pronuncia:Corte di Cassazione — civile|11135/2026, pronuncia:Corte di Cassazione — civile|18605/2026, pronuncia:Corte di Cassazione — civile|26044/2026, pronuncia:Corte di Cassazione — civile|5495/2022
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11135/2026

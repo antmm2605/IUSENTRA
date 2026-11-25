@@ -1,7 +1,7 @@
 # Processo di liberazione degli immobili dalle ipoteche
 
-- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 792 c.p.c., art. 793 c.p.c., art. 794 c.p.c., art. 795 c.p.c..
 
@@ -19,7 +19,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Se non sono state fatte richieste di espropriazione nei quaranta giorni successivi alla notificazione della dichiarazione al precedente proprietario e ai creditori iscritti, l'acquirente, nel termine perentorio di sessanta giorni dalla notificazione, deve depositare nei modi prescritti dal presidente del tribunale il prezzo offerto nonché il certificato del deposito, il titolo d'acquisto col certificato di trascrizione, un estratto autentico dello stato ipotecario e l'originale dell'atto notificato al precedente proprietario e ai creditori iscritti. 178. — _art. 792 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non sono state fatte richieste di espropriazione nei quaranta giorni successivi alla notificazione della dichiarazione al precedente proprietario e ai creditori iscritti, l'acquirente, nel termine perentorio di sessanta giorni dalla notificazione, deve depositare nei modi prescritti dal presidente del tribunale il prezzo offerto nonché il certificato del deposito, il titolo d'acquisto col certificato di trascrizione, un estratto autentico dello stato ipotecario e l'originale dell'atto notificato al precedente proprietario e ai creditori iscritti. — _art. 792 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Su presentazione da parte del cancelliere dei documenti indicati nell'articolo precedente, il presidente designa con decreto un giudice per il procedimento e fissa l'udienza di comparizione dell'acquirente, del precedente proprietario e dei creditori iscritti, e stabilisce il termine perentorio entro il quale il decreto deve essere notificato alle altre parti, a cura dell'acquirente. — _art. 793 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -40,7 +40,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - e dell’art. 792 cod. proc. civ., liberare gli immobili compravenduti dalle ipoteche sugli stessi insistenti, offrendo di pagare, a tal fine ed ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 23992/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Detta valutazione - si prosegue - va compiuta nel contraddittorio tra le parti, nella udienza ad hoc fissata ai sensi dell’art. 793 cod. proc. civ., attraverso l’ausilio di un esperto stimatore: determinato così il valore del bene, ove esso sia superiore al prezzo offerto, il terzo offerente può aumentare l’offerta ma, in caso contrario, la richiesta di liberazione va disattesa. — _Corte di Cassazione — civile, sez. 3, n. 23992/2023_ (passaggio letto nel testo integrale della pronuncia)
-- e art. 794 c.p.c. in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 4958/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -48,6 +47,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4958/2026.
 
 ## Fonti con versione
 - art. 792 c.p.c. (Deposito del prezzo) — testo vigente, aggiornamento archivio n.d., versione `91469b00c61f0875` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art792
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 794 c.p.c. (Provvedimenti del giudice) — testo vigente, aggiornamento archivio n.d., versione `2f91a6f43f88e782` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art794
 - art. 795 c.p.c. (Espropriazione) — testo vigente, aggiornamento archivio n.d., versione `f5604d1cd3eec2d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art795
 - Corte di Cassazione — civile, sez. 3, n. 23992/2023 (testo integrale) — versione `d9675153b7e91b39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023323992S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 4958/2026 (testo integrale) — versione `b7999e196d1f62fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026204958O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4958/2026

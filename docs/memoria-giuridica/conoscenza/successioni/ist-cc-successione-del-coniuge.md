@@ -1,7 +1,7 @@
 # Successione del coniuge
 
-- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 581 c.c., art. 582 c.c., art. 583 c.c., art. 584 c.c..
 
@@ -45,10 +45,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - e rimanevanocontumaci Zoppini Luca e Zoppini Cristian.Il Tribunale di Vicenza ha definito il giudizio in primo gradoproponendo le seguenti considerazioni: la rinunzia delle figlie della decuius, istituite erede testamentarie, aveva determinato l’applicazionedelle norme sulla successione legittima, con conseguente chiamata inconcorso, ai sensi dell’art. 581 c.c., del coniuge e delle tre figlie. — _Corte di Cassazione — civile, sez. 2, n. 18000/2026_ (passaggio letto nel testo integrale della pronuncia)
 - /2026 successivamente con gli eredi cui era stata trasferita la nuda proprietà, ecumulava a tale qualità quella di usufruttuaria dell’intero per effetto dellascito, godendo dell’azienda in virtù del titolo testamentario (nello stessosenso, con riferimento alla comunione impropria ex art. 581 c.c., nel testoanteriore alla riforma del diritto di famiglia: Cass. — _Corte di Cassazione — civile, sez. 2, n. 16914/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e di un terzo della metàrestante iure hereditatis ex art. 581 c.c. con riguardo alle sommeesistenti sul conto corrente e ai tre buoni di risparmio dell'importo di€ 50.000,00 ciascuno.Ha depositato memoria il Pubblico Ministero in persona del SostitutoProcuratore generale Stefano Pepe, concludendo per il rigetto delricorso.Hanno depositato memoria altresì i ricorrenti.RAGIONI DELLA DECISIONE1.-Il primo motivo del — _Corte di Cassazione — civile, sez. 2, n. 13857/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 581 del codice civile, promossi con ordinanze emesse il 3 novembre 1980 e l'8 giugno 1983 dal Tribunale di Napoli nei procedimenti civili vertenti tra Di Nuzzo Pasquale ed altre e Nuzzi Flora e tra Liguori Marco e Negri Maria iscritte al n. — _Corte costituzionale, n. 527/1988_ (passaggio letto nel testo integrale della pronuncia)
-- Da parte convenuta si eccepiva essere l'azione dell'attrice preordinata a quella di riduzione; se ne chiedeva perciò l'improponibilità in ragione del fatto che, essendosi aperta la successione legittima, la Follis non era erede ma legataria ex lege in forza dell'art. 581 del codice civile nel testo allora vigente, sicché qualsiasi domanda, direttamente o indirettamente preordinata alla riduzione delle donazioni, non avrebbe potuto essere proposta se non previa accettazione con beneficio di inventario, ex art. — _Corte costituzionale, n. 235/1985_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale, inoltre, dichiaròaperta la successione ab intestato di Caterina Mini’; dichiarò che l’ereditàera devoluta all’attore, deceduto in corso di causa e, per esso, al suo eredetestamentario Salvatore Cardinale in ragione di due terzi, nonché in favoredi Antonina Mini’ e Pietra Mini’, secondo le quote stabilite dall’art. 582 c.c.;condannò, infine, il convenuto a restituire l’immobile donato allacomunione degli eredi di Caterina Mini’ e, per essa, a Salvatore Cardinale,nonché al pagamento delle spese di lite e di c.t.u.2.- Ha proposto appello Gianluca Cardinale, denunciando la nullità dellasentenza di primo grado per la tardiva costituzione in giudizio dell’attore aisensi d — _Corte di Cassazione — civile, sez. 2, n. 27853/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 540, secondo comma, del codice civile, da parte della disposizione impugnata (come anche del successivo art. 582 c.c.) vale unicamente ad escludere che i diritti in argomento competano al coniuge autonomamente e cioè si cumulino con la quota riconosciutagli dagli articoli medesimi; che, per converso, il rinvio contenuto nell'art. — _Corte costituzionale, n. 527/1988_ (passaggio letto nel testo integrale della pronuncia)
+- 540, secondo comma, del codice civile; che tali diritti sono viceversa riconosciuti al coniuge putativo, secondo il rinvio operato dall'art. 584, primo comma, del codice civile, che espressamente richiama l'art. — _Corte costituzionale, n. 527/1988_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 13857/2026, Corte costituzionale, n. 527/1988, Corte costituzionale, n. 235/1985, Corte di Cassazione — civile, sez. 2, n. 27853/2026, Corte di Cassazione — civile, sez. 2, n. 17476/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026.
 
 ## Fonti con versione
 - art. 581 c.c. (Concorso del coniuge con i figli) — testo vigente, aggiornamento archivio n.d., versione `bfb086a36c54c9e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art581
@@ -72,10 +71,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 18000/2026 (testo integrale) — versione `03b3a7a368680b0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218000S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16914/2026 (testo integrale) — versione `edd6f6aa1bdd2a5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216914S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 13857/2026 (testo integrale) — versione `2682137fbbe48a96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026213857S&rows=1&wt=json
 - Corte costituzionale, n. 527/1988 (testo integrale) — versione `cc1:154ed7a74d5e` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/527
-- Corte costituzionale, n. 235/1985 (testo integrale) — versione `cc1:e3c00804c233` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/235
-- Corte di Cassazione — civile, sez. 2, n. 27853/2026 (testo integrale) — versione `8105e60ea6f9598a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227853O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15076/2023, pronuncia:Corte di Cassazione — civile|13857/2026, pronuncia:Corte di Cassazione — civile|27853/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|15076/2023

@@ -1,6 +1,6 @@
 # Attuazione dei provvedimenti
 
-- ID: `ist-cpc-attuazione-dei-provvedimenti` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-attuazione-dei-provvedimenti` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.36 c.p.c., art. 473-bis.37 c.p.c., art. 473-bis.38 c.p.c., art. 473-bis.39 c.p.c..
@@ -24,7 +24,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 ## Termini
 - Il creditore cui spetta la corresponsione periodica del contributo in favore suo o della prole, dopo la costituzione in mora del debitore, inadempiente per un periodo di almeno trenta giorni, può notificare il provvedimento o l'accordo di negoziazione assistita in cui è stabilita la misura dell'assegno ai terzi tenuti a corrispondere periodicamente somme di denaro al soggetto obbligato, con la richiesta di versargli direttamente le somme dovute, dandone comunicazione al debitore inadempiente. — _art. 473-bis.37 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando è instaurato successivamente tra le stesse parti un giudizio che ha ad oggetto la titolarità o l'esercizio della responsabilità genitoriale, il giudice dell'attuazione, anche d'ufficio, senza indugio e comunque entro quindici giorni adotta i provvedimenti urgenti che ritiene necessari nell'interesse del minore e trasmette gli atti al giudice di merito. — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Avverso l'ordinanza pronunciata dal giudice ai sensi del presente articolo è possibile proporre opposizione nelle forme dell'articolo 473-bis.12 entro il termine perentorio di dieci giorni dalla pronuncia del provvedimento in udienza o dalla comunicazione o dalla notificazione se anteriore . 178. — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Avverso l'ordinanza pronunciata dal giudice ai sensi del presente articolo è possibile proporre opposizione nelle forme dell'articolo 473-bis.12 entro il termine perentorio di dieci giorni dalla pronuncia del provvedimento in udienza o dalla comunicazione o dalla notificazione se anteriore . — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il creditore cui spetta la corresponsione periodica del contributo, per assicurare che siano soddisfatte o conservate le sue ragioni in ordine all'adempimento, può chiedere al giudice di autorizzare il sequestro dei beni mobili, immobili o crediti del debitore. — _art. 473-bis.36 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +34,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se nel corso dell'attuazione sorgono difficoltà che non ammettono dilazione, ciascuna parte e gli ausiliari incaricati possono chiedere al giudice, anche verbalmente, che adotti i necessari provvedimenti temporanei. — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Qualora il credito dell'obbligato nei confronti dei suddetti terzi sia stato già pignorato al momento della notificazione, all'assegnazione e alla ripartizione delle somme tra l'avente diritto al contributo e gli altri creditori provvede il giudice dell'esecuzione, il quale tiene conto anche della natura e delle finalità dell'assegno. 173. — _art. 473-bis.37 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora il credito dell'obbligato nei confronti dei suddetti terzi sia stato già pignorato al momento della notificazione, all'assegnazione e alla ripartizione delle somme tra l'avente diritto al contributo e gli altri creditori provvede il giudice dell'esecuzione, il quale tiene conto anche della natura e delle finalità dell'assegno. — _art. 473-bis.37 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

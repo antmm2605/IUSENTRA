@@ -1,6 +1,6 @@
 # Uso e dell'abitazione
 
-- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1021 c.c., art. 1022 c.c., art. 1023 c.c., art. 1024 c.c..
@@ -48,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - In particolare, i giudici di appello hanno escluso l’esistenza diun diritto reale di uso, rilevando che dagli atti emergesse solo unrapporto di natura obbligatoria e non la volontà di costituire un dirittoreale ai sensi dell’art. 1021 c.c. È stato evidenziato, nello specifico, chel’Associazione ONLUS gode dell’immobile con forti limitazioni,incompatibili con un diritto reale: l’uso è vincolato ai soggiorni dianziani residenti nei comuni concedenti, la durata è limitata a sei mesil’anno e i proprietari mantengono ampi poteri di controllo sullagestione, sulle tariffe e sulla manutenzi — _Corte di Cassazione — civile, sez. 5, n. 14810/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1024 c.c., abbia natura meramente dispositiva e siaposto a presidio degli esclusivi interessi del nudo proprietario, conconseguente derogabilità dell’incedibilità e pignorabilità del dirittostesso.Tale impostazione non può essere condivisa.Il diritto di abitazione (art. 1022 c.c.) possiede naturapersonalissima ed è conformato dal legislatore al solo ed esclusivosoddisfacimento dei bisogni abitativi del titolare e della sua famiglia.L’art. — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1021 cod.civ.) o il diritto di abitazione (ex art. 1022 cod.civ.), che devono essere attribuiti con contratto avente necessariamente forma scritta, richiesta ad substantiam dall'art. — _Corte di Cassazione — penale, sez. 3, n. 33627/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Infine, con l’ultimo motivo, parte ricorrente lamenta la violazione o falsa applicazione dell’art.1022 c.c. in riferimento all’art.360 n.3 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 30619/2025_ (passaggio letto nel testo integrale della pronuncia)
+- ), ma sono altri interessi di natura non patrimoniale, riconoscibili solo in connessione con la qualità di erede del coniuge, quali la conservazione della memoria del coniuge scomparso, il mantenimento del tenore di vita, delle relazioni sociali e degli status symbols goduti durante il matrimonio, con conseguente inapplicabilità, tra l'altro, dell'art. 1022 cod. civ., che regola l'ampiezza del diritto di abitazione in rapporto al bisogno dell'abitatore. — _Corte costituzionale, n. 310/1989_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 30619/2025, Corte di Cassazione — civile, sez. 1, n. 23615/2023, Corte di Cassazione — civile, sez. 5, n. 28424/2025, Corte di Cassazione — civile, sez. 2, n. 21125/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28677/2026.
 
 ## Fonti con versione
@@ -77,7 +78,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 2, n. 21411/2026 (testo integrale) — versione `79068e4671407a66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221411S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 14810/2026 (testo integrale) — versione `d40c401297e99de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514810O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 30619/2025 (testo integrale) — versione `cb13bfd9d7fcd1cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025330619O&rows=1&wt=json
+- Corte costituzionale, n. 310/1989 (testo integrale) — versione `cc1:a29522f697d9` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/310
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|310/1989, pronuncia:Corte di Cassazione — civile|30619/2025

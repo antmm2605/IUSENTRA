@@ -1,7 +1,7 @@
 # Violenza o minaccia a un pubblico ufficiale
 
-- ID: `ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p..
 
@@ -38,12 +38,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- CONSIDERATO IN FATTO E IN DIRITTO Visti gli atti, la sentenza impugnata (condanna per il delitto di cui all'art. 336 c.p.); Esaminati i motivi del ricorso proposto da Gangi Cristian, relativi alla mancata esclusione della recidiva, al mancato riconoscimento delle circostanze attenuanti, alla dosimetria della pena; Ritenuto il motivo inammissibile perché del tutto generico, non essendo stato dedotto alcunchè; Ritenuto, pertanto, che il ricorso deve essere dichiarato i — _Corte di Cassazione — penale, sez. 7, n. 40081/2026_ (passaggio letto nel testo integrale della pronuncia)
 - enza e convergente con quello del Tribunale in merito all'idoneità dell'opposizione all'attività di ufficio, essendo evidentemente irrilevante se il pubblico ufficiale minacciato non avesse il potere di assecondare la richiesta illegittima dell'imputato, in quanto è la contrarietà alla legge dell'atto richiesto che qualifica la condotta di cui all'art. 336 c.p.; Da quanto precede deriva la inammissibilità del ricorso dalla quale consegue ex art. — _Corte di Cassazione — penale, sez. 7, n. 39813/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 11428/26 COLONNA OSSERVA Visti gli atti e la sentenza impugnata (condanna per il reato di cui all'art. 336 cod. pen.); Esaminati i motivi di ricorso; Ritenuto, che il primo motivo di ricorso, attinente alla pretesa nullità della sentenza per mancato accoglimento dell'istanza di rinvio per legittimo impedimento del difensore, è manifestamente infondato, avendo la Corte sinteticamente ma puntualmente motivato in ordine all'assenza di ragioni per cui il difensore n — _Corte di Cassazione — penale, sez. 7, n. 39176/2026_ (passaggio letto nel testo integrale della pronuncia)
 - essa alla prova è consentita per il reato di ricettazione, punito con la reclusione da due a otto anni e posto a tutela di beni giuridici di rilievo «almeno pari» a quelli protetti dalle fattispecie oggetto del giudizio, nonché per alcuni delitti contro la pubblica amministrazione, quali la violenza o minaccia e la resistenza a pubblico ufficiale (artt. 336 e 337 cod. pen.), entrambi puniti con la reclusione sino a cinque anni, e l'oltraggio a pubblico ufficiale (art. — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.) e di violenza o minaccia a un pubblico ufficiale (art. 336 cod. pen.). — _Corte costituzionale, n. 111/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.1.- Riqualificato il fatto come violenza a un pubblico ufficiale, ai sensi dell'art. 336, primo comma, cod. pen., il giudice a quo assume la sussistenza di elementi idonei all'applicazione dell'esimente della particolare tenuità. — _Corte costituzionale, n. 172/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40081/2026, Corte di Cassazione — penale, sez. 7, n. 39176/2026, Corte costituzionale, n. 172/2025.
 
 ## Fonti con versione
 - art. 336 c.p. (Violenza o minaccia a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `1e7bcaea13395827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art336
@@ -59,12 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 7, n. 40081/2026 (testo integrale) — versione `4288944660f04849` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740081O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 39813/2026 (testo integrale) — versione `79f1fe5cf0cf8572` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739813O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39176/2026 (testo integrale) — versione `33ee043491a26fd9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739176O&rows=1&wt=json
 - Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
 - Corte costituzionale, n. 111/2026 (testo integrale) — versione `cc1:70b6296c72c8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/111
-- Corte costituzionale, n. 172/2025 (testo integrale) — versione `cc1:ba0624780107` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/172
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|172/2025, pronuncia:Corte di Cassazione — penale|39176/2026, pronuncia:Corte di Cassazione — penale|40081/2026
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|111/2026

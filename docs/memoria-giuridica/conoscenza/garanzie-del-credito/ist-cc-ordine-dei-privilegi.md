@@ -1,7 +1,7 @@
 # Ordine dei privilegi
 
-- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2777 c.c., art. 2778 c.c., art. 2779 c.c., art. 2780 c.c..
 
@@ -45,9 +45,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - la società, sebbene la predetta normapreveda che tale responsabilità, operante solo nel caso in cui il liquidatoreabbia esaurito le disponibilità della liquidazione senza aver soddisfatto idebiti tributari della società, sia commisurata al limite quantitativodell’importo dei crediti tributari che avrebbero trovato capienza in sede digraduazione ex art. 2777 c.c.Inoltre, la responsabilità in esame soggiace comunque al limitetemporale dei cinque anni dall’estinzione della società ex art. — _Corte di Cassazione — civile, sez. 5, n. 26364/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., dalpagamento degli stipendi dei lavoratori dipendenti, posto che l’ordine di preferenzain tema di crediti prededucibili, che impone l’adempimento prioritario dei creditida lavoro dipendente (art. 2777 cod. civ.) rispetto ai crediti erariali (art. — _Corte di Cassazione — penale, sez. 3, n. 31243/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., dal pagamento degli stipendi dei lavoratori dipendenti, posto che l'ordine di preferenza in tema di crediti prededucibili, che impone l'adempimento prioritario dei crediti da lavoro dipendente (art. 2777 cod. civ.) rispetto ai crediti erariali (art. — _Corte di Cassazione — penale, sez. 3, n. 28651/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pponenti ne hanno contestato la fondatezza) afferma la rilevanza della sollevata questione "in vista di una corretta graduazione dei privilegi in sede di rinvio"; che, ad avviso del rimettente, la questione non è manifestamente infondata, in quanto il privilegio riconosciuto dalla norma impugnata apporterebbe all'ordine dei privilegi previsto dall'art. 2777 cod. civ., nel testo modificato dalla legge 29 luglio 1975, n. — _Corte costituzionale, n. 345/2002_ (passaggio letto nel testo integrale della pronuncia)
 - 2751-bis numero 3, del codice civile (e, per quanto occorra, dell'art. 2777, lettera b), cod. civ.) "nella parte in cui prevede che hanno privilegio sui mobili i crediti riguardanti le provvigioni derivanti dal rapporto di agenzia e non i crediti per provvigioni dovute all'agente". — _Corte costituzionale, n. 1/2000_ (passaggio letto nel testo integrale della pronuncia)
-- Né la diversità dell'oggetto potrebbe essere di ostacolo alla possibilità di graduazione tra cause diverse di prelazione, considerato che, secondo il giudice a quo, dall'art. 2777 cod. civ. si argomenterebbe che le spese di giustizia per atti conservativi o l'espropriazione di beni mobili, nella misura in cui non hanno trovato capienza sulle somme ricavate dalla vendita di questi beni, devono essere soddisfatte per prime sul prezzo degli immobili. — _Corte costituzionale, n. 287/1991_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) rispetto ai crediti erariali (art. 2778 cod.civ.), vige nel solo ambito delle procedure esecutive e fallimentari e non può essererichiamato in contesti diversi, ove non opera il principio della par condiciocreditorum, al fine di escludere l’elemento soggettivo del reato.Alla luce di tale premessa, devono escludersi le violazioni di legge e le lacuneargomentative dedotte dalla difesa, avendo la C — _Corte di Cassazione — penale, sez. 3, n. 31243/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ., ma anche a tutte le altre prelazioni di cui alla graduazione dell'art. 2778 cod. civ. 1. — _Corte costituzionale, n. 113/2004_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 345/2002, Corte costituzionale, n. 287/1991, Corte di Cassazione — civile, sez. 1, n. 24833/2026, Corte di Cassazione — civile, sez. 1, n. 3233/2025, Corte di Cassazione — penale, sez. 3, n. 34079/2025, Corte di Cassazione — civile, sez. 3, n. 22105/2025.
 
 ## Fonti con versione
 - art. 2777 c.c. (Preferenza delle spese di giustizia e di altri crediti) — testo vigente, aggiornamento archivio n.d., versione `d43ddc89f5af2b2d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2777
@@ -78,9 +79,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 5, n. 26364/2026 (testo integrale) — versione `a3f923ada91503f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526364I&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 31243/2026 (testo integrale) — versione `8379098cb1690654` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026331243S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 28651/2026 (testo integrale) — versione `38b92443a5fe6ace` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026328651S&rows=1&wt=json
-- Corte costituzionale, n. 345/2002 (testo integrale) — versione `cc1:b2b135a79880` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/345
 - Corte costituzionale, n. 1/2000 (testo integrale) — versione `cc1:cf9bf29cff12` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/1
-- Corte costituzionale, n. 287/1991 (testo integrale) — versione `cc1:8da09f8d2c4e` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/287
+- Corte costituzionale, n. 113/2004 (testo integrale) — versione `cc1:71685d3f90f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/113
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|113/2004, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|345/2002
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

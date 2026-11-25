@@ -2,9 +2,9 @@
 
 | ID | Istituto | Sintesi | Fonti dirette | Stato | Sezioni | Revisione | Ultimo controllo |
 |---|---|---|---:|---|---:|---:|---|
-| `ist-cpc-arbitrato-societario` | [Arbitrato societario](ist-cpc-arbitrato-societario.md) | Norme di riferimento: art. 838-bis c.p.c., art. 838-ter c.p.c., art. 838-quater c.p.c., art. 838-quinquies c.p.c.. | 9 | verificata | 6/9 | r2 | 25/11/2026 12:51 |
-| `ist-cpc-arbitri` | [Arbitri](ist-cpc-arbitri.md) | Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c.. | 16 | verificata | 7/9 | r2 | 25/11/2026 12:51 |
-| `ist-cpc-convenzione-d-arbitrato` | [Convenzione d'arbitrato](ist-cpc-convenzione-d-arbitrato.md) | Norme di riferimento: art. 806 c.p.c., art. 807 c.p.c., art. 808 c.p.c., art. 808-bis c.p.c.. | 15 | verificata | 6/9 | r1 | 25/11/2026 12:51 |
-| `ist-cpc-impugnazioni-arbitrato` | [Impugnazioni (arbitrato)](ist-cpc-impugnazioni-arbitrato.md) | Norme di riferimento: art. 827 c.p.c., art. 828 c.p.c., art. 829 c.p.c., art. 830 c.p.c.. | 11 | verificata | 5/9 | r2 | 25/11/2026 12:51 |
-| `ist-cpc-lodo` | [Lodo](ist-cpc-lodo.md) | Norme di riferimento: art. 820 c.p.c., art. 821 c.p.c., art. 822 c.p.c., art. 823 c.p.c.. | 13 | verificata | 7/9 | r2 | 25/11/2026 12:51 |
-| `ist-cpc-procedimento-arbitrato` | [Procedimento (arbitrato)](ist-cpc-procedimento-arbitrato.md) | Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c.. | 23 | verificata | 6/9 | r2 | 25/11/2026 12:51 |
+| `ist-cpc-arbitrato-societario` | [Arbitrato societario](ist-cpc-arbitrato-societario.md) | Norme di riferimento: art. 838-bis c.p.c., art. 838-ter c.p.c., art. 838-quater c.p.c., art. 838-quinquies c.p.c.. | 6 | verificata | 6/9 | r4 | 25/11/2026 12:58 |
+| `ist-cpc-arbitri` | [Arbitri](ist-cpc-arbitri.md) | Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c.. | 16 | verificata | 7/9 | r4 | 25/11/2026 12:58 |
+| `ist-cpc-convenzione-d-arbitrato` | [Convenzione d'arbitrato](ist-cpc-convenzione-d-arbitrato.md) | Norme di riferimento: art. 806 c.p.c., art. 807 c.p.c., art. 808 c.p.c., art. 808-bis c.p.c.. | 15 | verificata | 6/9 | r3 | 25/11/2026 12:58 |
+| `ist-cpc-impugnazioni-arbitrato` | [Impugnazioni (arbitrato)](ist-cpc-impugnazioni-arbitrato.md) | Norme di riferimento: art. 827 c.p.c., art. 828 c.p.c., art. 829 c.p.c., art. 830 c.p.c.. | 11 | verificata | 5/9 | r4 | 25/11/2026 12:58 |
+| `ist-cpc-lodo` | [Lodo](ist-cpc-lodo.md) | Norme di riferimento: art. 820 c.p.c., art. 821 c.p.c., art. 822 c.p.c., art. 823 c.p.c.. | 14 | verificata | 7/9 | r4 | 25/11/2026 12:58 |
+| `ist-cpc-procedimento-arbitrato` | [Procedimento (arbitrato)](ist-cpc-procedimento-arbitrato.md) | Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c.. | 23 | verificata | 6/9 | r4 | 25/11/2026 12:58 |

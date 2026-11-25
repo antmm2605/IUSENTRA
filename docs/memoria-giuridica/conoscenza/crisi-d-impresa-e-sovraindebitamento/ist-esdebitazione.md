@@ -1,7 +1,7 @@
 # Esdebitazione (anche del debitore incapiente)
 
-- ID: `ist-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di esdebitazione al tribunale (per l'incapiente tramite l'OCC).
 
@@ -42,7 +42,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 27 del registro ordinanze 2026, ha sollevato questioni di legittimità costituzionale del medesimo art. 278, comma 2, del d.lgs. n. 14 del 2019, nella parte in cui prevede che l'esdebitazione opera «[n]ei confronti dei creditori per fatto o causa anteriori che non hanno partecipato al concorso [...] per la sola parte eccedente la percentuale attribuita nel concorso ai creditori di pari grado», anziché prevedere che «l'esdebitazione opera anche nei confronti dei creditori per fatto o causa — _Corte costituzionale, n. 104/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -51,13 +51,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Regola di Lex «crisi_esdebitazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 104/2026.
 
 ## Fonti con versione
 - art. 278 d.lgs. 14/2019 (CCII) (Esdebitazione: oggetto) — testo vigente, aggiornamento archivio 21/11/2026, versione `5a763bc0f8d813c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art278
 - art. 282 d.lgs. 14/2019 (CCII) (Condizioni e procedimento di esdebitazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `7e33e95b1c6f6459` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art282
 - art. 283 d.lgs. 14/2019 (CCII) (Esdebitazione del sovraindebitato incapiente) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6ac5baf2b5f991f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283
-- Corte costituzionale, n. 104/2026 (testo integrale) — versione `cc1:9ccfd15100a8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/104
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -65,3 +65,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|104/2026
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|104/2026

@@ -1,7 +1,7 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.
 
@@ -41,11 +41,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 311 del 2004, senza decidere gli ulteriori profilidi nullità derivanti dalla causa concreta elusiva, dalla simulazione e dallaviolazione dell’art. 79 della legge n. 392 del 1978. — _Corte di Cassazione — civile, sez. 3, n. 28152/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 311 del 2004e la mancanza di prova di uno scopo elusivo, nonché l’inammissibilità,per tardività, della deduzione fondata sull’art. 79 l. n. 392 del 1978.5. — _Corte di Cassazione — civile, sez. 3, n. 22689/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 19, daloro locato ad uso commerciale.La conduttrice si costituiva e deduceva che nel contratto il canoneera stato fissato in Lire 2.000.000 per mese per il primo anno, in Lire2.500.000 per il secondo e fissato, mediante la scrittura privata del5.6.1989, in Lire 3.000.000 al mese; che tali clausole erano contrarieall’art. 79 l. 392/1978 e chiedeva la dichiarazione di nullità del contratto ein via riconvenzionale, previo accertamento del canone dovuto, lacondanna delle intimanti al pagamento della somma di euro 179.281,09 odella minor somma, limitata agli aggiornamenti Istat pur ritenuti nondovuti nella misura richiesta, di euro 23.324,86.Emessa ordinanza di rilascio e disposto il — _Corte di Cassazione — civile, sez. 3, n. 19369/2026_ (passaggio letto nel testo integrale della pronuncia)
-- he ha previsto la possibilità di stipulare patti in deroga all'equo canone - potrebbe essere cessata l'esigenza di calmierare il mercato delle locazioni ed essere quindi venuta meno la ragione giustificatrice delle norme di tutela contenute nella legge sull'equo canone; che tale situazione darebbe luogo al dubbio di legittimità costituzionale dell'art. 79 della legge n. 392 del 1978, poiché sarebbero superate le ragioni dell'antigiuridicità del pagamento di somme in eccedenza rispetto all'equo canone; che, a parere del giudice a quo, le norme che impongono l'equo canone sarebbero inoltre contrarie agli artt. — _Corte costituzionale, n. 298/2003_ (passaggio letto nel testo integrale della pronuncia)
-- - decisive ai fini della preclusione, rimanendo infatti comune aidue giudizi l’accertamento della natura prevalentemente abitativa delrapporto e dell’insufficienza degli elementi addotti per affermarne laprevalente destinazione commerciale;con il secondo motivo, la ricorrente censura la sentenza impugnataper violazione e/o falsa applicazione dell’art. 80 legge n. 392/1978 edell’art. — _Corte di Cassazione — civile, sez. 3, n. 29676/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.300.000; che l’immobile erastato destinato fin dall’inizio della locazione ad uso abitativo del conduttore edella sua famiglia; che il locatore Antonio Mucciolo, con raccomandata del27.11.2000, gli aveva comunicato di essere a conoscenza della circostanza,invocando, ai sensi dell’art. 80, comma 2, della legge n. 392/1978,l’applicazione del regime giuridico corrispondente all’uso effettivo (quelloabitativo), e dunque la durata quadriennale del contratto, con prossimascadenza al 31.10.2002; che deceduto il locatore, il suo avente causa,Pasquale Mucciolo, lo aveva convenuto in giudizio per ottenere la risoluzionedel contratto e il risarcimento dei danni per inadempim — _Corte di Cassazione — civile, sez. 3, n. 9298/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 79, secondo comma, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani) e degli artt. — _Corte costituzionale, n. 287/2002_ (passaggio letto nel testo integrale della pronuncia)
+- nazione dell’immobile locato ad uso non abitativo e condannando la Corradi alla rifusione in favore di controparte delle spese del giudizio di appello, compensate invece quelle del primo grado; in motivazione ha osserv ato , anzitutto, che il mutamento di destinazione dell’immobile locato doveva ritenersi ad ogni effetto determinato, ai sensi dell’art. 80 l. n. 392 del 1978, in mancanza di opposizione della locatrice, trascorsi tre mesi dalla conoscenza dello stesso, nella specie sicuramente acquisita quanto meno dal 30 marzo 2020 (data in cui ella ricevette la missiva con la quale il conduttore le aveva chiesto una riduzione del canone in ragione dell’emergenza legata all’epidemia da Covid-19 e dei suoi effetti sul — _Corte di Cassazione — civile, sez. 3, n. 20782/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 80, secondo comma, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), promosso con ordinanza emessa il 15 gennaio 2000 dal tribunale di Ancona, sezione distaccata di Jesi, nel procedimento civile vertente tra Zucchi Federico e la Medi Baldini s.r.l., iscritta al n. — _Corte costituzionale, n. 463/2000_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 80, primo comma, della legge 27 luglio 1978, n. 392 ("Disciplina delle locazioni di immobili urbani"), promosso con ordinanza emessa il 26 aprile 1982 dal Tribunale di Genova, iscritta al n. — _Corte costituzionale, n. 185/1988_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +52,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- art. 80 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 185/1988); il testo va letto con le pronunce della Corte.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 22689/2026, Corte di Cassazione — civile, sez. 3, n. 19369/2026, Corte costituzionale, n. 298/2003, Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte di Cassazione — civile, sez. 3, n. 9298/2026, Corte costituzionale, n. 268/1993.
 
 ## Fonti con versione
 - art. 79 l. 392/1978 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `4328465fa0130e64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art79
@@ -64,11 +65,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 308/1987 (testo integrale) — versione `cc1:5c13b1e4faf1` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/308
 - Corte di Cassazione — civile, sez. 3, n. 28152/2026 (testo integrale) — versione `512c1c7093f34cff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328152O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 22689/2026 (testo integrale) — versione `eb6f3898c764d1e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322689I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 19369/2026 (testo integrale) — versione `14b8b1827f816a2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319369O&rows=1&wt=json
-- Corte costituzionale, n. 298/2003 (testo integrale) — versione `cc1:6bca19e5db5b` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/298
-- Corte di Cassazione — civile, sez. 3, n. 29676/2026 (testo integrale) — versione `a54bb8daad9bfb5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329676O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9298/2026 (testo integrale) — versione `b977c8672333cfaa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309298O&rows=1&wt=json
+- Corte costituzionale, n. 287/2002 (testo integrale) — versione `cc1:ef1ca1a2596c` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/287
+- Corte di Cassazione — civile, sez. 3, n. 20782/2025 (testo integrale) — versione `0b5c3476f476ebc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320782O&rows=1&wt=json
+- Corte costituzionale, n. 463/2000 (testo integrale) — versione `cc1:70795f2f0922` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/463
+- Corte costituzionale, n. 185/1988 (testo integrale) — versione `cc1:215cd16ac2bd` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/185
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|287/2002, pronuncia:Corte costituzionale|463/2000, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte costituzionale|298/2003, pronuncia:Corte di Cassazione — civile|22689/2026, pronuncia:Corte di Cassazione — civile|29676/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|185/1988, pronuncia:Corte di Cassazione — civile|19369/2026, pronuncia:Corte di Cassazione — civile|9298/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

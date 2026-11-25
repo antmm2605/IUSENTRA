@@ -1,6 +1,6 @@
 # Superficie
 
-- ID: `ist-cc-superficie` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-superficie` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 952 c.c., art. 953 c.c., art. 954 c.c., art. 955 c.c..
@@ -45,9 +45,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 934 c.c.), il concessionario acquista latitolarità di un diritto reale assimilabile, rispettivamente, al diritto disuperficie o alla proprietà superficiaria (art. 952 c.c., commi 1 e 2), aseconda che il fabbricato non sia ancora ovvero sia già esistente.- In tali ipotesi, pertanto, la soggettività passiva ai fini dell’IMU trovafondamento nel D.lgs. — _Corte di Cassazione — civile, sez. 5, n. 26655/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 934 c.c.), il concessionario acquista la titolarità di undiritto reale assimilabile, rispettivamente, al diritto di superficie o allaproprietà superficiaria (art. 952 c.c., commi 1 e 2), a seconda che ilfabbricato non sia ancora ovvero sia già esistente».Nel caso in esame, infatti, la convenzione intercorsa tra le parti fa esplicitorichiamo alla disciplina dell’accessione (art. — _Corte di Cassazione — civile, sez. 5, n. 26660/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il diritto di superficie è, infatti, un dirittoreale; ai sensi dell'art. 952 c.c. rubricato "costituzione del diritto disuperficie", il proprietario del fondo può "costituire" il diritto di fare emantenere al di sopra del suolo una costruzione a favore di altri, che neacquista la proprietà. — _Corte di Cassazione — civile, sez. 5, n. 25213/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Comune rileva che il caratterestagionale e la rimovibilità delle opere non costituiscono elementi dirimentiper escludere la costituzione di un diritto superficiario, né l'art. 953 c.c.osta alla configurabilità dello stesso in relazione a strutture temporanee.4.Con la terza censura proposta ai sensi dell’art. — _Corte di Cassazione — civile, sez. 5, n. 27120/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ.), ove questasia sottoposta a tempo determinato (art. 953 cod. civ.), l’estinzione deldiritto reale di godimento del superficiario per decorso del termine, al paridi quanto avviene per l’usufrutto (art. — _Corte di Cassazione — civile, sez. 1, n. 13322/2026_ (passaggio letto nel testo integrale della pronuncia)
 - o decreto, non consente di ricondurre la concessione a terzidell’utilizzo di un terreno agli obblighi "di permettere", di cui alla lett.l), che si riferiscono a diritti personali piuttosto che a diritti reali, senzache rilevi la durata determinata e non permanente del diritto disuperficie, atteso che dalla fissazione di un termine, consentita dall'art.953 c.c., non deriva il mutamento della natura reale di tale situazionesoggettiva (Cass. — _Corte di Cassazione — civile, sez. 5, n. 12991/2026_ (passaggio letto nel testo integrale della pronuncia)
+- e dell’art. 955 cod. civ., per aver laCTR ritenuto che la superficie valutabile ai fini dell’accertamento fiscalefosse pari a 200 - anziché a 158 – mq., erroneamente valorizzando il solodato catastale.3.1. — _Corte di Cassazione — civile, sez. 5, n. 25541/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 27120/2026, Corte di Cassazione — civile, sez. 5, n. 22139/2024, Corte di Cassazione — civile, sez. 5, n. 22094/2024, Corte di Cassazione — civile, sez. 2, n. 25537/2026, Corte di Cassazione — civile, sez. U, n. 31310/2024.
 
 ## Fonti con versione
 - art. 952 c.c. (Costituzione del diritto di superficie) — testo vigente, aggiornamento archivio n.d., versione `fef9d5d139415c9c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art952
@@ -71,9 +72,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 5, n. 26655/2026 (testo integrale) — versione `240f830215bbf842` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526655O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 26660/2026 (testo integrale) — versione `06b920ece0df0d97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526660O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 25213/2026 (testo integrale) — versione `3652bc8436646ae7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525213O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27120/2026 (testo integrale) — versione `012dd1277105e424` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527120O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 13322/2026 (testo integrale) — versione `454bfbb86155c230` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113322O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 12991/2026 (testo integrale) — versione `669a0f706ce982c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026512991O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 25541/2026 (testo integrale) — versione `6053e8e0ca6090d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525541O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25541/2026, pronuncia:Corte di Cassazione — civile|27120/2026

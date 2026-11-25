@@ -1,6 +1,6 @@
 # Competenza (principi e organi della giurisdizione amministrativa)
 
-- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 13 c.p.a., art. 14 c.p.a., art. 15 c.p.a., art. 16 c.p.a..
@@ -34,7 +34,7 @@
 - Sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni è inderogabilmente competente il tribunale amministrativo regionale nella cui circoscrizione territoriale esse hanno sede. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tribunale amministrativo regionale è comunque inderogabilmente competente sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni i cui effetti diretti sono limitati all'ambito territoriale della regione in cui il tribunale ha sede. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Per le controversie riguardanti pubblici dipendenti è inderogabilmente competente il tribunale nella cui circoscrizione territoriale è situata la sede di servizio. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
-- Negli altri casi è inderogabilmente competente, per gli atti statali, il Tribunale amministrativo regionale del Lazio, sede di Roma e, per gli atti dei soggetti pubblici a carattere ultra regionale, il tribunale amministrativo regionale nella cui circoscrizione ha sede il soggetto. 4. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+- Negli altri casi è inderogabilmente competente, per gli atti statali, il Tribunale amministrativo regionale del Lazio, sede di Roma e, per gli atti dei soggetti pubblici a carattere ultra regionale, il tribunale amministrativo regionale nella cui circoscrizione ha sede il soggetto. — _art. 13 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - La competenza è funzionalmente inderogabile altresì per i giudizi di cui agli articoli 113 e 119, nonché per ogni altro giudizio per il quale la legge o il presente codice individuino il giudice competente con criteri diversi da quelli di cui all'articolo 13. — _art. 14 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- te, ritiene che in casi come quello di specie, avente per oggetto l'impugnazione di un atto adottato da un'amministrazione centrale con effetti non limitati alla sola Regione Lombardia e ai soli ricorrenti, ma disciplinanti lo status di plurimi soggetti «sparsi su tutto il territorio nazionale», sia applicabile il comma 1, anziché il comma 2, dell'art. 13 cod. proc. amm., con la conseguenza che, escluso il criterio del "foro del pubblico impiego", sarebbe competente il TAR Lazio, sede di Roma. — _Corte costituzionale, n. 81/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 3 Cost., di ragionevolezza e di coerenza dell'ordinamento giuridico, stante la mancanza di una ragione giustificatrice, idonea a sorreggere la deroga ai criteri ordinari ex art. 13 del codice del processo amministrativo, ai sensi del quale, per effetto degli indici di collegamento territoriale, la competenza spetterebbe in primis allo stesso giudice rimettente, ossia al TAR Calabria, sezione staccata di Reggio Calabria. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
 - La seconda parte dell’art. 13, comma 1, c.p.a. stabilisce che “ il tribunale amministrativo regionale è comunque inderogabilmente competente sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni i cui effetti diretti sono limitati all’ambito territoriale della regione in cui il tribunale ha sede ”. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025_ (passaggio letto nel testo integrale della pronuncia)
-- lo ed i criteri di imputazione del prelievo sono contestati dalle ricorrenti; Considerato che la competenza a conoscere di tali atti generali dell’amministrazione centrale, dettati al fine di garantire l’uniformità della procedura di riscossione dei prelievi supplementari su tutto il territorio nazionale, spetta – ai sensi dei commi 3 e 4 bis dell’art. 13 c.p.a. – al T.A.R. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 164 del 2013) questione di legittimità costituzionale degli artt. 14 e 135, comma 1, lettera p), del codice del processo amministrativo di cui al decreto legislativo 2 luglio 2010, n. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
 - 13, c.p.a.), sia quella funzionale (art. 14, c.p.a.); dall’altro lato, ha previsto l’obbligo per il giudice adito di decidere sulla competenza prima di provvedere sulla domanda cautelare (art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 15, commi 1, 2 e 3, dell'Allegato 1 (codice del processo amministrativo) al decreto legislativo 2 luglio 2010, n. — _Corte costituzionale, n. 81/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 69) - cosiddetto «secondo correttivo» al codice del processo amministrativo -, la prevede espressamente «anche in ordine alle misure cautelari», peraltro esplicitando una regola già contenuta, sin dall'inizio, nel successivo art. 16 del codice del processo amministrativo. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
+- Diversamente opinando si determinerebbe, infatti, un’applicazione (analogica) dell’art. 16 c.p.a., palesemente incostituzionale, in quanto si consentirebbe al Consiglio di Stato di decidere una controversia della quale sia parte, in spregio al principio sancito dall’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4542/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,17 +60,20 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 81/2022, Corte costituzionale, n. 159/2014, CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4488/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 8408/2024, Corte costituzionale, n. 119/2021.
 
 ## Fonti con versione
 - art. 13 c.p.a. (Competenza territoriale inderogabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `ca2781581f1c7471` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art13
 - art. 14 c.p.a. (Competenza funzionale inderogabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `f9851a8b27349e7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art14
 - art. 15 c.p.a. (Rilievo dell'incompetenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `e2f7152abaca34d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art15
 - art. 16 c.p.a. (Regolamento di competenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `de16b07e77ea7119` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art16
-- Corte costituzionale, n. 81/2022 (testo integrale) — versione `cc1:791243fd89b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/81
-- Corte costituzionale, n. 159/2014 (testo integrale) — versione `cc1:4c3fc57bc3da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/159
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025 (testo integrale) — versione `09169b413b1f7de3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202403669&nomeFile=202505036_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025 (testo integrale) — versione `41b92cf776432a58` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202303772&nomeFile=202504710_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 159/2014 (testo integrale) — versione `cc1:4c3fc57bc3da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/159
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024 (testo integrale) — versione `f2b7b295489bb4be` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202307240&nomeFile=202409552_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 81/2022 (testo integrale) — versione `cc1:791243fd89b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/81
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 4542/2026 (testo integrale) — versione `3b2aab9763e0b9e7` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508727&nomeFile=202604542_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408408/2024
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604542/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408408/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202504710/2025

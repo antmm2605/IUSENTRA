@@ -1,7 +1,7 @@
 # Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)
 
-- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 14/2019 (CCII), art. 28 d.lgs. 14/2019 (CCII), art. 29 d.lgs. 14/2019 (CCII), art. 30 d.lgs. 14/2019 (CCII).
 
@@ -44,7 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 45 e 47 c.p.c., nonché dell'art. 29, co. 2, d.lgs. 14/2019 (implicitamente richiamato dall'art. — _Corte di Cassazione — civile, sez. 1, n. 21731/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -54,7 +54,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21731/2025, Corte di Cassazione — civile, sez. 3, n. 21833/2025.
 
 ## Fonti con versione
 - art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
@@ -64,8 +65,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 31 d.lgs. 14/2019 (CCII) (Salvezza degli effetti) — testo vigente, aggiornamento archivio 21/11/2026, versione `508efd2336894150` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art31
 - art. 32 d.lgs. 14/2019 (CCII) (Competenza sulle azioni che derivano dall'apertura delle procedure di liquidazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `fd2cbbd6e78868b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art32
 - art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
-- Corte di Cassazione — civile, sez. 1, n. 21731/2025 (testo integrale) — versione `d3527dce4fab934b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025121731O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025

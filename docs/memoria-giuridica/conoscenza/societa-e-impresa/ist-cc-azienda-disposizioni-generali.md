@@ -1,6 +1,6 @@
 # Azienda: disposizioni generali
 
-- ID: `ist-cc-azienda-disposizioni-generali` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-azienda-disposizioni-generali` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2555 c.c., art. 2556 c.c., art. 2557 c.c., art. 2558 c.c..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., violazione e/o falsa applicazione degli artt.2555 cod. civ. e 36 l. — _Corte di Cassazione — civile, sez. 1, n. 28571/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Anche qui la censura attiene, dunque, alla ricognizione dellafattispecie concreta e non alla sua qualificazione giuridica, sicché valga quantogià considerato nello scrutinio del primo motivo.6.1 – Stessa sorte segue, infine, il quarto motivo.Il mezzo, pur richiamando plurime norme (artt. 2555 c.c., 36 L. — _Corte di Cassazione — civile, sez. 3, n. 25717/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ai sensi dell’art. 2555 cod. civ. – com’è noto – l’azienda è il complessodei beni organizzati dall'imprenditore per l’esercizio dell’impresa.Nei gradi di merito, è stato accertato congruamente che, a fronte dellaformale cessione di alcuni beni mobili strumentali alle società Caporama e WafeTours, la fallita ha in realtà ceduto alle stesse, senza alcun corrispettivo, i proprirami d — _Corte di Cassazione — penale, sez. 5, n. 31425/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il quinto motivo, il ricorrente deduce violazione e falsaapplicazione dell’art. 2556 c.c. in relazione all’art. — _Corte di Cassazione — civile, sez. L, n. 25368/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 2556 c.c. Omessa, insufficiente o contraddittoriamotivazione in relazione alla mancata iscrizione al registro impresedell’azione di nullità del contratto di cessione d’azienda.Tris, in sostanza, sostiene che Artu 2017 avrebbe avuto i poteri perconcludere validamente la cessione dell’azienda Bagni Mangini, mentre laCorte d’Appello avrebbe errato nel ritenere — _Corte di Cassazione — civile, sez. 3, n. 24244/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art.2556 c.c. Erroneainterpretazione della disciplina della vendita a rate con riserva dellaproprietà . Rileva la società ricorrente che, secondo la Corte d’Appello di Milano,essa sarebbe stata inadempiente per non aver precisato nella ce — _Corte di Cassazione — civile, sez. 2, n. 17495/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 2555 e seguenti del codice civile: segnatamente, è previsto che la cessione dell'autorizzazione o dell'accreditamento possa avvenire in qualsiasi forma, invece che nelle sole forme di cui all'art. 2556 cod. civ.; la cessione è sottoposta alla condizione sospensiva del decreto di voltura, non contemplata nel codice civile; il cessionario potrebbe subentrare nell'intero complesso delle attività o in più moduli, senza alcuna ulteriore specificazione e in deroga all'art. — _Corte costituzionale, n. 227/2015_ (passaggio letto nel testo integrale della pronuncia)
+- one totalitaria diquote societarie e la cessione di azienda.4.9.Così posta la questione, va pure considerato che chi aliena un’aziendasoggiace ad una peculiare disciplina legale perché, ad esempio, hal’obbligo di astenersi dall’intraprendere una nuova attività imprenditorialeche si ponga in concorrenza con l’azienda ceduta per oggetto o ubicazione(art. 2557 cod. civ.) e, nel contempo, cede all’acquirente crediti, debiti erapporti contrattuali inerenti all’azienda ceduta ed all’impresa con essaesercitata (artt. — _Corte di Cassazione — civile, sez. 5, n. 28495/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1499/2022, pubblicata il 14 dicembre 2022, la Corted’appello di Brescia rigettava il gravame proposto da Pad Multienergys.p.a.Riteneva che il collegamento tra i contratti di gestione e fornitura el’accordo aziendale comportasse il subentro della cessionaria anche inquest’ultimo ai sensi dell’art. 2558 c.c. e che le relative condizionieconomiche conservassero efficacia, in forza della clausola di ultrattività,sino alla stipulazione di un nuovo accordo. — _Corte di Cassazione — civile, sez. 3, n. 28859/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Contestava, in particolare,di essere subentrata nell’Accordo aziendale del 16 luglio 2014 esostenendo che la vicenda era regolata dalla disciplina speciale disettore e non dall’art. 2558 c.c.; affermava inoltre l’erroneità delcollegamento negoziale tra contratto di fornitura e accordo aziendale,l’illegittimità della clausola di ultrattività dell’accordo e il mancatoassolvimento dell’onere probatorio in ordine ai crediti azionati.2. — _Corte di Cassazione — civile, sez. 3, n. 28400/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Sosteneva, in sintesi, che l’art. 2558 c.c. non fosse applicabileagli accordi collettivi aziendali, soggetti alla disciplina speciale delsettore carburanti e vincolanti soltanto per i soggetti che li avevanosottoscritti. — _Corte di Cassazione — civile, sez. 3, n. 28408/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28571/2026, Corte di Cassazione — civile, sez. 3, n. 25717/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 3, n. 24244/2026, Corte di Cassazione — civile, sez. 2, n. 17495/2026, Corte di Cassazione — civile, sez. 1, n. 28572/2026.
 
 ## Fonti con versione
 - art. 2555 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `5a93da9316b3bd05` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2555
@@ -72,12 +73,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 28571/2026 (testo integrale) — versione `e3b104908e519dac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128571O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25717/2026 (testo integrale) — versione `9b4f10509afc1ef3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325717O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 31425/2026 (testo integrale) — versione `5daf84787fa7cadf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531425S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 25368/2026 (testo integrale) — versione `e3e5a501533e8f22` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25368O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24244/2026 (testo integrale) — versione `477ef26e4ec48785` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324244O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 17495/2026 (testo integrale) — versione `cb5d5051604b5503` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217495O&rows=1&wt=json
+- Corte costituzionale, n. 227/2015 (testo integrale) — versione `cc1:8b2ddb4bb940` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/227
+- Corte di Cassazione — civile, sez. 5, n. 28495/2026 (testo integrale) — versione `b2ede0b73cad0488` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528495O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28859/2026 (testo integrale) — versione `7b6715100940fee9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328859O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28400/2026 (testo integrale) — versione `2699f04ba4b9c37d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328400O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28408/2026 (testo integrale) — versione `9dea9bfa2c261a58` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328408O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|227/2015, pronuncia:Corte di Cassazione — civile|28400/2026, pronuncia:Corte di Cassazione — civile|28408/2026, pronuncia:Corte di Cassazione — civile|28495/2026, pronuncia:Corte di Cassazione — civile|28859/2026, pronuncia:Corte di Cassazione — civile|17495/2026, pronuncia:Corte di Cassazione — civile|24244/2026, pronuncia:Corte di Cassazione — civile|25368/2026, pr
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

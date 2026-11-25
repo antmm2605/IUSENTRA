@@ -1,7 +1,7 @@
 # Vendita e dell'assegnazione: disposizioni generali
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 567 c.p.c., art. 568 c.p.c., art. 568-bis c.p.c., art. 569 c.p.c..
 
@@ -14,7 +14,7 @@
 ## Presupposti
 - Un termine di quarantacinque giorni è inoltre assegnato al creditore dal giudice, quando lo stesso ritiene che la documentazione da questi depositata debba essere completata. — _art. 567 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la proroga non è richiesta o non è concessa, oppure se la documentazione non è integrata nel termine assegnato ai sensi di quanto previsto nel periodo precedente, il giudice dell'esecuzione, anche d'ufficio, dichiara l'inefficacia del pignoramento relativamente all'immobile per il quale non è stata depositata la prescritta documentazione. — _art. 567 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il giudice dichiara altresì l'estinzione del processo esecutivo se non vi sono altri beni pignorati. 173. — _art. 567 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice dichiara altresì l'estinzione del processo esecutivo se non vi sono altri beni pignorati. — _art. 567 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Agli effetti dell'espropriazione il valore dell'immobile è determinato dal giudice avuto riguardo al valore di mercato sulla base degli elementi forniti dalle parti e dall'esperto nominato ai sensi dell'articolo 569, primo comma. — _art. 568 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il prezzo base determinato ai sensi dell'articolo 568 è maggiore del prezzo offerto, il giudice fissa un termine di dieci giorni per integrare l'offerta e la cauzione, adeguandole al prezzo base. — _art. 569-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -48,12 +48,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., procedimento del quale ordinarel’estinzione, come disposto dall’art. 567 cod. proc. civ.L’opposizione veniva rigettata dal Tribunale di Bari con lasentenza n. — _Corte di Cassazione — civile, sez. 3, n. 26764/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ.; inefficacia del pignoramento ai sensidell’art. 567 cod. proc. civ.; mancata comparizione all’udienza successivadi cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 17397/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ‘terzo’ proprietario dei beni la legittimazione a fare valere la sopravvenutainefficacia del pignoramento nel caso di mancata produzione delladocumentazione ipocatastale; la qualità di ‘interessato’ legittima il terzo adedurre “la violazione dell’art. 567 cod. proc. civ. per omesso rilievo dellamancata integrazione della documentazione necessaria ad assicurare lacontinuità delle trascrizioni”; VIII “violazione degli artt. — _Corte di Cassazione — civile, sez. 3, n. 12964/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2.- Il giudice a quo riferisce che, nell'ambito del processo esecutivo pendente innanzi a sé, il creditore procedente aveva presentato, in data 25 luglio 2014, istanza di vendita ai sensi dell'art. 567, comma 1, del codice di procedura civile; che, pendendo trattative per il bonario componimento della controversia esecutiva, non aveva provveduto al deposito della documentazione ipocatastale entro il termine di centoventi giorni dal deposito del ricorso per la vendita, previsto dall'art. — _Corte costituzionale, n. 191/2016_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 567, secondo comma e quarto comma, del codice di procedura civile promosso con ordinanza del 28 giugno 2004 dal Tribunale di Caltanissetta sull'esecuzione proposta dal Banco di Credito Siciliano s.p.a. — _Corte costituzionale, n. 379/2005_ (passaggio letto nel testo integrale della pronuncia)
-- 64 (Disciplina transitoria per i termini di deposito della documentazione prescritta dal secondo comma dell'art. 567 del codice di procedura civile), convertito in legge 14 maggio 1999, n. — _Corte costituzionale, n. 16/2001_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 568 del codice di procedura civile imporrebbe all'esperto di elaborare la stima in base al valore di mercato, e «non già al presumibile valore di realizzo del bene». — _Corte costituzionale, n. 90/2019_ (passaggio letto nel testo integrale della pronuncia)
+- Peraltro, è evidente che, essendo la destinazione urbanistica del terreno (censito al catasto terreni o, se costituente pertinenza di un edificio censito nel nuovo catasto edilizio urbano, di superficie superiore a cinquemila metri quadri) rilevante ai fini della determinazione del valore dell'immobile (art. 568 cod. proc. civ.), non può l'esperto nominato dal giudice dell'esecuzione (né il giudice stesso) prescindere dall'acquisire autonomamente conoscenza di tale destinazione. — _Corte costituzionale, n. 379/2005_ (passaggio letto nel testo integrale della pronuncia)
+- e infine ceduto ad Aragorn).Anche in questa nota di iscrizione originaria, l’immobile era descrittocon i medesimi dati: Foglio 6, Mappale 497, Subalterno 2.Nel corso del procedimento esecutivo, all’udienza del 8 maggio2018 ex art. 569 c.p.c.: il Custode e Delegato alla vendita segnalavache la descrizione catastale era parzialmente inesatta: il subalternocorretto del bene non era il “sub. — _Corte di Cassazione — civile, sez. 3, n. 25306/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ., «sia nella parte in cui prevede che il compenso dell'esperto stimatore nominato ex art. 569 c.p.c. venga liquidato sulla scorta del ricavato della vendita, anzich[é] in base al valore di stima (come previsto dall'art. — _Corte costituzionale, n. 90/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte di Cassazione — civile, sez. 3, n. 12964/2026, Corte costituzionale, n. 191/2016, Corte costituzionale, n. 16/2001, Corte di Cassazione — civile, sez. 2, n. 5358/2026, Corte di Cassazione — civile, sez. 3, n. 2191/2026.
 
 ## Fonti con versione
 - art. 567 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1dc530f90543b36f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art567!vig=2022-10-17
@@ -71,13 +72,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 569 c.p.c. (Provvedimento per l'autorizzazione della vendita) — testo vigente, aggiornamento archivio n.d., versione `c71275c99d9142dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art569
 - art. 569-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 569-bis c.p.c. (Modalità della vendita diretta) — testo vigente, aggiornamento archivio n.d., versione `3696999b1fad0343` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art569bis
-- Corte di Cassazione — civile, sez. 3, n. 26764/2026 (testo integrale) — versione `d8c94657bc0a6192` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326764O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 17397/2026 (testo integrale) — versione `9d712c518254e403` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317397O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 12964/2026 (testo integrale) — versione `ad25173c818aa87e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026312964O&rows=1&wt=json
-- Corte costituzionale, n. 191/2016 (testo integrale) — versione `cc1:f8eab8ecf58b` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/191
 - Corte costituzionale, n. 379/2005 (testo integrale) — versione `cc1:800f5da855dc` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/379
-- Corte costituzionale, n. 16/2001 (testo integrale) — versione `cc1:fba6408ad299` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/16
+- Corte costituzionale, n. 90/2019 (testo integrale) — versione `cc1:ce7354e2f317` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/90
+- Corte di Cassazione — civile, sez. 3, n. 25306/2026 (testo integrale) — versione `1c74a1ceb0788966` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325306O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|25306/2026, pronuncia:Corte costituzionale|16/2001, pronuncia:Corte costituzionale|191/2016, pronuncia:Corte di Cassazione — civile|12964/2026, pronuncia:Corte di Cassazione — civile|26764/2026

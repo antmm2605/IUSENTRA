@@ -1,7 +1,7 @@
 # Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
 
-- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65 d.lgs. 14/2019 (CCII), art. 66 d.lgs. 14/2019 (CCII).
 
@@ -39,8 +39,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (implicitamente richiamato dall'art. 65, co. 2, d.lgs. 14/2019); a differenza di quanto statuito dalla Corte d'Appello, e parimenti condiviso dal ricorrente (che aveva rias- sunto in conformità il giudizio innanzi a questo Tribunale, nonostante l'originaria proposizione del reclamo “ex art. — _Corte di Cassazione — civile, sez. 1, n. 21731/2025_ (passaggio letto nel testo integrale della pronuncia)
-- anto, risultava integrato il presupposto per la presentazione di un unico progetto di risoluzione della crisi, costituito dall’origine comune del sovraindebitamento; ii) anche a voler ritenere astrattamente competenti per ciascuno del debitori due Tribunali diversi (Bologna e Ferrara) la competenza risultava correttamente incardinata ai sensi dell’art. 66, comma 4 °, d.lvo 14/2019 ( di seguito indicato per brevità “ CCII”) essendo stato adito per primo il Tribunale di Bologna; iii) la meritevolezza o meno dell’indebitamento è irrilevante e comunque, per quanto concernente il debito maturato nei confronti dei ricorrenti per spese legali nel giudizio possessorio non vi era a carico di Teglia Francesco e Teglia Stefano condann — _Corte di Cassazione — civile, sez. 1, n. 22074/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -50,15 +49,15 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21731/2025.
 
 ## Fonti con versione
 - art. 65 d.lgs. 14/2019 (CCII) (Ambito di applicazione delle procedure di composizione delle crisi da sovraindebitamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `902eed830190e6e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art65
 - art. 66 d.lgs. 14/2019 (CCII) (Procedure familiari) — testo vigente, aggiornamento archivio 21/11/2026, versione `b84713c8dcf08550` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art66
 - art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
-- Corte di Cassazione — civile, sez. 1, n. 21731/2025 (testo integrale) — versione `d3527dce4fab934b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025121731O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22074/2025 (testo integrale) — versione `d9722bd0ca9c3d68` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025122074O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025, pronuncia:Corte di Cassazione — civile|22074/2025
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21731/2025, pronuncia:Corte di Cassazione — civile|22074/2025

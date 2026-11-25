@@ -1,7 +1,7 @@
 # Esecutori testamentari
 
-- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 700 c.c., art. 701 c.c., art. 702 c.c., art. 703 c.c..
 
@@ -47,11 +47,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - che, in via esclusiva, prevede che il processo prosegua "dal successore universale o in suo confronto", a prescindere dalla circostanza che costui sia tale ex lege o in forza di atto di ultima volontà del defunto e - quindi - senza alcuna deroga per l'ipotesi vi sia stata la nomina di un esecutore testamentario, ex art. 700 c.c. Va, altresì, disattesa l’eccezione di inammissibilità del ricorso per mancanza di prova, da parte di Sedda Giuseppe, della sua qualità di erede in quanto dal testamento olografo di Sedda Carlo pubblicato il 26.10.2011 risulta inequivocabilmente la sua nomina di erede. — _Corte di Cassazione — civile, sez. 2, n. 21803/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 1662 e 1176 c.c., poiché sarebbe risultato dai rilievi effettuati nel procedimento cautelare ex art. 700 c.c. che il direttore dei lavori fosse incorso in una serie di gravi inadempienze professionali, in totale spregio dei principi cardine sulla diligenza adeguata all’esercizio del ruolo svolto, mentre il Condominio avrebbe adempiuto ai propri obblighi sopportando una serie di costi non preventivati. — _Corte di Cassazione — civile, sez. 2, n. 8215/2023_ (passaggio letto nel testo integrale della pronuncia)
 - L'esecutore testamentario è autorizzato, ai sensi dell'art. 700 c.c., a sostituire altri a sé stesso nel caso in cui non possa continuare nell'ufficio." In particolare, al notaio Privitera era contestata la violazione dell'art. — _Corte di Cassazione — civile, sez. 2, n. 1174/2023_ (passaggio letto nel testo integrale della pronuncia)
-- (Inammissibilita` della questione sollevata - nel corso di procedimento "ex" art. 700 cod. civ. - in riferimento agli artt. — _Corte costituzionale, n. 256/1982_ (massima: fatti e motivazione della decisione non letti)
 - Egli, dunque, agisce come vero e proprio garante della volontà del defunto, ma può, ai sensi dell’art. 701 cod. civ., essere anche erede o legatario, ben potendo il testatore attribuire al medesimo il suo patrimonio o una quota di esso, oppure un bene determinato, ciò non ostando all’incarico di dare attuazione alla volontà espressa dal de cuius. — _Corte di Cassazione — civile, sez. 5, n. 16429/2025_ (passaggio letto nel testo integrale della pronuncia)
-- rte d’appello ritenuto provata la mancata accettazionedell’incarico di esecutore testamentario da parte del resistente poichéincontestata.Il ricorrente sostiene che la prova della mancata accettazione o dellarinuncia all’incarico doveva risultare dalla certificazione del Registro dellesuccessioni tenuto presso il Tribunale competente ai sensi dell’art. 702c.c., essendo inutilizzabile la prova presuntiva.Lamenta, a confutazione dell’assunto che Luigi Barbieri avrebbe operato inesecuzione di un mandato oneroso conferitogli da tutti gli eredi, che ilgiudice distrettuale non abbia esaminato il documento del 29 aprile 2010,dal quale emergeva che, a circa un anno dall’apertura della successione ea cinque gior — _Corte di Cassazione — civile, sez. 2, n. 16974/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L’art. 703 cod. civ. attribuisce all’esecutore testamentario l’obbligo di “curare che siano esattamente eseguite le disposizioni di ultima volontà del defunto”. — _Corte di Cassazione — civile, sez. 5, n. 16429/2025_ (passaggio letto nel testo integrale della pronuncia)
+- cuius ha designato un esecutoretestamentario, il quale è titolare iure proprio delle azioni relativeche trovano il loro fondamento e il loro presupposto sostanzialenel suo incarico di custode e di detentore dei beni ereditariovvero nella gestione, con o senza amministrazione, della massaereditaria, risultando in tal modo legittimato processuale ex art.704 c.c. per quanto riguarda le azioni relative all’eredità; tra taliazioni vi rientrano anche quelle riguardanti diritti e obblighi chenon acquista o assume per sé in quanto ricadenti direttamentenel patrimonio ereditario.La Corte territoriale riteneva di confermare la condanna allarestituzione alla luce del fatto che compito dell’esecutoretestamentario è — _Corte di Cassazione — civile, sez. 2, n. 15272/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Come argomentato dalla giurisprudenza citata, l'art. 704 c.c. fa riferimento a "nuove" azioni proposte "nei confronti dell'eredità", e non a giudizi di cui era, in precedenza, parte il defunto nonché alla facoltà, per l'esecutore, di intervenire "nei giudizi promossi” e, quindi, non in quelli proseguiti dall'erede. — _Corte di Cassazione — civile, sez. 2, n. 21803/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 256/1982: disponibile solo la massima; fatti e motivazione non letti.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 8215/2023, Corte costituzionale, n. 256/1982, Corte di Cassazione — civile, sez. 2, n. 16974/2026, Corte di Cassazione — civile, sez. 2, n. 17712/2023, Corte costituzionale, n. 199/2002, Corte di Cassazione — civile, sez. 2, n. 9540/2023.
 
 ## Fonti con versione
 - art. 700 c.c. (Facoltà di nomina e di sostituzione) — testo vigente, aggiornamento archivio n.d., versione `3f9059e40061b239` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art700
@@ -78,11 +78,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - Corte di Cassazione — civile, sez. 2, n. 21803/2024 (testo integrale) — versione `1713527f6d2087c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024221803O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 8215/2023 (testo integrale) — versione `60effc92022e1ac1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023208215O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1174/2023 (testo integrale) — versione `ab8e751615de4b5a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023201174S&rows=1&wt=json
-- Corte costituzionale, n. 256/1982 (massima) — versione `01d9ed1acb16c7ca` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/256
 - Corte di Cassazione — civile, sez. 5, n. 16429/2025 (testo integrale) — versione `3db6dc90384fb4aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025516429S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16974/2026 (testo integrale) — versione `2b197ec487dd0d83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216974O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 15272/2026 (testo integrale) — versione `d651180387376a2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215272I&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|17712/2023, pronuncia:Corte costituzionale|256/1982, pronuncia:Corte di Cassazione — civile|16974/2026, pronuncia:Corte di Cassazione — civile|8215/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17712/2023

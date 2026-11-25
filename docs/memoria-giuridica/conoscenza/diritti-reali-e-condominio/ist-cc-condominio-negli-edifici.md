@@ -1,6 +1,6 @@
 # Condominio negli edifici
 
-- ID: `ist-cc-condominio-negli-edifici` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-condominio-negli-edifici` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1117 c.c., art. 1117-bis c.c., art. 1117-ter c.c., art. 1117-quater c.c..
@@ -67,6 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 14299/2026, Corte di Cassazione — civile, sez. 2, n. 13615/2026, Corte di Cassazione — civile, sez. 2, n. 20676/2026, Corte di Cassazione — civile, sez. 2, n. 25615/2026, Corte di Cassazione — civile, sez. 2, n. 28134/2026, Corte costituzionale, n. 268/1993.
 
 ## Fonti con versione
 - art. 1117 c.c. (art. 1117 c.c.) — testo vigente, aggiornamento archivio n.d., versione `b7fcdb49091a32d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1117
@@ -112,3 +113,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

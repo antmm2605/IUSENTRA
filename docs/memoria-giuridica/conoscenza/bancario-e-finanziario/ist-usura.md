@@ -1,7 +1,7 @@
 # Usura bancaria
 
-- ID: `ist-usura` · materia: bancario e finanziario · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-usura` · materia: bancario e finanziario · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di accertamento della nullità della clausola degli interessi e di ripetizione (mediazione preventiva obbligatoria).
 
@@ -54,12 +54,9 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3, 24 e 111, commisesto e settimo, Cost., nella parte in cui non prevede la possibilità di proporrericorso per cassazione per i motivi di illegittimità patologica della motivazionedell'ordinanza).Non risulta, infatti, che il provvedimento avversato abbia posto alcun vincoloprocessuale in ordine al reato di cui all’art. 644 cod. pen., prevedendo, ildispositivo, “l’archiviazione del procedimento” (relativo, come osservato dalricorrente stesso, all’ipotesi di reato di cui all’art. — _Corte di Cassazione — penale, sez. 2, n. 40584/2026_ (passaggio letto nel testo integrale della pronuncia)
-- una motivazione che ha individuato le fonti del proprioconvincimento, ne ha apprezzato il significato nel loro reciproco raccordo e ha datoconto delle ragioni per le quali la versione difensiva è stata ritenuta incompatibilecon le emergenze processuali.Né assume rilievo il richiamo al rigetto della richiesta cautelare relativa aldelitto di cui all’art. 644 cod. pen. La deduzione è, infatti, del tutto generica, poichéil ricorrente si limita a evocare tale circostanza senza illustrare per quale ragionee attraverso quale passaggio logico essa sarebbe idonea a disarticolare lamotivazione della sentenza impugnata in ordine alla sussistenza del delitto diestorsione. — _Corte di Cassazione — penale, sez. 2, n. 40159/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), usura (art. 644 cod. pen.) ed estorsione (art. — _Corte costituzionale, n. 20/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Era stato censurato, nell'occasione, il terzo comma della norma, al fine di ottenere l'inserimento d'una ulteriore figura di reato - cioè quella dell'usura (art. 644 cod. pen.) - nell'elenco delle fattispecie escluse dall'applicazione della causa di non punibilità (o di procedibilità a querela). — _Corte costituzionale, n. 223/2015_ (passaggio letto nel testo integrale della pronuncia)
-- 82 del 2012) il Tribunale di Alessandria ha sollevato, in riferimento all'articolo 3 della Costituzione, questione di legittimità costituzionale dell'articolo 649, terzo comma, del codice penale, nella parte in cui non annovera tra le fattispecie escluse dalla causa di non punibilità il delitto di usura previsto dall'art. 644 cod. pen.; che il giudice a quo premette di essere investito, nell'ambito di un procedimento riguardante un delitto di usura, della richiesta di riesame di misure cautelari reali, e in particolare di un decreto di sequestro preventivo emesso ex art. — _Corte costituzionale, n. 285/2012_ (passaggio letto nel testo integrale della pronuncia)
-- ta dalla particolarità che i debitori avevanofacoltà di rimborsare l’intero controvalore del credito loro cedutonon entro un termine fisso ma in qualsiasi momento temporale,fino al quale erano tenuti a versare, in via sinallagmatica, i frutticivili dovuti nella misura convenuta;e) che, in conseguenza, ai fini dell’accertamento della violazionedell’art. 2, quarto comma, della legge n. 108/1996, il contratto stipulato dalle parti era riconducibile, sulla base dellaclassificazione operata dai decreti ministeriali fino al 31 dicembre2009, nella categoria dei “crediti personali e altri finanziamenticoncessi da inte — _Corte di Cassazione — civile, sez. 2, n. 29030/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 108 del 1996, occorre procedere, dapprima, allacomparazione tra il tasso effettivo globale degli interessi (TEG) concretamenteapplicato e il tasso soglia indicato nei decreti ministeriali emanati ai sensidell'art. 2, comma 1, della predetta l. n. 108 del 1996; quindi, a una distintae autonoma comparazione tra la commissione di massimo scoperto applicatae la relativa soglia (pari alla CMS media risultante dai decreti ministerialiaumentata della metà); infine, a una successiva compensazione tra il margineresiduo degli interessi praticati in concreto rispetto alla soglia e l'eventualeNumero registro gener — _Corte di Cassazione — civile, sez. 1, n. 28799/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 644 del codice penale, non solo chi si fa promettere ma anche chi si fa dare interessi superiori al tasso fissato dall'art. 2, comma 4, della legge n. 108 del 1996 e, in quanto tali, considerati, dalla stessa norma, sempre usurari; che, conseguentemente, la sanzione civile della non debenza di alcun interesse disposta dall'art. — _Corte costituzionale, n. 12/2002_ (passaggio letto nel testo integrale della pronuncia)
+- 644 del codice penale, non solo chi si fa promettere ma anche chi si fa dare interessi superiori al cosiddetto tasso soglia fissato dall'art. 2, comma 4, della legge n. 108 del 1996 e, in quanto tali, considerati, dalla stessa norma, sempre usurari; che, conseguentemente, la sanzione civile della non debenza di alcun interesse disposta dall'art. — _Corte costituzionale, n. 236/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «ban_usura»
@@ -68,7 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Questioni interpretative.
 - Avvertenza della regola ban_usura non riportata (senza norma citata): «Usura sopravvenuta — Cass. SU n. 24675/2017, come riportata da Cass., sez. I, n. 404/2025 (dep. 08/01/2025): non rileva l'usura sopravvenuta»
 - Avvertenza della regola ban_usura non riportata (senza norma citata): «Interessi di mora — Cass., sez. III, n. 23433/2026 (dep. 17/07/2026), con Cass. n. 23424/2023 e n. 18540/2024: la disciplina antiusura si ap»
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte costituzionale, n. 20/2022, Corte costituzionale, n. 223/2015, Corte costituzionale, n. 285/2012, Corte di Cassazione — civile, sez. 2, n. 29030/2026.
 
 ## Fonti con versione
 - art. 644 c.p. (Usura) — testo vigente, aggiornamento archivio n.d., versione `2c996a81f88e560e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644
@@ -94,12 +91,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — penale, sez. 2, n. 40584/2026 (testo integrale) — versione `ea916f414d50b999` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240584S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 40159/2026 (testo integrale) — versione `ef4d3be0ad4361c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240159S&rows=1&wt=json
-- Corte costituzionale, n. 20/2022 (testo integrale) — versione `cc1:b5a998bc3b5f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/20
-- Corte costituzionale, n. 223/2015 (testo integrale) — versione `cc1:3f0ad408e290` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/223
-- Corte costituzionale, n. 285/2012 (testo integrale) — versione `cc1:c78c05b29070` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/285
-- Corte di Cassazione — civile, sez. 2, n. 29030/2026 (testo integrale) — versione `21c8b1c239e18dea` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229030O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28799/2026 (testo integrale) — versione `18c4c60eeebc7d62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128799O&rows=1&wt=json
+- Corte costituzionale, n. 12/2002 (testo integrale) — versione `cc1:54e38b338073` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/12
+- Corte costituzionale, n. 236/2000 (testo integrale) — versione `cc1:fad2b6b73407` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/236
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -110,3 +104,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|20/2022, pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|285/2012, pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — penale|40159/2026, pronuncia:Corte di Cassazione — penale|40584/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pron
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|12/2002, pronuncia:Corte costituzionale|236/2000, pronuncia:Corte di Cassazione — civile|28799/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte costituzionale|20/2022, pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|285/2012, pronuncia:Corte di Cassazione — penale|40159/2026, pronuncia:Corte di Cassazione — penale|40584
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — civile|29098/2026

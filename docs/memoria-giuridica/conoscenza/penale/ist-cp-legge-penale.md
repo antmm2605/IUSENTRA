@@ -1,7 +1,7 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
 
@@ -15,7 +15,7 @@
 - Nessuno può essere punito per un fatto che, secondo la legge del tempo in cui fu commesso, non costituiva reato. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nuove disposizioni che prevedono reati possono essere introdotte nell'ordinamento solo se modificano il codice penale ovvero sono inserite in leggi che disciplinano in modo organico la materia. — _art. 3-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Agli effetti della legge penale, sono considerati cittadini italiani i cittadini delle colonie, i sudditi coloniali, gli appartenenti per origine o per elezione ai luoghi soggetti alla sovranità dello Stato e gli apolidi residenti nel territorio dello Stato. — _art. 4 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nessuno può invocare a propria scusa l'ignoranza della legge penale. 109. — _art. 5 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nessuno può invocare a propria scusa l'ignoranza della legge penale. — _art. 5 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Nessuno può essere punito per un fatto che, secondo una legge posteriore, non costituisce reato; e, se vi è stata condanna, ne cessano l'esecuzione e gli effetti penali. Se vi è stata condanna a pena detentiva e la legge posteriore prevede esclusivamente la pena pecuniaria, la pena detentiva inflitta si converte immediatamente nella corrispondente pena pecuniaria, ai sensi dell'articolo 135 . Se la legge del tempo in cui fu commesso il reato e le posteriori sono diverse, si applica quella le cui disposizioni sono più favorevoli al reo, salvo che sia stata pronunciata sentenza irrevocabile. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -45,15 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 6886); che, ad avviso del giudice a quo, le questioni sarebbero rilevanti poiché, in caso di loro accoglimento, pur restando fermo per l'imputato l'originario regime di non punibilità ai sensi dell'art. 2 cod. pen., la pronuncia di illegittimità costituzionale della norma di favore inciderebbe sulla motivazione della sentenza assolutoria e sulla formula del proscioglimento; che, ritenendo esclusa, anche alla luce della richiamata giurisprudenza, la possibilità di un'interpretazione costituzionalmente orientata, il Collegio rimettente ravvisa la non manifesta — _Corte costituzionale, n. 162/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 11 delle preleggi e dell'art. 2 cod. pen.». — _Corte costituzionale, n. 73/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 162/2026, Corte costituzionale, n. 73/2026.
 
 ## Fonti con versione
 - art. 1 c.p. (Reati e pene: disposizione espressa di legge) — testo vigente, aggiornamento archivio n.d., versione `63edadb4a8329717` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art1
@@ -73,8 +73,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 14 c.p. (Computo e decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `c859359ed9bff83c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art14
 - art. 15 c.p. (Materia regolata da più leggi penali o da più disposizioni della medesima legge penale) — testo vigente, aggiornamento archivio n.d., versione `afea754b424c1b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art15
 - art. 16 c.p. (Leggi penali speciali) — testo vigente, aggiornamento archivio n.d., versione `9293ebe5bbfc5504` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art16
-- Corte costituzionale, n. 162/2026 (testo integrale) — versione `cc1:487f6f45c1fa` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/162
-- Corte costituzionale, n. 73/2026 (testo integrale) — versione `cc1:076d3d8888e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/73
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2026, pronuncia:Corte costituzionale|73/2026

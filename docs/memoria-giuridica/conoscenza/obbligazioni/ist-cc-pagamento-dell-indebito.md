@@ -1,6 +1,6 @@
 # Pagamento dell'indebito
 
-- ID: `ist-cc-pagamento-dell-indebito` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-pagamento-dell-indebito` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2033 c.c., art. 2034 c.c., art. 2035 c.c., art. 2036 c.c..
@@ -46,11 +46,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 335 del 2008, chiese pertanto l’accertamentodell’indebito pagamento e la restituzione, ai sensi dell’art. 2033 c.c., dellesomme versate a tale titolo, oltre interessi e rivalutazione.Si costituirono ABC e il Comune di Napoli, contestando la domanda. — _Corte di Cassazione — civile, sez. 3, n. 29666/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il terzo motivo è dedotta violazione dell’art. 2033 c.c.Secondo i ricorrenti, la Corte territoriale, pur avendo accertato lanullità del contratto preliminare, avrebbe erroneamente omesso diriconoscere loro il diritto alla restituzione delle somme versate a titolodi corrispettivo, quantunque il relativo diritto si trasmetta agli eredi delcontraente, i quali possono farlo valere nei confronti di chi abbia — _Corte di Cassazione — civile, sez. 2, n. 29574/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'art. 2033 c.c. infatti, pur essendoformulato con riferimento all'ipotesi del pagamento ab origineindebito, è applicabile per analogia anche alle ipotesi di indebitooggettivo sopravvenuto per essere venuta meno, in dipendenza diqualsiasi ragione, in un momento successivo al pagamento, la causadebendi (Cass., Sez. — _Corte di Cassazione — civile, sez. 2, n. 29413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Per converso, in caso di rigetto della domanda di merito, la misura coercitiva «cadrebbe», insieme al provvedimento cautelare, «con efficacia ex tunc», e il destinatario della stessa potrebbe ripetere ex art. 2033 cod. civ. quanto eventualmente già corrisposto per darvi esecuzione. — _Corte costituzionale, n. 109/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il rimettente espone che il primo giudice aveva rigettato la domanda di cui all'art. 2033 del codice civile, ritenendo manifestamente infondate le questioni di legittimità costituzionale, prospettate dalla parte attrice, dell'art. — _Corte costituzionale, n. 29/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Da parte sua, laconvenuta, nel richiedere il rigetto della domanda, ha sostenuto che,essendo intercorsa tra i due soggetti una relazione sentimentale, ledazioni di denaro si giustificavano alla luce della condivisione di vicendedella vita di coppia e di affari comuni, nonché dell’adempimento di doverimorali e sociali ex art. 2034 c.c.Nell’ambito delle considerazioni formulate circa la sussistenza o meno deltitolo contrattuale dedotto dall’attore a fondamento della domanda,nonché circa la natura del rapporto sentimentale tra le parti e la suadall’altra, la Corte distrettuale ha affermato, tra l’altro, l’esigenza che laprova del titolo, considerata l’unicità del mezzo istruttorio — _Corte di Cassazione — civile, sez. 2, n. 27427/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Per poi aggiungere che, in applicazione di tale principio, la Corte ha escluso la sussistenza del requisito, per esempio, in casi in cui l'imputato si era impossessato con violenza del denaro consegnato per una prestazione sessuale, poi non resa, per la non ripetibilità, ai sensi dell'art. 2035 cod. civ., del pagamento effettuato in esecuzione di un contratto immorale (Sez. — _Corte di Cassazione — penale, sez. 6, n. 38923/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ilgiudice di merito, nel vagliare l’accoglimento o meno della domanda,dovrà anzitutto accertare - alla luce degli elementi di prova acquisiti alprocesso – l’avvenuto pagamento della somma oggetto della domanda direstituzione e poi considerare se, tenuto conto delle peculiarità in fattodella causa in esame, è ravvisabile la fattispecie di cui all’art. 2035 c.c., secondo la quale chi ha eseguito una prestazione per uno scopo che ancheda parte sua costituisca offesa al buon costume non può ripetere quantoha pagato. — _Corte di Cassazione — civile, sez. 2, n. 25690/2026_ (passaggio letto nel testo integrale della pronuncia)
+- via respinta in parte qua dal Tribunaledi Vicenza (che riconobbe soltanto un maggior creditochirografario da saldo di conto corrente), condividendo levalutazioni del giudice delegato sulla nullità dei mutui eritenendo non spettante nemmeno la mera restituzione dellesomme indebitamente erogate, in virtù della regola della solutiretentio, posta dall’art. 2035 c.c. con riguardo alla «prestazionecontraria al buon costume».Contro il decreto del tribunale, Siena NPL 2018 S.r.l. — _Corte di Cassazione — civile, sez. 1, n. 25533/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1343 del codice civile), il cui unico effetto giuridicamente rilevante è la soluti retentio, vale a dire il diritto della persona che si prostituisce di trattenere le somme ricevute dal cliente (art. 2035 cod. civ.), senza, tuttavia, che ella possa agire giudizialmente nel caso di mancato pagamento spontaneo (Corte di cassazione, sezione seconda penale, sentenza 17 gennaio 2001-5 marzo 2001, n. — _Corte costituzionale, n. 141/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 29/2026, Corte di Cassazione — civile, sez. 2, n. 27427/2026, Corte di Cassazione — civile, sez. 2, n. 20468/2026, Corte costituzionale, n. 7/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 43/2025.
 
 ## Fonti con versione
@@ -75,11 +76,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 3, n. 29666/2026 (testo integrale) — versione `534fa2494048fa83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329666O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29574/2026 (testo integrale) — versione `dc3fa8ddc02b84df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229574O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29413/2026 (testo integrale) — versione `d9155ed5cc156f6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229413O&rows=1&wt=json
-- Corte costituzionale, n. 109/2026 (testo integrale) — versione `cc1:99486f8d3c2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/109
-- Corte costituzionale, n. 29/2026 (testo integrale) — versione `cc1:6d20b0f69562` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/29
-- Corte di Cassazione — civile, sez. 2, n. 27427/2026 (testo integrale) — versione `f77ce32e50656e72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227427O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 38923/2026 (testo integrale) — versione `1a12867e2ad54da4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638923S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 25690/2026 (testo integrale) — versione `4a95064216852d91` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225690S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 25533/2026 (testo integrale) — versione `bf2c771bbc7be60e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125533O&rows=1&wt=json
+- Corte costituzionale, n. 141/2019 (testo integrale) — versione `cc1:fd53e030f047` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/141
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25533/2026, pronuncia:Corte di Cassazione — civile|25690/2026, pronuncia:Corte di Cassazione — penale|38923/2026, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|29/2026, pronuncia:Corte di Cassazione — civile|29574/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte di Cassazione — civile|27427/2026
+- r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

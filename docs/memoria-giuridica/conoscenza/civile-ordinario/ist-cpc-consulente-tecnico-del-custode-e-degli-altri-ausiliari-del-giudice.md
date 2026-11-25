@@ -1,6 +1,6 @@
 # Consulente tecnico, del custode e degli altri ausiliari del giudice
 
-- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 61 c.p.c., art. 62 c.p.c., art. 63 c.p.c., art. 64 c.p.c..
@@ -29,7 +29,7 @@
 - Il custode che non ha diritto a compenso può chiedere in ogni tempo di essere sostituito; altrimenti può chiederlo soltanto per giusti motivi. — _art. 66 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il compenso al custode è stabilito, con decreto, dal giudice dell'esecuzione nel caso di nomina fatta dall'ufficiale giudiziario e in ogni altro caso dal giudice che l'ha nominato. 90. — _art. 65 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il compenso al custode è stabilito, con decreto, dal giudice dell'esecuzione nel caso di nomina fatta dall'ufficiale giudiziario e in ogni altro caso dal giudice che l'ha nominato. — _art. 65 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -42,11 +42,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - troduttivo) che fosse disposta, e non rinnovata,la c.t.u..La Corte di merito ha, inoltre, sottolineato l’operatività, nellaspecie, del principio, più volte affermato dalla giurisprudenza dilegittimità, secondo cui la mancanza di iscrizione nell’albo di unconsulente tecnico non è motivo di nullità della relativa nomina daparte del giudice, poiché l’art. 61 c.p.c., prevedendo che la sceltadell’ausiliario debba essere fatta normalmente fra le persone iscrittein albi speciali, enuncia soltanto una direttiva, ma non pone alcunlimite al giudice. — _Corte di Cassazione — civile, sez. 2, n. 21298/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24471/2019, assumendosi che la Faer avrebbe potuto sottrarsiall'obbligo di distanza soltanto se la parete del fabbricato Zanolini versocui ha costruito in aderenza fosse stata finestrata, ciò che non ricorre.Con il terzo motivo si denuncia «violazione e falsa applicazione dell'art.384, secondo comma, c.p.c., e dell'art. 61 c.p.c. — error in procedendoper non aver disposto i necessari ulteriori accertamenti di fatto e per averprovveduto esclusivamente con la comparizione dei consulenti tecnici diparte, anziché con l'ausilio di un consulente tecnico d'ufficio» (art. — _Corte di Cassazione — civile, sez. 2, n. 20478/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In relazione a tali premesse va considerato: - sotto l'aspetto soggettivo, che, nel presupposto della nomina del consulente di ufficio da parte del giudice civile (art. 61 c.p.c.) o di una perizia disposta dal giudice penale (art. — _Corte costituzionale, n. 128/1979_ (passaggio letto nel testo integrale della pronuncia)
 - assistere da un consulente tecnico; perché il giudice, acquisito agli atti il parere del consiglio dell'ordine, può nominare, come si è sopra detto, un consulente tecnico per farsi assistere per il compimento di singoli atti o per tutto il procedimento, scegliendolo con ampia discrezionalità (sia pure secondo i criteri di cui al secondo comma dell'art. 61 del codice di procedura civile); e perché, infine, il consiglio dell'ordine che emette il parere opera in funzione di fini pubblici istituzionali che trascendono quelli particolari e contingenti del professionista interessato o superano gli interessi che non siano morali o oggettivi della categoria, e il consulente tecnico nominato dal giudice, in ogni caso, è un suo ausiliario — _Corte costituzionale, n. 32/1974_ (passaggio letto nel testo integrale della pronuncia)
-- tanto che il solo fatto che la legge provinciale di Bolzano prevede la compilazione di un elenco ufficiale di esperti, fra i quali il pretore scelga e nomini l'esperto di ufficio, possa giustificare una dichiarazione di illegittimità costituzionale della disposizione relativa, anche se non vi si trova riprodotto l'avverbio "normalmente" usato nell'art. 61 del Codice di procedura civile o l'altro "possibilmente", che si legge nell'art. — _Corte costituzionale, n. 55/1964_ (passaggio letto nel testo integrale della pronuncia)
-- 662/1996,nonché violazione e falsa applicazione dell’art. 63 cod. proc. civ.Censura la sentenza impugnata nella parte in cui ha richiamato l’art.53 del d.lgs. — _Corte di Cassazione — civile, sez. L, n. 20956/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 178 del 2017); ciò, in particolare, avuto riguardo al fatto che, mentre l'ausiliario del magistrato ha l'obbligo di prestare il suo ufficio nel processo civile (art. 63 del codice di procedura civile), tale obbligo non grava sul consulente tecnico di parte. — _Corte costituzionale, n. 179/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Essa sarebbe astratta e meramente ipotetica, e dunque irrilevante, dal momento che non risulterebbe che i consulenti tecnici abbiano chiesto l'immediato pagamento dei rispettivi compensi, tanto più che non sarebbe loro consentito - come si evince dall'art. 63 cod. proc. civ. e dall'art. — _Corte costituzionale, n. 217/2019_ (passaggio letto nel testo integrale della pronuncia)
+- (TITOLO ESECUTIVO) E DELL’ART. 65 C.P.C. (CUSTODE), IN RELAZIONE ALL’ART. — _Corte di Cassazione — civile, sez. 3, n. 34959/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20478/2026, Corte costituzionale, n. 55/1964, Corte di Cassazione — civile, sez. L, n. 20956/2026, Corte costituzionale, n. 136/2016, Corte di Cassazione — civile, sez. 3, n. 26302/2026, Corte di Cassazione — civile, sez. 5, n. 25828/2026.
 
 ## Fonti con versione
 - art. 61 c.p.c. (Consulente tecnico) — testo vigente, aggiornamento archivio n.d., versione `5ac286fea35f8d8d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art61
@@ -66,11 +67,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 68 c.p.c. (Altri ausiliari) — testo vigente, aggiornamento archivio n.d., versione `cfc4ba291525c7f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art68
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - Corte di Cassazione — civile, sez. 2, n. 21298/2026 (testo integrale) — versione `2a6124ea2c4545dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221298O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20478/2026 (testo integrale) — versione `cb84fb0fe58a909b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220478S&rows=1&wt=json
 - Corte costituzionale, n. 128/1979 (testo integrale) — versione `cc1:f9f3cba9e081` — https://www.cortecostituzionale.it/scheda-pronuncia/1979/128
 - Corte costituzionale, n. 32/1974 (testo integrale) — versione `cc1:7e4c4aeef0e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/32
-- Corte costituzionale, n. 55/1964 (testo integrale) — versione `cc1:3f9459baae48` — https://www.cortecostituzionale.it/scheda-pronuncia/1964/55
-- Corte di Cassazione — civile, sez. L, n. 20956/2026 (testo integrale) — versione `25f6853df32191ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20956O&rows=1&wt=json
+- Corte costituzionale, n. 179/2025 (testo integrale) — versione `cc1:f4a98598d4b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/179
+- Corte costituzionale, n. 217/2019 (testo integrale) — versione `cc1:7facad5b9a35` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/217
+- Corte di Cassazione — civile, sez. 3, n. 34959/2025 (testo integrale) — versione `2d7a120474290c9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025334959O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|179/2025, pronuncia:Corte costituzionale|217/2019, pronuncia:Corte di Cassazione — civile|22105/2025, pronuncia:Corte costituzionale|55/1964, pronuncia:Corte di Cassazione — civile|20478/2026, pronuncia:Corte di Cassazione — civile|20956/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34959/2025, pronuncia:Corte di Cassazione — civile|22105/2025

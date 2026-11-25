@@ -1,6 +1,6 @@
 # Azioni a difesa del possesso
 
-- ID: `ist-cc-azioni-a-difesa-del-possesso` · materia: possessorio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-azioni-a-difesa-del-possesso` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1168 c.c., art. 1169 c.c., art. 1170 c.c..
@@ -45,11 +45,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Diconseguenza, i mezzi e il modo con cui avviene l'invasione sono indifferenti, né ènecessario che ricorra il requisito della clandestinità, che costituisce uno deglielementi dello spoglio civile (art. 1168 cod. civ.), di talché l'invasione puòcommettersi anche palesemente e senza violenza neppure sulle cose o senzainganno. — _Corte di Cassazione — penale, sez. 2, n. 39542/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e poi, a seguito del diniego di tale primaistanza, proposto la diversa azione a protezione del possessodell’animale oggetto di causa.Con il secondo motivo, il ricorrente si duole della violazionedell’art. 1168 c.c., perché la Corte di appello avrebbe erroneamenteconfigurato lo spoglio del compossesso riconosciuto alla Bevilacqua,pur avendo espressamente ravvisato la natura legittima dell’atto postoin essere dagli agenti della polizia locale. — _Corte di Cassazione — civile, sez. 2, n. 28294/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In data 12.07.2012 Franco, Gaetano, Santino e Renato Vonacitarono Franca Colasanti (in proprio e quale erede di ErnestoArcangelo Colasanti) innanzi al Tribunale di Frosinone, con ricorso aisensi dell’art. 1168 c.c., chiedendo di essere reintegrati nel possessodi un pozzo ubicato sul terreno agricolo di proprietà degli attori, sito inCeprano. — _Corte di Cassazione — civile, sez. 2, n. 27611/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Deve dunque rivolgersi alla giurisdizione, proponendo un'azione possessoria (art. 1168 cod. civ.). — _Corte costituzionale, n. 190/2020_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 1168 del codice civile promosso con ordinanza del 7 maggio 2002 dal Tribunale di Ancona, sezione distaccata di Jesi, nel procedimento civile vertente tra Fratini Sauro e il Condominio di Via Rosi n. — _Corte costituzionale, n. 51/2003_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 1168 del codice civile, promosso con Ordinanza emessa il 11 agosto 2000 dal tribunale di Ancona, sezione distaccata di Jesi, nel procedimento civile vertente tra Alfredo Giovagnola ed altra e la Provincia di Ancona, iscritta al n. — _Corte costituzionale, n. 83/2001_ (passaggio letto nel testo integrale della pronuncia)
+- lico, che lo ha quindi riassegnato nel rispetto della graduatoria; ─ «del tutto impropria è dunque l'affermazione secondo la quale l'Iacp si sarebbe reso consapevolmente responsabile di un'azione atta ad eludere o comunque ostacolare la tutela possessoria invocata dalla Cataldo, non sussistendo gli elementi costitutivi della fattispecie di cui all'art.1169 c.c.». — _Corte di Cassazione — civile, sez. 3, n. 34540/2023_ (passaggio letto nel testo integrale della pronuncia)
+- e al possesso ex art. 1170 c.c.Costituitosi in giudizio con atto di intervento, Stefano Trofa affermò cheera esclusa dalla pretesa molestia la particella 171, acquistata incomunione dei beni con la moglie Viola Mattera.Si costituirono anche Francesco Paolo Di Costanzo e Luisa Buono,spiegando domanda riconvenzionale volta ad accertare e dichiararel’esistenza di una servitù di pas — _Corte di Cassazione — civile, sez. 2, n. 22030/2026_ (passaggio letto nel testo integrale della pronuncia)
+- A seguitDoa tda epulbl’balicvaz-ione 27/05/2026vio dei lavori, le controparti Dalfiume si opponevano all’esercizio deldiritto e proponevano ricorso ex art. 1170 c.c. per ottenere l’imme-diata sospensione delle opere, ottenuta e poi confermata fino allaCorte di Cassazione, con sentenza n. — _Corte di Cassazione — civile, sez. 2, n. 16622/2026_ (passaggio letto nel testo integrale della pronuncia)
+- avverso l'ordinanza emanata in data 17 novembre 2009 dal Tribunale di Brescia ex art. 1170 del codice civile e 703 del codice di procedura civile, con la quale, in accoglimento di un'azione di manutenzione promossa da G.G., E.G., M.B. — _Corte costituzionale, n. 173/2011_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 2, n. 27611/2026, Corte costituzionale, n. 51/2003, Corte costituzionale, n. 83/2001, Corte di Cassazione — civile, sez. 2, n. 3523/2025, Corte costituzionale, n. 290/1996.
 
 ## Fonti con versione
 - art. 1168 c.c. (Azione di reintegrazione) — testo vigente, aggiornamento archivio n.d., versione `860ba041b499fa91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1168
@@ -68,11 +69,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — penale, sez. 2, n. 39542/2026 (testo integrale) — versione `e4619636a8cc9305` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239542S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28294/2026 (testo integrale) — versione `c373e432188963b4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228294O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27611/2026 (testo integrale) — versione `d63517b4fc9700c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227611O&rows=1&wt=json
 - Corte costituzionale, n. 190/2020 (testo integrale) — versione `cc1:a363db9acb2c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/190
-- Corte costituzionale, n. 51/2003 (testo integrale) — versione `cc1:2ce0479e4137` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/51
-- Corte costituzionale, n. 83/2001 (testo integrale) — versione `cc1:447be30be8c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/83
+- Corte di Cassazione — civile, sez. 3, n. 34540/2023 (testo integrale) — versione `c8634a4856396ee3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023334540S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 22030/2026 (testo integrale) — versione `db3f4ead0c849cac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222030O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 16622/2026 (testo integrale) — versione `241925536c300528` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216622S&rows=1&wt=json
+- Corte costituzionale, n. 173/2011 (testo integrale) — versione `cc1:6daa5108f9fa` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/173
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16622/2026, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|34540/2023, pronuncia:Corte costituzionale|51/2003, pronuncia:Corte costituzionale|83/2001, pronuncia:Corte di Cassazione — civile|28294/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2011, pronuncia:Corte di Cassazione — civile|27611/2026

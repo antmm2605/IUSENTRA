@@ -1,6 +1,6 @@
 # Possesso di buona fede di beni mobili
 
-- ID: `ist-cc-possesso-di-buona-fede-di-beni-mobili` · materia: possessorio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-possesso-di-buona-fede-di-beni-mobili` · materia: possessorio · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1153 c.c., art. 1154 c.c., art. 1155 c.c., art. 1156 c.c..
@@ -46,9 +46,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - civ., norma che, a differenza di quanto previsto per i beni mobilidall’art. 1153 cod. civ., escludeva che dal mero possesso in buona fede derivasseil diritto di proprietà sul bene.Gli istanti, pertanto, non potendosi considerare proprietari, non avevanointeresse attuale e concreto all’impugnazione del provvedimento di sequestro enon erano legittimati a richiedere la restituzione dell’autovettura, di proprietà dellaLocauto s.p.a.CONSIDER — _Corte di Cassazione — penale, sez. 2, n. 37982/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e non dal disposto di cui all’art. 1153 cod. civ.:ne consegue che l’acquirente non ne acquista la proprietà in forza del possessoin buona fede, ancorché abbia trascritto il suo acquisto e richiama al riguardo ilprincipio giurisprudenziale (in particolare quello espresso in un casosovrapponibile a quello qui in esame da Sez. — _Corte di Cassazione — penale, sez. 2, n. 34560/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ., non dal disposto di cui all’art. 1153 cod. civ. chesancisce il principio del “possesso vale titolo”.Colui che acquista un veicolo da chi non ne è il proprietario (nel caso di specie,un bene concesso in leasing dalla Locauto Rent s.p.a. — _Corte di Cassazione — penale, sez. 2, n. 31512/2026_ (passaggio letto nel testo integrale della pronuncia)
-- art. 1153 del codice civile). — _Corte costituzionale, n. 1/1997_ (passaggio letto nel testo integrale della pronuncia)
 - Rientrato in possesso della cosa, in esecuzione della sentenza di reintegrazione, egli potrà alienarla a un terzo di buona fede, che ne diventerà proprietario in virtù dell'art. 1153 cod. civ., applicabile anche alle cose rubate o smarrite. — _Corte costituzionale, n. 25/1992_ (passaggio letto nel testo integrale della pronuncia)
-- L'Avvocatura osserva che le norme impugnate sono una specifica applicazione della disciplina codicistica della circolazione delle cose mobili (art. 1153 cod. civ.), e rientrano tra i limiti della proprietà privata, la cui determinazione è rimessa alla legge dall'art. — _Corte costituzionale, n. 702/1988_ (passaggio letto nel testo integrale della pronuncia)
+- 3 in relazione all’erronea applicazione della presunzione di cessione al caso di specie -errata applicazione della normativa in materia di beni mobili registrati-art. 1156 c.c. – art. — _Corte di Cassazione — civile, sez. 5, n. 23006/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Quello fatto dal Pompei, il quale aveva pagato il prezzo di euro 9.700, era da considerare come a non domino, sì che egli non avrebbe potuto acquistare la proprietà del bene in base al possesso di buona fede ex art. 1156 cod. civ., pur avendo provveduto alla trascrizione nel pubblico registro. — _Corte di Cassazione — civile, sez. 3, n. 15015/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 1/1997, Corte costituzionale, n. 702/1988, Corte di Cassazione — civile, sez. 6, n. 36616/2022.
 
 ## Fonti con versione
 - art. 1153 c.c. (Effetti dell'acquisto del possesso) — testo vigente, aggiornamento archivio n.d., versione `d48ad5ccb55e4a62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1153
@@ -74,9 +75,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 2, n. 37982/2026 (testo integrale) — versione `c5483266fb261b12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237982S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 34560/2026 (testo integrale) — versione `4789c95418954729` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234560S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 31512/2026 (testo integrale) — versione `4b2dc342b3ef4bfe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026231512S&rows=1&wt=json
-- Corte costituzionale, n. 1/1997 (testo integrale) — versione `cc1:bd63892f7406` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/1
 - Corte costituzionale, n. 25/1992 (testo integrale) — versione `cc1:4a8cf49e27fb` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/25
-- Corte costituzionale, n. 702/1988 (testo integrale) — versione `cc1:9c07e0eb8bba` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/702
+- Corte di Cassazione — civile, sez. 5, n. 23006/2025 (testo integrale) — versione `940a926988761833` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025523006O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 15015/2025 (testo integrale) — versione `d1c667972b465961` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025315015O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15015/2025, pronuncia:Corte di Cassazione — civile|23006/2025, pronuncia:Corte costituzionale|1/1997, pronuncia:Corte costituzionale|702/1988

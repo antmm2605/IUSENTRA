@@ -1,6 +1,6 @@
 # Convenzione d'arbitrato
 
-- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 806 c.p.c., art. 807 c.p.c., art. 808 c.p.c., art. 808-bis c.p.c..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 218/1995.L’area della disponibilità coincide tendenzialmente con l’area dellacompromettibilità, quale segnata dall’art. 806 cod. proc. civ. (in tal sensocfr. — _Corte di Cassazione — civile, sez. U, n. 29587/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e la pre-tesa non implica il sindacato di alcun provvedimento amministrativo daparte del Giudice ordinario.Va, infine, aggiunto, quanto al secondo mezzo, che la giurisdizioneamministrativa non preclude ex se la deferibilità agli arbitri della contro-versia, purché – come prescrive l'art. 806 cod. proc. civ. – la lite deman-data al giudizio arbitrale verta su diritti soggettivi disponibili.6.- In conclusione, la sentenza va cassata e va dichiarata la giurisdi-zione del Giudice ordinario.Segue il rinvio della causa alla Corte d'appello di Caltanissetta, in di-versa composizione, la quale provvederà a regolare le spese del presentegiudizio di legittimit — _Corte di Cassazione — civile, sez. 1, n. 25554/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 264 del 2005)» e coerentemente anche l'art. 806 cod. proc. civ. prevede la possibilità di devoluzione ad arbitri delle controversie «salvo espresso divieto di legge»; che, per i vari motivi espressi, tutte le censure finora esaminate sono manifestamente infondate; che, infine - quanto alla questione riferita all'art. — _Corte costituzionale, n. 31/2011_ (passaggio letto nel testo integrale della pronuncia)
 - Il principio generale, costituzionalmente garantito, è quello dell'art. 806 del codice di procedura civile, secondo cui le parti sono libere di far decidere le controversie tra loro insorte da arbitri liberamente scelti. — _Corte costituzionale, n. 488/1991_ (passaggio letto nel testo integrale della pronuncia)
 - È erratal’interpretazione della scrittura privata “compromesso ex art. 807c.p.c.” del 13/12/2012 e della clausola compromissoria di cui all’art.24 del capitolato d’oneri. — _Corte di Cassazione — civile, sez. 1, n. 27866/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 40/2006) a mente del quale la clausola contenente la previsione di un arbitrato irrituale non avrebbe dovuto essere, in ogni caso, redatta per iscritto a pena di nullità, in quanto tale previsione generale era dettata dall’art. 807 c.p.c. in riferimento al solo arbitrato rituale; sicché la forma scritta sarebbe stata richiesta solo se la clausola avesse interessato rapporti derivanti da alcuni degli atti previsti dall’art. — _Corte di Cassazione — civile, sez. 2, n. 15095/2025_ (passaggio letto nel testo integrale della pronuncia)
+- In particolare, i giudici d’appello hanno sostenuto che : a) quanto alla validità della clausola compromissoria, contenuta nel contratto concluso il 3/9/2007 (per essere il contratto prodotto in giudizio da Edison, contenente anche la clausola compromissoria, sottoscritto dalla sola Ese), ai sensi dell’art.807 c.p.c., la forma scritta della clausola compromissoria è rispettata non solo quando entrambe le parti hanno sottoscritto un unico documento contrattuale, ma anche quando ciascuna parte ha sottoscritto un proprio documento contrattuale avente il medesimo contenuto e lo ha trasmesso alla controparte e la Ese non aveva mai disconosciuto la sua sottoscrizion — _Corte di Cassazione — civile, sez. 1, n. 9328/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 29587/2026, Corte di Cassazione — civile, sez. 1, n. 12066/2026, Corte costituzionale, n. 212/2020, Corte costituzionale, n. 196/2016, Corte di Cassazione — civile, sez. 2, n. 20055/2026, Corte di Cassazione — civile, sez. 1, n. 6950/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 13720/2026.
 
 ## Fonti con versione
@@ -66,12 +67,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 808-quinquies c.p.c. (Efficacia della convenzione d'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `57d21206d89e52f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808quinquies
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
-- Corte di Cassazione — civile, sez. U, n. 29587/2026 (testo integrale) — versione `5e47a77e34aa1fdf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29587O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25554/2026 (testo integrale) — versione `d74a3ad6888c99cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125554O&rows=1&wt=json
 - Corte costituzionale, n. 31/2011 (testo integrale) — versione `cc1:b11337601452` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/31
 - Corte costituzionale, n. 488/1991 (testo integrale) — versione `cc1:db8cc0f06de2` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/488
 - Corte di Cassazione — civile, sez. 1, n. 27866/2026 (testo integrale) — versione `355e7df8b0761ca3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127866O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 15095/2025 (testo integrale) — versione `db863e325880180f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025215095S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 9328/2025 (testo integrale) — versione `1fe713efe655a474` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025109328O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9328/2025, pronuncia:Corte di Cassazione — civile|29587/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

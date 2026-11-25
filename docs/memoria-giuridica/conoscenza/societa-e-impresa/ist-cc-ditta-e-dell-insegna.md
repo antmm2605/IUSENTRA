@@ -1,7 +1,7 @@
 # Ditta e dell'insegna
 
-- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2563 c.c., art. 2564 c.c., art. 2565 c.c., art. 2566 c.c..
 
@@ -45,10 +45,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Ne consegue che una società di capitali può utilizzare diverse ditte per identificare le sue diverse attività imprenditoriali purché, nel rispetto del principio di verità imposto dall'art. 2563 c.c., vi sia una connessione con la denominazione sociale», e Cass. — _Corte di Cassazione — civile, sez. 1, n. 11004/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Quella degli «altri segni distintivi», o dei «segni distintivi diversi dal marchio registrato» è evidentemente una fattispecie aperta, in cui non possono non rientrare i segni previsti dal codice civile, quali la ditta (art.2563 c.c.), la ragione sociale e denominazione sociale (art. — _Corte di Cassazione — civile, sez. 6, n. 21265/2022_ (passaggio letto nel testo integrale della pronuncia)
-- civ.; CONSIDERATO CHE: - con il primo motivo la ricorrent e denuncia la violazione e falsa applicazione degli artt. 2564 e 2567, secondo comma, cod. civ., per aver la sentenza impugnata esteso l’ambito di tutela della denominazione sociale della Crastan s.p.a. — _Corte di Cassazione — civile, sez. 1, n. 630/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Secondo le regole del diritto comune, un obbligo di modificare o integrare la ditta con indicazioni idonee a differenziarla dalla ditta uguale o simile di altro imprenditore sussiste solo se l'impresa possa creare confusione, oltre che per il suo oggetto, "per il luogo in cui questa è esercitata" (art. 2564 cod. civ.): la confondibilità deve essere effettiva e concreta e un obbligo di differenziarsi non grava sull'imprenditore se di fatto le imprese svolgano la rispettiva attività in ambiti territoriali diversi. — _Corte costituzionale, n. 362/1998_ (passaggio letto nel testo integrale della pronuncia)
-- 1224 del 1999, nella parte in cui quest’ultima ha ritenuto che la ditta «Cerpelli»non era stata ceduta in sede fallimentare per difetto del consenso dell’alienante ex art. 2565, comma 2, cod. civ.. — _Corte di Cassazione — civile, sez. 1, n. 24832/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 3 cp.c., dell’art.2567 c.c., per avere la sentenza errato nel non accertare che la denominazione sociale è un diritto indisponibile inter vivos che quindi non può essere oggetto di circolazione; c) con il terzo motivo, la violazione e falsa applicazione, ex art.360 n. — _Corte di Cassazione — civile, sez. 1, n. 11004/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 2567 c.c.), l'insegna (art. 2568 c.c.), ma anche altri segni, come il marchio di fatto o il domain name. — _Corte di Cassazione — civile, sez. 6, n. 21265/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 630/2025, Corte di Cassazione — civile, sez. 1, n. 24832/2024, Corte di Cassazione — civile, sez. 1, n. 11004/2023.
 
 ## Fonti con versione
 - art. 2563 c.c. (Ditta) — testo vigente, aggiornamento archivio n.d., versione `1355b59230e818eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2563
@@ -74,9 +73,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 11004/2023 (testo integrale) — versione `8f320fbde1e2a5fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023111004O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 6, n. 21265/2022 (testo integrale) — versione `e363b66e961bffd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022621265O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 630/2025 (testo integrale) — versione `c1a03dc2d24b0b5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025100630O&rows=1&wt=json
 - Corte costituzionale, n. 362/1998 (testo integrale) — versione `cc1:b632dd979eae` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/362
-- Corte di Cassazione — civile, sez. 1, n. 24832/2024 (testo integrale) — versione `c26a87cb07c00fa0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024124832O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24832/2024, pronuncia:Corte di Cassazione — civile|630/2025

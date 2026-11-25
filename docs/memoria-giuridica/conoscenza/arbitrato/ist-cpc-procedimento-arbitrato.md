@@ -1,6 +1,6 @@
 # Procedimento (arbitrato)
 
-- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c..
@@ -35,9 +35,9 @@
 - Gli arbitri possono chiedere alla pubblica amministrazione le informazioni scritte relative ad atti e documenti dell'amministrazione stessa, che è necessario acquisire al giudizio. — _art. 816-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Prima dell'accettazione dell'arbitro unico o della costituzione del collegio arbitrale, la domanda cautelare si propone al giudice competente ai sensi dell'articolo 669-quinquies. 173. — _art. 818 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Contro il provvedimento degli arbitri che concede o nega una misura cautelare è ammesso reclamo a norma dell'articolo 669-terdecies davanti alla corte di appello, nel cui distretto è la sede dell'arbitrato, per i motivi di cui all'articolo 829, primo comma, in quanto compatibili, e per contrarietà all'ordine pubblico. 173. — _art. 818-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Competente è il tribunale previsto dal primo comma. 173. — _art. 818-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Prima dell'accettazione dell'arbitro unico o della costituzione del collegio arbitrale, la domanda cautelare si propone al giudice competente ai sensi dell'articolo 669-quinquies. — _art. 818 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Contro il provvedimento degli arbitri che concede o nega una misura cautelare è ammesso reclamo a norma dell'articolo 669-terdecies davanti alla corte di appello, nel cui distretto è la sede dell'arbitrato, per i motivi di cui all'articolo 829, primo comma, in quanto compatibili, e per contrarietà all'ordine pubblico. — _art. 818-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Competente è il tribunale previsto dal primo comma. — _art. 818-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,11 +50,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 829 c.p.c., con il soloeffetto dell’esclusione della deducibilità dell'"error in iudicando"), o laprevisione di esonero degli arbitri da "formalità di procedura" (previsionenon incompatibile con l'istituto dell’arbitrato rituale, giusto il dispostodell'art. 816 c.p.c.), dovendosi, per converso, valorizzare le espressioniutilizzate, congruenti con l'attività del "giudicare" e con il risultato di un"giudizio" in ordine a una "controversia" (Cass. — _Corte di Cassazione — civile, sez. 2, n. 20853/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., e già in precedenza ricondotto all'art. 816 cod. proc. civ.) non è un vizio formale, ma di attività. — _Corte di Cassazione — civile, sez. 1, n. 26107/2024_ (passaggio letto nel testo integrale della pronuncia)
 - L’eccezionedi prescrizione: violazione e falsa applicazione degli articoli 2934,2935 e 2946 c.c., con riferimento all’art. 816-bis c.p.c.b) violazionedell’art. — _Corte di Cassazione — civile, sez. 1, n. 13015/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 c.p.c.violazione e falsa applicazione dell’art. 816 bis c.p.c. ed ex art. — _Corte di Cassazione — civile, sez. 1, n. 9719/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 816 bis, art. 816 ter cod. proc. civ. ed art. — _Corte di Cassazione — civile, sez. 1, n. 8767/2023_ (passaggio letto nel testo integrale della pronuncia)
 - La Corte di appello ha risposto negativamente, osservando che la Marciante aveva potuto interloquire e dedurre in ordine alla documentazione acquisita e all'attività istruttoria espletata, non senza aggiungere che la richiesta di informazioni alla Pubblica amministrazione era espressamente autorizzata dall'art.816 ter cod.proc.civ. 6.3. — _Corte di Cassazione — civile, sez. 1, n. 31210/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Il successivo lodo, comportante la condanna della Patierno in solido con gli altri condebitori, era opposto da questa facendone valere la nullità per aver gli arbitri disatteso la sollevata eccezione di incompetenza, per aver statuito malgrado il procedimento fosse improcedibile per inosservanza dell'art. 816-quater cod. proc. civ. e RG 19729/20 Patierno-EdiVille Est. — _Corte di Cassazione — civile, sez. 1, n. 163/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Occorreva disporre l’improcedibilità ex art. 816 quater c.p.c. Nel merito viene dedotto che i crediti azionati in compensazione da Conscoop sono di molti anni antecedenti la domanda di ammissione al concordato: si tratta di crediti concorsuali perché anteriori alla messa in concordatoe, pertanto, assoggettati al piano concorsuale. — _Corte di Cassazione — civile, sez. 1, n. 1867/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 17).Più esattamente, devesi dar atto che nella specie si applicano senz'altro leprevisioni dell'art. 816 quinquies cod. proc. civ., rubricato “intervento di terzi esuccessione nel diritto controverso”. — _Corte di Cassazione — civile, sez. 1, n. 13542/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26107/2024, Corte di Cassazione — civile, sez. 1, n. 26110/2024, Corte di Cassazione — civile, sez. 1, n. 9719/2026, Corte di Cassazione — civile, sez. 1, n. 8767/2023, Corte costituzionale, n. 31/2011, Corte di Cassazione — civile, sez. 1, n. 29163/2026.
 
 ## Fonti con versione
 - art. 816 c.p.c. (Sede dell'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `657062fb435dd21f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art816
@@ -88,12 +89,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 819-quater c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 819-quater c.p.c. (Riassunzione della causa) — testo vigente, aggiornamento archivio n.d., versione `69afc94d4c92e82f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art819quater
 - Corte di Cassazione — civile, sez. 2, n. 20853/2026 (testo integrale) — versione `1ae1f02e958c2ed1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220853O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26107/2024 (testo integrale) — versione `d7cc7059296a4947` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024126107S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 13015/2026 (testo integrale) — versione `5ea71b6093abed07` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113015O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 9719/2026 (testo integrale) — versione `56ef08b70f0619af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026109719O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 8767/2023 (testo integrale) — versione `3984b8f5b58bf4a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023108767O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 31210/2022 (testo integrale) — versione `07ccc442e2c4acfb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022131210O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 163/2026 (testo integrale) — versione `61f4bd55f54fd061` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026100163O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 1867/2023 (testo integrale) — versione `13e0fe0ed7752137` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023101867O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 13542/2026 (testo integrale) — versione `55991807fad66a0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113542O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|29163/2026, pronuncia:Corte di Cassazione — civile|26107/2024, pronuncia:Corte di Cassazione — civile|8767/2023, pronuncia:Corte di Cassazione — civile|9719/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|29163/2026

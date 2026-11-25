@@ -1,7 +1,7 @@
 # Associazioni non riconosciute e dei comitati
 
-- ID: `ist-cc-associazioni-non-riconosciute-e-dei-comitati` · materia: persone ed enti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-associazioni-non-riconosciute-e-dei-comitati` · materia: persone ed enti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 c.c., art. 37 c.c., art. 38 c.c., art. 39 c.c..
 
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 291); che l'addizione, sollecitata a questa Corte, si colora di una valenza eminentemente creativa e non è "a rime costituzionalmente obbligate"; che, a fronte della multiforme realtà degli studi professionali, contraddistinta dalla coesistenza dei disparati assetti organizzativi, che l'accordo degli associati prefigura (art. 36 del codice civile), e dal vario atteggiarsi dei rapporti di lavoro, secondo i tratti dell'autonomia o di un coordinamento più incisivo delle prestazioni, la discrezionalità del legislatore può modulare l'obbligazione assicurativa secondo schemi molteplici, che individuino in maniera univoca e coerente, in questa variegata gamma di fattispecie, le situazioni meritev — _Corte costituzionale, n. 25/2016_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n considerevole numero di posti di qualifica dirigenziale – allad.ssa L’Occaso erano state conferite, a far tempo dal 29.9.1993,le funzioni dirigenziali di Reggente della Divisione VI dellaDirezione Regionale delle Entrate della Calabria condi posizione nella stessa misura stabilita per i Dirigenti, nonchéla retribuzione di risultato prevista dall’art. 36 c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 29623/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Gli enti e lesocietà di formazione che erogano prestazioni formative non possono,infatti, essere considerate, oggettivamente, come organismi aventi finalitàsimili a quelle di enti di diritto pubblico aventi scopo di istruzione,nonostante l’accesso a finanziamenti attraverso il fondo gestito danatura associativa ex art. 36 c.c. e dotato di personalità giuridica (art. — _Corte di Cassazione — civile, sez. 5, n. 21600/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Quest’ultimo costituisce, infatti, un soggetto giuridico di natura associativa ex art. 36 c.c.e dotato di personalità giuridica (art. — _Corte di Cassazione — civile, sez. 5, n. 21601/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1815 (Disciplina giuridica degli studi di assistenza e di consulenza), sono autonomi centri di imputazione di rapporti giuridici ex art. 36 del codice civile, sono prive di personalità giuridica, e non derogano al principio di personalità della prestazione professionale sancito dall'art. — _Corte costituzionale, n. 153/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Anche gli enti privi di personalità giuridica, fra cui le associazioni non riconosciute, sono autonomi centri di imputazione di situazioni giuridiche soggettive, in virtù di un principio di alterità che si fonda sulla loro struttura organizzativa (art. 36 cod. civ.), sull'elemento patrimoniale (art. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
-- ciale Messina Social Citydinanzi al Tribunale di Messina, in funzione di giudice del lavoro per l’accertamento del proprio diritto a essere assunto presso la convenuta, inquanto in possesso dei requisiti per il transito ex art. 37 C.C.N.L., e lacondanna al risarcimento del danno, commisurato alle retribuzioni perdutefino all’effettiva assunzione.1.1. — _Corte di Cassazione — civile, sez. L, n. 24904/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Per quanto interessa nella presente sede,l’accertamento era notificato anche al contribuente in epigrafe,Vicepresidente del Consiglio Direttivo e “mastro pizzaiolo”(professionalità pubblicizzata sul menù del ristorante) in qualità dicoobbligato solidale, ai sensi dell’art. 38 c.c., per avere avuto un ruolodi gestione dell’associazione.Quest’ultimo impugnò l’avviso dinanzi alla CTP di Caltanissetta, laquale, nel contraddittorio con l’Ufficio, accolse il ricorso, ritenendo chenon fosse stata provata l’ingerenza dello stesso nella gestionedell’associazione ai sensi e per gli effetti dell’art. — _Corte di Cassazione — civile, sez. 5, n. 28132/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La differenza delle associazioni non riconosciute rispetto a quelle dotate di personalità giuridica riguarda essenzialmente il piano dei rapporti esterni (art. 38 cod. civ.), in quanto proprio la mancanza del riconoscimento si frappone all'autonomia patrimoniale perfetta dell'ente. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
+- to di lavoro subordinato non assistito da stabilità e fatto valere solidalmente nei confronti di un datore di lavoro, costituito da un'associazione riconosciuta, e dei soggetti che abbiano agito in nome e per conto della stessa e che siano perciò responsabili - con un'asserita qualificazione di fideiussori ex lege dell'associazione - ai sensi dell'art. 38 del codice civile; che dall'ordinanza si apprende che la questione è stata sollevata nel giudizio promosso da un dipendente di un'associazione non riconosciuta, licenziato oralmente, per l'accertamento della nullità del licenziamento e la conseguente reintegrazione nel posto di lavoro, nonché per la condanna solidale, al pagamento di differenze salariali maturate n — _Corte costituzionale, n. 79/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29623/2026, Corte costituzionale, n. 153/2026, Corte di Cassazione — civile, sez. L, n. 24904/2026, Corte di Cassazione — civile, sez. 1, n. 23877/2026, Corte costituzionale, n. 86/2025, Corte di Cassazione — civile, sez. 5, n. 29140/2026.
 
 ## Fonti con versione
 - art. 36 c.c. (Ordinamento e amministrazione delle associazioni non riconosciute) — testo vigente, aggiornamento archivio n.d., versione `cafd330142124b3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art36
@@ -74,12 +75,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 25/2016 (testo integrale) — versione `cc1:cb16f351cc3a` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/25
-- Corte di Cassazione — civile, sez. L, n. 29623/2026 (testo integrale) — versione `0b3bed3e1f4c3dbe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29623O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 21600/2026 (testo integrale) — versione `67576988d7a6da69` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521600O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 21601/2026 (testo integrale) — versione `7b8566eb4f622777` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521601O&rows=1&wt=json
-- Corte costituzionale, n. 153/2026 (testo integrale) — versione `cc1:7fe2dbac1f82` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/153
 - Corte costituzionale, n. 86/2025 (testo integrale) — versione `cc1:0a2114f049a6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/86
-- Corte di Cassazione — civile, sez. L, n. 24904/2026 (testo integrale) — versione `37dee2129d64a974` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24904O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 28132/2026 (testo integrale) — versione `f2ee69bbc2971243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528132O&rows=1&wt=json
+- Corte costituzionale, n. 79/2000 (testo integrale) — versione `cc1:8496c7bc254b` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/79
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23352/2026, pronuncia:Corte di Cassazione — civile|23877/2026, pronuncia:Corte di Cassazione — civile|28132/2026, pronuncia:Corte costituzionale|153/2026, pronuncia:Corte di Cassazione — civile|24904/2026, pronuncia:Corte di Cassazione — civile|29623/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2000, pronuncia:Corte di Cassazione — civile|23352/2026, pronuncia:Corte di Cassazione — civile|23877/2026

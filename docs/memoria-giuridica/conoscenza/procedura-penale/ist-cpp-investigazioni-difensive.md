@@ -1,6 +1,6 @@
 # Investigazioni difensive
 
-- ID: `ist-cpp-investigazioni-difensive` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-investigazioni-difensive` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 391-bis c.p.p., art. 391-ter c.p.p., art. 391-quater c.p.p., art. 391-quinquies c.p.p..
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.Dopo avere sinteticamente ricostruito gli avvenimenti, la difesa delricorrente ricorda di avere invocato in sede di appello l’assoluzione del proprioassistito in quanto sulla base delle dichiarazioni del teste XXXXXXXXXXXXXXX,raccolte ex art. 391-bis cod. proc. pen., era emerso che nel momento dell’azionedelittuosa da parte di XXXXXXXXXXXXX il XXXXX si trovava all’esternodell’esercizio commerciale e stava fumando una sigaretta, dal che neconseguirebbe che il XXXXX era inconsapevole dell’avvenuta sottrazione deldenaro.Per contro la Corte di appello avrebbe, secondo la difesa del ricorrente,erroneamente rilevat — _Corte di Cassazione — penale, sez. 2, n. 39567/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 362 c.p.p.), al difensore (art. 391 bis c.p.p.) o dinanzi ad ufficiali di p.g. — _Corte costituzionale, n. 67/2025_ (passaggio letto nel testo integrale della pronuncia)
 - za dell'accusa da parte dell'imputato, anche sotto il profilo della qualificazione giuridica, non consente di "calibrare" le attività difensive in sede di udienza preliminare con riferimento alla possibilità di argomentare, in sede di discussione, sulla imputazione formulata con la richiesta di rinvio a giudizio, di produrre elementi ai sensi dell'art. 391-bis cod. proc. pen., di sollecitare lo svolgimento di nuove indagini o l'assunzione di nuove prove ai sensi degli artt. — _Corte costituzionale, n. 103/2010_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 391-bis, 391-ter, 391-octies e 391-decies del codice di procedura penale, promosso, nell'ambito di un procedimento penale, dal Giudice per le indagini preliminari del Tribunale di Napoli con ordinanza del 1° agosto 2001, iscritta al n. — _Corte costituzionale, n. 264/2002_ (passaggio letto nel testo integrale della pronuncia)
-- gazioni difensive e contestualmente formulato richiesta di giudizio abbreviato; che il rimettente riferisce che nel corso dell'udienza preliminare nei confronti di persona imputata di tentata estorsione il difensore aveva depositato il fascicolo delle indagini difensive contenente il verbale dell'assunzione delle dichiarazioni rese da una teste ex art. 391-ter cod. proc. pen. e, munito di procura speciale, aveva contestualmente chiesto il rito abbreviato; che il pubblico ministero, privato della possibilità di controesaminare il teste, aveva chiesto di sollevare questione di legittimità costituzionale; che il giudice a quo osserva che le investigazioni difensive possono essere svolte, senza limiti temporali, in qualsia — _Corte costituzionale, n. 245/2005_ (passaggio letto nel testo integrale della pronuncia)
-- lla difesa dell’imputato, senza procedere all’audizione come teste della personache l’aveva redatto e nonostante che vi fosse espressa opposizione della partecivile.2.6 Con il sesto e ultimo motivo il ricorrente deduce l’inutilizzabilità dellasuddetta prova documentale in quanto acquisita nell’ambito di indagini difensiveespressamente riferite all’art. 391 quater cod. proc. pen., mentre tale disposizioneha ad oggetto documenti provenienti dalla pubblica amministrazione e non già daprivati. — _Corte di Cassazione — penale, sez. 5, n. 30803/2026_ (passaggio letto nel testo integrale della pronuncia)
+- di Montecatini Terme, in concomitanza con la partita di basket della propria squadra, e lo abbia fatto altre tre volte, sempre prima della convalida, come risulta dalle produzioni difensive ex art. 391- quater cod.proc.pen. . — _Corte di Cassazione — penale, sez. 3, n. 31851/2025_ (passaggio letto nel testo integrale della pronuncia)
+- aveva l'obbligo di rispondere, bensì era una richiesta correlata a investigazioni difensive (in funzione di una domanda di revisione di una sentenza di patteggiamento) disciplinata dall'art. 391-quater cod. proc. pen., il cui terzo comma rinvia al modulo procedimentale dettato dagli artt. — _Corte di Cassazione — penale, sez. 6, n. 3071/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Il collegamento del segreto con l'efficacia delle investigazioni è confermato dalla circostanza che viene riconosciuto al pubblico ministero l'ulteriore potere di vietare la pubblicazione di atti non più coperti dal segreto, in caso di specifiche esigenze attinenti all'attività d'indagine (art. 391-quinquies cod. proc. pen.). — _Corte costituzionale, n. 229/2018_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39567/2026, Corte costituzionale, n. 245/2005, Corte di Cassazione — penale, sez. 5, n. 30803/2026, Corte di Cassazione — penale, sez. 6, n. 47210/2021, Corte di Cassazione — penale, sez. 5, n. 36244/2022, Corte di Cassazione — penale, sez. 1, n. 2179/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 36696/2026.
 
 ## Fonti con versione
@@ -73,12 +74,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 391-novies c.p.p. (Attività investigativa preventiva) — testo vigente, aggiornamento archivio n.d., versione `d74384e990bf4bb0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391novies
 - art. 391-decies c.p.p. (Utilizzazione della documentazione delle investigazioni difensive) — testo vigente, aggiornamento archivio n.d., versione `c8eb2546350cfa7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391decies
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- Corte di Cassazione — penale, sez. 2, n. 39567/2026 (testo integrale) — versione `592b054ae0b409cc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239567S&rows=1&wt=json
 - Corte costituzionale, n. 67/2025 (testo integrale) — versione `cc1:8e051d33984f` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/67
 - Corte costituzionale, n. 103/2010 (testo integrale) — versione `cc1:18c84954cf9b` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/103
 - Corte costituzionale, n. 264/2002 (testo integrale) — versione `cc1:a1fce2c6bb87` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/264
-- Corte costituzionale, n. 245/2005 (testo integrale) — versione `cc1:52f35ee10cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/245
-- Corte di Cassazione — penale, sez. 5, n. 30803/2026 (testo integrale) — versione `9df1dfbd55065e8c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026530803S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 31851/2025 (testo integrale) — versione `c993c220b67fb7a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025331851S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 3071/2025 (testo integrale) — versione `dad874456ddfdb94` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025603071S&rows=1&wt=json
+- Corte costituzionale, n. 229/2018 (testo integrale) — versione `cc1:b80643cb112b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/229
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|229/2018, pronuncia:Corte di Cassazione — penale|3071/2025, pronuncia:Corte di Cassazione — penale|31121/2024, pronuncia:Corte di Cassazione — penale|31851/2025, pronuncia:Corte costituzionale|245/2005, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|30803/2026, pronuncia:Corte di Cassazione — penale|39567/2026
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|31121/2024

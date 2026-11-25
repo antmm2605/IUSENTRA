@@ -1,6 +1,6 @@
 # Competenza per materia
 
-- ID: `ist-cpp-competenza-per-materia` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-competenza-per-materia` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 5 c.p.p., art. 6 c.p.p..
@@ -24,7 +24,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Giudice e rito
 - La corte di assise è competente: a) per i delitti per i quali la legge stabilisce la pena dell'ergastolo o della reclusione non inferiore nel massimo a ventiquattro anni, esclusi i delitti, comunque aggravati, di tentato omicidio, di rapina, di estorsione e di associazioni di tipo mafioso anche straniere, e i delitti, comunque aggravati, previsti dal decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 ; b) per i delitti consumati previsti dagli articoli 579 , 580 , 584 del codice penale ; c) per ogni delitto doloso se dal fatto è derivata la morte di una o più persone, escluse le ipotesi previste dagli articoli 586 , 588 e 593 del codice penale . d) per i delitti previsti dalle leggi di attuazione della XII disposizione finale della Costituzione, dalla legge 9 ottobre 1967 n. 962 e nel titolo I del libro II del codice penale , sempre che per tali delitti sia stabilita la pena  — _art. 5 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise o del giudice di pace . 114. — _art. 6 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise o del giudice di pace . — _art. 6 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,3 +53,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

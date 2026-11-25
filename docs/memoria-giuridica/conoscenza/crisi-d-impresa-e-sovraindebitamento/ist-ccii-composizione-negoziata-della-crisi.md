@@ -1,6 +1,6 @@
 # Composizione negoziata della crisi
 
-- ID: `ist-ccii-composizione-negoziata-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-composizione-negoziata-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 d.lgs. 14/2019 (CCII), art. 13 d.lgs. 14/2019 (CCII), art. 14 d.lgs. 14/2019 (CCII), art. 15 d.lgs. 14/2019 (CCII).
@@ -66,7 +66,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 177/2020.
 
 ## Fonti con versione
 - art. 12 d.lgs. 14/2019 (CCII) (Composizione negoziata per la soluzione della crisi d'impresa) — testo vigente, aggiornamento archivio 21/11/2026, versione `70f62dfa2c3d4a5a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art12
@@ -91,3 +90,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Assicurazione sulla vita
 
-- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1919 c.c., art. 1920 c.c., art. 1921 c.c., art. 1922 c.c..
@@ -33,7 +33,7 @@
 - La designazione del beneficiario è revocabile con le forme con le quali può essere fatta a norma dell'articolo precedente. — _art. 1921 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La revoca non può tuttavia farsi dagli eredi dopo la morte del contraente, né dopo che, verificatosi l'evento, il beneficiario ha dichiarato di voler profittare del beneficio. — _art. 1921 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il contraente ha rinunziato per iscritto al potere di revoca, questa non ha effetto dopo che il beneficiario ha dichiarato al contraente di voler profittare del beneficio. — _art. 1921 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se la designazione è irrevocabile ed è stata fatta a titolo di liberalità, essa può essere revocata nei casi previsti dall'art. 800. — _art. 1922 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la designazione è irrevocabile ed è stata fatta a titolo di liberalità, essa può essere revocata nei casi previsti dall'art. — _art. 1922 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le somme dovute dall'assicuratore al contraente o al beneficiario non possono essere sottoposte ad azione esecutiva o cautelare. — _art. 1923 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -55,8 +55,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - escludendo che la rete di protezione, da azioni esecutive o cautelari, che detta norma appresta al credito dell'assicurato, per le somme dovutegli dall'assicuratore in base al contratto di assicurazione sulla vita di cui all'art. 1919 cod. civ., si dissolva a fronte di esecuzione concorsuale e che, nel quadro di bilanciamento degli opposti interessi, potesse risolversi privilegiando quello dei creditori. — _Corte di Cassazione — penale, sez. 6, n. 34306/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 2081 del 22 settembre 2022, riformò integralmente la decisione di primo grado; −p er quanto qui rileva, il giudice d ’ appello affermò che la polizza stipulata dalla banca era riconducibile allo schema dell’assicurazione sulla vita a favore del terzo ex art. 1920 c.c. e attribuiva agli eredi il diritto di riscuotere l’indennizzo e, inoltre, che il cosiddetto «abbuono» del debito residuo del mutuo trovava specifica giustificazione nel regolamento aziendale; poiché entrambe le provvidenze, tra loro distinte, ancorché rientranti nell’ambito di vari benefits riconosciuti ai dipendenti, trovav ano giustificazione ne — _Corte di Cassazione — civile, sez. 3, n. 5303/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ.), finanche tramite testamento (art. 1920 cod. civ.), salvo che l'evento si sia verificato o l'assicurato abbia rinunciato per iscritto alla revoca e il beneficiario abbia dichiarato di voler profittare del beneficio (così il citato art. — _Corte costituzionale, n. 32/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 42 e 44) e 76 della Costituzione, nonché con l'art. 1920 del Codice civile e con l'art. — _Corte costituzionale, n. 16/1963_ (passaggio letto nel testo integrale della pronuncia)
 - 2 della Costituzione, in quanto le disposizioni in esame sarebbero lesive dei principi basilari sulla libertà dei diritti dell'uomo ed in quanto impongono contributi per persone non determinate, violando così anche il disposto dell'art. 1920 del Codice civile. — _Corte costituzionale, n. 65/1962_ (passaggio letto nel testo integrale della pronuncia)
+- o una revoca implicita dell’originaria designazione a favore di tutti gli eredi testamentari”, e ciò perché, qualora l’indicazione dovesse essere ricostruita in questi secondi termini, “si tratterebbe di revoca effettuata nel rispetto dei requisiti formali e temporali previsti dall’art. 1921 cod. civ.”. — _Corte di Cassazione — civile, sez. 3, n. 25121/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 16/1963, Corte di Cassazione — penale, sez. 2, n. 5686/2026, Corte di Cassazione — penale, sez. 6, n. 34306/2025, Corte di Cassazione — civile, sez. 1, n. 12844/2025.
 
 ## Fonti con versione
 - art. 1919 c.c. (Assicurazione sulla vita propria o di un terzo) — testo vigente, aggiornamento archivio n.d., versione `58609039f7fe2fba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1919
@@ -85,8 +86,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 6, n. 34306/2025 (testo integrale) — versione `dd5c28aae9c172ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025634306S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 5303/2026 (testo integrale) — versione `1d7beb71cfc49f95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026305303O&rows=1&wt=json
 - Corte costituzionale, n. 32/2024 (testo integrale) — versione `cc1:08ca6dab3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/32
-- Corte costituzionale, n. 16/1963 (testo integrale) — versione `cc1:772d2a7a7fa6` — https://www.cortecostituzionale.it/scheda-pronuncia/1963/16
 - Corte costituzionale, n. 65/1962 (testo integrale) — versione `cc1:f581ea0de313` — https://www.cortecostituzionale.it/scheda-pronuncia/1962/65
+- Corte di Cassazione — civile, sez. 3, n. 25121/2025 (testo integrale) — versione `673af1336b4016cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025325121S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25121/2025, pronuncia:Corte costituzionale|16/1963
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

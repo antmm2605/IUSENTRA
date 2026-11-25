@@ -1,6 +1,6 @@
 # Pignoramento presso terzi
 
-- ID: `ist-pignoramento-terzi` · materia: esecuzione · revisione 8 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-pignoramento-terzi` · materia: esecuzione · revisione 10 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento presso terzi notificato al terzo e al debitore, con citazione davanti al giudice dell'esecuzione; Tribunale del luogo di residenza, domicilio, dimora o sede del debitore.
@@ -49,8 +49,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Il Comune non diede seguito all’ordinanza di assegnazione.Massimo Di Domenico iniziò allora una seconda esecuzione forzata, questavolta fondata sul titolo esecutivo costituito dall’ordinanza di assegnazione erivolta contro il Comune di Torrecuso.In forza di tale titolo pignorò nelle forme di cui all’art. 543 c.p.c. il creditovantato dal Comune nei confronti del gestore del servizio di tesoreriacomunale, ovvero la Banca di Credito Popolare soc. — _Corte di Cassazione — civile, sez. 3, n. 26964/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il giudice non ha "interpretato" la norma regolamentare, ma l'ha ignorata ancorché la Camera, nel rendere la dichiarazione di terzo ai sensi dell'art. 543 cod. proc. civ., avesse richiamato l'art. — _Corte costituzionale, n. 126/2023_ (passaggio letto nel testo integrale della pronuncia)
 - civ.), bensì il pignoramento ai sensi dell'art. 543 cod. proc. civ., che segna l'inizio del procedimento esecutivo. — _Corte costituzionale, n. 12/2019_ (passaggio letto nel testo integrale della pronuncia)
-- riscossione delle imposte sul reddito), il quale, all'alinea del comma 1, prevede che «Salvo che per i crediti pensionistici e fermo restando quanto previsto dall'articolo 545, commi quarto, quinto e sesto, del codice di procedura civile, l'atto di pignoramento dei crediti del debitore verso terzi può contenere, in luogo della citazione di cui all'articolo 543, secondo comma, numero 4, dello stesso codice di procedura civile, l'ordine al terzo di pagare il credito direttamente al concessionario, fino a concorrenza del credito per cui si procede»; che il giudice rimettente premette che: a) il giudizio a quo si trova nella fase cautelare «prevista dall'art. — _Corte costituzionale, n. 393/2008_ (passaggio letto nel testo integrale della pronuncia)
 - e di legge e l'apparente motivazione in relazione al reale pericolo di dispersione delle garanzie patrimoniali; - la violazione del principio di proporzionalità e dei limiti di impignorabilità di somme aventi natura alimentare (stipendio e pensione d'invalidità) e destinate al sostentamento dei terzi cointestatari dei conti correnti, ai sensi dell'art. 545 cod. proc. civ. CONSIDERATO IN DIRITTO 1. — _Corte di Cassazione — penale, sez. 6, n. 39075/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 26252 del 2022), evidenziando come i limiti di impignorabilità delle somme spettanti a titolo di stipendio, di salario o di altre indennità relative al rapporto di lavoro o di impiego, comprese quelle dovute a titolo di licenziamento nonché a tiolo di pensione, previsti dall'art. 545 cod. proc. civ., si applicano anche alla confisca per equivalente ed al sequestro ad esso finalizzato. — _Corte di Cassazione — penale, sez. 3, n. 38849/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «es_pignoramento_terzi»
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 393/2008, Corte costituzionale, n. 216/2025, Corte costituzionale, n. 250/2022, Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 3, n. 27788/2026, Corte costituzionale, n. 36/1988.
 
 ## Fonti con versione
 - art. 543 c.p.c. (Forma del pignoramento presso terzi) — testo vigente, aggiornamento archivio 05/03/2026, versione `a10190d276815b33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art543
@@ -82,8 +83,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 26964/2026 (testo integrale) — versione `31b649e49cf8b658` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326964O&rows=1&wt=json
 - Corte costituzionale, n. 126/2023 (testo integrale) — versione `cc1:6b5552881329` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/126
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
-- Corte costituzionale, n. 393/2008 (testo integrale) — versione `cc1:55327a98a5b1` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/393
 - Corte di Cassazione — penale, sez. 6, n. 39075/2026 (testo integrale) — versione `9b02f225d510779a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639075S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 38849/2026 (testo integrale) — versione `aa48f8036939ce5d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338849S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -94,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:544, norma:cpc:546, norma:cpc:549, norma:cpc:550, norma:cpc:551, norma:cpc:551bis, pronuncia:Corte di Cassazione — penale|39075/2026, pronuncia:Corte di Cassazione — civile|27670/2026
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38849/2026, pronuncia:Corte costituzionale|393/2008
+- r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

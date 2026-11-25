@@ -1,6 +1,6 @@
 # Effetti del pignoramento
 
-- ID: `ist-cc-effetti-del-pignoramento` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-effetti-del-pignoramento` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2912 c.c., art. 2913 c.c., art. 2914 c.c., art. 2915 c.c..
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 588 c.p.c., nonché dell’art. 2912 c.c.I ricorrenti, in particolare, denunciano l’erronea applicazione delle normeche disciplinano l’individuazione dei beni sottoposti a esecuzione forzata ela presunzione di estensione del pignoramento alle pertinenze. — _Corte di Cassazione — civile, sez. 2, n. 28090/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e non si presta allo scopo, sia per la mancanza di una disposizioneche espressamente legittimi il custode ad esercitare in nome proprio un dirittoaltrui, sia per la difficoltà di individuare un soggetto sostituito); - le azioniesperite dal custode giudiziario (o nei suoi confronti) sono direttamenteriferibili al compendio pignorato (immobile e, ex art. 2912 c.c., frutti,pertinenze ed accessori) …” (così, ancora, Cass. — _Corte di Cassazione — civile, sez. 3, n. 25966/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1485 e2679 del 2026, per cui è oramai sulla relativa questione disceso inparte qua il giudicato (sia pur esterno al processo); Ver ha comunqueacquistato i beni staggiti in epoca successiva al pignoramento: ciòrende alla stessa applicabile l’art. 2913 c.c. sicché, alla luce di unorientamento oramai da tempo consolidato (cfr. — _Corte di Cassazione — civile, sez. 3, n. 28260/2026_ (passaggio letto nel testo integrale della pronuncia)
-- entativo, con eventuale richiamo alla nullità solo in via subordinata; la ricorrente, in sostanza, insiste su unapronuncia che la sentenza non contiene.Con il quarto motivo si deduce la violazione o falsa applicazione dell’art.2913 c.c. e dell’art. — _Corte di Cassazione — civile, sez. 3, n. 24244/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o registro generale 8603/2024N.R.G.: 8603/24Pubblica Udienza del 11 giugno 2026 Pertanto il trasferimento della proprietà dalla DEMA al Comune èavvenuto in pendenza della procedura esecutiva, e non vi è necessitàche ad essa partecipi il Comune di Massafra (art. 2913 c.c.).2. — _Corte di Cassazione — civile, sez. 3, n. 21345/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Rileva, infine, che gli artt. 2913, 2914, 2915 e 2919 cod. civ. individuano le formalità, i vincoli e gli oneri che, pur non dovendo essere cancellati a seguito del suddetto decreto, restano inopponibili all'aggiudicatario, e correla a tale disciplina quella dettata dagli artt. — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
+- nell'incertezza sull'idoneità del Fondo ad una soddisfazione adeguata dei creditori, il legislatore avrebbe dovuto contemplare un differente strumento, come, ad esempio, la sospensione o la temporanea improcedibilità delle procedure esecutive in corso, in modo da preservare, così, gli effetti conservativi dell'atto di pignoramento ritraibili dall'art. 2913 cod. civ. Il Tribunale di Roma sottolinea, ancora, che la norma censurata sembra violare anche l'art. — _Corte costituzionale, n. 159/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 24 Cost., in quanto l'impossibilità, nel predetto periodo, di pignorare l'abitazione del debitore pregiudica la garanzia del credito, atteso che non si produrrebbe l'inefficacia, nei confronti del creditore procedente e dei creditori intervenuti, degli atti di alienazione dei beni sottoposti a pignoramento quale prevista dall'art. 2913 del codice civile. — _Corte costituzionale, n. 87/2022_ (passaggio letto nel testo integrale della pronuncia)
+- in data 5.7.2013(con cui si era fatto luogo alla parziale compensazione) nonché previa declara-toria di inopponibilità al fallimento ex art. 2914 cod. civ. della cessione del cre-dito operata dalla E.B. — _Corte di Cassazione — civile, sez. 1, n. 21512/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Gli artt. 2914 e 2915 cod. civ. disciplinano, poi, gli atti compiuti dal debitore prima del pignoramento, ma resi pubblici solo dopo la sua trascrizione, limitandone l'efficacia nei confronti dei medesimi creditori. — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28090/2026, Corte di Cassazione — civile, sez. 3, n. 24244/2026, Corte di Cassazione — civile, sez. 3, n. 21345/2026, Corte costituzionale, n. 151/2026, Corte di Cassazione — civile, sez. 1, n. 21882/2025, Corte di Cassazione — civile, sez. 3, n. 27657/2026.
 
 ## Fonti con versione
 - art. 2912 c.c. (Estensione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `14f3f395925751fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2912
@@ -65,12 +66,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2918 c.c. (Cessioni e liberazioni di pigioni e di fitti) — testo vigente, aggiornamento archivio n.d., versione `d9f03d778ea015c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2918
 - art. 615 c.p.c. (Forma dell'opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `f1b9eef332b162b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art615
 - art. 26 c.p.c. (Foro dell'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `0b976a106036e7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26
-- Corte di Cassazione — civile, sez. 2, n. 28090/2026 (testo integrale) — versione `ae1f66855bd27919` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228090O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25966/2026 (testo integrale) — versione `e469f86a28e96c87` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325966O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28260/2026 (testo integrale) — versione `480745dda23ac23f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328260O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24244/2026 (testo integrale) — versione `477ef26e4ec48785` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324244O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21345/2026 (testo integrale) — versione `95795064915e322e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321345S&rows=1&wt=json
+- Corte costituzionale, n. 159/2023 (testo integrale) — versione `cc1:8f3d670e387f` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/159
+- Corte costituzionale, n. 87/2022 (testo integrale) — versione `cc1:2bb00af69685` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/87
+- Corte di Cassazione — civile, sez. 1, n. 21512/2026 (testo integrale) — versione `b4b15f5ca10be0f4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121512O&rows=1&wt=json
 - Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|21512/2026, pronuncia:Corte costituzionale|151/2026, pronuncia:Corte di Cassazione — civile|21345/2026, pronuncia:Corte di Cassazione — civile|24244/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte di Cassazione — civile|28090/2026

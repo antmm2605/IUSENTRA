@@ -1,7 +1,7 @@
 # Patti parasociali
 
-- ID: `ist-cc-patti-parasociali` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-patti-parasociali` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2341-bis c.c., art. 2341-ter c.c..
 
@@ -43,8 +43,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 17498).Si osserva che, pertanto (premesso che in tema di società di capitali, “ipatti parasociali, anche a seguito della tipizzazione operata dall'art. 2341-bis c.c., possono avere un contenuto diverso da quello previsto dalla citatanorma, quale espressione della libertà contrattuale riconosciuta ai soci”,Cass. — _Corte di Cassazione — civile, sez. 1, n. 18272/2026_ (passaggio letto nel testo integrale della pronuncia)
 - tivamente dei creditori sociali e dei possessori di obbligazioni sociali alle operazioni di fusione o scissione della società); b) relativi al trasferimento delle partecipazioni sociali o ad ogni altro negozio avente ad oggetto le partecipazioni sociali o i diritti inerenti; c) in materia di patti parasociali, anche diversi da quelli regolati dall'articolo 2341 bis c.c.; d) aventi ad oggetto azioni di responsabilità promosse dai creditori delle società controllate contro le società che le controllano; e) relativi a rapporti di cui all'art. — _Corte di Cassazione — civile, sez. 1, n. 11494/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La validità di queste pattuizioni può dirsi in linea di principio assodata ed emerge, in modo ormai diretto, dalla previsione normativa dell’art. 2341-bis cod. civ., introdotto dalla Riforma del diritto societario del 2003, che prevede che non possano avere una durata superiore a 5 r.g. — _Corte di Cassazione — civile, sez. 1, n. 27283/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Ne deriva che l'incedibilità delle quote od azioni del capitale sociale - sia essa frutto di una pattuizione fra i soci (art. 2341-bis cod. civ.) o, come nel caso di specie, di una previsione legislativa - non comporta anche l'incedibilità dei beni che costituiscono il patrimonio della società; beni, perciò, che possono liberamente circolare e che integrano la garanzia generica dei creditori (art. — _Corte costituzionale, n. 320/2011_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27283/2024, Corte costituzionale, n. 320/2011.
 
 ## Fonti con versione
 - art. 2341-bis c.c. (Patti parasociali) — testo vigente, aggiornamento archivio n.d., versione `30e704cf41df3c67` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2341bis
@@ -66,8 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 18272/2026 (testo integrale) — versione `27d679e190f02cc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118272O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 11494/2025 (testo integrale) — versione `4d00e1cd76865495` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111494O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27283/2024 (testo integrale) — versione `47522d11c7f7254f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024127283O&rows=1&wt=json
-- Corte costituzionale, n. 320/2011 (testo integrale) — versione `cc1:a30bb3cf27fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/320
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|320/2011, pronuncia:Corte di Cassazione — civile|27283/2024

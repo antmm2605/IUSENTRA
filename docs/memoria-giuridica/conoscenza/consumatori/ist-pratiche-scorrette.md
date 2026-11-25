@@ -1,7 +1,7 @@
 # Pratiche commerciali scorrette
 
-- ID: `ist-pratiche-scorrette` · materia: consumatori · revisione 5 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-pratiche-scorrette` · materia: consumatori · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** segnalazione all'Autorità garante della concorrenza e del mercato; azione civile per i danni.
 
@@ -41,21 +41,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e art. 20 d.lgs. n. 206 del 2005, in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 14029/2025_ (passaggio letto nel testo integrale della pronuncia)
-- RAGIONI DELLA DECISIONE 1 Con il primo motivo di ricorso, si lamenta la violazione dell’art. 27, comma 1-bis, d.lgs. n. 206 del 2005 e il difetto di competenza della Consob, in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 11215/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «cons_pratiche_scorrette»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 14029/2025, Corte di Cassazione — civile, sez. 2, n. 11215/2025.
 
 ## Fonti con versione
 - art. 20 d.lgs. 206/2005 (codice del consumo) (((Divieto delle pratiche commerciali scorrette))) — testo vigente, aggiornamento archivio n.d., versione `a5ec9241c74c2835` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art20
 - art. 21 d.lgs. 206/2005 (codice del consumo) (Azioni ingannevoli) — testo vigente, aggiornamento archivio n.d., versione `2812d49eed09f401` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art21
 - art. 27 d.lgs. 206/2005 (codice del consumo) (Tutela amministrativa e giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `357e3f1ed91e7f65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27
-- Corte di Cassazione — civile, sez. 3, n. 14029/2025 (testo integrale) — versione `51625aadf41d9b00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025314029O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 11215/2025 (testo integrale) — versione `dd593a8d3b763fc0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025211215O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -63,3 +61,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11215/2025, pronuncia:Corte di Cassazione — civile|14029/2025
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11215/2025, pronuncia:Corte di Cassazione — civile|14029/2025

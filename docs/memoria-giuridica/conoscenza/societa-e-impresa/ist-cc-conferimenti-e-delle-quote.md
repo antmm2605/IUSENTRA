@@ -1,7 +1,7 @@
 # Conferimenti e delle quote
 
-- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2464 c.c., art. 2465 c.c., art. 2466 c.c., art. 2467 c.c..
 
@@ -51,8 +51,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 2467 c.c.; insussistenzadi crisi aziendale, mancata evidenza di detta, insussistenza di necessità diconferimenti, insussistenza detti; falsa applicazione dell’art. 2464 c.c. equindi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 19189/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2, c.c., nella formulazione successivaal 01.01.2004, stabilisc[a] la limitata responsabilità del socio unico inipotesi di adempimento di quanto previsto dagli artt. 2464 e 2470 c.c.”;nella specie “il capitale sociale della MGM GROUP s.r.l. — _Corte di Cassazione — civile, sez. 5, n. 15641/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 6132/5490, debitamente iscritto nel Registro delle Imprese,l'allegata perizia di stima relativa al conferimento (passata al repertorio dalnotaio al numero 6131), redatta ai sensi dell'art. 2465 c.c. non era giurata,in quanto il relativo verbale di asseverazione era nullo ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 22089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La mora del socio consente il recupero forzoso delle somme ola vendita della quota ai sensi dell’art. 2466 c.c. anche nelle ipotesi diaumento di capitale (Cass., n. — _Corte di Cassazione — civile, sez. 2, n. 23365/2026_ (passaggio letto nel testo integrale della pronuncia)
 - una nullità per illiceità dell’oggetto, né una nullità per mancanza di formaad substantiam.In definitiva, il capitale può essere inadeguatamente garantito, ma l’attoesiste ed è riconoscibile dall’ordinamento.La mancanza del giuramento non è, peraltro, irrilevante, ma produce effettidiversi dalla nullità, quali la responsabilità del conferente (ex art. 2466 c.c.,se il valore non è reale), quella del revisore (ex art. — _Corte di Cassazione — civile, sez. 2, n. 22089/2026_ (passaggio letto nel testo integrale della pronuncia)
+- compiuto dagli amministratorisenza potere e, soprattutto, senza alcun vincolo diconsequenzialità rispetto alla delibera assembleare del 16settembre 2010 e che la successiva delibera assembleare del2011 – parimenti impugnata – è illegittima, siccome, sempre pereffetto dell’erronea interpretazione della delibera del 2010, haerroneamente applicato l’art. 2466 cod. civ, poiché il versamentoin conto capitale (che è quello che hanno deliberato i soci) nonpuò essere equiparato ai conferimenti in capitale e, in ogni caso,r.g. — _Corte di Cassazione — civile, sez. 1, n. 17679/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 1, n. 17761/2025, Corte di Cassazione — civile, sez. 1, n. 5590/2026, Corte di Cassazione — civile, sez. 2, n. 803/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 38161/2026.
 
 ## Fonti con versione
@@ -80,6 +81,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 19189/2026 (testo integrale) — versione `286d1e351e192c30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026119189O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 15641/2026 (testo integrale) — versione `4af8aba02cb2608b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515641O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 22089/2026 (testo integrale) — versione `f34e84790178cb71` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222089S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 17679/2026 (testo integrale) — versione `3c7709a1b4750765` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026117679O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17679/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

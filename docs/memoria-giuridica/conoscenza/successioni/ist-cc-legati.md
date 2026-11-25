@@ -1,6 +1,6 @@
 # Legati
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-legati` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..
@@ -32,7 +32,7 @@
 - Chiunque ha interesse può chiedere che l'autorità giudiziaria fissi un termine entro il quale il legatario dichiari se intende esercitare la facoltà di rinunziare. — _art. 650 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - II legato di cosa dell'onerato o di un terzo è nullo, salvo che dal testamento o da altra dichiarazione scritta dal testatore risulti che questi sapeva che la cosa legata apparteneva all'onerato o al terzo. — _art. 651 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il legato di cosa che al tempo in cui fu fatto il testamento era già di proprietà del legatario è nullo, se la cosa si trova in proprietà di lui anche al tempo dell'apertura della successione. — _art. 656 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se dopo la confezione del testamento la cosa legata è stata dal legatario acquistata, a titolo gratuito, dall'onerato o da un terzo, il legato è senza effetto; se l'acquisto ha avuto luogo a titolo oneroso, il legatario ha diritto al rimborso del prezzo, qualora ricorrano le circostanze indicate dall'art. 651. — _art. 657 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se dopo la confezione del testamento la cosa legata è stata dal legatario acquistata, a titolo gratuito, dall'onerato o da un terzo, il legato è senza effetto; se l'acquisto ha avuto luogo a titolo oneroso, il legatario ha diritto al rimborso del prezzo, qualora ricorrano le circostanze indicate dall'art. — _art. 657 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questi è obbligato a dare cose di qualità non inferiore alla media; ma se nel patrimonio ereditario vi è una sola delle cose appartenenti al genere indicato, l'onerato non ha facoltà né può essere obbligato a prestarne un'altra, salvo espressa disposizione contraria del testatore. — _art. 664 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -50,12 +50,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Onere di chiedere il possesso ex art.649 comma 3 c.c. nonadempiuto dalle attrici per più di vent’anni .Athenae s.r.l. — _Corte di Cassazione — civile, sez. 2, n. 24584/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In linea generale occorre ricordare che mentre ilchiamato si può immettere da sé nel possesso dei beni ereditari, illegatario è tenuto a fare la richiesta di possesso all’onerato, anche sevi sia stata espressa dispensa da parte del testatore (art. 649 c.c.).Non si dubita che l’onerato sia sempre l’erede, perché il chiamato nonpuò provvedervi senza perdere tale sua qualità, in quanto compie unpossesso della cosa legata al chiamato, lo possono invece otteneredal curatore dell’eredità giacente.La regola che il legatario dipende dall'erede per conseguire ilpossesso del bene legato (Cass. — _Corte di Cassazione — civile, sez. 2, n. 18000/2026_ (passaggio letto nel testo integrale della pronuncia)
 - come ipotizzato dalla Corte d’appello; che dunque non può reputarsi affatto paradossale la protrazione nel tempo del suddetto negozio; che, d’altronde, è lo stesso sistema a prevedere una serie di meccanismi volti a modificare lo status quo, ove necessario, come nell’ipotesi della fissazione giudiziale di un termine per l’accettazione del legato (art. 650 c.c.) o come la necessità dell’interversione dalla mera detenzione al possesso ai fini dell’usucapione (artt. — _Corte di Cassazione — civile, sez. 6, n. 32267/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo denuncia la violazione dell’art. 651 c.c., sostenendo chenel legato di cosa altrui la consapevolezza dell’altruità del bene deverisultare dal testamento o da altra dichiarazione scritta del testatore, nondagli atti di vendita conclusi anni prima e che la testatrice era incorsa inerrore nel ritenersi ancora proprietaria degli immobili. — _Corte di Cassazione — civile, sez. 2, n. 16593/2026_ (passaggio letto nel testo integrale della pronuncia)
-- esarebbe potuta conseguire all’accoglimento della domanda diesecuzione in forma specifica).Sicché il diritto oggetto di legato sarebbe diventato esigibile,allorché fosse stato definitivamente accertato con una sentenzapassata in giudicato.La figura è dunque riconducibile al legato di cosa altrui,altruità di cui il testatore aveva consapevolezza ex art. 651 c.c.Esso ha efficacia obbligatoria, in quanto il legatario,all’apertura della successione, non acquista la proprietà del benetrasferimento della proprietà dal terzo.3.– Con il secondo motivo i ricorrenti prospettano, ai sensidell’art. — _Corte di Cassazione — civile, sez. 2, n. 8969/2026_ (passaggio letto nel testo integrale della pronuncia)
 - In linea di principio l’oggetto particolare del lascito poneva l’alternativa fra il legato di cosa parzialmente altrui, ex art. 652 c.c., e un’istituzione ex re fatta con un bene solo in parte del testatore: nell’uno nell’altro caso occorreva una presa di posizione specifica sulla validità della disposizione. — _Corte di Cassazione — civile, sez. 2, n. 28962/2023_ (passaggio letto nel testo integrale della pronuncia)
+- - che disciplina il legato di cosa particolare o determinata solo nel genere inesistente nell’asse -, dovendosi ricercare il discrimine tra gli artt. 653 e 654 cod. civ. nella sola volontà del testatore, allorché questa manifesti la sua intenzione di disporre dei soli beni dell’asse, circostanza questa non rinvenibile nella specie, nella quale la de cuius aveva inteso lasciare alla figlia “Gabriella la sola legittima in denaro” e nominare il figlio erede universale. — _Corte di Cassazione — civile, sez. 2, n. 32593/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 1.2 Va premesso che, in base al tenore letterale delle disposizioni testamentarie (il cui testo è stato integralmente riportato in ricorso in ossequio al canone dell'autosufficienza), Pizio Gianni, Pizio Sara e Nari Ivana sono stati beneficiati da legati di genere (art. 653 cod. civ.) aventi ad oggetto somme di danaro, rispettivamente, il primo, per l'ammontare di C 15.200,00, la seconda, per l'ammontare di C 50.000,00 e, la terza, per l'ammontare di C 50.000,00, senza alcun riferimento alla fonte da cui tali importi avrebbero dovuto essere attinti. — _Corte di Cassazione — civile, sez. 5, n. 19906/2022_ (passaggio letto nel testo integrale della pronuncia)
+- sull'onere che può essere apposto all'istituzione di erede, l'art. 653 c.c. sul legato di cosa genericamente determinata e l'art. — _Corte di Cassazione — civile, sez. 2, n. 19752/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -63,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24584/2026, Corte di Cassazione — civile, sez. 2, n. 16593/2026, Corte di Cassazione — civile, sez. 2, n. 8969/2026, Corte di Cassazione — civile, sez. 2, n. 32593/2025, Corte di Cassazione — civile, sez. 2, n. 20253/2023.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 15135/2026.
 
 ## Fonti con versione
@@ -96,12 +97,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 24584/2026 (testo integrale) — versione `838f9975f5b33ef4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224584O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 18000/2026 (testo integrale) — versione `03b3a7a368680b0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218000S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 6, n. 32267/2022 (testo integrale) — versione `1aa06f38cc98af7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022632267O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16593/2026 (testo integrale) — versione `25805876ef301578` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216593O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 8969/2026 (testo integrale) — versione `a63e7a02a37db22d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026208969O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28962/2023 (testo integrale) — versione `a4593b9b23f5669a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023228962S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 32593/2025 (testo integrale) — versione `198d265bb64ec886` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025232593S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 19906/2022 (testo integrale) — versione `99b29eec53672890` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022519906O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 19752/2022 (testo integrale) — versione `0366cfada4589c56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022219752O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|32593/2025, pronuncia:Corte di Cassazione — civile|16593/2026, pronuncia:Corte di Cassazione — civile|24584/2026, pronuncia:Corte di Cassazione — civile|8969/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

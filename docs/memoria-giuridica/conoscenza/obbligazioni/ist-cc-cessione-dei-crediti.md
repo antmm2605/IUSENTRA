@@ -1,6 +1,6 @@
 # Cessione dei crediti
 
-- ID: `ist-cc-cessione-dei-crediti` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-cessione-dei-crediti` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1260 c.c., art. 1261 c.c., art. 1262 c.c., art. 1263 c.c..
@@ -49,8 +49,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - n.2240 del 1923, si applica solamente ai rapporti di durata come l'appalto ela somministrazione (o fornitura), rispetto ai quali il legislatore haravvisato, in deroga al principio generale della cedibilità anche senza ilconsenso del debitore (art. 1260 c.c.), l'esigenza di garantire la regolareesecuzione della prestazione contrattuale, evitando che durante lamedesima possano venir meno le risorse finanziarie del soggetto obbligatoverso l’Amministrazione e possa, così, risultare compromessa la regolareprosecuzione del rapporto; ne consegue che la cessione di un credito — _Corte di Cassazione — civile, sez. 3, n. 24482/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 4626) e di accertare di volta in volta se il conferimento del TFR sottenda la cessione di un credito futuro (art. 1260 del codice civile) o una delegazione di pagamento (art. — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
 - Egli richiama la regula iuris di carattere generale di cui all'art. 1260 del codice civile, ai sensi del quale «Il creditore può trasferire a titolo oneroso o gratuito il suo credito, anche senza il consenso del debitore, purché il credito non abbia carattere strettamente personale o il trasferimento non sia vietato dalla legge». — _Corte costituzionale, n. 131/2013_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 1260, primo comma, del codice civile; degli artt. — _Corte costituzionale, n. 95/2006_ (passaggio letto nel testo integrale della pronuncia)
 - ell’accordo del 23.11.2018 erastata comunicata per scritto allo stesso nel febbraio 2019 e confermataanche con il consenso delle figlie in data 19.2.2019 (deposizione testeBianchini), quando il dipinto era stato venduto non era più res litigiosa, conla conseguenza che anche la cessione del credito ad incassarne il prezzonon violava il divieto dell’art. 1261 c.c.;- era corretta l’interpretazione data dal tribunale al secondo mandato del6.5.2014 ritenendo che sulla base dello stesso fosse dovuto il palmario sul“risparmiato” pattuito in occasione del primo mandato del 12.9.2013,emergendo proprio dalla piana interpretazione del testo che le parti avevanopattuito le medesime condizioni economiche del mandato o — _Corte di Cassazione — civile, sez. 2, n. 20214/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 248/2006, secondo cui era soltanto necessarioche il patto di quota lite, non più vietato, risultasse da accordo in formascritta e non violasse l’art. 1261 cod. civ.; ha rilevato, quindi, che nellaspecie non era stata pattuita alcuna cessione di crediti litigiosi; haaggiunto, poi, che la violazione del principio di proporzionalità deicompensi pattuiti rispetto all’attività effettivamente svolta, riscontratain primo grado, costituiva un profilo rilevante a livello disciplinare,secondo la previsione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 15450/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 2, n. 16976/2026, Corte di Cassazione — civile, sez. 2, n. 9700/2026, Corte di Cassazione — civile, sez. 3, n. 3361/2026, Corte di Cassazione — civile, sez. 3, n. 29033/2026.
 
 ## Fonti con versione
 - art. 1260 c.c. (Cedibilità dei crediti) — testo vigente, aggiornamento archivio n.d., versione `9f0849a02a3619e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1260
@@ -80,8 +81,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 24482/2026 (testo integrale) — versione `00bf98a2df9ac1fb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324482I&rows=1&wt=json
 - Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
 - Corte costituzionale, n. 131/2013 (testo integrale) — versione `cc1:09f47ed257d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/131
-- Corte costituzionale, n. 95/2006 (testo integrale) — versione `cc1:9da7c9d579c7` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/95
 - Corte di Cassazione — civile, sez. 2, n. 20214/2026 (testo integrale) — versione `8dca44161c671b8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220214S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 15450/2026 (testo integrale) — versione `649d79ae0c6c8362` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215450O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15450/2026, pronuncia:Corte costituzionale|95/2006

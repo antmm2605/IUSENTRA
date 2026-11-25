@@ -1,7 +1,7 @@
 # Conto corrente
 
-- ID: `ist-cc-conto-corrente` · materia: bancario e finanziario · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-conto-corrente` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1823 c.c., art. 1824 c.c., art. 1825 c.c., art. 1826 c.c..
 
@@ -50,8 +50,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Pur essendo inapplicabile la norma dell’art. 1823 c.c.(che prevede l’annotamento delle reciproche «rimesse»), nonrichiamata dall’art. — _Corte di Cassazione — civile, sez. 1, n. 26003/2026_ (passaggio letto nel testo integrale della pronuncia)
 - tamente le singole rimesse da revocaree di provare la consistenza e la durevolezza quali fatti costitutivi delladomanda.5.1.2 Questa interpretazione non può essere condivisa.In senso contrario risulta rilevante, in primo luogo, l’utilizzo della locuzione«rimesse effettuate su un conto corrente bancario».La locuzione richiama il concetto di cui all’art. 1823 cod. civ., proprio delconto corrente ordinario, che, per il conto corrente bancario, è fonte di uncredito esigibile (Cass. — _Corte di Cassazione — civile, sez. 1, n. 13988/2026_ (passaggio letto nel testo integrale della pronuncia)
 - regolamentazione legale oconvenzionale dello stesso: di talché, se tale regolamentazione comprende l’accredito di interessi al correntista in caso di saldi attivi, tali interessi vanno senz’altro conteggiati ; essi , in presenza di chiusure periodiche a credito per il cliente,sonoriconosciuti senza necessità che quest’ultimo li richieda, giusta l’art. 1825 c.c.. — _Corte di Cassazione — civile, sez. 1, n. 861/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo di ricorso, con cui si denuncia la violazione dell'art. 1826 cod. civ., richiamato dall'art. — _Corte di Cassazione — civile, sez. 1, n. 11709/2024_ (passaggio letto nel testo integrale della pronuncia)
-- indicato, € 67.596,89, a titolo di restituzione dell’indebito, somma che il consulente tecnico d’ufficio aveva viceversa determinato considerando come illegittimamente computate ― tra le altre ― dette spese: di qui, secondo la ricorrente, la Corte d’appello, nell’affermare che le spese menzionate non potevano essere ricondotte alla disciplina dell’articolo 1826 c.c. e pertanto dovevano essere considerate non dovute ai sensi dell’articolo 117 del testo unico bancario perché non pattuite, sarebbe «incorsa nella violazione del giudicato ormai formatisi sullo specifico punto, avendo omesso di considerare che l’argomento per il quale il Tribunale aveva considerato dovute tali spese non poteva più essere rimesso in — _Corte di Cassazione — civile, sez. 1, n. 5440/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 2, comma 61, potrebbe essere inteso con riferimento al disposto dell'art. 1827 cod. civ. e, dunque, al diritto del correntista di fare espellere dal conto l'annotazione di crediti della banca basati su titoli dichiarati nulli, annullati, rescissi o risoluti (Tribunale di Milano, sentenza del 7 aprile 2011). — _Corte costituzionale, n. 78/2012_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +58,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 11709/2024, Corte di Cassazione — civile, sez. 1, n. 5440/2024, Corte di Cassazione — civile, sez. 1, n. 31751/2025, Corte di Cassazione — civile, sez. 1, n. 28990/2025, Corte di Cassazione — civile, sez. 3, n. 24277/2026, Corte costituzionale, n. 78/2012.
 
 ## Fonti con versione
 - art. 1823 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `4b7704c01dacf0fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1823
@@ -82,8 +82,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 1, n. 26003/2026 (testo integrale) — versione `fd9be9ef114a80ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126003O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 13988/2026 (testo integrale) — versione `cddbb76cf4269b25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113988O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 861/2026 (testo integrale) — versione `2bf02588400a7f1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026100861O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 11709/2024 (testo integrale) — versione `03797ef9c6e3eb25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024111709O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 5440/2024 (testo integrale) — versione `50774efbfaaf2d35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024105440O&rows=1&wt=json
+- Corte costituzionale, n. 78/2012 (testo integrale) — versione `cc1:546f2629ef64` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/78
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|11709/2024, pronuncia:Corte di Cassazione — civile|5440/2024

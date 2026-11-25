@@ -1,6 +1,6 @@
 # Opposizioni in materia di lavoro, di previdenza e di assistenza
 
-- ID: `ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza` · materia: previdenza · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza` · materia: previdenza · revisione 1 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 618-bis c.p.c..

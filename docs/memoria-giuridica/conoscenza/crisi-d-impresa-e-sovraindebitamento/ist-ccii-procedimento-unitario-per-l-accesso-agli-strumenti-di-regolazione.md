@@ -1,6 +1,6 @@
 # Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 14/2019 (CCII), art. 41 d.lgs. 14/2019 (CCII), art. 42 d.lgs. 14/2019 (CCII), art. 43 d.lgs. 14/2019 (CCII).
@@ -56,8 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 136 del 2024- il principio già stabilito da questa Corte per cui, in tema di accesso a uno strumento alternativo di regolazione della crisi edell'insolvenza, il termine di presentazione della relativa domanda,che l'art. 40, comma 10, del d.lgs. n. 14 del 2019 individua a penadi decadenza nella "prima udienza", va inteso, anche nel testoprevigente rispetto alle modificazioni introdotte dall'art. — _Corte di Cassazione — civile, sez. 1, n. 26893/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 136 del 2024, con riferimento all'udienza regolarmente fissata aisensi dell'art. 41, comma 1, del d.lgs. n. 14 del 2019, anche se atale udienza il giudice si sia limitato a disporre un rinvio (Cass., sez.1, 14/6/2026, n. — _Corte di Cassazione — civile, sez. 1, n. 26893/2026_ (passaggio letto nel testo integrale della pronuncia)
-- lla procedura diliquidazione giudiziale della società cui seguì, in pendenza della procedurapreliquidatoria e prima della udienza di comparizione delle parti, lapresentazione da parte della società debitrice della domanda diomologazione degli accordi di ristrutturazione dei debiti e di transazionesu crediti tributari e previdenziali, ai sensi dell’art. 44, co.1 lett. a), d.lvo14/2019 (di seguito indicato “CCII”), con riserva di presentare ladocumentazione di cui all’art. — _Corte di Cassazione — civile, sez. 1, n. 27801/2026_ (passaggio letto nel testo integrale della pronuncia)
+- [TAG S.p.A.] presentò domanda perla concessione di un termine ai sensi dell’art. 44 c.c.i.i. (Codicedella crisi d’impresa e dell’insolvenza: d.lgs. n. 14 del 2019) epoi, alla scadenza del termine prorogato, la proposta e il pianoper l’ammissione al concordato preventivo, che ottenne parerecontrario del commissario giudiziale. — _Corte di Cassazione — civile, sez. 1, n. 27604/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -68,6 +67,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26893/2026.
 
 ## Fonti con versione
 - art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
@@ -85,8 +85,9 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 52 d.lgs. 14/2019 (CCII) (Sospensione della liquidazione, dell'esecuzione del piano o degli accordi) — testo vigente, aggiornamento archivio 21/11/2026, versione `0893c414999b98a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art52
 - art. 53 d.lgs. 14/2019 (CCII) (Effetti della revoca della liquidazione giudiziale, dell'omologazione del concordato e degli accordi di ristrutturazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `38fb211437638ae5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art53
 - Corte di Cassazione — civile, sez. 1, n. 26893/2026 (testo integrale) — versione `1bb456a94776ae97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126893O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27801/2026 (testo integrale) — versione `308776412d74ad97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127801O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27604/2026 (testo integrale) — versione `b6bb712560bc9c4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127604O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26893/2026, pronuncia:Corte di Cassazione — civile|27801/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|27801/2026

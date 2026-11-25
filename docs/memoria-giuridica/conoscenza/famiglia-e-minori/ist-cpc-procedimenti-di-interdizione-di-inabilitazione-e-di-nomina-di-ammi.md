@@ -1,6 +1,6 @@
 # Procedimenti di interdizione, di inabilitazione e di nomina di amministratore di sostegno
 
-- ID: `ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.52 c.p.c., art. 473-bis.53 c.p.c., art. 473-bis.54 c.p.c., art. 473-bis.55 c.p.c..
@@ -25,15 +25,15 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Rimedi e forme
 - L'interdicendo e l'inabilitando possono stare in giudizio e compiere da soli tutti gli atti del procedimento, comprese le impugnazioni, anche quando è stato nominato il tutore o il curatore provvisorio previsto negli articoli 419 e 420 del codice civile. — _art. 473-bis.55 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Finchè non sia pronunciata la sentenza sulla domanda d'interdizione o d'inabilitazione, lo stesso giudice relatore può revocare la nomina, anche d'ufficio. 173. — _art. 473-bis.55 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Finchè non sia pronunciata la sentenza sulla domanda d'interdizione o d'inabilitazione, lo stesso giudice relatore può revocare la nomina, anche d'ufficio. — _art. 473-bis.55 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La sentenza che provvede sulla domanda d'interdizione o d'inabilitazione può essere impugnata da tutti coloro che avrebbero avuto diritto di proporre la domanda, anche se non hanno partecipato al giudizio, e dal tutore o curatore nominato con la stessa sentenza. — _art. 473-bis.56 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se è stato nominato un tutore o curatore provvisorio, l'atto di impugnazione deve essere notificato anche a lui. 173. — _art. 473-bis.56 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se è stato nominato un tutore o curatore provvisorio, l'atto di impugnazione deve essere notificato anche a lui. — _art. 473-bis.56 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Per la revoca dell'interdizione o dell'inabilitazione si osservano le norme stabilite nella presente sezione. — _art. 473-bis.57 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - La domanda per interdizione o inabilitazione si propone con ricorso diretto al tribunale del luogo in cui la persona nei confronti della quale è proposta ha residenza o domicilio. — _art. 473-bis.52 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Contro i decreti del giudice tutelare è ammesso reclamo al tribunale ai sensi dell'articolo 739. — _art. 473-bis.58 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Contro il decreto del tribunale in composizione collegiale è ammesso ricorso per cassazione. 173. — _art. 473-bis.58 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Contro il decreto del tribunale in composizione collegiale è ammesso ricorso per cassazione. — _art. 473-bis.58 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

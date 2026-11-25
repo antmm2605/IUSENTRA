@@ -1,7 +1,7 @@
 # Principi di carattere processuale
 
-- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 d.lgs. 14/2019 (CCII), art. 8 d.lgs. 14/2019 (CCII), art. 9 d.lgs. 14/2019 (CCII), art. 10 d.lgs. 14/2019 (CCII).
 
@@ -41,9 +41,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La medesima riduzione del parametro della scala di equivalenza si applica nei casi in cui faccia parte del nucleo familiare un componente sottoposto a misura cautelare o condannato per taluno dei delitti indicati all'articolo 7, comma 3". Si precisa altresì che l'art. 7 ter del D.L. n.14 del 2019 stabilisce, al primo comma, che: "Nei confronti del beneficiario o del richiedente cui è applicata una misura cautelare personale, anche adottata a seguito di convalida dell'arresto o del fermo, nonché del condannato con sentenza non definitiva per taluno dei delitti indicati all'articolo 7, comma 3, l'erogazione del beneficio di cui all'articolo — _Corte di Cassazione — penale, sez. 3, n. 33564/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.2.- Viene, poi, denunciato l'art. 7 della medesima legge regionale n. 14 del 2019, il cui comma 1 estende ai dipendenti della Regione l'applicazione degli istituti del trattamento anticipato di pensione e del finanziamento dell'indennità di fine servizio previsti, rispettivamente, dagli artt. — _Corte costituzionale, n. 235/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 10.- Il Presidente del Consiglio dei ministri ha impugnato anche l'art. 7 della legge reg. Puglia n. 14 del 2019, il quale prevede che «1. — _Corte costituzionale, n. 177/2020_ (passaggio letto nel testo integrale della pronuncia)
 - 742 del 1969,come ora stabilisce esplicitamente anche l’art. 9, comma 1, d.lgs. n. 14/2019,a norma del quale la sospensione dei termini processuali nel periodo feriale«non si applica ai procedimenti disciplinati dal presente codice, salvo che essonon disponga diversamente», come appunto non fa l’art. — _Corte di Cassazione — civile, sez. 1, n. 23874/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
@@ -62,11 +59,9 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 9 d.lgs. 14/2019 (CCII) (Sospensione feriale dei termini e patrocinio legale) — testo vigente, aggiornamento archivio 21/11/2026, versione `33132db2ee9917c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art9
 - art. 10 d.lgs. 14/2019 (CCII) (Comunicazioni telematiche) — testo vigente, aggiornamento archivio 21/11/2026, versione `f9b6c15874393ec5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art10
 - art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
-- Corte di Cassazione — penale, sez. 3, n. 33564/2026 (testo integrale) — versione `98feb2a7b8fd1c74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333564S&rows=1&wt=json
-- Corte costituzionale, n. 235/2020 (testo integrale) — versione `cc1:443c0c0edd9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/235
-- Corte costituzionale, n. 177/2020 (testo integrale) — versione `cc1:b56d02c1dd33` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/177
 - Corte di Cassazione — civile, sez. 1, n. 23874/2026 (testo integrale) — versione `c145a1deba9d3ef7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123874O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|177/2020, pronuncia:Corte costituzionale|235/2020, pronuncia:Corte di Cassazione — civile|23874/2026, pronuncia:Corte di Cassazione — penale|33564/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|177/2020, pronuncia:Corte costituzionale|235/2020, pronuncia:Corte di Cassazione — penale|33564/2026

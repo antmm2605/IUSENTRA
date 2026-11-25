@@ -1,6 +1,6 @@
 # Esecutorietà e della notificazione delle sentenze
 
-- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 282 c.p.c., art. 283 c.p.c., art. 285 c.p.c., art. 286 c.p.c..
@@ -12,7 +12,7 @@
 - «Pagare subito la condanna mi farebbe chiudere l'azienda: posso chiedere di sospenderla?»
 
 ## Presupposti
-- La sentenza di primo grado è provvisoriamente esecutiva tra le parti. 167. — _art. 282 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza di primo grado è provvisoriamente esecutiva tra le parti. — _art. 282 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se dopo la chiusura della discussione si è avverato uno dei casi previsti nell'articolo 299, la notificazione della sentenza si può fare, anche a norma dell'articolo 303 secondo comma, a coloro ai quali spetta stare in giudizio. — _art. 286 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se si è avverato uno dei casi previsti nell'articolo 301, la notificazione si fa alla parte personalmente. — _art. 286 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -39,12 +39,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- c.p.c., e dell’art.282 c.p.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 29312/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ietà esclusiva dell’immobile di via Vodice a Renatoperdurasse l’interesse degli appellanti incidentali a una pronuncia anche sutale bene.Quest’ultima considerazione è corretta, posto che il capo di sentenzaafferente all’assegnazione del bene con determinazione del conguaglio acarico dell'assegnatario non è suscettibile di esecuzione provvisoria ex art.282 c.p.c. e, quindi, di essere azionato come titolo esecutivo prima delpassaggio in giudicato della statuizione sull'assegnazione, avendo questanatura costitutiva (Cass., Sez. — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
-- essi legali, nonché dellasomma di euro 42.422,34, quale quota di 1/3 spettante alfratello, sui depositi bancari intestati alla madre.Inoltre, il Tribunale, nel dichiarare inammissibili le domandesvolte dall’attore e dalla convenuta successivamente allacitazione ed alla comparsa di risposta, munì la sentenza diclausola di provvisoria esecutività ex art. 282 c.p.c.,compensando integralmente le spese di lite.2. — _Corte di Cassazione — civile, sez. 2, n. 25955/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Le pronunce di condanna, che, in deroga all'art. 282 cod. proc. civ. (come prescrive l'art. — _Corte costituzionale, n. 159/2023_ (passaggio letto nel testo integrale della pronuncia)
-- asi prima di tale pronuncia; c) la cessazione degli effetti del provvedimento cautelare si è già verificata a séguito della sua mancata riconferma da parte del giudice amministrativo e deriva direttamente dalla denunciata disposizione; d) la sentenza di accoglimento della domanda di merito è dotata di una propria efficacia esecutiva, ai sensi dell'art. 282 cod. proc. civ., indipendente dall'efficacia o inefficacia dei provvedimenti cautelari precedentemente emessi; che, sempre in punto di rilevanza delle questioni riguardanti la medesima disposizione, il rimettente evidenzia che, nel giudizio a quo, le parti hanno chiesto «emettersi opposte pronunce sul provvedimento cautelare», cioè, rispettivamente, la caducazion — _Corte costituzionale, n. 241/2010_ (passaggio letto nel testo integrale della pronuncia)
 - festa infondatezza della questione, in riferimento ai richiamati parametri costituzionali, sotto il duplice profilo sia della ingiustificata privazione del diritto delle parti di ottenere una sentenza di primo grado automaticamente esecutiva, con disparità di trattamento rispetto a coloro che adiscono i tribunali ordinari per i quali, a norma dell'art. 282 del codice di procedura civile, l'esecutività si ha ope legis, sia della irragionevolezza di tale impedimento, nulla ostando a che le sentenze del tribunale regionale delle acque pubbliche al pari di quelle del giudice ordinario di primo grado siano soggette ad inibitoria, per effetto del rinvio operato dal successivo art. — _Corte costituzionale, n. 101/2006_ (passaggio letto nel testo integrale della pronuncia)
+- il minor importo di € 75.592,00 -oltreaccessori-.La Corte d’Appello di Roma, adita in sede di impugnazione dalCondominio, aveva riformato la sentenza di primo grado (nel frattempoportata ad esecuzione per il minor importo di € 40.000,00, a seguito delparziale accoglimento dell’inibitoria richiesta ex art.283 c.p.c. dalCondominio), condannando la società Technoarc s.r.l. — _Corte di Cassazione — civile, sez. 2, n. 26037/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale degli articoli 283, 373, 623 e 630 del codice di procedura civile, promosso con ordinanza del 31 marzo 2003 dal Tribunale di Bari, sezione distaccata di Altamura, nel procedimento di esecuzione proposto da Colonna Michele ed altro c/ Papangelo Matteo ed altra, iscritta al n. — _Corte costituzionale, n. 105/2004_ (passaggio letto nel testo integrale della pronuncia)
+- 326 c.p.c., dalla notificazione della sentenza.L’art. 285 c.p.c. dispone che la notificazione della sentenza, alfine della decorrenza del termine per l’impugnazione, si fa suistanza di parte, a norma dell’art. — _Corte di Cassazione — civile, sez. L, n. 26563/2026_ (passaggio letto nel testo integrale della pronuncia)
+- procuratore, dallo stesso non dichiarate in udienza o notificate alle altre parti, comportano, giusta la regoladell'ultrattività del mandato alla lite, che: a) la notificazione della sentenzafatta a detto procuratore; ex art. 285 c.p.c., è idonea a far decorrere iltermine per l'impugnazione nei confronti della parte deceduta o delrappresentante legale di quella divenuta incapace; b) il medesimoprocuratore, qualora originariamente munito di procura alla lite valida pergli ulteriori gradi del processo, è legittimato a proporre impugnazione -adeccezione del ricorso per cassazione, p — _Corte di Cassazione — civile, sez. 1, n. 26102/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Copia di tale sentenza fu notificata in data 22 gennaio 1971 - ai sensi del combinato disposto degli artt. 285 e 170, primo comma, del codice di procedura civile - all'avvocato Porcaro. — _Corte costituzionale, n. 57/1975_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29312/2026, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte costituzionale, n. 159/2023, Corte costituzionale, n. 241/2010, Corte di Cassazione — civile, sez. 3, n. 28736/2026.
 
 ## Fonti con versione
 - art. 282 c.p.c. (Esecuzione provvisoria) — testo vigente, aggiornamento archivio n.d., versione `9281f451cf4f5bd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art282
@@ -60,13 +61,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 285 c.p.c. (Modo di notificazione della sentenza) — testo vigente, aggiornamento archivio n.d., versione `73ed26092d10b143` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art285
 - art. 286 c.p.c. (Notificazione nel caso d'interruzione) — testo vigente, aggiornamento archivio n.d., versione `b1b3449ed4deeb95` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art286
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- Corte di Cassazione — civile, sez. 5, n. 29312/2026 (testo integrale) — versione `a96109fdf4ba049a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529312O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 25955/2026 (testo integrale) — versione `700382a612159a70` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225955S&rows=1&wt=json
-- Corte costituzionale, n. 159/2023 (testo integrale) — versione `cc1:8f3d670e387f` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/159
-- Corte costituzionale, n. 241/2010 (testo integrale) — versione `cc1:7d4dc5335005` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/241
 - Corte costituzionale, n. 101/2006 (testo integrale) — versione `cc1:4aacfb1dba5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/101
+- Corte di Cassazione — civile, sez. 2, n. 26037/2026 (testo integrale) — versione `a78ea1050db013fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226037O&rows=1&wt=json
+- Corte costituzionale, n. 105/2004 (testo integrale) — versione `cc1:b7ce14b0da83` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/105
+- Corte di Cassazione — civile, sez. L, n. 26563/2026 (testo integrale) — versione `8fc1c4c8e56b1034` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26563O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
+- Corte costituzionale, n. 57/1975 (testo integrale) — versione `cc1:ff34060d8081` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/57
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|105/2004, pronuncia:Corte di Cassazione — civile|26037/2026, pronuncia:Corte di Cassazione — civile|28736/2026, pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte di Cassazione — civile|29312/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|57/1975, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26563/2026, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28736/2026

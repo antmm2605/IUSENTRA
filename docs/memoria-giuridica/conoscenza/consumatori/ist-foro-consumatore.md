@@ -1,7 +1,7 @@
 # Foro del consumatore e competenza
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** eccezione di incompetenza per territorio se la causa è proposta fuori dal foro del consumatore; Giudice di pace.
 
@@ -45,12 +45,10 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 6826).Per l’esito di reciproca soccombenza, vanno compensate le spese delgiudizio di legittimità. Ai sensi dell’art. 13, comma 1-quater, d.p.r. n. 115/2002, si dà atto dellasussistenza dei presupposti per il versamento, a opera della partericorrente principale e della parte ricorrente incidentale, dell’ulterioreimporto a titolo di contributo unificato pari a quello per il ricorso, a normadel comma 1-bis del citato art. — _Corte di Cassazione — civile, sez. 3, n. 29616/2026_ (passaggio letto nel testo integrale della pronuncia)
-- minate, dev’essere pronunciato il rigetto del ricorso;le spese seguono la soccombenza e si liquidano come dadispositivo;si dà atto della sussistenza dei presupposti processuali per ilversamento, da parte del ricorrente, dell’ulteriore importo a titolo dicontributo unificato pari a quello, ove dovuto, per il ricorso, a normadel comma 1-quater, dell’art. 13 del d.p.r. n. 115/2002. — _Corte di Cassazione — civile, sez. 3, n. 29671/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nate, dev’essere pronunciato il rigetto del ricorso;le spese seguono la soccombenza e si liquidano come dadispositivo;si dà atto della sussistenza dei presupposti processuali per ilversamento, da parte della ricorrente, dell’ulteriore importo a titolo dicontributo unificato pari a quello, ove dovuto, per il ricorso, a normadel comma 1-quater, dell’art. 13 del d.p.r. n. 115/2002. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
-- da Equitalia Giustizia spa, importo dovuto a titolo di contributo unificato e di "raddoppio" dello stesso, ai sensi dell'art. 13, comma 1-quater, del d.P.R. n. 115 del 2002, in seguito al rigetto del ricorso per cassazione in una causa di lavoro intercorsa tra C.P. — _Corte costituzionale, n. 104/2020_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 13, comma l, del d.P.R. n. 115 del 2002 ha introdotto un nuovo regime di tassazione degli atti giudiziari, costituito da un «contributo unificato» fissato secondo i due criteri, alternativi o concorrenti, della materia e della proporzione al valore della controversia, che sostituisce il sistema previgente basato sul pagamento di una marca da bollo da versare anticipatamente al momento d — _Corte costituzionale, n. 78/2016_ (passaggio letto nel testo integrale della pronuncia)
-- incaricato delle attività connesse alla riscossione del contributo unificato per i ricorsi presentati avanti il medesimo Tribunale - aveva emesso l'avviso di pagamento e contestuale irrogazione di sanzioni, nel quale veniva richiesto alla società ricorrente il pagamento del contributo unificato dovuto, nella misura di euro 2.000,00 ( ai sensi dell'art. 13, comma 6-bis, del d.P.R. n. 115 del 2002, come modificato dall'art. — _Corte costituzionale, n. 164/2010_ (passaggio letto nel testo integrale della pronuncia)
+- 3,c.p.c., violazione e falsa applicazione dell’art. 33, secondo comma, d.lgs.n. 206/2005 per il mancato riconoscimento della qualità di consumatore incapo a Gabriele Vicari, con conseguente nullità della clausola n. — _Corte di Cassazione — civile, sez. 3, n. 27601/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 6/09/2023, n.25977: «È nulla la clausola contrattuale che escluda il rimborso dei costisostenuti in caso di estinzione anticipata del contratto di finanziamento,perché determina a carico del consumatore un significativo squilibrio deidiritti e degli obblighi derivanti dal contratto, ai sensi dell'art. 33 del d.lgs.n. 206 del 2005»; Cass. — _Corte di Cassazione — civile, sez. 1, n. 27040/2026_ (passaggio letto nel testo integrale della pronuncia)
+- foro del consumatore, in presenza di un legittimointeresse del medesimo.Occorre, peraltro, distinguere i casi in cui si pone solo questione diapplicazione della norma del codice del consumo che fissa in quello diresidenza/domicilio del consumatore il foro competente per territorio (art.66-bis d.lgs. n. 206/2005, già art. — _Corte di Cassazione — civile, sez. 1, n. 27718/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 84 e dell'art. 5, comma 4, lettera a), del citato d.lgs. n. 28 del 2010, promossi dal Tribunale ordinario di Verona con ordinanze del 30 gennaio e del 23 febbraio 2018, iscritte, rispettivamente, ai numeri 62 e 98 del registro ordinanze 2018 e pubblicate nella Gazzetta Ufficiale della Repubblica numeri 16 e 27, prima serie speciale, dell'anno 2018. — _Corte costituzionale, n. 97/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «consumatore»
@@ -60,7 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29616/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 104/2020, Corte costituzionale, n. 78/2016, Corte costituzionale, n. 164/2010.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -77,12 +75,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 30 d.P.R. 115/2002 (Anticipazione forfettaria) — testo vigente, aggiornamento archivio 12/11/2026, versione `e3f685eb096bf57e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2002-05-30;115~art30
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- Corte di Cassazione — civile, sez. 3, n. 29616/2026 (testo integrale) — versione `8a588945a9d7de5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329616O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29671/2026 (testo integrale) — versione `01032293a8927ff5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329671O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
-- Corte costituzionale, n. 104/2020 (testo integrale) — versione `cc1:eeff0128c89b` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/104
-- Corte costituzionale, n. 78/2016 (testo integrale) — versione `cc1:a9652968f06e` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/78
-- Corte costituzionale, n. 164/2010 (testo integrale) — versione `cc1:a1f55f181f5d` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/164
+- Corte di Cassazione — civile, sez. 3, n. 27601/2026 (testo integrale) — versione `10b56e95feeee7de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327601O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27040/2026 (testo integrale) — versione `bc511087f423aa17` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127040O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27718/2026 (testo integrale) — versione `e6178c0a228e6d6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127718O&rows=1&wt=json
+- Corte costituzionale, n. 97/2019 (testo integrale) — versione `cc1:bb2a0eab2b56` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/97
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -93,3 +89,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|27880/2026, pronuncia:Corte costituzionale|104/2020, pronuncia:Corte costituzionale|78/2016, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29672/2026
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|164/2010, pronuncia:Corte di Cassazione — civile|27880/2026, pronuncia:Corte di Cassazione — civile|29616/2026

@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpa-appello-impugnazioni` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpa-appello-impugnazioni` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 100 c.p.a., art. 101 c.p.a., art. 102 c.p.a., art. 103 c.p.a..
@@ -43,11 +43,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - in un giudizio di ottemperanza in seguito a richiesta di chiarimenti al commissario ad acta non è appellabile, avendo effetti meramente esecutivi. Ciò discende, ben vedere, dal principio di tassatività dei casi di impugnazione e dalla circostanza che, secondo l’art. 100 c.p.a., l’appello al Consiglio di Stato è ammesso unicamente avverso le sentenze (e non le ordinanze) dei Tribunali amministrativi regionali. Detta logica di stretta tipicità è superabile solo ove il provvedimento giudiziale, benché presenti forma di ordinanza, possegga in realtà sostanza di sentenza avendo contenuto decisorio in quanto definisce una dom — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9184/2025_ (passaggio letto nel testo integrale della pronuncia)
-- ’ stato altresì affermato che il mero “interesse alla correttezza delle regole del mercato è una posizione astratta, che può fondare la legittimazione attiva della ricorrente in primo grado quale controinteressata in senso sostanziale, ma non deve essere confuso con l’interesse ad agire, immediato, concreto e attuale, quale condizione dell’azione (art. 100 c.p.a.), di cui occorre dare prova, non essendo sufficiente a tale fine l’affermata esistenza di costi indiretti, che tutti gli operatori debbono sopportare per entrare nel mercato indipendentemente dal numero dei legittimi competitori” (cfr. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 115/2025_ (passaggio letto nel testo integrale della pronuncia)
 - ile è il richiamo integrale, formulato nella parte iniziale delle premesse in fatto, alle “ motivazioni in diritto espresse e ribadite nel ricorso introduttivo e nelle memorie successivamente depositat e” per violazione dell’onere di specificità dei motivi di appello, che devono recare specifiche critiche alla sentenza impugnata, come sancito dall’art. 101 c.p.a. 8.2. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7132/2026_ (passaggio letto nel testo integrale della pronuncia)
 - si è costituita in resistenza, concludendo per il rigetto del gravame, e riproponendo, ai sensi dell’art. 101, comma 2, c.p.a., le domande ed eccezioni non esaminate dal Collegio di prima istanza. 6. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7062/2026_ (passaggio letto nel testo integrale della pronuncia)
 - si è costituita in resistenza, concludendo per il rigetto del gravame, e riproponendo, ai sensi dell’art. 101, comma 2, c.p.a., le domande ed eccezioni non esaminate dal Collegio di prima istanza. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7061/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4 del codice di procedura civile, per omessa motivazione su punto decisivo della controversia, in ordine alla violazione del litisconsorzio necessario originario fra società e soci in tema di ristretta base partecipativa, ai sensi dell’art. 102 c.p.a. e 14 d.l.gs. — _Corte di Cassazione — civile, sez. 5, n. 2244/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La posizione dell'interventore nel processo amministrativo è definita e prevista dall'art.28 c.p.a., a mente del quale "chiunque non sia parte del giudizio e non sia decaduto dall'esercizio delle relative azioni, ma vi abbia interesse, può intervenire accettando lo stato e il grado in cui il giudizio si trova"; il successivo art.102 c.p.a., al secondo comma, preclude l'impugnazione all'interveniente, salvo i casi in cui sia titolare di una posizione giuridica autonoma; la costante giurisprudenza amministrativa interpreta tale ultima norma nel senso che il soggetto interveniente ad adiuvandumnel giudizio di primo grado non è legittimato a proporre appello in via principale e autonoma — _Corte di Cassazione — civile, sez. U, n. 7308/2024_ (passaggio letto nel testo integrale della pronuncia)
+- del T.a.r., rispetto alla quale non era stata proposta riserva di appello ai sensi dell’art. 103 c.p.a., in quanto tale decisione aveva “riguardato principi generali sulla giurisdizione, ammettendo un generico sindacato del giudice amministrativo sull’operato dell’Amministrazione (in particolare, con riferimento all’iter di esecuzione dell’accesso stradale nel periodo fino al 28 gennaio 2014) e comunque disponendo un’istruttoria sulle circostanze de — _Corte di Cassazione — civile, sez. U, n. 38737/2021_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 115/2025, Corte di Cassazione — civile, sez. 5, n. 2244/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1178/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1401/2025, Corte di Cassazione — civile, sez. U, n. 18718/2024.
 
 ## Fonti con versione
 - art. 100 c.p.a. (Appellabilità delle sentenze dei tribunali amministrativi regionali) — testo vigente, aggiornamento archivio 23/11/2026, versione `5d694a1776d5e1da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art100
@@ -65,11 +66,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 105 c.p.a. (Rimessione al primo giudice) — testo vigente, aggiornamento archivio 23/11/2026, versione `cdc9fb1d15954af5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art105
 - Corte di Cassazione — civile, sez. U, n. 5874/2023 (testo integrale) — versione `506b318a312b12da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U05874O&rows=1&wt=json
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 9184/2025 (testo integrale) — versione `c39d44e0df9faf47` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202505337&nomeFile=202509184_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 115/2025 (testo integrale) — versione `d96f35b6213f422f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202302646&nomeFile=202500115_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7132/2026 (testo integrale) — versione `7c2fdb58b642ce19` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202500491&nomeFile=202607132_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7062/2026 (testo integrale) — versione `e543702383581fbd` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603495&nomeFile=202607062_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7061/2026 (testo integrale) — versione `06e7592d010de9fc` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603493&nomeFile=202607061_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. 5, n. 2244/2026 (testo integrale) — versione `ad1168b93a95d193` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026502244O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 7308/2024 (testo integrale) — versione `bc3119c6514e1f8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U07308O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 38737/2021 (testo integrale) — versione `f14d909e5a307f6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021U38737S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7308/2024, pronuncia:Corte di Cassazione — civile|2244/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|38737/2021, pronuncia:CdS GIURISDIZIONALE - ROMA|202500115/2025

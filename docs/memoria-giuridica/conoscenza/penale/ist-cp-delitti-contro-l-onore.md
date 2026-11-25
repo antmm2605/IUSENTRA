@@ -1,6 +1,6 @@
 # Delitti contro l'onore
 
-- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 595 c.p., art. 596 c.p., art. 596-bis c.p., art. 597 c.p..
@@ -43,11 +43,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - l’erronea e falsa applicazione dell’art. 595 cod. pen.Secondo la difesa mancherebbe l’elemento oggettivo del delitto didiffamazione in quanto le frasi in contestazione non colpirebbero la reputazione el’onorabilità delle persone offese, «difettando l’indicazione di un comportamento,di una qualità negativa o il compimento di un atto contrario all’esercizio dellefunzioni», ma sarebbero espressione solo — _Corte di Cassazione — penale, sez. 5, n. 40463/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l 06/02/2026 della CORTE APPELLO di CATANZARO dato avviso alle parti; udita la relazione svolta dal Presidente TIZIANO MASINI;Rilevato che Gabriele Carchidi ricorre avverso la sentenza della Corte di Appello di Catanzaro che ha confermato la pronunzia di primo grado con la quale il ricorrente era stato ritenuto responsabile del delitto di cui agli artt. 595 c.p. e 13 legge 8 febbraio 1948 n.47, aggravato dall'uso del mezzo della stampa e dalla recidiva specifica, reiterata e infra-quinquennale; Considerato che il primo ed unico motivo di ricorso, con il quale il ricorrente deduce l'intervenuta prescrizione del reato anteriormente alla pronunzia della sentenza di appello, assumendo che il termine di prescr — _Corte di Cassazione — penale, sez. 7, n. 39419/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con la sentenza indicata in epigrafe, il Giudice di Pace di Cassino hacondannato Aldo De Gasperis alla pena di giustizia per due reati di cui all’art.595 cod. pen., consistiti nell’avere presentato al Consiglio dell’Ordine degliAvvocati di Cassino due esposti nei confronti dell’avv. — _Corte di Cassazione — penale, sez. 5, n. 38953/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Qualora questa Corte ritenesse di accogliere le questioni - aggiunge il rimettente - potrebbe tener conto, come paradigma normativo interno idoneo a operare la reductio ad legitimitatem, proprio della fattispecie comune della diffamazione (art. 595 del codice penale), adottando una soluzione per "linee interne", che non altererebbe le specifiche pene detentive previste dal codice penale militare, ma consentirebbe al giudice di disporre «di uno strumento costituito dalla pena pecuniaria della multa» in grado di sanzionare i casi nei quali la condotta illecita non raggiunga la soglia di gravità che giustifica l — _Corte costituzionale, n. 181/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tanto premesso, il rimettente, chiarito che non viene prospettata l'adozione di una sentenza additiva o manipolativa della norma censurata, bensì quella di una sentenza di mero annullamento, con conseguente espansione della disciplina della diffamazione comune di cui all'art. 595 del codice penale, afferma la rilevanza della questione, in quanto il suo accoglimento gli imporrebbe l'adozione di una sentenza dichiarativa del difetto di giurisdizione, con trasmissione degli atti all'autorità giudiziaria ordinaria. — _Corte costituzionale, n. 127/2025_ (passaggio letto nel testo integrale della pronuncia)
 - per rispondere del reato di diffamazione aggravata dall'impiego di mezzo di pubblicità, di cui all'art. 595, commi primo e terzo, del codice penale, in quanto il parlamentare: con un primo post pubblicato sulla propria pagina Facebook il 30 ottobre 2017, dopo avere sostenuto che «[t]utti hanno parenti lontani impresentabili», aggiungeva le seguenti espressioni: «[p]ensate che una nota lingua velenosa catanese malgrado il cognome pseudo rivoluzionario, mi dicono sia discendente di Madame De Po — _Corte costituzionale, n. 37/2024_ (passaggio letto nel testo integrale della pronuncia)
+- prova liberatoria di cui all’art. 596 cod. pen. Essi sono inammissibili. — _Corte di Cassazione — penale, sez. 5, n. 4263/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 31 del 2001 e all’art. 596 cod. pen., «con riferimento alla veridicità dei fatti resi noti con le espressioni … diffamatorie». — _Corte di Cassazione — penale, sez. 5, n. 27260/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 227 del codice penale militare di pace nella parte in cui non prevede, per il delitto di diffamazione rientrante nella giurisdizione dei tribunali militari, la causa di non punibilità della prova liberatoria prevista dall'art. 596, terzo comma, numero 1), e quarto comma, del codice penale per il corrispondente delitto di diffamazione rientrante nella giurisdizione ordinaria. — _Corte costituzionale, n. 273/2009_ (passaggio letto nel testo integrale della pronuncia)
+- - Nel procedimento penale a carico di Guido Crainz, imputato del reato previsto e punito dall'art. 596 del codice penale, per avere offeso la reputazione di Bianca Valdata in Lombardi, il pretore di Stradella, avendo l'imputato chiesto di essere ammesso a provare i fatti da lui attribuiti alla Valdata e non avendo questa conceduto al querelato la prova liberatoria, con ordinanza del 31 marzo 1973, considerava rilevante e non manifestamente infondata e sollevava d'uf — _Corte costituzionale, n. 86/1974_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39419/2026, Corte di Cassazione — penale, sez. 5, n. 38953/2026, Corte costituzionale, n. 181/2026, Corte costituzionale, n. 127/2025, Corte costituzionale, n. 49/2008, Corte di Cassazione — penale, sez. U, n. 28647/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 14195/2026, Corte di Cassazione — penale, sez. 4, n. 21664/2026.
 
 ## Fonti con versione
@@ -69,11 +70,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 5, n. 40463/2026 (testo integrale) — versione `4765295fa446964c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540463S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39419/2026 (testo integrale) — versione `e311185541bf4dd9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739419O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 38953/2026 (testo integrale) — versione `8080385370e6fd6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538953S&rows=1&wt=json
-- Corte costituzionale, n. 181/2026 (testo integrale) — versione `cc1:757ee0395540` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/181
-- Corte costituzionale, n. 127/2025 (testo integrale) — versione `cc1:4a73662064b4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/127
 - Corte costituzionale, n. 37/2024 (testo integrale) — versione `cc1:960d13168532` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/37
+- Corte di Cassazione — penale, sez. 5, n. 4263/2026 (testo integrale) — versione `a9a949cf44886021` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026504263S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 27260/2025 (testo integrale) — versione `37dba3e9e1494f6a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025527260S&rows=1&wt=json
+- Corte costituzionale, n. 273/2009 (testo integrale) — versione `cc1:e9f9f72acde3` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/273
+- Corte costituzionale, n. 86/1974 (testo integrale) — versione `cc1:f7b8e8fdd33b` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/86
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|273/2009, pronuncia:Corte costituzionale|824/1988, pronuncia:Corte costituzionale|86/1974, pronuncia:Corte di Cassazione — penale|27260/2025, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|181/2026, pronuncia:Corte di Cassazione — penale|38953/2026, pronuncia:Corte di Cassazione — penale|39419/2026
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|4263/2026, pronuncia:Corte costituzionale|824/1988

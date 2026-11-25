@@ -1,7 +1,7 @@
 # Diffamazione: risarcimento civile
 
-- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per risarcimento del danno (mediazione obbligatoria se a mezzo stampa o altro mezzo di pubblicità).
 
@@ -56,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Non occorre alcunaspecifica finalità ulteriore.E’ solo il caso, infine, di precisare che la condotta di indebita introduzione opermanenza nell'altrui domicilio indipendentemente dalla sua rilevanza penaleintegra sul piano civilistico un fatto illecito ai sensi dell'art. 2043 cod. civ., in quantolesivo del diritto inviolabile al domicilio tutelato dall'art. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e l'interpretazione conforme agli indicati parametri interposti, per cui il giudice dell'impugnazione penale, nel decidere sulla domanda risarcitoria, anziché verificare se sia integrata la fattispecie penale tipica contemplata dalla norma incriminatrice, deve accertare se sia integrata la fattispecie civilistica dell'illecito aquiliano di cui all'art. 2043 del codice civile. — _Corte costituzionale, n. 2/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e l'azione risarcitoria ex art. 2043 del codice civile, concludendo con un pressante invito alle autorità italiane a che il quadro legale di riferimento sia applicato nel pieno e rigoroso rispetto delle garanzie convenzionali. — _Corte costituzionale, n. 96/2025_ (passaggio letto nel testo integrale della pronuncia)
-- le o inferma, non autonoma nel provvedere ai propri interessi, se non interdetta o dichiarata incapace legale, è l'unico soggetto legittimato a proporre querela e non può difendersi contro l'abuso commesso ai suoi danni dal congiunto (coniuge o discendente)», e ciò «anche in considerazione della circostanza che la residuale tutela civilistica dell'art. 2043 c.c. consente soltanto di ottenere la dichiarazione di nullità del contratto ma non il c.d. — _Corte costituzionale, n. 63/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 14 Cost.; dalla lesionepossono conseguire tanto danni patrimoniali quanto, ricorrendone i relativipresupposti, danni non patrimoniali risarcibili ai sensi dell'art. 2059 cod. civ., avutoriguardo al rango costituzionale dell'interesse inciso.6. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «rc_diffamazione»
@@ -64,7 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 63/2025, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte costituzionale, n. 205/2022, Corte di Cassazione — penale, sez. 7, n. 39419/2026, Corte di Cassazione — penale, sez. 5, n. 38953/2026, Corte costituzionale, n. 181/2026.
 
 ## Fonti con versione
 - art. 2043 c.c. (Risarcimento per fatto illecito) — testo vigente, aggiornamento archivio n.d., versione `d103379584946b25` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2043
@@ -95,7 +95,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — penale, sez. 5, n. 40573/2026 (testo integrale) — versione `a1b64dfe092a7536` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540573S&rows=1&wt=json
 - Corte costituzionale, n. 2/2026 (testo integrale) — versione `cc1:f23def639c79` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/2
 - Corte costituzionale, n. 96/2025 (testo integrale) — versione `cc1:27b4b8b8558b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/96
-- Corte costituzionale, n. 63/2025 (testo integrale) — versione `cc1:b2e347cf09ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/63
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -107,3 +106,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|181/2026, pronu
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|63/2025

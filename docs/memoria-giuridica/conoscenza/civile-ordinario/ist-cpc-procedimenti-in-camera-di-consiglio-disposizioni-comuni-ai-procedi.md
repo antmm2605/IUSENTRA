@@ -1,6 +1,6 @@
 # Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
 
-- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.p.c., art. 738 c.p.c., art. 739 c.p.c., art. 740 c.p.c..
@@ -43,7 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 286 del 1998 - che, come accennato, si applica «per quanto compatibile», anche ai procedimenti di convalida dei richiedenti protezione internazionale -, nella versione originaria, nell'individuare nel rito camerale il modello procedurale di riferimento, faceva espresso riferimento all'art. 737 cod. proc. civ. Nonostante tale richiamo normativo sia stato, poi, eliminato dall'art. — _Corte costituzionale, n. 205/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 12, al comma 3, imponeva al questore la trasmissione degli atti al pretore, senza ritardo e comunque entro le quarantotto ore dall'adozione del provvedimento, precisando, al comma 4, che il medesimo pretore, ove avesse ritenuto sussistenti i presupposti della misura coercitiva, avrebbe dovuto convalidare il trattenimento «nei modi di cui agli articoli 737 e seguenti del Codice di procedura civile, sentito l'interessato». — _Corte costituzionale, n. 39/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 154 del 2013), una designazione effettuata a seguito di una procedura camerale, ai sensi dell'art. 737 del codice di procedura civile, assumendo sommarie informazioni ed acquisendo anche il parere del pubblico ministero, che deve verificare se l'impugnazione corrisponda all'interesse del minore. — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 21-5-2025 - 5 - in virtù del potere officioso di assumere informazioni, stabilito nell'ultimo comma dell'art. 738 cod. proc. civ., a fronte di una formale richiesta di acquisizione del fascicolo del processo presupposto, formulata ai sensi del comma 5 del citato art. — _Corte di Cassazione — civile, sez. 2, n. 4925/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 738 del codice di procedura civile, promosso con ordinanza emessa il 25 maggio 1989 dal Giudice relatore del Tribunale di Firenze nel procedimento di volontaria giurisdizione promosso con ricorso del notaio Mengacci dott.ssa Maria per la S.r.l. — _Corte costituzionale, n. 59/1990_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +51,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4925/2026, Corte costituzionale, n. 157/1989, Corte costituzionale, n. 138/2010, Corte costituzionale, n. 223/1976, Corte di Cassazione — civile, sez. 1, n. 19607/2025, Corte di Cassazione — civile, sez. 2, n. 32637/2023.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 126/2012.
 
 ## Fonti con versione
@@ -68,8 +69,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 205/2025 (testo integrale) — versione `cc1:e89310fd205a` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/205
 - Corte costituzionale, n. 39/2025 (testo integrale) — versione `cc1:a78a2749e5e0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/39
 - Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
-- Corte di Cassazione — civile, sez. 2, n. 4925/2026 (testo integrale) — versione `a46a10121cd17466` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026204925O&rows=1&wt=json
+- Corte costituzionale, n. 59/1990 (testo integrale) — versione `cc1:e00b661734a4` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/59
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|59/1990, pronuncia:Corte di Cassazione — civile|4925/2026
+- r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

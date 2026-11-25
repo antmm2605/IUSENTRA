@@ -1,6 +1,6 @@
 # Contratto di agenzia
 
-- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1742 c.c., art. 1743 c.c., art. 1744 c.c., art. 1745 c.c..
@@ -49,11 +49,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il motivo è inammissibile.Va infatti evidenziato che la questione della qualificazione giuridica delcontratto del 5.3.2002 come contratto di agenzia in esclusiva, condivisanegli atti di costituzione da entrambe le parti e non messa in discussioneneppure negli atti di appello principale ed incidentale, e comunquecorrispondente alla previsione dell'art. 1742 c.c., non faceva parte deltema controverso nei due gradi del giudizio di merito. — _Corte di Cassazione — civile, sez. 2, n. 22446/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 c.p.c.,deduce la violazione e falsa applicazione dell'articolo 1742 c.c.per avere escluso che il propagandista possa essere qualificatocome agente di commercio.7. — _Corte di Cassazione — civile, sez. L, n. 19868/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 6.- Giova anche ricordare che nel rapporto di agenzia (art. 1742 cod. civ.) una parte assume stabilmente l'incarico di promuovere, per conto dell'altra e a fronte del pagamento di una retribuzione, la conclusione di contratti in una zona determinata, potendo anche assumere la rappresentanza del preponente. — _Corte costituzionale, n. 167/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Secondo l'ordinanza, è dubbio che il rapporto di agenzia e di rappresentanza commerciale, così come regolato dall'art. 1742 del Codice civile, rientri tra quelli di "collaborazione che si concretino in prestazione d'opera continuativa e coordinata", e di conseguenza che possa essere compreso nei confini della legge di delega. — _Corte costituzionale, n. 57/1968_ (passaggio letto nel testo integrale della pronuncia)
 - In particolare addebita ai Giudici di appello di avertrascurato che, sia ai sensi di legge (artt. 1743 e 1748 c.c.), sia ai sensi delcontratto individuale di agenzia (art. — _Corte di Cassazione — civile, sez. L, n. 14823/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3.2 e 7 del contratto e degli artt. 1743 e 1751 biscod. civ., nonché dei principi di buona fede e correttezza, aveva, siadurante che dopo lo scioglimento del contratto, promosso vendite infavore di un suo concorrente, La Rocca Petroli s.r.l., sfruttando laconoscenza delle informazioni acquisite nel rapporto di agenzia esviando la sua clientela a vantaggio di tale concorrente, causandolecosì un danno che qua — _Corte di Cassazione — civile, sez. 2, n. 10443/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In particolare il tribunale di Bologna ha ricordato l'origine storica dell'analogia esistente tra il trattamento riservato all'agente e quello disposto in favore del lavoratore subordinato e ne ha visto dei segni anche nell'art. 1743 del codice civile, e nella disciplina collettiva, nonché il riconoscimento in varie pronunce giurisprudenziali. — _Corte costituzionale, n. 75/1970_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 19868/2026, Corte di Cassazione — civile, sez. L, n. 7536/2026, Corte di Cassazione — civile, sez. 3, n. 34239/2025, Corte di Cassazione — civile, sez. 3, n. 10761/2026, Corte di Cassazione — civile, sez. 2, n. 9381/2023, Corte di Cassazione — civile, sez. 6, n. 36835/2022.
 
 ## Fonti con versione
 - art. 1742 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `16356057a560a9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1742
@@ -82,11 +83,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 22446/2026 (testo integrale) — versione `2802374595b89714` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222446O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 19868/2026 (testo integrale) — versione `8887bdff330628eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L19868O&rows=1&wt=json
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 - Corte costituzionale, n. 57/1968 (testo integrale) — versione `cc1:9ac014e4ade1` — https://www.cortecostituzionale.it/scheda-pronuncia/1968/57
 - Corte di Cassazione — civile, sez. L, n. 14823/2026 (testo integrale) — versione `f1c4c5eb7237e3f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L14823O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 10443/2026 (testo integrale) — versione `2d0cbeb63db014a0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026210443O&rows=1&wt=json
+- Corte costituzionale, n. 75/1970 (testo integrale) — versione `cc1:52bc6b1343f1` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/75
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|75/1970, pronuncia:Corte di Cassazione — civile|19868/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

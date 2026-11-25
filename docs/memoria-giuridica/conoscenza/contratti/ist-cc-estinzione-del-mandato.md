@@ -1,6 +1,6 @@
 # Estinzione del mandato
 
-- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1722 c.c., art. 1723 c.c., art. 1724 c.c., art. 1725 c.c..
@@ -48,12 +48,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e dell’art. 1722 cod. civ.Avrebbe errato la Corte di merito nell’affermare che le procure amargine dei ricorsi per ingiunzione, in quanto prive di data, sono staterilasciate al momento del deposito dei ricorsi, allorché la parte- 2 - rappresentata — _Corte di Cassazione — civile, sez. L, n. 28343/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l’art. 1722 c.c.) di unavicenda successoria che prevede l’assunzione, da parte di tutti i coeredi(rivisti nel loro insieme), dell’intera posizione contrattuale di cui era titolare il de cuius e, dunque, l’assunzione di una situazione giuri — _Corte di Cassazione — civile, sez. 3, n. 17112/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 77, 83 e 100 c.p.c., nonché dell’art. 1722 c.c.,per avere la Corte d’appello di Venezia erroneamente accolto l’appelloincidentale di Siena NPL 2018 s.r.l., che avrebbe dovuto essere dichiaratod’ufficio inammissibile. — _Corte di Cassazione — civile, sez. 3, n. 15899/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Diversamente, solo nel caso di interdizione o di inabilitazione, il contratto di mandato si estinguerebbe ai sensi dell'art. 1722 del codice civile. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- in combinato disposto con l’art. 1723 c.c. e degliartt. — _Corte di Cassazione — civile, sez. 2, n. 18197/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 4519 dell’8/03/2016 – per quel che quiancora interessa ha rilevato che «già il dato letterale del mandato,conferito con scrittura privata autenticata 22 ottobre 1998, ponendone inevidenza l'irrevocabilità - alla luce dell'espresso richiamo all'art. 1723 c.c.,comma 2, oltre che della dispensa da ogni obbligo di rendiconto - rendeva,prima facie, plausibile la sussistenza dell'interesse giuridico in rem propriam del mandatario. — _Corte di Cassazione — civile, sez. 1, n. 9283/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 19165).L’irrevocabilità del mandato è, poi, stabilita non nell’interesse delmandatario, ma della stazione appaltante ed è regola che, ex art.1723, secondo comma, c.c., si applica al mandato in rem propriam,ma solo al caso del fallimento del mandante (Cass., sez. — _Corte di Cassazione — civile, sez. 1, n. 7252/2026_ (passaggio letto nel testo integrale della pronuncia)
+- in tema di mandato e dell'art.1724 c.c., che collega la revoca tacita alla nomina di un nuovo mandatario; sul piano del rapporto coi terzi , esattamente ha richiamato l'art. — _Corte di Cassazione — civile, sez. 2, n. 3702/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La giusta causa è ritenuta nozione più lata dell’inadempimento contrattuale, in quanto rinvia alla giusta causa di revoca del mandato di cui all’art. 1725 c.c. (Cass. — _Corte di Cassazione — civile, sez. 1, n. 17760/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Troverebbero applicazione,secondo Dakkar s.r.l., anche le norme che disciplinano il mandatocollettivo ex art. 1726 c.c. e, di conseguenza, anche la regola suilimiti del mandato di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 7078/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 28343/2026, Corte di Cassazione — civile, sez. 3, n. 17112/2026, Corte di Cassazione — civile, sez. 3, n. 15899/2026, Corte di Cassazione — civile, sez. 2, n. 18197/2026, Corte di Cassazione — civile, sez. 2, n. 5744/2025, Corte di Cassazione — civile, sez. L, n. 19299/2025.
 
 ## Fonti con versione
 - art. 1722 c.c. (Cause di estinzione) — testo vigente, aggiornamento archivio n.d., versione `4e29b1b5846b023e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1722
@@ -79,12 +80,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. L, n. 28343/2026 (testo integrale) — versione `2d2ed3cf477dfd02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28343O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 17112/2026 (testo integrale) — versione `9de94d60b577f13c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317112O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15899/2026 (testo integrale) — versione `895375540cce8adf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315899O&rows=1&wt=json
 - Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte di Cassazione — civile, sez. 2, n. 18197/2026 (testo integrale) — versione `949d7e7ff0ed7887` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218197S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 9283/2026 (testo integrale) — versione `f383f57eab3ac342` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026109283O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 7252/2026 (testo integrale) — versione `038804e33fdc02b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107252O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 3702/2026 (testo integrale) — versione `962a16b596606f4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026203702O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 17760/2025 (testo integrale) — versione `588f7bf7b752b76c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025117760O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 7078/2026 (testo integrale) — versione `37d9e03cb1dd21d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026207078O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17760/2025, pronuncia:Corte di Cassazione — civile|3702/2026, pronuncia:Corte di Cassazione — civile|5744/2025, pronuncia:Corte di Cassazione — civile|7252/2026, pronuncia:Corte di Cassazione — civile|15899/2026, pronuncia:Corte di Cassazione — civile|17112/2026, pronuncia:Corte di Cassazione — civile|18197/2026, pronuncia:Corte di Cassazione — civile|28343/2
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|5744/2025

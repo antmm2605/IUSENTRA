@@ -1,7 +1,7 @@
 # Azione di reintegrazione (spoglio)
 
-- ID: `ist-reintegrazione` · materia: possessorio · revisione 4 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reintegrazione` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per reintegrazione nel possesso al tribunale del luogo.
 
@@ -40,11 +40,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Diconseguenza, i mezzi e il modo con cui avviene l'invasione sono indifferenti, né ènecessario che ricorra il requisito della clandestinità, che costituisce uno deglielementi dello spoglio civile (art. 1168 cod. civ.), di talché l'invasione puòcommettersi anche palesemente e senza violenza neppure sulle cose o senzainganno. — _Corte di Cassazione — penale, sez. 2, n. 39542/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e poi, a seguito del diniego di tale primaistanza, proposto la diversa azione a protezione del possessodell’animale oggetto di causa.Con il secondo motivo, il ricorrente si duole della violazionedell’art. 1168 c.c., perché la Corte di appello avrebbe erroneamenteconfigurato lo spoglio del compossesso riconosciuto alla Bevilacqua,pur avendo espressamente ravvisato la natura legittima dell’atto postoin essere dagli agenti della polizia locale. — _Corte di Cassazione — civile, sez. 2, n. 28294/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In data 12.07.2012 Franco, Gaetano, Santino e Renato Vonacitarono Franca Colasanti (in proprio e quale erede di ErnestoArcangelo Colasanti) innanzi al Tribunale di Frosinone, con ricorso aisensi dell’art. 1168 c.c., chiedendo di essere reintegrati nel possessodi un pozzo ubicato sul terreno agricolo di proprietà degli attori, sito inCeprano. — _Corte di Cassazione — civile, sez. 2, n. 27611/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Deve dunque rivolgersi alla giurisdizione, proponendo un'azione possessoria (art. 1168 cod. civ.). — _Corte costituzionale, n. 190/2020_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 1168 del codice civile promosso con ordinanza del 7 maggio 2002 dal Tribunale di Ancona, sezione distaccata di Jesi, nel procedimento civile vertente tra Fratini Sauro e il Condominio di Via Rosi n. — _Corte costituzionale, n. 51/2003_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 1168 del codice civile, promosso con Ordinanza emessa il 11 agosto 2000 dal tribunale di Ancona, sezione distaccata di Jesi, nel procedimento civile vertente tra Alfredo Giovagnola ed altra e la Provincia di Ancona, iscritta al n. — _Corte costituzionale, n. 83/2001_ (passaggio letto nel testo integrale della pronuncia)
+- In fattispecie analoga è stata affermata l'inammissibilità del ricorsostraordinario per cassazione avverso l'ordinanza sul reclamo nelprocedimento possessorio a struttura eventualmente bifasica, delineatadall'art. 703 c.p.c., come modificato dal d.l. — _Corte di Cassazione — civile, sez. U, n. 27292/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 35 del 2005, come convertito - anche l'ordinanza che accoglie o respinge la domanda di reintegrazione e di manutenzione nel possesso (art. 703 cod. proc. civ.). — _Corte costituzionale, n. 202/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «pos_reintegrazione»
@@ -52,19 +50,20 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 2, n. 27611/2026, Corte costituzionale, n. 51/2003, Corte costituzionale, n. 83/2001, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — penale, sez. 6, n. 25546/2026.
 
 ## Fonti con versione
 - art. 1168 c.c. (Azione di reintegrazione) — testo vigente, aggiornamento archivio n.d., versione `860ba041b499fa91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1168
 - art. 703 c.p.c. (Domande di reintegrazione e di manutenzione nel possesso) — testo vigente, aggiornamento archivio n.d., versione `378a4a687e8cd9cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art703
 - Corte di Cassazione — penale, sez. 2, n. 39542/2026 (testo integrale) — versione `e4619636a8cc9305` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239542S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28294/2026 (testo integrale) — versione `c373e432188963b4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228294O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27611/2026 (testo integrale) — versione `d63517b4fc9700c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227611O&rows=1&wt=json
 - Corte costituzionale, n. 190/2020 (testo integrale) — versione `cc1:a363db9acb2c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/190
-- Corte costituzionale, n. 51/2003 (testo integrale) — versione `cc1:2ce0479e4137` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/51
-- Corte costituzionale, n. 83/2001 (testo integrale) — versione `cc1:447be30be8c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/83
+- Corte di Cassazione — civile, sez. U, n. 27292/2026 (testo integrale) — versione `97b68244398d9e72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27292O&rows=1&wt=json
+- Corte costituzionale, n. 202/2023 (testo integrale) — versione `cc1:caa417a20a55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/202
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|190/2020, pronuncia:Corte costituzionale|51/2003, pronuncia:Corte costituzionale|83/2001, pronuncia:Corte di Cassazione — civile|27611/2026, pronuncia:Corte di Cassazione — civile|28294/2026, pronuncia:Corte di Cassazione — penale|39542/2026
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|28542/2026, pronuncia:Corte costituzionale|51/2003, pronuncia:Corte costituzionale|83/2001, pronuncia:Corte di Cassazione — civile|28294/2026
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27611/2026, pronuncia:Corte di Cassazione — civile|28542/2026

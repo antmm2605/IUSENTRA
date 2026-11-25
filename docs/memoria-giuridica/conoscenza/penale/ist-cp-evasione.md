@@ -1,7 +1,7 @@
 # Evasione
 
-- ID: `ist-cp-evasione` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-evasione` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p..
 
@@ -38,12 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- emessa dal Tribunale di Catania in data26/10/2018, irrevocabile dal 24/02/2019, per il reato di cui all’art. 385 cod.pen., commesso in Catania il 03/10/2018;b) sentenza n. — _Corte di Cassazione — penale, sez. 1, n. 40442/2026_ (passaggio letto nel testo integrale della pronuncia)
-- RILEVATO IN FATTO E CONSIDERATO IN DIRITTO 1.Antonino Genovese ricorre per cassazione avverso la sentenza della Corte di appello di Palermo, che ne ha confermato la condanna per il reato di cui all'art. 385 cod. pen., deducendo due motivi di seguito riassunti nei termini strettamente necessari per la motivazione. — _Corte di Cassazione — penale, sez. 6, n. 40015/2026_ (passaggio letto nel testo integrale della pronuncia)
-- CONSIDERATO IN FATTO E IN DIRITTO Visti gli atti, la sentenza impugnata (dichiarazione di inammissibilità dell'appello proposto avverso sentenza di condanna per il delitto di cui all'art. 385 c.p.), le conclusioni del difensore; Esaminato il motivo del ricorso proposto da Mamutllari Armando; Ritenuto il motivo inammissibile perché, da una parte, del tutto generico, e, dall'altra, manifestamente infondato, così come la prospettata questione di legittimità costituzionale; Ritenuto, pertanto, che il ricorso deve essere dichiarato inammissibile — _Corte di Cassazione — penale, sez. 7, n. 40035/2026_ (passaggio letto nel testo integrale della pronuncia)
 - prevede un generale divieto di concessione di benefici penitenziari al condannato che sia stato riconosciuto colpevole di condotte di evasione ai sensi dell'art. 385 del codice penale, mentre il successivo comma 2 estende l'applicazione di questo divieto anche al condannato nei cui confronti sia stata disposta la revoca delle misure alternative dell'affidamento in prova al servizio sociale (art. — _Corte costituzionale, n. 149/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 385, terzo comma, del codice penale, promosso dal Tribunale ordinario di Pisa, sezione penale, in composizione monocratica, nel procedimento penale a carico di H. — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
-- penit., che dispone la preclusione alla concessione di taluni benefici penitenziari al condannato che sia stato riconosciuto colpevole di evasione ai sensi dell'art. 385 del codice penale sulla base però di una interpretazione costituzionalmente orientata della disposizione censurata già adottata dalla giurisprudenza di legittimità, che avrebbe consentito al giudice a quo di superare la preclusione. — _Corte costituzionale, n. 24/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40442/2026, Corte di Cassazione — penale, sez. 6, n. 40015/2026, Corte di Cassazione — penale, sez. 7, n. 40035/2026, Corte costituzionale, n. 107/2025, Corte costituzionale, n. 24/2025.
 
 ## Fonti con versione
 - art. 385 c.p. (Evasione) — testo vigente, aggiornamento archivio n.d., versione `9ccb11d0ff8814d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385
@@ -59,12 +55,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 1, n. 40442/2026 (testo integrale) — versione `3a4a31bf3b57d722` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140442S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40015/2026 (testo integrale) — versione `f2148579a427eca5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640015S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 40035/2026 (testo integrale) — versione `9bcf376f0b1c470e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740035O&rows=1&wt=json
 - Corte costituzionale, n. 149/2026 (testo integrale) — versione `cc1:2f482dffeb2a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/149
-- Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
-- Corte costituzionale, n. 24/2025 (testo integrale) — versione `cc1:537f6584f0c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/24
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte di Cassazione — penale|40015/2026, pronuncia:Corte di Cassazione — penale|40035/2026, pronuncia:Corte di Cassazione — penale|40442/2026

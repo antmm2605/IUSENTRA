@@ -1,7 +1,7 @@
 # Titoli di credito: disposizioni generali
 
-- ID: `ist-cc-titoli-di-credito-disposizioni-generali` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-titoli-di-credito-disposizioni-generali` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1992 c.c., art. 1993 c.c., art. 1994 c.c., art. 1995 c.c..
 
@@ -44,12 +44,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1736) dell’art.1176, comma 2 e dell’ art. 1992 c.c., comma 2, c.c.; Violazione dellenorme relative all’onere della prova (art. — _Corte di Cassazione — civile, sez. 1, n. 27051/2026_ (passaggio letto nel testo integrale della pronuncia)
-- no ricorrente), bensì a chi effettua la “traditio” (nella specie, il Calabrese), la quale, ai finidella circolazione dei titoli di credito, assume carattere essenziale, stantel’astrattezza del titolo stesso.Ciò in quanto l’art. 1992 c.c. delinea una netta distinzione tra “titolaritàdel titolo” e “legittimazione al pagamento”, correlata invece al meropossesso del titolo medesimo.La legittimazione in materia di titoli di credito si consegue conl’adempimento delle formalità previste dal legislatore, se di tratta di titoliall’ordine o nominativi. — _Corte di Cassazione — civile, sez. 3, n. 18602/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Questo significa, in particolare, che aiche ai buoni postali restano estranei i principi di autonomia causale, di incorporazione e di letteralità (con quel che ne discende sul piano delle eccezioni opponibili dall’avente diritto, regolamentate, per i titoli di credito, dall’art. 1993 c.c.): tant’è che è operante, rispetto ai buoni, il meccanismo di integrazione contrattuale previsto dall’art. — _Corte di Cassazione — civile, sez. 1, n. 5578/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 21969 del 03/09/2019).Al contempo, l’art. 1994 c.c., in ragione del principio dell’autonomia deltitolo di credito, sancisce che la buona fede dell’“accipiens” può essereesclusa nelle ipotesi in cui l’acquisto del titolo a non domino siaintervenuto nel ragionevole dubbio o sospetto sulla regolare provenienzadel titolo stesso. — _Corte di Cassazione — civile, sez. 3, n. 18602/2026_ (passaggio letto nel testo integrale della pronuncia)
 - , nel primo comma, designa le condizioni che devono ricorrere per l’esercizio del diritto da parte del possessore (cosiddetta legittimazione attiva, cioè del possessore ad esigere la prestazione) e, in questa prospettiva, fa riferimento alle «forme di legittimazione», che corrispondono a quelle che, con altra terminologia, l’art. 1994 c.c. indica come le norme sulla «circolazione» dei titoli di credito (artt. — _Corte di Cassazione — civile, sez. 3, n. 20710/2025_ (passaggio letto nel testo integrale della pronuncia)
 - In materia di titoli di credito, la regola generale, prevista dall’art.1153 c.c., è ribadita dall’art. 1994 c.c., con la sola differenza che: per l’applicazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 8426/2025_ (passaggio letto nel testo integrale della pronuncia)
+- c.c.), ai titoli rappresentativi dimerci (nei quali il valore creditorio è riferito alle merci rappresentate,ex art. 1996 c.c.), ai valori mobiliari o prodotti finanziari checonferiscono al titolare un credito nei confronti di un emittenteautorizzato (come i titoli del debito pubblico, ovvero le obbligazioni dispa e sapa), ai titoli attributivi della qualità di socio in spa o sapa(appunto denominati "titoli azionari" o "strumenti finanziaripartecipativi", e suscettibili d — _Corte di Cassazione — civile, sez. 5, n. 9151/2026_ (passaggio letto nel testo integrale della pronuncia)
+- cod.civ.), i titoli rappresentativi di merci (nei quali il valore creditorio è riferito alle merci rappresentate, ex art.1996 cod.civ.), i valori mobiliari o prodotti finanziari che conferiscono al titolare un credito nei confronti di un emittente autorizzato (come i titoli del debito pubblico, ovvero le obbligazioni di spa e sapa), i titoli attributivi della qualità di socio in spa o sapa (appunto denominati titoli azionari o strumenti finanziari partecipativi, e suscettibili di — _Corte di Cassazione — civile, sez. 5, n. 12742/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27051/2026, Corte di Cassazione — civile, sez. 3, n. 18602/2026.
 
 ## Fonti con versione
 - art. 1992 c.c. (Adempimento della prestazione) — testo vigente, aggiornamento archivio n.d., versione `38c794d4d7933250` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1992
@@ -77,11 +78,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 27051/2026 (testo integrale) — versione `c1d9adfeb2c417d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127051O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 18602/2026 (testo integrale) — versione `023ac088b865d7f4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318602O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 5578/2026 (testo integrale) — versione `6a8f4e1d81ee0a67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026105578O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 18602/2026 (testo integrale) — versione `023ac088b865d7f4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318602O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 20710/2025 (testo integrale) — versione `53b73c0baece4b2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320710O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 8426/2025 (testo integrale) — versione `b5a874fbbf407772` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025308426S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 9151/2026 (testo integrale) — versione `c1024f1727605fcd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509151S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 12742/2024 (testo integrale) — versione `27aec7ba99e2a0e1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024512742S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9151/2026, pronuncia:Corte di Cassazione — civile|27051/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12742/2024

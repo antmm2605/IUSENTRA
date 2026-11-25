@@ -1,7 +1,7 @@
 # Modifica delle condizioni di separazione o divorzio
 
-- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 8 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per la revisione dei provvedimenti con le forme del rito unitario della famiglia, oppure accordo con negoziazione assistita.
 
@@ -12,7 +12,7 @@
 - «La mia ex moglie ha avuto un aumento di reddito importante e io pago ancora lo stesso assegno.»
 
 ## Presupposti
-- Qualora sopravvengano giustificati motivi, le parti possono in ogni tempo chiedere, con le forme previste nella presente sezione, la revisione dei provvedimenti a tutela dei minori e in materia di contributi economici. 173. — _art. 473-bis.29 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora sopravvengano giustificati motivi, le parti possono in ogni tempo chiedere, con le forme previste nella presente sezione, la revisione dei provvedimenti a tutela dei minori e in materia di contributi economici. — _art. 473-bis.29 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -41,9 +41,8 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- , ritenendo che l’autenticazione certificata dagli avvocati fosse sufficiente a rendere trascrivibile l’atto in forza di quanto previsto dall’art.6 DL 132/2014, che equipara gli accordi in esame aiprovvedimenti che definiscono i procedimenti di separazione personale, per i quali non è richiesta alcuna ulteriore autenticazione delle sottoscrizioni ai fini della loro trascrivibilità. — _Corte di Cassazione — civile, sez. 2, n. 23851/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 111 della Costituzione per la violazione dell’art. 6 D.L. n. 132/2014 “Convezione di negoziazione assistita da uno o più avvocati per le soluzioni consensuali di separazione personale, di cessazione degli effetti civili o di scioglimento del matrimonio, di modifica delle condizioni di separazione o di divorzio”. — _Corte di Cassazione — civile, sez. 2, n. 23851/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Era stato sottolineato come l’art. 6 della legge n. 162/2014 di conversione del d.l. n. 132/2014 attribuisca all’accordo raggiunto in sede di negoziazione i medesimi effetti dei provvedimenti giudiziali di definizione della crisi coniugale, dovendosi quindi reputare che il procedimento de quo abbia natura di condizione di procedibilità. — _Corte di Cassazione — civile, sez. 2, n. 3888/2023_ (passaggio letto nel testo integrale della pronuncia)
-- che èrimasta intimata.RAGIONI DELLA DECISIONEConsiderato che:Con un primo motivo si deduce la violazione e falsa applicazione dell’art.337 quinquies c.c. e per aver la Corte distrettuale fatto decorrere gli effettidella revoca dell’assegno di mantenimento per il primogenito T.B. — _Corte di Cassazione — civile, sez. 1, n. 298/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «modifica_condizioni»
@@ -51,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 298/2026.
 
 ## Fonti con versione
 - art. 473-bis.29 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
@@ -62,7 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 2, n. 23851/2023 (testo integrale) — versione `95581b39f3d5898e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023223851S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 3888/2023 (testo integrale) — versione `d66e64cb18c2ca95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023203888O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 298/2026 (testo integrale) — versione `6d45df47933f6ad5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026100298O&rows=1&wt=json
 
 ## Norme abrogate (storico, non norme di riferimento)
 - art. 9, comma 1, l. 898/1970: abrogato dal d.lgs. 10 ottobre 2022, n. 149, come modificato dalla l. 29 dicembre 2022, n. 197 (solo il comma 1: revisione delle condizioni del divorzio); decorrenza: procedimenti instaurati dopo il 28/02/2023 (art. 35, comma 1, d.lgs. 149/2022); ai pendenti a quella data le disposizioni anteriori; sede vigente: art. 473-bis.29 c.p.c. (revisione per giustificati motivi sopravvenuti); i commi 2-5 dell'art. 9, vigenti, riguardano la pensione di reversibilità e non questo istituto
@@ -75,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cpc:473bis, pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|298/2026, pronuncia:Corte di Cassazione — civile|3888/2023
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|298/2026

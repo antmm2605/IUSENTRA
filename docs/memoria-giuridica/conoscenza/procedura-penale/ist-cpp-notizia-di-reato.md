@@ -1,7 +1,7 @@
 # Notizia di reato
 
-- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 330 c.p.p., art. 331 c.p.p., art. 332 c.p.p., art. 333 c.p.p..
 
@@ -30,7 +30,7 @@
 
 ## Rimedi e forme
 - La persona sottoposta alle indagini può chiedere al giudice di accertare la tempestività dell'iscrizione nel registro di cui all'articolo 335 della notizia di reato che la riguarda e del suo nome, con richiesta di retrodatazione che indichi, a pena di inammissibilità, le ragioni che la sorreggono e gli atti del procedimento dai quali è desunto il ritardo. — _art. 335-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'ordinanza del giudice dibattimentale può essere impugnata nei casi e nei modi previsti dai primi due commi dell'articolo 586. 293. — _art. 335-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ordinanza del giudice dibattimentale può essere impugnata nei casi e nei modi previsti dai primi due commi dell'articolo 586. — _art. 335-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _art. 4 c.p.p._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -45,12 +45,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 208 del 2015, nonché degli artt. 330e 331 c.p.p. Secondo la ricorrente, poiché la comunicazione della notiziadi reato da parte della Guardia di finanza era stata effettuata in data 3dicembre 2014, ben oltre il termine ordinario di decadenzadell’accertamento, invero riferito agli anni d’imposta 2007, 2008 e 2009,era esclusa l’operatività del raddoppio dei termini, che invero, ai sensidella discip — _Corte di Cassazione — civile, sez. 5, n. 14220/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'affermazione del giudice del gravame, secondo cui occorre la formale comunicazione della notizia di reato confligge, in particolare, con la nozione di notizia di reato desumibile all'art. 330, cod. proc. pen., che può essere trasmessa sia all'Autorità giudiziaria sia alla polizia giudiziaria, sicchè la notizia di reato e la denuncia penale sono nozioni distinte, essendo sufficiente che la prima pervenga ad ufficiali di p.g, ovvero all'Autorità giudiziaria, entro il suddetto termine triennale, al fine del relativo raddoppio. — _Corte di Cassazione — civile, sez. 5, n. 28063/2022_ (passaggio letto nel testo integrale della pronuncia)
 - e la polizia giudiziaria acquisiscono le notizie di reato di propria iniziativa" (art. 330 c.p.p.), e si attribuisce rilevanza pure a eventuali notizie di reato apprese dal pubblico ministero al di fuori dell'esercizio delle proprie funzioni (v. — _Corte costituzionale, n. 366/1991_ (passaggio letto nel testo integrale della pronuncia)
 - 128 del 2015, che imponel’obbligo a carico dell’Amministrazione Finanziaria di dare la prova rigorosae documentale dell’avvenuta trasmissione nel termine ordinario delladenuncia di reato prevista dall’art. 331 c.p.p., quale unica condizione perl’applicazione del cd. — _Corte di Cassazione — civile, sez. 5, n. 29484/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La citata disposizioneprevedeva il raddoppio dei termini per l’accertamento in presenza di unaviolazione comportante l’obbligo di denuncia, ai sensi dell’art. 331 c.p.p.,per uno dei reati previsti dal d.lgs. — _Corte di Cassazione — civile, sez. 5, n. 29156/2026_ (passaggio letto nel testo integrale della pronuncia)
 - il Collegio regionale di garanzia elettorale, nel trasmettere il proprio provvedimento al Consiglio regionale, non aveva «alcun dovere di qualificare in diritto le violazioni accertate ai fini della delibera di decadenza, esattamente come non deve qualificare in diritto i titoli di reato in ipotesi ravvisati il pubblico ufficiale che trasmetta ex art. 331 cod. proc. pen. una comunicazione di notitia criminis al Pubblico Ministero». — _Corte costituzionale, n. 148/2025_ (passaggio letto nel testo integrale della pronuncia)
+- A tale tesi va, infatti, obiettato che i volontari svolgono attività di mera osservazione e segnalazione e che qualsiasi privato cittadino può denunciare i reati, perseguibili d'ufficio, di cui venga a conoscenza (art. 333 del codice di procedura penale) e finanche procedere all'arresto in flagranza (art. — _Corte costituzionale, n. 274/2010_ (passaggio letto nel testo integrale della pronuncia)
+- Tale obiezione non tiene conto, a tacer d'altro, del fatto che le associazioni di volontari svolgono una attività di mera osservazione e segnalazione e che qualsiasi privato cittadino può denunciare i reati, perseguibili di ufficio, di cui venga a conoscenza (art. 333 del codice di procedura penale) e addirittura procedere all'arresto in flagranza nei casi previsti dall'art. — _Corte costituzionale, n. 226/2010_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 14220/2026, Corte di Cassazione — civile, sez. 5, n. 28063/2022, Corte di Cassazione — civile, sez. 5, n. 29156/2026, Corte di Cassazione — civile, sez. 5, n. 29157/2026, Corte costituzionale, n. 222/2019, Corte costituzionale, n. 247/2011.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 42440/2024.
 
 ## Fonti con versione
@@ -73,12 +73,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 335-quater c.p.p. (Accertamento della tempestività dell'iscrizione nel registro delle notizie di reato) — testo vigente, aggiornamento archivio n.d., versione `3799230776489fd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art335quater
 - art. 335-quinquies c.p.p. (Attività di indagine in presenza di cause di giustificazione) — testo vigente, aggiornamento archivio n.d., versione `ceefad8b98d744c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art335quinquies
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- Corte di Cassazione — civile, sez. 5, n. 14220/2026 (testo integrale) — versione `85d012059f53a88e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514220O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28063/2022 (testo integrale) — versione `5d42a49c8b66f091` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022528063S&rows=1&wt=json
 - Corte costituzionale, n. 366/1991 (testo integrale) — versione `cc1:37a6d76d0c3c` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/366
 - Corte di Cassazione — civile, sez. 5, n. 29484/2026 (testo integrale) — versione `ba34309a245e9a1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529484O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29156/2026 (testo integrale) — versione `d513aa1057137883` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529156O&rows=1&wt=json
 - Corte costituzionale, n. 148/2025 (testo integrale) — versione `cc1:1fc0d583bdd6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/148
+- Corte costituzionale, n. 274/2010 (testo integrale) — versione `cc1:34bb305938b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/274
+- Corte costituzionale, n. 226/2010 (testo integrale) — versione `cc1:98137334d3f3` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/226
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|226/2010, pronuncia:Corte costituzionale|274/2010, pronuncia:Corte di Cassazione — civile|28063/2022, pronuncia:Corte di Cassazione — civile|29156/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14220/2026

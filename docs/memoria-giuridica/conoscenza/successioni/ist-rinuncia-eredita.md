@@ -1,6 +1,6 @@
 # Rinuncia all'eredità
 
-- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 8 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di rinuncia davanti al notaio o al cancelliere del tribunale del luogo di apertura della successione.
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte di Cassazione — civile, sez. 5, n. 24651/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 2, n. 21468/2026.
 
 ## Fonti con versione
 - art. 519 c.c. (Rinunzia all'eredità) — testo vigente, aggiornamento archivio 29/04/2026, versione `4144b4ba08129e6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art519
@@ -89,3 +90,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r4 · 24/11/2026 04:24 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|24651/2026, pronuncia:Corte di Cassazione — civile|8579/2026, pronuncia:Corte di Cassazione — civile|21468/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

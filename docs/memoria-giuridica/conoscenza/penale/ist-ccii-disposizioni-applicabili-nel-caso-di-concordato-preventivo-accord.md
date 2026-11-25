@@ -1,6 +1,6 @@
 # Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
 
-- ID: `ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 341 d.lgs. 14/2019 (CCII), art. 342 d.lgs. 14/2019 (CCII), art. 343 d.lgs. 14/2019 (CCII).
@@ -40,7 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Pur non contestando la continuità normativa esistente rispetto al reato originariamente contestato (art.236 I.fall.), il ricorrente evidenzia come, in base alla nuova previsione dettata dall'art. 342 d.lgs. n. 14 del 2019, la condotta punita è solo quella consistente nell'esposizione di dati flsi, ovvero nell'omissione di dati veri, idonei a determinare il rigetto della procedu .rA di ristrutturazione del debito. — _Corte di Cassazione — penale, sez. 6, n. 40823/2025_ (passaggio letto nel testo integrale della pronuncia)
+- (oggi art. 341 Codice della Crisi d'impresa — il d.lgs. 12 gennaio 2019, n. 14, d'ora innanzi CCI - in relazione al quale la questione viene estesa, pur nota la disposizione dell'art. — _Corte di Cassazione — penale, sez. 5, n. 26886/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -48,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40823/2025.
 
 ## Fonti con versione
 - art. 341 d.lgs. 14/2019 (CCII) (Concordato preventivo e accordo di ristrutturazione con intermediari finanziari e convenzione di moratoria) — testo vigente, aggiornamento archivio 21/11/2026, versione `77a63af77b2ec56e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art341
@@ -56,8 +57,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 6, n. 40823/2025 (testo integrale) — versione `4b618d0602999c00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025640823S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 26886/2024 (testo integrale) — versione `7a6a0978c126026c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024526886S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40823/2025
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26886/2024, pronuncia:Corte di Cassazione — penale|40823/2025

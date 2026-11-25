@@ -1,7 +1,7 @@
 # Opposizione agli atti esecutivi (art. 617)
 
-- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 11 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 13 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a precetto (art. 615, comma 1, c.p.c.) con istanza di sospensione dell'efficacia esecutiva del titolo per gravi motivi; giudice del luogo dell'esecuzione.
 
@@ -44,11 +44,11 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - e 617 c.p.c., per omessoaccertamento della tardività ex articolo 617 c.p.c. delmotivo di opposizione sollevato.5. — _Corte di Cassazione — civile, sez. L, n. 29520/2026_ (passaggio letto nel testo integrale della pronuncia)
-- issibilità della domanda iniziale”. Il ricorrente sostiene che il giudice d’appello, nel formulare il giudizio disoccombenza virtuale, si sarebbe fondato sull’assunto per cui l’opposizioneera stata spiegata ai sensi dell’art. 617 cod. proc. civ. e che nonsussistevano elementi per qualificare l’opposizione come inammissibile.2. — _Corte di Cassazione — civile, sez. 3, n. 29404/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L’appellato eccepivapreliminarmente l’inammissibilità del gravame, sostenendo che la decisionedi primo grado aveva sostanzialmente accolto un’opposizione agli attiesecutivi ex art. 617 c.p.c.; pertanto, secondo tale impostazione, il mezzodi impugnazione esperibile sarebbe stato il ricorso per cassazione e nonl’appello. — _Corte di Cassazione — civile, sez. 3, n. 29409/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1.2.- Ai fini della rilevanza delle questioni sollevate, il Tribunale di Cosenza evidenzia di dover delibare, in sede di opposizione ex art. 617 del codice di procedura civile, la sussistenza delle condizioni per la conferma della sospensione dell'ordinanza che medio tempore ha assegnato parte delle somme pignorate, escludendo dal riparto alcune posizioni debitorie, e ha disposto lo «svincolo» delle somme non assegnate. — _Corte costituzionale, n. 114/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 337), ovvero dell'opposizione agli atti esecutivi, di cui all'art. 617 del codice di procedura civile. — _Corte costituzionale, n. 190/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 1 del2020, circostanza sopravvenuta che potrà essere fatta valere - se delcaso - come fatto impeditivo/estintivo in un’eventuale opposizione ex art.615 c.p.c.;− si deve, dunque, procedere ad esaminare i motividell’impugnazione;− col primo motivo si deduce: «Art. — _Corte di Cassazione — civile, sez. 3, n. 29522/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Gerardo Rotondo proponeva opposizione “pre-esecutiva” ex artt. 615 e617, cod. proc. civ., avverso il precetto notificatogli dal Condominio di ViaAquileia 49 di Napoli e fondato sul decreto n. — _Corte di Cassazione — civile, sez. 3, n. 29404/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L’opposizioneoriginaria, peraltro espressamente qualificata ai sensi dell’art. 615 c.p.c. eformulata con atto di citazione, anziché con ricorso, è stata correttamentequalificata, sussistendone la potestà in assenza di univoca diversa ospecifica qualificazione da parte del primo giudice, dal Tribunale comeimpugnazione “recuperatoria” (conseguendo all’affermata omessanotificazione degli atti presupposto dell’ingiunzione: cfr. — _Corte di Cassazione — civile, sez. 3, n. 29409/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «opposizione_atti_esecutivi»
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
 - Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29522/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 155/2024, Corte costituzionale, n. 81/2024, Corte di Cassazione — civile, sez. 3, n. 23935/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -79,11 +80,10 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
 - Corte costituzionale, n. 271/2017 (testo integrale) — versione `cc1:e819d591d487` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/271
 - Corte di Cassazione — civile, sez. L, n. 29520/2026 (testo integrale) — versione `2361848f004b5c53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29520O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29404/2026 (testo integrale) — versione `7a4117ecae67c197` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329404O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 29409/2026 (testo integrale) — versione `073a2915e3e9b677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329409O&rows=1&wt=json
 - Corte costituzionale, n. 114/2024 (testo integrale) — versione `cc1:9c7528a655cb` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/114
 - Corte costituzionale, n. 190/2021 (testo integrale) — versione `cc1:a64988172f16` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/190
-- Corte di Cassazione — civile, sez. 3, n. 29522/2026 (testo integrale) — versione `ce959e6b73a870d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329522O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 29404/2026 (testo integrale) — versione `7a4117ecae67c197` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329404O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -97,3 +97,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r9 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29522/2026
+- r13 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

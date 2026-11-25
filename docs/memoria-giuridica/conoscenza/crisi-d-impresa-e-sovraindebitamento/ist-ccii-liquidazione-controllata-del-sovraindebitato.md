@@ -1,7 +1,7 @@
 # Liquidazione controllata del sovraindebitato
 
-- ID: `ist-ccii-liquidazione-controllata-del-sovraindebitato` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-liquidazione-controllata-del-sovraindebitato` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 268 d.lgs. 14/2019 (CCII), art. 269 d.lgs. 14/2019 (CCII), art. 270 d.lgs. 14/2019 (CCII), art. 271 d.lgs. 14/2019 (CCII).
 
@@ -51,7 +51,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 13226 del 07/05/2026, secondo cui “In tema diliquidazione controllata ex art. 268 e ss. del d.lgs. n. 14 del 2019 (CCII),non sussiste la legittimazione del debitore sovraindebitato a impugnare lostato passivo divenuto esecutivo, a termini degli artt. — _Corte di Cassazione — civile, sez. 1, n. 20965/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3), per violazione o falsaapplicazione di norme di diritto, in particolare la violazione e/o falsa applicazione dell’art. 268 D.lgs. 14/2019 e l’insussistenza dello stato diinsolvenzaCon il secondo motivo di ricorso, la debitrice rileva la violazione dell’art.268, comma 3, del d.lgs. — _Corte di Cassazione — civile, sez. 1, n. 20178/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -62,6 +61,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20178/2026.
 
 ## Fonti con versione
 - art. 268 d.lgs. 14/2019 (CCII) (Liquidazione controllata) — testo vigente, aggiornamento archivio 21/11/2026, versione `5749dfedba26a261` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art268
@@ -76,8 +76,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 276 d.lgs. 14/2019 (CCII) (Chiusura della procedura) — testo vigente, aggiornamento archivio 21/11/2026, versione `46a394c5b897fb12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art276
 - art. 277 d.lgs. 14/2019 (CCII) (Creditori posteriori) — testo vigente, aggiornamento archivio 21/11/2026, versione `60cd13fd122a630c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art277
 - Corte di Cassazione — civile, sez. 1, n. 20965/2026 (testo integrale) — versione `f9e854494ad7a471` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120965O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 20178/2026 (testo integrale) — versione `51cf50674cdbf439` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120178O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20178/2026, pronuncia:Corte di Cassazione — civile|20965/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20178/2026

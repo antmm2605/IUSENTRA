@@ -1,6 +1,6 @@
 # Pignoramento (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 513 c.p.c., art. 514 c.p.c., art. 515 c.p.c., art. 516 c.p.c..
@@ -46,12 +46,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e art. 513 cod. proc. civ. nella parte in cui il decreto impugnato ha ritenuto il medesimo immobile sito a Roncade (TV) luogo riferibile alla società fallita nonostante la stessa non avesse, al momento del fallimento, titolo per poterne godere o disporre. — _Corte di Cassazione — civile, sez. 1, n. 14384/2025_ (passaggio letto nel testo integrale della pronuncia)
 - «nel senso che individua il luogo dove si trovano le cose mobili ex art. 513 cod. proc. civ., con conseguente necessità dell'incardinazione dell'esecuzione presso il giudice di quel luogo». — _Corte costituzionale, n. 343/2006_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 513, primo e secondo comma, del codice di procedura civile, promosso con ordinanza emessa il 23 agosto 1993 dal Pretore di Benevento nel procedimento civile vertente tra Viola Marinella e Muccillo Pasquale ed altro, iscritta al n. — _Corte costituzionale, n. 189/1994_ (passaggio letto nel testo integrale della pronuncia)
 - Si deve ricordare a questo riguardo che il creditore non può proporsi di procedere a pignoramento mobiliare presso il debitore se non nella casa dello stesso o negli altri luoghi a lui appartenenti, giusta le puntuali disposizioni dell'art. 513 c.p.c. che disciplinano la ricerca delle cose da pignorare, e che incertezze non sono possibili nemmeno per il pignoramento immobiliare (art. — _Corte costituzionale, n. 84/1973_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 514 del codice di procedura civile e degli articoli da 2-bis a 2-octies della legge 31 maggio 1965, n. — _Corte costituzionale, n. 414/1997_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 514 del codice di procedura civile, promosso con ordinanza emessa il 26 aprile 1990 dal Pretore di Bergamo nella procedura esecutiva promossa dalla s.r.l. — _Corte costituzionale, n. 492/1990_ (passaggio letto nel testo integrale della pronuncia)
+- per violazione dell’art. 515 c.p.c.», in relazione all’affermazione del Tri- bunale (riportata nella sentenza impugnata) secondo cui “dal verbale dell’Istituto Vendite Giudiziarie i beni pignorati e poi venduti non sem- brano rientrare tra quelli indispensabili per l’esercizio della professione ai sensi dell’art 515 CPC trattandosi per lo più di pezzi di ricambio di una automobile.” — _Corte di Cassazione — civile, sez. 3, n. 14536/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 14384/2025, Corte di Cassazione — civile, sez. 5, n. 34131/2025, Corte costituzionale, n. 189/2004, Corte di Cassazione — civile, sez. 1, n. 14384/2025.
 
 ## Fonti con versione
 - art. 513 c.p.c. (Ricerca delle cose da pignorare) — testo vigente, aggiornamento archivio n.d., versione `d6b2fd7db533d88a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art513
@@ -74,12 +75,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 522 c.p.c. (Compenso del custode) — testo vigente, aggiornamento archivio n.d., versione `0449afd9e0775880` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art522
 - art. 523 c.p.c. (Unione di pignoramenti) — testo vigente, aggiornamento archivio n.d., versione `02ae0fb9bf041c7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art523
 - art. 524 c.p.c. (Pignoramento successivo) — testo vigente, aggiornamento archivio n.d., versione `91873c8e3b1dc108` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art524
-- Corte di Cassazione — civile, sez. 1, n. 14384/2025 (testo integrale) — versione `1de0013bafb1c53e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025114384O&rows=1&wt=json
 - Corte costituzionale, n. 343/2006 (testo integrale) — versione `cc1:ced262ac7754` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/343
 - Corte costituzionale, n. 189/1994 (testo integrale) — versione `cc1:c5e0473849b0` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/189
 - Corte costituzionale, n. 84/1973 (testo integrale) — versione `cc1:8cbc180ffad2` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/84
 - Corte costituzionale, n. 414/1997 (testo integrale) — versione `cc1:fdd2a4f5f3c5` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/414
 - Corte costituzionale, n. 492/1990 (testo integrale) — versione `cc1:9c6fa7cc5c29` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/492
+- Corte di Cassazione — civile, sez. 3, n. 14536/2024 (testo integrale) — versione `be2037cef8e95bb8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024314536O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14536/2024, pronuncia:Corte di Cassazione — civile|14384/2025

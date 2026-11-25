@@ -1,6 +1,6 @@
 # Udienza preliminare
 
-- ID: `ist-cpp-udienza-preliminare` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-udienza-preliminare` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416 c.p.p., art. 417 c.p.p., art. 418 c.p.p., art. 419 c.p.p..
@@ -14,7 +14,7 @@
 ## Presupposti
 - La richiesta di rinvio a giudizio è depositata dal pubblico ministero nella cancelleria del giudice. — _art. 416 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La richiesta di rinvio a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità della persona offesa dal reato qualora ne sia possibile l'identificazione; c) l'indicazione delle fonti di prova acquisite; d) la domanda al giudice di emissione del decreto che dispone il giudizio; e) la data e la sottoscrizione. — _art. 417 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il giudice fa notificare all'imputato e alla persona offesa, della quale risulti agli atti l'identità e il domicilio, l'avviso del giorno, dell'ora e del luogo dell'udienza, con la richiesta di rinvio a giudizio formulata dal pubblico ministero e con l'avvertimento all'imputato che, qualora non compaia, si applicheranno le disposizioni di cui agli articoli 420-bis, 420-ter, 420-quater, 420-quinquies e 420-sexies e potranno essere disposte, ove ne ricorrano le condizioni, le sanzioni e le misure, anche di confisca, previste dalla legge in relazione al reato per cui si procede . 310. — _art. 419 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice fa notificare all'imputato e alla persona offesa, della quale risulti agli atti l'identità e il domicilio, l'avviso del giorno, dell'ora e del luogo dell'udienza, con la richiesta di rinvio a giudizio formulata dal pubblico ministero e con l'avvertimento all'imputato che, qualora non compaia, si applicheranno le disposizioni di cui agli articoli 420-bis, 420-ter, 420-quater, 420-quinquies e 420-sexies e potranno essere disposte, ove ne ricorrano le condizioni, le sanzioni e le misure, anche di confisca, previste dalla legge in relazione al reato per cui si procede . — _art. 419 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la dichiarazione è presentata a mezzo di procuratore speciale, si osservano le modalità previste dall'articolo 111-bis, commi 1 e. — _art. 419 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'udienza si svolge in camera di consiglio con la partecipazione necessaria del pubblico ministero e del difensore dell'imputato. — _art. 420 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -56,11 +56,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - izzo delle fonti e del materiale di prova presente nelfascicolo processuale.Nel giudizio abbreviato sono utilizzabili, e dunque valorizzabili come prova, leannotazioni e le relazioni di polizia giudiziaria presenti nel fascicolo, che facciano,in tutto od in parte, riferimento al contenuto di atti non ritualmente depositati dalpubblico ministero ex art. 416 cod. proc. pen. (Sez. — _Corte di Cassazione — penale, sez. 5, n. 31460/2026_ (passaggio letto nel testo integrale della pronuncia)
-- zza inrelazione a tutti i reati oggetto della contestazione provvisoria, compreso ildelitto associativo, finalizzato alla commissione di plurime violazione tributarie,bersaglio della censura difensiva in ordine alla ricorrenza del dolo associativo.Premessa la sussistenza di un’associazione a delinquere, rientrante nelparadigma normativo di cui all’art. 416 cod.proc.pen., operante dal 2017 al2023, finalizzata attraverso un sistema di società c.d. — _Corte di Cassazione — penale, sez. 3, n. 28817/2026_ (passaggio letto nel testo integrale della pronuncia)
 - né nella richiesta di rinvio a giudizio ex art. 416 cod. proc. pen., sicché anche gli atti d'indagine successivi alla riapertura non erano utilizzabili in questo procedimento, in quanto il provvedimento di riapertura è stato prodotto dal Pubblico Ministero solo il 05/12/2022, allorquando però l'imputato aveva già chiesto ed ottenuto di essere giudicato con rito abbreviato, confidando sulla inutilizzabilità degli a — _Corte di Cassazione — penale, sez. 2, n. 27330/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e quella dell'esercizio dell'azione penale nelle forme ordinarie, prevedendo gli artt. 416 e 552, comma 2, cod. proc. pen., a pena di nullità, l'obbligo del pubblico ministero di notificare l'avviso di conclusione delle indagini e di procedere all'interrogatorio dell'indagato che lo richieda; che all'imputato rinviato a giudizio secondo la procedura prevista dall'art. — _Corte costituzionale, n. 286/2012_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 416 del codice di procedura penale promosso dal Giudice per le indagini preliminari del Tribunale di Varese con ordinanza del 29 novembre 2007, iscritta al n. — _Corte costituzionale, n. 142/2009_ (passaggio letto nel testo integrale della pronuncia)
 - (In motivazione la Corte ha evidenziato la diversità tra l'art. 417 cod. proc. pen. che, per la richiesta di rinvio a giudizio, richiede l'enunciazione dell'addebito "in forma 9chiara e precisa" e l'art. — _Corte di Cassazione — penale, sez. 1, n. 38619/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Orbene, l'art. 417 cod. proc. pen. richiede che, nella richiesta di rinvio a giudizio,l'enunciazione dell'addebito debba essere resa in forma chiara e precisa. — _Corte di Cassazione — penale, sez. 5, n. 16542/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -68,6 +68,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 28817/2026, Corte di Cassazione — penale, sez. 6, n. 26217/2026, Corte costituzionale, n. 192/2020, Corte di Cassazione — penale, sez. 5, n. 45095/2022, Corte costituzionale, n. 146/2009, Corte costituzionale, n. 50/2026.
 
 ## Fonti con versione
 - art. 416 c.p.p. (Presentazione della richiesta del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `e7cd106bed3ea1f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art416
@@ -96,11 +97,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 432 c.p.p. (Trasmissione e custodia del fascicolo per il dibattimento) — testo vigente, aggiornamento archivio n.d., versione `efc705311fd68059` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art432
 - art. 433 c.p.p. (Fascicolo del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `87690ec665f77ba3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art433
 - Corte di Cassazione — penale, sez. 5, n. 31460/2026 (testo integrale) — versione `62059c07afc735a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531460S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 28817/2026 (testo integrale) — versione `06031ffe27838844` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026328817S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 27330/2026 (testo integrale) — versione `9018bf9a171f13fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026227330S&rows=1&wt=json
 - Corte costituzionale, n. 286/2012 (testo integrale) — versione `cc1:f015208a915b` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/286
 - Corte costituzionale, n. 142/2009 (testo integrale) — versione `cc1:59eac04cfa3c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/142
 - Corte di Cassazione — penale, sez. 1, n. 38619/2026 (testo integrale) — versione `89a92ae77b8767d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138619S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 16542/2026 (testo integrale) — versione `0323d5d0043adf83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026516542S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16542/2026, pronuncia:Corte di Cassazione — penale|28817/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

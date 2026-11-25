@@ -1,6 +1,6 @@
 # Estinzione del reato
 
-- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 c.p., art. 151 c.p., art. 152 c.p., art. 153 c.p..
@@ -51,12 +51,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - strada e la messa alla prova ex art. 168-bis cod. pen. Questa Corte ha evidenziato che i predetti istituti si connotano entrambi per la funzione premiale della pena sostitutiva - il cui positivo svolgimento determina per il condannato le favorevoli conseguenze della declaratoria di estinzione del reato - nonché per l'omogeneità delle situazioni poste a raffronto in quanto tutti e due gli istituti cons — _Corte costituzionale, n. 146/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Essendosi il decesso verificato in data 4 maggio 2026come attestato dal certificato di morte depositato dal difensore, il reato contestatoall’imputato è estinto, ai sensi dell'art. 150 cod. pen., con la conseguenza che lasentenza impugnata, per quanto riguarda le statuizioni relative, deve essereannullata senza rinvio ai sensi dell’art. — _Corte di Cassazione — penale, sez. 2, n. 34265/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il decesso dell’imputato in data successiva alla proposizione del ricorsoimpone l’immediata declaratoria di estinzione dei reati per cui era stata emessasentenza di condanna (artt. 150 cod. pen. e 129 cod. — _Corte di Cassazione — penale, sez. 7, n. 32418/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il quarto motivo deducono la violazione di legge in relazione all’art.150 cod.pen. e art. — _Corte di Cassazione — penale, sez. 3, n. 30303/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 150 e 159, primo comma, del codice penale, promosso dal Tribunale ordinario di Cagliari, prima sezione penale, nel procedimento penale a carico di L.S.A., con ordinanza del 10 dicembre 2014, iscritta al n. — _Corte costituzionale, n. 4/2016_ (passaggio letto nel testo integrale della pronuncia)
-- Nel merito, l'Avvocatura rileva che la Corte ha già dichiarato infondata la questione di legittimità costituzionale dell'art. 150 cod. pen., per l'asserito contrasto con l'art. — _Corte costituzionale, n. 45/2015_ (passaggio letto nel testo integrale della pronuncia)
 - "tempo dell'oblio", l'esercizio della potestà punitiva permanga per un periodo di tempo non determinato, né determinabile, e comunque verosimilmente destinato a cessare soltanto per la sopravvenuta integrazione della fattispecie estintiva di cui all'art. 150 c.p.». — _Corte costituzionale, n. 23/2013_ (passaggio letto nel testo integrale della pronuncia)
+- non sussiste, perché vi sono profonde differenze tra una “amnistia condizionata” (la quale, ai sensi dell'art. 151 del codice penale, «estingue il reato, e, se vi è stata condanna, fa cessare l'esecuzione della condanna e le pene accessorie», senza necessità di concrete manifestazioni di volontà degli interessati e dell'autorità amministrativa) e l'esclusione della punibilità conseguente ad un “condono” (il quale – come rilevato dalla Corte costituzionale con le sentenze n. — _Corte costituzionale, n. 109/2009_ (passaggio letto nel testo integrale della pronuncia)
+- non sussiste, perché vi sono profonde differenze tra una “amnistia condizionata” (la quale, ai sensi dell'art. 151 del codice penale, «estingue il reato, e, se vi è stata condanna, fa cessare l'esecuzione della condanna e le pene accessorie») e l'esclusione della punibilità conseguente ad un “condono” (il quale – come rilevato dalla Corte costituzionale con le sentenze n. — _Corte costituzionale, n. 251/2007_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 151 del codice penale militare di pace, promosso con ordinanza emessa il 6 ottobre 1999 dal tribunale militare di Torino nel procedimento penale a carico di L. — _Corte costituzionale, n. 141/2001_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
+- art. 151 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
+- art. 156 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 151/1975); il testo va letto con le pronunce della Corte.
+- art. 157 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 275/1990, Corte cost. n. 393/2006, Corte cost. n. 143/2014); il testo va letto con le pronunce della Corte.
+- art. 158 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 393/2006); il testo va letto con le pronunce della Corte.
+- art. 159 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 393/2006, Corte cost. n. 45/2015); il testo va letto con le pronunce della Corte.
+- art. 160 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 393/2006); il testo va letto con le pronunce della Corte.
+- art. 161 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 393/2006); il testo va letto con le pronunce della Corte.
+- art. 164 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 86/1970, Corte cost. n. 73/1971, Corte cost. n. 95/1976); il testo va letto con le pronunce della Corte.
+- art. 169 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 108/1973, Corte cost. n. 154/1976); il testo va letto con le pronunce della Corte.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 34265/2026, Corte di Cassazione — penale, sez. 3, n. 30303/2026, Corte costituzionale, n. 45/2015, Corte di Cassazione — penale, sez. 1, n. 38625/2026, Corte di Cassazione — penale, sez. 7, n. 38774/2026, Corte costituzionale, n. 220/2018.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 7, n. 21759/2026.
 
 ## Fonti con versione
@@ -95,12 +105,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 169 c.p. (Perdono giudiziale per i minori degli anni diciotto) — testo vigente, aggiornamento archivio n.d., versione `5621164332c2ee62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art169
 - art. 170 c.p. (Estinzione di un reato che sia presupposto, elemento costitutivo o circostanza aggravante di un altro reato) — testo vigente, aggiornamento archivio n.d., versione `66e1175de532eb81` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art170
 - Corte costituzionale, n. 146/2026 (testo integrale) — versione `cc1:dba04475bb6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/146
-- Corte di Cassazione — penale, sez. 2, n. 34265/2026 (testo integrale) — versione `8ffb18a7fca56f09` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234265S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 7, n. 32418/2026 (testo integrale) — versione `6b9ce563401c9190` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026732418S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 30303/2026 (testo integrale) — versione `15332be079c42405` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026330303S&rows=1&wt=json
 - Corte costituzionale, n. 4/2016 (testo integrale) — versione `cc1:603079f05f36` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/4
-- Corte costituzionale, n. 45/2015 (testo integrale) — versione `cc1:534a8bad8b61` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/45
 - Corte costituzionale, n. 23/2013 (testo integrale) — versione `cc1:00781fc08639` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/23
+- Corte costituzionale, n. 109/2009 (testo integrale) — versione `cc1:5d164f740ee5` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/109
+- Corte costituzionale, n. 251/2007 (testo integrale) — versione `cc1:5972b7bff84c` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/251
+- Corte costituzionale, n. 141/2001 (testo integrale) — versione `cc1:d605503815b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/141
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2009, pronuncia:Corte costituzionale|141/2001, pronuncia:Corte costituzionale|251/2007, pronuncia:Corte costituzionale|45/2015, pronuncia:Corte di Cassazione — penale|30303/2026, pronuncia:Corte di Cassazione — penale|34265/2026
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..
 
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- emessa dal Tribunale di Catania in data26/10/2018, irrevocabile dal 24/02/2019, per il reato di cui all’art. 385 cod.pen., commesso in Catania il 03/10/2018;b) sentenza n. — _Corte di Cassazione — penale, sez. 1, n. 40442/2026_ (passaggio letto nel testo integrale della pronuncia)
-- RILEVATO IN FATTO E CONSIDERATO IN DIRITTO 1.Antonino Genovese ricorre per cassazione avverso la sentenza della Corte di appello di Palermo, che ne ha confermato la condanna per il reato di cui all'art. 385 cod. pen., deducendo due motivi di seguito riassunti nei termini strettamente necessari per la motivazione. — _Corte di Cassazione — penale, sez. 6, n. 40015/2026_ (passaggio letto nel testo integrale della pronuncia)
-- CONSIDERATO IN FATTO E IN DIRITTO Visti gli atti, la sentenza impugnata (dichiarazione di inammissibilità dell'appello proposto avverso sentenza di condanna per il delitto di cui all'art. 385 c.p.), le conclusioni del difensore; Esaminato il motivo del ricorso proposto da Mamutllari Armando; Ritenuto il motivo inammissibile perché, da una parte, del tutto generico, e, dall'altra, manifestamente infondato, così come la prospettata questione di legittimità costituzionale; Ritenuto, pertanto, che il ricorso deve essere dichiarato inammissibile — _Corte di Cassazione — penale, sez. 7, n. 40035/2026_ (passaggio letto nel testo integrale della pronuncia)
 - prevede un generale divieto di concessione di benefici penitenziari al condannato che sia stato riconosciuto colpevole di condotte di evasione ai sensi dell'art. 385 del codice penale, mentre il successivo comma 2 estende l'applicazione di questo divieto anche al condannato nei cui confronti sia stata disposta la revoca delle misure alternative dell'affidamento in prova al servizio sociale (art. — _Corte costituzionale, n. 149/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 385, terzo comma, del codice penale, promosso dal Tribunale ordinario di Pisa, sezione penale, in composizione monocratica, nel procedimento penale a carico di H. — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
-- penit., che dispone la preclusione alla concessione di taluni benefici penitenziari al condannato che sia stato riconosciuto colpevole di evasione ai sensi dell'art. 385 del codice penale sulla base però di una interpretazione costituzionalmente orientata della disposizione censurata già adottata dalla giurisprudenza di legittimità, che avrebbe consentito al giudice a quo di superare la preclusione. — _Corte costituzionale, n. 24/2025_ (passaggio letto nel testo integrale della pronuncia)
+- (capo 1), e di procurata evasione,di cui all’art. 386 cod. pen. (capo 2).1.1. — _Corte di Cassazione — penale, sez. 5, n. 40186/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 024 della CORTE APPELLO di VENEZIAdato avviso alle parti; udita la relazione svolta dal Consigliere MARIELLA IANNICIELLO; 49/RG 21704 RITENUTO IN FATTO E CONSIDERATO IN DIRITTO letto il ricorso proposto nell'interesse di Matteo Carpignani avverso la sentenza in epigrafe con cui è stato dichiarato non doversi procedere in ordine al reato di cui all'art. 386 cod. pen. perché estinto per intervenuta prescrizione e sono state altresì confermate le statuizioni civili; esaminati gli atti e il provvedimento impugnato; ritenuto che il ricorso è inammissibile perché manifestamente infondato posto che - in virtù del principio di immanenza della costituzione di parte civile- ai fini della conferma delle statuizioni civi — _Corte di Cassazione — penale, sez. 7, n. 41327/2025_ (passaggio letto nel testo integrale della pronuncia)
+- pen., la quale reputa punibile a titolo di evasione il soggetto che, pur non ancora raggiunto da un provvedimento giudiziario, sia stato arrestato in flagranza dalla polizia giudiziaria, come pure dalla lettura di altre disposizioni operata dalla suprema Corte, quale, ad esempio, il successivo art. 386 cod. pen., costantemente interpretato nel senso di una sua applicazione anche all'ipotesi di procurata evasione dai domiciliari. — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
+- lanormativa…allo scopo di approfondire la personalità del ristretto, non potendoallo stato formulare alcuna proposta trattamentale né in ordine all’istanza dimisure alternative»).Ha, altresì, rilevato, «in punto di pericolosità sociale», che l’XXXXX risultaindagato per reati di falso nonché deferito, nel gennaio 2020, per minaccia eviolazione dell’art. 387 cod. pen., fatti commessi anch’essi in danno dell’exmoglie, che uno dei figli è pluripregiudicato e recentemente sottoposto a misuracautelare custodiale e che il datore di lavoro del condannato risulta gravato daprecedenti di polizia.Alla luce di ciò, il Tribunale ha ritenuto «prematura» l’istanza voltaall’ottenimento del beneficio di cui all’art. — _Corte di Cassazione — penale, sez. 1, n. 39477/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40442/2026, Corte di Cassazione — penale, sez. 6, n. 40015/2026, Corte di Cassazione — penale, sez. 7, n. 40035/2026, Corte costituzionale, n. 24/2025, Corte di Cassazione — penale, sez. 7, n. 3516/2026, Corte costituzionale, n. 85/2008.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 188/2023.
 
 ## Fonti con versione
@@ -75,12 +76,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 1, n. 40442/2026 (testo integrale) — versione `3a4a31bf3b57d722` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140442S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40015/2026 (testo integrale) — versione `f2148579a427eca5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640015S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 40035/2026 (testo integrale) — versione `9bcf376f0b1c470e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740035O&rows=1&wt=json
 - Corte costituzionale, n. 149/2026 (testo integrale) — versione `cc1:2f482dffeb2a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/149
 - Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
-- Corte costituzionale, n. 24/2025 (testo integrale) — versione `cc1:537f6584f0c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/24
+- Corte di Cassazione — penale, sez. 5, n. 40186/2026 (testo integrale) — versione `0a194cc2f5ffa33a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540186S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 41327/2025 (testo integrale) — versione `43059004e6449382` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025741327O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 39477/2026 (testo integrale) — versione `53b301696ca4dfbc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139477S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|116/1974, pronuncia:Corte di Cassazione — penale|39477/2026, pronuncia:Corte di Cassazione — penale|41327/2025, pronuncia:Corte costituzionale|24/2025, pronuncia:Corte di Cassazione — penale|40015/2026, pronuncia:Corte di Cassazione — penale|40035/2026, pronuncia:Corte di Cassazione — penale|40442/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40186/2026, pronuncia:Corte costituzionale|116/1974

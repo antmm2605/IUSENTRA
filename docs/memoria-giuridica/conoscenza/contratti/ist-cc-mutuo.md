@@ -1,7 +1,7 @@
 # Mutuo
 
-- ID: `ist-cc-mutuo` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-mutuo` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1813 c.c., art. 1814 c.c., art. 1815 c.c., art. 1816 c.c..
 
@@ -52,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Quel che appunto non appare legittimo èche da una deliberazione presa a maggioranza dall’assemblea possaderivare l’obbligo per tutti i condomini di concedere al condominio unfinanziamento versando una determinata somma di danaro, chequest’ultimo è poi tenuto a restituire a norma dell’art. 1813 c.c.5. — _Corte di Cassazione — civile, sez. 2, n. 28134/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 5, che non ne limitasse il significato a quello dell'espressione contenuta nell'art. 1813 cod. civ., ma che lo estendesse ad ogni fattispecie debitoria, tale da diminuire il reddito percepito dal contribuente ed in cui la connessa obbligazione di interessi passivi potesse essere sicuramente dimostrabile attraverso la costituzione della garanzia ipotecaria. — _Corte costituzionale, n. 143/1982_ (passaggio letto nel testo integrale della pronuncia)
 - iderazionein merito all’esatta qualificazione dell’operazione economica sottesa alcontratto di mutuo fondiario del 4 ottobre 2005 che, secondo la purcondivisibile prospettazione della difesa della curatela opposta, avrebberealizzato un “trasferimento solo ideale di denaro che non è mai entrato nelladisponibilità della debitrice, così come impone l’art. 1814 c.c.”, non vi eracomunque la prova agli atti del presente giudizio dell’erogazione delle sommeoggetto del finanziamento; (ii) secondo quanto testualmente previsto negliartt. — _Corte di Cassazione — civile, sez. 1, n. 16343/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ennali esitate nell’accettazione di unfinanziamento ben inferiore a quanto necessario per il ripianamento deidebiti, con successivo fallimento delle società del gruppo su istanza dellestesse Banche) e chiedendo l’accertamento dell'infondatezza delle pretese,con rideterminazione dei saldi di c/c per nullità delle pattuizioni sugliinteressi usurari (art. 1815 c.c.) e delle prassi bancarie illegittime perpratiche abusive. — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il termine direstituzione è stabilito a favore del mutuatario (art. 1816 cod.civ.). — _Corte di Cassazione — penale, sez. 4, n. 39904/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. 5, n. 29057/2026, Corte costituzionale, n. 29/2002, Corte costituzionale, n. 236/2000, Corte di Cassazione — civile, sez. 3, n. 16144/2025, Corte costituzionale, n. 7/2026.
 
 ## Fonti con versione
 - art. 1813 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `7d00528812be93b6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1813
@@ -84,6 +85,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 2, n. 28134/2026 (testo integrale) — versione `7b876f209a3c6f99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228134S&rows=1&wt=json
 - Corte costituzionale, n. 143/1982 (testo integrale) — versione `cc1:4c65e2e1034d` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/143
 - Corte di Cassazione — civile, sez. 1, n. 16343/2026 (testo integrale) — versione `7c21c3fc8d37658f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026116343O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 4, n. 39904/2026 (testo integrale) — versione `0b6eeb80829c173c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439904S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39904/2026

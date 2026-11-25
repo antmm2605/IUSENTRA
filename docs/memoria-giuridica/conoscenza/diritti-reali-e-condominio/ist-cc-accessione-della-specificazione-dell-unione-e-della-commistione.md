@@ -1,6 +1,6 @@
 # Accessione, della specificazione, dell'unione e della commistione
 
-- ID: `ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 934 c.c., art. 935 c.c., art. 936 c.c., art. 937 c.c..
@@ -49,11 +49,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 10577/2023),che nel caso di concessione avente ad oggetto il fabbricato edificato (oedificando) su un’area demaniale, di cui lo stesso costituisca (ocostituirà) accessione (art. 934 c.c.), il concessionario acquista latitolarità di un diritto reale assimilabile, rispettivamente, al diritto disuperficie o alla proprietà superficiaria (art. — _Corte di Cassazione — civile, sez. 5, n. 26655/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6 «Le opere realizzate si intendono acquisite alpatrimonio indisponibile dell'amministrazione comunale ai sensi e per glieffetti di cui all'articolo 832, all'articolo 934 e seguenti del codice civile…».Nello stesso senso, secondo l’art. — _Corte di Cassazione — civile, sez. 5, n. 26660/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La costituzione deldiritto di superficie produce l'effetto di sospendere l'efficacia del principiodell'accessione di all'art. 934 c.c. in base al quale: "Qualunquepiantagione, costruzione od opera già esistente sopra o sotto il suoloappartiene al proprietario". — _Corte di Cassazione — civile, sez. 5, n. 25213/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Diversamente, l'art. 934 del codice civile prevede il principio dell'accessione, in base al quale qualunque piantagione, costruzione od opera esistente sopra o sotto il suolo appartiene al proprietario di questo. — _Corte costituzionale, n. 113/2018_ (passaggio letto nel testo integrale della pronuncia)
 - E non urta contro tale precetto la legislazione sulla caccia allorché, come nel caso in esame, disciplina in quali situazioni e a quali condizioni la selvaggina - che prima della cattura è res nullius, e perciò non forma oggetto di proprietà (art. 934 del Codice civile e art. — _Corte costituzionale, n. 50/1967_ (passaggio letto nel testo integrale della pronuncia)
 - Quanto, poi, alla domanda diindennizzo in misura corrispondente al valore dei materiali e dellamanodopera impiegati nella realizzazione della costruzione, il giudice delmerito ha ritenuto che non sussistessero in concreto i presupposti di cuiall’art. 935 c.c., norma ritenuta applicabile alla fattispecie.3. — _Corte di Cassazione — civile, sez. 2, n. 26044/2026_ (passaggio letto nel testo integrale della pronuncia)
+- – Co n il decreto indicato in epigrafe , il Tribunale di Cuneo ha accolto la domanda di rivendica dei terreni di cui ai mappali 107, 112 e 170, dei quali ha disposto l’immediata restituzione, ed ha dichiarato « acquis ta to per accessione » in favore d i Inerti , ai sensi dell’art. 935 c.c., l’Impianto esistente sui terreni di cui ai mappali 115 e 181, condannando Inerti a corrispondere immediatamente al Fallimento la somma di euro 2.790.000,00 (erroneamente indicata nella parte dispositiva del decreto in euro 2.790,00), pari al valore dell’impianto come quantificato in sede peritale; ha invece respinto «tutte le altre domande di Ine — _Corte di Cassazione — civile, sez. 1, n. 11344/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 26660/2026, Corte di Cassazione — civile, sez. 6, n. 4166/2023, Corte di Cassazione — civile, sez. 2, n. 26044/2026, Corte di Cassazione — civile, sez. 3, n. 23897/2026, Corte di Cassazione — civile, sez. 2, n. 5921/2025, Corte costituzionale, n. 24/2000.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 71/2020.
 
 ## Fonti con versione
@@ -84,11 +85,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 26655/2026 (testo integrale) — versione `240f830215bbf842` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526655O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 26660/2026 (testo integrale) — versione `06b920ece0df0d97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526660O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 25213/2026 (testo integrale) — versione `3652bc8436646ae7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525213O&rows=1&wt=json
 - Corte costituzionale, n. 113/2018 (testo integrale) — versione `cc1:debadc3af3d7` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/113
 - Corte costituzionale, n. 50/1967 (testo integrale) — versione `cc1:6ec418296b92` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/50
 - Corte di Cassazione — civile, sez. 2, n. 26044/2026 (testo integrale) — versione `2e1ea002ea78fa3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226044O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 11344/2024 (testo integrale) — versione `03549d2ef752c85a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024111344S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11344/2024, pronuncia:Corte di Cassazione — civile|26660/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

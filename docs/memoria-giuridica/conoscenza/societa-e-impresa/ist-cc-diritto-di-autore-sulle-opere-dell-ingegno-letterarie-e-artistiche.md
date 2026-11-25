@@ -1,7 +1,7 @@
 # Diritto di autore sulle opere dell'ingegno letterarie e artistiche
 
-- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2575 c.c., art. 2576 c.c., art. 2577 c.c., art. 2578 c.c..
 
@@ -46,11 +46,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ― Col primo motivo si denuncia la v iolazione e falsa applicazione dell’art.2575 c.c. e dell’art. — _Corte di Cassazione — civile, sez. 1, n. 21851/2025_ (passaggio letto nel testo integrale della pronuncia)
-- L’unico motivo del ricorso incidentale denunzia violazione e falsa applicazione dell’art. 2575 c.c. e artt. — _Corte di Cassazione — civile, sez. 1, n. 11065/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Tale opera si distingue da quelle collaterali o ausiliarie per la creatività, ossia per la presenza, nella manifestazione del pensiero -9 - finalizzata all’informazione, di un apporto soggettivo e inventivo, secondo i criteri desumibili anche dall’art. 2575 cod. civ. e dall’art. — _Corte di Cassazione — civile, sez. L, n. 24636/2023_ (passaggio letto nel testo integrale della pronuncia)
 - (nonché 182 e 4) l.a.», né, ai fini della protezione del diritto d’autore, è richiesta, dagli artt.2576 c.c. e 6 l.a., «la consapevolezza di porre in essere un’opera d’arte» ma comunque non era stato dimostrato che l’ideatore «Corradino D’Ascanio fosse privo di tale consapevolezza»; e) respinte le altre censure attinenti alla concorrenza sleale ed alle misure accessorie. — _Corte di Cassazione — civile, sez. 1, n. 33100/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Tanto premesso, le censure concernenti i motivi primo, secondo, terzo, quarto e sesto del ricorso principale si risolvono, sostanzialmente, per come concretamente argomentate, in una critica al complessivo accertamento fattuale operato dal giudice a quo- in piena coerenza con i principi giurisprudenziali in tema di violazione del dovere di cui all’art. 2577 cod. civ. di cui si è già dato conto ai §§ 1.3., 1.3.1. — _Corte di Cassazione — civile, sez. 1, n. 1015/2023_ (passaggio letto nel testo integrale della pronuncia)
 - ed ex art. 2577, 2° comma, c.c., del proprio diritto al nome, tutelato ex art. — _Corte di Cassazione — civile, sez. 3, n. 32926/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -59,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21851/2025, Corte di Cassazione — civile, sez. 1, n. 11065/2025, Corte di Cassazione — civile, sez. 1, n. 1015/2023.
 
 ## Fonti con versione
 - art. 2575 c.c. (Oggetto del diritto) — testo vigente, aggiornamento archivio n.d., versione `e04310614feb3a8a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2575
@@ -78,12 +76,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 21851/2025 (testo integrale) — versione `ae9df955987b2424` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025121851O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 11065/2025 (testo integrale) — versione `c75c39c6c1f8f514` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111065O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 24636/2023 (testo integrale) — versione `5a4c5303dea9c3ed` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023L24636S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 33100/2023 (testo integrale) — versione `2328bb489ad36440` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023133100S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 1015/2023 (testo integrale) — versione `a454f7e767e367a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023101015O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 32926/2022 (testo integrale) — versione `b450c3e24359a67b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022332926O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1015/2023, pronuncia:Corte di Cassazione — civile|11065/2025, pronuncia:Corte di Cassazione — civile|21851/2025, pronuncia:Corte di Cassazione — civile|32926/2022
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32926/2022

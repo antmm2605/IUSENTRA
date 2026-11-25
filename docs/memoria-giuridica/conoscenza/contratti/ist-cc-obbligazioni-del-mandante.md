@@ -1,7 +1,7 @@
 # Obbligazioni del mandante
 
-- ID: `ist-cc-obbligazioni-del-mandante` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-mandante` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1719 c.c., art. 1720 c.c., art. 1721 c.c..
 
@@ -40,10 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Da tanto deriva che la sentenza ha anche violato l'art. 1719 cod. civ., applicato alla fattispecie in mancanza del suo presupposto fondamentale (exart. — _Corte di Cassazione — civile, sez. 2, n. 23763/2025_ (passaggio letto nel testo integrale della pronuncia)
-- e della disciplina del mandatoex art. 1720 c.c., che qualificava l’approvazione del rendiconto comericonoscimento del debito, nonché l’omessa, insufficiente e contraddittoriamotivazione.In particolare, rappresenta che, nel citato bilancio, risultavano le sueanticipazioni, le quali erano state, quindi, riconosciute dai condomini.Con il secondo motivo il ricorrente espone la violazione e falsa ap — _Corte di Cassazione — civile, sez. 2, n. 28452/2026_ (passaggio letto nel testo integrale della pronuncia)
 - oniale del condominio.Inconsistente si rivela l’affermazione secondo cui “dalla documentazionecontabile versata in atti emerge che la precaria situazione finanziaria manon patrimoniale (crediti prossimi all'incasso) del Condominio ha resonecessarie cospicue anticipazioni da parte dell'amministratore, conconseguente applicazione della disciplina ex art. 1720 c.c.”. — _Corte di Cassazione — civile, sez. 2, n. 22815/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In realtà, ad avviso del ricorrente, il mancato esercizio dell’azione ex art. 1721 c.c. nei confronti dell’Ater da parte del consorzio, avrebbe legittimato la consorziata a far valere autonomamente i propri diritti di credito direttamente nei confronti dell’Ater. — _Corte di Cassazione — civile, sez. 1, n. 29441/2025_ (passaggio letto nel testo integrale della pronuncia)
 - civ., con il privilegio di cui all’art. 1721 cod. civ., ossiacon il diritto di soddisfarsi con precedenza (sino a concorrenza dell’importo di euro 81.005,00) sul credito restitutorio dell’importo di euro 87.955,00 nei suoi confronti vantato dalla s.r.l. — _Corte di Cassazione — civile, sez. 1, n. 10247/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -52,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 23763/2025, Corte di Cassazione — civile, sez. 2, n. 28452/2026, Corte di Cassazione — civile, sez. 1, n. 29441/2025.
 
 ## Fonti con versione
 - art. 1719 c.c. (Mezzi necessari per l'esecuzione del mandato) — testo vigente, aggiornamento archivio n.d., versione `b617836791e2a142` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1719
@@ -64,11 +62,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 23763/2025 (testo integrale) — versione `825094a2a029793c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025223763O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28452/2026 (testo integrale) — versione `5de7e3792d1ea8dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228452O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 22815/2026 (testo integrale) — versione `14c2caaa988d1747` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222815O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29441/2025 (testo integrale) — versione `00e3b087e4ef4e03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025129441O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 10247/2025 (testo integrale) — versione `bc7f41d3c011b1a4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025110247O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23763/2025, pronuncia:Corte di Cassazione — civile|28452/2026, pronuncia:Corte di Cassazione — civile|29441/2025

@@ -1,6 +1,6 @@
 # Comunione in generale
 
-- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1100 c.c., art. 1101 c.c., art. 1102 c.c., art. 1103 c.c..
@@ -49,12 +49,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Si sostiene che, in ogni caso, l’azienda agricola diVincenzo Cairelli, dopo il suo decesso, venne gestita nella forma della comunioneereditaria ai sensi dell’art. 1100 c.c., ossia come comunione di godimento ex art.2248 c.c., e la sua formalizzazione fu necessaria onde dotarsi di rilevanzaesterna, al solo fine di poter consentire la presentazione delle domande diN. — _Corte di Cassazione — civile, sez. 3, n. 25731/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1134 c.c., a differenza di quanto previstodall'art. 1100 c.c. nella comunione ordinaria, non insorge in caso ditrascuranza degli altri comunisti, ma presuppone il requisitodell'urgenza, intendendo la legge trattare con rigore la possibilità cheil singolo possa intervenire nell'amministrazione dei beni in proprietà”(Cass. — _Corte di Cassazione — civile, sez. 2, n. 22812/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ei due de cuius divengono della massa e, poiché ibeni intestati ai coeredi formano oggetto di collazione in natura - conle sentenze sono stati assegnati ad altri coeredi -, anche detti benientrano a far parte della comunione ereditaria; il contratto di affitto,quindi, ha ad oggetto beni ereditari, rispetto ai quali vi è concorso deipartecipanti ex art. 1101 c.c.; poiché si tratta del corrispettivomaturato dopo l'apertura della successione, esso costituisce uncredito sorto direttamente, giorno per giorno ex art. — _Corte di Cassazione — civile, sez. 2, n. 24375/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1118 c.c., al principiodi proporzionalità tra proprietà individuali e intero fabbricato, ecomunque nel rispetto dell’art. 1101 c.c., a mente del quale le quotedei partecipanti alla comunione si presumono uguali. — _Corte di Cassazione — civile, sez. 2, n. 20676/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il motivo è infondato.In caso di acquisto pro indiviso di un immobile effettuato da dueconviventi more uxorio per quote uguali in difetto di diversa indicazionenel titolo, stante la presunzione di cui all'art. 1101 c.c., il maggiorapporto fornito dal co-acquirente nella corresponsione del prezzo nonpuò presumersi effettuato in favore dell’altro a titolo di liberalità,avente giustificazione nella mera convivenza, senza che sia fornitadimostrazione, anche mediante presunzioni, purché serie, dell'animusdonandi. — _Corte di Cassazione — civile, sez. 2, n. 20468/2026_ (passaggio letto nel testo integrale della pronuncia)
 - partizione dellespese del condominio secondo le tabelle millesimali elaborate dalperito ed accolse la domanda riconvenzionale proposta da SimoneConti, ritenendo che l’utilizzo della cosa comune (in particolarel’androne del palazzo per accedere al magazzino e ai bagni) da partedi quest’ultimo non esorbitasse l’uso consentito a ciascun comunistadall’art. 1102 cod. civ.3.La Corte d’appello di Roma riformò la sentenza di primo grado,ritenendo che l’attività di ristorazione esercitata dal Contideterminasse un uso esorbitante rispetto a quello consentito dall’art.1102 cod. — _Corte di Cassazione — civile, sez. 2, n. 29455/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a principale e chiedevano, in via riconvenzionale,accertarsi l’intervenuta usucapione della servitù di passaggio dellecondutture oggetto di causa.Si costituivano anche Cinzia Ziliani e Gabriele Verzelletti, resistendoa loro volta alla domanda, eccependo di aver diritto di usare la cortecomune come comproprietari, nei limiti di quanto previsto dall’art.1102 c.c., ed eccependo comunque l’usucapione della servitù dipassaggio delle condutture. Si costituivano anche Giovanni Francesco Baresi, Tommaso MarioBaresi, Luisa Domeneghini, Paola Domeneghini, Marco Domeneghini eresistevano a — _Corte di Cassazione — civile, sez. 2, n. 28901/2026_ (passaggio letto nel testo integrale della pronuncia)
+- allorché si deduca e sidimostri, a superamento di tale presunzione, il dissenso della maggioranza degli altri comproprietari, essendo in tal caso necessario il preventivointervento dell'autorità giudiziaria ai sensi dell'art. 1105 c.c. (Cass., Sez.3, 31/01/2008, n. — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 25731/2026, Corte di Cassazione — civile, sez. 2, n. 20468/2026, Corte di Cassazione — civile, sez. 2, n. 27799/2026, Corte di Cassazione — civile, sez. 3, n. 4523/2026, Corte costituzionale, n. 32/1990, Corte di Cassazione — civile, sez. 2, n. 27796/2026.
 
 ## Fonti con versione
 - art. 1100 c.c. (Norme regolatrici) — testo vigente, aggiornamento archivio n.d., versione `a985c17a0d78764f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1100
@@ -86,12 +87,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 3, n. 25731/2026 (testo integrale) — versione `8111925401007af0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325731O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 22812/2026 (testo integrale) — versione `3f4a5d6d5a02cd30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222812O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 24375/2026 (testo integrale) — versione `8a9972b0f7029e1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224375O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 20676/2026 (testo integrale) — versione `5acd95d2496bc48b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220676O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20468/2026 (testo integrale) — versione `4633bf21c91bbe3b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220468S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29455/2026 (testo integrale) — versione `9969eb438cd8af01` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229455O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 28901/2026 (testo integrale) — versione `cdee5a2f110cb8da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228901O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27796/2026, pronuncia:Corte di Cassazione — civile|28901/2026, pronuncia:Corte di Cassazione — civile|20468/2026, pronuncia:Corte di Cassazione — civile|25731/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|27796/2026

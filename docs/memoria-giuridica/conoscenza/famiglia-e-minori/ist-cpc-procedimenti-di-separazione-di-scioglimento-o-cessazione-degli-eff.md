@@ -1,6 +1,6 @@
 # Procedimenti di separazione, di scioglimento o cessazione degli effetti civili del matrimonio, di scioglimento dell'unione civile e di regolamentazione dell'esercizio della responsabilità genitoriale, nonchè di modifica delle relative condizioni
 
-- ID: `ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.47 c.p.c., art. 473-bis.48 c.p.c., art. 473-bis.49 c.p.c., art. 473-bis.50 c.p.c..
@@ -12,7 +12,7 @@
 - «Devo depositare in causa dichiarazioni dei redditi ed estratti conto.»
 
 ## Presupposti
-- Salvo quanto previsto dall'articolo 473-bis.51, nei procedimenti di cui alla presente sezione, al ricorso e alla comparsa di costituzione e risposta è sempre allegata la documentazione prevista dall'articolo 473-bis.12, terzo comma. 178. — _art. 473-bis.48 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Salvo quanto previsto dall'articolo 473-bis.51, nei procedimenti di cui alla presente sezione, al ricorso e alla comparsa di costituzione e risposta è sempre allegata la documentazione prevista dall'articolo 473-bis.12, terzo comma. — _art. 473-bis.48 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le domande così proposte sono procedibili decorso il termine a tal fine previsto dalla legge, e previo passaggio in giudicato della sentenza che pronuncia la separazione personale. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il giudizio di separazione e quello di scioglimento o cessazione degli effetti civili del matrimonio sono proposti tra le stesse parti davanti a giudici diversi, si applica l'articolo. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se i procedimenti di cui al secondo comma pendono davanti allo stesso giudice, si applica l'articolo 274. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti. 173. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . 178 A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -31,7 +31,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 ## Giudice e rito
 - . 178 Per le domande di separazione personale dei coniugi, scioglimento o cessazione degli effetti civili del matrimonio, scioglimento dell'unione civile e regolamentazione dell'esercizio della responsabilità genitoriale nei confronti dei figli nati fuori dal matrimonio, nonché per quelle di modifica delle relative condizioni, è competente il tribunale individuato ai sensi dell'articolo 473-bis.11, primo comma. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In mancanza di figli minori, è competente il tribunale del luogo di residenza o di domicilio del convenuto. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- In caso di irreperibilità o residenza all'estero del convenuto, è competente il tribunale del luogo di residenza o di domicilio dell'attore o, nel caso in cui questo sia residente all'estero , qualunque tribunale della Repubblica. 178 . Il pubblico ministero può proporre impugnazione avverso la sentenza che definisce il giudizio, limitatamente agli interessi patrimoniali dei figli minori o legalmente incapaci. 178. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di irreperibilità o residenza all'estero del convenuto, è competente il tribunale del luogo di residenza o di domicilio dell'attore o, nel caso in cui questo sia residente all'estero , qualunque tribunale della Repubblica. 178 . Il pubblico ministero può proporre impugnazione avverso la sentenza che definisce il giudizio, limitatamente agli interessi patrimoniali dei figli minori o legalmente incapaci. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La domanda congiunta relativa ai procedimenti di cui all'articolo 473-bis.47 si propone con ricorso al tribunale del luogo di residenza o di domicilio dell'una o dell'altra parte. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

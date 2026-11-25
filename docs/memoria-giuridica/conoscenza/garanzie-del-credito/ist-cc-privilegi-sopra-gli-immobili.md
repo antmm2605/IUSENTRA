@@ -1,6 +1,6 @@
 # Privilegi sopra gli immobili
 
-- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2770 c.c., art. 2772 c.c., art. 2774 c.c., art. 2775 c.c..
@@ -45,12 +45,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 2751-bis, numero 1), del codice civile, e con diritto alla collocazione sussidiaria sul prezzo degli immobili, ex art. 2776 cod. civ., per contrasto con l'art. — _Corte costituzionale, n. 18/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- All’esito del giudizio di rinvio,l’appello degli attuali ricorrenti è risultato invece accoltolimitatamente al riconoscimento dell’anteclasse (art. 2770 c.c.)per il credito di originarie Lire 851.540.Contro la sentenza della corte territoriale gli avv.Giuseppe Sale e Luigi Marcialis hanno presentato ricorso percassazione articolato in due motivi, entrambi riguardanti ladecisione sulle spese di lite.Il fallimento Sardatelecomunicazioni S.p.A. — _Corte di Cassazione — civile, sez. 1, n. 21203/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, 4 e 5 cpc in relazione alla violazione dell’art. 2770 cod.civ., art. — _Corte di Cassazione — civile, sez. 3, n. 19046/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 4), i quali non possono essere esercitati in pregiudizio dei diritti anterior- mente acquisiti dai terzi sui medesimi immobili (ai sensi degli art. 2772, comma 4, e 2774, comma 2, cod. civ.), sicché «l’accoglimento della diversa opinione [cioè, la postergazione dell’ipoteca al privilegio] de- terminerebbe un circolo vizioso, rendendo impossibile stabilire l’ordine delle cause di prelazione in caso di concorso dei privilegi di cui agli artt.2772 e 2774 c.c., con quello di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 19314/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e in quanto sollevata dal rimettente senza il preventivo esame del motivo di appello formulato dalla Amministrazione, il cui eventuale rigetto renderebbe la questione irrilevante; che, quanto al merito, l'Avvocatura rileva che il privilegio di cui alla norma censurata, la quale si limiterebbe a richiamare l'istituto già compiutamente regolato dall'art. 2772 del codice civile, si inserisce nell'ambito delle garanzie apprestate all'interesse pubblico alla certa e rapida riscossione dei tributi, la cui preminenza giustifica la posizione di "vantaggio" attribuita alla Amministrazione nei confronti sia degli altri creditori che dell'eventuale acquirente del bene gravato dal privilegio; che, secondo la medesima difesa, l'ac — _Corte costituzionale, n. 344/2002_ (passaggio letto nel testo integrale della pronuncia)
 - Eguale privilegio speciale è assicurato sugli immobili che abbiano formato oggetto di cessione o ai quali si riferisca il servizio prestato (art. 2772, comma terzo c.c., come modificato dall'art. — _Corte costituzionale, n. 25/1984_ (passaggio letto nel testo integrale della pronuncia)
 - azione al tempo cui si riferiscono i tributi sia, soprattutto, dal punto di vista della localizzazione del bene con il collegare il privilegio agli immobili "situati nel territorio del comune in cui il tributo si riscuote" (articolo 2771 codice civile), o con il preservare parzialmente i diritti dei terzi pur successivi all'insorgenza del tributo (articolo 2772 codice civile), o ancora coordinando tributo e immobile (finanza locale: art. — _Corte costituzionale, n. 51/1982_ (passaggio letto nel testo integrale della pronuncia)
+- gli importi documentati, come destinatialla realizzazione di specifici interventi necessitati dalla gestionedello stabilimento Ilva, nel periodo 1995-2013 (ossia euro77.928.111,00) si riferivano a opere «estranee al sito, impiantostabilimento Ilva e dunque non all’area acquisita».Il credito doveva invece essere ammesso in privilegio, previstodall’art. 2775 c.c. e art. — _Corte di Cassazione — civile, sez. 1, n. 22885/2026_ (passaggio letto nel testo integrale della pronuncia)
+- (ipotecheche erano state iscritte a favore della banca creditrice della società cooperativa venditrice degli immobili), nonché la domanda volta ad ottenere la declaratoria della prevalenza del privilegio ex art. 2775 cod. civ. sulle ipoteche iscritte anteriormente alla trascrizione dei contratti di prenotazione con sottoscrizioni accertate giudizialmente;Riviera Npl s.r.l., rappresentata dal mandatario Special Gardant s.p.a.,ha resistito con controricorso; non hannosvolto difese le altre parti intimate; la trattazione del ricorso è stata fissata in camera di consiglio, — _Corte di Cassazione — civile, sez. 3, n. 30640/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 2645-bis c.c.,essere trascritto, così assicurando ai promissari acquirenti la tutelaprenotativa e, nei limiti di legge, il privilegio speciale previsto dall’art.2775-bis c.c. in caso di mancata esecuzione. — _Corte di Cassazione — civile, sez. 2, n. 24023/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- art. 2776 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 176/2017); il testo va letto con le pronunce della Corte.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21203/2026, Corte di Cassazione — civile, sez. 3, n. 19046/2026, Corte costituzionale, n. 344/2002, Corte di Cassazione — civile, sez. 1, n. 24585/2026, Corte costituzionale, n. 176/2017.
 
 ## Fonti con versione
 - art. 2770 c.c. (Crediti per atti conservativi o di espropriazione) — testo vigente, aggiornamento archivio n.d., versione `83519bd7a9982729` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2770
@@ -75,12 +77,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 29298/2026 (testo integrale) — versione `7c1f8951efaa5792` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529298O&rows=1&wt=json
 - Corte costituzionale, n. 18/2023 (testo integrale) — versione `cc1:7d3dbeeb8c5b` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/18
-- Corte di Cassazione — civile, sez. 1, n. 21203/2026 (testo integrale) — versione `d4476ce939fc34b9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121203O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 19046/2026 (testo integrale) — versione `fd115e58d76c2154` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319046O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 19314/2024 (testo integrale) — versione `c66fa06376d515e3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024319314I&rows=1&wt=json
-- Corte costituzionale, n. 344/2002 (testo integrale) — versione `cc1:dc90856c4575` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/344
 - Corte costituzionale, n. 25/1984 (testo integrale) — versione `cc1:0925b7c0e8ba` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/25
 - Corte costituzionale, n. 51/1982 (testo integrale) — versione `cc1:d098a1511be7` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/51
+- Corte di Cassazione — civile, sez. 1, n. 22885/2026 (testo integrale) — versione `af06105d7f17e1aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122885O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 30640/2024 (testo integrale) — versione `066662cd880ca7eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024330640O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 24023/2026 (testo integrale) — versione `045a122c718acbbf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224023O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22885/2026, pronuncia:Corte di Cassazione — civile|30640/2024, pronuncia:Corte costituzionale|344/2002, pronuncia:Corte di Cassazione — civile|19046/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24023/2026, pronuncia:Corte di Cassazione — civile|21203/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

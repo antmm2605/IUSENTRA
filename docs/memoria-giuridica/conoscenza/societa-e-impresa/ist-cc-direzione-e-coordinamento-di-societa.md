@@ -1,6 +1,6 @@
 # Direzione e coordinamento di società
 
-- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2497 c.c., art. 2497-bis c.c., art. 2497-ter c.c., art. 2497-quater c.c..
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Rimedi e forme
 - Il socio ed il creditore sociale possono agire contro la società o l'ente che esercita l'attività di direzione e coordinamento, solo se non sono stati soddisfatti dalla società soggetta alla attività di direzione e coordinamento. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nel caso di fallimento, liquidazione coatta amministrativa e amministrazione straordinaria di società soggetta ad altrui direzione e coordinamento, l'azione spettante ai creditori di questa è esercitata dal curatore o dal commissario liquidatore o dal commissario straordinario. 306. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso di fallimento, liquidazione coatta amministrativa e amministrazione straordinaria di società soggetta ad altrui direzione e coordinamento, l'azione spettante ai creditori di questa è esercitata dal curatore o dal commissario liquidatore o dal commissario straordinario. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il socio di società soggetta ad attività di direzione e coordinamento può recedere: a) quando la società o l'ente che esercita attività di direzione e coordinamento ha deliberato una trasformazione che implica il mutamento del suo scopo sociale, ovvero ha deliberato una modifica del suo oggetto sociale consentendo l'esercizio di attività che alterino in modo sensibile e diretto le condizioni economiche e patrimoniali della società soggetta ad attività di direzione e coordinamento; b) quando a favore del socio sia stata pronunciata, con decisione esecutiva, condanna di chi esercita attività di direzione e coordinamento ai sensi dell'articolo 2497; in tal caso il diritto di recesso può essere esercitato soltanto per l'intera partecipazione del socio; c) all'inizio ed alla cessazione dell'attività di direzione e coordinamento, quando non si tratta di una società con azioni quotate in mercat — _art. 2497-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -46,11 +46,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Invero, era mancataqualsiasi analisi di loro solvibilità; le società predette erano già in difficoltà; ifinanziamenti non avevano rispettato i principi di corretta gestione societariaex art. 2497 cod. civ. ed avevano determinato un grave depauperamentopatrimoniale. — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 76.603,07.A fondamento della domanda dedussero che il MEF, quale azionistapubblico di maggioranza, li aveva indotti ad acquistare o conservare leazioni mediante reiterate rassicurazioni circa il salvataggio, il rilancio e lacontinuità aziendale di Alitalia.In via subordinata, chiesero la condanna del Ministero convenuto alrisarcimento dei danni ex art. 2497 c.c. per abusiva attività di direzione ecoordinamento.Infine, domandarono la condanna del Ministero al ristoro del danno nonpatrimoniale per lesione del diritto al risparmio tutelato dall'art. — _Corte di Cassazione — civile, sez. 3, n. 28140/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.— Nel corso di un giudizio per l'accertamento dell'esistenza di un rapporto di lavoro subordinato tra il ricorrente e la società convenuta (e dell'illegittimità dell'atto di recesso dal rapporto da parte di quest'ultima), in cui era stata contestualmente proposta anche un'azione di responsabilità ai sensi dell'art. 2497 del codice civile (avverso altra società), il Tribunale di Padova, in funzione di giudice del lavoro, ha sollevato, con ordinanza del 7 luglio 2006, questione di legittimità costituzionale, in riferimento agli artt. — _Corte costituzionale, n. 71/2008_ (passaggio letto nel testo integrale della pronuncia)
 - Per garantire la trasparenza del fenomeno, l’art. 2497-bis c.c.impone poi precisi obblighi di pubblicità e informazione. — _Corte di Cassazione — civile, sez. 5, n. 9906/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Per garantire la trasparenza del fenomeno, l’art. 2497-bis c.c. imponepoi precisi obblighi di pubblicità e informazione. — _Corte di Cassazione — civile, sez. 5, n. 9907/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2479 ter e dell’art. 2497 ter c.c. , in rela zione all’art. — _Corte di Cassazione — civile, sez. 1, n. 6922/2025_ (passaggio letto nel testo integrale della pronuncia)
+- cui effettiva erogazione era stata data prova a mezzo della quietanza allegata al contratto di finanziamento; (f) il Consiglio di Amministrazione di Ittierre spa, in ordine al rilascio delle garanzie nell’interesse della controllante e della consociata, aveva approvato il rilascio delle stesse, in forza dispecifiche motivazioni, rese ai sensi dell’art. 2497 ter c.c., secondo cui l’operazione di finanziamento costituiva un presupposto essenziale per la fisiologica prosecuzione dell’attività del Gruppo di cui anche Ittierre faceva parte, con la conseguenza che essa stessa aveva un interesse indiscutibile a che la controllante ed il Gruppo di appartenenza avessero una solida e serena struttura finanziaria econ l — _Corte di Cassazione — civile, sez. 1, n. 2256/2024_ (passaggio letto nel testo integrale della pronuncia)
+- opera rinvio alle disposizioni dettate in tema di recesso per le società soggette all’attività di direzione e coordinamento, ossia all’art. 2497-quater c.c., che attribuisce la facoltà di recesso al socio della società eterodiretta in talune evenienze (società capogruppo che si trasformi mutando lo scopo sociale, modifica dell’oggetto sociale alterando in modo sensibile e diretto le condizioni economiche e patrimoniali della eterodiretta; disposta condanna giudiziale ex art. — _Corte di Cassazione — civile, sez. 1, n. 2629/2024_ (passaggio letto nel testo integrale della pronuncia)
+- civ., dettata nell'ambito della disciplinarelativa alle società a responsabilità limitata, ma applicabile a qualunque tipo disocietà, a norma dell'art. 2497-quinquies cod. civ., un finanziamento effettuatodal socio in presenza di un eccessivo squilibro finanziario della società in quanto,indipendentemente dalla forma giuridica rivestita, lo stesso va equiparato ad unconferimento destinato al capitale sociale, la cui restituzione va postergata rispettoal pagamento degli altri creditori (Sez. — _Corte di Cassazione — penale, sez. 5, n. 38161/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte costituzionale, n. 71/2008, Corte di Cassazione — civile, sez. 1, n. 6922/2025, Corte di Cassazione — civile, sez. 1, n. 21628/2026.
 
 ## Fonti con versione
 - art. 2497 c.c. (Responsabilità) — testo vigente, aggiornamento archivio n.d., versione `2db8a4fc24824584` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2497
@@ -76,11 +77,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28140/2026 (testo integrale) — versione `76c4c4a567c13b96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328140O&rows=1&wt=json
-- Corte costituzionale, n. 71/2008 (testo integrale) — versione `cc1:234ead734791` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/71
 - Corte di Cassazione — civile, sez. 5, n. 9906/2026 (testo integrale) — versione `482a4bb3c2c02243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509906S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 9907/2026 (testo integrale) — versione `9ad44d6f754272bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509907S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 6922/2025 (testo integrale) — versione `d73cc20fbf5e4b2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025106922O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 2256/2024 (testo integrale) — versione `fec13aa7df42a3de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024102256O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 2629/2024 (testo integrale) — versione `794944a316c5c21f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024102629S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 38161/2026 (testo integrale) — versione `d7e9315db97b1930` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538161S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2256/2024, pronuncia:Corte di Cassazione — civile|6922/2025
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2629/2024, pronuncia:Corte di Cassazione — penale|38161/2026, pronuncia:Corte costituzionale|71/2008, pronuncia:Corte di Cassazione — civile|28140/2026

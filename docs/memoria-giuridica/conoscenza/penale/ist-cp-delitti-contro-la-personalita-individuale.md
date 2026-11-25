@@ -1,6 +1,6 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..
@@ -48,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero), o di cui all'art. 600 cod. pen. e segg., ed animali, con riferimento alla normativa di tutela di particolari specie), nonché a condotte lato sensu negoziali ed intrinsecamente illecite (usura, corruzione), ma comunque evitando che essa si confonda con la mera nozione di delitto [...] da cui sia derivato una qualche forma di provento» (Cass., n. — _Corte costituzionale, n. 24/2019_ (passaggio letto nel testo integrale della pronuncia)
 - pen., alla pena di giustizia, assolvendola dall'imputazione ex art. 600 cod. pen. per non aver commesso il fatto. — _Corte costituzionale, n. 185/2015_ (passaggio letto nel testo integrale della pronuncia)
 - pen.); mentre per la riduzione in schiavitù – che implica la privazione globale degli attributi della personalità, con totale asservimento e mercificazione della persona – la pena è della reclusione da otto a venti anni (art. 600 cod. pen.); che con riguardo, poi, a fattispecie criminose che presenterebbero elementi tipici più prossimi ed in parte sovrapponibili a quelli del delitto di cui all'art. — _Corte costituzionale, n. 163/2007_ (passaggio letto nel testo integrale della pronuncia)
-- dovendosi derubricare i fatti nella fattispecie di cui all'articolo 3 della legge n.75 del 1958 e di cui all’art. 600-bis cod. pen., temi che la sentenza impugnata non havagliato.5.Con atto a firma del difensore di fiducia, avv. — _Corte di Cassazione — penale, sez. 1, n. 19036/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen.), per il reato ex art. 600-bis cod. pen. per avere favorivo ed organizzato l'attività di meretricio della mi n or ~ N.E. — _Corte di Cassazione — penale, sez. 3, n. 13312/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 603 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 96/1981); il testo va letto con le pronunce della Corte.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 19036/2026, Corte costituzionale, n. 185/2015, Corte costituzionale, n. 265/2010.
 
 ## Fonti con versione
 - art. 600 c.p. (Riduzione o mantenimento in schiavitù o in servitù) — testo vigente, aggiornamento archivio n.d., versione `69e5eaa420a8726f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art600
@@ -88,7 +90,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 24/2019 (testo integrale) — versione `cc1:73e56983a932` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/24
 - Corte costituzionale, n. 185/2015 (testo integrale) — versione `cc1:604c763e3828` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/185
 - Corte costituzionale, n. 163/2007 (testo integrale) — versione `cc1:8b98a22eca1a` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/163
-- Corte di Cassazione — penale, sez. 1, n. 19036/2026 (testo integrale) — versione `dd66d2b089f1ac2c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026119036S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 13312/2023 (testo integrale) — versione `be76523bed19f9ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023313312S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|13312/2023, pronuncia:Corte di Cassazione — penale|19036/2026
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

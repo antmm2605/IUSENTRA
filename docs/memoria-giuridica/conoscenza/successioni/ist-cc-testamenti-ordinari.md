@@ -1,6 +1,6 @@
 # Testamenti ordinari
 
-- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 601 c.c., art. 602 c.c., art. 603 c.c., art. 604 c.c..
@@ -45,12 +45,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- di Napoli ha disposto la rinnovazione della c.t.u.,chiedendo all’ausiliario all’uopo designato di «prendere in considerazione,quale scrittura di comparazione, ai fini della verifica dell'autenticità dellascrittura con cui risultano redatte le disposizioni testamentarie edell'autenticità della sottoscrizione dell'impugnato testamento, ai sensidell'art. 602 c.c., oltre che la scrittura “promessa di futura vendita dialloggio gestione Ina Casa” (all. — _Corte di Cassazione — civile, sez. 2, n. 20524/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 581 c.c.Il Tribunale rilevava, sulla base delle risultanze della C.T.U.grafologica, che la scheda testamentaria recava una firma autografaapposta all’interno del corpo del testo (rigo 21), e non in calce alledisposizioni, in violazione dell’art. 602 c.c., mentre risultava nonautografa la sottoscrizione finale. — _Corte di Cassazione — civile, sez. 2, n. 12981/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo contesta violazione e falsa applicazione degli artt.602 c.c. e 112 c.p.c., in relazione al n. — _Corte di Cassazione — civile, sez. 2, n. 12793/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ha quindi operato un parallelismo con l’art. 603 c.c., osservando che la norma non dice come l’indicazione del luogo debba essere fatta; ha osservato ancora che l’indicazione è stabilita dalla legge notarile, che, nella formazione degli atti pubblici, richiede che sia indicato non solo il Comune, ma anche il locus loci. — _Corte di Cassazione — civile, sez. 2, n. 9763/2025_ (passaggio letto nel testo integrale della pronuncia)
-- bblico del 21-11-2007 pubblicato in data 8-1-2008, con il quale Maria Celeste Ruscio aveva lasciato i suoi beni alle convenute, revocando precedente testamento di data 24-1-2002 con il quale aveva istituito unico erede l’attore; ha dedotto che la testatrice era incapace di intendere e di volere e il testamento non era conforme alle previsioni dell’art. 603 cod. civ. Si sono costituite le convenute Regina Pecchia e Anna Maria Castrechini, chiedendo il rigetto delle domande e in via riconvenzionale la convenuta Pecchia la condanna dell’attore alla restituzione della somma di Euro 22.000,00, in quanto denaro della testatrice di cui l’attore si era indebitamente appropriato. — _Corte di Cassazione — civile, sez. 2, n. 27585/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 7.4.2000 n.4344), in base all'art.603 cod. civ. richiede normalmente la presenza solo di due testimoni, ma secondo l'ultimo comma addirittura di quattro testimoni solo quando il non vedente sia anche muto, sordo, o sordomuto, il testamento olografo del non vedente è regolato dalla L. — _Corte di Cassazione — civile, sez. 2, n. 1431/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Ed allora, se resta controvertibile, agli effetti civili, la natura giuridica del testamento - ovvero se trattasi di testamento segreto ex art. 604 cod. civ., in presenza dei requisiti formali richiesti dalla legge - certo è che, secondo l'incensurabile incedere argomentativo dell'ordinanza impugnata, trattasi di atto di ultima volontà che risulta formato sin dal 2007, sottoscritto alla presenza del notaio dal testatore e dal notaio conservato in plico sigillato agli atti, sino alla pubblicazione attes — _Corte di Cassazione — penale, sez. 5, n. 38220/2022_ (passaggio letto nel testo integrale della pronuncia)
+- e non l’impugnazione ai sensi dell’art. 606 c.c. La Corte d’Appello, con sentenza del 2018, rigettò l’appello, ritenendo che non fosse necessaria l’impugnazione del testamento con querela di falso ma il disconoscimento ex art. — _Corte di Cassazione — civile, sez. 2, n. 24375/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Unica ipotesi in cui è riconosciuta in giurisprudenza la validità del testamento nel caso in cui il testatore si sia fatto guidare la mano riguarda l’ipotesi in cui abbia vergato la data della scheda con maggiore chiarezza ovvero un elemento la cui mancanza comporta solo l'annullabilità e non la nullità del testamento ex art. 606, commi 1 e 2, c.c.(v. — _Corte di Cassazione — civile, sez. 2, n. 9319/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20524/2026, Corte di Cassazione — civile, sez. 2, n. 12793/2026, Corte di Cassazione — civile, sez. 2, n. 27585/2024, Corte costituzionale, n. 46/1973.
 
 ## Fonti con versione
 - art. 601 c.c. (Forme) — testo vigente, aggiornamento archivio n.d., versione `d8c57cac816a2e36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art601
@@ -73,12 +74,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 20524/2026 (testo integrale) — versione `128bf48887d969af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220524O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 12981/2026 (testo integrale) — versione `f47d8159a57fa2da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212981O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12793/2026 (testo integrale) — versione `1b768e819d84bf81` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212793O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 9763/2025 (testo integrale) — versione `2cd03239ed624fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209763S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27585/2024 (testo integrale) — versione `06d01fd2a89f378f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024227585O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 1431/2024 (testo integrale) — versione `a68d78211a21eccc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201431O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 38220/2022 (testo integrale) — versione `83159e76c60c5cb5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2022538220S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 24375/2025 (testo integrale) — versione `43eb61f15cb52768` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025224375O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 9319/2025 (testo integrale) — versione `542eb564b37379ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209319O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24375/2025, pronuncia:Corte di Cassazione — penale|38220/2022, pronuncia:Corte di Cassazione — civile|12793/2026, pronuncia:Corte di Cassazione — civile|27585/2024
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|20524/2026

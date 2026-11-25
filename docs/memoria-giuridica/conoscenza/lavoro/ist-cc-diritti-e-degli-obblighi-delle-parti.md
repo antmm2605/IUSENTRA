@@ -1,6 +1,6 @@
 # Diritti e degli obblighi delle parti
 
-- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2099 c.c., art. 2100 c.c., art. 2101 c.c., art. 2102 c.c..
@@ -47,12 +47,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- il secondo motivo denuncia: “Violazione art.36 dellaCostituzione e art. 2099 c.c. in relazione all’art. — _Corte di Cassazione — civile, sez. L, n. 25179/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 36 Cost., secondo cui il giudice valuta la conformità della retribuzione ai parametri del medesimo articolo, facendo riferimento ai CCNL applicabili alla categoria di appartenenza oppure ad una categoria affine, per poi determinare la retribuzione secondo equità, ai sensi dell'art. 2099 del codice civile (fra le tante, Corte di cassazione, sezione lavoro, sentenza 1° febbraio 2006, n. — _Corte costituzionale, n. 51/2015_ (passaggio letto nel testo integrale della pronuncia)
 - 36 della Costituzione, è l'art. 2099 del codice civile, per cui quando, come nella specie, l'apprezzamento e la valutazione della conformità dei minimi retributivi al precetto costituzionale sono già stati effettuati dal legislatore, sia pure mediante decreti delegati, il potere discrezionale-equitativo, conferito al giudice dall'art. — _Corte costituzionale, n. 156/1971_ (passaggio letto nel testo integrale della pronuncia)
 - 30 del contratto collettivo suddetto; che per una persona non iscritta alla associazione dei datori di lavoro che stipulò con la categoria dei lavoratori il contratto collettivo, il ritardo nel pagamento o il mancato pagamento della retribuzione sembra costituire inadempimento di una obbligazione civile prevista dall'art. 2099 del Codice civile, piuttosto che violazione dei minimi inderogabili del trattamento economico pattuito con i suoi dipendenti; che il prestatore di lavoro può far valere il suo diritto alla retribuzione citando in giudizio l'obbligato davanti al competente giudice civile; che, pertanto, il termine entro il quale deve essere soddisfatta l'obbligazione non sembra corr — _Corte costituzionale, n. 54/1967_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo di ricorso denuncia la violazione degli dell’art.2103 c.c. in relazione all’art. — _Corte di Cassazione — civile, sez. L, n. 29439/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Secondo questo orientamento, l’inquadramento superiore ex art.2103 c.c. può concepirsi solo: a) quando i rapporti di lavoro si sianoinstaurati con aziende che hanno una loro autonoma soggettività, con unaorganizzazione distinta, separata dalla struttura pubblicistica e dotata diautonomia non solo contabile ma anche gestionale, finanziaria epatrimoniale, come ad esempio, per gli operai irriguo-forestali, l’ARIF,all’ind — _Corte di Cassazione — civile, sez. L, n. 29100/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo questo orientamento,l’inquadramento superiore ex art. 2103 c.c. può concepirsisolo: a) quando i rapporti di lavoro si siano instaurati conaziende che hanno una loro autonoma soggettività, con unaorganizzazione distinta, separata dalla strutturapubblicistica e dotata di autonomia non solo contabile maanche gestionale, finanziaria e patrimoniale, come adesempio, per gli operai irriguo-forestali, l’ARIF, all’indo — _Corte di Cassazione — civile, sez. L, n. 29099/2026_ (passaggio letto nel testo integrale della pronuncia)
+- del 2010, che prevede appunto il regime della perdita di efficacia dell'impugnazione stragiudiziale comunicata dal lavoratore ai sensi del primo comma della stessa norma, applicabile a una serie di atti datoriali e negoziali riguardanti il rapporto di lavoro, tra cui proprio il trasferimento comunicato dal datore di lavoro e adottato ai sensi dell'art. 2103 del codice civile, come atto unilaterale di gestione del rapporto, condizionato alla sussistenza di «comprovate ragioni tecniche, organizzative e produttive». — _Corte costituzionale, n. 212/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - riquadro 2), cui si applicano i criteri per l’organizzazione del lavoro previsti dall’art. 2100 c.c., impegnati all’interno di un processo produttivo in serie, “ contraddistinto da un ritmo determinato da misurazione di tempi di produzione con mansioni organizzate in sequenza di postazioni, che svolgono attività caratterizzate dalla ripetizione costante dello stesso ciclo lavorativo 3 su parti staccate di un prodotto finale, che si spo stano a fl — _INPS, nota operativa n. 43 del 28/12/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -68,6 +68,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 25179/2026, Corte di Cassazione — civile, sez. L, n. 29439/2026, Corte costituzionale, n. 133/2023, Corte costituzionale, n. 188/2020, Corte di Cassazione — civile, sez. L, n. 29435/2026, Corte costituzionale, n. 259/2006.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 13704/2026.
 
 ## Fonti con versione
@@ -87,12 +88,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2112 c.c. (Mantenimento dei diritti dei lavoratori in caso di trasferimento d'azienda) — testo vigente, aggiornamento archivio n.d., versione `12f9a3f77d327c06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2112
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — civile, sez. L, n. 25179/2026 (testo integrale) — versione `910a55fb6a0003d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25179S&rows=1&wt=json
 - Corte costituzionale, n. 51/2015 (testo integrale) — versione `cc1:b53888e306c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/51
 - Corte costituzionale, n. 156/1971 (testo integrale) — versione `cc1:3d6367676494` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/156
 - Corte costituzionale, n. 54/1967 (testo integrale) — versione `cc1:a6fbf9a80a18` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/54
-- Corte di Cassazione — civile, sez. L, n. 29439/2026 (testo integrale) — versione `efaed7481b58a45a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29439O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29100/2026 (testo integrale) — versione `87579ed825c2d500` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29100O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 29099/2026 (testo integrale) — versione `faf603828c3dc83c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29099O&rows=1&wt=json
+- Corte costituzionale, n. 212/2020 (testo integrale) — versione `cc1:646cd827e06c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/212
 - INPS, nota operativa n. 43 del 28/12/2011 (documento di prassi) — versione `13872a8b9f0dbaee` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.12.nota-operativa-numero-43-del-28-12-2011_13454.html
 - INPS, messaggio n. 16762 del 25/08/2011 (documento di prassi) — versione `1e5f33fc0d21c527` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.08.messaggio-numero-16762-del-25-08-2011_9279.html
 - Agenzia delle Entrate, circolare n. 28/E del 15/06/2016 (documento di prassi) — versione `457aba1ba0d6a2e7` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/giugno-2016
@@ -102,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|25179/2026, pronuncia:Corte di Cassazione — civile|29439/2026

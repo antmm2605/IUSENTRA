@@ -1,7 +1,7 @@
 # Società in nome collettivo
 
-- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2291 c.c., art. 2292 c.c., art. 2293 c.c., art. 2294 c.c..
 
@@ -55,8 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - le 3279/2026 società e gli attuali soci illimitatamente responsabili nonché in capo allaTerebinti stessa”, sostenendo che “nessuna rilevanza per l’opposta hanno irapporti tra condebitori, rilevando unicamente il fatto che per Enel Energiaspa tutti gli opponenti erano debitori in solido del debito contratto ai sensidell’art. 2291c.c.”.Adriana Terebinti ricorre in cassazione, avverso la suddetta sentenzad’appello, affidandosi a due motivi. — _Corte di Cassazione — civile, sez. 1, n. 27889/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2054 del codice civile; che siffatte considerazioni valgono parimenti con riguardo alla posizione del socio illimitatamente responsabile di una società priva di personalità giuridica; che infatti tale socio - a stregua del sistema d'imputazione congiunta (diretta e solidale, sebbene sussidiaria) delle obbligazioni sociali previsto dall'art. 2291 del codice civile - non si trova nella situazione di alterità rispetto all'ente assicurato, necessaria per fargli assumere la veste di soggetto terzo, cioè di estraneo al rapporto assicurativo, stante appunto la sostanziale coincidenza tra la posizione di danneggiante e quella di danneggiato; che dunque - esclusa anche con riguardo alla presente fattispecie qualsia — _Corte costituzionale, n. 125/1998_ (passaggio letto nel testo integrale della pronuncia)
 - civ., dettato in tema di società semplice,ma sicuramente applicabile anche alla società in nome collettivo in forzadel rinvio operato dall'art. 2293 cod. civ.Tale norma stabilisce, infatti, che, in caso di scioglimento del rapportosociale relativamente a un socio (ad esempio per morte, per recesso o peresclusione) “questo o i suoi eredi sono responsabili verso i terzi per leobbligazioni sociali fino al giorno in cui si verifica lo scioglimento”, conl’ovvia conseguenza che, invece, viene meno la responsa — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- come richiamatodagli artt. 2293 c.c. e 2315 c.c., nonché dell’art. — _Corte di Cassazione — civile, sez. 1, n. 27997/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare, alle società in nome collettivo trova applicazione - in virtù dell'art. 2293 cod. civ., che riferisce a tali enti anche le norme previste per le società semplici - l'art. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Quanto ai fatti concernenti la gestione della società o che si traducono nella manomissione del patrimonio sociale e a quelli che integrano il reato di bancarotta impropria, il singolo socio può esserne chiamato a rispondere solo qualora abbia assunto formalmente, ai sensi dell'art. 2295 c.c., o di fatto l'amministrazione della società ovvero qualora sia concorso nella consumazione del reato con colui che ricopre le suddette qualifiche gestorie. — _Corte di Cassazione — penale, sez. 5, n. 31690/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte costituzionale, n. 86/2025.
 
 ## Fonti con versione
 - art. 2291 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `4f9341191f3206a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2291
@@ -97,8 +97,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 27889/2026 (testo integrale) — versione `98a379849b9ac5a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127889O&rows=1&wt=json
 - Corte costituzionale, n. 125/1998 (testo integrale) — versione `cc1:09516b9fab71` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/125
 - Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27997/2026 (testo integrale) — versione `db44e35494be34eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127997O&rows=1&wt=json
-- Corte costituzionale, n. 86/2025 (testo integrale) — versione `cc1:0a2114f049a6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/86
+- Corte di Cassazione — penale, sez. 5, n. 31690/2024 (testo integrale) — versione `5f65227343ddf2a0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024531690S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|31690/2024, pronuncia:Corte costituzionale|86/2025, pronuncia:Corte di Cassazione — civile|27997/2026

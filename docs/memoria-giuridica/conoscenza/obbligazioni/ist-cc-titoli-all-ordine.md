@@ -1,7 +1,7 @@
 # Titoli all'ordine
 
-- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2008 c.c., art. 2009 c.c., art. 2010 c.c., art. 2011 c.c..
 
@@ -46,9 +46,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 2003,comma 1, c.c.per i titoli al portatore, dell’art. 2011 c.c. per i titoli all ’ ordine, come per l’appunto l’assegno, e degli artt. — _Corte di Cassazione — civile, sez. 3, n. 20710/2025_ (passaggio letto nel testo integrale della pronuncia)
-- eva dal 2010, come ritenuto dal Ministero; secondo il ricorrente era contraddittorio l’essersi riconosciuto che l’anzianità del ricorrente decorreva dal 1989, ma poi essersi basata la decisione su una decorrenza della fascia economica per la progressione in esameche risaliva solo d al 2010; nel motivo si sostiene infine che sarebbe stato violato l’art. 2012 c.c. (rectius, 2112), come richiamato dall’art. — _Corte di Cassazione — civile, sez. L, n. 17726/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Con il sesto motivo, la ricorrente denuncia la violazione dell’art. 2013 cod.civ. e dell’art. — _Corte di Cassazione — civile, sez. L, n. 24668/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 50, comma 3, delCCNL 5 dicembre 1996 Dirigenza area III e dell’art. 2013 c.c., per avere laCorte d’appello mancato di riscontrare che a fronte del pacifico svolgimentoda parte sua delle funzioni di direzione dell’ufficio di fascia 2 gli sarebbespettato lo stesso trattamento economico erogato in favore degli altridirigenti collocati alla direzione di uffici della medesima fascia.4.1. — _Corte di Cassazione — civile, sez. L, n. 22644/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 17726/2025, Corte di Cassazione — civile, sez. L, n. 24668/2026, Corte di Cassazione — civile, sez. L, n. 22644/2026.
 
 ## Fonti con versione
 - art. 2008 c.c. (Legittimazione del possessore) — testo vigente, aggiornamento archivio n.d., versione `ef2091a90ceb3020` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2008
@@ -72,9 +70,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2019 c.c. (Effetti dell'ammortamento) — testo vigente, aggiornamento archivio n.d., versione `c93857eb26701abf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2019
 - art. 2020 c.c. (Leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `554b123091d1184e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2020
 - Corte di Cassazione — civile, sez. 3, n. 20710/2025 (testo integrale) — versione `53b73c0baece4b2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320710O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 17726/2025 (testo integrale) — versione `5b5098af1b322a3c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L17726O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 24668/2026 (testo integrale) — versione `11bda8750e9e8fa9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24668O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 22644/2026 (testo integrale) — versione `42ec28b7df5c079b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L22644S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17726/2025, pronuncia:Corte di Cassazione — civile|22644/2026, pronuncia:Corte di Cassazione — civile|24668/2026

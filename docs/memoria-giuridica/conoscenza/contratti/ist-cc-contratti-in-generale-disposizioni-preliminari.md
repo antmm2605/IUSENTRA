@@ -1,7 +1,7 @@
 # Contratti in generale: disposizioni preliminari
 
-- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1321 c.c., art. 1322 c.c., art. 1323 c.c., art. 1324 c.c..
 
@@ -42,12 +42,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Il motivo è inammissibile.Ai sensi dell'art. 1324 c.c., le disposizioni dettate in materia diinterpretazione del contratto si applicano, in quanto compatibili, anche agli2023).Secondo il consolidato orientamento di questa Corte, l'interpretazionedegli atti negoziali e delle dichiarazioni unilaterali costituisce attivitàriservata al giudice di merito e può essere censurata in sede di legittimitàNumero — _Corte di Cassazione — civile, sez. 3, n. 25899/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 117 TUB e degli artt.1321 c.c., 1418 c.c. — _Corte di Cassazione — civile, sez. 1, n. 26300/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si deduce la violazione o falsaapplicazione di norme di diritto, in relazione all’art. 1321 c.c., ed all'art. — _Corte di Cassazione — civile, sez. 1, n. 26102/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo è rubricato come segue: violazione di legge, ovveroviolazione dell’articolo 1321 c.c., illogicità della motivazione.La ricorrente, in particolare, lamenta che il Tribunale, ritenendo che lostudio di fattibilità costituisse elemento essenziale – non già ex art. — _Corte di Cassazione — civile, sez. 2, n. 25696/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il secondo motivo la ricorrente deduce la violazione e falsaapplicazione dell’art. 1322 c.c., per avere la Corte d’appello dispostouna condanna che, modificando le condizioni previste nei contrattipreliminari, non contempla il pagamento del residuo prezzo. — _Corte di Cassazione — civile, sez. 2, n. 29297/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 58, concernente la disciplina degli intermediari), anche ai sensi dell'art. 1322 del codice civile, e altresì per la mancata verifica dell'adeguatezza di dette operazioni, nonché per ottenere la condanna di Intesa Sanpaolo spa al risarcimento dei danni. — _Corte costituzionale, n. 225/2022_ (passaggio letto nel testo integrale della pronuncia)
 - Da ciò discenderebbe l'«ormai consolidato principio della "indisponibilità della qualificazione contrattuale ai fini fiscali"», per effetto del quale, pur nel rispetto della libertà contrattuale dei privati (art. 1322 del codice civile), l'attuazione del canone della capacità contributiva non potrebbe che «prescindere da qualsivoglia dichiarazione negoziale, richiedendo esclusivamente la misurazione del reale movimento di ricchezza». — _Corte costituzionale, n. 39/2021_ (passaggio letto nel testo integrale della pronuncia)
+- Infine, l'interveniente rileva che nella specie si tratterebbe pacificamente di un ente pubblico economico, che assumerebbe il personale secondo le regole del diritto privato, secondo quanto stabilito da una costante giurisprudenza, sicché l'imposizione legislativa di altro personale invaderebbe l'autonomia contrattuale ai sensi dell'art. 1322 del codice civile dei soggetti, che operano secondo il diritto privato nell'ambito dei rapporti col personale degli enti economici. — _Corte costituzionale, n. 202/2014_ (passaggio letto nel testo integrale della pronuncia)
+- Tale contratto è soggetto alla disciplina7 di 9 dettata, oltre che dai patti negoziali, dalle norme generali contenute neltitolo II del libro IV del codice civile (art. 1323 c.c.), nonché, per quantonon previsto dal titolo, dalle norme sulla locazione, tra cui quelle dettatedagli artt. — _Corte di Cassazione — civile, sez. 2, n. 14482/2026_ (passaggio letto nel testo integrale della pronuncia)
+- c.,applicabili anche agli atti pre-negoziali del privato e dell’amministrazione inragione dell’art. 1324 c.c. (art. — _Corte di Cassazione — civile, sez. 1, n. 27955/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26300/2026, Corte di Cassazione — civile, sez. 1, n. 26102/2026, Corte di Cassazione — civile, sez. 2, n. 25696/2026, Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 2, n. 18007/2026.
 
 ## Fonti con versione
 - art. 1321 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `b06d261000f53eea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1321
@@ -70,12 +69,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 3, n. 25899/2026 (testo integrale) — versione `241b158e4d09b115` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325899O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26300/2026 (testo integrale) — versione `5f0ae7686656b4c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126300O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 25696/2026 (testo integrale) — versione `d62ad57f43a713e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225696O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29297/2026 (testo integrale) — versione `c51bbc2803db4522` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229297O&rows=1&wt=json
-- Corte costituzionale, n. 225/2022 (testo integrale) — versione `cc1:3e338d2aeea7` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/225
 - Corte costituzionale, n. 39/2021 (testo integrale) — versione `cc1:52f875ac87fd` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/39
+- Corte costituzionale, n. 202/2014 (testo integrale) — versione `cc1:1607ce480a55` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/202
+- Corte di Cassazione — civile, sez. 2, n. 14482/2026 (testo integrale) — versione `0099f6beb2509310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214482O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27955/2026 (testo integrale) — versione `98c6cd32898e3a68` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127955O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2014, pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|27955/2026, pronuncia:Corte costituzionale|225/2022, pronuncia:Corte di Cassazione — civile|25696/2026, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26300/2026, pronuncia:Corte di Cassazione — civile|29297/2026

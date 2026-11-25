@@ -1,6 +1,6 @@
 # Accettazione con beneficio d'inventario
 
-- ID: `ist-beneficio-inventario` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-beneficio-inventario` · materia: successioni · revisione 7 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di accettazione con beneficio d'inventario davanti al notaio o al cancelliere e redazione dell'inventario.
@@ -51,8 +51,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - l’erronea applicazione dei principi in materia di accettazionedell’eredità con beneficio di inventario ex artt. 484 ss c.c. e in tema diliquidazione dei beni ereditari, oltre che l’erronea applicazione dei principiin materia di corretta ripartizione dell’onere della prova.2.2. — _Corte di Cassazione — civile, sez. 5, n. 20852/2026_ (passaggio letto nel testo integrale della pronuncia)
 - può, a suavolta, precedere o seguire detto inventario.Il Collegio ha rilevato, inoltre, che con atto depositato il14/9/2017, in ossequio al disposto dell’art. 485 c.c., per cuil’eventuale proroga del termine va richiesta al Tribunale, DeniBuffoli avanzò formale istanza al Tribunale di proroga del termineper la redazione dell’inventario; con tale atto la Buffoli riconobbe,a parere del giudice di secondo grado, espressamente di averiniziato la redazione dell’inventario dei beni del marito, ma di nonaverlo ultimato — _Corte di Cassazione — civile, sez. 2, n. 22239/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Civ.», deducendo l’erroneità della sentenza impugnataladdove ha valorizzato la mancata esibizione dell’inventarioereditario inerente alla delazione di Gianni Hoepli, nonavvedendosi che, a norma dell’art. 485 cod. civ., per il caso dierede nel possesso dei beni ereditari, e dell’art. — _Corte di Cassazione — civile, sez. 1, n. 21931/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice, in particolare, osservò che il convenutoera rimasto nel possesso dei beni ereditari dal decesso di entrambi i danticausa, sicché, ai sensi dell’art. 485 c.c., doveva ritenersi erede puro esemplice, non avendo effettuato l’inventario dei beni caduti in successionenei tre mesi successivi.2.- Avverso tale sentenza, ha proposto appello Dall’Igna Enzoriproponendo la tesi che l’appellante non poteva essere considerato come Numero di raccolta general — _Corte di Cassazione — civile, sez. 2, n. 21468/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ., per il caso dierede nel possesso dei beni ereditari, e dell’art. 487 cod. civ.,per il caso di erede che non si trovi nel possesso dei beniereditari, la mancata produzione in giudizio dell’inventario a curadell’erede beneficiato, al pari della sua mancata redazione neitermini di legge, non attiene alla prova della consistenza delpatrimonio devoluto in successione, ma ha quale conseguenza laperdita del beneficio di inventario — _Corte di Cassazione — civile, sez. 1, n. 21931/2026_ (passaggio letto nel testo integrale della pronuncia)
+- tto di interventodell’11/6/2020, ACO SPV si sarebbe associata alla domandaformulata dall’avvocato Leocata “avente ad oggetto la decadenzadal beneficio d’inventario dei germani Finocchiaro perché essi,non nel possesso dei beni avrebbero ultimato le operazionid’inventario oltre il termine assegnato con decreto del Presidentedel Tribunale di Catania (art. 487 c.c.)”, per poi, però,successivamente con le note autorizzate del 12/11/2020 chiedere“che i germani venissero dichiarati decaduti dal beneficiod’inventario perché, l’inventario sarebbe stato redattotardivamente perché a suo dire, al momento dell’accettazionedell’eredità della sig.ra Sciuto, i germani Finocchiaro erano nelpossesso dei beni ereditari (ar — _Corte di Cassazione — civile, sez. 2, n. 14287/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «chiamato_nel_possesso»
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. U, n. 31310/2024, Corte di Cassazione — civile, sez. 2, n. 34852/2023, Corte di Cassazione — civile, sez. 5, n. 24651/2026, Corte di Cassazione — civile, sez. 2, n. 20400/2026.
 
 ## Fonti con versione
 - art. 484 c.c. (Accettazione col beneficio d'inventario) — testo vigente, aggiornamento archivio n.d., versione `a7feb73017c418ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art484
@@ -76,7 +77,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 2, n. 22239/2026 (testo integrale) — versione `09f871902d6e88ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222239O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 20852/2026 (testo integrale) — versione `ae94e332b0e265cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026520852S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 21931/2026 (testo integrale) — versione `b8d4fd997097356d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121931O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21468/2026 (testo integrale) — versione `e292dda9f2ef1ee8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221468O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 14287/2026 (testo integrale) — versione `1888d0ccb4e80ea3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214287S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -84,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 01:12 · fonti cambiate: norma:cc:471
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14287/2026, pronuncia:Corte di Cassazione — civile|21468/2026
+- r7 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

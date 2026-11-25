@@ -1,6 +1,6 @@
 # Competenza per materia e valore
 
-- ID: `ist-cpc-competenza-per-materia-e-valore` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-competenza-per-materia-e-valore` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 c.p.c., art. 9 c.p.c., art. 10 c.p.c., art. 11 c.p.c..
@@ -46,11 +46,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 13 del ricorso) il giudice di merito ha“rilevato in via pregiudiziale che il valore della controversia individuatodalla somma indicata nella cartella esattoriale è pari ad importo inferioread euro 5.000 ai sensi dell’art. 7 c.p.c.”. — _Corte di Cassazione — civile, sez. 2, n. 28754/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6 del codice di procedura penale e l'art. 7 del codice di procedura civile, nonché il dispositivo di una sentenza della Corte di giustizia dell'Unione europea, senza alcuna illustrazione della censura; che, inoltre, la violazione dell'art. — _Corte costituzionale, n. 219/2025_ (passaggio letto nel testo integrale della pronuncia)
 - L'atto di intervento muove dalla considerazione che la domanda, relativa ai rapporti civili tra l'adottato e i parenti del genitore adottante, riguardi lo status del minore e rientri, pertanto, nella competenza del tribunale, ai sensi dell'art. 9 del codice di procedura civile. — _Corte costituzionale, n. 79/2022_ (passaggio letto nel testo integrale della pronuncia)
 - che: a) secondo il diritto vivente, non spetta alla giurisdizione tributaria «la pretesa del privato, rivolta ad un altro privato, di non pagare una somma ancorché involga questioni di diritto tributario»; b) di conseguenza, «il punto della questione riguarda la competenza esclusiva […] del tribunale», in materia di imposte e tasse, ai sensi dell'art. 9 cod. proc. civ., la quale deve essere negata per «il rapporto privatistico inerente la rivalsa o regresso tra soggetti privati quale quello in esame»; c) «tanto basta ad escludere la sussistenza di qualsiasi questione sottratta alla competenza dell'arbitro o che ex art. — _Corte costituzionale, n. 303/2006_ (passaggio letto nel testo integrale della pronuncia)
-- della questione, secondo la parte costituita, dovrebbe individuarsi nel fatto che il legislatore delegante non ha inteso assegnare alla giurisdizione tributaria "tutte" le controversie comunque aventi ad oggetto tributi di ogni genere e specie, molte essendo quelle che rientrano nelle attribuzioni della autorità giudiziaria ordinaria in forza dell'art. 9 cod. proc. civ.; che, come rileva ancora la parte privata, i consorzi di bonifica non rientrano nella categoria degli enti locali di cui agli artt. — _Corte costituzionale, n. 322/2002_ (passaggio letto nel testo integrale della pronuncia)
 - Ne deriverebbe l’operatività delcumulo previsto dall’art. 10 c.p.c. e il conseguente superamento dellasoglia di competenza del Giudice di pace.2. — _Corte di Cassazione — civile, sez. 3, n. 26686/2026_ (passaggio letto nel testo integrale della pronuncia)
+- della parcella presentata dal legale sulla base del valore dellaquota accertato dal consulente tecnico nel giudizio di rinvio e condiviso dalTribunale.2.- Il Tribunale di Spoleto ha respinto l’opposizione e confermato ilprovvedimento monitorio opposto.In particolare, e per quanto rileva in questa sede, il Tribunale hachiarito che: - ai sensi dell’art. 12, ultimo comma, c.p.c., il valore dellecause di divisione si determina da quello della massa attiva da dividersi; -l’art. — _Corte di Cassazione — civile, sez. 2, n. 22087/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 19049/25). Deve premettersi che, ai fini dell'individuazione degli scaglioniapplicabili per la liquidazione delle spese di giudizio, nellecontroversie relative a prestazioni assistenziali, il valore dellacausa va determinato ai sensi dell'art. 13 c.p.c., comma 1, ditalchè, se il titolo è controverso, il valore si determina in baseall'ammontare delle somme dovute per due anni (Cass. — _Corte di Cassazione — civile, sez. L, n. 22818/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 219/2025, Corte costituzionale, n. 322/2002, Corte di Cassazione — civile, sez. 5, n. 26418/2026, Corte costituzionale, n. 248/2017, Corte di Cassazione — civile, sez. 5, n. 28093/2026, Corte di Cassazione — civile, sez. 3, n. 26686/2026.
 
 ## Fonti con versione
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
@@ -73,11 +74,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 17 c.p.c. (Cause relative all'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `278a948af4797e42` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art17
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - Corte di Cassazione — civile, sez. 2, n. 28754/2026 (testo integrale) — versione `d523f68b322d2290` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228754O&rows=1&wt=json
-- Corte costituzionale, n. 219/2025 (testo integrale) — versione `cc1:ae0b1a774d2c` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/219
 - Corte costituzionale, n. 79/2022 (testo integrale) — versione `cc1:3416ac730222` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/79
 - Corte costituzionale, n. 303/2006 (testo integrale) — versione `cc1:c42105cce5f1` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/303
-- Corte costituzionale, n. 322/2002 (testo integrale) — versione `cc1:a241a90cf02e` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/322
 - Corte di Cassazione — civile, sez. 3, n. 26686/2026 (testo integrale) — versione `b9e648aa3d97cbb8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326686O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 22087/2026 (testo integrale) — versione `1003d59a31a98046` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222087O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 22818/2026 (testo integrale) — versione `5aa45943409e9bbd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L22818O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22087/2026, pronuncia:Corte di Cassazione — civile|22818/2026, pronuncia:Corte costituzionale|219/2025, pronuncia:Corte costituzionale|322/2002

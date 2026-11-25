@@ -1,6 +1,6 @@
 # Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
 
-- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 337-bis c.c., art. 337-ter c.c., art. 337-quater c.c., art. 337-quinquies c.c..
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 336bis, art.337 bis, ter ed octies del codice civile, in riferimento all'art. — _Corte di Cassazione — civile, sez. 1, n. 30767/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Il Tribunale di Firenze su ricorso ex art.337 bis c.c.presentato da * * * in merito alle condizioni diaffidamento e di mantenimento del figlio minore * nato il30/4/2015 dalla relazione more uxorio con * * all esitodell espletamento della CTU psicologica da parte del dott. — _Corte di Cassazione — civile, sez. 1, n. 25446/2023_ (passaggio letto nel testo integrale della pronuncia)
 - possono essere trattati dal tribunale ordinario se pendente un procedimento di separazione o divorzio, ex art. 337-bis cod. civ., ciò non potrebbe avvenire per i soli procedimenti di cui all'art. — _Corte costituzionale, n. 194/2015_ (passaggio letto nel testo integrale della pronuncia)
 - Occorre chiarire che il presente giudizio verte suprovvedimento provvisorio e urgente che si raccorda ad unapregressa ordinanza del giudice istruttore, di modifica deiprovvedimenti presidenziali in sede di prima comparizione deiconiugi e di altro provvedimento adottato in corso di causa, ai sensidell’art.337 ter c.c. (provvedimenti riguardo ai figli), genericamentedenominabile «de potestate», in quanto negativamente incidente14 di 20Oscuramento disposto sulla responsabilità genitoriale o ad essi strumentali o conseguenziali. — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia)
 - - per avere la Corte d’appelloderogato all’ordinario regime di affidamento condiviso del minore previstodall’art. 337 ter c.c. e assente, insufficiente, contraddittoria ed illogicamotivazione non avendo il giudice del merito effettuato alcuna valutazionecritica delle allegazioni della madre e della relazione dei Servizi Psico-Sociali.13. — _Corte di Cassazione — civile, sez. 1, n. 32587/2025_ (passaggio letto nel testo integrale della pronuncia)
-- conferente rilievo che ilcontenuto dell’ordinanza qui gravata non sarebbe peggiorativo maconfermativo – è del tutto infondata.Oscuramento disposto 2.- Il primo motivo di ricorso denuncia violazione e falsa applicazionedell’art. 337 - ter c.c., art. — _Corte di Cassazione — civile, sez. 1, n. 32211/2025_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) e nel «diritto di mantenere un rapporto equilibrato e continuativo con ciascuno dei genitori, di ricevere cura, educazione, istruzione e assistenza morale da entrambi e di conservare rapporti significativi con gli ascendenti e con i parenti di ciascun ramo genitoriale» (art. 337-ter cod. civ.). — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 154 del 2013 ha aggiunto, inoltre, l'art. 337-ter cod. civ. che prevede che entrambi i genitori, ancorché separati, restano titolari della responsabilità genitoriale, così ulteriormente valorizzando l'interesse del figlio a mantenere un rapporto equilibrato e continuativo con il padre e con la madre e a ricevere da loro cura, educazione, istruzione e assistenza morale. — _Corte costituzionale, n. 71/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30767/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte di Cassazione — civile, sez. 1, n. 298/2026, Corte di Cassazione — civile, sez. 1, n. 14458/2025.
 
 ## Fonti con versione
 - art. 337-bis c.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `bc8c39411bb34613` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337bis
@@ -68,12 +69,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 342 c.c. (IL D.LGS. LUOGOTENENZIALE 14 SETTEMBRE 1944, N. 287 HA CONFERMATO) — testo vigente, aggiornamento archivio n.d., versione `2d552d21cc58c03b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art342
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 1, n. 30767/2025 (testo integrale) — versione `303b0458e341ee67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130767O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 25446/2023 (testo integrale) — versione `93722fb8fa8aabec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023125446O&rows=1&wt=json
 - Corte costituzionale, n. 194/2015 (testo integrale) — versione `cc1:38e1e64ce331` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/194
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 32587/2025 (testo integrale) — versione `5447d48a447d3fc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132587O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32211/2025 (testo integrale) — versione `d455ce1c4a41fe31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132211O&rows=1&wt=json
+- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
+- Corte costituzionale, n. 71/2024 (testo integrale) — versione `cc1:813e6a29ffb7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/71
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|30767/2025, pronuncia:Corte di Cassazione — civile|32211/2025

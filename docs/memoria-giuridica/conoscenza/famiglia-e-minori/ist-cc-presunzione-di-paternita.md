@@ -1,7 +1,7 @@
 # Presunzione di paternità
 
-- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 231 c.c., art. 232 c.c., art. 234 c.c..
 
@@ -41,9 +41,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - In mancanza di matrimonio - non operando la presunzione di paternità di cui all'art. 231 cod. civ. - l'accertamento della filiazione avviene tramite un atto volontario (art. — _Corte costituzionale, n. 155/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Della nuova concezione della paternità il legislatore ordinario si è, peraltro, di recente dimostrato consapevole, modificando l'art. 231 del codice civile, il quale, nel testo novellato dall'art. — _Corte costituzionale, n. 162/2014_ (passaggio letto nel testo integrale della pronuncia)
-- 276 del 2010; che identiche considerazioni valgono anche con riguardo all'art. 231 cod. civ., censurato dall'attuale rimettente insieme con le altre norme indicate in epigrafe; che, pertanto, la questione di legittimità costituzionale, sollevata con riferimento all'art. — _Corte costituzionale, n. 4/2011_ (passaggio letto nel testo integrale della pronuncia)
-- In concreto, la Corte di merito non ha fondatola decisione solo sul disposto dell’art.232 c.c. ma su una serie di elementiemersi dall’istruttoria, testimoniale e documentale, partitamente esaminatie valorizzati, alla quale la valutazione ex art.232 c.p.c. — _Corte di Cassazione — civile, sez. 2, n. 10685/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ficta confessioprevista dall’art. 232 c.c., il quale prevede che il giudice può ritenere come ammessi fatti dedotti nell’interrogatorio "valutato ogni altro elemento di prova". — _Corte di Cassazione — civile, sez. 3, n. 13614/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 4/2011, Corte di Cassazione — civile, sez. 2, n. 10685/2026, Corte di Cassazione — civile, sez. 3, n. 13614/2024.
 
 ## Fonti con versione
 - art. 231 c.c. (Paternità del marito) — testo vigente, aggiornamento archivio n.d., versione `9e0411455f524eee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art231
@@ -62,9 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 155/2025 (testo integrale) — versione `cc1:b5e4bf1e88c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/155
 - Corte costituzionale, n. 162/2014 (testo integrale) — versione `cc1:b3f8d7eea121` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/162
-- Corte costituzionale, n. 4/2011 (testo integrale) — versione `cc1:c2af1fbaec5f` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/4
-- Corte di Cassazione — civile, sez. 2, n. 10685/2026 (testo integrale) — versione `7023d2e84788bc7e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026210685O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 13614/2024 (testo integrale) — versione `ee2f5eecdf55e6df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024313614O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|4/2011, pronuncia:Corte di Cassazione — civile|10685/2026, pronuncia:Corte di Cassazione — civile|13614/2024

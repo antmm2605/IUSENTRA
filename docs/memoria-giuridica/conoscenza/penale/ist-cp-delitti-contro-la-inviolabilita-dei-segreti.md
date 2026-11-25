@@ -1,7 +1,7 @@
 # Delitti contro la inviolabilità dei segreti
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 616 c.p., art. 617 c.p., art. 617-bis c.p., art. 617-ter c.p..
 
@@ -43,12 +43,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Al rigetto del ricorso segue la condanna del ricorrente al pagamento dellespese processuali ex art. 616 cod. pen. P.Q.MRigetta il ricorso e condanna il ricorrente al pagamento delle spese processuali.Così deciso, 21/10/2026Il Consigliere estensore Il PresidenteMariella Ianniciello Ercole Aprile — _Corte di Cassazione — penale, sez. 6, n. 40662/2026_ (passaggio letto nel testo integrale della pronuncia)
-- All’inammissibilità del ricorso consegue la condanna del ricorrente alpagamento delle spese processuali, nonché, ai sensi dell'art. 616 c.p.pcod. — _Corte di Cassazione — penale, sez. 1, n. 36184/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Alla conclusiva reiezione del ricorso segue, ai sensi dell'art. 616 cod. pen., la condanna del ricorrente al pagamento delle spese processuali evidenziando il Collegio che, nelle conclusioni scritte depositate in data 6 maggio 2026, la difesa,‘R, oltre alla richiesta di cassare la sentenza impugnata, ha formulato conclusioni irrituali in sede di giudizio di legittimità. — _Corte di Cassazione — penale, sez. 1, n. 33273/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 547 (Modificazioni ed integrazioni alle norme del codice penale e del codice di procedura penale in tema di criminalità informatica), sostituendo il quarto comma dell'art. 616 del codice penale, ha espressamente equiparato la corrispondenza informatica o telematica alla corrispondenza epistolare e telegrafica: ciò, al fine di non sottrarre al sistema di tutela della legge ordinaria forme di comunicazione rientranti nella sfera di protezione dell'art. — _Corte costituzionale, n. 170/2023_ (passaggio letto nel testo integrale della pronuncia)
 - commesso nei confronti di Leonardo Guido, previa riqualificazione del fatto ai sensi dell'art. 617 cod. pen., ha rigettato la richiesta di archiviazione, ritenendo che le persone, diverse da Leonardo Guido, che avevano proposta querela nei confronti della Pitrelli fossero legittimate a farlo avuto riguardo al reato così individuato, dello steso risultando persone offese, e, rilevata la propria incompetenza territoriale in favore del Tribunale di Crotone, — _Corte di Cassazione — penale, sez. 5, n. 25185/2025_ (passaggio letto nel testo integrale della pronuncia)
-- rti; udita la relazione svolta dal Consigliere ELENA CARUSILLO; ikvRITENUTO IN FATTO e CONSIDERATO IN DIRITTO Rilevato che Davide Lepore ricorre per cassazione avverso la sentenza della Corte d'appello di Bari che ha confermato la decisione del Tribunale di Bari che ha affermato la penale responsabilità dell'imputato in ordine ai reati di cui agli artt. 617-bis cod. pen. e 4 legge 18 aprile 1975, n. — _Corte di Cassazione — penale, sez. 7, n. 33343/2026_ (passaggio letto nel testo integrale della pronuncia)
+- la Cortedi appello ha ritenuto raggiunta la prova della penale responsabilità dell’imputato in ordinealla detenzione dell’autovettura rubata e degli oggetti in essa contenuti, tra cui la chiave diaccensione non originale e il dispositivo idoneo a impedire o interrompere comunicazionitelefoniche (da cui la contestazione anche del delitto di cui all’art. 617-bis cod. pen.),valorizzando, in chiave logico-inferenziale, la condotta di guida del veicolo, l’utilizzo deimenzionati strumenti e le modalità di occultamento del veicolo all’interno del capannone.Ne deriva che la motivazione della sentenza impugnata si sottrae alle censure dedotte,risolvendosi queste ultime in un’inammissibile sollecitazione a una diversa lett — _Corte di Cassazione — penale, sez. 2, n. 25063/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ondannato Emmanuel Esimo Esiemoghie alla pena di anni 1, mesi 8 direclusione ed euro 800 di multa (condizionalmente sospesa) per tre episodi diricettazione commessi il 13/11/2022 (capo E dell'originaria imputazione).All'imputato si contestava di aver ricevuto sulla sua poste-pay tre bonificiper complessivi 4.540 euro provento dei reati di cui agli artt. 617-quater cod.pen. (capo B), 615-ter cod. — _Corte di Cassazione — penale, sez. 2, n. 19328/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen.), di intercettazione o impedimento di comunicazioni informatiche o telematiche (art. 617-quater cod. pen.), di appropriazione indebita (art. — _Corte costituzionale, n. 12/2010_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40662/2026, Corte di Cassazione — penale, sez. 1, n. 36184/2026, Corte di Cassazione — penale, sez. 1, n. 33273/2026, Corte di Cassazione — penale, sez. 7, n. 33343/2026, Corte di Cassazione — penale, sez. 7, n. 18671/2026, Corte di Cassazione — penale, sez. 1, n. 46480/2023.
 
 ## Fonti con versione
 - art. 616 c.p. (Violazione, sottrazione e soppressione di corrispondenza) — testo vigente, aggiornamento archivio n.d., versione `cb8d8b914c4d9b23` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art616
@@ -80,12 +80,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 6, n. 40662/2026 (testo integrale) — versione `023c405a78e5b4ad` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640662S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 36184/2026 (testo integrale) — versione `1be937c4f6c5fee4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136184S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 33273/2026 (testo integrale) — versione `695729f22df25241` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026133273S&rows=1&wt=json
 - Corte costituzionale, n. 170/2023 (testo integrale) — versione `cc1:be5674b9c9cd` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/170
 - Corte di Cassazione — penale, sez. 5, n. 25185/2025 (testo integrale) — versione `f89fb8b95b566ab1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025525185S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 33343/2026 (testo integrale) — versione `6ec2886545868baf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026733343O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 25063/2026 (testo integrale) — versione `440e38da6252386b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026225063S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 19328/2026 (testo integrale) — versione `5ac85ec190fdc9fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026219328S&rows=1&wt=json
+- Corte costituzionale, n. 12/2010 (testo integrale) — versione `cc1:3c13654b442b` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/12
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte di Cassazione — penale|19328/2026, pronuncia:Corte di Cassazione — penale|25063/2026, pronuncia:Corte di Cassazione — penale|33273/2026, pronuncia:Corte di Cassazione — penale|33343/2026, pronuncia:Corte di Cassazione — penale|36184/2026, pronuncia:Corte di Cassazione — penale|40662/2026

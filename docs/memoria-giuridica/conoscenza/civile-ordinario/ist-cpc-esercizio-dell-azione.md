@@ -1,6 +1,6 @@
 # Esercizio dell'azione
 
-- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p.c., art. 100 c.p.c., art. 101 c.p.c., art. 102 c.p.c..
@@ -14,7 +14,7 @@
 ## Presupposti
 - Per proporre una domanda o per contradire alla stessa è necessario avervi interesse. — _art. 100 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice assicura il rispetto del contraddittorio e, quando accerta che dalla sua violazione è derivata una lesione del diritto di difesa, adotta i provvedimenti opportuni. — _art. 101 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se ritiene di porre a fondamento della decisione una questione rilevata d'ufficio, il giudice riserva la decisione, assegnando alle parti, a pena di nullità, un termine, non inferiore a venti giorni e non superiore a quaranta giorni dalla comunicazione, per il deposito ... di memorie contenenti osservazioni sulla medesima questione. 178. — _art. 101 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se ritiene di porre a fondamento della decisione una questione rilevata d'ufficio, il giudice riserva la decisione, assegnando alle parti, a pena di nullità, un termine, non inferiore a venti giorni e non superiore a quaranta giorni dalla comunicazione, per il deposito ... di memorie contenenti osservazioni sulla medesima questione. — _art. 101 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può disporre, nel corso della istruzione o nella decisione, la separazione delle cause, se vi è istanza di tutte le parti, ovvero quando la continuazione della loro riunione ritarderebbe o renderebbe più gravoso il processo, e può rimettere al giudice inferiore le cause di sua competenza . — _art. 103 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Contro la stessa parte possono proporsi nel medesimo processo più domande anche non altrimenti connesse, purché sia osservata la norma dell'art. 10 secondo comma. — _art. 104 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -43,12 +43,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Cita, quindi, le note in parola quantoal relativo passaggio argomentativo evidenziando che ivi la parteopponente deduceva che le conclusioni di Unicredit provenivano da unsoggetto la cui legittimazione ex art. 99 c.p.c. era manifestamente carenteper non esser più «titolare» del diritto vantato sin dall’08/08/2017 (datadella cessione in blocco) e, di conseguenza, privo d’un qualsivoglia«interesse» ex art. — _Corte di Cassazione — civile, sez. 1, n. 27041/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 91 c.p.c.(Condanna alle spese), art. 99 c.p.c. (Principio della domanda), art. — _Corte di Cassazione — civile, sez. 5, n. 26890/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'esercizio dei pur ampi poteri officiosi del giudice non può comportare l'estensione soggettiva, iussu iudicis, dell'azione promossa dal PM, che ne ha la piena disponibilità secondo un criterio di esclusività, quale proiezione del principio della domanda, tipico dell'ordinario codice di rito (art. 99 cod. proc. civ.); principio che peraltro è espressamente richiamato dallo stesso codice di giustizia contabile (art. — _Corte costituzionale, n. 203/2022_ (passaggio letto nel testo integrale della pronuncia)
 - civ., del principio delcontraddittorio di cui all’art. 100 cod. proc. civ., nonché del principio delgiusto processo ex art. — _Corte di Cassazione — civile, sez. 1, n. 29237/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo denunzia violazione e falsa applicazione dell’art.100 c.p.c. e degli artt. — _Corte di Cassazione — civile, sez. 2, n. 29297/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1766 del 1927 a chiunque vi abbia interesse e che, pertanto, sarebbero legittimati a chiedere l'accertamento della qualitas soli non solo la regione o l'ente locale interessato, ma, più in generale, tutti coloro che sono portatori di un interesse apprezzabile ai sensi dell'art. 100 del codice di procedura civile, quindi, in via esemplificativa, gli enti esponenziali dei cives o dei frazionisti, le associazioni agrarie comunque denominate, i singoli cittadini o gli abitanti della frazione in proprio o come esponenti della collettività, nonché gli enti o le associazioni aventi quale oggetto sociale la tutela dell'ambiente e del paesaggio, in ossequio al pri — _Corte costituzionale, n. 125/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 218 – errata e/o inesistenteindividuazione della legge straniera applicabile al caso di specie –violazione del diritto al contraddittorio ex art. 101 c.p.c., per non avere il giudice di rinvio ottemperato al disposto di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 29682/2026_ (passaggio letto nel testo integrale della pronuncia)
+- one del giudizio nei confronti di un litisconsorte necessario comporta non l'inammissibilità dell'atto introduttivo, ma solo la necessità che il giudice ordini l'integrazione del contraddittorio, a nulla rilevando che in base a tali disposizioni l'ordine debba esser eseguito entro un termine perentorio, non previsto per il giudizio costituzionale (art. 102 del codice di procedura civile; art. — _Corte costituzionale, n. 47/2012_ (passaggio letto nel testo integrale della pronuncia)
+- 209 (Codice delle assicurazioni private), in riferimento agli articoli 3, 24, 76 e 111, secondo comma, della Costituzione, nella parte in cui prevede un'ipotesi di litisconsorzio necessario, ai sensi dell'art. 102 del codice di procedura civile, nei giudizi promossi fra l'impresa di assicurazione e le persone danneggiate. — _Corte costituzionale, n. 230/2010_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27041/2026, Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte costituzionale, n. 125/2025, Corte costituzionale, n. 269/2022, Corte costituzionale, n. 184/2022, Corte costituzionale, n. 120/2024.
 
 ## Fonti con versione
 - art. 99 c.p.c. (Principio della domanda) — testo vigente, aggiornamento archivio n.d., versione `9ee5794ddb8b064a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art99
@@ -73,13 +74,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 110 c.p.c. (Successione nel processo) — testo vigente, aggiornamento archivio n.d., versione `c44db51886c25646` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art110
 - art. 111 c.p.c. (Successione a titolo particolare nel diritto controverso) — testo vigente, aggiornamento archivio n.d., versione `91f90ef37527208a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art111
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
-- Corte di Cassazione — civile, sez. 1, n. 27041/2026 (testo integrale) — versione `ad3e79bc91f98803` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127041O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 26890/2026 (testo integrale) — versione `d470bd6f8dfa7882` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526890O&rows=1&wt=json
 - Corte costituzionale, n. 203/2022 (testo integrale) — versione `cc1:12d0b9d6d104` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/203
 - Corte di Cassazione — civile, sez. 1, n. 29237/2026 (testo integrale) — versione `07b49581f0f3fd0e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129237O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29297/2026 (testo integrale) — versione `c51bbc2803db4522` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229297O&rows=1&wt=json
-- Corte costituzionale, n. 125/2025 (testo integrale) — versione `cc1:80b2fd86093d` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/125
+- Corte di Cassazione — civile, sez. 3, n. 29682/2026 (testo integrale) — versione `13be316b274fc96e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329682O&rows=1&wt=json
+- Corte costituzionale, n. 47/2012 (testo integrale) — versione `cc1:0536f7491a65` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/47
+- Corte costituzionale, n. 230/2010 (testo integrale) — versione `cc1:2e80a77a02ae` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/230
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte di Cassazione — civile|29297/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte costituzionale|125/2025, pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|27041/2026
+- r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte costituzionale|177/2022

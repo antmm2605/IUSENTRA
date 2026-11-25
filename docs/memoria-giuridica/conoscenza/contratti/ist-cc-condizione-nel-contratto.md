@@ -1,6 +1,6 @@
 # Condizione nel contratto
 
-- ID: `ist-cc-condizione-nel-contratto` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-condizione-nel-contratto` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1353 c.c., art. 1354 c.c., art. 1355 c.c., art. 1356 c.c..
@@ -46,12 +46,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - A parte la limitatezza della tutela preventiva che in tema di condizione pendente è data allo stesso creditore (art. 1356 c.c.), la giurisprudenza di questa Corte è infatti nel senso che la denunciata violazione non ricorre per la sola mancanza di mezzi di tutela di un dato tipo, quando ne soccorrono altri (cfr. — _Corte costituzionale, n. 226/1984_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3, c.p.c., la violazione e falsa applicazione dell’art. 1353 c.c. edel principio di temporaneità dei vincoli obbligatori.6.1. — _Corte di Cassazione — civile, sez. 3, n. 28859/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il sesto motivo (anche esso subordinato al rigetto del quartomotivo) si deduce la violazione dell’art. 1353 cod. civ. in relazione all’art.360 n 3 cod. — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il terzo motivo denuncia “Violazione e falsa applicazione delladisciplina di cui all’art. 1353 cod. civ. in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 28400/2026_ (passaggio letto nel testo integrale della pronuncia)
 - iva al mutuo; vi è una clausola di risoluzione di pieno diritto generica, per il caso in cui, per cause indipendenti dalla volontà delleparti stesse, entro e non oltre la suddetta data (30.11.2007) non sia statoancora stipulato l’atto pubblico di riferimento ;- trattandosi di condizione risolutiva impossibile, si deve intenderecome non apposta, ex art.1354 co 2 c.c.; in ogni caso, Luca Cappuccionon ha offerto elementi a riscontro del suo avveramento, perché non haprovato di aver comunicato o altrimenti trasmesso a controparte la presunta attestazione della banca del 7.10.2008, di non a — _Corte di Cassazione — civile, sez. 2, n. 20987/2026_ (passaggio letto nel testo integrale della pronuncia)
 - deposito del ricorso per accedere alla procedura concorsuale, che, quindi, continuano a produrre i loro effetti –N umero sezionale 534/2026 la Corte ha pure condiviso col Tribunale che, «nel caso concretDoat a pubblicazione 27/04/2026la norma di riferimento è quella di cui all’art.1354 c.c. chesanziona con la nullità il contratto al quale è apposta lacondizione illecita, in questo caso contraria a norme imperative,con l’inevitabile conseguenza del travolgimento dell’indicatoaccordo sindacale e delle rinunce retributive dei lavoratori».4. — _Corte di Cassazione — civile, sez. L, n. 11285/2026_ (passaggio letto nel testo integrale della pronuncia)
 - – norma che prevedel’inefficacia dei patti diretti a risolvere i contratti in corso alladata di deposito del ricorso per accedere alla proceduraconcorsuale, che, quindi, continuano a produrre i loro effetti –la Corte pure riteneva esatto quanto osservato dal Tribunale, ecioè che, nel caso concreto, la norma di riferimento era quelladi cui all’art. 1354 c.c., che sanziona con la nullità il contratto alquale è apposta la condizione illecita, in questo caso contraria anorme imperative, con l’inevitabile conseguenza deltravolgimento dell’indicato accordo sindacale e delle rinunceretributive dei lavoratori.3.1. — _Corte di Cassazione — civile, sez. L, n. 11348/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pretende il pagamento.Non rileva, ai fini della decisione, la deduzione secondo cui la condizionesarebbe meramente potestativa e nulla ai sensi dell’art. 1355 c.c. La Corted’appello non ha fondato la revoca del decreto ingiuntivo sulla validità oinvalidità astratta della condizione, ma sull’accertamento della mancataprova dei fatti costitutivi del credito e dell’assenza di un titolo autonomo dipagamento a favore di Linea s.r.l. — _Corte di Cassazione — civile, sez. 2, n. 28666/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3942/2002), tanto che inpendenza dell’avveramento della condizione sospensiva, l’acquirente puòcompiere atti conservativi (art. 1356 cod. civ.), così come sono possibiligli atti di alienazione (art. — _Corte di Cassazione — civile, sez. 1, n. 28259/2026_ (passaggio letto nel testo integrale della pronuncia)
+- uzione, sicché, prima del suoverificarsi, il negozio non debba produrre alcun effetto, bensì come eventocondizionante la produzione degli effetti definitivi propri del negozio, senzaescludere la produzione di effetti limitati o prodromici, peculiari alcontratto sottoposto a condizione sospensiva, consistenti nella aspettativa,tutelata dalla legge -art.1356 c.c.-, dell'acquisto del diritto. — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28859/2026, Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 3, n. 28400/2026, Corte di Cassazione — civile, sez. L, n. 29294/2026, Corte di Cassazione — civile, sez. L, n. 24072/2026.
 
 ## Fonti con versione
 - art. 1353 c.c. (Contratto condizionale) — testo vigente, aggiornamento archivio n.d., versione `657e67cd6c0c9020` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1353
@@ -78,12 +79,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 226/1984 (testo integrale) — versione `cc1:15ea8b42b620` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/226
-- Corte di Cassazione — civile, sez. 3, n. 28859/2026 (testo integrale) — versione `7b6715100940fee9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328859O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28400/2026 (testo integrale) — versione `2699f04ba4b9c37d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328400O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 20987/2026 (testo integrale) — versione `b806a22931eec698` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220987O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 11285/2026 (testo integrale) — versione `f7daf16279d26e78` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L11285O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 11348/2026 (testo integrale) — versione `bf949b9f0091ff68` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L11348O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 28666/2026 (testo integrale) — versione `bfce108fdc733905` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228666O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28259/2026 (testo integrale) — versione `2beadbc7c19eb534` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128259O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28259/2026, pronuncia:Corte di Cassazione — civile|28666/2026, pronuncia:Corte di Cassazione — civile|28400/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|28859/2026

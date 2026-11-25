@@ -1,7 +1,7 @@
 # Tutela arbitraria delle private ragioni
 
-- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p., art. 393 c.p., art. 393-bis c.p..
 
@@ -42,12 +42,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 12787/26 Ritenuto che i motivi di ricorso sono generici e riproduttivi delle stesse censure in fatto già adeguatamente valutate, sia con riferimento alla integrazione del reato di cui all'art.392 c.p. e sia con riferimento alla tardiva presentazione della richiesta di definizione del procedimento ai sensi dell'art.162 ter c.p. — _Corte di Cassazione — penale, sez. 7, n. 39808/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il terzo motivo denuncia violazione di legge in relazione alla mancatariqualificazione del reato nella fattispecie dell'esercizio arbitrario delle proprieragioni ai sensi dell’art. 392 cod. pen.La natura demaniale del suolo ove sorge la baracca non può ritenersiostativa alla configurabilità del reato di esercizio arbitrario delle proprie ragioni,posto che il ricorrente vanta sul bene un diritto putativo, vincolante neirapportitra fratelli, ancorché non spendibile in una vertenza giudiziaria.CONSIDERATO IN DIRITTO1.Il ricorso è inammissibi — _Corte di Cassazione — penale, sez. 6, n. 36021/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 Cost., e riguardante la mancata depenalizzazione del reato previsto dall'art. 392 cod. pen., punito anch'esso con la sola pena della multa al pari del reato di minaccia non grave, è stata dichiarata non fondata, in riferimento agli artt. — _Corte costituzionale, n. 216/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 8 del 2016 - escludendo dalla depenalizzazione, dunque, anche il reato di cui all'art. 392 cod. pen., nonostante sia per esso prevista la sola pena della multa fino ad euro 516. — _Corte costituzionale, n. 127/2017_ (passaggio letto nel testo integrale della pronuncia)
 - Con sentenza dell'11 maggio 2026, la Corte di appello di Roma ha confermatola pronuncia del 24 marzo 2025 con la quale il Tribunale di Roma aveva dichiaratoMaurizio Massari e Natalina Gambacorta responsabili, in concorso tra loro, dei delittidi esercizio arbitrario delle proprie ragioni con violenza o minaccia alle persone, di cuiall'art. 393 cod. pen., e di violazione di domicilio, di cui all'art. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 56 e 629 cod.pen., in relazione all’art. 393 cod. pen., e vizio di motivazione con riferimento allatentata estorsione aggravata dal metodo mafioso in danno di Sarangela Fortunatoe Vincenzo Fuiano. — _Corte di Cassazione — penale, sez. 2, n. 40159/2026_ (passaggio letto nel testo integrale della pronuncia)
+- divisibili massime di esperienza e convergente con quello del Tribunale, in ordine alla finalità oppositiva delle minacce rivolte ad ostacolare l'attività di controllo degli agenti operanti, intervenuti a seguito di un incidente stradale; ritenuto che le altre doglianze riferite alla mancata applicazione della causa di non punibilità prevista dall'art. 393-bis c.p. sono del tutto generiche in assenza di elementi oggettivi da cui desumere il carattere arbitrario dell'attività svolta dal pubblico ufficiale, sulla base delle risultanze istruttorie come correttamente intese dalla Corte di merito; Da quanto precede deriva la inammissibilità del ricorso dalla quale consegue ex art. — _Corte di Cassazione — penale, sez. 7, n. 39834/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 6-7- della sentenza impugnata); Ritenuto che il secondo motivo, relativo al diniego della causa di non punibilità di cui all'art. 393-bis cod. pen., anche in forma putativa, è parimenti prospettato in modo assai generico senza reale confronto con la sentenza della Corte territoriale che ha argomentato, in modo sintetico ma logico e coerente con riguardo alla legittima perquisizione svolta, per l'accertamento di reati in materia di sostanze stupefacenti, in considerazione degli oggetti rinvenu — _Corte di Cassazione — penale, sez. 7, n. 39187/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Infine, l'art. 393-bis cod. pen. prevede una causa di non punibilità nell'ipotesi in cui il pubblico ufficiale abbia dato causa al fatto, eccedendo con atti arbitrari i limiti delle sue attribuzioni. — _Corte costituzionale, n. 166/2024_ (passaggio letto nel testo integrale della pronuncia)
+- pen., la distinta causa di non punibilità ex art. 393-bis cod. pen.; che, pertanto, la sollevata questione di legittimità costituzionale deve essere dichiarata manifestamente infondata. — _Corte costituzionale, n. 82/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39808/2026, Corte di Cassazione — penale, sez. 6, n. 36021/2026, Corte costituzionale, n. 216/2018, Corte costituzionale, n. 127/2017, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte di Cassazione — penale, sez. 7, n. 39946/2026.
 
 ## Fonti con versione
 - art. 392 c.p. (Esercizio arbitrario delle proprie ragioni con violenza sulle cose) — testo vigente, aggiornamento archivio n.d., versione `a9cd4377a15db2f1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art392
@@ -67,12 +67,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 7, n. 39808/2026 (testo integrale) — versione `75109efbd9a3e5a4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739808O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 36021/2026 (testo integrale) — versione `7ec84974b2dc7416` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636021S&rows=1&wt=json
-- Corte costituzionale, n. 216/2018 (testo integrale) — versione `cc1:a0507cb4e35a` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/216
-- Corte costituzionale, n. 127/2017 (testo integrale) — versione `cc1:18d1a6d39591` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/127
 - Corte di Cassazione — penale, sez. 5, n. 40573/2026 (testo integrale) — versione `a1b64dfe092a7536` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540573S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 40159/2026 (testo integrale) — versione `ef4d3be0ad4361c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240159S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 39834/2026 (testo integrale) — versione `162b5bf050fbe34c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739834O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 39187/2026 (testo integrale) — versione `35a5ad028ab0aa61` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739187O&rows=1&wt=json
+- Corte costituzionale, n. 166/2024 (testo integrale) — versione `cc1:31c56dffdcb4` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/166
+- Corte costituzionale, n. 82/2022 (testo integrale) — versione `cc1:ab1520142451` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/82
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte costituzionale|82/2022, pronuncia:Corte di Cassazione — penale|39187/2026, pronuncia:Corte di Cassazione — penale|39834/2026, pronuncia:Corte costituzionale|127/2017, pronuncia:Corte costituzionale|216/2018, pronuncia:Corte di Cassazione — penale|36021/2026, pronuncia:Corte di Cassazione — penale|39808/2026, pronuncia:Corte di Cassazione — p

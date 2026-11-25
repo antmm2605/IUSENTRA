@@ -1,7 +1,7 @@
 # Effetti della divisione e della garanzia delle quote
 
-- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 757 c.c., art. 758 c.c., art. 759 c.c., art. 760 c.c..
 
@@ -43,12 +43,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 1949, e neppure delle risultanze del lodo arbitrale che aveva fatto cessare la comunione ereditaria, e che, pur se reso esecutivo dopo la data predetta, tuttavia, traendo origine da una situazione giuridica posta in essere anteriormente, deve ritenersi idoneo a far retroagire i suoi effetti all'epoca dell'apertura della successione, ai sensi dell'art. 757 del Codice civile. — _Corte costituzionale, n. 24/1966_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., in combinato dispostocon gli artt. 757 e 1116 cod. civ., in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 20664/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’atto, pertanto,in questo caso, non ha immediata efficacia traslativa, ma soggiacealla disciplina dell'art. 757 c.c. (Cass. — _Corte di Cassazione — civile, sez. 2, n. 18652/2026_ (passaggio letto nel testo integrale della pronuncia)
 - reditatis variconosciuto per intero all'erede istante, e non pro-quota, in osservanza delprincipio secondo cui i crediti del de cuius, a differenza dei debiti, non siripartiscono tra i coeredi in modo automatico, in ragione delle rispettivequote, ma entrano a far parte della comunione ereditaria, essendo la regoladella ripartizione automatica dell'art. 757 c.c. prevista solo per i debiti.3. — _Corte di Cassazione — civile, sez. 2, n. 14268/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Da un lato, infatti, i meccanismi costitutivi dell'assunzione e della divisione si realizzano nel presente ed è solo una fictio iuris la retroattività dettata dall'art. 757 cod. civ.; da un altro lato, e soprattutto, è nel presente che si svolge il suddetto giudizio che non può tollerare una differenziazione, ove questa nell'attualità dovesse palesarsi come discriminatoria. — _Corte costituzionale, n. 15/2021_ (passaggio letto nel testo integrale della pronuncia)
 - Non è dubbio d'altra parte il carattere dichiarativo della divisione ereditaria, i cui effetti risalgono al momento dell'apertura della successione, così come dispone l'art. 757 del Codice civile. — _Corte costituzionale, n. 82/1957_ (passaggio letto nel testo integrale della pronuncia)
-- Trattandosi quindi dell’espansione all’intero bene della garanzia già gravante sulla quota della ricorrente, deve altresì escludersi che ricorra la dedotta violazione dell’art. 759 c.c., in quanto l’eventuale operatività della garanzia ipotecaria non deriva dall’inadempimento di un’obbligazione altrui, ma dal mancato adempimento dell’obbligazione garantita gravante sulla medesima ricorrente. — _Corte di Cassazione — civile, sez. 2, n. 12656/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 757 c.c., il quale, prevedendo che il coerede al quale siano stati assegnati tutti o l'unicocredito succede nel credito al momento dell'apertura della successione, rivela che icrediti ricadono nella comunione, ed è, inoltre, confermata dall'art. 760 c.c., che escludendo la garanzia per insolvenza del debitore di uncredito assegnato a un coerede, necessariamente presuppone che icrediti siano inclusi nella comunione; né, in contrario, può argomentarsi dagli artt. — _Corte di Cassazione — civile, sez. 2, n. 19318/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +54,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20664/2026, Corte di Cassazione — civile, sez. 2, n. 18652/2026, Corte di Cassazione — civile, sez. 2, n. 12656/2023.
 
 ## Fonti con versione
 - art. 757 c.c. (Diritto dell'erede sulla propria quota) — testo vigente, aggiornamento archivio n.d., versione `8db5ec1387eb426d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art757
@@ -71,12 +70,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 24/1966 (testo integrale) — versione `cc1:0a4f25e58c4f` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/24
-- Corte di Cassazione — civile, sez. 2, n. 20664/2026 (testo integrale) — versione `28b94354b638b148` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220664S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18652/2026 (testo integrale) — versione `e377aa889a2ba7a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218652S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 14268/2026 (testo integrale) — versione `f7d11f27951eb78f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214268O&rows=1&wt=json
 - Corte costituzionale, n. 15/2021 (testo integrale) — versione `cc1:0007e3d0e3c5` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/15
 - Corte costituzionale, n. 82/1957 (testo integrale) — versione `cc1:20b6bcfa4e2c` — https://www.cortecostituzionale.it/scheda-pronuncia/1957/82
-- Corte di Cassazione — civile, sez. 2, n. 12656/2023 (testo integrale) — versione `ba1f6c0819bcd26c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023212656S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 19318/2025 (testo integrale) — versione `d4207e88fd80bd56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025219318O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19318/2025, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|20664/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12656/2023

@@ -1,7 +1,7 @@
 # Atti: disposizioni generali
 
-- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 109 c.p.p., art. 110 c.p.p., art. 111 c.p.p., art. 111-bis c.p.p..
 
@@ -51,12 +51,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ciò precisato, la doglianza oggetto del primo motivo di ricorso èmanifestamente infondata.Va evidenziato che la lingua del processo è la lingua italiana (art. 109 cod.proc. pen.), ragione per la quale gli “atti” processuali sono redatti in linguaitaliana e soltanto di alcuni specifici “atti” del processo, indicati nell’art. — _Corte di Cassazione — penale, sez. 1, n. 39122/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 278408 - 01) e anche significativamente nel caso di mancata traduzione della sentenza, ai sensi dell'art. 109 cod. proc. pen. (Sez. — _Corte di Cassazione — penale, sez. 3, n. 27500/2026_ (passaggio letto nel testo integrale della pronuncia)
 - à nel procedimento che si svolge in sede di cognizione; l'esercizio ditale diritto, però, è regolamentato nell'ordinamento processuale, in modo da renderlocompatibile con le esigenze di certezza e celerità del processo e conforme ai principi relativialla tipicità dei mezzi di impugnazione.E’ pacifico che a lingua del processo è la lingua italiana (art. 109 cod. proc. pen.),pertanto gli “atti” del processo sono redatti in lingua italiana. — _Corte di Cassazione — penale, sez. 1, n. 21226/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 143 e seguenti, la figura dell'interprete, attribuendo all'autorità procedente il relativo potere di nomina qualora le parti coinvolte nel processo non ne conoscano la lingua ufficiale (che, in base all'art. 109 cod. proc. pen., è l'italiano), o non la conoscano a sufficienza per affrontare adeguatamente la dinamica processuale. — _Corte costituzionale, n. 254/2007_ (passaggio letto nel testo integrale della pronuncia)
 - 574 del 1988, sia le norme contenute negli artt. 109 del codice di procedura penale e 26 delle disposizioni di attuazione cod. — _Corte costituzionale, n. 337/2006_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 109, comma 2, del codice di procedura penale e dell'art. — _Corte costituzionale, n. 406/1999_ (passaggio letto nel testo integrale della pronuncia)
+- La legge processuale non fornisce una definizione di «emissione»dell’atto, mentre sono specificamente regolati la forma (art. 110 cod. proc.pen.), la data e sottoscrizione (art. — _Corte di Cassazione — penale, sez. 1, n. 28464/2026_ (passaggio letto nel testo integrale della pronuncia)
+- proc.pen.), la data e sottoscrizione (art. 111 cod. proc. pen.), il deposito telematico(art. — _Corte di Cassazione — penale, sez. 1, n. 28464/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 39122/2026, Corte di Cassazione — penale, sez. 3, n. 27500/2026, Corte di Cassazione — penale, sez. 2, n. 8648/2026, Corte di Cassazione — penale, sez. 2, n. 30568/2024.
 
 ## Fonti con versione
 - art. 109 c.p.p. (Lingua degli atti) — testo vigente, aggiornamento archivio n.d., versione `fd8f5b7d460c0d2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art109
@@ -86,12 +87,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 122 c.p.p. (Procura speciale per determinati atti) — testo vigente, aggiornamento archivio n.d., versione `96bcd934119236b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art122
 - art. 123 c.p.p. (Dichiarazioni e richieste di persone detenute o internate) — testo vigente, aggiornamento archivio n.d., versione `afaaa6ef97d8024b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art123
 - art. 124 c.p.p. (Obbligo di osservanza delle norme processuali) — testo vigente, aggiornamento archivio n.d., versione `e44cef57df7d4360` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art124
-- Corte di Cassazione — penale, sez. 1, n. 39122/2026 (testo integrale) — versione `0d10e426d2e14244` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139122S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 27500/2026 (testo integrale) — versione `c4a3cdc7d2402fef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026327500S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 21226/2026 (testo integrale) — versione `2ca0b0faf7ff519a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026121226S&rows=1&wt=json
 - Corte costituzionale, n. 254/2007 (testo integrale) — versione `cc1:91415b2f0d99` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/254
 - Corte costituzionale, n. 337/2006 (testo integrale) — versione `cc1:9a2009f4230e` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/337
 - Corte costituzionale, n. 406/1999 (testo integrale) — versione `cc1:8c8e82a80184` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/406
+- Corte di Cassazione — penale, sez. 1, n. 28464/2026 (testo integrale) — versione `f9f6b89935f0c7e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128464S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28464/2026, pronuncia:Corte di Cassazione — penale|27500/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39122/2026

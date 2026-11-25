@@ -1,6 +1,6 @@
 # Mediazione
 
-- ID: `ist-cc-mediazione` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-mediazione` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1754 c.c., art. 1755 c.c., art. 1756 c.c., art. 1757 c.c..
@@ -48,11 +48,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Infatti, ai sensi dell’art. 1754 cod. civ., si qualifica mediatore colui che mette in relazione due o più parti per la conclusione di un affare, mentre il diritto alla provvigione ex art. — _Corte di Cassazione — civile, sez. 2, n. 1238/2026_ (passaggio letto nel testo integrale della pronuncia)
-- affinché, accertata e dichiaratal’esistenza di un contratto di mediazione, la convenuta fosse condannataal pagamento in favore della ricorrente della relativa provvigione da valutarsi ex art. 1755 c.c., secondo le tariffe professionali, gli usi ovveroequità, e, comunque, non inferiore all’importo di euro 39.900,00, oltre gliinteressi maturati e maturandi dalla data della costituzione in mora sino alsoddisfo; in via subordinata, chiese la condanna di NGV Bus S.r.l. — _Corte di Cassazione — civile, sez. 2, n. 28929/2026_ (passaggio letto nel testo integrale della pronuncia)
-- del 5 gennaio 2024 accoglieva le domande diImmobiliare Magri e condannava i convenuti a pagare la provvigioneex art. 1755 c.c. rispettivamente dovuta.Kobus e Weber hanno impugnato la sentenza dinanzi alla Corted’appello di Venezia, riproponendo l’eccezione di difetto digiurisdizione del giudice italiano, indicando la giurisdizione del giudicetedesco, e cioè delle autorità giurisdizionale territorialmentecompetenti dello Stato membro nel cui territorio erano domiciliati gl — _Corte di Cassazione — civile, sez. U, n. 22465/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 12106 del 2003)”; b) “il codice qualifica come mediatore anche colui che ha ricevuto l'incarico di promuovere la conclusione dell'affare da una sola delle due parti (art. 1756 cod. civ.) ovvero colui che ha avuto l'incarico da una delle due parti di rappresentarla negli atti relativi all'esecuzione del contratto concluso con il suo intervento (art.1761 cod. — _Corte di Cassazione — civile, sez. 2, n. 27036/2025_ (passaggio letto nel testo integrale della pronuncia)
 - mediazione immobiliare stabiliva che “il compenso pattuito, salvo comunque l'integrale diritto al risarcimento del danno, vi sarà ugualmente dovuto nei seguenti casi:...b) nel caso che il sottoscritto, o altro soggetto avente diritti sull'immobile non accettasse la proposta di acquisto redatta conformemente all'incarico conferito (…) A norma dell'art. 1756 c.c. scaduto l'incarico, in caso di mancata vendita, nulla Vi sarà dovuto ad eccezione del rimborso delle spese, autorizzate e documentate da Voi sostenute per mio conto”. — _Corte di Cassazione — civile, sez. 2, n. 34487/2024_ (passaggio letto nel testo integrale della pronuncia)
 - imo, in quanto il secondo presta la sua attività nell’interesse di una parte con cui instaura un rapporto di collaborazione, raccogliendo proposte di contratto e trasmettendogliele, rimanendo comune la cornice della prestazione di un’intermediazione diretta a favorire la conclusione di un affare;in questa prospettiva, hanno posto in risalto come l’art. 1756 cod. civ. qualifichi mediatore anche colui che ha avuto l’incarico di promuovere la conclusione dell’affare da una sola delle due parti e come l’art. — _Corte di Cassazione — civile, sez. 2, n. 31228/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 18779), derivando altrimenti dalla presenza di vizi tali da impedire la definitiva attuazione dell'affare la perdita ex art. 1757, terzo comma, cod. civ., del diritto al compenso (Cass., Sez. — _Corte di Cassazione — civile, sez. 2, n. 33208/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 392), e quelle pronunce della Suprema Corte, che ai fini dell'applicazione dell'art.1758 cod. civ., danno rilievo per l'attribuzione del compenso a più mediatori, al concetto di concausalità ai fini della conclusione dell'affare, alle attività da ciascuno poste in essere ove il secondo mediatore riparta da posizioni già raggiunte nella trattativa dal primo mediatore (Cass. — _Corte di Cassazione — civile, sez. 2, n. 34633/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28929/2026, Corte di Cassazione — civile, sez. U, n. 22465/2026, Corte di Cassazione — civile, sez. 2, n. 10500/2025, Corte di Cassazione — civile, sez. 2, n. 9433/2025, Corte di Cassazione — civile, sez. 1, n. 5556/2025, Corte di Cassazione — civile, sez. 3, n. 6438/2025.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 32264/2025.
 
 ## Fonti con versione
@@ -83,11 +84,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 1238/2026 (testo integrale) — versione `cf69d72843479f04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201238S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28929/2026 (testo integrale) — versione `9350c4b5ba697c9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228929O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 22465/2026 (testo integrale) — versione `8564739d6da56812` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U22465O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27036/2025 (testo integrale) — versione `30440cd6fd6885d4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025227036O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 34487/2024 (testo integrale) — versione `4520bd24fbb3048f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024234487O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 31228/2024 (testo integrale) — versione `e4d377aad88d47c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024231228S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 33208/2024 (testo integrale) — versione `d0fcf4558901fa30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024233208O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 34633/2024 (testo integrale) — versione `15b94baf1cd71c60` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024234633O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33208/2024, pronuncia:Corte di Cassazione — civile|34633/2024, pronuncia:Corte di Cassazione — civile|22465/2026, pronuncia:Corte di Cassazione — civile|28929/2026

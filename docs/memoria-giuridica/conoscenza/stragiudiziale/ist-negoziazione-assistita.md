@@ -1,7 +1,7 @@
 # Negoziazione assistita (d.l. 132/2014)
 
-- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 10 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** invito a stipulare la convenzione di negoziazione assistita firmato dall'avvocato.
 
@@ -45,12 +45,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 132/14, dell’art. 3, co. 1, del d.l. n.132/2014, nonché del principio di cui agli artt. — _Corte di Cassazione — civile, sez. 3, n. 26412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il diritto alla restituzione, infatti, sorge solocome conseguenza della sentenza costitutiva che accoglie la domanda direvoca.L’art. 3 D.L. n. 132/2014, nello stabilire l'obbligo per le domande dipagamento, stabilisce che tale obbligo vale «fuori dei casi previsti [...]dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21935/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 162, e, in subordine, in riferimento agli artt. 3 e 24 Cost., del comma 5 del medesimo art. 3 del d.l. n. 132 del 2014. — _Corte costituzionale, n. 266/2019_ (passaggio letto nel testo integrale della pronuncia)
 - 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
-- L’appellante aveva ivi dedotto che l’interpretazione del combinato disposto di cui al citato art.3.6 e dell’art.4 d.l.132/2014 operata dal Tribunale di prime cure con riferimento alla interruzione del termine di decadenza alla data dell’8.4.2015 e all’ormai decorso anche del successivo termine di 30 giorni, doveva ritenersi erronea ed irragionevole dovendosi invece ritenere che dalla data di invio dell’invito alla negoziazione assistita dovesse tornare a decorrere un nuov — _Corte di Cassazione — civile, sez. 3, n. 3268/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il termine di decadenza previsto per legge di cui si discute nulla ha a che vedere con il termine di trenta giorni previsto dall’art. 4 d.l. 132/2014 per la risposta all’invito a stipulare la convenzione di negoziazione assistita e decorrente dal momento della ricezione dell’invito» (cfr. — _Corte di Cassazione — civile, sez. 3, n. 2345/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Né la moltiplicazione dei compiti affidati agli avvocati dello Stato (media-conciliazione ex art. 5 del decreto legislativo 4 marzo 2010, n. 28, recante l'«Attuazione dell'articolo 60 della legge 18 giugno 2009, n. — _Corte costituzionale, n. 133/2016_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, a mente dell’art. 2 d.l. 132/2014 la finalità della negoziazione assistita è “risolvere in via amichevole” una controversia, ma con la peculiarità che è stato approntato uno strumento preventivo volto ad evitare il successivo acc esso alla giustizia. — _Corte di Cassazione — civile, sez. 2, n. 3888/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Diversa, invece, è la finalità (e differenti sono la natura e le modalità) della «negoziazione assistita» introdotta dall'art. 2 del d.l. n. 132 del 2014, che il successivo suo art. — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
+- 162 del 2014; negoziazione assistita ex art. 2 del citato d.l. n. 132 del 2014) è riconducibile alle esigenze di «funzionalità degli uffici giudiziari» che hanno giustificato l'introduzione della disciplina transitoria derogatoria con riguardo ai magistrati (ulteriormente prorogata con riguardo a categorie specifiche). — _Corte costituzionale, n. 133/2016_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «negoziazione_obbligatoria»
@@ -58,7 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte di Cassazione — civile, sez. 3, n. 3268/2026, Corte di Cassazione — civile, sez. 2, n. 12531/2023, Corte di Cassazione — civile, sez. 3, n. 29672/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -74,12 +74,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 3, n. 26412/2026 (testo integrale) — versione `38b6979e36d4ae6b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326412O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21935/2026 (testo integrale) — versione `f05c2d6c87ffe234` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321935O&rows=1&wt=json
-- Corte costituzionale, n. 266/2019 (testo integrale) — versione `cc1:e7fe122ef8b0` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/266
 - Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
-- Corte di Cassazione — civile, sez. 3, n. 3268/2026 (testo integrale) — versione `6f419806e08667d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026303268O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 2345/2026 (testo integrale) — versione `e3491765214c5396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302345O&rows=1&wt=json
+- Corte costituzionale, n. 133/2016 (testo integrale) — versione `cc1:1f14282c367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/133
+- Corte di Cassazione — civile, sez. 2, n. 3888/2023 (testo integrale) — versione `d66e64cb18c2ca95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023203888O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +88,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|28758/2026
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte di Cassazione — civile|3888/2023, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26412/2026
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3268/2026

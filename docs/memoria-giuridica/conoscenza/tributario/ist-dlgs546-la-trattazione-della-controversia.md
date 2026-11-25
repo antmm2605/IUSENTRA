@@ -1,7 +1,7 @@
 # La trattazione della controversia
 
-- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 546/1992, art. 31 d.lgs. 546/1992, art. 32 d.lgs. 546/1992, art. 33 d.lgs. 546/1992.
 
@@ -13,7 +13,7 @@
 ## Presupposti
 - Se non ritiene di adottare preliminarnente i provvedimenti di cui all'art. 27, il presidente, scaduto in ogni caso il termine per la costituzione delle parti, fissa la trattazione della controversia secondo quanto previsto dagli articoli 33 e 34 e nomina il relatore. — _art. 30 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - La segreteria dà comunicazione alle parti costituite della data di trattazione almeno trenta giorni liberi prima. — _art. 31 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
-- Uguale avviso deve essere dato quando la trattazione sia stata rinviata dal presidente in caso di giustificato impedimento del relatore, che non possa essere sostituito, o di alcuna delle parti o per esigenze del servizio. 24. — _art. 31 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Uguale avviso deve essere dato quando la trattazione sia stata rinviata dal presidente in caso di giustificato impedimento del relatore, che non possa essere sostituito, o di alcuna delle parti o per esigenze del servizio. — _art. 31 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le parti possono depositare documenti fino a venti giorni liberi prima della data di trattazione osservato l'art. 24, comma 1. — _art. 32 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se una parte chiede la discussione in pubblica udienza e in presenza e un'altra parte chiede invece di discutere da remoto, la discussione avviene in presenza, fermo il diritto, per chi lo ha chiesto, di discutere da remoto. — _art. 33 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -48,12 +48,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - ta dalla norma emergenziale tra udienza didiscussione e trattazione scritta, deve essere richiamato l’orientamentodella prevalente giurisprudenza di questa Corte secondo cui, in tema dicontenzioso tributario, la trattazione del ricorso in camera di consiglioinvece che alla pubblica udienza, in presenza di un'istanza di una delle partiai sensi dell'art. 33 del d.lgs. n. 546 del 1992, integra una nullitàprocessuale che travolge la successiva sentenza per violazione del diritto didifesa (Cass. — _Corte di Cassazione — civile, sez. 5, n. 25199/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il terzo motivo di ricorso è stata denunciata la violazione e/o falsaapplicazione degli artt. 30, 31, 47 d.lgs. n. 546 del 1992, in relazione all’art.360, primo comma, n. — _Corte di Cassazione — civile, sez. 5, n. 21582/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 545 del 1992, avente ad oggetto la formazione del calendario delle udienze; che, infine, la designazione del giudice relatore è stata effettuata ai sensi dell'art. 30 del d.lgs. n. 546 del 1992; che il rimettente censura l'art. — _Corte costituzionale, n. 309/2007_ (passaggio letto nel testo integrale della pronuncia)
-- 17 bis, comma1, 2, 3 del d.lgs 546/1992 nonché dell'art. 31, comma 1 del d.lgs 546/1992.La ricorrente lamenta un error in procedendo in quanto il giudizio di primogrado sarebbe stato trattato anticipatamente, senza il rispetto del terminedi sospensione di novanta giorni previsto per la fase di reclamo emediazione, e senza la notifica dell’avviso di trattazione alla società, conconseguente lesione del diritto di difesa e del contraddi — _Corte di Cassazione — civile, sez. 5, n. 27329/2026_ (passaggio letto nel testo integrale della pronuncia)
-- elle parti agli indirizzi conosciuti, o comunque di mancata notifica, si compiano ricerche anagrafiche e raccolta di notizie sulla reperibilità dei destinatari”; che, fissata per la trattazione del ricorso la data dell'11 giugno 2001, la segreteria della Commissione tributaria aveva inviato l'avviso dell'udienza alla parte ricorrente, a norma dell'art. 31 del d. lgs. n. 546 del 1992, a mezzo raccomandata, presso lo studio del difensore domiciliatario, ma che, restituito il piego alla segreteria con la sola annotazione a timbro “al mittente”, l'avviso era stato comunicato presso la medesima segreteria, tramite il messo notificatore interno, a norma dell'art. — _Corte costituzionale, n. 12/2003_ (passaggio letto nel testo integrale della pronuncia)
 - 546 del 1992, il giudice avrebbe dovutoritenere ammissibile la produzione della documentazione, essendostato rispettato il termine di venti giorni liberi prima dell’udienzaprevisto dall’art. 32 d.lgs. n. 546 del 1992.2. — _Corte di Cassazione — civile, sez. 5, n. 28683/2026_ (passaggio letto nel testo integrale della pronuncia)
 - s.p.a.ed in via incidentale dal Comune, quest’ultimo per violazione dell’art. 32,comma 1, del d.lgs. n. 546 del 1992.Il giudice di secondo grado respinse l’appello osservando che idocumenti tardivamente prodotti in primo grado (con memoria illustrativadel 29.3.2018), non riprodotti in appello, non potevano essere consideratipoiché tale documentazione riguardava una produzione comunque irritualeex art. — _Corte di Cassazione — civile, sez. 5, n. 28470/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 2.1.‒ La CGT di Cagliari dà atto che la società, con memoria depositata ai sensi dell'art. 32 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 180/2025_ (passaggio letto nel testo integrale della pronuncia)
+- nei confronti di Riscossione Sicilia spa ed evidenzia che, non avendo nessuna delle parti costituite richiesto la discussione in pubblica udienza, la necessità di applicare l'art. 33, comma 1, del d.lgs. n. 546 del 1992, secondo il quale «[l]a controversia è trattata in camera di consiglio salvo che almeno una delle parti non abbia chiesto la discussione in pubblica udienza, con apposita istanza da depositare nella segreteria e notificare alle altre parti costituite entro il termine di cui all'art. — _Corte costituzionale, n. 73/2022_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 33, comma 1, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 260/1998_ (passaggio letto nel testo integrale della pronuncia)
+- 1.5.- L'ablazione delle norme in scrutinio, conclude la Commissione tributaria provinciale di Catania, avrebbe come effetto l'estensione a tutti i processi tributari dell'art. 34 del d.lgs. n. 546 del 1992 - recante la disciplina della trattazione in pubblica udienza - il cui contenuto precettivo, divenendo identico a quello di cui al combinato disposto degli artt. — _Corte costituzionale, n. 73/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -64,7 +64,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 28561/2026.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 21582/2026, Corte costituzionale, n. 309/2007, Corte di Cassazione — civile, sez. 5, n. 28561/2026, Corte di Cassazione — civile, sez. 5, n. 27329/2026, Corte costituzionale, n. 12/2003, Corte di Cassazione — civile, sez. 5, n. 28474/2026.
+- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 112/2000.
 
 ## Fonti con versione
 - art. 30 d.lgs. 546/1992 (Nomina del relatore e fissazione della data di trattazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `6c9765fc8dcdc51e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art30
@@ -85,12 +86,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 19 d.lgs. 546/1992 (Atti impugnabili e oggetto del ricorso) — testo vigente, aggiornamento archivio 21/11/2026, versione `96a6e88003c62a98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art19
 - art. 2 d.lgs. 546/1992 (Oggetto della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `a2f77704990559c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art2
 - Corte di Cassazione — civile, sez. 5, n. 25199/2026 (testo integrale) — versione `01b6ff822fc17c3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525199O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 21582/2026 (testo integrale) — versione `80c46371bccc100b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521582O&rows=1&wt=json
-- Corte costituzionale, n. 309/2007 (testo integrale) — versione `cc1:38f9fc71e787` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/309
-- Corte di Cassazione — civile, sez. 5, n. 27329/2026 (testo integrale) — versione `cb0d651979df87d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527329O&rows=1&wt=json
-- Corte costituzionale, n. 12/2003 (testo integrale) — versione `cc1:b9191af812a1` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/12
 - Corte di Cassazione — civile, sez. 5, n. 28683/2026 (testo integrale) — versione `c3a2f77457c6432a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528683O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 28470/2026 (testo integrale) — versione `da2ca966ae222b9f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528470O&rows=1&wt=json
+- Corte costituzionale, n. 180/2025 (testo integrale) — versione `cc1:e297bd757ed7` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/180
+- Corte costituzionale, n. 73/2022 (testo integrale) — versione `cc1:5680ecae437d` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/73
+- Corte costituzionale, n. 260/1998 (testo integrale) — versione `cc1:465650eb4cbe` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/260
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|180/2025, pronuncia:Corte costituzionale|260/1998, pronuncia:Corte costituzionale|73/2022, pronuncia:Corte costituzionale|309/2007, pronuncia:Corte di Cassazione — civile|21582/2026, pronuncia:Corte di Cassazione — civile|27329/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2003

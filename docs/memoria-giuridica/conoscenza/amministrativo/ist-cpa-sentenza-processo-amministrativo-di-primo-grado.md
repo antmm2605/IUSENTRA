@@ -1,7 +1,7 @@
 # Sentenza (processo amministrativo di primo grado)
 
-- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 88 c.p.a., art. 89 c.p.a., art. 90 c.p.a..
 
@@ -39,12 +39,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e/o comunque dell’art. 88 c.p.a. – motivazione apparente e/ocomunque palese contraddittorietà ed irrazionalità della motivazione anchein ordine all’ammissione della CTU”, nonché, ai sensi dell’art. — _Corte di Cassazione — civile, sez. U, n. 29317/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Sulla “tecnica di redazione” delle sentenze in generale, il legislatore consente sia l’utilizzo della forma per così dire “classica”, della quale fornisce indicazioni afferenti al contenuto “minimo” e “massimo” (art. 88 c.p.a.; art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7006/2026_ (passaggio letto nel testo integrale della pronuncia)
-- c.c.; Violazione art. 88 C.P.A., difetto di motivazione, motivazione apparente; Violazione degli art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5714/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo giudice sarebbe quindi incorso nella violazione dell’art. 88 c.p.a., con importanti conseguenze nel caso di specie, in ragione della asserita indeterminatezza dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 2872/2026_ (passaggio letto nel testo integrale della pronuncia)
 - r il giorno 16 giugno 2023, con “ avviso di udienza smaltimento merito straordinario ” del 7 marzo 2023; (iii) non vi è stata lettura del dispositivo da parte del primo giudice; (iv) la causa è stata trattenuta in decisione in data 16 giugno 2023 e la sentenza è stata pubblicata il 26 luglio 2023, dunque entro il termine di 45 giorni previsto dall’art. 89 c.p.a. per i giudizi ordinari; (v) la misura del contributo unificato, sia per il ricorso che per i motivi aggiunti, è stata pari all’importo prescritto per i ricorsi ordinari. 11. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9307/2025_ (passaggio letto nel testo integrale della pronuncia)
-- In ultimo, il Collegio respinge l’istanza di cancellazione ex art. 89 c.p.a. articolata da Wind Tre. 51. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5357/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Urga avesse ricevuto taluni attestati di stima i quali implicherebbero “ che il danno all’immagine è già stato riparato e che, non essendo stata richiesta di pubblicità della sentenza ex art. 90 c.p.a. la circostanza assumerebbe rilievo ai sensi dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 10478/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 29317/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5714/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2872/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5357/2025.
 
 ## Fonti con versione
 - art. 88 c.p.a. (Contenuto della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `9ee7a7f7a819dc16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art88
@@ -59,12 +57,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 90 c.p.a. (Pubblicità della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `036310a6d12090d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art90
 - art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
 - art. 7 c.p.a. (Giurisdizione amministrativa) — testo vigente, aggiornamento archivio 23/11/2026, versione `ab0e0ba2de3c8e65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art7
-- Corte di Cassazione — civile, sez. U, n. 29317/2026 (testo integrale) — versione `1b4d55b364b995a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29317O&rows=1&wt=json
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 7006/2026 (testo integrale) — versione `a2e178ac472b5fa0` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508502&nomeFile=202607006_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5714/2026 (testo integrale) — versione `306103bfcfa62c23` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202500943&nomeFile=202605714_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 2872/2026 (testo integrale) — versione `153837178fb3e1fb` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202406754&nomeFile=202602872_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 9307/2025 (testo integrale) — versione `2a3636c21e3cf38e` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401800&nomeFile=202509307_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5357/2025 (testo integrale) — versione `0d977e04e5aabf7f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202406908&nomeFile=202505357_11.html&subDir=Provvedimenti
+- CdS GIURISDIZIONALE - ROMA, sentenza n. 10478/2024 (testo integrale) — versione `92c02457318b51b9` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401928&nomeFile=202410478_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202410478/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505357/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202602872/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605714/2026, pronuncia:Corte di Cassazione — civile|29317/2026

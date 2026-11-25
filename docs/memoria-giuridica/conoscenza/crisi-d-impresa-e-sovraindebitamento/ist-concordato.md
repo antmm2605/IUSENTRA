@@ -1,6 +1,6 @@
 # Concordato preventivo
 
-- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per concordato preventivo (anche con riserva) al tribunale del centro degli interessi principali.
@@ -44,7 +44,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- lla procedura diliquidazione giudiziale della società cui seguì, in pendenza della procedurapreliquidatoria e prima della udienza di comparizione delle parti, lapresentazione da parte della società debitrice della domanda diomologazione degli accordi di ristrutturazione dei debiti e di transazionesu crediti tributari e previdenziali, ai sensi dell’art. 44, co.1 lett. a), d.lvo14/2019 (di seguito indicato “CCII”), con riserva di presentare ladocumentazione di cui all’art. — _Corte di Cassazione — civile, sez. 1, n. 27801/2026_ (passaggio letto nel testo integrale della pronuncia)
+- [TAG S.p.A.] presentò domanda perla concessione di un termine ai sensi dell’art. 44 c.c.i.i. (Codicedella crisi d’impresa e dell’insolvenza: d.lgs. n. 14 del 2019) epoi, alla scadenza del termine prorogato, la proposta e il pianoper l’ammissione al concordato preventivo, che ottenne parerecontrario del commissario giudiziale. — _Corte di Cassazione — civile, sez. 1, n. 27604/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -59,7 +59,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 84 d.lgs. 14/2019 (CCII) (Finalità del concordato preventivo) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcbd2f74ba183b51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art84
 - art. 87 d.lgs. 14/2019 (CCII) (Contenuto del piano di concordato) — testo vigente, aggiornamento archivio 21/11/2026, versione `5fd095a72d44ce99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art87
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
-- Corte di Cassazione — civile, sez. 1, n. 27801/2026 (testo integrale) — versione `308776412d74ad97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127801O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27604/2026 (testo integrale) — versione `b6bb712560bc9c4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127604O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -67,3 +67,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27801/2026
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|27801/2026

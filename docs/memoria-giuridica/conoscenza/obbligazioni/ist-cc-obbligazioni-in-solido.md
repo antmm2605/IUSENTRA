@@ -1,6 +1,6 @@
 # Obbligazioni in solido
 
-- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1292 c.c., art. 1293 c.c., art. 1294 c.c., art. 1295 c.c..
@@ -54,12 +54,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Vero è, piuttosto, che l’effetto paventato dal ricorrente puòessere neutralizzato nella fase attuativa del rapporto obbligatorio;infatti, per le obbligazioni solidali passive la regola fondamentale è chetutti i debitori siano tenuti ad una medesima prestazione in modo chel'adempimento di uno libera tutti i coobbligati (art. 1292 c.c.): in talsenso, l'avvenuto pagamento determina l'estinzione ipso iure del debitoanche nei confronti di tutti gli altri coobbligati (per tutte: Cass. — _Corte di Cassazione — civile, sez. 1, n. 27898/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Priva di fondamento è infine la deduzione subordinata disolidarietà: la solidarietà passiva presuppone una pluralità di debitori tenutialla medesima obbligazione (art. 1292 c.c.), presupposto che difetta unavolta accertato che la Spes non ha assunto l’obbligazione risarcitoria di cuiè causa.2. — _Corte di Cassazione — civile, sez. 2, n. 26535/2026_ (passaggio letto nel testo integrale della pronuncia)
 - nata, hariformato, rigettando l’opposizione e condannando Pastore e Ghezzani alpagamento di euro 73.652,15, oltre interessi, nonché alle spese dei duegradi di giudizio.La Corte territoriale ha ritenuto, in primo luogo, che il termine«ciascuno», utilizzato nel decreto ingiuntivo, sia coerente con la disciplinadelle obbligazioni solidali di cui agli artt. 1292 e 1294 c.c., giacché,secondo la lettera dell’art. — _Corte di Cassazione — civile, sez. 3, n. 25818/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Osserva che il riferimento, in queste ultime disposizioni, alla responsabilità solidale senza ulteriori specificazioni rimanda alla nozione generale di solidarietà contenuta nell'art. 1292 cod. civ., in forza della quale ogni condebitore può essere tenuto all'adempimento per la totalità. — _Corte costituzionale, n. 90/2018_ (passaggio letto nel testo integrale della pronuncia)
 - sarebbe tenuta all'adempimento per l'intero (art. 1292 del codice civile), e non potrebbe sollevare obiezioni in ordine alla scelta del creditore di pretendere da essa l'intero, ovvero, in assenza di un'apposita previsione del c.d. — _Corte costituzionale, n. 363/1995_ (passaggio letto nel testo integrale della pronuncia)
 - o la sentenza impugnata nella parte in cui ha posto a carico del correntista l’onere di allegazione del contratto di conto corrente, per il quale era stata eccepita l’inesistenza e nullità, in ordine al motivo d’appello concernente l’applicazione della capitalizzazione trimestrale degli interessi debitori,in violazione del divieto di anatocismo ex artt.1293 c.c. e 1418, comma 2, c.c. — _Corte di Cassazione — civile, sez. 1, n. 13745/2025_ (passaggio letto nel testo integrale della pronuncia)
+- esame le norme denunciate del codice civile producano una ingiustificata disparità di trattamento tra debitore principale singolo e condebitore solidale, e inversamente, tra coobbligati solidali, una altrettanto ingiustificata uniformità di trattamento di situazioni "ontologicamente e giuridicamente molto diverse", pur suscettibili, ai sensi dell'art. 1293 cod. civ., di diversa regolamentazione. — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -67,6 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27898/2026, Corte di Cassazione — civile, sez. 3, n. 34984/2024, Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte di Cassazione — civile, sez. 1, n. 27857/2026, Corte di Cassazione — civile, sez. 2, n. 16396/2026, Corte di Cassazione — civile, sez. 5, n. 9651/2026.
 
 ## Fonti con versione
 - art. 1292 c.c. (Nozione della solidarietà) — testo vigente, aggiornamento archivio n.d., versione `a450d364c779d645` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1292
@@ -96,12 +97,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 27898/2026 (testo integrale) — versione `2a2a7d053c7372dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127898O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 26535/2026 (testo integrale) — versione `e9c35634cca809e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226535O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25818/2026 (testo integrale) — versione `85733849f192a97b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325818I&rows=1&wt=json
 - Corte costituzionale, n. 90/2018 (testo integrale) — versione `cc1:3529a99c4f7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/90
 - Corte costituzionale, n. 363/1995 (testo integrale) — versione `cc1:54c27b62748a` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/363
 - Corte di Cassazione — civile, sez. 1, n. 13745/2025 (testo integrale) — versione `bc0d742fb8fe148b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025113745O&rows=1&wt=json
+- Corte costituzionale, n. 128/1990 (testo integrale) — versione `cc1:e69efa3d29c0` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/128
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|27898/2026

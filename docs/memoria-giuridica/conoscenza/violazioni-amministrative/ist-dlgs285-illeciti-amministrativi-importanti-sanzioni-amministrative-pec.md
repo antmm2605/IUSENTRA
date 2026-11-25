@@ -1,6 +1,6 @@
 # Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
 
-- ID: `ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec` · materia: violazioni amministrative · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec` · materia: violazioni amministrative · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 d.lgs. 285/1992 (codice della strada), art. 195 d.lgs. 285/1992 (codice della strada), art. 196 d.lgs. 285/1992 (codice della strada), art. 197 d.lgs. 285/1992 (codice della strada).
@@ -55,15 +55,15 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- azione di violazione»; che, in relazione ai fatti di causa, «allo stato non è dato sapere il numero di violazioni al Codice stradale, di cui è, ineluttabilmente, destinatario l'amministrato, esposto, com'è prevedibile, all'incombente di far fronte alle relative conseguenze, con aggravio e maggiore spesa»; che il sistema sanzionatorio previsto dall'art. 198, comma 2, del d.lgs. n. 285 del 1992, per il divieto di accesso nelle zone a traffico limitato, secondo cui ad ogni violazione corrisponde una sanzione, si porrebbe in contrasto con il principio di ragionevolezza, anche perché nel sistema tributario si sono introdotti i principi del concorso materiale delle violazioni e delle violazioni continuate, secondo la formula dell'art. — _Corte costituzionale, n. 39/2009_ (passaggio letto nel testo integrale della pronuncia)
+- Per la parte residua, il motivo non è fondato in quanto,secondo orientamento consolidato di questa Corte, «In tema diopposizione ad ordinanza ingiunzione per l'irrogazione di sanzioniamministrative - emessa in esito al ricorso facoltativo al Prefettoai sensi dell'art. 204 del d.lgs. 30 aprile 1992, n. 285, ovvero aconclusione del procedimento amministrativo ex art. — _Corte di Cassazione — civile, sez. L, n. 16210/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il primo motivo di ricorso è così rubricato: Violazione e falsa applicazione dell’articolo 196, comma 1, del d.lgs. 285/1992 (codice della strada), in combinato disposto con l’articolo 84 del d.lgs. — _Corte di Cassazione — civile, sez. 2, n. 5010/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 285 del 1992, la violazione e a falsa applicazione dell’art. 196, comma 1 d.lgs. n. 285 del 1992, in combinato disposto con l’art. — _Corte di Cassazione — civile, sez. 2, n. 378/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 380-bis.1 c.p.c.; CONSIDERATO CHE con un unico motivo di ricorso la parte ricorrente lamenta la violazione e/o falsa applicazione della norma di cui all’art. 196 D.Lgs. n. 285/1992 (C.d.S.) , in combinato disposto con l ’ art. — _Corte di Cassazione — civile, sez. 3, n. 20713/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 214, nella parte in cui non fa salvo il diritto del trasgressore, o degli altri soggetti indicati nell'art. 196 del d.lgs. n. 285 del 1992, a proporre ricorso al giudice di pace anche in caso di avvenuto pagamento della sanzione pecuniaria in misura ridotta, laddove questo sia stato necessitato dalla «scadenza del termine legislativamente previsto», e dalla «contemporanea presenza del termine per proporre opposizione»; che, riferisce il rimettente, con ricorso depositato in data 14 s — _Corte costituzionale, n. 335/2011_ (passaggio letto nel testo integrale della pronuncia)
-- 126-bis, comma 2, e dell'art. 196, commi 1, 2 e 3, del medesimo d.lgs. n. 285 del 1992, sollevata – in riferimento all'art. — _Corte costituzionale, n. 188/2006_ (passaggio letto nel testo integrale della pronuncia)
 - 6 (con disposizione che risulta, per così dire, “doppiata” – nella materia delle infrazioni stradali – da quella contenuta nell'art. 196 del d.lgs. n. 285 del 1992) ha «introdotto l'istituto della solidarietà, di derivazione civilistica, prevedendo la responsabilità in solido, con l'autore dell'illecito, del proprietario della cosa che servì a commettere la violazione», deve, però, riconoscersi che siffatta “solidarietà” «comporta il pagamento della somma pecuniaria scaturita dalla violazione amministrativa, — _Corte costituzionale, n. 27/2005_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 198, comma 2, del d.lgs. 30 aprile 1992, n. 285 (Nuovo codice della strada), e dell'art. — _Corte costituzionale, n. 39/2009_ (passaggio letto nel testo integrale della pronuncia)
+- In particolare, l’opponente rappresentavache entrambi i verbali risultavano a lui notificati soltanto in data 3 febbraio 2015 e, pertanto, oltre i termini di 90 giorni prescritti dall’art. 201 del d.lgs. n. 285/1992, recante il nuovo Codice della strada, con conseguente decadenza dal potere sanzionatorio. — _Corte di Cassazione — civile, sez. 2, n. 2857/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 201 del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), promosso con ordinanza del 19 luglio 2005 dal Giudice di pace di Prato, nel procedimento civile vertente tra la s.r.l. — _Corte costituzionale, n. 228/2006_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 201 del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada) promosso con ordinanza emessa il 15 aprile 1998 dal pretore di Macerata nei procedimenti civili riuniti vertenti tra Notari Paolo Augusto e la Polizia Municipale di Macerata, iscritta al n. — _Corte costituzionale, n. 149/2000_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -71,6 +71,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- art. 201 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 198/1996); il testo va letto con le pronunce della Corte.
+- art. 204-bis d.lgs. 285/1992 (cod. strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 114/2004); il testo va letto con le pronunce della Corte.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 5010/2026, Corte di Cassazione — civile, sez. 3, n. 20713/2025, Corte costituzionale, n. 335/2011, Corte costituzionale, n. 188/2006, Corte di Cassazione — civile, sez. 2, n. 19680/2024, Corte costituzionale, n. 462/2006.
 
 ## Fonti con versione
 - art. 194 d.lgs. 285/1992 (codice della strada) (Disposizioni di carattere generale) — testo vigente, aggiornamento archivio 21/11/2026, versione `2ea21ec2ece56088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art194
@@ -92,13 +95,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 207 d.lgs. 285/1992 (codice della strada) (Veicoli immatricolati all'estero o muniti di targa EE) — testo vigente, aggiornamento archivio 21/11/2026, versione `85723922e01adc7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art207
 - art. 208 d.lgs. 285/1992 (codice della strada) (Proventi delle sanzioni amministrative pecuniarie) — testo vigente, aggiornamento archivio 21/11/2026, versione `db3e90ddbf83ba99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art208
 - art. 209 d.lgs. 285/1992 (codice della strada) (Prescrizione) — testo vigente, aggiornamento archivio 21/11/2026, versione `df38eeb7641689ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art209
-- Corte costituzionale, n. 39/2009 (testo integrale) — versione `cc1:e1a7358bad28` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/39
-- Corte di Cassazione — civile, sez. 2, n. 5010/2026 (testo integrale) — versione `bbad3c9bdf7f3715` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026205010S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 16210/2026 (testo integrale) — versione `01b3f30194946697` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L16210O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 378/2026 (testo integrale) — versione `c8b52d0d7cebaf13` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026200378O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 20713/2025 (testo integrale) — versione `9a7b0ec8c3dceb9c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320713O&rows=1&wt=json
-- Corte costituzionale, n. 335/2011 (testo integrale) — versione `cc1:2f2f628fb083` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/335
-- Corte costituzionale, n. 188/2006 (testo integrale) — versione `cc1:bd5e61c7e432` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/188
 - Corte costituzionale, n. 27/2005 (testo integrale) — versione `cc1:9efc4cf057ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/27
+- Corte costituzionale, n. 39/2009 (testo integrale) — versione `cc1:e1a7358bad28` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/39
+- Corte di Cassazione — civile, sez. 2, n. 2857/2026 (testo integrale) — versione `4136f762e9efd2ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026202857S&rows=1&wt=json
+- Corte costituzionale, n. 228/2006 (testo integrale) — versione `cc1:63e78e23a04b` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/228
+- Corte costituzionale, n. 149/2000 (testo integrale) — versione `cc1:5271122e31aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/149
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|462/2006, pronuncia:Corte di Cassazione — civile|16210/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte costituzionale|188/2006, pronuncia:Corte costituzionale|335/2011, pronuncia:Corte di Cassazione — civile|20713/2025
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte costituzionale|462/2006, pronuncia:Corte di Cassazione — civile|5010/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

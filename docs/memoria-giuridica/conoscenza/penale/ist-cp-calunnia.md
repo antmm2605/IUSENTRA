@@ -1,7 +1,7 @@
 # Calunnia
 
-- ID: `ist-cp-calunnia` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-calunnia` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 368 c.p..
 
@@ -13,7 +13,7 @@
 ## Presupposti
 - Chiunque, con denunzia, querela, richiesta o istanza, anche se anonima o sotto falso nome, diretta all'Autorità giudiziaria o ad un'altra Autorità che a quella abbia obbligo di riferirne o alla Corte penale internazionale, incolpa di un reato taluno che egli sa innocente, ovvero simula a carico di lui le tracce di un reato, è punito con la reclusione da due a sei anni. — _art. 368 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena è aumentata se s'incolpa taluno di un reato pel quale la legge stabilisce la pena della reclusione superiore nel massimo a dieci anni, o un'altra pena più grave. — _art. 368 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La reclusione è da quattro a dodici anni, se dal fatto deriva una condanna alla reclusione superiore a cinque anni; è da sei a venti anni, se dal fatto deriva una condanna all'ergastolo; e si applica la pena dell'ergastolo, se dal fatto deriva una condanna alla pena di morte. 287. — _art. 368 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La reclusione è da quattro a dodici anni, se dal fatto deriva una condanna alla reclusione superiore a cinque anni; è da sei a venti anni, se dal fatto deriva una condanna all'ergastolo; e si applica la pena dell'ergastolo, se dal fatto deriva una condanna alla pena di morte. — _art. 368 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -40,10 +40,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - emessa dal Tribunale di Como il 10 gennaio 2019,confermata dalla Corte di appello di Milano con sentenza del 19 giugno 2020 edivenuta irrevocabile in data 28 gennaio 2021.Con la sentenza menzionata è stata affermata la penale responsabilità delPapale in relazione al reato di calunnia ai sensi dell’art. 368 cod. pen. ai danni diGiovanni Cranchi ritenuto dai Giudici di merito ingiustamente incolpato del reatodi appropriazione indebita di un’imbarcazione affidatagli per il rimessaggio.2. — _Corte di Cassazione — penale, sez. 2, n. 39559/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., che risultava indicata nel punto 3 del certificato del casellario giudiziale, il ricorrente era stato condannato, per il reato di cui all'art. 368 cod. pen. alla pena di dieci mesi e venti giorni di reclusione. — _Corte di Cassazione — penale, sez. 1, n. 38631/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., commessi a Surbo nelle date del 29 marzo e del 14 aprile 2019 (capo A), di cui agli artt. 368 cod. pen., 81, secondo comma, 336, cod. — _Corte di Cassazione — penale, sez. 6, n. 38603/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sul versante del diritto penale sostanziale, d'altra parte, né il silenzio né le false informazioni rese dalla persona sottoposta alle indagini o dall'imputato in sede di interrogatorio danno luogo di per sé a responsabilità penale, fatte salve le ipotesi - in particolare - in cui essi accusino falsamente altri di avere commesso il reato (art. 368 cod. pen.) ovvero affermino falsamente essere avvenuto un reato in realtà mai realizzato (art. — _Corte costituzionale, n. 111/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 14.- Il rimettente fornisce una descrizione analitica circa l'andamento del giudizio a quo, concernente un reato di calunnia (art. 368 cod. pen.) e pendente in fase dibattimentale fin dal novembre del 2016, con ripetuti eventi di interruzione e sospensione del corso del termine prescrizionale, ed anche con rinvii d'udienza determinati dalla recente legislazione d'emergenza. — _Corte costituzionale, n. 278/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +47,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 38631/2026, Corte di Cassazione — penale, sez. 6, n. 38603/2026, Corte costituzionale, n. 111/2023, Corte costituzionale, n. 278/2020.
 
 ## Fonti con versione
 - art. 368 c.p. (Calunnia) — testo vigente, aggiornamento archivio n.d., versione `933588d47bd2a99a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art368
@@ -60,10 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - Corte di Cassazione — penale, sez. 2, n. 39559/2026 (testo integrale) — versione `74a4134e1d1330b9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239559S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 38631/2026 (testo integrale) — versione `288471ec312892d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138631S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 38603/2026 (testo integrale) — versione `947995455ea405d6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638603S&rows=1&wt=json
-- Corte costituzionale, n. 111/2023 (testo integrale) — versione `cc1:fbb0ed2c766e` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/111
-- Corte costituzionale, n. 278/2020 (testo integrale) — versione `cc1:65b0984f87da` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/278
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|278/2020, pronuncia:Corte di Cassazione — penale|38603/2026, pronuncia:Corte di Cassazione — penale|38631/2026

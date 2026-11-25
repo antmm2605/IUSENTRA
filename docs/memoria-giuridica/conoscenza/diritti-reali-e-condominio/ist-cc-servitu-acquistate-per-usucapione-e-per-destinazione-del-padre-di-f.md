@@ -1,7 +1,7 @@
 # Servitù acquistate per usucapione e per destinazione del padre di famiglia
 
-- ID: `ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1061 c.c., art. 1062 c.c..
 
@@ -43,10 +43,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Ilgiudice d’appello aveva riconosciuto l’usucapione senza trattare il motivosull’inesistenza di opere visibili destinate all’esercizio della servitù, cosìviolando l’art. 1061 c.c.; l’accertamento dell’apparenza, che presupponevala considerazione dello stato dei luoghi e la valutazione di ogni elementoprobatorio relativo ai luoghi stessi, era rimesso al giudice del rinvio, cheavrebbe dovuto attenersi al principio per cui, in materia di passaggio, nonbasta un percorso idoneo allo scopo, occorrendo un quid pluris di operevisib — _Corte di Cassazione — civile, sez. 2, n. 27780/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 1061 c.c. edell’art. — _Corte di Cassazione — civile, sez. 2, n. 21769/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo denunzia violazione dell’art. 1062 c.c., nonchéomesso esame di un fatto controverso e decisivo per il giudizio. La ricorrente censura la sentenza impugnata in punto allacostituzione di una servitù per destinazione del padre di famiglia,esclusa per mancanza dell — _Corte di Cassazione — civile, sez. 2, n. 28230/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3)c.p.c., la ricorrente si duole della violazione o falsa applicazione dell’art.1062 c.c., giacché la Corte distrettuale avrebbe riconosciuto la costituzione della servitù di acquedotto pur non sussistendone ipresupposti, atteso che il contratto con cui le parti originarie avevanoacquistato i fondi in controve — _Corte di Cassazione — civile, sez. 2, n. 27557/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l’appellante avevafondato la pretesa di accertamento della servitù sulla lettura congiuntadegli atti di compravendita del 1957 e del 1961.Secondo il ricorrente, la domanda originaria e il successivogravame non erano diretti a far valere una servitù di fonte negoziale,bensì una servitù costituita per destinazione del padre di famiglia, aisensi dell’art. 1062 c.c.; i contratti venivano richiamati non come titolo costitutivo della servitù, ma come elementi confermativi dellapreesistente destinazione impressa dall’originario unico proprietario. — _Corte di Cassazione — civile, sez. 2, n. 26137/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21769/2026, Corte di Cassazione — civile, sez. 2, n. 28230/2026, Corte di Cassazione — civile, sez. 2, n. 27557/2026, Corte di Cassazione — civile, sez. 2, n. 26137/2026.
 
 ## Fonti con versione
 - art. 1061 c.c. (Servitù non apparenti) — testo vigente, aggiornamento archivio n.d., versione `5d9150054367da48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1061
@@ -67,10 +64,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 27780/2026 (testo integrale) — versione `8674e9302b7cdda7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227780O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21769/2026 (testo integrale) — versione `4db5907736ec876b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221769S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28230/2026 (testo integrale) — versione `abf34ac61ae4700e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228230O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27557/2026 (testo integrale) — versione `9bb27b49e44362b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227557O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26137/2026 (testo integrale) — versione `b818f690a4e430c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226137O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21769/2026, pronuncia:Corte di Cassazione — civile|28230/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26137/2026, pronuncia:Corte di Cassazione — civile|27557/2026

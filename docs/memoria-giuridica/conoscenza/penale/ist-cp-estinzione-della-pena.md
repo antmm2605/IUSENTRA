@@ -1,6 +1,6 @@
 # Estinzione della pena
 
-- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 171 c.p., art. 172 c.p., art. 173 c.p., art. 174 c.p..
@@ -14,7 +14,7 @@
 - La morte del reo, avvenuta dopo la condanna, estingue la pena. — _art. 171 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando, congiuntamente alla pena della reclusione, è inflitta la pena della multa, per l'estinzione dell'una e dell'altra pena si ha riguardo soltanto al decorso del tempo stabilito per la reclusione. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di concorso di reati si ha riguardo, per l'estinzione della pena, a ciascuno di essi, anche se le pene sono state inflitte con la medesima sentenza. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'estinzione delle pene non ha luogo, se si tratta di recidivi, nei casi preveduti dai capoversi dell'articolo 99, o di delinquenti abituali, professionali o per tendenza; ovvero se il condannato, durante il tempo necessario per l'estinzione della pena, riporta una condanna alla reclusione per un delitto della stessa indole. 90. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'estinzione delle pene non ha luogo, se si tratta di recidivi, nei casi preveduti dai capoversi dell'articolo 99, o di delinquenti abituali, professionali o per tendenza; ovvero se il condannato, durante il tempo necessario per l'estinzione della pena, riporta una condanna alla reclusione per un delitto della stessa indole. — _art. 172 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tale termine è raddoppiato se si tratta di recidivi, nei casi preveduti dai capoversi dell'articolo 99, ovvero di delinquenti abituali, professionali o per tendenza. — _art. 173 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -48,10 +48,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il decesso di Serafina Dibenedetto dopo la condanna estingue la pena ai sensidell’art. 171 cod. pen., determinando il venir meno dell’interesse alla definizionedell’incidente di esecuzione che ha determinato il conflitto. — _Corte di Cassazione — penale, sez. 1, n. 16180/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., la declaratoria di estinzione della pena di cui all'art.171 cod. pen. nelle forme espressamente previste dall'art. — _Corte di Cassazione — penale, sez. 5, n. 40764/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pace, il giudice è tenuto in tali ipotesi a diminuire la pena sino a un terzo.L'estensione alla disposizione censurata della possibilità di attenuazione della pena già prevista dall'art. 171, numero 2), cod. pen. mil . — _Corte di Cassazione — penale, sez. 1, n. 33372/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 168 e 169 sì) all'art. 171 del codice penale militare di pace, il cui n. — _Corte costituzionale, n. 280/1987_ (passaggio letto nel testo integrale della pronuncia)
-- riforma Cartabia,ha, come suo inevitabile corollario, che in quel periodo non possa decorrereneppure il termine di cui all'art. 172 cod. pen.2. — _Corte di Cassazione — penale, sez. 1, n. 40610/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il Tribunale, in particolare, escludeva la compiuta decorrenza del termine decennale di prescrizione ai sensi dell'art. 172 cod. pen., rilevando che, nel decennio intercorso dalla data di irrevocabilità della sentenza di condanna sopra richiamata, erano passate in giudicato tre sentenze di condanna che riconoscevanola recidiva qualificata nei confronti di Cuppone Alessandro, in relazione a reati della stessa indole, in tal modo integrando entrambe le ragioni ostative previste da — _Corte di Cassazione — penale, sez. 1, n. 40415/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., deducendo l'omessa considerazione del termine minimo per l'estinzione della pena (nella specie fissato in dieci anni) e la sussistenza del divieto posto dal comma sesto dell'art. 172 cod. pen., essendo il condannato recidivo agli effetti dei capoversi dell'art. — _Corte di Cassazione — penale, sez. 1, n. 39796/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Inoltre, il giudice dell'esecuzione ha escluso l'avvenuta estinzione della pena in questione ritenendo che il relativo termine fosse di dieci anni, ai sensi dell'art. 173 cod. pen., in ragione delle condanne inflitte alla Cicino dal Tribunale di Pesaro con le sentenze pronunciate il 10 settembre 2010 ed il 20 maggio 2011, che, però, riguardano sempre un differente soggetto (il già citato e non meglio identificato ‘Monticellig. — _Corte di Cassazione — penale, sez. 1, n. 33296/2026_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 173 del codice penale militare di pace, promosso nell'ambito di un procedimento penale con ordinanza emessa il 29 febbraio 2000, iscritta al n. — _Corte costituzionale, n. 39/2001_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 175 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 225/1975, Corte cost. n. 155/1984, Corte cost. n. 304/1988); il testo va letto con le pronunce della Corte.
+- art. 177 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 282/1989, Corte cost. n. 161/1997, Corte cost. n. 418/1998); il testo va letto con le pronunce della Corte.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 33372/2024, Corte costituzionale, n. 280/1987, Corte di Cassazione — penale, sez. 1, n. 40610/2026, Corte di Cassazione — penale, sez. 3, n. 35870/2026, Corte di Cassazione — penale, sez. 6, n. 33633/2026, Corte costituzionale, n. 25/2023.
 
 ## Fonti con versione
 - art. 171 c.p. (Morte del reo dopo la condanna) — testo vigente, aggiornamento archivio n.d., versione `15d0e3b3e7429d9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art171
@@ -74,10 +77,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 181 c.p. (Riabilitazione nel caso di condanna all'estero) — testo vigente, aggiornamento archivio n.d., versione `6cf57db94aad0fb3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art181
 - Corte di Cassazione — penale, sez. 1, n. 16180/2026 (testo integrale) — versione `07ea780e1393ee99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026116180S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 40764/2024 (testo integrale) — versione `e66e2d8b47588b5c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024540764O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 33372/2024 (testo integrale) — versione `01da5b9fc8d261ea` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024133372S&rows=1&wt=json
-- Corte costituzionale, n. 280/1987 (testo integrale) — versione `cc1:dc0fd8cf5c2d` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/280
-- Corte di Cassazione — penale, sez. 1, n. 40610/2026 (testo integrale) — versione `14105db7fcb8b188` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140610S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 40415/2026 (testo integrale) — versione `641beab600d5b2cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140415S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 39796/2026 (testo integrale) — versione `66d5134d023ad4b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139796S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 33296/2026 (testo integrale) — versione `72f62c6119fb18f9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026133296S&rows=1&wt=json
+- Corte costituzionale, n. 39/2001 (testo integrale) — versione `cc1:649558d4cb1e` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/39
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|39/2001, pronuncia:Corte di Cassazione — penale|33296/2026, pronuncia:Corte di Cassazione — penale|39796/2026, pronuncia:Corte costituzionale|280/1987, pronuncia:Corte di Cassazione — penale|33372/2024, pronuncia:Corte di Cassazione — penale|40610/2026
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

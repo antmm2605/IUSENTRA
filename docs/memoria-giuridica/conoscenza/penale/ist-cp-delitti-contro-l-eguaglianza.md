@@ -1,7 +1,7 @@
 # Delitti contro l'eguaglianza
 
-- ID: `ist-cp-delitti-contro-l-eguaglianza` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-eguaglianza` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 604-bis c.p., art. 604-ter c.p..
 
@@ -41,8 +41,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- trema destra e recante una scritta offensiva in dialetto calabrese, chiaramenteindirizzata a cittadini di altra nazionalità o comunque ad italiani di seconda o terzagenerazione (episodio per il quale al LA FACE erano stati applicati gli arrestidomiciliari, poi sostituiti con misura non custodiale, nel procedimento instauratoper il reato di cui all’art. 604-bis cod. pen.). — _Corte di Cassazione — penale, sez. 3, n. 40613/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con ordinanza del 16 aprile 2026 il Tribunale per i minorenni di L’Aquila,quale giudice del riesame, ha parzialmente riformato l’ordinanza cautelare diapplicazione della custodia in carcere, emessa dal giudice per le indaginipreliminari presso il Tribunale dei minorenni di L’Aquila, nei confronti diXXXXXXXXXXXXXXX in relazione ai reati di cui agli artt. 604-bis e 270-quinquiescod. pen., sostituendo la misura con quella del collocamento in idonea comunitàeducativa con divieto assoluto di utilizzo di dispositivi informatici.Il ricorrente, che all’epoca dei fatti, risalenti al 2024, aveva quindici anni, èstato ritenuto gravemente indiziato di aver scambiato su social networkcomunicazioni finalizzate a promuovere azioni violente e t — _Corte di Cassazione — penale, sez. 1, n. 28425/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., con sentenza della Corte di assise di Napoli, sodalizio operante anche attraverso la diffusione del sito web dell’associazione “Ordine di Hagal”, e l’utilizzazione di altri social media,e per il reato di cui all’art.604 bis cod. pen., per avere compiuto attività di propaganda delle idee, fondate sulla superiorità e sull’odio razziale ed etnico,e di istigazione a commettere atti di discriminazione e di violenza per motivi razziali ed etnici, fondati anche sulla minimizzazione e sull’apologiadella Shoah. — _Corte di Cassazione — penale, sez. 5, n. 36665/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Con la pronuncia impugnata, la Corte d’appello di Roma, in riforma dellasentenza di primo grado, esclusa la contestata aggravante dell’odio razziale, di cuiall’art. 604-ter cod. pen., ha rideterminato la pena in sei mesi di reclusione,confermando il risarcimento del danno in favore della parte civile.3. — _Corte di Cassazione — penale, sez. 6, n. 37812/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e, comunque, richiedeva il contenimento dell’arco temporale diconsumazione fatti in epoca successiva alla fine dell’anno 2018; contestavaaltresì la sussistenza della circostanza aggravante di cui all’art. 604-ter cod.pen.L’atto di appello era invece totalmente silente sulle altre circostanzeaggravanti ancorché nella sentenza del Tribunale si facesse espresso riferimento(pagg. — _Corte di Cassazione — penale, sez. 2, n. 33386/2026_ (passaggio letto nel testo integrale della pronuncia)
@@ -54,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 40613/2026, Corte di Cassazione — penale, sez. 1, n. 28425/2026.
 
 ## Fonti con versione
 - art. 604-bis c.p. (Propaganda e istigazione a delinquere per motivi di discriminazione razziale etnica e religiosa) — testo vigente, aggiornamento archivio n.d., versione `9039796754c35f74` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art604bis
@@ -63,8 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 3, n. 40613/2026 (testo integrale) — versione `e7fa846d63cb98ad` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340613S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 28425/2026 (testo integrale) — versione `9ec1293d616b7ce2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128425S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 36665/2025 (testo integrale) — versione `d5801bfdc05002fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025536665S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 37812/2026 (testo integrale) — versione `9d962944c07ec8cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637812S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 2, n. 33386/2026 (testo integrale) — versione `bc073294bd782a1b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026233386S&rows=1&wt=json
@@ -72,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28425/2026, pronuncia:Corte di Cassazione — penale|40613/2026

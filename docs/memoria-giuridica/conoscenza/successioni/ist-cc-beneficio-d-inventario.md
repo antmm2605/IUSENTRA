@@ -1,6 +1,6 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..
@@ -52,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - l’erronea applicazione dei principi in materia di accettazionedell’eredità con beneficio di inventario ex artt. 484 ss c.c. e in tema diliquidazione dei beni ereditari, oltre che l’erronea applicazione dei principiin materia di corretta ripartizione dell’onere della prova.2.2. — _Corte di Cassazione — civile, sez. 5, n. 20852/2026_ (passaggio letto nel testo integrale della pronuncia)
 - può, a suavolta, precedere o seguire detto inventario.Il Collegio ha rilevato, inoltre, che con atto depositato il14/9/2017, in ossequio al disposto dell’art. 485 c.c., per cuil’eventuale proroga del termine va richiesta al Tribunale, DeniBuffoli avanzò formale istanza al Tribunale di proroga del termineper la redazione dell’inventario; con tale atto la Buffoli riconobbe,a parere del giudice di secondo grado, espressamente di averiniziato la redazione dell’inventario dei beni del marito, ma di nonaverlo ultimato — _Corte di Cassazione — civile, sez. 2, n. 22239/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Civ.», deducendo l’erroneità della sentenza impugnataladdove ha valorizzato la mancata esibizione dell’inventarioereditario inerente alla delazione di Gianni Hoepli, nonavvedendosi che, a norma dell’art. 485 cod. civ., per il caso dierede nel possesso dei beni ereditari, e dell’art. — _Corte di Cassazione — civile, sez. 1, n. 21931/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice, in particolare, osservò che il convenutoera rimasto nel possesso dei beni ereditari dal decesso di entrambi i danticausa, sicché, ai sensi dell’art. 485 c.c., doveva ritenersi erede puro esemplice, non avendo effettuato l’inventario dei beni caduti in successionenei tre mesi successivi.2.- Avverso tale sentenza, ha proposto appello Dall’Igna Enzoriproponendo la tesi che l’appellante non poteva essere considerato come Numero di raccolta general — _Corte di Cassazione — civile, sez. 2, n. 21468/2026_ (passaggio letto nel testo integrale della pronuncia)
 - n.12987/2020).In tal senso anche la meno recente Cass.n.22870/2015 ha chiarito chenell'ipotesi di interruzione del processo per morte di una delle parti incorso di giudizio, la relativa "legitimatio ad causam" si trasmette all'erede,ma il ricorso per riassunzione notificato individualmente nei confronti deichiamati all'eredità ex art. 486 c.c. è idoneo ad instaurare un validorapporto processuale tra notificante e destinatario della notifica, se questiriveste la qualità di successore universale della parte deceduta ex art. — _Corte di Cassazione — civile, sez. 3, n. 9900/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Come tale, a differenza del chiamato che non abbia ancora accettato, ilquale a norma dell'art. 486 c.c., sta in giudizio in rappresentanza dell'eredità, l'erede beneficiato è legittimato in proprio a resistere e a contraddire, tant'è che l'eventuale pronuncia di condanna al pagamento dell'intero debito ereditario va emessa nei suoi confronti, salvo che, in concreto, la responsabilità andrà contenuta intra vires hereditatis nel caso in cui egli abbia — _Corte di Cassazione — civile, sez. 1, n. 17382/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. 2, n. 34852/2023, Corte di Cassazione — civile, sez. 2, n. 15573/2022.
 
 ## Fonti con versione
 - art. 484 c.c. (Accettazione col beneficio d'inventario) — testo vigente, aggiornamento archivio n.d., versione `a7feb73017c418ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art484
@@ -94,8 +95,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 2, n. 22239/2026 (testo integrale) — versione `09f871902d6e88ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222239O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 20852/2026 (testo integrale) — versione `ae94e332b0e265cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026520852S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 21931/2026 (testo integrale) — versione `b8d4fd997097356d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121931O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21468/2026 (testo integrale) — versione `e292dda9f2ef1ee8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221468O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 9900/2026 (testo integrale) — versione `2a04f2de64b2840e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309900O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 17382/2024 (testo integrale) — versione `6e91bfab77d67c66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024117382I&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024, pronuncia:Corte di Cassazione — civile|21468/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

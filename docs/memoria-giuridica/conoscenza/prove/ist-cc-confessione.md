@@ -1,7 +1,7 @@
 # Confessione
 
-- ID: `ist-cc-confessione` · materia: prove · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-confessione` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2730 c.c., art. 2731 c.c., art. 2732 c.c., art. 2733 c.c..
 
@@ -39,12 +39,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Violazione e/o falsaapplicazione degli artt. 2730 c.c., 116 c.p.c. — _Corte di Cassazione — civile, sez. 5, n. 28200/2026_ (passaggio letto nel testo integrale della pronuncia)
-- braio 2026, la ricorrente ha chiestola modifica della proposta di decisione osservando che la controparte avevadichiarato, a pagina 2 del controricorso, di aver notificato in data 20 giugno2024 la sentenza impugnata, in conformità a quanto già dedotto nel ricorsoper cassazione, e che tale ammissione, costituendo confessione giudizialeai sensi dell'art. 2730 c.c., rendeva il fatto pacifico e non controverso: dun-que, non era necessario depositare la PEC di notifica (che è stata allegataall'istanza). — _Corte di Cassazione — civile, sez. 1, n. 26569/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Invecela confessione può essere resa dalla persona capace di disporre deldiritto (art. 2731 Cod. Civ.) e il complesso delle norme del R.D. — _Corte di Cassazione — civile, sez. 1, n. 23778/2026_ (passaggio letto nel testo integrale della pronuncia)
 - della Corte di merito, ancorata al tenoretestuale della dichiarazione e al contesto in cui si colloca, e reputatamquam non esset il riferimento, per contro dirimente ai fini dellavincolatività della confessione, alla capacità di disporre del diritto.La Corte di merito, invero, pone in risalto la titolarità del credito incapo all’INPS e richiama l’art. 2731 cod. civ., che subordina l’efficaciadella confessione alla provenienza da «persona capace di disporre deldiritto, a cui i fatti confessati si riferiscono», sancendo vincoli rigorosiper la confessione resa dal rappresentante.A tal proposito, non sono state mosse contestazioni idonee ainfirmare la premessa argomentativa della decisione d’appello.5.3.– Contro — _Corte di Cassazione — civile, sez. L, n. 21435/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2702 c.c., non avendo capacità dispositivadel diritto ex art. 2731 c.c.; invero, la valutazione degli effettidella confessione stragiudiziale è diversamente orientata ex art. c.c. — _Corte di Cassazione — civile, sez. L, n. 21267/2026_ (passaggio letto nel testo integrale della pronuncia)
-- eruna sua quota.Né il ricorrente ha contestato, in questa sede, la violazionedei canoni interpretativi in ordine all’estensione (quantitativa)della quietanza.Quanto alla valenza confessoria della quietanza, si osservache non risulta, per un verso, che il creditore opposto abbia maidedotto la revoca della quietanza per errore di fatto, ai sensidell’art. 2732 c.c., nei gradi di merito e, per altro verso, che legeneriche dichiarazioni rese dal debitore in sede di interpello,neppure riportate testualmente nel ricorso ai finidell’autosufficienza, dimostrino validamente l’errore di fatto osmentiscano la valenza di quietanza del documento.Ed invero la quietanza, quale dichiarazione di scienza delcreditore assimi — _Corte di Cassazione — civile, sez. 2, n. 22508/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L’estratto di ruoloazzerato, in particolare, corrisponderebbe a una quietanza.Inoltre, la dichiarazione di saldo, resa in udienza il 27 novembre2012 dal legale rappresentante di Equitalia Nord s.p.a., siconfigurerebbe come confessione giudiziale e potrebbe essereinvalidata solo per errore di fatto o violenza (art. 2732 cod. civ.),- 3 - fattispecie, queste ultime, che nell’odierno giudizio non sarebbero statededotte.2.– Con la seconda critica (art. — _Corte di Cassazione — civile, sez. L, n. 21435/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3), c.p.c., la violazione e falsa- 3 -Numero registro generaalep 1p3l5i8c9a/2z02i1one dell’art. 2733 c.c., per avere la NCoumrteer od ’dai prapceclloolt ad gi enerale 28277/2026 Brescia omesso di valutare il contenuto confessorio degli scrittidifensivi di controparte, nei quali la difesa dell’Inail avevainquadrato l’istanza del 25 novembre 2016, di rettificadell'inquadramento, nella fattispecie di — _Corte di Cassazione — civile, sez. L, n. 28277/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28200/2026, Corte di Cassazione — civile, sez. 1, n. 26569/2026, Corte di Cassazione — civile, sez. 1, n. 26571/2026, Corte di Cassazione — civile, sez. 2, n. 22508/2026, Corte costituzionale, n. 158/1991, Corte di Cassazione — civile, sez. 1, n. 29237/2026.
 
 ## Fonti con versione
 - art. 2730 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `cb8dabc6a7420c09` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2730
@@ -63,12 +63,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 152 c.p.c. (Termini legali e termini giudiziari) — testo vigente, aggiornamento archivio n.d., versione `b3abfa7bf39b8e9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art152
 - art. 323 c.p.c. (Mezzi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `fefefaa31ad85cc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art323
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- Corte di Cassazione — civile, sez. 5, n. 28200/2026 (testo integrale) — versione `a43f39d5565e1561` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528200O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26569/2026 (testo integrale) — versione `06688dc33f8babfc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126569O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 23778/2026 (testo integrale) — versione `cfd38cd2f1eb7f72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123778O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 21435/2026 (testo integrale) — versione `55c50639bc667fd7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21435O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 21267/2026 (testo integrale) — versione `9b5b14325a22bf60` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21267O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 22508/2026 (testo integrale) — versione `00c61843688d246f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222508S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 28277/2026 (testo integrale) — versione `c827472ae5bcdb43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28277O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28200/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28277/2026, pronuncia:Corte di Cassazione — civile|22508/2026, pronuncia:Corte di Cassazione — civile|26569/2026

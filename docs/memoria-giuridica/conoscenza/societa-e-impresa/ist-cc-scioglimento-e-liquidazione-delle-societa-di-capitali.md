@@ -1,6 +1,6 @@
 # Scioglimento e liquidazione delle società di capitali
 
-- ID: `ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2484 c.c., art. 2485 c.c., art. 2486 c.c., art. 2487 c.c..
@@ -52,12 +52,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Non può infatti dubitarsi che l Così deve ritenersi che, ai sensi dell'articolo 2484 c.c., gli effetti dello scioglimento della società deciso dall'assemblea si producono dal momento dell'iscrizione della relativa delibera nel registro delle imprese, momento dal quale, ai sensi dell'articolo 2487 bis c.c., produce i suoi effetti anche la nomina dei liquidatori, iscrizione che assolve dunque ad una funzione costitutiva. — _Corte di Cassazione — civile, sez. 1, n. 12156/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- I ricorrenti sostengono di aver dedotto che laMeucci Parking si fosse sciolta ex art. 2484 c.c. a causa della prolungatainattività e dell'omesso deposito dei bilanci per nove anni consecutivi (dal2008), rendendo invalida ogni successiva nomina di amministratori;-con il secondo motivo – che concerne la violazione del giudicatoprecedente – denunciano: Nullità della sentenza per violazione art.2909 c.c. — _Corte di Cassazione — civile, sez. 3, n. 23761/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., che la Corte di merito abbia violato gli artt. 2484 cod.civ. e 5 l. — _Corte di Cassazione — civile, sez. 1, n. 18233/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Neppure risulta decisiva la circostanza che la corte fiorentina abbiaescluso la violazione dell'art. 2485 cod. civ.L'insussistenza dell'obbligo di immediata liquidazione sociale non implica,infatti, di per sé, la legittimità di ogni successiva scelta gestoria, permanendoin capo agli amministratori l'obbligo di agire secondo criteri di diligenzaprofessionale e corretta amministrazione.La sentenza impugnata, pertanto, si è attenuta ai principi elaborati dallagiur — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
-- di proseguirenella gestione sociale tipica in violazione degli obblighi digestione conservativa posti dall’art. 2486 cod. civ. (e, quindi diaccumulare altri debiti rimasti impagati) sia perché hadeterminato un immediato ed esponenziale incremento deldeficit patrimoniale”; - “in base agli accertamenti condotti dallaCuratela, infatti, è emerso che il patrimonio netto della VP s.r.l.,già a partire dal 31.12.2005, era stato abbondantemente erosodalle perdite; che nel corso de — _Corte di Cassazione — civile, sez. 1, n. 27078/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ziale. 2.3 La sentenza presenterebbe, invece, un'evidente contraddizione posto chela stessa aveva dato atto che la società FINIM era stata posta in liquidazionea seguito del ricorso al Tribunale delle Imprese di Napoli, ex art. 2487 c.c.: ilgiudice adito, accertata la causa di scioglimento, aveva poi nominato ilpredetto liquidatore giudiziario con provvedimento del 23.7.2021; e dall'altro,la Corte territoriale aveva invece affermato che non vi sarebbe stata la provadel dissidio tra i soci che, impedendo il funzionamento dell'assemblea (causadi scioglimento accertata dal Tribunale, — _Corte di Cassazione — civile, sez. 1, n. 23877/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Della possibilità di valutare, anche nella fase diliquidazione, l’avviamento eventualmente ancora valorizzabile ètestimonianza il disposto dell’art. 2487 cod. civ. che, alla letterac) del comma 1, espressamente prevede che l’assemblea possadecidere anche i criteri in base ai quali deve svolgersi laliquidazione, tra i quali è individuato il potere del liquidatore dicedere l’azienda, ovvero singoli beni dell’impresa, nell’ottica dellaconservazione del suo complessivo valore.Da tanto discende che è ben possibil — _Corte di Cassazione — civile, sez. 1, n. 20552/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La CGT2, richiamato il contenuto dell’art. 2487, comma 1, cod. civ., ha ritenuto che lo status di “società in liquidazione” di un’impresa non sia da ritenersi unelemento di per sé dirimente, sia ai fini del diritto societario, sia ai fini di rimborso IVA, secondo quanto precisato dalla Corte di giustizia dell’Unione europea (CGUE, 03/06/2021, causa C- 182/20). — _Corte di Cassazione — civile, sez. 5, n. 171/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In secondo luogo, ha omesso di valutare che l'organizzazione ha spesso un valore superiore a quello dei beni organizzati, che va salvaguardato anche nel caso di perseguimento di una finalità liquidatoria, tant'è che l'art. 2487 del codice civile, ammette nella fase della liquidazione della società di capitali l'esercizio provvisorio dell'attività, in funzione del migliore realizzo dei beni. — _Corte costituzionale, n. 172/2006_ (passaggio letto nel testo integrale della pronuncia)
+- in tema di mandato) e, per la fase liquidatoria, in adempimento dell'esplicito disposto di cui all'art. 2487-bis del codice civile. — _Corte di Cassazione — penale, sez. 5, n. 32537/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -65,6 +65,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 23761/2026, Corte di Cassazione — civile, sez. 1, n. 18233/2026, Corte di Cassazione — civile, sez. 1, n. 27078/2026, Corte di Cassazione — civile, sez. 1, n. 623/2026.
 
 ## Fonti con versione
 - art. 2484 c.c. (Cause di scioglimento) — testo vigente, aggiornamento archivio n.d., versione `7c90882b78a29a6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2484
@@ -84,12 +85,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2495 c.c. (Cancellazione della società) — testo vigente, aggiornamento archivio n.d., versione `bbefcaa666b4353c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2495
 - art. 2496 c.c. (Deposito dei libri sociali) — testo vigente, aggiornamento archivio n.d., versione `2a43b42f78a2b8fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2496
 - Corte di Cassazione — civile, sez. 1, n. 12156/2024 (testo integrale) — versione `4f58b7d3b839200d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024112156O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 23761/2026 (testo integrale) — versione `b9966cc0978c70ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323761O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 18233/2026 (testo integrale) — versione `d9e9e48ff2741b4f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118233O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27078/2026 (testo integrale) — versione `fc46585c28a95123` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127078O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 23877/2026 (testo integrale) — versione `7d87e4031bc2e34c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123877O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 20552/2026 (testo integrale) — versione `c8fc2119e2478b91` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120552O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 171/2026 (testo integrale) — versione `4b549425cb66bcbc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026500171O&rows=1&wt=json
+- Corte costituzionale, n. 172/2006 (testo integrale) — versione `cc1:e23132d54ae8` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/172
+- Corte di Cassazione — penale, sez. 5, n. 32537/2025 (testo integrale) — versione `2658719917eb1666` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025532537S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|172/2006, pronuncia:Corte di Cassazione — civile|171/2026, pronuncia:Corte di Cassazione — civile|18233/2026, pronuncia:Corte di Cassazione — civile|23761/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|32537/2025, pronuncia:Corte di Cassazione — civile|27078/2026

@@ -1,7 +1,7 @@
 # Detenzione abusiva di armi
 
-- ID: `ist-cp-detenzione-abusiva-di-armi` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-detenzione-abusiva-di-armi` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 697 c.p..
 
@@ -38,9 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.) e 5) (art. 697 cod. pen.). — _Corte di Cassazione — penale, sez. 6, n. 40555/2026_ (passaggio letto nel testo integrale della pronuncia)
 - che l'irragionevolezza del trattamento sanzionatorio censurato emergerebbe anche dalla circostanza che la detenzione di munizioni denunciate, da parte del collezionista di armi, risulta punita più gravemente sia rispetto alla detenzione di munizioni non denunciate da parte di qualsiasi altro soggetto, configurata come semplice contravvenzione dall'art. 697 cod. pen. (e ciò — in base al «diritto vivente» — anche qualora si tratti di munizioni relative ad arma clandestina); sia — e addirittura — rispetto alla detenzione di munizioni per armi da guerra, allorché ricorra l'ipotesi attenuata di cui all'art. — _Corte costituzionale, n. 158/2004_ (passaggio letto nel testo integrale della pronuncia)
-- imo comma, per il collezionista che non osservi il divieto di detenzione di munizioni per le armi in collezione, sarebbe, secondo il giudice a quo, "eccessiva e sproporzionata rispetto alla pericolosità della condotta incriminata", anche in considerazione del fatto che il possesso abusivo di munizioni da parte di un non collezionista è punito dall'art. 697 cod. pen. solo come contravvenzione e con l'ammenda alternativa all'arresto; che è intervenuto in giudizio il Presidente del Consiglio dei Ministri, rappresentato e difeso dall'Avvocatura generale dello Stato, concludendo per l'infondatezza della questione; Considerato che la previsione di un trattamento differenziato della detenzione delle armi in relazion — _Corte costituzionale, n. 68/1997_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -48,6 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40555/2026, Corte costituzionale, n. 68/1997.
 
 ## Fonti con versione
 - art. 697 c.p. (Detenzione abusiva di armi) — testo vigente, aggiornamento archivio n.d., versione `000f51786ddf08bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art697
@@ -56,9 +55,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 6, n. 40555/2026 (testo integrale) — versione `9adea8fa5400e260` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640555S&rows=1&wt=json
 - Corte costituzionale, n. 158/2004 (testo integrale) — versione `cc1:502ed44207ae` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/158
-- Corte costituzionale, n. 68/1997 (testo integrale) — versione `cc1:4aad4dcee4e0` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/68
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/1997, pronuncia:Corte di Cassazione — penale|40555/2026

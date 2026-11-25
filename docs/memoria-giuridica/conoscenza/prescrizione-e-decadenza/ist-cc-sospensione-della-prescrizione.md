@@ -1,6 +1,6 @@
 # Sospensione della prescrizione
 
-- ID: `ist-cc-sospensione-della-prescrizione` · materia: prescrizione e decadenza · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-sospensione-della-prescrizione` · materia: prescrizione e decadenza · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2941 c.c., art. 2942 c.c..
@@ -42,9 +42,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 7, c.c., non siriferisce ad azioni individuali del socio nei confrontidell’amministratore trovando di contro applicazione con riguardoalle sole azioni tra le persone giuridiche e i loro amministratori.Come è noto, l’art. 2941 c.c. prevede solo specifiche e tassativeipotesi di sospensione della prescrizione (per tutte: Cass. — _Corte di Cassazione — civile, sez. 1, n. 28616/2026_ (passaggio letto nel testo integrale della pronuncia)
 - attribuisce rilevanza di fatto impeditivo delladecorrenza della prescrizione, è solo quella che deriva da cause giuridicheche ne ostacolino l'esercizio e non comprende anche gli ostacoli di merofatto, come il ritardo dovuto alla necessità di accertamento del diritto, o gliimpedimenti soggettivi, per i quali il successivo art. 2941 c.c. prevede solospecifiche e tassative ipotesi di sospensione della prescrizione (cfr.: Cass.n. — _Corte di Cassazione — civile, sez. 2, n. 27777/2026_ (passaggio letto nel testo integrale della pronuncia)
 - attribuisce rilevanza di fatto impeditivo delladecorrenza della prescrizione, è solo quella che deriva da cause giuridiche chene ostacolino l'esercizio e non comprende anche gli impedimenti soggettivi ogli ostacoli di mero fatto, per i quali il successivo art. 2941 cod. civ. prevedesolo specifiche e tassative ipotesi di sospensione, nel cui ambito, salval'ipotesi di dolo prevista dal n. — _Corte di Cassazione — civile, sez. 1, n. 26050/2026_ (passaggio letto nel testo integrale della pronuncia)
-- questione, in quanto la norma che eventualmente non consentirebbe al lavoratore di far valere la propria pretesa non è quella impugnata – che pone il termine prescrizionale breve, che indubitabilmente conserva la propria validità – bensì quella che non ne consente la sospensione, limitandone i casi alle sole ipotesi di cui ai numeri da 1 a 8 dell'art. 2941 cod. civ., sicché più correttamente avrebbe dovuto essere censurata quest'ultima norma, posto che nella fattispecie in esame il termine prescrizionale – se pur sospeso fino alla conclusione del rapporto – ha successivamente iniziato il proprio decorso; che inoltre il giudice a quo avrebbe prospettato la questione sulla base di un'interpretazione della norma — _Corte costituzionale, n. 332/2005_ (passaggio letto nel testo integrale della pronuncia)
 - ad esistenza nel mondo giuridico attraverso fatti palesi e percepibili; che due situazioni completamente diverse - la piena consapevolezza dei propri diritti, da un lato, l'incolpevole ignoranza degli stessi, dall'altro - sarebbero soggette ad identica disciplina; che alternativamente, ma analogamente, la stessa questione si pone in relazione all'art. 2941 del cod. civ., laddove non comprende fra le cause di sospensione della prescrizione l'ignoranza incolpevole del titolare del diritto, salvo il limitatissimo caso dell'avere il debitore occultato l'esistenza del diritto (art. — _Corte costituzionale, n. 192/2004_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) ovvero per una speciale relazione esistente fra costui ed il soggetto passivo (art. 2941 cod. civ.)". — _Corte costituzionale, n. 322/1998_ (passaggio letto nel testo integrale della pronuncia)
+- n.18/20 dettano poi una disciplinaspeciale della sospensione della prescrizione ─sostanzialmente riconducibile alla categoria generaledella sospensione della prescrizione per la condizione deltitolare del diritto (art.2942 c.c.) ─ quale conseguenzadella sospensione dei termini. — _Corte di Cassazione — civile, sez. L, n. 24733/2026_ (passaggio letto nel testo integrale della pronuncia)
+- n.18/2020 dettano poi una disciplina specialedella sospensione della prescrizione ─ sostanzialmente riconducibile allacategoria generale della sospensione della prescrizione per la condizionedel titolare del diritto (art.2942 cod. civ.) ─ quale conseguenza dellasospensione dei termini. — _Corte di Cassazione — civile, sez. L, n. 24696/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 2941 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 262/2015); il testo va letto con le pronunce della Corte.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 332/2005, Corte costituzionale, n. 322/1998, Corte costituzionale, n. 458/1987.
 
 ## Fonti con versione
 - art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
@@ -65,9 +67,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 28616/2026 (testo integrale) — versione `6a85680c8fb54d2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128616O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27777/2026 (testo integrale) — versione `72cea64382aa64b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227777O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 26050/2026 (testo integrale) — versione `228d5ad37bedc8e3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126050O&rows=1&wt=json
-- Corte costituzionale, n. 332/2005 (testo integrale) — versione `cc1:79237cbd3f74` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/332
 - Corte costituzionale, n. 192/2004 (testo integrale) — versione `cc1:7ca24d206522` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/192
-- Corte costituzionale, n. 322/1998 (testo integrale) — versione `cc1:b10dbf758547` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/322
+- Corte di Cassazione — civile, sez. L, n. 24733/2026 (testo integrale) — versione `705af42240f26e7c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24733S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. L, n. 24696/2026 (testo integrale) — versione `bb7ec89e4a785a7b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24696S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24696/2026, pronuncia:Corte di Cassazione — civile|24733/2026, pronuncia:Corte costituzionale|322/1998, pronuncia:Corte costituzionale|332/2005
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

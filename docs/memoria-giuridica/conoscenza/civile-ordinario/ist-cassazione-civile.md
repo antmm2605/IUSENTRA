@@ -1,6 +1,6 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.
@@ -16,7 +16,7 @@
 - Il ricorso è diretto alla corte e sottoscritto, a pena d'inammissibilità, da un avvocato iscritto nell'apposito albo, munito di procura speciale. — _art. 365 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. 173 Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. 173. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. 173 Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa disposizione non si applica quando la parte contumace dimostra di non aver avuto conoscenza del processo per nullità della citazione o della notificazione di essa, e per nullità della notificazione degli atti di cui all'articolo 292. — _art. 327 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
@@ -49,9 +49,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - (disposizione che ha trovato continuità normativanel nuovo art. 360, quarto comma, cod. proc. civ., introdotto dal d.lgs.n.149 del 2022), ai sensi del quale, in presenza di una doppia decisioneconforme in fatto, il ricorso per cassazione può essere propostoesclusivamente per i motivi di cui ai numeri 1), 2), 3) e 4) del primocomma dell'art. — _Corte di Cassazione — civile, sez. 3, n. 29676/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 111,comma 7, Cost., e non il ricorso ordinario ex art. 360 c.p.c., conconseguente inammissibilità del ricorso per mancato rispetto dellaforma a critica vincolata propria del ricorso straordinario.1.1. — _Corte di Cassazione — civile, sez. 2, n. 29539/2026_ (passaggio letto nel testo integrale della pronuncia)
 - rio e dellagiurisprudenza della Corte EDU, offrendo una rappresentazione concisadell'intera vicenda giudiziaria, selezionando i profili di fatto e di diritto eponendo in luce le questioni giuridiche prospettate e non risolte, o risolte inmaniera non condivisa, ordinate per motivi distinti in base alle tipologie divizi, tassativamente previste dall'art. 360 c.p.c. Tuttavia, è inammissibilesolo il ricorso che non ponga la Corte in condizione di comprendere i punticriticati della pronuncia e gli aspetti delle questioni su cui poggiano lecensure, senza costringerla ad un inammissibile vaglio tra considerazionitra loro inestricabilmente frammiste o prolisse, o ad una ricostruzioneautonoma, non di sua competenza — _Corte di Cassazione — civile, sez. 2, n. 29575/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né - avverte il giudice a quo - la ravvisata irragionevolezza potrebbe essere eliminata in via interpretativa, ritenendo che la sezione civile debba operare il suo sindacato applicando le regole processuali civili di cui all'art. 360 del codice di procedura civile. — _Corte costituzionale, n. 206/2026_ (passaggio letto nel testo integrale della pronuncia)
 - rterebbe la reviviscenza del sistema previgente nel quale la competenza a decidere sulla convalida o sulla proroga del trattenimento del richiedente protezione internazionale era attribuita alle sezioni specializzate, istituite presso i tribunali distrettuali, e le decisioni di primo grado erano impugnabili con ricorso per cassazione ai sensi dell'art. 360 del codice di procedura civile; che, in punto di non manifesta infondatezza, i giudici rimettenti osservano che le disposizioni censurate determinerebbero rilevanti incertezze applicative e si esporrebbero a dubbi di irragionevolezza sotto più profili. — _Corte costituzionale, n. 200/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 14) e, per l'altro, ha previsto che contro il decreto che decide sulla convalida, sulla proroga o sul riesame del trattenimento o delle misure alternative, è proponibile ricorso per cassazione ai sensi dell'art. 360 cod. proc. civ., secondo le modalità indicate all'art. — _Corte costituzionale, n. 193/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In generale, l'art. 365 cod. proc. civ. stabilisce, con riguardo al giudizio dinanzi alla Corte di cassazione, che «[i]l ricorso è diretto alla corte e sottoscritto, a pena di inammissibilità, da un avvocato iscritto nell'apposito albo, munito di procura speciale». — _Corte costituzionale, n. 13/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «civ_cassazione»
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 206/2026, Corte di Cassazione — civile, sez. 3, n. 28118/2026, Corte di Cassazione — civile, sez. 2, n. 27638/2026, Corte costituzionale, n. 471/1992, Corte di Cassazione — civile, sez. 1, n. 29634/2026, Corte di Cassazione — civile, sez. 2, n. 28413/2026.
 
 ## Fonti con versione
 - art. 360 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b70919a477b4f68f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360!vig=2022-10-17
@@ -79,9 +80,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Corte di Cassazione — civile, sez. 3, n. 29676/2026 (testo integrale) — versione `a54bb8daad9bfb5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329676O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29539/2026 (testo integrale) — versione `a0003aeba9f28062` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229539O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29575/2026 (testo integrale) — versione `a1ac1072b1226ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229575S&rows=1&wt=json
-- Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
 - Corte costituzionale, n. 200/2026 (testo integrale) — versione `cc1:6866b43f7b1b` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/200
 - Corte costituzionale, n. 193/2026 (testo integrale) — versione `cc1:925021fab26d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/193
+- Corte costituzionale, n. 13/2022 (testo integrale) — versione `cc1:d708a568bfff` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/13
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +91,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r4 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|359/1999, pronuncia:Corte costituzionale|403/1999, pronuncia:Corte di Cassazione — civile|28832/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|296
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28118/2026, pronuncia:Corte costituzionale|206/2026
+- r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|28118/2026

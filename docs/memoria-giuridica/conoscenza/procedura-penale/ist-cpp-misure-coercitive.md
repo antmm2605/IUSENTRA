@@ -1,6 +1,6 @@
 # Misure coercitive
 
-- ID: `ist-cpp-misure-coercitive` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-misure-coercitive` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 280 c.p.p., art. 281 c.p.p., art. 282 c.p.p., art. 282-bis c.p.p..
@@ -45,12 +45,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- per illegittimo “travaso” della pericolosità sociale da reati privi dititolo cautelare.Rileva la difesa del ricorrente che il Tribunale ha esplicitamente ammessoche 24 su 26 reati contestati all’indagato non consentono l'applicazione di alcunamisura cautelare per difetto dei limiti sanzionatori previsti dall'art. 280 cod. proc.pen. Ciononostante, nel motivare la sussistenza dell'attuale e concreto pericolo direiterazione delle condotte, il Collegio ha fondato la propria prognosi proprio sullareiterazione e sulla modalità di detti reati, così operando una trasposizioneindebita e illegittima della pericolosità del Kebbeh.Aggiunge, poi, la difesa che:a) tutte le condotte addebi — _Corte di Cassazione — penale, sez. 2, n. 40576/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Nessun limite di pena correlato ai delitti di cui si teme la reiterazione è quindi previsto per l'applicazione delle misure cautelari coercitive non custodiali e per le misure interdittive, per le quali valgono pertanto le condizioni di applicabilità ordinarie, rispettivamente previste dagli artt. 280 e 287 cod. proc. pen. Questi ultimi stabiliscono, in linea generale, che le misure cautelari personali, tanto coercitive quanto interdittive, possono essere applicate solo quando si procede per delitti per i quali la legge stabilisce la pena dell'ergastolo o della reclusione superiore nel massimo a tre anni. — _Corte costituzionale, n. 57/2022_ (passaggio letto nel testo integrale della pronuncia)
 - pen., la pena massima applicabile per il tentato furto aggravato dalla violenza sulle cose è di anni quattro di reclusione, sicché, in forza dell'art. 280, comma 2, cod. proc. pen., neppure può essere disposta con riferimento ad esso la custodia cautelare in carcere, e ciò a conferma dell'assenza di un correlato particolare allarme sociale provocato dal delitto in esame. — _Corte costituzionale, n. 41/2022_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 280, comma 1, e 391, comma 5, del codice di procedura penale, promosso dal Tribunale ordinario di Firenze nel procedimento di convalida dell'arresto di A. — _Corte costituzionale, n. 137/2020_ (passaggio letto nel testo integrale della pronuncia)
-- Per quanto attiene il primo motivo di ricorso, appare assorbente, infatti,rilevare che l'estradando ha abbandonato -legittimamente, essendo stata revocatala misura cautelare, ex art. 281 cod. proc. pen.- il territorio dello Stato.Tale circostanza incide decisivamente sulla proseguibilità della procedura,essendo l’estradizione istituto preordinato ad un unico scopo: la valutazione deipresupposti di legge in merito alla consegna di una determinata persona allo Statoestero che ne abbia fatto richiesta.La fisica disponibilità dell'estradando da parte — _Corte di Cassazione — penale, sez. 6, n. 37762/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Espone che la fonte normativa di tale divieto è contenuta nella legge 1185/1967 e che è esso è imposto a chi deve espiare una pena restrittiva della libertà personale; è, poi, pacifico il divieto di espatrio per chi ha subito la misura cautelare di cui all'art. 281 cod.proc.pen. (con la precisazione che la sentenza della Corte costituzionale n. — _Corte di Cassazione — penale, sez. 3, n. 30440/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 1185 del 1967 che limita i casi di diniego del passaporto; nell'art. 281 cod. proc. pen. che prevede il divieto di espatrio quale autonoma misura cautelare; nella sentenza della Corte costituzionale n. — _Corte di Cassazione — penale, sez. 3, n. 44347/2024_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 281, comma 2-bis, del codice di procedura penale, promosso con ordinanza emessa il 12 giugno 1993 dal Tribunale di Lecco sulla richiesta di riesame proposta da De Marchi Piero, iscritta al n. — _Corte costituzionale, n. 109/1994_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nei giudizi riuniti di legittimità costituzionale dell'art. 281, secondo comma, del codice di procedura penale (Facoltà di impugnazione delle ordinanze sulla libertà provvisoria), come sostituito dall'art. — _Corte costituzionale, n. 57/1985_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40576/2026, Corte di Cassazione — penale, sez. 6, n. 37762/2026, Corte di Cassazione — penale, sez. 3, n. 30440/2025, Corte costituzionale, n. 134/1984, Corte di Cassazione — penale, sez. 3, n. 9064/2026, Corte di Cassazione — penale, sez. 4, n. 42892/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 217/2025.
 
 ## Fonti con versione
@@ -75,13 +76,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 286 c.p.p. (Custodia cautelare in luogo di cura) — testo vigente, aggiornamento archivio n.d., versione `098180b5ba1e681c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art286
 - art. 286-bis c.p.p. (Divieto di custodia cautelare) — testo vigente, aggiornamento archivio n.d., versione `d3dd4264aba5ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art286bis
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- Corte di Cassazione — penale, sez. 2, n. 40576/2026 (testo integrale) — versione `635b0af507879c99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240576S&rows=1&wt=json
 - Corte costituzionale, n. 57/2022 (testo integrale) — versione `cc1:3ac04dc40ea7` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/57
 - Corte costituzionale, n. 41/2022 (testo integrale) — versione `cc1:e11e3323bbc5` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/41
 - Corte costituzionale, n. 137/2020 (testo integrale) — versione `cc1:06122f61bda5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/137
-- Corte di Cassazione — penale, sez. 6, n. 37762/2026 (testo integrale) — versione `22cbc4c249278206` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637762S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 30440/2025 (testo integrale) — versione `426535b5eeee86e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025330440S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 44347/2024 (testo integrale) — versione `39ec829853f3ad04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024344347S&rows=1&wt=json
+- Corte costituzionale, n. 109/1994 (testo integrale) — versione `cc1:feeb815fe9bb` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/109
+- Corte costituzionale, n. 57/1985 (testo integrale) — versione `cc1:d966647c8b3c` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/57
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|44347/2024, pronuncia:Corte di Cassazione — penale|30440/2025
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|109/1994, pronuncia:Corte costituzionale|57/1985, pronuncia:Corte di Cassazione — penale|37762/2026, pronuncia:Corte di Cassazione — penale|40576/2026

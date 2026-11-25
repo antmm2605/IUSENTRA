@@ -1,6 +1,6 @@
 # Responsabilità delle parti per le spese e per i danni processuali
 
-- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.c., art. 92 c.p.c., art. 93 c.p.c., art. 94 c.p.c..
@@ -44,11 +44,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 3 e 4 c.p.c.), per averela corte territoriale erroneamente condannato gli odierni istanti allarifusione delle spese di lite di primo e di secondo grado senza illustrarealcun ragionamento in forza del quale, pur vertendosi su temicomplessi con diverse soluzioni e margini di opinabilità, si è ritenuto didisporre la condanna alle spese di lite ex art. 91 c.p.c. anziché lacompensazione ex art. — _Corte di Cassazione — civile, sez. 3, n. 29585/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Le spese di lite, ai sensi dell’art. 91 c.p.c., seguono lasoccombenza della parte ricorrente e si liquidano in favore delcontroricorrente come in dispositivo, tenuto conto del valoredella causa, sulla scorta dei parametri di cui alle tabelle allegateal d.m. — _Corte di Cassazione — civile, sez. L, n. 29517/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Né, d'altro canto, una siffatta scelta potrebbe essere giustificata in quanto preordinata al suddetto obiettivo e, in particolare, allo scopo di «allineare» la disciplina del beneficio de quo a quella della condanna al pagamento delle spese di lite di cui all'art. 91 del codice di procedura civile, la cui «funzione (indennitaria)» sarebbe stata, anzi, snaturata. — _Corte costituzionale, n. 64/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 115, recante «Testo unico delle disposizioni legislative e regolamentari in materia di spese di giustizia (Testo A)», dell'art. 91 del codice di procedura civile, dell'art. — _Corte costituzionale, n. 87/2021_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 91, primo comma, secondo periodo, del codice di procedura civile, in combinato disposto con l'art. — _Corte costituzionale, n. 268/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 3della sentenza impugnata);da qui l’inammissibilità del motivo, siccome concernente larisoluzione di questioni già ritenute irrilevanti ai fini del decidere;con il decimo motivo, la ricorrente censura la sentenza impugnataper violazione e falsa applicazione dell’art. 92 c.p.c. (in relazione all’art.360 n. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ.) - che è quindi titolare del diritto di credito al relativo pagamento nei confronti della controparte soccombente - e non, salvo il caso di distrazione ex art. 93 cod. proc. civ., del suo difensore. — _Corte costituzionale, n. 128/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 132: non il richiamo dell'art. 93 c.p.c. perché la distrazione delle spese a favore del difensore munito di procura basa sul presupposto della condanna della parte avversaria del cliente del distrattario, che la stipulata transazione (pur intesa nel senso atecnico fatto proprio dalla Cassazione) preclude, né la revoca e la rinuncia al mandato privano il difensore del diritto a compenso p — _Corte costituzionale, n. 130/1985_ (passaggio letto nel testo integrale della pronuncia)
+- La relativa somma costituisce un apporto patrimoniale che di regola gli spetta di fatto, perché la parte che la riscuote è obbligata a versargliela; ma può spettargli anche di diritto nel caso che egli, ai sensi dell'art. 93 c.p.c., abbia chiesto la distrazione delle spese in suo favore. — _Corte costituzionale, n. 132/1974_ (passaggio letto nel testo integrale della pronuncia)
+- tanza di fallimento, le doglianze erano infondate inquanto i titoli giudiziali - recanti i crediti in forza dei quali il Condominio avevaformulato l’istanza di fallimento - erano stati tutti emessi in favore delCondominio; (iii) il reclamo era dunque infondato ed anche l’amministratoredoveva essere condannato alle spese del giudizio, ai sensi dell’art. 94 c.p.c.6. — _Corte di Cassazione — civile, sez. 1, n. 23789/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29517/2026, Corte costituzionale, n. 87/2021, Corte costituzionale, n. 268/2020, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 41/2020, Corte costituzionale, n. 77/2018.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 17736/2026.
 
 ## Fonti con versione
@@ -72,11 +73,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - Corte costituzionale, n. 271/2017 (testo integrale) — versione `cc1:e819d591d487` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/271
 - Corte di Cassazione — civile, sez. 3, n. 29585/2026 (testo integrale) — versione `3c272a8404b02dd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329585O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29517/2026 (testo integrale) — versione `e3957ff5e66d1857` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29517O&rows=1&wt=json
 - Corte costituzionale, n. 64/2024 (testo integrale) — versione `cc1:5e1ed29fb9d5` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/64
-- Corte costituzionale, n. 87/2021 (testo integrale) — versione `cc1:1de4cc9c93c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/87
-- Corte costituzionale, n. 268/2020 (testo integrale) — versione `cc1:e366783619ef` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/268
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
+- Corte costituzionale, n. 128/2022 (testo integrale) — versione `cc1:c2c6e5fdd852` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/128
+- Corte costituzionale, n. 130/1985 (testo integrale) — versione `cc1:9f4152e64502` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/130
+- Corte costituzionale, n. 132/1974 (testo integrale) — versione `cc1:c4cdb78a22c1` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/132
+- Corte di Cassazione — civile, sez. 1, n. 23789/2026 (testo integrale) — versione `64485d773274b4f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123789O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|128/2022, pronuncia:Corte di Cassazione — civile|29177/2026, pronuncia:Corte di Cassazione — civile|29440/2026, pronuncia:Corte di Cassazione — civile|29536/2026, pronuncia:Corte costituzionale|268/2020, pronuncia:Corte costituzionale|87/2021, pronuncia:Corte di Cassazione — civile|29517/2026, pronuncia:Corte di Cassazione — civile|29672/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29177/2026, pronuncia:Corte di Cassazione — civile|29440/2026, pronuncia:Corte di Cassazione — civile|29536/2026

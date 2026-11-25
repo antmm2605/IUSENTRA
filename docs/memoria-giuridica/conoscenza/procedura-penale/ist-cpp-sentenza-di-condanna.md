@@ -1,6 +1,6 @@
 # Sentenza di condanna
 
-- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 533 c.p.p., art. 534 c.p.p., art. 535 c.p.p., art. 536 c.p.p..
@@ -44,8 +44,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - La non ricorrenza di alcuna di tali ipotesi non comporta, però, l'assimilabilità alla situazione richiesta per la sentenza di condanna dall'art. 533 cod. proc. pen., a mente del quale la responsabilità penale deve essere accertata «al di là di ogni ragionevole dubbio». — _Corte costituzionale, n. 123/2023_ (passaggio letto nel testo integrale della pronuncia)
 - pen.), il giudice non deve provvedere sulla domanda civile; se invece pronuncia sentenza di condanna (art. 533 cod. proc. pen.), provvede altresì sulla domanda restitutoria o risarcitoria, accogliendola o rigettandola. — _Corte costituzionale, n. 182/2021_ (passaggio letto nel testo integrale della pronuncia)
 - Il regime cautelare, infatti, avrebbe di per sé carattere rebus sic stantibus, sarebbe contraddistinto da un contradditorio ridotto e si fonderebbe su un accertamento basato su criteri meno stringenti di quelli previsti dall'art. 533 cod. proc. pen. per giungere alla condanna, la quale, in ogni caso, è suscettibile di essere superata dalle decisioni assunte in sede di impugnazione, quanto meno fino al sopraggiungere del giudicato. — _Corte costituzionale, n. 126/2021_ (passaggio letto nel testo integrale della pronuncia)
-- In premessa il rimettente osserva che le spese di custodia dei veicoli e, in genere, dei beni in sequestro, rientrano nell'ambito delle spese processuali, come si desume sia dall'art. 535 cod. proc. pen., che distingue dalle spese processuali solo quelle relative al mantenimento del condannato durante la custodia cautelare, sia dall'art. — _Corte costituzionale, n. 3/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 340, comma 4, costituisce, ad avviso del medesimo giudice, il naturale pendant di quella di cui all'art. 535 cod. proc. pen., che in caso di condanna pone le spese processuali a carico dell'imputato, dando luogo, secondo la comune interpretazione, ad una obbligazione civile di natura pecuniaria, come tale trasmissibile agli eredi in caso di decesso dell'obbligato; che il quadro normativo - argomenta il giudice a quo - è mutato in conseguenza della sentenza n. — _Corte costituzionale, n. 451/1999_ (passaggio letto nel testo integrale della pronuncia)
+- Il Tribunale ha, inoltre, dichiarato la falsità del documento e ne ha dispostola confisca e la distruzione ai sensi dell’art. 537 cod. proc. pen.2. — _Corte di Cassazione — penale, sez. 5, n. 39132/2026_ (passaggio letto nel testo integrale della pronuncia)
+- nei confronti di Orazio e Claudio Strollo; avendo accertato lanon genuinità del testamento olografo oggetto del giudizio, il Tribunale ne avevaaltresì dichiarato la falsità ex art.537, comma 4, cod. proc. pen.2. — _Corte di Cassazione — penale, sez. 5, n. 38382/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 3/2019, Corte costituzionale, n. 451/1999, Corte di Cassazione — penale, sez. 7, n. 40731/2026.
 
 ## Fonti con versione
 - art. 533 c.p.p. (Condanna dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `bd73613d4cf07403` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art533
@@ -69,8 +70,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 123/2023 (testo integrale) — versione `cc1:a40bacc22e51` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/123
 - Corte costituzionale, n. 182/2021 (testo integrale) — versione `cc1:c0c5b1994529` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/182
 - Corte costituzionale, n. 126/2021 (testo integrale) — versione `cc1:9a0f23979d8b` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/126
-- Corte costituzionale, n. 3/2019 (testo integrale) — versione `cc1:514ec8c88c3f` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/3
-- Corte costituzionale, n. 451/1999 (testo integrale) — versione `cc1:9332a22d64e3` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/451
+- Corte di Cassazione — penale, sez. 5, n. 39132/2026 (testo integrale) — versione `bc760363e6d17408` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539132S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 38382/2026 (testo integrale) — versione `7118c65996270326` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538382S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte costituzionale|451/1999

@@ -1,7 +1,7 @@
 # Concorso di reati
 
-- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 71 c.p., art. 72 c.p., art. 73 c.p., art. 74 c.p..
 
@@ -43,9 +43,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - pen.,la disciplina del concorso di pene contenuta negli artt. 71 cod. pen. eseguenti, per effetto del rinvio ad esse operato dal successivo art. — _Corte di Cassazione — penale, sez. 1, n. 28298/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Vincenzo Arcieri propone, per il tramite dei difensori di fiducia, ricorso percassazione avverso l’ordinanza con cui la Corte di appello di Catanzaro, inaccoglimento dell'istanza avanzata dal Procuratore generale presso la Corte diappello, ha applicato ex art. 72 cod. pen. l’isolamento diurno, per la durata dianni uno, con riferimento alle condanne inflittegli con le sentenze di condannaemesse dalla Corte di assise di appello di Catanzaro:- in data 27 giugno 2018, alla pena anni 28 di reclusione;- in data 30 novembre 2018, alla pena di anni 30 di reclusione;- in data 23 giugno 2022, alla pena anni 30 di reclusione.2 — _Corte di Cassazione — penale, sez. 1, n. 37214/2026_ (passaggio letto nel testo integrale della pronuncia)
 - secondo il provvedimento di esecuzione di peneconcorrenti, il Cianciaruso risulta condannato alla pena dell'ergastolo, a cui sisono aggiunti il cumulo di pene per complessivi ventisei anni, due mesi e tregiorni di reclusione e la condanna indicata, a ventidue anni di reclusione, più lepene pecuniarie, per cui deve essere applicato il disposto dell'art. 72, secondocomma, cod. pen. Stante la rilevante inclinazione a delinquere del detenuto, cheha commesso molti gravi delitti appena un mese dopo avere commesso il delittodi omicidio volontario per il quale ha riportato la condanna all'ergastolo, haritenuto congrua la determinazione dell'isolamento diurno nella misura indicata.2. — _Corte di Cassazione — penale, sez. 1, n. 34752/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Procuratore generale presso la Corte di appello, nel suo ricorso,lamenta la violazione di legge con riferimento agli artt. 72 cod. pen. e 657 cod.proc. — _Corte di Cassazione — penale, sez. 1, n. 29390/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tale sarebbe l'isolamento diurno di cui all'art. 72 cod. pen., previsto quale «sanzione aggiuntiva», di inasprimento dell'ergastolo, «comminata per le ipotesi in assoluto più gravi previste dall'ordinamento penale». — _Corte costituzionale, n. 118/2026_ (passaggio letto nel testo integrale della pronuncia)
 - breviato anche i processi relativi a reati puniti con la pena dell'ergastolo, prevedendone, in caso di condanna, la sostituzione con la pena di trenta anni di reclusione; che l'imputato era stato, quindi, rinviato a giudizio e condannato, tanto in primo che in secondo grado, alla pena dell'ergastolo con isolamento diurno (applicabile ai sensi dell'art. 72 cod. pen., stante il concorso di reati); che nelle more del giudizio di cassazione - conclusosi con sentenza del 23 aprile 2001, che, rigettando il ricorso, ha reso definitiva la condanna - era sopravvenuta la legge 16 dicembre 1999, n. — _Corte costituzionale, n. 235/2013_ (passaggio letto nel testo integrale della pronuncia)
+- che dispone che le pene della stessaspecie concorrenti a norma dell’art. 73 cod. pen. si considerano come“pena unica” ad ogni effetto giuridico, inclusi quindi, gli effettiprocessuali.L'art. — _Corte di Cassazione — penale, sez. 1, n. 28298/2026_ (passaggio letto nel testo integrale della pronuncia)
+- prevede, al comma 1, che, nel caso diconcorso di reati ex art. 73 cod. pen., la pena da applicare a normadello stesso articolo non può essere superiore al quintuplo della piùgrave fra le pene concorrenti. — _Corte di Cassazione — penale, sez. 1, n. 28332/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 29390/2026, Corte costituzionale, n. 118/2026, Corte costituzionale, n. 576/2000, Corte di Cassazione — penale, sez. 1, n. 37214/2026, Corte di Cassazione — penale, sez. 1, n. 40154/2026, Corte costituzionale, n. 386/1989.
 
 ## Fonti con versione
 - art. 71 c.p. (Condanna per più reati con unica sentenza o decreto) — testo vigente, aggiornamento archivio n.d., versione `a916f965c013124c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art71
@@ -73,9 +74,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 1, n. 28298/2026 (testo integrale) — versione `7557d5916d5c3dd4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128298S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 37214/2026 (testo integrale) — versione `aa81049e964fefb4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137214S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 34752/2026 (testo integrale) — versione `7beba59da8a0d92c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134752S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 29390/2026 (testo integrale) — versione `fc782bd57f9c6296` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026129390S&rows=1&wt=json
-- Corte costituzionale, n. 118/2026 (testo integrale) — versione `cc1:e45dc786f287` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/118
 - Corte costituzionale, n. 235/2013 (testo integrale) — versione `cc1:82735ebc38cb` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/235
+- Corte di Cassazione — penale, sez. 1, n. 28332/2026 (testo integrale) — versione `5110e92d4368e545` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128332S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte costituzionale|118/2026, pronuncia:Corte di Cassazione — penale|29390/2026

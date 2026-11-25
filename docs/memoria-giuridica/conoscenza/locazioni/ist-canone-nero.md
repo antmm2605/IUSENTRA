@@ -1,6 +1,6 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-canone-nero` · materia: locazioni · revisione 13 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.
@@ -56,12 +56,12 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e dell’art. 13, co. 1, legge n.431/1998 (in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 29671/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e esclusione degli oneriche riguardino, non solo l'unità immobiliare, ma l'edificio condominialenel suo complesso), attesa la necessità che il rimborso di tali spese, daparte del conduttore, ne rispetti il coerente inserimento nel quadro delrapporto sinallagmatico tra locatore e conduttore;deve pertanto escludersi che la mancata riproduzione, nell’art. 13,co. 4, della legge n. 431 del 1998, dell’art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Marco Dell’UtriNumero registro ge nerale 17740/2023 considerato che,con il primo motivo, la ricorrente censura la sentenza impugnataper violazione o falsa applicazione dell’art. 13, co. 1 e 2, legge n.431/1998; degli artt. — _Corte di Cassazione — civile, sez. 3, n. 29675/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 47 del 2014, che avevano (la prima) operato e (la seconda) prorogato «una sorta di convalida di un contratto "nullo" per difetto di registrazione, conformando [...] il sottostante rapporto giuridico quanto a durata e corrispettivo» - l'art. 13, comma 5, della legge n. 431 del 1998, come novellato dall'art. — _Corte costituzionale, n. 238/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 3 Cost., attesa la coesistenza - nel testo dell'art. 13 della legge n. 431 del 1998 (come sostituito dall'art. — _Corte costituzionale, n. 87/2017_ (passaggio letto nel testo integrale della pronuncia)
-- -violazione degli articoli 2969 c.c. e 617 c.p.c., per omessoaccertamento della tardività ex articolo 617 c.p.c. — _Corte di Cassazione — civile, sez. L, n. 29520/2026_ (passaggio letto nel testo integrale della pronuncia)
+- e ha richiamato la categoria della nullità del contratto, abbia operato proprio al fine di creare una figura di nullità a carattere assoluto, collegata ad una fattispecie esterna rispetto all'accordo negoziale; che neppure sarebbe possibile estendere alla suddetta materia l'interpretazione prospettata quanto ai patti contrari alla legge di cui all'art. 13, comma 1, legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo) dalla Corte di cassazione (Cass. — _Corte costituzionale, n. 110/2009_ (passaggio letto nel testo integrale della pronuncia)
+- 4.2.- Più articolato il discorso relativo al secondo profilo, posto che, in tema di contenzioso tributario, si afferma la rilevabilità di ufficio ex art. 2969 cod. civ. della decadenza del contribuente dal diritto ad ottenere il rimborso, in quanto sottratta alla libera disponibilità delle parti (ex multis, Corte di cassazione, sezione sesta civile, sentenza 21 marzo 2017, n. — _Corte costituzionale, n. 128/2019_ (passaggio letto nel testo integrale della pronuncia)
+- 602/73, e dell’art. 2966 c.c. per omessa decisionedell’eccezione di decadenza dalla riscossione in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 24753/2026_ (passaggio letto nel testo integrale della pronuncia)
+- lla decadenza implica la perentorietà deltermine presidiato da tale sanzione, con conseguente estinzione del dirittosulla base del dato oggettivo del mancato esercizio del diritto stesso entroil lasso temporale stabilito, indipendentemente da ogni considerazione circale situazioni soggettive del soggetto incorso nella decadenza, come sidesume dall'art. 2966 cod. civ., secondo cui la decadenza può essereimpedita soltanto dal compimento dell'atto previsto dalla legge (Cass. — _Corte di Cassazione — civile, sez. 5, n. 23567/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «restituzione_canone_non_registrato»
@@ -70,7 +70,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 87/2017, Corte di Cassazione — civile, sez. L, n. 29520/2026, Corte di Cassazione — civile, sez. 1, n. 27019/2026, Corte di Cassazione — civile, sez. L, n. 24388/2026.
 
 ## Fonti con versione
 - art. 13 l. 431/1998 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `c5a5ba9c17162e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art13
@@ -92,12 +92,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 29671/2026 (testo integrale) — versione `01032293a8927ff5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329671O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 29674/2026 (testo integrale) — versione `eae93b47699e70f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329674O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29675/2026 (testo integrale) — versione `51ee046cf2820740` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329675O&rows=1&wt=json
 - Corte costituzionale, n. 238/2017 (testo integrale) — versione `cc1:2f64b9ec9e08` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/238
-- Corte costituzionale, n. 87/2017 (testo integrale) — versione `cc1:d03476b10f12` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/87
-- Corte di Cassazione — civile, sez. L, n. 29520/2026 (testo integrale) — versione `2361848f004b5c53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29520O&rows=1&wt=json
+- Corte costituzionale, n. 110/2009 (testo integrale) — versione `cc1:3d16a056753b` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/110
+- Corte costituzionale, n. 128/2019 (testo integrale) — versione `cc1:c8bf867a3893` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/128
+- Corte di Cassazione — civile, sez. 5, n. 24753/2026 (testo integrale) — versione `551e41cb8851f1df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524753O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 23567/2026 (testo integrale) — versione `0eb6991581671cf0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026523567O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -112,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis
 - r11 · 25/11/2026 12:44 · fonti cambiate: norma:cc:2969, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29675/2026

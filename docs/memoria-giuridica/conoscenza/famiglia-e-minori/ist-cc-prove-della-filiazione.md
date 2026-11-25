@@ -1,7 +1,7 @@
 # Prove della filiazione
 
-- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.c., art. 237 c.c., art. 238 c.c., art. 239 c.c..
 
@@ -42,7 +42,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L'eliminazione di questa irragionevole disparità di trattamento dovrebbe avvenire mediante l'esclusione della legittimazione all'azione di cui all'art. 236 cod. civ. del solo soggetto che ha operato un riconoscimento cosiddetto "compiacente", mentre rimarrebbe intatto il restante contenuto normativo della disposizione censurata, né si verificherebbe alcun vuoto normativo. — _Corte costituzionale, n. 127/2020_ (passaggio letto nel testo integrale della pronuncia)
 - Si richiamano, in proposito, l'art. 237, secondo comma, cod. civ, che pone tra gli elementi costitutivi del possesso di stato l'avere portato sempre il cognome del padre che si pretende di avere; l'art. — _Corte costituzionale, n. 61/2006_ (passaggio letto nel testo integrale della pronuncia)
 - Specularmente, con riferimento all'altra azione di accertamento positivo dello status - quella di reclamo dello stato di figlio nato nel matrimonio - l'art. 239 cod. civ. prevede il suo possibile esercizio o quando lo stato di figlio non sussiste (secondo comma) o in ulteriori ipotesi che richiedono, come poi specificato al quarto comma, che il precedente status risulti «comunque rimosso». — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
 - e seguenti) o sulla contestazione dello stato di figlio (art. 240 cod. civ.) o sull'impugnazione del riconoscimento (artt. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
@@ -55,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 127/2020.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 162/2014.
 
 ## Fonti con versione
@@ -68,10 +68,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 127/2020 (testo integrale) — versione `cc1:a111fa358a39` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/127
 - Corte costituzionale, n. 61/2006 (testo integrale) — versione `cc1:23e551ed654a` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/61
 - Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
 - Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|127/2020

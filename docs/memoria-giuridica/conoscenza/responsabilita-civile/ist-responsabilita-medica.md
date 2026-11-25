@@ -1,7 +1,7 @@
 # Responsabilità sanitaria (l. 24/2017)
 
-- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 11 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per consulenza tecnica preventiva ex art. 696-bis c.p.c. (o mediazione), poi giudizio di merito.
 
@@ -52,12 +52,12 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 10, comma 1, terzo periodo, in relazione all'art. 7, comma 3, della legge n. 24 del 2017. — _Corte costituzionale, n. 170/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 10, comma 1, terzo periodo, in relazione all'art. 7, comma 3, della legge n. 24 del 2017); che l'obbligo assicurativo posto a carico dei medici "strutturati" dall'art. — _Corte costituzionale, n. 177/2024_ (passaggio letto nel testo integrale della pronuncia)
-- dinanzial Tribunale di Reggio Calabria, in conformità al disposto dell’art. 8, comma 1,della legge n. 24/2017, chiedendo la nomina di un consulente tecnico d’ufficioche accertasse l’eventuale sussistenza di correlazione causale tra l’omissionedei medici operanti nella struttura sanitaria e il decesso del loro congiunto;2. — _Corte di Cassazione — civile, sez. 3, n. 33249/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ., «violazione e falsa applicazione dell’art. 8, comma 2, l. n.24 del 2017 in quanto non rilevata la declaratoria di improcedibilitàdella domanda proposta con il rito sommario di cognizione ex art.702-bis c.p.c.»;lamenta che la Corte d’Appello abbia erroneamente interpretato lanorma suindicata, ritenendo che il termine di novanta giorni nonincidesse sulla procedibilità, ma solo sulla salvezza degli effettisostanziali e p — _Corte di Cassazione — civile, sez. 3, n. 31999/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Al riguardo, non coglie nel segno l'obiezione dell'Avvocatura dello Stato, basata sul rilievo che l'art. 8 della legge n. 24 del 2017 subordina, a pena di improcedibilità, l'azione civile diretta del danneggiato nei confronti dell'assicuratore della struttura sanitaria all'esperimento della consulenza tecnica preventiva, che non sarebbe possibile in sede penale. — _Corte costituzionale, n. 170/2025_ (passaggio letto nel testo integrale della pronuncia)
 - In ogni caso, poi, anche a voler opinare diversamente, l'azione sarebbe proponibile in sede civile solo dopo il tentativo obbligatorio di conciliazione previsto dall'art. 8 della legge n. 24 del 2017. — _Corte costituzionale, n. 182/2023_ (passaggio letto nel testo integrale della pronuncia)
+- civ., che il predetto art. 8 della legge n. 24 del 2017 ha reso condizione di procedibilità della domanda giudiziale di merito in materia di responsabilità sanitaria. — _Corte costituzionale, n. 87/2021_ (passaggio letto nel testo integrale della pronuncia)
+- Nel merito, comunque, la questione sarebbe non fondata, perché l'art. 12 della legge n. 24 del 2017 subordina, a pena di improcedibilità, l'azione civile diretta del danneggiato nei confronti dell'assicuratore della struttura sanitaria all'esperimento della consulenza tecnica preventiva o al tentativo obbligatorio di conciliazione, che non potrebbero essere promossi in sede penale. — _Corte costituzionale, n. 170/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 182 del 2023); che l'art. 12 della legge n. 24 del 2017 consente, sì, al danneggiato di agire direttamente nei confronti dell'assicuratore, ma ciò solo quando si tratti dell'impresa che assicura la struttura sanitaria o il medico libero professionista: non, invece, nei confronti dell'assicuratore del medico "strutturato", per l'ovvia ragione che la polizza che quest'ultimo è obbligato a stipulare copre — _Corte costituzionale, n. 177/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Anche con riguardo all'assicurazione obbligatoria per la responsabilità civile derivante dall'esercizio delle professioni sanitarie, l'art. 12 della legge n. 24 del 2017 avrebbe previsto, sia l'azione diretta del danneggiato nei confronti dell'impresa che presta la copertura assicurativa al professionista, sia il litisconsorzio necessario di tali due soggetti nel giudizio promosso dal danneggiato contro la compagnia assicurativa. — _Corte costituzionale, n. 182/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «rc_responsabilita_sanitaria»
@@ -66,6 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 170/2025, Corte di Cassazione — civile, sez. 3, n. 33249/2025, Corte di Cassazione — civile, sez. 3, n. 31999/2025, Corte costituzionale, n. 170/2025, Corte di Cassazione — civile, sez. 1, n. 27925/2026, Corte costituzionale, n. 202/2023.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 1390/2026, Corte di Cassazione — civile, sez. 1, n. 1392/2026.
 
 ## Fonti con versione
@@ -90,11 +91,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 170/2025 (testo integrale) — versione `cc1:c75c5f00e669` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/170
 - Corte costituzionale, n. 177/2024 (testo integrale) — versione `cc1:dec648d8718c` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/177
-- Corte di Cassazione — civile, sez. 3, n. 33249/2025 (testo integrale) — versione `137107669c5a8b6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333249O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 31999/2025 (testo integrale) — versione `63f725e390036fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025331999O&rows=1&wt=json
 - Corte costituzionale, n. 182/2023 (testo integrale) — versione `cc1:18c9b1e9da5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/182
+- Corte costituzionale, n. 87/2021 (testo integrale) — versione `cc1:1de4cc9c93c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/87
+- Corte costituzionale, n. 170/2025 (testo integrale) — versione `cc1:c75c5f00e669` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/170
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -106,3 +106,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|177/2024, pronuncia:Corte costituzionale|87/2021
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|87/2021, pronuncia:Corte di Cassazione — civile|31999/2025
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33249/2025

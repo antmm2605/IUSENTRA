@@ -1,7 +1,7 @@
 # Decadenza
 
-- ID: `ist-cc-decadenza` · materia: prescrizione e decadenza · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-decadenza` · materia: prescrizione e decadenza · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2964 c.c., art. 2965 c.c., art. 2966 c.c., art. 2967 c.c..
 
@@ -42,12 +42,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Del resto, per le decadenze convenzionali, il patto non deve rendere eccessivamente difficile a una delle parti l’esercizio del diritto (art. 2965 c.c.) e la giurisprudenza di questa Corte, nel valutare i termini di decadenza previsti dalla contrattazione collettiva, ha sempre operato un raffronto con il termine semestrale previsto dall’art. — _Corte di Cassazione — civile, sez. L, n. 2729/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5, dell'art. 2964 c.c. e della legge dellaRegione Lazio n. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
-- – Con il primo motivo di ricorso la società contribuentedenuncia la violazione e falsa applicazione dell’art. 2964 c.c., inNumero registro gener ale 20434/2017 relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 26776/2026_ (passaggio letto nel testo integrale della pronuncia)
-- – Con il primo motivo di ricorso, la società ricorrentedenuncia la violazione e falsa applicazione dell’art. 2964 c.c., inrelazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 26777/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ifesta infondatezza, la Corte di cassazione ricostruisce, anzitutto, il quadro normativo in cui si colloca la disposizione censurata, ricordando come l'orientamento consolidato della giurisprudenza di legittimità assuma che il termine per l'impugnazione del licenziamento abbia natura decadenziale e, in quanto tale, sia insuscettibile, a norma dell'art. 2964 cod. civ., sia di interruzione sia di sospensione, e interpreti l'art. — _Corte costituzionale, n. 111/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 2964 e 2942 del codice civile, in relazione all'articolo 21 del decreto legislativo 31 dicembre 1992, n. — _Corte costituzionale, n. 275/2000_ (passaggio letto nel testo integrale della pronuncia)
-- nonché di irricostruibilità ai sensi dell'art. 2965 c.c. delcredito preteso da Allianz, così pure errando nell'esame di un duplice fattodecisivo per il giudizio ovverosia la indeterminatezza delle pretese sia laincompletezza della documentazione che precludeva qualsiasi statuizionein favore di Allianz anche in ragione del rifiuto di quest'ultima di consentireil rendiconto integrale dovuto”.2.2 Il motivo — _Corte di Cassazione — civile, sez. 3, n. 28202/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 602/73, e dell’art. 2966 c.c. per omessa decisionedell’eccezione di decadenza dalla riscossione in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 24753/2026_ (passaggio letto nel testo integrale della pronuncia)
+- lla decadenza implica la perentorietà deltermine presidiato da tale sanzione, con conseguente estinzione del dirittosulla base del dato oggettivo del mancato esercizio del diritto stesso entroil lasso temporale stabilito, indipendentemente da ogni considerazione circale situazioni soggettive del soggetto incorso nella decadenza, come sidesume dall'art. 2966 cod. civ., secondo cui la decadenza può essereimpedita soltanto dal compimento dell'atto previsto dalla legge (Cass. — _Corte di Cassazione — civile, sez. 5, n. 23567/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 5.1.- La disciplina relativa alla impugnazione del licenziamento sopra richiamata, sottoponendo l'azione volta a far valere l'illegittimità di tale provvedimento a un duplice termine decadenziale, da un lato, deroga al precetto sancito dall'art. 2967 cod. civ., secondo cui, una volta che la decadenza sia stata impedita, il diritto rimane soggetto alle disposizioni che regolano la prescrizione, e, dall'altro, costituisce lex specialis rispetto al regime generale delle impugnative negoziali e delle correlate azioni risarcitorie. — _Corte costituzionale, n. 111/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 4.2.- Più articolato il discorso relativo al secondo profilo, posto che, in tema di contenzioso tributario, si afferma la rilevabilità di ufficio ex art. 2969 cod. civ. della decadenza del contribuente dal diritto ad ottenere il rimborso, in quanto sottratta alla libera disponibilità delle parti (ex multis, Corte di cassazione, sezione sesta civile, sentenza 21 marzo 2017, n. — _Corte costituzionale, n. 128/2019_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 5, n. 26776/2026, Corte di Cassazione — civile, sez. 5, n. 26777/2026, Corte costituzionale, n. 111/2025, Corte costituzionale, n. 275/2000, Corte di Cassazione — civile, sez. 3, n. 28202/2026.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 16722/2025.
 
 ## Fonti con versione
@@ -71,12 +70,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. L, n. 2729/2026 (testo integrale) — versione `82e0500344b6bc35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L02729O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 26776/2026 (testo integrale) — versione `d6b930b786195a6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526776O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 26777/2026 (testo integrale) — versione `e5d3bb0ef25b8cdf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526777O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 24753/2026 (testo integrale) — versione `551e41cb8851f1df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524753O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 23567/2026 (testo integrale) — versione `0eb6991581671cf0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026523567O&rows=1&wt=json
 - Corte costituzionale, n. 111/2025 (testo integrale) — versione `cc1:4989ff09f777` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/111
-- Corte costituzionale, n. 275/2000 (testo integrale) — versione `cc1:d3fcd854a74c` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/275
-- Corte di Cassazione — civile, sez. 3, n. 28202/2026 (testo integrale) — versione `ce29ece5c2b7d816` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328202O&rows=1&wt=json
+- Corte costituzionale, n. 128/2019 (testo integrale) — versione `cc1:c8bf867a3893` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/128
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte costituzionale|275/2000, pronuncia:Corte di Cassazione — civile|26776/2026, pronuncia:Corte di Cassazione — civile|26777/2026, pronuncia:Corte di Cassazione — civile|28202/2026, pronuncia:Corte di Cassazione — civile|29672/2026

@@ -1,7 +1,7 @@
 # Lesioni personali colpose
 
-- ID: `ist-cp-lesioni-personali-colpose` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-lesioni-personali-colpose` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 590 c.p..
 
@@ -42,9 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- l Consigliere ANNA LUISA ANGELA RICCI;MOTIVI DELLA DECISIONE Federico Fratto, in qualità di parte offesa, ha presentato ricorso straordinario per errore materiale di fatto avverso la sentenza emessa dal Giudice di pace di Civitavecchia del 26 settembre 2017 con cui ha dichiarato nei confronti di Francesco Fattori la estinzione del reato di cui all'art. 590 cod. pen. per intervenuta prescrizione. — _Corte di Cassazione — penale, sez. 7, n. 36503/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Con sentenza del 18 novembre 2025, il Tribunale di Roma, in funzione digiudice di appello, ha riformato la sentenza emessa il 26 giugno 2024 dal Giudicedi pace di Roma, con la quale Grieco Giuseppe era stato dichiarato responsabiledel reato di lesioni personali colpose ex art. 590 cod. pen., commesso in dannodi XXXXXXXX XXXXX a causa di un sinistro stradale, ed era stato condannato allapena di euro seicento di multa, nonché al risarcimento del danno e alla rifusionedelle spese sostenute dalla parte civile.1.1. — _Corte di Cassazione — penale, sez. 4, n. 35767/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 41 del 2016 trovava applicazione la complessiva disciplina dell'art. 590 cod. pen., relativo alla condotta di chi ne cagionasse «ad altri per colpa». — _Corte costituzionale, n. 195/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -52,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 36503/2026, Corte costituzionale, n. 195/2023.
 
 ## Fonti con versione
 - art. 590 c.p. (Lesioni personali colpose) — testo vigente, aggiornamento archivio n.d., versione `dfff347c02ca0e7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art590
@@ -62,9 +61,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 7, n. 36503/2026 (testo integrale) — versione `f72b7d5ee3266a66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026736503O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 35767/2026 (testo integrale) — versione `a808d412858830b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026435767S&rows=1&wt=json
-- Corte costituzionale, n. 195/2023 (testo integrale) — versione `cc1:ca9ab32e64ea` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/195
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte di Cassazione — penale|36503/2026

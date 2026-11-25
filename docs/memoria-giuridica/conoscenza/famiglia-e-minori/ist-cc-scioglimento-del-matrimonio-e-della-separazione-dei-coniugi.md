@@ -1,6 +1,6 @@
 # Scioglimento del matrimonio e della separazione dei coniugi
 
-- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 149 c.c., art. 150 c.c., art. 151 c.c., art. 154 c.c..
@@ -44,8 +44,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - L'art. 149 cod. civ., rubricato «Scioglimento del matrimonio» nella sua originaria dizione prevedeva che il matrimonio si sciogliesse «con la morte di uno dei coniugi». — _Corte costituzionale, n. 107/2024_ (passaggio letto nel testo integrale della pronuncia)
 - può riconoscersi, una volta che la legge penale dia rilievo giuridico, ai fini del regime di procedibilità di un'intera categoria di reati, alla relazione in atto che intercorre tra agente e parte offesa, giacché in un caso - la separazione personale - permane il vincolo matrimoniale, nell'altro - il divorzio - il vincolo matrimoniale è "sciolto" (art. 149 cod. civ; art. — _Corte costituzionale, n. 299/1998_ (passaggio letto nel testo integrale della pronuncia)
 - 7 della Costituzione - ben può variare, con legge ordinaria, gli effetti del matrimonio civile, fissandone i casi di scioglimento anche oltre quello previsto dall'art. 149 del codice civile, gli stessi effetti saranno applicabili anche al matrimonio concordatario, senza che l'art. — _Corte costituzionale, n. 169/1971_ (passaggio letto nel testo integrale della pronuncia)
-- c.c.i.i.), lacontestuale impossibilità per i creditori di introdurre o proseguireazioni esecutive individuali sui beni compresi nella procedura(art. 150 c.c.i.i.) nonché la sterilizzazione (parimentiRic. — _Corte di Cassazione — civile, sez. 1, n. 13550/2026_ (passaggio letto nel testo integrale della pronuncia)
-- (ora art. 150 c.c.i.i.),ripreso dall’art. — _Corte di Cassazione — civile, sez. 5, n. 34281/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Contestualmente infatti il Tribunale aveva pronunciato la separazione personale ai sensi del primo comma dell'art.151 del codice civile, avendo le parti rinunciato alla domanda tendente ad accertare l'addebito della separazione stessa, come consente la Novella del 1975. — _Corte costituzionale, n. 6/1987_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 154 cod. civ., nel testo risultante dalle modifiche apportate dall'art. — _Corte costituzionale, n. 104/1983_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +53,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- Corte costituzionale, n. 62/1995: disponibile solo la massima; fatti e motivazione non letti.
+- art. 151 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 127/1968); il testo va letto con le pronunce della Corte.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 5, n. 34281/2025, Corte di Cassazione — civile, sez. 3, n. 32521/2025, Corte costituzionale, n. 62/1995, Corte di Cassazione — civile, sez. 1, n. 27890/2026, Corte costituzionale, n. 266/2014.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 16280/2025.
 
 ## Fonti con versione
@@ -78,9 +79,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 107/2024 (testo integrale) — versione `cc1:23d1485bc769` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/107
 - Corte costituzionale, n. 299/1998 (testo integrale) — versione `cc1:482a44f48a81` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/299
 - Corte costituzionale, n. 169/1971 (testo integrale) — versione `cc1:0866f4e03aba` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/169
-- Corte di Cassazione — civile, sez. 1, n. 13550/2026 (testo integrale) — versione `f49518e950145a38` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113550O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 34281/2025 (testo integrale) — versione `18d230c2826218e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025534281O&rows=1&wt=json
+- Corte costituzionale, n. 6/1987 (testo integrale) — versione `cc1:819105b4bbff` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/6
+- Corte costituzionale, n. 104/1983 (testo integrale) — versione `cc1:90dcc53894b7` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/104
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|104/1983, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte di Cassazione — civile|13550/2026, pronuncia:Corte di Cassazione — civile|34281/2025
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

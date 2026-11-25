@@ -1,7 +1,7 @@
 # Possesso: disposizioni generali
 
-- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1140 c.c., art. 1141 c.c., art. 1142 c.c., art. 1143 c.c..
 
@@ -48,11 +48,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 282366 – 01).La «disponibilità» coincide quindi «con la signoria di fatto sulla resindipendentemente dalle categorie delineate dal diritto privato, riguardo al qualeil richiamo più appropriato sembra essere quello riferito al possesso nelledefinizioni che ne dà l'art. 1140 cod. civ.» (Sez. — _Corte di Cassazione — penale, sez. 3, n. 39568/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nelcorpo del motivo si denuncia anche la violazione dell'art. 1140 c.c. Sisostiene che la Corte territoriale, per effetto degli errori censurati con ilprimo motivo, ha addossato ai ricorrenti la prova di due fatti negativi:l'inesistenza dell'altrui tolleranza e il non essere il rapporto con la resiniziato come detenzione. — _Corte di Cassazione — civile, sez. 2, n. 27778/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3) c.p.c.:violazione/falsa applicazione degli artt. 1140, 1141, 1144 e 1158 c.c.nonché art. — _Corte di Cassazione — civile, sez. 2, n. 27608/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ne consegue che tale «possesso» non va inteso nel senso civilistico (art. 1140 del codice civile), ma esclusivamente nel peculiare senso di titolarità, da parte del soggetto passivo dell'imposta, delle suddette situazioni giuridiche soggettive sul fabbricato. — _Corte costituzionale, n. 102/2008_ (passaggio letto nel testo integrale della pronuncia)
 - 1140 c.c., avendo negato natura possessoria ad attivitàcorrispondenti all’esercizio della proprietà (in particolare:dissodamento del terreno e recinzione); l’art. 1141 c.c., per non avereapplicato la presunzione di possesso derivante dall’esercizio del poteredi fatto; l’art. — _Corte di Cassazione — civile, sez. 2, n. 27608/2026_ (passaggio letto nel testo integrale della pronuncia)
-- gravame principale e respinse quello incidentale.I giudici distrettuali rilevarono che, a fronte della dimostratadisponibilità dei locali da parte della Galiffi, continua e ininterrotta peroltre un ventennio, il Fallimento, quantunque di ciò onerato, non neaveva provata la riconducibilità a mera detenzione, sì da superare lapresunzione di cui all’art. 1141 c.c.Tale prova, in particolare, non poteva ricavarsi dalladichiarazione, resa al consulente tecnico nominato in seno allaprocedura fallimentare, da Santa Ruffino, madre dell’appellante,secondo la quale quest’ultima aveva occupato i locali fin dal 1962 «inqualità di originario custode»; detta dichiarazione, benché sottoscrittadalla sua autrice, non avev — _Corte di Cassazione — civile, sez. 2, n. 26136/2026_ (passaggio letto nel testo integrale della pronuncia)
+- mità, latraditio del mappale non può qualificarsi come immissione nel possessodel bene atteso che il possesso costituisce una situazione di fatto, nontrasmissibile, di per se, con atto negoziale separatamente daltrasferimento del diritto corrispondente al suo esercizio, sicché non operala presunzione del possesso utile ad usucapionem previsto dall’art. 1141c.c. quando la relazione con il bene derivi da un atto o da un fatto delproprietario non corrispondente al trasferimento del diritto (Cass. — _Corte di Cassazione — civile, sez. 2, n. 24253/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La CTR ha accolto il motivo di gravame, ritenendo che fosse onere dell’Amministrazione provare il possesso degli apparecchi sin dal 1.1.2008 a fronte di un sequestro eseguito soltanto il 13.12.2008, anche considerato che, ai sensi dell’art. 1143 c.c., il possesso attuale non fa presumere quello anteriore. — _Corte di Cassazione — civile, sez. 5, n. 18990/2024_ (passaggio letto nel testo integrale della pronuncia)
+- 1141, primo comma, c.c., per errato riparto dell'onereprobatorio in punto di dimostrazione della tolleranza ex art. 1144 c.c. edella prova contraria alla presunzione ex art. — _Corte di Cassazione — civile, sez. 2, n. 27778/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 27778/2026, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte di Cassazione — civile, sez. 2, n. 26136/2026, Corte di Cassazione — civile, sez. 2, n. 15131/2026, Corte di Cassazione — civile, sez. 2, n. 20930/2026.
 
 ## Fonti con versione
 - art. 1140 c.c. (Possesso) — testo vigente, aggiornamento archivio n.d., versione `4b532be6ead6ddaa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1140
@@ -78,10 +79,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — penale, sez. 3, n. 39568/2026 (testo integrale) — versione `813ac27942fcd474` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026339568S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27778/2026 (testo integrale) — versione `d6cbb043bcdb07fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227778O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27608/2026 (testo integrale) — versione `27caf03482e8c040` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227608O&rows=1&wt=json
 - Corte costituzionale, n. 102/2008 (testo integrale) — versione `cc1:df4db60cda56` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/102
-- Corte di Cassazione — civile, sez. 2, n. 26136/2026 (testo integrale) — versione `28395ef786eaba4b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226136O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 27608/2026 (testo integrale) — versione `27caf03482e8c040` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227608O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 24253/2026 (testo integrale) — versione `8e887e2d5a06bd1c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224253O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 18990/2024 (testo integrale) — versione `23f36f5dcb338445` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024518990O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 27778/2026 (testo integrale) — versione `d6cbb043bcdb07fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227778O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27778/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — civile|26136/2026

@@ -1,6 +1,6 @@
 # Presupposti della liquidazione giudiziale e organi preposti
 
-- ID: `ist-ccii-presupposti-della-liquidazione-giudiziale-e-organi-preposti` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-presupposti-della-liquidazione-giudiziale-e-organi-preposti` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 14/2019 (CCII), art. 122 d.lgs. 14/2019 (CCII), art. 123 d.lgs. 14/2019 (CCII), art. 124 d.lgs. 14/2019 (CCII).

@@ -1,7 +1,7 @@
 # Successione dei parenti
 
-- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 566 c.c., art. 567 c.c., art. 568 c.c., art. 569 c.c..
 
@@ -26,7 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Salvi i casi in cui la legge dispone diversamente, i diritti si estinguono per prescrizione con il decorso di dieci anni. — _art. 2946 c.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
 
 ## Rimedi e forme
-- I figli hanno diritto di ottenere su loro richiesta la capitalizzazione dell'assegno loro spettante a norma del comma precedente, in denaro, ovvero, a scelta degli eredi legittimi, in beni ereditari. 223. — _art. 580 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I figli hanno diritto di ottenere su loro richiesta la capitalizzazione dell'assegno loro spettante a norma del comma precedente, in denaro, ovvero, a scelta degli eredi legittimi, in beni ereditari. — _art. 580 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Il tribunale è competente per tutte le cause che non sono di competenza di altro giudice. — _art. 9 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -44,11 +44,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Questo vuol dire che l’aumento o ladiminuzione, sopravvenuti nel valore del bene oggetto di unadisposizione riducibile, si riversano sul legittimario nella misura dellaquota di riduzione, che rimane in ogni caso quella stabilita secondo ilcriterio di stima fornito dall’art. 566 c.c. Ad esempio, se il legittimariosubisce una lesione di 20 da recuperare da una donazione che vale 60(secondo i valori del tempo dell’aperta successione), questo non vuoldire che il legittimario ha diritto a 20, ma che la donazione va ridotta Data pubb — _Corte di Cassazione — civile, sez. 2, n. 26170/2026_ (passaggio letto nel testo integrale della pronuncia)
-- legittima dalle donazioni effettuate in vita dal marito in favore di Salvatore, chiese di accertare la dedotta lesione nella somma di Euro 319.878,53, al netto della rendita vitalizia percepita e capitalizzata e in conseguenza, la condanna dei convenuti nella qualità al pagamento in suo favore, quale erede della madre, della metà dell’importo, ex art. 566 cod. civ. , pari ad euro 159.939,26 , oltre interessi legali e rivalutazione monetaria dalla data di apertura della successione che, pertanto, ex art. — _Corte di Cassazione — civile, sez. 2, n. 19919/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 575 del codice civile sostenendo che il suo disposto dà luogo ad una ingiustificata disparità di trattamento dei figli naturali, rispetto ai figli legittimi: a questi ultimi, invero, l'art. 566 cod. civ. riserva l'intero patrimonio ereditario con esclusione del concorso nella successione degli ascendenti del de cuius; per i figli naturali invece, la norma denunciata ammette un concorso riservando un terzo dell'eredità agli ascendenti. — _Corte costituzionale, n. 82/1974_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art.567 cod. civ., assume la inammissibilità o improcedibilità della procedura esecutiva, in quanto non preceduta dalla trascrizione in favore del debitore esecutato del titolo di acquisto del diritto reale pignorato, di provenienza ereditaria; r.g. — _Corte di Cassazione — civile, sez. 3, n. 32799/2025_ (passaggio letto nel testo integrale della pronuncia)
-- RAGIONI DELLA DECISIONE Con l’unico motivo di ricorso, si deduce la violazione degli artt. 567 c.c., 713 c.c., 784 c.c., degli artt.1113 c.c. — _Corte di Cassazione — civile, sez. 2, n. 19420/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Tale qualifica competeva a Luca Spadaro, figlio d ell’originario convenuto deceduto ab intestato; in mancanza di untestamento che avesse istituito erede Angela Spadaro, quest’ultima, ai sensi dell’art.570 c.c., non aveva titolo a partecipare alla successione e non era parte del rapporto controverso. — _Corte di Cassazione — civile, sez. 2, n. 22651/2025_ (passaggio letto nel testo integrale della pronuncia)
+- L'affermazione - sia pure riferita al singolo cespite - non è, nella sua asettica forma semantica, rispondente al vero e, purtuttavia, non può essere trascurato che Clerici Alberto è il fratello della defunta ed avrebbe potuto ragionevolmente ritenersi erede per effetto di "successione legittima" ai sensi dell'art. 570 cod. civ. con riferimento all'autovettura oggetto del contratto, dal momento che l'unico, valido testamento olografo, istitutivo di Clerici Martina in qualità di erede testamentaria ex re certa, nulla aveva disposto in relazione alla destinazione del veicolo de quo. — _Corte di Cassazione — penale, sez. 5, n. 7407/2025_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 570 e 586 del codice civile, promosso con ordinanza emessa il 12 dicembre 1973 dal tribunale di Catanzaro, nel procedimento civile vertente tra l'Amministrazione delle finanze dello Stato e Caruso Carolina, iscritta al n. — _Corte costituzionale, n. 76/1977_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 577 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 19919/2024, Corte di Cassazione — civile, sez. 3, n. 32799/2025, Corte di Cassazione — civile, sez. 2, n. 19420/2025, Corte di Cassazione — civile, sez. 2, n. 22651/2025, Corte di Cassazione — penale, sez. 4, n. 7573/2026.
 
 ## Fonti con versione
 - art. 566 c.c. (Successione dei figli) — testo vigente, aggiornamento archivio n.d., versione `a055b17f4a2eab22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art566
@@ -76,11 +76,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 26170/2026 (testo integrale) — versione `0f4b7d42f84f6cb5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226170S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19919/2024 (testo integrale) — versione `2996136da227e46f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024219919O&rows=1&wt=json
 - Corte costituzionale, n. 82/1974 (testo integrale) — versione `cc1:be08c66b2745` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/82
-- Corte di Cassazione — civile, sez. 3, n. 32799/2025 (testo integrale) — versione `595e87a9c25b4937` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332799O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19420/2025 (testo integrale) — versione `fc529291c978b5a2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025219420O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 22651/2025 (testo integrale) — versione `eb87ac362771ec74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025222651O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 7407/2025 (testo integrale) — versione `3f43ad4684535a09` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025507407S&rows=1&wt=json
+- Corte costituzionale, n. 76/1977 (testo integrale) — versione `cc1:76b846313218` — https://www.cortecostituzionale.it/scheda-pronuncia/1977/76
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|76/1977, pronuncia:Corte di Cassazione — penale|7407/2025, pronuncia:Corte di Cassazione — civile|19420/2025, pronuncia:Corte di Cassazione — civile|32799/2025
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19919/2024, pronuncia:Corte di Cassazione — civile|22651/2025
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

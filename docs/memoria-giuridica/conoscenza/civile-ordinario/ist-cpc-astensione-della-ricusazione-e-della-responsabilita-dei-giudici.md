@@ -1,7 +1,7 @@
 # Astensione, della ricusazione e della responsabilità dei giudici
 
-- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 c.p.c., art. 52 c.p.c., art. 53 c.p.c., art. 54 c.p.c..
 
@@ -39,10 +39,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Non fondato è il secondo motivo, concernente la mancataastensione del giudice ex art. 51 c.p.c.La dedotta violazione del dovere di astensione da parte delgiudicante non costituisce motivo di nullità della sentenza impugnabile con ricorso per cassazione. — _Corte di Cassazione — civile, sez. 3, n. 28678/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Né tale formale istanza può ritenersi equiparabile allarichiesta di revoca e sostituzione del consulente per motivi di opportunità,ancorché formulata, con generico richiamo all'art. 51 cod. proc. civ., nelcorso del giudizio.4.10. — _Corte di Cassazione — civile, sez. 5, n. 27336/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 545 del 1992; dell'art. 51 del codice di procedura civile; dell'art. — _Corte costituzionale, n. 204/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 8.- Si ha così che, mentre nel processo civile la garanzia è approntata dalla disciplina dell'astensione (art. 51 del codice di procedura civile) e della ricusazione (art. — _Corte costituzionale, n. 91/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 4 e dell’art. 52 cod.proc. civ.2. — _Corte di Cassazione — civile, sez. 2, n. 29110/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4 e dell’art. 52 cod.proc. civ.Il ricorso proposto da Massimo Grattarola nei confronti della sentenzapronunciata dal Tribunale di Alessandria in sede di rinvio deve, pertanto,essere esaminato a prescindere dalla proposta di definizione acceleratasolo apparentemente riferita ad esso.2. — _Corte di Cassazione — civile, sez. 2, n. 29113/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 51 del codice di procedura civile) e della ricusazione (art. 52 cod. proc. civ.), articolate in un catalogo di situazioni potenzialmente pregiudicanti, che obbligano il giudice ad astenersi e facoltizzano le parti a ricusarlo (da ultimo, sentenza n. — _Corte costituzionale, n. 91/2023_ (passaggio letto nel testo integrale della pronuncia)
+- civ.), sulla quale provvede, ove si tratti di uno dei componenti del tribunale, il collegio con ordinanza non impugnabile (art. 53 cod. proc. civ.). — _Corte costituzionale, n. 460/2005_ (passaggio letto nel testo integrale della pronuncia)
+- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 53 del codice di procedura civile promosso con ordinanza emessa il 28 gennaio 1997 dal Tribunale di Lecce nel procedimento civile vertente tra Di Napoli Luigi ed altri e la Banca Popolare Pugliese iscritta al n. — _Corte costituzionale, n. 122/1998_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -50,6 +50,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 204/2024, Corte di Cassazione — civile, sez. 2, n. 29110/2026, Corte di Cassazione — civile, sez. 2, n. 29113/2026, Corte di Cassazione — civile, sez. 2, n. 30810/2025, Corte costituzionale, n. 78/2002, Corte di Cassazione — civile, sez. 1, n. 23717/2026.
 
 ## Fonti con versione
 - art. 51 c.p.c. (Astensione del giudice) — testo vigente, aggiornamento archivio n.d., versione `d3b0fc9181a4d724` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art51
@@ -60,10 +61,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 45/2023 (testo integrale) — versione `cc1:934bd7f19cb6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/45
 - Corte di Cassazione — civile, sez. 3, n. 28678/2026 (testo integrale) — versione `0d56e555d32c9bf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328678O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 27336/2026 (testo integrale) — versione `f837fed31567341f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527336O&rows=1&wt=json
-- Corte costituzionale, n. 204/2024 (testo integrale) — versione `cc1:6f371de4848f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/204
 - Corte costituzionale, n. 91/2023 (testo integrale) — versione `cc1:7f662a831e04` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/91
-- Corte di Cassazione — civile, sez. 2, n. 29110/2026 (testo integrale) — versione `f8bc399450745f4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229110O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29113/2026 (testo integrale) — versione `9141aa447485ca3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229113O&rows=1&wt=json
+- Corte costituzionale, n. 460/2005 (testo integrale) — versione `cc1:b3eaa63b1815` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/460
+- Corte costituzionale, n. 122/1998 (testo integrale) — versione `cc1:7c56dc5b1bc8` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/122
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|122/1998, pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|204/2024, pronuncia:Corte di Cassazione — civile|29110/2026, pronuncia:Corte di Cassazione — civile|29113/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

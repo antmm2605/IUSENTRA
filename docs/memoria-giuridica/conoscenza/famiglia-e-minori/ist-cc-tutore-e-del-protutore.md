@@ -1,7 +1,7 @@
 # Tutore e del protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
 
@@ -27,7 +27,7 @@
 - Il cancelliere, entro quindici giorni dalla pubblicazione o dal deposito in cancelleria, deve dare notizia al giudice tutelare delle decisioni dalle quali derivi l'apertura di una tutela. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I parenti entro il terzo grado devono denunziare al giudice tutelare il fatto da cui deriva l'apertura della tutela entro dieci giorni da quello in cui ne hanno avuto notizia. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La denunzia deve essere fatta anche dalla persona designata quale tutore o protutore entro dieci giorni da quello in cui ha avuto notizia della designazione. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La designazione può essere fatta per testamento, per atto pubblico o per scrittura privata autenticata. 223 Se manca la designazione ovvero se gravi motivi si oppongono alla nomina della persona designata, la scelta del tutore avviene preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore, i quali, in quanto sia opportuno, devono essere sentiti. Il giudice, prima di procedere alla nomina del tutore, dispone l'ascolto del minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento . In ogni caso la scelta deve cadere su persona idonea all'ufficio, di ineccepibile condotta, la quale dia affidamento di educare e istruire il minore conformemente a quanto è prescritto nell'art. 147. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La designazione può essere fatta per testamento, per atto pubblico o per scrittura privata autenticata. 223 Se manca la designazione ovvero se gravi motivi si oppongono alla nomina della persona designata, la scelta del tutore avviene preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore, i quali, in quanto sia opportuno, devono essere sentiti. Il giudice, prima di procedere alla nomina del tutore, dispone l'ascolto del minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento . In ogni caso la scelta deve cadere su persona idonea all'ufficio, di ineccepibile condotta, la quale dia affidamento di educare e istruire il minore conformemente a quanto è prescritto nell'art. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - La domanda si propone con ricorso. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -46,11 +46,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Alla luce di quantoinnanzi, non avrebbe potuto ritenersi che la domanda di restituzione fossestata fondata in grado di appello su un fatto nuovo.Il motivo è fondato.In proposito, deve premettersi che costituisce domanda nuova, nonproponibile per la prima volta in appello ai sensi dell'art. 345 c.c., quellache alteri anche uno soltanto dei presupposti della domanda iniziale,introducendo un "petitum" diverso e più ampio, oppure una diversa "causapetendi", fondata su situazioni giuridiche non prospettate in primo gradoed in particolare su un fatto giuridico costitutivo del diritto originariamentevantato, radicalmente diverso, sicché risulti ins — _Corte di Cassazione — civile, sez. 2, n. 24027/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Irrilevante è dunque la denuncia al giudice tutelare ai sensi dell’art. 345 cod. civ., perché non si è in presenza di minori sottoposti a tutela, essendo i genitori entrambi in vita. — _Corte di Cassazione — penale, sez. 2, n. 41751/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Trattandosi di questione che , alla luce della motivazione della sentenza di primo grado, è stata considerata assorbita, la sua sottoposizione nel giudizio di appello non richiedeva alcuna impugnazione incidentale, essendo sufficiente la sua riproposizione da parte dell’appellato, ai sensi dell’art. 346 c.c.p. — _Corte di Cassazione — civile, sez. 2, n. 34532/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Contrariamente a quanto lamenta la ricorrente la quantità di energia elettrica che avrebbe dovuto erogare annualmente era definita (di conseguenza, del tutto infondata è la premessa del suo ragionamento secondo cui l’oggetto del contratto sarebbe nullo per indeterminatezza, ai sensi dell’art. 346 cod.civ.). — _Corte di Cassazione — civile, sez. 3, n. 29006/2024_ (passaggio letto nel testo integrale della pronuncia)
 - 184 del 1983 è il tutore già nominato dal giudice tutelare a seguito dell'apertura della tutela ex art. 346 del codice civile o quello nominato dal Tribunale per i minorenni ex art. — _Corte costituzionale, n. 182/1988_ (passaggio letto nel testo integrale della pronuncia)
-- 41 TUB fa testuale riferimento al solo fallimento (e, oggi, alla liquida- zione giudiziale, ai sensi dell’art. 349 c.c.i.i.), il privilegio del creditore fon- diario non trova applicazione nella liquidazione generale del patrimonio dell’associazione. — _Corte di Cassazione — civile, sez. 3, n. 32521/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Originariamente la disposizione di legge era riferita soltanto al fallimento (e quindi alla liquidazione giudiziale, ai sensi dell’art.349 c.c.i.i.). — _Corte di Cassazione — civile, sez. 1, n. 28483/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 41751/2025, Corte di Cassazione — civile, sez. 2, n. 34532/2024, Corte di Cassazione — civile, sez. 3, n. 29006/2024, Corte di Cassazione — civile, sez. 3, n. 32521/2025, Corte di Cassazione — civile, sez. 2, n. 28284/2023.
 
 ## Fonti con versione
 - art. 345 c.c. (Denunzie al giudice tutelare) — testo vigente, aggiornamento archivio n.d., versione `db599bd9f8418a52` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art345
@@ -76,12 +74,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis.12 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
 - Corte di Cassazione — civile, sez. 2, n. 24027/2026 (testo integrale) — versione `68a02042fd4ca445` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224027O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 41751/2025 (testo integrale) — versione `49594e3e18f1f666` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025241751S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 34532/2024 (testo integrale) — versione `6e95b9dd9c3de453` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024234532O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29006/2024 (testo integrale) — versione `c703c22eccdce1bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329006O&rows=1&wt=json
 - Corte costituzionale, n. 182/1988 (testo integrale) — versione `cc1:5a8a7a27020d` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/182
-- Corte di Cassazione — civile, sez. 3, n. 32521/2025 (testo integrale) — versione `0d3f16545f009d99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332521S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 28483/2025 (testo integrale) — versione `3d7e9a22add3c32f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128483O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28483/2025, pronuncia:Corte di Cassazione — civile|29006/2024, pronuncia:Corte di Cassazione — civile|32521/2025, pronuncia:Corte di Cassazione — civile|34532/2024, pronuncia:Corte di Cassazione — penale|41751/2025

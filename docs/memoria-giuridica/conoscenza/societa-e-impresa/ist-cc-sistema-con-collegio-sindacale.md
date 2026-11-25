@@ -1,7 +1,7 @@
 # Sistema con collegio sindacale
 
-- ID: `ist-cc-sistema-con-collegio-sindacale` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-sistema-con-collegio-sindacale` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2396-decies c.c., art. 2396-undecies c.c., art. 2396-duodecies c.c., art. 2396-terdecies c.c..
 
@@ -47,15 +47,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- CONSIDERATO CHE 1.Il primo ed unico motivo deduce la violazione e falsa applicazione dell’art. 2397 cod. civ., in relazione all’art. — _Corte di Cassazione — civile, sez. 5, n. 32030/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., in riferimento all’art. 2397 c.c., in materia di ripartizione dell’onere della prova dell’esistenza di un contratto di mutuo». — _Corte di Cassazione — civile, sez. 1, n. 15181/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 32030/2024, Corte di Cassazione — civile, sez. 1, n. 15181/2024.
 
 ## Fonti con versione
 - art. 2396-decies c.c. (Amministratori) — testo vigente, aggiornamento archivio n.d., versione `c33b71842180d7d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2396decies
@@ -76,8 +76,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2407 c.c. (Responsabilità) — testo vigente, aggiornamento archivio n.d., versione `12f2cae5ff802389` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2407
 - art. 2409-bis c.c. (Revisione legale dei conti) — testo vigente, aggiornamento archivio n.d., versione `5334054f8a3c3520` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2409bis
 - art. 2409-septies c.c. (Scambio di informazioni) — testo vigente, aggiornamento archivio n.d., versione `db171e36e957a5ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2409septies
-- Corte di Cassazione — civile, sez. 5, n. 32030/2024 (testo integrale) — versione `ded02b3a151f7c43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024532030O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 15181/2024 (testo integrale) — versione `2d32241874a2802c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024115181O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15181/2024, pronuncia:Corte di Cassazione — civile|32030/2024

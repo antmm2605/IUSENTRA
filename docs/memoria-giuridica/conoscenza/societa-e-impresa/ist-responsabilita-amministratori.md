@@ -1,6 +1,6 @@
 # Azione di responsabilità contro gli amministratori
 
-- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 8 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione sociale di responsabilità (delibera assembleare o, nella s.r.l., anche del singolo socio); azione dei creditori sociali.
@@ -51,14 +51,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Dunque, egli è legittimato ad esercitare nei confronti degli examministratori della società fallita le stesse azioni che, prima del fallimento,spettavano separatamente alla società (art. 2393 c.c.) e ai creditori sociali (art.2394 c.c.), seppure in forma necessariamente cumulativa ed inscindibile».Per Sez. — _Corte di Cassazione — penale, sez. 5, n. 35590/2026_ (passaggio letto nel testo integrale della pronuncia)
 - e falsa applicazionedell’art. 2394 c.c., nel non aver tenuto conto degli effetti sul quantumrisarcitorio della natura (esclusivamente) sociale dell’azione di responsabilitàesperita dal Curatore». — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 2393 c.c.) e ai creditori sociali (art.2394 c.c.), seppure in forma necessariamente cumulativa ed inscindibile».Per Sez. — _Corte di Cassazione — penale, sez. 5, n. 35590/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nei confronti di Monica Galassi, amministratore unico della medesima società fallita, per ottenere la condanna della convenuta al risarcimento dei danni a titolo di responsabilità ex art. 2394 del codice civile, il giudice istruttore di detto tribunale, con ordinanza del 18 dicembre 2001, ha sollevato questione di legittimità costituzionale, in riferimento agli articoli 3 e 24 della Costituzione, dell'art. — _Corte costituzionale, n. 69/2003_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo di questo ricorso, rubricato «Violazione e falsaapplicazione degli artt. 2476 e 2497 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
+- civ.; che l'art. 2476, comma terzo, cod. civ., prevede, sia pure su istanza del singolo socio e in via incidentale nell'ambito del giudizio di responsabilità, la possibilità della pronuncia di provvedimento cautelare di revoca dell'amministratore, in caso di gravi irregolarità nella gestione – mezzo in considerazione del quale la relazione accompagnatoria del decreto delegato ha espressamente — _Corte costituzionale, n. 481/2005_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «soc_responsabilita_amministratori»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 69/2003, Corte di Cassazione — civile, sez. 1, n. 28117/2026.
 
 ## Fonti con versione
 - art. 2393 c.c. (Azione sociale di responsabilità) — testo vigente, aggiornamento archivio n.d., versione `d3e28787f3bd994a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2393
@@ -76,7 +76,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 27937/2026 (testo integrale) — versione `37d5152b8ffc23e1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127937O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 35590/2026 (testo integrale) — versione `8fc2130e925a31af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026535590S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
-- Corte costituzionale, n. 69/2003 (testo integrale) — versione `cc1:5724adf91d8d` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/69
+- Corte costituzionale, n. 481/2005 (testo integrale) — versione `cc1:3ef9bee76e6e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/481
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r5 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|69/2003, pronuncia:Corte di Cassazione — civile|27937/2026, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|35590/2026
 - r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|481/2005
+- r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|69/2003

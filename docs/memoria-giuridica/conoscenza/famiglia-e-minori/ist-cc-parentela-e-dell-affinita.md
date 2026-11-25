@@ -1,7 +1,7 @@
 # Parentela e dell'affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
 
@@ -16,7 +16,7 @@
 - Sono parenti in linea retta le persone di cui l'una discende dall'altra; in linea collaterale quelle che, pur avendo uno stipite comune, non discendono l'una dall'altra. — _art. 75 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nella linea retta si computano altrettanti gradi quante sono le generazioni, escluso lo stipite. — _art. 76 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'affinità è il vincolo tra un coniuge e i parenti dell'altro coniuge. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Cessa se il matrimonio è dichiarato nullo, salvi gli effetti di cui all'art. 87, n. 4. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Cessa se il matrimonio è dichiarato nullo, salvi gli effetti di cui all'art. 87, n. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La legge non riconosce il vincolo di parentela oltre il sesto grado, salvo che per alcuni effetti specialmente determinati. — _art. 77 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -41,12 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - one in casi particolari - non recide, per come attualmente regolato dal legislatore, l'originario vincolo di filiazione, e con esso i rapporti di parentela con la famiglia biologica, pur se genera una filiazione adottiva, che questa Corte ha ritenuto idonea, nell'interesse del minore e della sua identità, a far sorgere - in perfetta sintonia con l'art. 74 cod. civ. - anche ulteriori legami parentali, conseguenti al vincolo adottivo (sentenza n. — _Corte costituzionale, n. 183/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- supra).Al quesito posto nell’incipit del ragionamento deve allora fornirsi rispostanegativa, non essendo richiamabile, per il tramite del rinvio contenutonell’art. 74, 4 comma, c.c.i.i., la normativa (secondaria) dettata per il concordato preventivo per la liquidazione del compenso al commissarioliquidatore.1.6.4 In realtà, va ricordato che l’istituto del concordato minore, pur essendostato dal legisl — _Corte di Cassazione — civile, sez. 1, n. 20477/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 300/1970, dell’art. 74 c.c.n.. — _Corte di Cassazione — civile, sez. L, n. 8741/2026_ (passaggio letto nel testo integrale della pronuncia)
-- IlDe Lazzari ha presentato proposta di concordato minore, ex art. 74 c.c.i. — _Corte di Cassazione — civile, sez. 5, n. 31760/2025_ (passaggio letto nel testo integrale della pronuncia)
 - (anziché al terzo) del sindaco, quanto quella di estendere tale incompatibilità ai parenti e affini entro il medesimo grado del vicesindaco; fermo restando che, diversamente da quanto assunto nel ricorso, l'incompatibilità riguarderebbe anche ascendenti e discendenti, essendo entrambi compresi nel perimetro della parentela per come disegnata dall'art. 74 del codice civile, si tratterebbe, per un verso, di preservare il regolare ed efficace funzionamento degli organi locali, specie nei comuni con popolazione talmente esigua da rendere problematica l'individuazione di persone non legate da vincoli di parentela o affinità col sindaco e, per altro verso, di preservare l'imparzialità del funzionamento della macchina amm — _Corte costituzionale, n. 16/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), sia alla sua posizione nella rete formale dei rapporti familiari (art. 74 cod. civ.). — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
-- idiva giustificativa della sanzione espulsival’adozione di formule sacramentali; osserva che a tal fine,secondo il giudice di legittimità, era sufficiente un precisorichiamo ai precedenti disciplinari nella lettera di contestazione,come in concreto avvenuto; rappresenta inoltre che la lettera dilicenziamento conteneva uno specifico riferimento all’art. 75c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 8741/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20477/2026, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte di Cassazione — civile, sez. 5, n. 31760/2025, Corte costituzionale, n. 68/2025, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte di Cassazione — civile, sez. L, n. 26963/2024.
 
 ## Fonti con versione
 - art. 74 c.c. (Parentela) — testo vigente, aggiornamento archivio n.d., versione `20ab291550dc69e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art74
@@ -67,11 +63,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 183/2023 (testo integrale) — versione `cc1:70abaf7053d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/183
-- Corte di Cassazione — civile, sez. 1, n. 20477/2026 (testo integrale) — versione `7a0e19ddf2d3db48` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120477O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 8741/2026 (testo integrale) — versione `e365db8c8e369b80` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L08741O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 31760/2025 (testo integrale) — versione `fce71e9f527807fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025531760I&rows=1&wt=json
 - Corte costituzionale, n. 16/2026 (testo integrale) — versione `cc1:fd9ba27d5208` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/16
-- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|20477/2026, pronuncia:Corte di Cassazione — civile|31760/2025, pronuncia:Corte di Cassazione — civile|8741/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026

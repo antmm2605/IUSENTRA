@@ -1,6 +1,6 @@
 # Reati commessi dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 322 d.lgs. 14/2019 (CCII), art. 323 d.lgs. 14/2019 (CCII), art. 324 d.lgs. 14/2019 (CCII), art. 325 d.lgs. 14/2019 (CCII).
@@ -45,8 +45,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., la mancanza della motivazione in relazione alla richiestadi applicazione, nella misura minima, della pena accessoria prevista dall’art. 322,comma 4, d.lgs. n. 14 del 2019. — _Corte di Cassazione — penale, sez. 5, n. 27964/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Con sentenza del 10.3.2025, la Corte di Appello di Genova, all’esito di trattazione scritta, ha dichiarato inammissibile l’appello proposto nell’interesse di Canepa Massimo avverso la pronuncia emessa in primo grado nei confronti del predetto, che l’aveva dichiarato colpevole del reato di cui all’art. 323, comma 2, d.lgs. n. 14/2019, così qualificata l’originaria imputazione di bancarotta fraudolenta documentale. — _Corte di Cassazione — penale, sez. 5, n. 28165/2025_ (passaggio letto nel testo integrale della pronuncia)
+- pen., la inosservanza o erronea applicazione dell'art. 323, comma 1, d.lgs. 12 gennaio 2019, n. 14 in luogo dell'art. — _Corte di Cassazione — penale, sez. 5, n. 5963/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 35593/2026, Corte di Cassazione — penale, sez. 5, n. 27964/2026.
 
 ## Fonti con versione
 - art. 322 d.lgs. 14/2019 (CCII) (Bancarotta fraudolenta) — testo vigente, aggiornamento archivio 21/11/2026, versione `6738f949464ff862` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art322
@@ -68,9 +69,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 5, n. 27964/2026 (testo integrale) — versione `fa55219145f032b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026527964S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 28165/2025 (testo integrale) — versione `39f5beca7f18b437` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025528165S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 5963/2024 (testo integrale) — versione `3f16138a81c91e1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024505963S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — penale|27964/2026, pronuncia:Corte di Cassazione — penale|28165/2025
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5963/2024, pronuncia:Corte di Cassazione — penale|27964/2026

@@ -1,7 +1,7 @@
 # Riconoscimento e della verificazione della scrittura privata
 
-- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 214 c.p.c., art. 215 c.p.c., art. 216 c.p.c., art. 217 c.p.c..
 
@@ -46,7 +46,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - l fatto.In disparte le superiori argomentazioni, sufficienti a ritenere inammissibile lacensura, deve rimarcarsi la totale inconferenza dei princìpi di diritto (invocati a p.4 del ricorso) in tema di valore probatorio della scrittura privata non autenticata.Quei princìpi, relativi al disconoscimento della scrittura privata nelle forme regolatedall’art. 214 cod. proc. civ. (cfr. — _Corte di Cassazione — penale, sez. 2, n. 38939/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ha aggiunto che l’art. 216, secondo comma, c.p.c. attribuiscealla parte interessata una mera facoltà di promuovere la verificazione in viaprincipale e non prevede alcun obbligo in tal senso; ha evidenziato infineche, una volta reiterato il disconoscimento nel giudizio di opposizione adecreto ingiuntivo, Enrica Quintili aveva tempestivamente richiesto la4 di 13 N — _Corte di Cassazione — civile, sez. 2, n. 27015/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Infatti, la consulenza tecnica sull’autografia di unascrittura, da un lato, non costituisce un mezzo imprescindibile per la verificadell’autenticità della sottoscrizione, come si desume dalla formulazione dell’art.217 c.p.c., e, dall’altro, non è suscettibile di conclusioni obiettivamente certe,tenuto conto del carattere irripetibile della forma della scrittura umana (Cass.,Sez. — _Corte di Cassazione — civile, sez. 2, n. 16439/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e si opera un‘richiamo all’art. 219 c.p.c.’: il mezzo di censura è inammissibile;«l’accertamento della Corte di merito quanto all’autenticità dellascrittura privata di cui si controverte esula dal sindacato di legittimità;«l'esame e la valutazione dei documenti di causa, come la scelta,tra le varie risultanze probatorie, di quelle ritenute più idonee asorreggere la motivazione, involgono a — _Corte di Cassazione — civile, sez. 1, n. 15194/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 15194/2026.
 
 ## Fonti con versione
 - art. 214 c.p.c. (Disconoscimento della scrittura privata) — testo vigente, aggiornamento archivio n.d., versione `7a47a8441ea82f08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art214
@@ -71,7 +71,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 2, n. 38939/2026 (testo integrale) — versione `e044313edfa6bb7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238939S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27015/2026 (testo integrale) — versione `0fb6525800b7ebb7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227015O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16439/2026 (testo integrale) — versione `85d075612d81b353` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216439O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 15194/2026 (testo integrale) — versione `4896b60424411737` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115194O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15194/2026

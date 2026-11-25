@@ -1,7 +1,7 @@
 # Appello nel rito del lavoro (art. 434)
 
-- ID: `ist-appello-lavoro` · materia: lavoro · revisione 9 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-lavoro` · materia: lavoro · revisione 11 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello in funzione di giudice del lavoro.
 
@@ -44,9 +44,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - La Corte di Appello, per quanto ancora rileva, disattesal’eccezione di inammissibilità del gravame proposto dalMinistero ex art. 434 c.p.c., lo accoglieva nel merito, rilevandoin sintesi, che il D.M. — _Corte di Cassazione — civile, sez. L, n. 29273/2026_ (passaggio letto nel testo integrale della pronuncia)
 - - Nel corso del procedimento di opposizione al decreto 7 settembre 1972 - con il quale il pretore di Arona aveva ingiunto a Paride Lucchini di pagare a Ermenegildo Matli la somma di lire 750.000, importo di retribuzioni non corrisposte nel corso del rapporto di lavoro - l'opposto sollevò la questione di legittimità costituzionale, prima, dell'art. 434 cod. proc. civ. e, poi, dell'art. — _Corte costituzionale, n. 171/1975_ (passaggio letto nel testo integrale della pronuncia)
 - 150/2011, quando l’appello è proposto con atto di citazione anzichécon ricorso, come previsto dall’art. 433 c.p.c., deve aversi riguardo, ai fini delrispetto del termine per appellare , non al momento in cui l’atto è notificato maa quello in cui è depositato ( Cass. — _Corte di Cassazione — civile, sez. L, n. 20065/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con un unico motivo il ricorrente denuncia “Violazione/falsaapplicazione dell’art. 433 c.p.c. (in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 18708/2026_ (passaggio letto nel testo integrale della pronuncia)
-- fatti che essi notificarono la sentenza impugnata agliodierni ricorrenti il 6 maggio 2022.Il termine “breve” per impugnare scadeva, pertanto, il 5 luglio2022, data anteriore a quella in cui il ricorso è stato notificato.Né potrebbe sostenersi che la sentenza poteva essere impugnataentro il termine di un anno dalla pubblicazione, come previsto dall’art.327 c.p.c. nel testo applicabile ratione temporis, poiché tale previsionesi applica soltanto se la sentenza impugnata non è stata notificata.Il ricorso va pertanto dichiarato inammissibile in quanto tardivo,restando in tale statuizione assorbito l’esame dei motivi nel merito. Numero sez — _Corte di Cassazione — civile, sez. 2, n. 29551/2026_ (passaggio letto nel testo integrale della pronuncia)
 - carenza può essere superata solo se laricezione del plico sia certificata dall’agente postale come avvenuta entro iltermine di decadenza per l’impugnazione.La medesima giurisprudenza ha poi ripetutamente affermato che, nelgiudizio tributario, la prova del perfezionamento della notifica dell’atto diappello per il notificante nel termine di cui all’art. 327 cod. proc. civ. èvalidamente fornita anche dall’elenco o distinta delle raccomandaterecante il timbro datario dell’ufficio postale, non potendosi attribuire a taletimbro altro significato che quello di attestazione della consegna del plicoall’ufficio postale (Cass. — _Corte di Cassazione — civile, sez. 5, n. 29493/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'adita Corte d'appello aveva dichiarato la domanda di equa riparazione improponibile, pronuncia confermata dalla medesima Corte d'appello in sede di opposizione, atteso che la sentenza non risultava notificata e dunque occorreva attendere il decorso del termine "lungo" di cui all'art. 327 cod. proc. civ. perché passasse in giudicato, a nulla rilevando la transazione intervenuta con una delle controparti. — _Corte costituzionale, n. 88/2018_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -58,6 +57,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. 2, n. 29551/2026, Corte di Cassazione — civile, sez. 5, n. 29351/2026, Corte costituzionale, n. 42/2025.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28409/2026.
 
 ## Fonti con versione
@@ -71,9 +71,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte di Cassazione — civile, sez. L, n. 29273/2026 (testo integrale) — versione `9833d38299b9736a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29273O&rows=1&wt=json
 - Corte costituzionale, n. 171/1975 (testo integrale) — versione `cc1:a15eb2a2148c` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/171
 - Corte di Cassazione — civile, sez. L, n. 20065/2026 (testo integrale) — versione `f9fa0aacb8c030ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20065O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 18708/2026 (testo integrale) — versione `1e0ae1f7e9a49488` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318708O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29551/2026 (testo integrale) — versione `570c16f78e6688b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229551O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 29493/2026 (testo integrale) — versione `d934edc9cf76115a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529493O&rows=1&wt=json
+- Corte costituzionale, n. 88/2018 (testo integrale) — versione `cc1:31f0df539930` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/88
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +84,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r7 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18708/2026, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte costituzionale|42/2025, pronuncia:Corte di Cassazione — civile|29351/2026
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|18708/2026
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29551/2026

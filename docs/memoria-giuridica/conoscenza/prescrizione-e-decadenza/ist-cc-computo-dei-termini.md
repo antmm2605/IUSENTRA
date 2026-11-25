@@ -1,7 +1,7 @@
 # Computo dei termini
 
-- ID: `ist-cc-computo-dei-termini` · materia: prescrizione e decadenza · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-computo-dei-termini` · materia: prescrizione e decadenza · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2962 c.c., art. 2963 c.c..
 
@@ -42,8 +42,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - e necessaria applicazionedell’art. 2962 c.c., secondo cui la prescrizione si compie con il decorsodell’ultimo giorno del termine. — _Corte di Cassazione — civile, sez. 5, n. 22160/2026_ (passaggio letto nel testo integrale della pronuncia)
-- invia alle norme del codice civile”.Ne consegue che applicando l'articolo 2935 c.c., la prescrizione inizia adecorrere dal giorno in cui il diritto può essere fatto valere ed il dies a quodel termine di prescrizione deve essere individuato con la scadenza delsettimo anno successivo al giorno dell’emissione, calcolato secondo ilcalendario comune ex art.2963 c.c..La ricorrente incidentale a sua volta critica la decisione con un unicomotivo con cui denuncia la violazione e falsa applicazione degli artt. — _Corte di Cassazione — civile, sez. 1, n. 22838/2026_ (passaggio letto nel testo integrale della pronuncia)
-- destinatario se questi non prova di essere statosenza sua colpa nell’impossibilità di averne notizia, impossibilitàche non poteva essere identificata nella dedotta circostanza che illunedì lo studio del ricorrente fosse rimasto chiuso.Il ricorrente, come si è già detto, non contesta che la lettera siastata spedita il giorno 14 ottobre.In base all’art. 2963 c.c., che pone un principio generale (cfr.Cass. — _Corte di Cassazione — civile, sez. 2, n. 18492/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -51,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 22838/2026, Corte di Cassazione — civile, sez. 2, n. 18492/2026.
 
 ## Fonti con versione
 - art. 2962 c.c. (Compimento della prescrizione) — testo vigente, aggiornamento archivio n.d., versione `f946cc1348456633` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2962
@@ -62,8 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 22160/2026 (testo integrale) — versione `3cf1e4ccbdf85c98` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522160O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22838/2026 (testo integrale) — versione `12fc80b61089a700` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122838O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18492/2026 (testo integrale) — versione `aca6007b32fd5c99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218492O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18492/2026, pronuncia:Corte di Cassazione — civile|22838/2026

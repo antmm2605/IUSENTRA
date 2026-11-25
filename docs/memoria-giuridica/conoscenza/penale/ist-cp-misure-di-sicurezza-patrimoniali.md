@@ -1,6 +1,6 @@
 # Misure di sicurezza patrimoniali
 
-- ID: `ist-cp-misure-di-sicurezza-patrimoniali` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-misure-di-sicurezza-patrimoniali` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.p., art. 237 c.p., art. 238 c.p., art. 239 c.p..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., alla quale faceva rinvio l'art. 236 cod. pen. Si richiamava, in proposito, l'intervento chiarificatore di Sez. — _Corte di Cassazione — penale, sez. 1, n. 38636/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 200, comma 1, edell'art. 236 cod. pen., dovendo aversi riguardo alla legge in vigore al tempo dellasua applicazione che coincide con il momento in cui viene emessa la decisione inprimo grado, diversamente da quanto avviene per le misure di sicurezza, regolatedalla legge in vigore al tempo della esecuzione delle stesse (cfr la già citata Sez.4, n. — _Corte di Cassazione — penale, sez. 3, n. 20959/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen., richiamato dall'art. 236 cod. pen., a tenore del quale le misure di sicurezza sono regolate dalla legge in vigore al tempo della loro applicazione, che coinciderebbe con il momento in cui viene pronunciata la sentenza di primo grado (sono citate, tra le altre, Corte di cassazione, quarta sezione penale, sentenza 20 marzo-8 aprile 2024, n. — _Corte costituzionale, n. 166/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Direttamente collegato, poi, a fatti-reato è l'istituto della cauzione di buona condotta prevista dall'art. 237 del codice penale, una espressione chiaramente tralaticia e comunque non connessa al conseguimento di condizioni di favore. — _Corte costituzionale, n. 440/1993_ (passaggio letto nel testo integrale della pronuncia)
-- I giudici di appello esclusa la utilizzabilità delle dichiarazioni di Messina, che aveva reso dichiarazioni in un diverso procedimento, che il primo giudice aveva distillato dalla sentenza acquisita ex art. 238 cod. pen. hanno confermato il giudizio di attendibilità delle dichiarazioni rese dai collaboratori di giustizia Antonio Di Buono e Carlo Oliva, di reciproca convergenza delle stesse, nonché di reciproco ed esterno riscontro quanto alla responsabilità dell'imputato. — _Corte di Cassazione — penale, sez. 1, n. 8383/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Inoltre vi sarebbero particolari reati - quali, appunto, l'insubordinazione - che prevedono l'assoggettamento alla normativa penale militare anche di persone diverse dai militari in servizio, entro i due anni dalla cessazione dello stesso (ex art. 238 c.p.m.p.). — _Corte costituzionale, n. 429/1992_ (passaggio letto nel testo integrale della pronuncia)
+- pen., finalizzato alla confisca di cui all'art. 240 cod. pen., deve contenere la concisa motivazione anche del periculum in mora, da rapportare alle ragioni che rendono necessaria l'anticipazione dell'effetto ablativo della confisca rispetto alla definizione del giudizio, salvo restando che, nelle ipotesi di sequestro delle cose la cui 8fabbricazione, uso, porto, detenzione o alienazione costituisca reato, l — _Corte di Cassazione — penale, sez. 3, n. 40501/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen., finalizzato alla confisca di cui all'art. 240 cod. pen., deve contenere la concisa motivazione anche del periculum in mora, da rapportare alle ragioni che rendono necessaria l'anticipazione dell'effetto ablativo della confisca rispetto alla definizione del giudizio, salvo restando che, nelle ipotesi di sequestro delle cose la cui fabbricazione, uso, porto, detenzione o alienazione costituisca reato, la — _Corte di Cassazione — penale, sez. 3, n. 40502/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 38636/2026, Corte di Cassazione — penale, sez. 1, n. 8383/2025, Corte costituzionale, n. 103/1982, Corte di Cassazione — penale, sez. 1, n. 40618/2026, Corte di Cassazione — penale, sez. 6, n. 40644/2026, Corte di Cassazione — penale, sez. 7, n. 40714/2026.
 
 ## Fonti con versione
 - art. 236 c.p. (Specie: regole generali) — testo vigente, aggiornamento archivio n.d., versione `31614abae036b599` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art236
@@ -65,12 +66,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 240-bis c.p. (Confisca in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `48ddcbe05679af04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art240bis
 - art. 240-ter c.p. (Confisca per equivalente dei beni strumentali in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `4f6ddc296a3447f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art240ter
 - art. 240-quater c.p. (Confisca dei beni nei confronti dei terzi in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `735591891467af48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art240quater
-- Corte di Cassazione — penale, sez. 1, n. 38636/2026 (testo integrale) — versione `3959cbc8993ae433` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138636S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 3, n. 20959/2026 (testo integrale) — versione `f31ffcf7171807a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026320959S&rows=1&wt=json
 - Corte costituzionale, n. 166/2025 (testo integrale) — versione `cc1:535e4e77222c` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/166
 - Corte costituzionale, n. 440/1993 (testo integrale) — versione `cc1:2248f4d1d89c` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/440
-- Corte di Cassazione — penale, sez. 1, n. 8383/2025 (testo integrale) — versione `57de8361fa3baa37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025108383S&rows=1&wt=json
 - Corte costituzionale, n. 429/1992 (testo integrale) — versione `cc1:172e6cee9e83` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/429
+- Corte di Cassazione — penale, sez. 3, n. 40501/2026 (testo integrale) — versione `d2a22e15748bbe38` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340501S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 40502/2026 (testo integrale) — versione `ef09c66bd8efa76e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340502S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40618/2026, pronuncia:Corte di Cassazione — penale|38636/2026, pronuncia:Corte di Cassazione — penale|8383/2025
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40502/2026, pronuncia:Corte di Cassazione — penale|40618/2026

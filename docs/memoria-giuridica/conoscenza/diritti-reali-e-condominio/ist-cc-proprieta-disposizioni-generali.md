@@ -1,6 +1,6 @@
 # Proprietà: disposizioni generali
 
-- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 832 c.c., art. 833 c.c., art. 834 c.c., art. 835 c.c..
@@ -46,12 +46,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- - Con il primo motivo si denunciano la violazione dell’art. 832 c.c., laviolazione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 25609/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il contenuto del diritto di proprietà rientrerebbe «pacificamente» nella materia dell'ordinamento civile, alla luce dell'art. 832 del codice civile. — _Corte costituzionale, n. 218/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Il contenuto del diritto di proprietà rientrerebbe pacificamente nella materia dell'ordinamento civile, posto che l'art. 832 del codice civile stabilisce che «[i]l proprietario ha diritto di godere e disporre delle cose in modo pieno ed esclusivo, entro i limiti e con l'osservanza degli obblighi stabiliti dall'ordinamento giuridico». — _Corte costituzionale, n. 186/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 228 del 2016), la regolazione della titolarità e dell'esercizio del diritto, l'individuazione del suo contenuto, la disciplina delle facoltà di godimento e di disposizione in cui esso si estrinseca (art. 832 del codice civile) e quella della loro estensione e dei loro limiti. — _Corte costituzionale, n. 236/2022_ (passaggio letto nel testo integrale della pronuncia)
-- e la falsa applicazione dell’art. 833 c.c.,ai sensi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 22603/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6 di prime cure qui riprodotto sub A, incombinazione con la violazione e falsa applicazione degli artt. 833, 1102,e 2043 c.c., e assenza di qualificazione giuridica da parte della C.d.a. — _Corte di Cassazione — civile, sez. 2, n. 19703/2026_ (passaggio letto nel testo integrale della pronuncia)
+- - Non può, infine, qualificarsi come “abuso del diritto”, ovverocome atto emulativo (vietato dall'art. 833 c.c.), la pretesa deicondomini volta a far valere in giudizio il rispetto di un divietocontrattuale di sopraelevazione, trattandosi di atto di esercizio deldiritto di proprietà che non è privo di utilità per chi lo compie, né èposto in essere al solo scopo di nuocere o di recare molestia ad altri,senza che rilevi che tale violazione non si sia tradotta — _Corte di Cassazione — civile, sez. 2, n. 11403/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nel codice civile si tracciano i limiti del diritto di chiudere il fondo, che attengono, su un piano generale, al divieto di atti emulativi (art. 833 cod. civ.) e, più specificamente, all'obbligo di non pregiudicare i diritti di servitù spettanti a chi ha la necessità di passare per il fondo (art. — _Corte costituzionale, n. 175/2019_ (passaggio letto nel testo integrale della pronuncia)
+- plina sulle immissioni partecipa invece della logica della responsabilità civile, riguardando l'attività dinamica nell'uso della proprietà che può essere pregiudizievole al vicino quando superi la normale tollerabilità; così come ancora più attinente alla responsabilità è l'uso della proprietà che abbia come unico scopo quello di nuocere ad altri (art. 833 del codice civile). — _Corte costituzionale, n. 54/1994_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25609/2026, Corte di Cassazione — civile, sez. 1, n. 22603/2026, Corte di Cassazione — civile, sez. 2, n. 19703/2026, Corte di Cassazione — civile, sez. 2, n. 21412/2026, Corte di Cassazione — civile, sez. 1, n. 5600/2026.
 
 ## Fonti con versione
 - art. 832 c.c. (Contenuto del diritto) — testo vigente, aggiornamento archivio n.d., versione `1eb791a2104c3667` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art832
@@ -76,12 +77,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 2, n. 25609/2026 (testo integrale) — versione `bb889bee97b68f49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225609O&rows=1&wt=json
 - Corte costituzionale, n. 218/2025 (testo integrale) — versione `cc1:dd90bc8abda6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/218
 - Corte costituzionale, n. 186/2025 (testo integrale) — versione `cc1:2c7d7a312eaf` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/186
 - Corte costituzionale, n. 236/2022 (testo integrale) — versione `cc1:ccc26ac3e2dd` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/236
-- Corte di Cassazione — civile, sez. 1, n. 22603/2026 (testo integrale) — versione `0c5cc0bf68b22fa7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122603O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19703/2026 (testo integrale) — versione `64c2224f93d0f0cc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219703O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 11403/2026 (testo integrale) — versione `cf439f122bbb0faf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211403S&rows=1&wt=json
+- Corte costituzionale, n. 175/2019 (testo integrale) — versione `cc1:99a64e559b30` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/175
+- Corte costituzionale, n. 54/1994 (testo integrale) — versione `cc1:c30c2d0674f8` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/54
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|175/2019, pronuncia:Corte costituzionale|54/1994, pronuncia:Corte di Cassazione — civile|11403/2026, pronuncia:Corte di Cassazione — civile|19703/2026, pronuncia:Corte di Cassazione — civile|22603/2026, pronuncia:Corte di Cassazione — civile|25609/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

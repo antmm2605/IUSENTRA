@@ -1,7 +1,7 @@
 # Estinzione delle servitù
 
-- ID: `ist-cc-estinzione-delle-servitu` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-delle-servitu` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1072 c.c., art. 1073 c.c., art. 1074 c.c., art. 1075 c.c..
 
@@ -50,8 +50,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Pertanto, non vi è più interesse alla prosecuzione del giudizio, tenuto conto che con l’esecuzione del preliminare di compravendita la chiesta servitù, ove riconosciuta, si estinguerebbe per confusione (art. 1072 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 8434/2023_ (passaggio letto nel testo integrale della pronuncia)
 - za dell'onere di riattivazione del dirittosuccessivamente ad un evento che lo abbia violato e assume rilievo soltanto ove perduri per un periodo di oltre venti anni, comportandol'estinzione della servitù per prescrizione ex art. 1073 c.c. Pertanto,intendendosi convenzionalmente costituita una servitus altius nontollendi a carico del piano superiore, il mancato uso dello jusprohibendi da parte dei restanti condomini per un periodo di oltreventi anni comporta l'estinzione della servitù per prescrizione, ma neilimiti segnati dalla dimensione della costruzione di altezza superioreesegu — _Corte di Cassazione — civile, sez. 2, n. 11403/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1074 c.c., per avere il giudice di rinvio dichiarato l’estinzione dellaservitù per impossibilità di fatto, pur non essendo decorso il termine diprescrizione di cui al precedente art. 1073 c.c..Il terzo motivo è infondato perché non tiene conto che comunque si èrealizzato l’effetto legale dell’estinzione della servitù a seguito deltrasferimento del luogo di esercizio disposto con la pronuncia, estinzionedestinata a consolidarsi con il giudicato, per la quale non è invocabile ilnon uso ventennale ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 9247/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e 115 e 116 c.p.c., conriferimento alla servitù di passaggio che avrebbe dovuto esservi attraverso l’atriodi proprietà esclusiva del controricorrente.Sostengono che la servitù non si sarebbe estinta per prescrizione, nonessendo decorso il termine di legge, né per venire meno della sua utilità,trovando applicazione l’art. 1074 c.c.La censura è da considerare assorbita dall’accoglimento del secondo e delterzo motivo, in ordine all’eventuale proprietà condominiale dell’accesso da viaLago dei Proni.5) Con il quinto motivo i ricorrenti lamentano l’omesso esame di un fattodecisivo per il giudizio e della domanda formulata in citazione, precisata nellamemoria ex art. — _Corte di Cassazione — civile, sez. 2, n. 17651/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il quarto motivo del ricorso principale è rubricato come segue: tettoiamagazzino (alias deposito materiali alias pensilina) (terzo motivo appelloincidentale Finprisma) - vizi denunciati: violazione o falsa applicazionedegli artt. 1074 c.c. e 112 c.p.c., nonché omesso esame di fatti decisiviche sono stati oggetto di discussione tra le parti.In particolare, premesso che il Tribunale aveva accertato l’acquisto perusucapione in capo a Italfond S.p.a. — _Corte di Cassazione — civile, sez. 2, n. 12548/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3) c.p.c., la violazione e falsa applicazionedell’art. 1074 c.c., per avere il giudice di rinvio dichiarato l’estinzione dellaservitù per impossibilità di fatto, pur non essendo decorso il termine diprescrizione di cui al precedente art. — _Corte di Cassazione — civile, sez. 2, n. 9247/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +58,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 17651/2026, Corte di Cassazione — civile, sez. 2, n. 12548/2026, Corte di Cassazione — civile, sez. 2, n. 28230/2026, Corte di Cassazione — civile, sez. 2, n. 21313/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 16825/2026.
 
 ## Fonti con versione
@@ -80,8 +80,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 2, n. 8434/2023 (testo integrale) — versione `8cda8a84cea68854` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023208434O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 11403/2026 (testo integrale) — versione `cf439f122bbb0faf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211403S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 9247/2026 (testo integrale) — versione `9226727dc3b04e52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026209247O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 17651/2026 (testo integrale) — versione `81a974991ad5947e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217651O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12548/2026 (testo integrale) — versione `f89a03a7fa82e244` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212548O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21313/2024, pronuncia:Corte di Cassazione — civile|12548/2026, pronuncia:Corte di Cassazione — civile|17651/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21313/2024

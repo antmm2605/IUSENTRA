@@ -1,7 +1,7 @@
 # Petizione di eredità
 
-- ID: `ist-petizione-eredita` · materia: successioni · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-petizione-eredita` · materia: successioni · revisione 9 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per petizione di eredità al tribunale del luogo di apertura della successione.
 
@@ -47,19 +47,16 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3) c.p.c., violazione e la falsa applicazione di norma di diritto, inparticolare dell’art. 533 c.c., 115 c.p.c. — _Corte di Cassazione — civile, sez. 2, n. 26135/2026_ (passaggio letto nel testo integrale della pronuncia)
 - in azione di petizione ereditariaex art. 533 c.c. - Motivazione errata, illogica, contraddittoria e/oapparente e/o perplessa obiettivamente incomprensibile”.2.1. — _Corte di Cassazione — civile, sez. 3, n. 21376/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3), c.p.c., la violazione e falsa applicazione dell’art. 533 c.c.Sostiene, al riguardo, che legittimato passivo dell’azione di petizioneereditaria è colui che si trova nel possesso dei beni ereditari senza alcuntitolo giustificativo.Evidenzia, ancora, che con la morte di Sordini Giovanni non si ponevapiù un problema di verifica con riguardo all’esatta notificazione o menodell’atto di appello perché i beni su cui — _Corte di Cassazione — civile, sez. 2, n. 20400/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Si deve aggiungere che la Corte di merito ha applicato la norma di cui all’art. 534, comma 2, c.c., che fa salvi i diritti acquistati, per effetto di convenzioni a titolo oneroso con l’erede apparente, dai terzi, i quali provino di avere contratto in buona fede. — _Corte di Cassazione — civile, sez. 2, n. 9763/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 2.1.Con il primo motivo la ricorrenteha ded otto “ falsa applicazione dell’art.534, comma 2 c.c., violazione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 9384/2025_ (passaggio letto nel testo integrale della pronuncia)
-- nella quale ha elencato una serie di fatti e di documenti da cui risulta l'esistenza dell'erede; ha ripetuto le affermazioni contenute nella precedente ordinanza di rinvio; ha osservato infine come l'Ente, procedendo all'esproprio nonostante la contestazione sulla titolarità di metà della masseria, ha commesso un errore non scusabile a norma dell'art. 534 del Codice civile. — _Corte costituzionale, n. 52/1966_ (passaggio letto nel testo integrale della pronuncia)
+- La limitazione al mero arricchimento della responsabilità di chi ha alienato senza dolo un bene spettante alla massa ereditaria è una direttiva estranea al nostro ordinamento, come attestano l'art. 535 cod. civ., che ha abbandonato la regola romana della responsabilità dell'erede apparente di buona fede verso l'erede vero, e più puntualmente, con riguardo alla questione in oggetto, l'art. — _Corte costituzionale, n. 505/1988_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «suc_petizione_eredita»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 26135/2026, Corte di Cassazione — civile, sez. 2, n. 20400/2026, Corte di Cassazione — civile, sez. 2, n. 9384/2025, Corte costituzionale, n. 52/1966, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026.
 
 ## Fonti con versione
 - art. 533 c.c. (Petizione di eredità) — testo vigente, aggiornamento archivio n.d., versione `490b98eb91168ee0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art533
@@ -81,12 +78,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 26135/2026 (testo integrale) — versione `0f874c55bd142546` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226135O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 21376/2026 (testo integrale) — versione `a784c08e7f44d19c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321376O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20400/2026 (testo integrale) — versione `74aa11f5cb877c5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220400O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 9763/2025 (testo integrale) — versione `2cd03239ed624fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209763S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9384/2025 (testo integrale) — versione `086641619e6262f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209384O&rows=1&wt=json
-- Corte costituzionale, n. 52/1966 (testo integrale) — versione `cc1:32475dc15a61` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/52
+- Corte costituzionale, n. 505/1988 (testo integrale) — versione `cc1:4cc0cc1b607d` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/505
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -97,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:535, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|52/1966, pronuncia:Corte di Cassazione — civile|20400/2026, pronuncia:Corte di Cassazione — civile|21376/2026, pronuncia:Corte di Cassazione — civile|26135/2026, pronuncia:Corte di Cassazione — civile|9384/2025, pronuncia:Corte di Cassazione — civile|9763/2025, pronuncia:Corte costit
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|505/1988, pronuncia:Corte costituzionale|52/1966, pronuncia:Corte di Cassazione — civile|20400/2026, pronuncia:Corte di Cassazione — civile|26135/2026, pronuncia:Corte di Cassazione — civile|9384/2025

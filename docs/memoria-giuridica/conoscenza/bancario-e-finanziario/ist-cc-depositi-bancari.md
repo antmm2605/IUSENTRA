@@ -1,6 +1,6 @@
 # Depositi bancari
 
-- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1834 c.c., art. 1835 c.c., art. 1836 c.c., art. 1838 c.c..
@@ -44,12 +44,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5695),per cui il ricorso proposto da Pietro De Trovato, Fulvia De Trovato eStefano De Trovato va qualificato quale ricorso incidentale in quantonotificato successivamente rispetto a quello della Monte dei Paschi diSiena s.p.a.;- ciò posto, con il primo motivo del ricorso principale si denuncia laviolazione e falsa applicazione degli artt. 1834 e 1835 cod. civ., peraver la sentenza impugnata ritenuto che i versamenti operati da FulvioRicci costituissero depositi bancari senza accertare se effettivamentetali versamenti avessero un siffatto titolo e il rapporto avesse qualeintestatario il medesimo Fulvio Ricci;- lamenta, nella sostanza, che la Corte territoriale avrebbe confuso ilversamento di una somma di — _Corte di Cassazione — civile, sez. 1, n. 21334/2026_ (passaggio letto nel testo integrale della pronuncia)
 - abbia la proprietà delle sommedepositate dai clienti, ai sensi dell'art. 1834 cod. civ., il cassiere non ha alcunadisponibilità autonoma, neanche provvisoria, della provvista dei libretti postali e,pertanto, deve limitarsi ad eseguire l'operazione richiesta dal titolare del librettoche rimane in ogni momento possessore e dominus della gestione del suoconto).Più specificamente, si è osservato che risponde del reato di furto aggravato, — _Corte di Cassazione — penale, sez. 5, n. 22675/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to, laddove il ricorrente deduce che la prova degli accessinon costituisce prova dell’esito favorevole dei medesimi;− ha escluso che il ricorrente medesimo avesse chiesto larestituzione delle somme depositate sul conto, laddove –argomenta il ricorrente – vi era prova documentale di talireiterate richieste, emergendo, in tal modo, la violazionedell’art. 1834 c.c.;− si sarebbe soffermata solo sul profilo della sussistenza omeno del danno, omettendo di pronunciarsi in ordine allasussistenza di un inadempimento della controricorrente, sullaquale sarebbe gravato l’onere di provare di avereregolarmente adempiuto alle proprie obbligazioni.1.2. — _Corte di Cassazione — civile, sez. 1, n. 18691/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Infatti, secondo la disciplina all'epoca vigente, nell'interpretazione assurta a "diritto vivente", le somme erogate a titolo di pensione o altri emolumenti pensionistici o assistenziali, e, dunque, confluite nel patrimonio del percettore, allorché depositate presso istituti di credito e quindi disciplinate dall'art. 1834 del codice civile, erano pienamente assoggettabili a espropriazione forzata. — _Corte costituzionale, n. 12/2019_ (passaggio letto nel testo integrale della pronuncia)
 - ssazione «nessuna preclusione o limitazione sussiste, in ordine alla sequestrabilità e pignorabilità di tali somme, ormai definitivamente acquisite dal dipendente e confluite nel suo patrimonio, sia che esse si trovino nel suo diretto possesso, sia che esse risultino depositate a suo nome presso banche ed assoggettate, quindi, alla disciplina dell'art. 1834 cod. civ.» (da ultimo, Corte di cassazione, sezione lavoro, sentenza 9 ottobre 2012, n. — _Corte costituzionale, n. 85/2015_ (passaggio letto nel testo integrale della pronuncia)
-- o costitutivo della pretesa;- privo di pregio è, invece, il secondo motivo nella parte in cui esponeche la mancata produzione del libretto di deposito a risparmiocomporterebbe, di per sé, il difetto di prova dei fatti costitutivi dellapretesa;- il libretto di deposito, pur costituendo il principale mezzo didocumentazione del rapporto ai sensi dell’art. 1835 cod. civ., nonesaurisce i mezzi di prova del medesimo, potendo l’esistenza e ilcontenuto del rapporto essere dimostrati anche aliunde;- il terzo motivo è infondato;- nel deposito bancario l'obbligo restitutorio della banca sorge, salvo ilcaso di previsione di un termine convenzionale di scadenza delcontratto, solo a seguito della richiesta del cliente, qual — _Corte di Cassazione — civile, sez. 1, n. 21334/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ministero Economia e Finanze del 6 ottobre 2004, che le annotazioni effettuate sui libretti di risparmio postale sono in tutto equiparate a quelle previste per i libretti di deposito a risparmio dall'art. 1835 cod. civ., ed hanno forza dimostrativa limitata, in quanto destinate a soccombere se discordanti con le registrazioni nelle scritture contabili. — _Corte di Cassazione — penale, sez. U, n. 34036/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Veltri i titoli di sua proprietà, si è resa inadempiente agli obblighi a essa imposti dal combinato disposto degli artt. 1838 e 1771 cod. civ. e agli obblighi di diligenza, correttezza, professionalità e comportamento imposti dall’art. — _Corte di Cassazione — civile, sez. 1, n. 32631/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — civile, sez. 1, n. 18691/2026, Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 6, n. 31605/2024, Corte di Cassazione — civile, sez. 3, n. 24801/2023, Corte di Cassazione — civile, sez. 1, n. 15665/2025.
 
 ## Fonti con versione
 - art. 1834 c.c. (Depositi di danaro) — testo vigente, aggiornamento archivio n.d., versione `bf643b05ec776fd3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1834
@@ -70,11 +70,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 21334/2026 (testo integrale) — versione `2f08dbfab688883f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121334O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 22675/2026 (testo integrale) — versione `790592e67a6ade21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026522675S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 18691/2026 (testo integrale) — versione `308d289f6b7662ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118691O&rows=1&wt=json
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
 - Corte costituzionale, n. 85/2015 (testo integrale) — versione `cc1:a7487770b21b` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/85
+- Corte di Cassazione — penale, sez. U, n. 34036/2025 (testo integrale) — versione `e21b6b684e874498` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025U34036S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 32631/2025 (testo integrale) — versione `32632e2a2b4885e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132631O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32631/2025, pronuncia:Corte di Cassazione — penale|34036/2025, pronuncia:Corte di Cassazione — civile|18691/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21334/2026

@@ -1,7 +1,7 @@
 # Servizi di comunicazione elettronica
 
-- ID: `ist-privacy-servizi-di-comunicazione-elettronica` · materia: privacy · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-privacy-servizi-di-comunicazione-elettronica` · materia: privacy · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 196/2003, art. 122 d.lgs. 196/2003, art. 123 d.lgs. 196/2003, art. 124 d.lgs. 196/2003.
 
@@ -51,18 +51,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Se è vero che l'art. 121 d. Igs. n. 196 del 2003 distingue tra «dati relativi al traffico» (lett. — _Corte di Cassazione — penale, sez. 5, n. 22107/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Da tali decisioni ha derivato l'obbligo per la Corte di Cassazione di disapplicare la normativa interna (l'art. 123 d. Igs. 196/2003, sia nel testo vigente all'epoca dei fatti, sia nel testo emendato dal dl. — _Corte di Cassazione — penale, sez. 2, n. 14487/2023_ (passaggio letto nel testo integrale della pronuncia)
-- gli organi prorogati, sia oggi fondamentalmente di competenza dello statuto della Regione, ai sensi del nuovo articolo 123, come parte della disciplina della forma di governo regionale"; e che, nel disciplinare questo profilo, gli statuti "dovranno essere in armonia con i precetti e con i principi tutti ricavabili dalla Costituzione, ai sensi dell'art. 123, primo comma, della Costituzione" (sentenza n. 196 del 2003; anche sentenza n. — _Corte costituzionale, n. 158/2015_ (passaggio letto nel testo integrale della pronuncia)
-- gli organi prorogati, sia oggi fondamentalmente di competenza dello statuto della Regione, ai sensi del nuovo articolo 123, come parte della disciplina della forma di governo regionale»; e che, nel disciplinare questo profilo, gli statuti «dovranno essere in armonia con i precetti e con i principi tutti ricavabili dalla Costituzione, ai sensi dell'art. 123, primo comma, della Costituzione» (sentenza n. 196 del 2003; anche sentenza n. — _Corte costituzionale, n. 64/2015_ (passaggio letto nel testo integrale della pronuncia)
-- i, ossia «ogni dato trattato in una rete di comunicazione elettronica o da un servizio di comunicazione elettronica che indica la posizione geografica dell'apparecchiatura terminale dell'utente di un servizio di comunicazione elettronica accessibile al pubblico»), la disciplina relativa a questi ultimi dettata dall'art. 126 d. Igs. n. 196 del 2003 ha ad oggetto, espressamente, solo «i dati relativi all'ubicazione diversi dai dati relativi al traffico»: previsione, questa ora citata, dalla quale si evince che la nozione di «dati relativi al traffico telefonico» va intesa nel senso ampio indicato, comprensivo anche dei dati relativi all'ubicazione delle utenze tra le quali è intercorsa la com — _Corte di Cassazione — penale, sez. 5, n. 22107/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 121 d.lgs. 196/2003 (Servizi interessati e definizioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `f5b9f15739ddf577` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art121
@@ -80,11 +76,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 132-bis d.lgs. 196/2003 (Procedure istituite dai fornitori) — testo vigente, aggiornamento archivio 21/11/2026, versione `ba2061f19efac66a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art132bis
 - art. 132-ter d.lgs. 196/2003 (Sicurezza del trattamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `c555eea48f9e43bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art132ter
 - art. 132-quater d.lgs. 196/2003 (Informazioni sui rischi) — testo vigente, aggiornamento archivio 21/11/2026, versione `8f9a4545d57500c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art132quater
-- Corte di Cassazione — penale, sez. 5, n. 22107/2022 (testo integrale) — versione `f6596bef6a63c9b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2022522107S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 14487/2023 (testo integrale) — versione `b040cdaa898b3225` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023214487S&rows=1&wt=json
-- Corte costituzionale, n. 158/2015 (testo integrale) — versione `cc1:cb6a7446143d` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/158
-- Corte costituzionale, n. 64/2015 (testo integrale) — versione `cc1:3636c977452b` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/64
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|158/2015, pronuncia:Corte costituzionale|64/2015, pronuncia:Corte di Cassazione — penale|14487/2023, pronuncia:Corte di Cassazione — penale|22107/2022
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|158/2015, pronuncia:Corte costituzionale|64/2015, pronuncia:Corte di Cassazione — penale|14487/2023, pronuncia:Corte di Cassazione — penale|22107/2022

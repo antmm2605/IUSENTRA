@@ -1,7 +1,7 @@
 # Successioni testamentarie: disposizioni generali
 
-- ID: `ist-cc-successioni-testamentarie-disposizioni-generali` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-successioni-testamentarie-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 587 c.c., art. 588 c.c., art. 589 c.c., art. 590 c.c..
 
@@ -45,10 +45,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - La revoca del testamento, consistente in una dichiarazione di volontà unilaterale e non recettizia, sancito nell’art. 587 c.c., e ribadito nell’art. — _Corte di Cassazione — civile, sez. 5, n. 14063/2025_ (passaggio letto nel testo integrale della pronuncia)
 - – violazione delle regole di interpretazione delle disposizioni testamentarie (art. 587 cod. civ.,con riferimento agli artt. — _Corte di Cassazione — civile, sez. 3, n. 28749/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 1362 e ss., c.c., in combinazione con l’art. 587 c.c., per la violazione del criterio dell’interpretazione testuale e dell’esame delle espressioni verbali del testo negoziale. — _Corte di Cassazione — civile, sez. 2, n. 18570/2024_ (passaggio letto nel testo integrale della pronuncia)
-- il primo comma dell'art. 587 cod. civ.). — _Corte costituzionale, n. 213/1985_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò detto, si analizzano le censure proposte.Con il primo motivo di ricorso principale di Placido Arcangeletti si lamentala violazione e/o falsa applicazione degli artt. 588 e 1362, 1363 e 1365c.c., con riguardo alla presunta inammissibilità e infondatezza del motivorelativo all'errata individuazione degli eredi di Rodolfo Arcangeletti econseguente errata determinazione delle quote e della formazione dei lotti(sentenza n. — _Corte di Cassazione — civile, sez. 2, n. 26568/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il secondo motivo di ricorso, da trattare per primo per motivi dipriorità logica, si lamenta la violazione o falsa applicazione dell’art. 588c.c. e delle norme di cui agli artt. — _Corte di Cassazione — civile, sez. 2, n. 12325/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ta 5.3.2002,redatto da Sergio Bergami, deceduto in data 3.10.2001, sul rilievo per cuila data apposta sulla scheda testamentaria era indicata col solo anno"1996", senza alcuna specificazione del mese e del giorno.Il Tribunale di Voghera respingeva la domanda di annullamento, sostenendoche doveva trovare applicazione, nella specie, il disposto dell’art. 590 delcodice civile.2. — _Corte di Cassazione — civile, sez. 2, n. 17356/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 18570/2024, Corte costituzionale, n. 213/1985, Corte di Cassazione — civile, sez. 2, n. 26568/2026, Corte di Cassazione — civile, sez. 2, n. 12325/2026, Corte di Cassazione — civile, sez. 3, n. 10382/2026, Corte di Cassazione — civile, sez. 2, n. 19295/2026.
 
 ## Fonti con versione
 - art. 587 c.c. (Testamento) — testo vigente, aggiornamento archivio n.d., versione `e2303dc113cfa828` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art587
@@ -73,10 +71,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 2, n. 12764/2025 (testo integrale) — versione `6605abc80fcae0c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025212764O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 14063/2025 (testo integrale) — versione `195dd7b4540525eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025514063S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28749/2024 (testo integrale) — versione `9c14f665026af664` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024328749O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18570/2024 (testo integrale) — versione `d47006c98acf4fac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024218570O&rows=1&wt=json
-- Corte costituzionale, n. 213/1985 (testo integrale) — versione `cc1:702a666e420f` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/213
-- Corte di Cassazione — civile, sez. 2, n. 26568/2026 (testo integrale) — versione `484cf6902b19bde7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226568O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12325/2026 (testo integrale) — versione `d7e07b8c32b7c2dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212325O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 17356/2026 (testo integrale) — versione `53f353d494304004` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217356O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17356/2026, pronuncia:Corte di Cassazione — civile|19295/2026, pronuncia:Corte costituzionale|213/1985, pronuncia:Corte di Cassazione — civile|12325/2026, pronuncia:Corte di Cassazione — civile|18570/2024, pronuncia:Corte di Cassazione — civile|26568/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19295/2026

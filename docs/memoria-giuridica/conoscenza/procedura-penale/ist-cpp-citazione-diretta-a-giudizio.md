@@ -1,6 +1,6 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..
@@ -53,8 +53,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - 15 settembre 2023, n.123), tale fattispecie non rientra più tra quelle per le quali è prevista la citazione diretta a giudizio, in base all'art. 550, comma 1, cod.proc.pen., il che renderebbe inapplicabile il disposto dell'art. — _Corte di Cassazione — penale, sez. 6, n. 37530/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Il ricorso è stato presentato avverso sentenza di assoluzione, avente ad oggetto reato per il quale si procede con citazione diretta ai sensi dell'art. 550 cod. proc. pen. Deve tuttavia ritenersi che non sia applicabile l'art. — _Corte di Cassazione — penale, sez. 6, n. 36935/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 168-bis, primo comma, 346-bis e 353-bis del codice penale e dell'art. 550, comma 2, del codice di procedura penale, promosso dal Giudice dell'udienza preliminare del Tribunale ordinario di Pescara, nel procedimento penale nei confronti di G. — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., infatti, limita l'istituto della messa alla prova alle ipotesi in cui si proceda «per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonché per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale», tra i quali rientra l'istigazione all'uso illecito di sostanze stupefacenti previsto dall'art. — _Corte costituzionale, n. 48/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La messa alla prova può essere accordata nei «procedimenti per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonché per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale» (art. — _Corte costituzionale, n. 30/2026_ (passaggio letto nel testo integrale della pronuncia)
+- on citazione diretta, in quanto caratterizzato da un vaglio aggiuntivo sull'esercizio dell'azione penale, sicché il "carattere maggiormente garantito del rito con udienza preliminare non rappresenta, d'altro canto, solo un dato di evidenza irrefutabile, ma anche un principio che orienta la disciplina processuale positiva", atteso che in forza dell'art. 551 cod. proc. pen. nel caso di procedimenti connessi se la citazione diretta è ammessa solo per alcuni di essi, il pubblico ministero deve presentare per tutti la richiesta di rinvio a giudizio, e dunque, prevale il rito dell'udienza preliminare. — _Corte di Cassazione — penale, sez. 2, n. 16762/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -62,6 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 48/2026, Corte costituzionale, n. 141/1997, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 221/2017, Corte costituzionale, n. 77/2003, Corte costituzionale, n. 33/2026.
 
 ## Fonti con versione
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
@@ -79,8 +80,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — penale, sez. 6, n. 37530/2026 (testo integrale) — versione `8611c50f5ab489bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637530S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 36935/2026 (testo integrale) — versione `6792afed2e331f53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636935O&rows=1&wt=json
 - Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
-- Corte costituzionale, n. 48/2026 (testo integrale) — versione `cc1:5cee06b55268` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/48
 - Corte costituzionale, n. 30/2026 (testo integrale) — versione `cc1:e32854779e13` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/30
+- Corte di Cassazione — penale, sez. 2, n. 16762/2023 (testo integrale) — versione `799a0b700a0b6310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023216762S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte costituzionale|48/2026

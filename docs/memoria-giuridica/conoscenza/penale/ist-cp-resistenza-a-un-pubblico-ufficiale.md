@@ -1,7 +1,7 @@
 # Resistenza a un pubblico ufficiale
 
-- ID: `ist-cp-resistenza-a-un-pubblico-ufficiale` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-resistenza-a-un-pubblico-ufficiale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 337 c.p..
 
@@ -37,9 +37,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- In particolare, il Tribunale ha osservato che le parti avevano determinato la pena base per il delitto previsto dall'art. 337 cod. pen. in diciotto mesi di reclusione, aumentandola di sei mesi per il riconoscimento della circostanza aggravante di cui al secondo comma della medesima disposizione. — _Corte di Cassazione — penale, sez. 6, n. 40641/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con la sentenza impugnata, la Corte di appello di Bologna ha confermatola sentenza di condanna pronunciata, all’esito del giudizio abbreviato, dal Giudicedell’udienza preliminare del Tribunale di Modena il 15 luglio 2025, con la qualePuca Giuseppe era stato ritenuto responsabile dei reati di cui all'art. 337 cod.pen. (capo 1), agli artt. — _Corte di Cassazione — penale, sez. 4, n. 40636/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo è stata censurata l'omessa applicazione dell'aggravante di cui all'art. 337, comma secondo, cod. pen., contestata in fatto in relazione ai reati di cui ai capi 1) e 2), nonostante la qualifica di agenti di polizia locale nell'esercizio delle loro funzioni in capo alle persone offese dal reato. — _Corte di Cassazione — penale, sez. 6, n. 40553/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L'art. 337 cod. pen. punisce, a sua volta, con la reclusione da sei mesi a cinque anni «[c]hiunque usa violenza o minaccia per opporsi a un pubblico ufficiale o ad un incaricato di un pubblico servizio, mentre compie un atto di ufficio o di servizio, o a coloro che, richiesti, gli prestano assistenza». — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
 - pen.) e resistenza a pubblico ufficiale (art. 337 cod. pen.): reati tutti ascritti a un detenuto in espiazione di pena che, il 23 settembre 2021, avrebbe appiccato il fuoco a propri indumenti personali, danneggiato lo schermo di un televisore in una camera di detenzione, fatto a pezzi un tavolo, danneggiato una plafoniera in altra camera in cui era stato temporaneamente trasferito, nonché minacciato gli op — _Corte costituzionale, n. 118/2026_ (passaggio letto nel testo integrale della pronuncia)
 
@@ -49,6 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40641/2026, Corte di Cassazione — penale, sez. 4, n. 40636/2026, Corte di Cassazione — penale, sez. 6, n. 40553/2026.
 
 ## Fonti con versione
 - art. 337 c.p. (Resistenza a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `d411ac2492e95a47` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art337
@@ -57,11 +55,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 6, n. 40641/2026 (testo integrale) — versione `3faf83f96fcf1f3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640641S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40553/2026 (testo integrale) — versione `fb8e0703b1b74127` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640553O&rows=1&wt=json
 - Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
 - Corte costituzionale, n. 118/2026 (testo integrale) — versione `cc1:e45dc786f287` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/118
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40553/2026, pronuncia:Corte di Cassazione — penale|40636/2026, pronuncia:Corte di Cassazione — penale|40641/2026

@@ -1,6 +1,6 @@
 # Trattazione della causa
 
-- ID: `ist-cpc-trattazione-della-causa` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-trattazione-della-causa` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 180 c.p.c., art. 181 c.p.c., art. 182 c.p.c., art. 183 c.p.c..
@@ -51,12 +51,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- isiva – ossia il pas-saggio della percentuale di roccia da mina dal 41,71% (progetto)all'85% (reale) – alla base della riserva era stata allegata sin dall'attointroduttivo mediante trascrizione della riserva medesima e non erastata specificamente contestata dall'Ente convenuto, costituitosi peral-tro tardivamente senza poi depositare la memoria ex art. 180 c.p.c.Poiché, quindi, tale circostanza era comune a entrambe le parti ‒che avevano solo fornito una diversa qualificazione giuridica del fatto– era da ritenersi, sempre secondo la ricorrente, che la stessa si fossecristallizzata nel thema decidendum.Argomenta il ricorso che avrebbe quindi errato la Corte d'Appellonel ritenere che la non contestazione non — _Corte di Cassazione — civile, sez. 1, n. 23778/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 3163/2014).Resta da evidenziare che l’eccezione era stata tempestivamente propostadalla società nel termine perentorio concesso dal giudice ai sensi dell’art.180, comma secondo, c.p.c., nel testo all’epoca vigente, e che anchel’accomandatario e i suoi aventi causa l’avevano sollevata, sebbenetardivamente, così mostrando di volersene avvalere, non già di rinunciarvi.Non vi era – tuttavia – alcuna ragione per limitare l’effetto favorevoledell’eccezione sollevata tempestivamente della società a taluni soltantodegli eredi dell’accom — _Corte di Cassazione — civile, sez. 2, n. 18201/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 5 del 2003, esso avrebbe dovuto proseguire con il rito societario; che erano state quindi tenute, davanti al giudice istruttore, l'udienza di cui all'art. 180 del codice di procedura civile e quella di cui all'art. — _Corte costituzionale, n. 296/2007_ (passaggio letto nel testo integrale della pronuncia)
 - 122, quarto comma, Cost.», ha rinviato la causa all'udienza del 15 novembre 2005 per la sua trattazione, ai sensi dell'art. 180, secondo comma, del codice di procedura civile. — _Corte costituzionale, n. 173/2007_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale degli articoli 180, secondo comma, terzo periodo, e 183 del codice di procedura civile promosso con ordinanza del 30 aprile 2004 dal Tribunale di Viterbo, sezione distaccata di Civita Castellana, nel procedimento civile vertente tra Pensione “Il Colle” di Sorichetti Giorgio e Palmonella Mario, iscritta al n. — _Corte costituzionale, n. 429/2005_ (passaggio letto nel testo integrale della pronuncia)
 - 77 del 2020, ilgiudice provvede ai sensi del primo comma dell'art. 181 c.p.c.nel caso in cui nessuna delle parti effettua il deposito telematicodi note scritte entro la data fissata per l'udienza e non anche setale deposito avvenga senza l'osservanza del termine di cinquegiorni prima, ma comunque entro tale data, trattandosi diun termine ordinatorio ed essendo la norma strutturata su unaequivalenza tra il deposito telematic — _Corte di Cassazione — civile, sez. L, n. 21426/2026_ (passaggio letto nel testo integrale della pronuncia)
+- fall., sul rilievo cheil Tribunale avrebbe dichiarato l’estinzione del giudizio oltre i casi tipizzatidalla legge processuale, mentre avrebbe dovuto fissare una nuova udienza aisensi dell’art. 181 cod. proc. civ., considerato anche che la notifica degli attiintroduttivi del giudizio di opposizione era stata regolarmente effettuata entroil termine di dieci giorni dalla comunicazione del decreto di fissazione.1.1 Il ricorso è fondato sulla base dei principi già affermati da questa Cortein un recente arresto (Cass. — _Corte di Cassazione — civile, sez. 1, n. 20957/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -64,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 23778/2026, Corte di Cassazione — civile, sez. 3, n. 29430/2026, Corte costituzionale, n. 96/2024, Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 2, n. 29526/2026, Corte di Cassazione — civile, sez. 2, n. 23801/2025.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 216/2006, Corte costituzionale, n. 61/2021.
 
 ## Fonti con versione
@@ -91,13 +92,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 188 c.p.c. (Attività istruttoria del giudice) — testo vigente, aggiornamento archivio n.d., versione `91905b3d51bd90ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art188
 - art. 189 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1861226bdd7733a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art189!vig=2022-10-17
 - art. 189 c.p.c. (Rimessione al collegio) — testo vigente, aggiornamento archivio n.d., versione `30c2d9145ec2820d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art189
-- Corte di Cassazione — civile, sez. 1, n. 23778/2026 (testo integrale) — versione `cfd38cd2f1eb7f72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123778O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 18201/2026 (testo integrale) — versione `d736ffdfec534660` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218201S&rows=1&wt=json
 - Corte costituzionale, n. 296/2007 (testo integrale) — versione `cc1:52493ccf50ee` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/296
 - Corte costituzionale, n. 173/2007 (testo integrale) — versione `cc1:1b2cb2a5192c` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/173
 - Corte costituzionale, n. 429/2005 (testo integrale) — versione `cc1:cb2229882f81` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/429
 - Corte di Cassazione — civile, sez. L, n. 21426/2026 (testo integrale) — versione `c266c098f90f3a6b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21426O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 20957/2026 (testo integrale) — versione `bf3d425354dc89e6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120957O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20957/2026, pronuncia:Corte di Cassazione — civile|23778/2026

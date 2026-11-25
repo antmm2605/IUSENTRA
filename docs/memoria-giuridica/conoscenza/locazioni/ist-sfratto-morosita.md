@@ -1,6 +1,6 @@
 # Intimazione di sfratto per morosità e citazione per la convalida
 
-- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 14 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con contestuale citazione per la convalida e richiesta di ingiunzione per i canoni (art. 658 c.p.c.); nessun invito alla negoziazione assistita; Tribunale del luogo dell'immobile.
@@ -64,12 +64,12 @@
 - 392 del 1978, norma che, per un verso, consente al conduttore di chiedere e ottenere, in deroga alla disciplina ordinaria della risoluzione del contratto mediante il meccanismo processuale della convalida di sfratto per morosità ex art. 658 del codice di procedura civile, un ulteriore termine per sanare la morosità e, per un altro, proprio in virtù della valenza eccezionale della concessione di tale termine, pretende, come costantemente ribadito nella giurisprudenza di legittimità, che, per evitare la convalida, il conduttore sani integralmente la morosità e provveda al pagamento delle spese di un procedimento inc — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il sesto motivo viene denunciata “violazione dell'art. 658 c.p.c.come modificato dal d.lgs. — _Corte di Cassazione — civile, sez. 3, n. 11406/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il secondo motivo il ricorrente denuncia “Improcedibilità e inammissibilità della domanda di risoluzione per inadempimento introdotta con l’intimazione di sfratto per morosità - Violazione e falsa applicazione dell’art. 658 c.p.c. - Pregressa cessazione del contratto per finita locazione - Vizio di motivazione (art. — _Corte di Cassazione — civile, sez. 3, n. 32869/2025_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione al combinato disposto degli artt. 658 c.p.c., 426 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 11802/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 392 del 1978, trovi applicazione soltanto nel procedimento per convalida di sfratto (art. 658 cod. proc. civ.), mentre nell'ordinario giudizio di risoluzione del contratto per inadempimento, applicandosi la regola generale stabilita dall' art. — _Corte costituzionale, n. 3/1999_ (passaggio letto nel testo integrale della pronuncia)
 - 392, nella parte in cui, per costante interpretazione giurisprudenziale, prevede che la sanatoria giudiziale della morosità si applichi al solo procedimento per convalida di sfratto ex art. 658 del codice di procedura civile e non anche all'ordinario giudizio di risoluzione per inadempimento (nel qual caso non sarebbe dato al conduttore di adempiere l'obbligazione dopo la proposizione della domanda ai sensi del terzo comma dell'art. — _Corte costituzionale, n. 2/1992_ (passaggio letto nel testo integrale della pronuncia)
 - creditori “perché riguarda un diritto ed un credito rinvenuto nel patrimonio del fallito”, con la conseguenza che la competenza andava individuata secondo le regole ordinarie e, trattandosi di controversia di natura locatizia, il giudice competente era stato correttamente individuato in quello de luogo ove si trova l’immobile locato, ai sensi dell’art. 661 cod.proc.civ.; la tesi prospettata è che la curatela abbia - con domanda introdotta nel giudizio a cognizione piena conseguito al mutamento del rito dopo la definizione della fase sommaria del procedimento di convalida di sfratto e fra l’altro instando uno spostamento dell’udienza come se si trattasse di una domanda riconvenzionale - chiesto la condanna al paga — _Corte di Cassazione — civile, sez. 3, n. 22105/2023_ (passaggio letto nel testo integrale della pronuncia)
+- 3 e 24 Cost., della legittimità costituzionale degli artt. 661, 38, terzo comma e 28 cod. proc. civ., assumendo che tali norme, in quanto statuiscono, per i procedimenti per convalida di sfratto, la competenza inderogabile del giudice del luogo in cui si trova la cosa locata, precludono al locatore di adire il giudice del foro convenzionalmente stabilito nel contratto, con ciò riservandogli un trattamento deteriore rispetto a quello fatto al cond — _Corte costituzionale, n. 639/1987_ (passaggio letto nel testo integrale della pronuncia)
+- 551 del 1988, da un lato sospende l'esecuzione dei provvedimenti (sentenze, convalide di licenza o di sfratto, ordinanze di rilascio di cui all'art. 665 c.p.c.), indicati dall'art. — _Corte costituzionale, n. 142/1990_ (passaggio letto nel testo integrale della pronuncia)
+- 665 c.p.c., ilSomazzi chiese disporsi ex art. 667 c.p.c. il mutamento del rito per il prosieguodel giudizio di merito, onde ottenere declaratoria di risoluzione del contratto perinadempimento del conduttore, con sua condanna al pagamento dei canoni edelle somme accessorie, oltre accessori e spese.Si costituì Annunziata Farro, contestando l’intimato sfratto e deducendo chesussisteva grave inadempimento d — _Corte di Cassazione — civile, sez. 3, n. 23217/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «sfratto_morosita»
@@ -81,7 +81,7 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 205/2021.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 
 ## Fonti con versione
@@ -115,12 +115,12 @@
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
-- Corte di Cassazione — civile, sez. 3, n. 11406/2026 (testo integrale) — versione `8e574bc669a41d3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311406O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 32869/2025 (testo integrale) — versione `aa30479390b6a68c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332869O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11802/2025 (testo integrale) — versione `c12e7a4d7374785b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025311802O&rows=1&wt=json
 - Corte costituzionale, n. 3/1999 (testo integrale) — versione `cc1:78fc60d803e9` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/3
 - Corte costituzionale, n. 2/1992 (testo integrale) — versione `cc1:b6d6621394e5` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/2
 - Corte di Cassazione — civile, sez. 3, n. 22105/2023 (testo integrale) — versione `f9db5e0d5b2ef6ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023322105O&rows=1&wt=json
+- Corte costituzionale, n. 639/1987 (testo integrale) — versione `cc1:399e3bacaf5d` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/639
+- Corte costituzionale, n. 142/1990 (testo integrale) — versione `cc1:d859afabe4fd` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/142
+- Corte di Cassazione — civile, sez. 3, n. 23217/2026 (testo integrale) — versione `6b9dffcd07047a29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323217O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -135,3 +135,5 @@
 - r10 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|23217/2026, pronuncia:Corte di Cassazione — civile|25727/2026, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11802/2025, pronuncia:Corte di Cassazione — civile|32869/2025
+- r14 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|142/1990, pronuncia:Corte di Cassazione — civile|25727/2026

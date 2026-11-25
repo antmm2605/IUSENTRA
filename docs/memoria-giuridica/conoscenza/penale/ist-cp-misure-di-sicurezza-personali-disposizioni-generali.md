@@ -1,6 +1,6 @@
 # Misure di sicurezza personali: disposizioni generali
 
-- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 199 c.p., art. 200 c.p., art. 201 c.p., art. 202 c.p..
@@ -42,11 +42,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 37 va letto alla luce dell’art. 199 cod. pen. mil.di pace che, nel prevedere che le disposizioni dei capi terzo e quarto non siapplicano quando “alcuno dei fatti da esse preveduto è commesso per causeestranee al servizio e alla disciplina militare”, assume un significato di caratteregenerale e sistematico che consente di individuare una vera e propria linea didemarcazione, valevole ai fini de — _Corte di Cassazione — penale, sez. 1, n. 28621/2026_ (passaggio letto nel testo integrale della pronuncia)
-- avrebbe determinato un'irragionevole dilatazione della nozione di reato militare, in quanto vi rientrerebbero anche fatti potenzialmente estranei alla tutela degli interessi militari (difettando, per il reato di ingiuria, una norma analoga all'art. 199 cod. pen. mil. — _Corte costituzionale, n. 215/2017_ (passaggio letto nel testo integrale della pronuncia)
-- are di leva in licenza; da detto accertamento ha preso avvio il procedimento penale, che sottolinea il giudice a quo - "può dirsi almeno in parte dovuto al casuale accertamento dello status di militare del soggetto agente, in nessun modo collegato allo svolgimento dei fatti"; che nell'ordinanza il giudice di merito afferma che la disposizione dell'art. 199 cod. pen. mil. — _Corte costituzionale, n. 367/2001_ (passaggio letto nel testo integrale della pronuncia)
-- 264322 - 01); la confisca diprevenzione patrimoniale è infatti regolata dal principio di retroattività entro ilimiti dettati dal primo comma dell'art. 200, cod. pen., stante il richiamo dell'art.236, comma 2, cod. — _Corte di Cassazione — penale, sez. 2, n. 40434/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Rispetto a tale pronuncia si evidenziava che non assumeva rilievo decisiva la circostanza che la fattispecie in esame era stata commessa prima dell'entrata in vigore della norma che l'aveva introdotta, non essendo tale disposizione soggetta al principio di irretroattività della norma penale, ma alla disposizione di cui all'art. 200 cod. pen., alla quale faceva rinvio l'art. — _Corte di Cassazione — penale, sez. 1, n. 38636/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 21, è stato applicato al caso di specie, nonostante non fosse ancora in vigore alla data della pronuncia della sentenza di primo grado (14/02/2018), momento cui, per 2costante giurisprudenza, va ancorata l'individuazione della normativa applicabile ex art. 200 cod. pen., che distingue il momento "applicativo" (coincidente con la sentenza di primo grado) da quello "esecutivo". — _Corte di Cassazione — penale, sez. 6, n. 37536/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Perciò sarebbe loro applicabile l'art. 200 del codice penale, per il quale esse sono regolate dalla legge in vigore al tempo della loro applicazione. — _Corte costituzionale, n. 20/2026_ (passaggio letto nel testo integrale della pronuncia)
+- non presenta alcun profilo di automatica obbligatorietà, essendo rimessa –al pari delle altre misure di sicurezza, a cui afferisce il regime giuridico stabilitoin via generale dall’art. 202 cod. pen. – alla discrezionalità del giudice di merito,il quale la applica ogni volta che abbia verificato la sussistenza della pericolositàsociale.La natura in tal senso facoltativa della misura di sicurezza in discorso trovaconferma nella lettera della norma, all’evidenza differente da quella chedisciplina altri casi di espulsione, in particolare quello d — _Corte di Cassazione — penale, sez. 4, n. 35399/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 268303 – 01, in motivazione), tale misura non presenta alcun profilo di obbligatorietà, essendo rimessa, come le altre misure di sicurezza (il cui regime di applicabilità facoltativa è stabilito in via generale dall'art. 202 cod. pen.), alla discrezionalità del giudice: di conseguenza, la natura facoltativa della misura non comporta alcun onere di esplicitazione della valutazione negativa in ordine alla pericolosità sociale, che può considerarsi implicita ogni volta che la misura non venga applicata. — _Corte di Cassazione — penale, sez. 1, n. 38283/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare.
+- art. 205 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 139/1982); il testo va letto con le pronunce della Corte.
+- art. 206 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 324/1998, Corte cost. n. 367/2004); il testo va letto con le pronunce della Corte.
+- art. 207 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 110/1974); il testo va letto con le pronunce della Corte.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 215/2017, Corte costituzionale, n. 367/2001, Corte di Cassazione — penale, sez. 2, n. 40434/2026, Corte costituzionale, n. 178/2021, Corte costituzionale, n. 83/2017, Corte costituzionale, n. 66/2023.
 
 ## Fonti con versione
 - art. 199 c.p. (Sottoposizione a misure di sicurezza: disposizione espressa di legge) — testo vigente, aggiornamento archivio n.d., versione `eb15a4fb01f06faf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art199
@@ -75,11 +79,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 153/2025 (testo integrale) — versione `cc1:3025f32b5423` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/153
 - Corte costituzionale, n. 51/2024 (testo integrale) — versione `cc1:54968a3d6abb` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/51
 - Corte di Cassazione — penale, sez. 1, n. 28621/2026 (testo integrale) — versione `36529246ce42483e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128621S&rows=1&wt=json
-- Corte costituzionale, n. 215/2017 (testo integrale) — versione `cc1:6017a4ce8be9` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/215
-- Corte costituzionale, n. 367/2001 (testo integrale) — versione `cc1:f0dadddfe65c` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/367
-- Corte di Cassazione — penale, sez. 2, n. 40434/2026 (testo integrale) — versione `5bc85c6b9cc10e8b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240434S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 38636/2026 (testo integrale) — versione `3959cbc8993ae433` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138636S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 37536/2026 (testo integrale) — versione `fc0357e4287f03c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637536S&rows=1&wt=json
+- Corte costituzionale, n. 20/2026 (testo integrale) — versione `cc1:c0a4362fde77` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/20
+- Corte di Cassazione — penale, sez. 4, n. 35399/2026 (testo integrale) — versione `3ed26fb2e0bb7167` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026435399S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 38283/2025 (testo integrale) — versione `00545b7a55d1fbbd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025138283S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|178/2021, pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|35399/2026, pronuncia:Corte costituzionale|215/2017, pronuncia:Corte costituzionale|367/2001, pronuncia:Corte di Cassazione — penale|40434/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38283/2025, pronuncia:Corte costituzionale|178/2021
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

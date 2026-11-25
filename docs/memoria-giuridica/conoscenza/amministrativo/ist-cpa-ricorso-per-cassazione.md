@@ -1,7 +1,7 @@
 # Ricorso per cassazione
 
-- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p.a., art. 111 c.p.a..
 
@@ -37,8 +37,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - e art. 110 c.p.a. dei limiti esterni dellagiurisdizione per eccesso di potere giurisdizionale e straripa-mento nel potere amministrativo. — _Corte di Cassazione — civile, sez. U, n. 28665/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e all’art. 110 c.p.a.: violazionedell’art. — _Corte di Cassazione — civile, sez. U, n. 28663/2026_ (passaggio letto nel testo integrale della pronuncia)
-- « Violazione di legge con riferimento agli artt. 110 C.P.A., 324 e 360 N.3 C.P.C., nonché all’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9759/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 1519, inpendenza dell’impugnazione per motivi di giurisdizione dinanzialla Corte Suprema di Cassazione (art. 111 cod. proc. amm.).Per cui, alla luce dell’orientamento della giurisprudenzaamministrativa sulla convalida dei provvedimentiamministrativi (art. — _Corte di Cassazione — civile, sez. 5, n. 14786/2026_ (passaggio letto nel testo integrale della pronuncia)
 - artt. 111 c.p.a. e 373 c.p.c.), mentre le sentenze di annullamento del giudice amministrativo, sia di primo sia di secondo grado, hanno (se non sospese) carattere esecutivo (C.d.S., Sez. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5244/2024_ (passaggio letto nel testo integrale della pronuncia)
 - incolato da tale conclusione, a nulla rilevando che la sentenza de qua non fosse passata in giudicato in quanto soggetta a ricorso per Cassazione, trattandosi comunque di sentenza esecutiva resa tra le stesse parti che si è pronunciata sulla medesima questione e della quale non era stata neanche chiesta la sospensione dell’esecuzione ai sensi dell’articolo 111 c.p.a.. 4.3.- In ogni caso, la competenza di -OMISSIS-a svolgere le valutazioni sull’affidabilità di -OMISSIS-è stata affermata con estrema chiarezza in primo luogo dalla sentenza n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4109/2024_ (passaggio letto nel testo integrale della pronuncia)
@@ -49,6 +47,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 28663/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 9759/2025.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 3527/2025.
 
 ## Fonti con versione
@@ -57,8 +56,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 1199/2025 (testo integrale) — versione `a433d1cfe0469ad3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401028&nomeFile=202501199_11.html&subDir=Provvedimenti
 - Corte di Cassazione — civile, sez. U, n. 28665/2026 (testo integrale) — versione `2ac38c864c4dd468` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28665O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 28663/2026 (testo integrale) — versione `2abc15fa732b8101` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28663O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 9759/2025 (testo integrale) — versione `cfc018f54fae929e` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202407986&nomeFile=202509759_11.html&subDir=Provvedimenti
 - Corte di Cassazione — civile, sez. 5, n. 14786/2026 (testo integrale) — versione `844131db0bf29e38` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514786O&rows=1&wt=json
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 5244/2024 (testo integrale) — versione `6fdd137923de1631` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202302399&nomeFile=202405244_11.html&subDir=Provvedimenti
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 4109/2024 (testo integrale) — versione `b3d0cccc553da51e` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202207330&nomeFile=202404109_11.html&subDir=Provvedimenti
@@ -66,3 +63,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404109/2024
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509759/2025, pronuncia:Corte di Cassazione — civile|28663/2026

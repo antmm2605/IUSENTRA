@@ -1,6 +1,6 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..
@@ -47,7 +47,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - di lavoro a tempo indeterminato bi-fasico, nel quale la primafase è contraddistinta da una causa mista (al normale scambio traprestazione di lavoro e retribuzione si aggiunge, con funzionespecializzante, lo scambio tra attività lavorativa e formazioneprofessionale) mentre la seconda fase soltanto eventuale, perchécondizionata al mancato recesso ex art. 2118 c.c.» (cfr. — _Corte di Cassazione — civile, sez. L, n. 24615/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Nel disciplinare l'ambito applicativo di tale istituto - si osserva nell'ordinanza di rimessione - la legge del 1966 «non menziona i dirigenti», in tal modo (come «unanimemente ritenuto») mantenendoli nel tradizionale regime del recesso ad nutum ai sensi dell'art. 2118 del codice civile. — _Corte costituzionale, n. 141/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 604 del 1966, ai fini dell'applicazione di una disciplina limitativa dei licenziamenti individuali ingiustificati (senza giusta causa o giustificato motivo) rispetto alla regola civilistica del recesso datoriale ad nutum ex art. 2118 del codice civile; non meno di quindici dipendenti nell'unità produttiva, o in più unità produttive nello stesso comune, per l'applicabilità della tutela reintegratoria ex art. — _Corte costituzionale, n. 44/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 9.1.- Nel dichiarare non fondata la questione di legittimità costituzionale dell'art. 2118 cod. civ., sollevata in riferimento all'art. — _Corte costituzionale, n. 194/2018_ (passaggio letto nel testo integrale della pronuncia)
+- in relazione all’art. 2119 c.c. per avere la sentenzaritenuto sussistente la giusta causa delle dimissioni rassegnatedal sig. — _Corte di Cassazione — civile, sez. L, n. 29439/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 23, ossia la possibile reintegra del lavoratore o la corresponsione di una indennità risarcitoria. Al termine del periodo di inserimento le parti possono recedere dal contratto, ai sensi dell’articolo 2118 del codice civile, con preavviso decorrente dal medesimo termine. — _INPS, circolare n. 115 del 02/08/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -64,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 99/2025: disponibile solo la massima; fatti e motivazione non letti.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 194/2018, Corte di Cassazione — civile, sez. L, n. 29435/2026, Corte di Cassazione — civile, sez. L, n. 28280/2026, Corte costituzionale, n. 144/2025, Corte costituzionale, n. 73/2024, Corte costituzionale, n. 347/2007.
 
 ## Fonti con versione
 - art. 2118 c.c. (Recesso dal contratto a tempo indeterminato) — testo vigente, aggiornamento archivio n.d., versione `b2567e830be5c65d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2118
@@ -81,7 +82,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. L, n. 24615/2026 (testo integrale) — versione `43bc2199bbf55ae4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24615S&rows=1&wt=json
 - Corte costituzionale, n. 141/2025 (testo integrale) — versione `cc1:b03a60a7424b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/141
 - Corte costituzionale, n. 44/2024 (testo integrale) — versione `cc1:c0aaabb2343c` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/44
-- Corte costituzionale, n. 194/2018 (testo integrale) — versione `cc1:6836efe455b2` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/194
+- Corte di Cassazione — civile, sez. L, n. 29439/2026 (testo integrale) — versione `efaed7481b58a45a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29439O&rows=1&wt=json
 - INPS, circolare n. 115 del 02/08/2021 (documento di prassi) — versione `0065904c650a32df` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2021.08.circolare-numero-115-del-02-08-2021_11830.html
 - INPS, circolare n. 87 del 18/06/2021 (documento di prassi) — versione `511421fac3b5ee25` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2021.06.circolare-numero-87-del-18-06-2021_11770.html
 - INPS, circolare n. 40 del 19/03/2020 (documento di prassi) — versione `5c678fb420d0bf5c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2020.03.circolare-numero-40-del-19-03-2020_11218.html
@@ -91,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29439/2026, pronuncia:Corte costituzionale|194/2018

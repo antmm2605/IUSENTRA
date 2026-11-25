@@ -1,6 +1,6 @@
 # Ipoteche: disposizioni generali
 
-- ID: `ist-cc-ipoteche-disposizioni-generali` · materia: garanzie del credito · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-ipoteche-disposizioni-generali` · materia: garanzie del credito · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2808 c.c., art. 2809 c.c., art. 2810 c.c., art. 2811 c.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il primo motivo denuncia la violazione e falsa applicazione degli artt.2808, 2847, 2848 e 2880 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. 1, n. 27057/2026_ (passaggio letto nel testo integrale della pronuncia)
-- c in relazione all’art.2919 seconda parte cc» per non aver considerato che l’esecuzione è stataantecedentemente a quella del contratto di locazione al quale non èopponibile ratione temporis la liberazione delle pigioni.Deduce che, riguardando la controversia l’esistenza e l’opponibilitàdell’asserito patto di liberazione delle pigioni, a norma dell’art. 2808 c.c.l’ipoteca attribuisce al creditore il potere di espropriare il bene conprevalenza rispetto ai vincoli successivi e il diritto di essere soddisfatto conpreferenza sul prezzo ricavato dalla vendita, cristallizzando il suo diritto almomento dell’iscrizione ipotecaria.Assume che ‘sul piano della opponibilità della liberazione dal pagamentodelle pigioni — _Corte di Cassazione — civile, sez. 3, n. 9300/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Roberto Amatore; FATTI DI CAUSA 1.ADER agenzia delle entrate e riscossione chiedeva l’insinuazione al passivo del creditoportato da cartelle esattoriali, con richiesta di riconoscimento del privilegio ipotecario,ai sensi degli artt. 2808 e 2855 c.c. 2. — _Corte di Cassazione — civile, sez. 1, n. 33066/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Criteri analoghi sono dettati per l'ipoteca che, ai sensi dell'art. 2808 cod. civ., «attribuisce al creditore il diritto di espropriare, anche in confronto del terzo acquirente, i beni vincolati a garanzia del suo credito e di essere soddisfatto con preferenza sul prezzo ricavato dall'espropriazione», precisando che essa «si costituisce mediante iscrizione nei registri immobiliari». — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 7, possono concedere mutui garantiti da ipoteca di primo grado su immobili; b) l'art. 2808 del codice civile attribuisce al creditore ipotecario il diritto di espropriare i beni vincolati a garanzia del suo credito; c) il patrimonio degli Istituti autonomi per le case popolari, in quanto destinato al pubblico servizio dell'edilizia residenziale, è indisponibile e pertanto, per il combinato disposto degli artt. — _Corte costituzionale, n. 364/1990_ (passaggio letto nel testo integrale della pronuncia)
 - 2822 prevede che, salve deroghe qui non pertinenti,l’iscrizione di ipoteca su beni altrui non è «validamente presa».Le trascritte disposizioni, oltre a specificare il principio di specialitàdella garanzia ipotecaria sancito in via generale dall’art. 2809 cod. civ.,costituiscono coerente corollario dell’articolazione su base personaledel sistema di pubblicità immobiliare vigente nel nostro ordinamento.2.2.3. — _Corte di Cassazione — civile, sez. 3, n. 21847/2026_ (passaggio letto nel testo integrale della pronuncia)
+- ne sancisce espressamente l’incedibilità e ildivieto di darlo in locazione, mentre le norme in materia di garanziereali (art. 2810 c.c.) ne escludono l’assoggettabilità ad ipoteca.Il combinato disposto di tali precetti normativi - nonostante laconclusione pretoria (richiamata dalla corte territoriale) delladerogabilità convenzionale di quei divieti (pur sempre da riferirsi, agaranzia di chi costituisce il diritto reale sottraendone il contenuto allapiena proprietà, ad una sua mani — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Qualora poi,come affermato in controricorso, vi fosse stata la successiva costruzione di un terzo piano, ad esso l’ipoteca dovrebbe intendersi estesa ai sensidell’art. 2811 c.c. Infine, quanto ai piani interrati, non ne viene negataspecificatamente la valenza di pertinenza (art. — _Corte di Cassazione — civile, sez. 1, n. 12863/2026_ (passaggio letto nel testo integrale della pronuncia)
+- possa veder opporre atti limitatividel diritto di proprietà, acquisito pur sempre a titolo derivativo, senzaaverne potuto avere la dovuta conoscenza.E’ pur vero tuttavia che la lettura della norma non può prescindere dalcontesto di garanzie normativamente attribuite ai diversi creditori ai finiesecutivi e dagli effetti del pignoramento di cui agli artt.2812, 2918 e2919 c.c.: in particolare, le cessioni e liberazioni ultratriennali se trascrittesono integralmente opponibili ai sensi degli artt. — _Corte di Cassazione — civile, sez. 3, n. 9300/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27057/2026, Corte di Cassazione — civile, sez. 3, n. 9300/2026, Corte di Cassazione — civile, sez. 1, n. 33066/2025, Corte di Cassazione — civile, sez. L, n. 1900/2026, Corte di Cassazione — civile, sez. 1, n. 18845/2025, Corte di Cassazione — civile, sez. 3, n. 17028/2026.
 
 ## Fonti con versione
 - art. 2808 c.c. (Costituzione ed effetti dell'ipoteca) — testo vigente, aggiornamento archivio n.d., versione `c707669dfec65db2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2808
@@ -71,12 +72,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 27057/2026 (testo integrale) — versione `47015c4cec9ee0c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127057O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9300/2026 (testo integrale) — versione `51f4734d10f5c460` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309300O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 33066/2025 (testo integrale) — versione `53571ff7656cbe35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025133066O&rows=1&wt=json
 - Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
 - Corte costituzionale, n. 364/1990 (testo integrale) — versione `cc1:4cca3efc1f04` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/364
 - Corte di Cassazione — civile, sez. 3, n. 21847/2026 (testo integrale) — versione `153698fbf5372c9c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321847O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 12863/2026 (testo integrale) — versione `5bf71aebbcac3c12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112863O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 9300/2026 (testo integrale) — versione `51f4734d10f5c460` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309300O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17028/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|27057/2026, pronuncia:Corte di Cassazione — civile|9300/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|9300/2026, pronuncia:Corte di Cassazione — civile|17028/2026, pronuncia:Corte di Cassazione — civile|33066/2025

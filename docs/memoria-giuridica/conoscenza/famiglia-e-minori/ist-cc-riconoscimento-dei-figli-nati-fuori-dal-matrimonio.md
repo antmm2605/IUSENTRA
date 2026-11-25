@@ -1,7 +1,7 @@
 # Riconoscimento dei figli nati fuori dal matrimonio
 
-- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 250 c.c., art. 251 c.c., art. 252 c.c., art. 253 c.c..
 
@@ -51,11 +51,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Nei sei motivi di ricorso la * * * halamentato5.1 nel primo la violazione e la falsa applicazione di norma dilegge in relazione agli artt. 250 ss c.c. nonché ai principi in materiadi riconoscimento dei figli naturali in quanto la Corte di Appello nonha considerato che la decisione relativa al riconoscimento del padrenaturale di dubbia moralità e con il quale il figlio non ha rapportipossa compromettere lo sviluppo del minore a fortiori che lostesso non è stato sentito a tutela dei suoi interessi — _Corte di Cassazione — civile, sez. 1, n. 8762/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 2.3.- Passando all'esame della normativa codicistica di riferimento, e in particolare degli artt. 250 e 269 del codice civile, il Tribunale comasco, da un lato, rileva che la convenuta non potrebbe assumere la qualifica di madre in quanto non ha partorito né ha donato il gamete femminile e, dall'altro lato, osserva però che non vi sarebbe alcuna contraddizione logica né esisterebbe alcun divieto nell'impianto normativo all'iscrizione della stessa come padre delle figlie, — _Corte costituzionale, n. 155/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 40 (Norme in materia di procreazione medicalmente assistita) e dell'art. 250 del codice civile, promosso dal Tribunale ordinario di Lucca, sezione civile, in composizione collegiale, nel procedimento vertente tra il pubblico ministero, G. — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il rimettente precisa che la ricorrente ha anche chiesto, in via subordinata, di essere autorizzata a riconoscere davanti all'ufficiale di stato civile le minori quali proprie figlie ovvero di accertare tale riconoscimento, pronunciando ai sensi dell'art. 250, quarto comma, cod. civ., una sentenza che tenga luogo del consenso da lei stessa prestato e rifiutato dalla madre che ne dichiarò la nascita e le riconobbe. — _Corte costituzionale, n. 32/2021_ (passaggio letto nel testo integrale della pronuncia)
-- - La Corte di cassazione, sezione I civile, con ordinanza del 4 luglio 2002, ha sollevato questione di legittimità costituzionale degli artt. 251, primo comma, e 278, primo comma, del codice civile, «nella parte in cui non consentono indagini sulla paternità di figli incestuosi», per violazione degli artt. — _Corte costituzionale, n. 494/2002_ (passaggio letto nel testo integrale della pronuncia)
-- 111/11 e dell’art. 252 c.c., in relazione all’art. — _Corte di Cassazione — civile, sez. L, n. 18966/2025_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 252 del codice civile del 1942 ha introdotto il riconoscimento dei figli allora denominati «adulterini», ma solo da parte del genitore che, all'epoca del concepimento, fosse libero da vincoli matrimoniali. — _Corte costituzionale, n. 494/2002_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -63,6 +59,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- art. 262 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 286/2016); il testo va letto con le pronunce della Corte.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 155/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 32/2021, Corte costituzionale, n. 494/2002, Corte di Cassazione — civile, sez. L, n. 18966/2025, Corte costituzionale, n. 335/2009.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 79/2022.
 
 ## Fonti con versione
@@ -87,12 +85,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
 - Corte costituzionale, n. 625/1987 (testo integrale) — versione `cc1:655227909028` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/625
 - Corte di Cassazione — civile, sez. 1, n. 8762/2023 (testo integrale) — versione `edd09aad6090be54` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023108762O&rows=1&wt=json
-- Corte costituzionale, n. 155/2025 (testo integrale) — versione `cc1:b5e4bf1e88c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/155
-- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
-- Corte costituzionale, n. 32/2021 (testo integrale) — versione `cc1:154709b140d7` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/32
 - Corte costituzionale, n. 494/2002 (testo integrale) — versione `cc1:a508c4e9f8bb` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/494
-- Corte di Cassazione — civile, sez. L, n. 18966/2025 (testo integrale) — versione `00eb4cff344dcdb3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L18966O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|32/2021, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|18966/2025
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

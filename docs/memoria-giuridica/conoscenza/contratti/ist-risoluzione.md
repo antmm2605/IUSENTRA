@@ -1,6 +1,6 @@
 # Risoluzione per inadempimento
 
-- ID: `ist-risoluzione` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-risoluzione` · materia: contratti · revisione 12 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda giudiziale di risoluzione per inadempimento con risarcimento del danno (o diffida ad adempiere prima).
@@ -57,17 +57,18 @@
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - il rigetto della domanda espiegando domanda riconvenzionale per ottenere, a sua volta, larisoluzione del contratto per inadempimento del Calabrò.Il Tribunale respinse entrambe le domande; tuttavia, poiché lascelta risolutoria di entrambi i contraenti rendeva impossibile dareesecuzione al contratto, ne pronunziò comunque la risoluzione aisensi dell’art. 1453, secondo comma, c.c.Condannò quindi Francesco Mudanò a restituire al promissarioacquirente la somma ricevuta a titolo di caparra e a rimborsargli unaparte della somma che questi aveva anticipato per l’acquisto e laposa in opera di materiali.2. — _Corte di Cassazione — civile, sez. 2, n. 29536/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il principiorichiamato, infatti, si riferisce al danno da risarcire al compratoreadempiente che ha chiesto la risoluzione del contratto perinadempimento del venditore, che non può comprendere i frutti dellacosa venduta successivi alla domanda di risoluzione perché questa,comportando la rinuncia definitiva alla prestazione del venditore (art.1453 c.c., comma 3), preclude anche al compratore di lucrare i fruttiulteriori che dalla cosa avrebbe tratto dopo la rinuncia (Cass. — _Corte di Cassazione — civile, sez. 2, n. 29413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Le ricorrenti, socie consorziate della società consortile dichiaratafallita, legate a quest’ultima da un contratto di approvvigionamento merce(finalizzato alla ottimizzazione dei prezzi di acquisto), avevano proposto invia ordinaria analoga azione, anche per la risoluzione giudiziale ex art.1453 cod. civ., poi interrotta per l’intervenuto fallimento di CEDI eriassunta davanti al giudice ordinario.2. — _Corte di Cassazione — civile, sez. 1, n. 29257/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Tuttavia, poiché la legge lo prevede anche per fatti suscettibili di evidenziare inadempimenti della stazione appaltante e questi ultimi, ove di non scarsa importanza, giustificherebbero comunque pretese anche risarcitorie, ex art. 1453 del codice civile, a prescindere dall'apposizione di riserve (ex multis, Corte di cassazione, terza sezione civile, ordinanza 6 maggio 2020, n. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia)
-- La tutela risarcitoria, anche in base al disposto dell'art. 1453 cod. civ., si affiancherebbe alla tutela specifica, senza poterla sostituire. — _Corte costituzionale, n. 29/2019_ (passaggio letto nel testo integrale della pronuncia)
-- In punto di fatto, il giudice a quo riferisce che un privato avente causa dall'Impresa Edile Ferrari Renato - concessionaria del diritto di superficie su un lotto di terreno sito nel Comune di Salsomaggiore Terme - aveva evocato in giudizio, con atto di citazione notificato l'11 agosto 1999, il predetto Comune al fine di sentirlo condannare: 1) ex art. 1453 cod. civ., all'adempimento dell'obbligo di realizzare una strada d'accesso alla via pubblica del fabbricato ad uso civile abitazione, frattanto realizzato sul terreno, per il quale l'ente territoriale aveva concesso diritto di superficie ad aedificandum alla Impresa Edile Ferrari Renato, con convenzione stipulata, ai sensi dell'art. — _Corte costituzionale, n. 281/2004_ (passaggio letto nel testo integrale della pronuncia)
+- 148/1931, ma non lalesione dell’interesse del datore di lavoro ad avere collaboratoridi cui fidarsi, lesione che può integrare un grave inadempimentoai sensi dell’art. 1455 c.c. e giustificare così il recesso per giustacausa ex art. — _Corte di Cassazione — civile, sez. L, n. 29435/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pettasse alla conduttrice, essendo ilrapporto cessato per effetto della disdetta intimata dalla locatrice.Rigettò le domande relative ai canoni, risultati pagati, e alrisarcimento dei danni; accolse invece quella relativa agli onericondominiali per € 23.418,92 e, reputando il relativo inadempimentograve, dichiarò risolto il contratto ai sensi dell'art. 1455 c.c.,condannando Vuerre al pagamento di detta somma.3. — _Corte di Cassazione — civile, sez. 3, n. 28983/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 46 del 2024), e che trova un riscontro positivo anche nella disciplina civilistica dell'inadempimento, il quale, per essere rilevante al fine della risoluzione del rapporto, non deve essere di scarsa importanza, come previsto in generale dall'art. 1455 cod. civ. Nella fattispecie in esame, non è in discussione l'applicazione di tale principio, né è dubbio che la sua violazione comporti che la causa del recesso datoriale non sia "giusta" (art. — _Corte costituzionale, n. 129/2024_ (passaggio letto nel testo integrale della pronuncia)
+- All'interno del generale sistema delineato dal codice civile, la parte adempiente può ottenere la risoluzione del contratto solo ove l'inadempimento dell'altra parte sia grave, ossia non abbia scarsa importanza, secondo quanto disposto dall'art. 1455 cod. civ. L'azione, infatti, può essere accolta dal giudice con la pronuncia (di natura costitutiva, non dichiarativa) di risoluzione del contratto, sempre che l'inadempimento non abbia «scarsa importanza, avuto riguardo all'interesse dell'altra». — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «con_risoluzione»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29257/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 281/2004, Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29311/2026.
 - 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013.
 
 ## Fonti con versione
@@ -102,11 +103,11 @@
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte costituzionale, n. 192/2014 (testo integrale) — versione `cc1:fa0f9bc6d576` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/192
 - Corte di Cassazione — civile, sez. 2, n. 29536/2026 (testo integrale) — versione `08fbbe15bd85f305` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229536O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29413/2026 (testo integrale) — versione `d9155ed5cc156f6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29257/2026 (testo integrale) — versione `20bdc2484aeeec0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129257O&rows=1&wt=json
 - Corte costituzionale, n. 109/2021 (testo integrale) — versione `cc1:b07a53fc6d07` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/109
-- Corte costituzionale, n. 29/2019 (testo integrale) — versione `cc1:411c446a7074` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/29
-- Corte costituzionale, n. 281/2004 (testo integrale) — versione `cc1:91e0af15046b` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/281
+- Corte di Cassazione — civile, sez. L, n. 29435/2026 (testo integrale) — versione `dbe2eb1730d4436f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29435O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28983/2026 (testo integrale) — versione `dd7fa92931680ca5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328983O&rows=1&wt=json
+- Corte costituzionale, n. 129/2024 (testo integrale) — versione `cc1:69168f5f05f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/129
+- Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -119,3 +120,5 @@
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:33 · fonti cambiate: norma:cc:1454, norma:cc:1456, norma:cc:1457, norma:cc:1459, norma:cc:1461, norma:cc:1462, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r10 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|129/2024, pronuncia:Corte di Cassazione — civile|28983/2026, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte costituzionale|281/2004, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte di Cassazione — civile|29413/2026
+- r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29257/2026

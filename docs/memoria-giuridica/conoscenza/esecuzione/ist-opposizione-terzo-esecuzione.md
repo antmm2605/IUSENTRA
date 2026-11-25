@@ -1,6 +1,6 @@
 # Opposizione di terzo all'esecuzione (art. 619)
 
-- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso di opposizione di terzo al giudice dell'esecuzione prima della vendita o dell'assegnazione.
@@ -44,14 +44,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - L’Istituto di Servizi per il Mercato Agricolo Alimentare (ISMEA)proponeva opposizione di terzo all’esecuzione ex art. 619 c.p.c., concontestuale domanda di rivendicazione della proprietà, nell’ambitodella procedura esecutiva immobiliare n. — _Corte di Cassazione — civile, sez. 3, n. 26785/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 6190/1979), che la dimostrazione della proprietà, da parte del terzo rivendicante ai sensi dell'art. 619 cod. proc. civ., può essere fornita anche con le fatture relative all'acquisto dei beni successivamente pignorati, purché, a termini degli articoli 2702 e 2704 cod. — _Corte costituzionale, n. 73/2019_ (passaggio letto nel testo integrale della pronuncia)
 - da 615 a 618 del codice di procedura civile non sono ammesse» - escludeva qualsiasi opposizione del contribuente, consentendo solo quella di terzo ex art. 619 cod. proc. civ. Questa preclusione assoluta era però bilanciata, in termini di disciplina speciale derogatoria, dall'ulteriore prescrizione del medesimo art. — _Corte costituzionale, n. 114/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 3 della Costituzione – questione di legittimità costituzionale dell'art. 619 cod. proc. civ., nella parte in cui non dispone che il ricorso introduttivo di tale procedimento debba contenere, a pena di nullità, l'invito all'opposto a costituirsi nel termine di venti giorni prima dell'udienza fissata dal giudice dell'esecuzione con pedissequo decreto ovvero, al più tardi, alla stessa udienza, con l'avvertimento che la costituzione oltre i s — _Corte costituzionale, n. 389/2005_ (passaggio letto nel testo integrale della pronuncia)
 - giungeche, una volta intervenuta la vendita forzata e il decreto ditrasferimento, il terzo non avrebbe più potuto esperire utilmentel’opposizione di terzo, essendo ormai configurabile soltanto l’ipotesi disciplinata dall’art. 620 c.p.c., ritenuta peraltro inapplicabileall’espropriazione immobiliare. — _Corte di Cassazione — civile, sez. 3, n. 26785/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3 della Costituzione) al terzo opponente, non diversamente che nella ordinaria procedura esecutiva, era consentita l'opposizione tardiva di cui all'art. 620 c.p.c. . — _Corte costituzionale, n. 198/1993_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «es_opposizione_terzo»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Prove e oneri.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 389/2005, Corte di Cassazione — civile, sez. 3, n. 7742/2026, Corte di Cassazione — civile, sez. U, n. 27292/2026, Corte di Cassazione — civile, sez. 3, n. 13095/2026, Corte costituzionale, n. 393/2008, Corte costituzionale, n. 306/2007.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 25035/2026.
 
 ## Fonti con versione
@@ -65,10 +66,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Corte di Cassazione — civile, sez. 3, n. 26785/2026 (testo integrale) — versione `7548e057bf9da57c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326785O&rows=1&wt=json
 - Corte costituzionale, n. 73/2019 (testo integrale) — versione `cc1:0ccec53ec439` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/73
 - Corte costituzionale, n. 114/2018 (testo integrale) — versione `cc1:499010218436` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/114
-- Corte costituzionale, n. 389/2005 (testo integrale) — versione `cc1:3bc29d791872` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/389
+- Corte costituzionale, n. 198/1993 (testo integrale) — versione `cc1:d8005eae0c88` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/198
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:621, norma:cpc:622, pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|389/2005, pronuncia:Corte costituzionale|73/2019, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|26964/2026, pronuncia:Corte di Cassazione — civile|28260/2026, pronuncia:Corte costituzionale|306/2007, pronuncia:Corte costituzionale|393/2008, pronuncia:Cor
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7742/2026, pronuncia:Corte costituzionale|389/2005
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|198/1993, pronuncia:Corte di Cassazione — civile|7742/2026

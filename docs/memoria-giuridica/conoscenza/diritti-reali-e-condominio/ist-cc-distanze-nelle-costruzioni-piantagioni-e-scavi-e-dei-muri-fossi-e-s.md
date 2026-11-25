@@ -1,6 +1,6 @@
 # Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi
 
-- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 38 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 873 c.c., art. 874 c.c., art. 875 c.c., art. 876 c.c..
@@ -55,10 +55,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 7 lettera d) delle norme tecniche operative del Pianodegli Interventi del Comune di Dosson di Casier, il cui contenuto è statoriportato ai fini dell’autosufficienza alla pagina 9 del ricorso principale, nonè una norma integrativa delle distanze tra costruzioni dell’art. 873 c.c., lacui violazione legittimi la domanda di riduzione in pristino, in quanto adifferenza dell’art. — _Corte di Cassazione — civile, sez. 2, n. 29673/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L’art. 873 c.c., infatti, non prevede alcuna distanzaminima dal confine, ma soltanto la distanza di tre metri tra edifici, che(nel caso in cui sia presente almeno una parete finestrata) diviene di10 metri, giusta la disposizione di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28906/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con il primo motivo di ricorso principale, la ricoDraretan pteu bdbelincauzniozniae 04/11/2026la violazione e falsa applicazione dell’art. 873 c.c., dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28412/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 117, secondo comma, lettera l), Cost., atteso che le norme edilizie locali, le quali prescrivono maggiori distanze dal confine rispetto alla distanza nelle costruzioni stabilita dall'art. 873 del codice civile, hanno carattere integrativo per gli effetti dell'art. — _Corte costituzionale, n. 119/2020_ (passaggio letto nel testo integrale della pronuncia)
 - Essa, infatti, prevede che, nel caso di «pertinenze della residenza», tali interventi «possono essere realizzati separatamente dall'edificio principale nell'ambito del lotto fondiario» a condizione che siano rispettati i limiti indicati dalla legge e, in particolare, «quanto previsto dall'art. 873 del codice civile, primo capoverso, e quanto stabilito dall'art. — _Corte costituzionale, n. 86/2019_ (passaggio letto nel testo integrale della pronuncia)
 - Peraltro, venendo in rilievo una competenza concorrente riguardo ad una materia che, relativamente alla disciplina delle distanze, interferisce con altra di spettanza esclusiva dello Stato, non v'è dubbio che debbano essere comunque osservati i principi della legislazione statale quali «si ricavano dall'art. 873 cod. civ. e dall'ultimo comma dell'art. — _Corte costituzionale, n. 134/2014_ (passaggio letto nel testo integrale della pronuncia)
+- 5,la violazione e falsa applicazione degli artt. 874, 876, 880, 884 e 885cod. civ.: la Corte avrebbe erroneamente ritenuto dirimente il requisitodella forma scritta ad substatiam che sarebbe invece prevista soltantoper la comunione del muro sul confine chiesta ex art. — _Corte di Cassazione — civile, sez. 2, n. 21254/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -66,6 +66,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28412/2026, Corte di Cassazione — civile, sez. 2, n. 22207/2025, Corte di Cassazione — civile, sez. 2, n. 27176/2024, Corte di Cassazione — civile, sez. 2, n. 25693/2026, Corte di Cassazione — civile, sez. 2, n. 20490/2026, Corte di Cassazione — penale, sez. 3, n. 16438/2026.
 
 ## Fonti con versione
 - art. 873 c.c. (Distanze nelle costruzioni) — testo vigente, aggiornamento archivio n.d., versione `cbac161a71877fdb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art873
@@ -104,10 +105,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 2, n. 17259/2026 (testo integrale) — versione `1c3feeda468c78fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217259O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29673/2026 (testo integrale) — versione `1f38d2e4385c6279` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229673S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28906/2026 (testo integrale) — versione `26d96179f3d6c52c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228906O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28412/2026 (testo integrale) — versione `0cb5f468b6154dae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228412S&rows=1&wt=json
 - Corte costituzionale, n. 119/2020 (testo integrale) — versione `cc1:57c501b3d2dd` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/119
 - Corte costituzionale, n. 86/2019 (testo integrale) — versione `cc1:750f5c15040c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/86
 - Corte costituzionale, n. 134/2014 (testo integrale) — versione `cc1:f581b80d4152` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/134
+- Corte di Cassazione — civile, sez. 2, n. 21254/2026 (testo integrale) — versione `311431f3aa3fd061` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221254S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21254/2026, pronuncia:Corte di Cassazione — civile|28412/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

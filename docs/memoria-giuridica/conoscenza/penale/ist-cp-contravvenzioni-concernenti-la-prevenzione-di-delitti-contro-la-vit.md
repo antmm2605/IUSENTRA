@@ -1,6 +1,6 @@
 # Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 695 c.p., art. 696 c.p., art. 697 c.p., art. 698 c.p..
@@ -12,10 +12,10 @@
 
 ## Presupposti
 - Chiunque, senza la licenza dell'Autorità, fabbrica o introduce nello Stato, o esporta, o pone comunque in vendita armi, ovvero ne fa raccolta per ragioni di commercio o d'industria, è punito con l'arresto fino a un anno e con l'ammenda fino a lire diecimila. 233 Non si applica la pena dell'arresto, qualora si tratti di collezioni di armi artistiche, rare o antiche. — _art. 695 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque esercita la vendita ambulante di armi è punito con l'arresto fino a un anno e con l'ammenda fino a lire diecimila. 233. — _art. 696 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque esercita la vendita ambulante di armi è punito con l'arresto fino a un anno e con l'ammenda fino a lire diecimila. — _art. 696 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque detiene armi o caricatori soggetti a denuncia ai sensi dell'articolo 38 del testo unico di cui al regio decreto 18 giugno 1931, n. 773, e successive modificazioni, o munizioni senza averne fatto denuncia all'Autorità, quando la denuncia è richiesta, è punito con l'arresto fino a quattro mesi o con l'ammenda fino a lire tremila. — _art. 697 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, avendo notizia che in un luogo da lui abitato si trovano armi o munizioni, omette di farne denuncia all'autorità, è punito con l'arresto fino a due mesi o con l'ammenda fino a lire cinquecentomila. — _art. 697 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque trasgredisce all'ordine, legalmente dato dall'Autorità, di consegnare nei termini prescritti le armi o le munizioni da lui detenute, è punito con l'arresto non inferiore a tre mesi o con l'ammenda non inferiore a lire mille. 233. — _art. 698 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque trasgredisce all'ordine, legalmente dato dall'Autorità, di consegnare nei termini prescritti le armi o le munizioni da lui detenute, è punito con l'arresto non inferiore a tre mesi o con l'ammenda non inferiore a lire mille. — _art. 698 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -41,12 +41,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 252860 – 01) e che, più in generale,rientrano nelnovero delle armi bianche proprie, la cui importazione senza licenza integra ilreato di cui all'art.695 cod. pen., le Katane giapponesi, le spade, i pugnali, lescimitarre e le tesserine rettangolari taglienti e appuntite destinate all'offesa(Sez. — _Corte di Cassazione — penale, sez. 7, n. 30234/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., la Corte ha poi respinto la lettura difensiva formulata in via gradata volta a ravvisare nella condotta addebitata al ricorrente i connotati di una delle meno gravi fattispecie contravvenzionali di cui agli artt. 695 e 697 cod. pen. Ha, ancora, ritenuto congrua al disvalore del fatto la pena, immune da censure il diniego delle attenuanti generiche, ed immeritevole di accoglimento la richiesta di sostituzione della pena con una delle misure di cui agli artt. — _Corte di Cassazione — penale, sez. 1, n. 16450/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 895 del 1967 per la fabbricazione sempre delle stesse armi da sparo e per il reato di cui all'art. 695 cod. pen. per la fabbricazione di alcune armi bianche o da taglio; D) per il reato di cui all'art. — _Corte di Cassazione — penale, sez. 1, n. 12477/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Ritenuto che nel corso di un procedimento penale per il reato di cui all'art. 695 del codice penale, i difensori dell'imputato dichiaravano, nell'udienza del 18 giugno 1997, di aderire all'astensione collettiva dall'attività giudiziaria proclamata a livello nazionale; che, nel qualificarla legittima per l'osservanza di forme e procedure, il pretore di Verbania, dovendo rinviare necessariamente il dibattimento, ha sollevato, in riferimento agli a — _Corte costituzionale, n. 106/1998_ (passaggio letto nel testo integrale della pronuncia)
-- Non è superfluo premettere - al fine di delibare le doglianze del ricorrente - che agli effetti dell'art. 696 cod. pen. devono intendersi per armi, a norma del successivo art. — _Corte di Cassazione — penale, sez. 1, n. 8991/2023_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) e 5) (art. 697 cod. pen.). — _Corte di Cassazione — penale, sez. 6, n. 40555/2026_ (passaggio letto nel testo integrale della pronuncia)
+- che l'irragionevolezza del trattamento sanzionatorio censurato emergerebbe anche dalla circostanza che la detenzione di munizioni denunciate, da parte del collezionista di armi, risulta punita più gravemente sia rispetto alla detenzione di munizioni non denunciate da parte di qualsiasi altro soggetto, configurata come semplice contravvenzione dall'art. 697 cod. pen. (e ciò — in base al «diritto vivente» — anche qualora si tratti di munizioni relative ad arma clandestina); sia — e addirittura — rispetto alla detenzione di munizioni per armi da guerra, allorché ricorra l'ipotesi attenuata di cui all'art. — _Corte costituzionale, n. 158/2004_ (passaggio letto nel testo integrale della pronuncia)
+- Si è, invero, statuito - in relazione all'ordine, legalmente dato, di consegnare nei termini prescritti armi bianche, sanzionato dall'art. 698 cod. pen.: ma si tratta, evidentemente, di principio applicabile alle armi comuni da sparo ed al reato di cui all'art. — _Corte di Cassazione — penale, sez. 1, n. 29537/2024_ (passaggio letto nel testo integrale della pronuncia)
+- icorso avverso la sentenza in epigrafe della Corte di appello diNapoli – Sezione minorenni, che ha confermato la sentenza di condannapronunciata dal Tribunale per i minorenni di Napoli nei confronti diXXXXXXXXXXXXXXXXX in relazione al reato di cui all’art. 699 cod. pen.,commesso il 23 marzo 2021;rilevato che l’impugnazione si fonda sulla generica deduzione dell’omessavalutazione della ricorrenza di cause di non punibilità ai sensi dell’art. — _Corte di Cassazione — penale, sez. 7, n. 32998/2026_ (passaggio letto nel testo integrale della pronuncia)
+- per mancata riqualificazione del fatto, in viasubordinata, nella contravvenzione di cui all’art. 699 cod. pen.2.7. — _Corte di Cassazione — penale, sez. 1, n. 30796/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il porto e la detenzione delle armi non costituirebbero, infatti, un diritto soggettivo, ma rappresenterebbero una eccezione al generale divieto di detenere e portare armi, sancito dall'art. 699 cod. pen. e dall'art. — _Corte costituzionale, n. 208/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 30234/2026, Corte di Cassazione — penale, sez. 1, n. 16450/2026, Corte costituzionale, n. 106/1998, Corte di Cassazione — penale, sez. 1, n. 8991/2023, Corte di Cassazione — penale, sez. 6, n. 40555/2026, Corte costituzionale, n. 68/1997.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 109/2019.
 
 ## Fonti con versione
@@ -71,12 +72,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 7, n. 30234/2026 (testo integrale) — versione `2e4727dc366ea815` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026730234O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 16450/2026 (testo integrale) — versione `67e596f2a287572e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026116450S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 12477/2024 (testo integrale) — versione `a8a17d327dd273ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024112477S&rows=1&wt=json
-- Corte costituzionale, n. 106/1998 (testo integrale) — versione `cc1:14ce8990bec2` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/106
-- Corte di Cassazione — penale, sez. 1, n. 8991/2023 (testo integrale) — versione `7ed97d38b21a7825` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023108991S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40555/2026 (testo integrale) — versione `9adea8fa5400e260` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640555S&rows=1&wt=json
+- Corte costituzionale, n. 158/2004 (testo integrale) — versione `cc1:502ed44207ae` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/158
+- Corte di Cassazione — penale, sez. 1, n. 29537/2024 (testo integrale) — versione `e4a467f08b2f3183` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024129537S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 7, n. 32998/2026 (testo integrale) — versione `c0bef93c09a44b42` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026732998O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 30796/2026 (testo integrale) — versione `4cca796704fb56ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026130796S&rows=1&wt=json
+- Corte costituzionale, n. 208/2023 (testo integrale) — versione `cc1:81bc144a7cc4` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/208
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|158/2004, pronuncia:Corte di Cassazione — penale|29537/2024, pronuncia:Corte di Cassazione — penale|30796/2026, pronuncia:Corte di Cassazione — penale|32998/2026, pronuncia:Corte costituzionale|106/1998, pronuncia:Corte di Cassazione — penale|30234/2026, pronuncia:Corte di Cassazione — penale|40555/2026, pronuncia:Corte di Cassazione — penale|8991/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|208/2023, pronuncia:Corte di Cassazione — penale|16450/2026

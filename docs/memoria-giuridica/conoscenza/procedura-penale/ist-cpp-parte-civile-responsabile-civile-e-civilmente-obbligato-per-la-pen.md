@@ -1,6 +1,6 @@
 # Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
 
-- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.p.p., art. 75 c.p.p., art. 76 c.p.p., art. 77 c.p.p..
@@ -32,7 +32,7 @@
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno ovvero dai suoi successori universali, nei confronti dell'imputato e del responsabile civile. — _art. 74 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione civile proposta davanti al giudice civile può essere trasferita nel processo penale fino a quando in sede civile non sia stata pronunciata sentenza di merito anche non passata in giudicato. — _art. 75 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione civile prosegue in sede civile se non è trasferita nel processo penale o è stata iniziata quando non è più ammessa la costituzione di parte civile. — _art. 75 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se l'azione è proposta in sede civile nei confronti dell'imputato dopo la costituzione di parte civile nel processo penale o dopo la sentenza penale di primo grado, il processo civile è sospeso fino alla pronuncia della sentenza penale non più soggetta a impugnazione, salve le eccezioni previste dalla legge. 79. — _art. 75 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'azione è proposta in sede civile nei confronti dell'imputato dopo la costituzione di parte civile nel processo penale o dopo la sentenza penale di primo grado, il processo civile è sospeso fino alla pronuncia della sentenza penale non più soggetta a impugnazione, salve le eccezioni previste dalla legge. — _art. 75 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione civile nel processo penale è esercitata, anche a mezzo di procuratore speciale, mediante la costituzione di parte civile. — _art. 76 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -48,12 +48,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3, c.p.c., la violazione e falsa applicazione degli artt. 74 e 75, comma3, c.p.p.; 295 c.p.c.; 2697 c.c.Si censura l'ordinanza impugnata nella parte in cui ha ritenuto in-tegrati i presupposti della sospensione prevista dall'art. — _Corte di Cassazione — civile, sez. 1, n. 29361/2026_ (passaggio letto nel testo integrale della pronuncia)
 - È infondato anche il secondo motivo, relativo al dedotto difetto digiurisdizione sulle statuizioni civili.Una volta ritenuta la giurisdizione penale del giudice italiano, la domandarisarcitoria proposta dalla parte civile trova titolo nell’art. 74 cod. proc. pen., checonsente al soggetto al quale il reato ha recato danno di esercitare nel processopenale l’azione civile per le restituzioni e il risarcimento del danno di cui all’art. — _Corte di Cassazione — penale, sez. 5, n. 36695/2026_ (passaggio letto nel testo integrale della pronuncia)
 - fall.titolato «Disposizioni di procedura» - eccezionale, in quanto in deroga alla generaledisciplina prevista dall’art. 74 cod. proc. pen., della stessa deve esser data unainterpretazione non estensiva, cosicché i relativi limiti alla costituzione riguardanooggettivamente i delitti ivi indicati – comprensivi della bancarotta preferenziale(cfr. — _Corte di Cassazione — penale, sez. 5, n. 35590/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 90 del codice di procedura penale, e il soggetto al quale il reato ha recato danno, contemplato dall'art. 74 cod. proc. pen. ai fini della legittimazione all'azione civile, non sono immancabilmente coincidenti. — _Corte costituzionale, n. 249/2020_ (passaggio letto nel testo integrale della pronuncia)
 - 117, secondo comma, lettera l), Cost., contrastando, in particolare, con l'art. 74 del codice di procedura penale che stabilisce per il titolare dell'azione civile non già un obbligo, ma la mera facoltà di costituirsi parte civile nel processo penale. — _Corte costituzionale, n. 41/2019_ (passaggio letto nel testo integrale della pronuncia)
 - 111, secondo comma, Cost.), stante l'irragionevole discriminazione operata nei confronti del danneggiato dal reato – al quale pure è concesso di esercitare l'azione civile nel processo penale (artt. 74 cod. proc. pen. e 185 cod. — _Corte costituzionale, n. 302/2008_ (passaggio letto nel testo integrale della pronuncia)
+- 1192/2025, con laquale è stata disposta, ai sensi dell'art. 75, terzo comma, c.p.p., lasospensione del processo civile sino alla definizione, con sentenza pas-sata in giudicato, del procedimento penale n. — _Corte di Cassazione — civile, sez. 1, n. 29361/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +61,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 75 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 354/1996); il testo va letto con le pronunce della Corte.
+- art. 83 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 112/1998); il testo va letto con le pronunce della Corte.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 3, n. 28870/2026, Corte di Cassazione — penale, sez. 5, n. 20677/2026, Corte di Cassazione — penale, sez. 3, n. 17088/2026, Corte costituzionale, n. 371/2006.
 
 ## Fonti con versione
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
@@ -80,12 +83,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 88 c.p.p. (Effetti dell'ammissione o dell'esclusione della parte civile o del responsabile civile) — testo vigente, aggiornamento archivio n.d., versione `21513d614ca0eac3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art88
 - art. 89 c.p.p. (Citazione del civilmente obbligato per la pena pecuniaria) — testo vigente, aggiornamento archivio n.d., versione `be8b1650e16603fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art89
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
-- Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 36695/2026 (testo integrale) — versione `ab90c965fc27ac37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536695S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 35590/2026 (testo integrale) — versione `8fc2130e925a31af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026535590S&rows=1&wt=json
 - Corte costituzionale, n. 249/2020 (testo integrale) — versione `cc1:72234554c206` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/249
 - Corte costituzionale, n. 41/2019 (testo integrale) — versione `cc1:1c94e063929d` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/41
 - Corte costituzionale, n. 302/2008 (testo integrale) — versione `cc1:94b561f51be5` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/302
+- Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29446/2026, pronuncia:Corte di Cassazione — civile|29361/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29361/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

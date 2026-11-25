@@ -1,6 +1,6 @@
 # Omologazione del concordato preventivo
 
-- ID: `ist-ccii-omologazione-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-omologazione-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 d.lgs. 14/2019 (CCII), art. 113 d.lgs. 14/2019 (CCII), art. 114 d.lgs. 14/2019 (CCII), art. 114-bis d.lgs. 14/2019 (CCII).

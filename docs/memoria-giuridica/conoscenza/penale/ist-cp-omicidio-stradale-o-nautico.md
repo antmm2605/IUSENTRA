@@ -1,7 +1,7 @@
 # Omicidio stradale o nautico
 
-- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 589-bis c.p..
 
@@ -41,12 +41,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 18178/25), a sostegno della diversa tesi difensiva, è inconferente, riferendosi alla fattispecie di cui all'art. 589 bis cod. pen e non alla guida in stato di ebbrezza. — _Corte di Cassazione — penale, sez. 7, n. 40267/2026_ (passaggio letto nel testo integrale della pronuncia)
 - a Marco Centonze la pena di un anno di reclusione, previo riconoscimentodelle attenuanti generiche, con il beneficio della sospensione condizionale, in ordine aldelitto di omicidio stradale di cui all’art. 589 bis cod. pen., per avere cagionato per colpala morte del conducente di un ciclomotore che procedeva sulla corsia opposta. — _Corte di Cassazione — penale, sez. 4, n. 40004/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte di appello di Bologna, con la sentenza indicata in epigrafe, haconfermato la pronuncia emessa dal Tribunale di Parma che, all’esito di giudizioabbreviato, ha dichiarato Varzari Iurie responsabile del delitto di cui all’art. 589-bis cod. pen., riconoscendo l’attenuante prevista dal comma 7 del medesimoarticolo e applicando la diminuzione di pena connessa al rito. — _Corte di Cassazione — penale, sez. 4, n. 39526/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 444 del codice di procedura penale, presentata da imputato del delitto di cui all'art. 589-bis cod. pen. (Omicidio stradale), richiesta - in relazione alla quale il Pubblico ministero del medesimo Tribunale etneo ha espresso il suo assenso - comportante l'applicazione della pena di anni uno, mesi due e giorni sei di reclusione, subordinata al riconoscimento del beneficio della sospensione condizionale. — _Corte costituzionale, n. 32/2026_ (passaggio letto nel testo integrale della pronuncia)
 - È stata infatti abbandonata la fattispecie del reato circostanziato, nel cui ambito avevano continuato a muoversi altri precedenti interventi di aggravamento dei trattamenti sanzionatori, e sono stati introdotti due nuovi reati speciali: l'omicidio stradale di cui all'art. 589-bis cod. pen. e, per quanto qui specificamente interessa, le lesioni personali stradali gravi e gravissime, di cui all'art. — _Corte costituzionale, n. 195/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 168-bis, primo comma, del codice penale, nella parte in cui non consente l'astratta l'ammissibilità della sospensione del procedimento con messa alla prova dell'imputato in ipotesi di omicidio stradale, allorché non ricorra alcuna aggravante e si ravvisi l'attenuante ad effetto speciale del concorso di cause di cui all'art. 589-bis, settimo comma, cod. pen. 2.- In punto di fatto, il rimettente espone che S.M.N. — _Corte costituzionale, n. 146/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -54,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40267/2026, Corte di Cassazione — penale, sez. 4, n. 39526/2026, Corte costituzionale, n. 146/2023.
 
 ## Fonti con versione
 - art. 589-bis c.p. (Omicidio stradale o nautico) — testo vigente, aggiornamento archivio n.d., versione `464c54879f1bcfab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art589bis
@@ -62,12 +60,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 7, n. 40267/2026 (testo integrale) — versione `b1435866bd3f2db4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740267O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 40004/2026 (testo integrale) — versione `2d7b84cd30f831de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440004S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 39526/2026 (testo integrale) — versione `079e5c8c493dee58` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439526S&rows=1&wt=json
 - Corte costituzionale, n. 32/2026 (testo integrale) — versione `cc1:93e12d88fbc1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/32
 - Corte costituzionale, n. 195/2023 (testo integrale) — versione `cc1:ca9ab32e64ea` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/195
-- Corte costituzionale, n. 146/2023 (testo integrale) — versione `cc1:b067b20ddcf9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/146
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte di Cassazione — penale|39526/2026, pronuncia:Corte di Cassazione — penale|40267/2026

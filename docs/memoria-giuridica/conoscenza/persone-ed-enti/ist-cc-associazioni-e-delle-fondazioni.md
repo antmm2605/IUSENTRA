@@ -1,7 +1,7 @@
 # Associazioni e delle fondazioni
 
-- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 14 c.c., art. 15 c.c., art. 16 c.c., art. 18 c.c..
 
@@ -45,11 +45,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- delN utmuetrtoo di raccolta generale 19690/2026residuale la possibilità del compenso del lavoro straordinario,D ata pubblicazione 13/06/2026limitata alle sole ipotesi in cui il superamento sia resonecessario da fattori eccezionali e, comunque, condizionataalla previa autorizzazione dell'ente datore (si v., Cass., n.7348 del 2017).Si ricorda che l'art. 14 c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 19690/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si denuncia la violazione dell’art. 15 c.c.n.l.cit., anche in relazione agli art. — _Corte di Cassazione — civile, sez. L, n. 21657/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’odierno ricorrente, dipendente del CREA, premettendo diaver partecipato alle procedure di selezione interna indettedall’ente datore di lavoro nel 2009, ai sensi dell’art. 15 del c.c.n.l. — _Corte di Cassazione — civile, sez. L, n. 21658/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sotto questo profilo, è stato pure escluso che il ritardonell’approvazione delle tabelle di equiparazione possa fondare la tutelarisarcitoria, considerato che, in ogni caso, la progressione economica, lungidall’essere automatica, è piuttosto correlata al diverso grado di abilitàprofessionale progressivamente acquisito dal dipendente (art.18 c.c.n.l.) esottoposta, quindi, a precise valutazioni dell’Ente.3. — _Corte di Cassazione — civile, sez. L, n. 21475/2026_ (passaggio letto nel testo integrale della pronuncia)
-- “preleggi”), degli artt. 18, 1710, 1176, comma 2, e 2946c.c. nonchè dell’art. — _Corte di Cassazione — civile, sez. 1, n. 9372/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Nel 2019 il commissario liquidatore aveva esercitato un'azione di responsabilità nei confronti del richiamato amministratore, ai sensi dell'art. 18 cod. civ., contestando condotte distrattive poste in essere tra il 1° gennaio 2004 e il 19 novembre 2014. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -58,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 19690/2026, Corte di Cassazione — civile, sez. L, n. 21657/2026, Corte di Cassazione — civile, sez. L, n. 21658/2026, Corte di Cassazione — civile, sez. L, n. 21475/2026, Corte di Cassazione — civile, sez. 1, n. 9372/2026, Corte di Cassazione — civile, sez. 3, n. 24181/2026.
 
 ## Fonti con versione
 - art. 14 c.c. (Atto costitutivo) — testo vigente, aggiornamento archivio n.d., versione `4ca57e70172d6c3a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art14
@@ -79,12 +75,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 31 c.c. (Devoluzione dei beni) — testo vigente, aggiornamento archivio n.d., versione `fd0ed957a80aef08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art31
 - art. 32 c.c. (Devoluzione dei beni con destinazione particolare) — testo vigente, aggiornamento archivio n.d., versione `6790c8fc887e24ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art32
 - art. 35 c.c. (Disposizione penale) — testo vigente, aggiornamento archivio n.d., versione `4991cc257dcaa8c8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art35
-- Corte di Cassazione — civile, sez. L, n. 19690/2026 (testo integrale) — versione `5159453819cb5e17` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L19690O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21657/2026 (testo integrale) — versione `22e1242042322dd4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21657O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21658/2026 (testo integrale) — versione `6dc257130c08415c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21658O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21475/2026 (testo integrale) — versione `aeb8038ca91f141d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21475O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 9372/2026 (testo integrale) — versione `3d1d3eb16ca18de5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026109372I&rows=1&wt=json
 - Corte costituzionale, n. 86/2025 (testo integrale) — versione `cc1:0a2114f049a6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/86
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19690/2026, pronuncia:Corte di Cassazione — civile|21475/2026, pronuncia:Corte di Cassazione — civile|21657/2026, pronuncia:Corte di Cassazione — civile|21658/2026, pronuncia:Corte di Cassazione — civile|9372/2026

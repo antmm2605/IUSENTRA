@@ -1,6 +1,6 @@
 # Remissione
 
-- ID: `ist-cc-remissione` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-remissione` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1236 c.c., art. 1237 c.c., art. 1238 c.c., art. 1239 c.c..
@@ -47,8 +47,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - mente di individuare,in armonia con la caratteristica indivisibilità dell'obbligazionecontributiva, lo strumento giuridico che consenta al prestatoreiscritto alla Gestione separata di rinunciare all'effetto liberatoriodell'accollo ex lege di quella parte del contributo in capo alcommittente che sia rimasto inadempiente, strumento darinvenirsi nell’art. 1236 c.c., nella parte in cui attribuisce alladichiarazione del debitore di non voler profittare dellaremissione del debito, l'effetto di impedire l'estinzionedell'obbligazione, ove sia comunicata al creditore in un congruoNum ero registro generale 19217/2022 t9e/20r2m6 ine e, nello specifico, nel te — _Corte di Cassazione — civile, sez. L, n. 28315/2026_ (passaggio letto nel testo integrale della pronuncia)
 - mente diindividuare, in armonia con la caratteristica indivisibilitàdell'obbligazione contributiva, lo strumento giuridico checonsenta al prestatore iscritto alla Gestione separata dirinunciare all'effetto liberatorio dell'accollo ex lege di quellaparte del contributo in capo al committente che sia rimastoinadempiente, strumento da rinvenirsi nell’art. 1236 c.c., nellaparte in cui attribuisce alla dichiarazione del debitore di nonvoler profittare della remissione del debito, l'effetto diimpedire l'estinzione dell'obbligazione, ove sia comunicata alcreditore in un congruo termine e, nello specifico, nel terminedi prescrizione dei contributi. — _Corte di Cassazione — civile, sez. L, n. 28325/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 23, limitatamente - si ripete - ai mesi del 1978 ai quali è limitato il giudizio di merito, è da osservare che il sacrificio dei lavoratori dà luogo ad una sorta di (parziale) rimessione forzata del debito (tacitamente, ma sicuramente accettata dai datori di lavoro; art. 1236 c.c.) e non alla vicenda della datio in solutum, che costituisce la normale fattispecie del testo costituzionale in esame, ma la Corte - a parte la natura formalistica della qualificazione in merito alla quale potrebbesi obiettare che il bene rimesso rimane nel patrimonio del debitore e non va ad impinguare la cassa del creditore - non può non farsi ca — _Corte costituzionale, n. 141/1980_ (passaggio letto nel testo integrale della pronuncia)
-- 3 la violazione e/o falsaapplicazione di norme di diritto in relazione agli artt. 1237, 2728 c.c. e 45R.D. — _Corte di Cassazione — civile, sez. 3, n. 13538/2026_ (passaggio letto nel testo integrale della pronuncia)
 - si è affermato che «Il possesso da parte del debitore del titolo originale del credito costituisce fonte di una presunzione legale juris tantumdi pagamento, superabile con la prova contraria di cui deve onerarsi il creditore che sia interessato a dimostrare che il pagamento non è avvenuto e che il possesso del titolo è dovuto ad altra causa»; - l’art. 1237, comma 1, cod. civ. individua un criterio di valutazione legale tipica del comportamento del creditore consistito nella volontaria restituzione del titolo originale dell’obbligazione, nel senso che la restituzione volontaria costituisce prova della liberazione dall’obbligazione; - nel caso di specie, entrambe le parti hanno dedotto che la restituzione del titolo da p — _Corte di Cassazione — civile, sez. 2, n. 28763/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Violazione e falsa applicazione dell’art. 1237 c.c., per non avere il giudice dell’appello considerato che la restituzione volontaria del titolo originale del credito da parte del creditore costituisce prova della liberazione del debitore”. — _Corte di Cassazione — civile, sez. 3, n. 23636/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 13538/2026, Corte di Cassazione — civile, sez. 3, n. 34064/2025, Corte di Cassazione — civile, sez. 2, n. 11040/2022.
 
 ## Fonti con versione
 - art. 1236 c.c. (Dichiarazione di remissione del debito) — testo vigente, aggiornamento archivio n.d., versione `fbbcc85700dad23d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1236
@@ -75,8 +76,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. L, n. 28315/2026 (testo integrale) — versione `79484adcb0c92bf0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28315O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 28325/2026 (testo integrale) — versione `9e485853a0637c5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28325O&rows=1&wt=json
 - Corte costituzionale, n. 141/1980 (testo integrale) — versione `cc1:6aac26049d7d` — https://www.cortecostituzionale.it/scheda-pronuncia/1980/141
-- Corte di Cassazione — civile, sez. 3, n. 13538/2026 (testo integrale) — versione `64f09369d021d761` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313538O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28763/2025 (testo integrale) — versione `89d40a482b46333a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025228763O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 23636/2025 (testo integrale) — versione `23ce8b848c79d50f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025323636O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23636/2025, pronuncia:Corte di Cassazione — civile|13538/2026

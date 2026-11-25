@@ -1,6 +1,6 @@
 # Giurisdizione e della competenza in generale
 
-- ID: `ist-cpc-giurisdizione-e-della-competenza-in-generale` · materia: civile ordinario · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpc-giurisdizione-e-della-competenza-in-generale` · materia: civile ordinario · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p.c., art. 5 c.p.c., art. 6 c.p.c..
@@ -13,7 +13,7 @@
 
 ## Presupposti
 - (Giurisdizione dei giudici ordinari) La giurisdizione civile, salvo speciali disposizioni di legge, è esercitata dai giudici ordinari secondo le norme del presente codice. — _art. 1 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La giurisdizione e la competenza si determinano con riguardo alla legge vigente e allo stato di fatto esistente al momento della proposizione della domanda, e non hanno rilevanza rispetto ad esse i successivi mutamenti della legge o dello stato medesimo. 72. — _art. 5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La giurisdizione e la competenza si determinano con riguardo alla legge vigente e allo stato di fatto esistente al momento della proposizione della domanda, e non hanno rilevanza rispetto ad esse i successivi mutamenti della legge o dello stato medesimo. — _art. 5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La competenza non può essere derogata per accordo delle parti, salvo che nei casi stabiliti dalla legge. — _art. 6 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,3 +56,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Possesso e fabbricazione di documenti di identificazione falsi
 
-- ID: `ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 497-bis c.p..
 
@@ -38,9 +38,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., ritenuti in continuazione tra loro, nonché la condanna diMario Manco per un diverso reato di cui al citato art. 497-bis, comma 2, cod.pen., ascritto come commesso il 22 luglio 2020.2. — _Corte di Cassazione — penale, sez. 4, n. 40632/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., nella parte in cui, con riferimento al delitto di cui all'art. 497-bis cod. pen., prevede il divieto di prevalenza delle circostanze attenuanti generiche sulla recidiva di cui all'art. — _Corte di Cassazione — penale, sez. 4, n. 37994/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per il reato di cui all'art. 497-bis del codice penale, sulla richiesta di applicazione della pena a norma dell'art. — _Corte costituzionale, n. 243/2022_ (passaggio letto nel testo integrale della pronuncia)
 - immigrazione, aggravato ai sensi del comma 3, lettera d), del medesimo articolo, in concorso con il delitto di possesso di documenti di identificazione falsi di cui all'art. 497-bis del codice penale, aggravato dalla finalità di eseguire il primo delitto ai sensi dell'art. — _Corte costituzionale, n. 63/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
@@ -49,6 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40632/2026, Corte di Cassazione — penale, sez. 4, n. 37994/2026, Corte costituzionale, n. 243/2022.
 
 ## Fonti con versione
 - art. 497-bis c.p. (Possesso e fabbricazione di documenti di identificazione falsi) — testo vigente, aggiornamento archivio n.d., versione `3526805720eef7cb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art497bis
@@ -57,10 +55,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- Corte di Cassazione — penale, sez. 4, n. 40632/2026 (testo integrale) — versione `29d0addd651c4a80` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440632S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 37994/2026 (testo integrale) — versione `f9c71464e6f4b0e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026437994S&rows=1&wt=json
-- Corte costituzionale, n. 243/2022 (testo integrale) — versione `cc1:ce5f2f1abb24` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/243
 - Corte costituzionale, n. 63/2022 (testo integrale) — versione `cc1:31a4c1a0ba8c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/63
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|37994/2026, pronuncia:Corte di Cassazione — penale|40632/2026

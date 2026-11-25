@@ -1,7 +1,7 @@
 # Ambito di applicazione e definizioni
 
-- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 14/2019 (CCII), art. 2 d.lgs. 14/2019 (CCII).
 
@@ -38,25 +38,29 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 8 del 2005, chiarita mediante interpretazione autentica dall'art. 1 della legge reg. Calabria n. 14 del 2019, era quella di evitare qualunque riferimento di durata per sottolineare la natura fiduciaria del rapporto, che, ribadisce in conclusione la resistente, di per sé esclude ogni finalità di stabilizzazione del medesimo. — _Corte costituzionale, n. 133/2020_ (passaggio letto nel testo integrale della pronuncia)
+- 14), in antitesi alla tradizionale regola della sottrazione degli enti pubblici da tali procedure, ribadita da ultimo dall'art. 1 del decreto legislativo 12 gennaio 2019, n. 14 (Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 103/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 80»; più di recente, art. 2 del decreto legislativo 12 gennaio 2019, n. 14, recante «Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 118/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
+- 147 del 2020 reca “ Disposizioni integrative e correttive a norma dell’articolo 1, comma 1, della legge 8 marzo 2019, n. 20, al decreto legislativo 12 gennaio 2019, n. 14, recante codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 
 ## Fonti con versione
 - art. 1 d.lgs. 14/2019 (CCII) (Ambito di applicazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `0652273f12600b7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art1
 - art. 2 d.lgs. 14/2019 (CCII) (Definizioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `1c041d9c1374d710` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art2
 - art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
 - art. 27 d.lgs. 14/2019 (CCII) (Competenza per materia e per territorio) — testo vigente, aggiornamento archivio 21/11/2026, versione `2cc4915df54469a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art27
-- Corte costituzionale, n. 133/2020 (testo integrale) — versione `cc1:885d0dcf2389` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/133
+- Corte costituzionale, n. 103/2026 (testo integrale) — versione `cc1:880707e767eb` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/103
+- Corte costituzionale, n. 118/2025 (testo integrale) — versione `cc1:b5f02a395f83` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/118
+- Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|133/2020
+- r3 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 5/2026, pronuncia:Corte costituzionale|103/2026, pronuncia:Corte costituzionale|118/2025, pronuncia:Corte costituzionale|133/2020

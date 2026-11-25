@@ -1,7 +1,7 @@
 # Estinzione del processo (sospensione e dell'estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
 
@@ -18,7 +18,7 @@
 - Con l'ordinanza che pronuncia l'estinzione è disposta sempre la cancellazione della trascrizione del pignoramento. — _art. 632 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- La disposizione di cui al presente articolo non si applica quando la pubblicità sul portale non è stata effettuata perché i sistemi informatici del dominio giustizia non sono funzionanti, a condizione che tale circostanza sia attestata a norma dell'articolo 161-quater delle disposizioni per l'attuazione del presente codice . 148. — _art. 631-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La disposizione di cui al presente articolo non si applica quando la pubblicità sul portale non è stata effettuata perché i sistemi informatici del dominio giustizia non sono funzionanti, a condizione che tale circostanza sia attestata a norma dell'articolo 161-quater delle disposizioni per l'attuazione del presente codice . — _art. 631-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - I termini stabiliti dalla legge sono ordinatori, tranne che la legge stessa li dichiari espressamente perentori. — _art. 152 c.p.c._ (frase esatta del testo vigente; norma generale della materia, non specifica dell'istituto)
@@ -43,9 +43,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Non fondato è il primo motivo.Va riaffermato il principio generale secondo cui, nel processoesecutivo, le parti hanno la piena disponibilità dell’an della procedura— potendo ad essa rinunciare o desistere ai sensi dell’art. 629 c.p.c. —, ma non dispongono del quomodo, ossia delle forme, dei ritmi e dellescansioni temporali del processo, la cui direzione è riservata in viaesclusiva al potere ordinatorio e di governo del giudice dell’esecuzione(artt. — _Corte di Cassazione — civile, sez. 3, n. 27675/2026_ (passaggio letto nel testo integrale della pronuncia)
 - civ., ove si versi in ipotesi diestinzione tipica, cioè espressamente preveduta dal legislatore, pur sottodenominazioni non sempre omogenee (estinzione per rinuncia ai sensidell’art. 629 cod. proc. civ.; per inattività delle parti ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 17397/2026_ (passaggio letto nel testo integrale della pronuncia)
 - in relazioneagli artt. 629 e 630 cod. proc. civ. per avere, il giudice di secondogrado, ritenuto che il provvedimento di estinzione del giudicedell’esecuzione del Tribunale di Savona sia stato emesso ai sensidell’art. — _Corte di Cassazione — civile, sez. 3, n. 9319/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 629 cod. proc. civ., in relazione agli artt. — _Corte costituzionale, n. 195/1981_ (passaggio letto nel testo integrale della pronuncia)
 - 2294/2023, rigettò l’opposizione inpunto di legittimazione della procedente e la dichiarò inammissibilequanto alla reiezione dell’istanza di estinzione, reputato da esperire ilrimedio di cui all’art. 630 c.p.c., ponendo le spese di liteintegralmente a carico dell’opponente.3. — _Corte di Cassazione — civile, sez. 3, n. 28681/2026_ (passaggio letto nel testo integrale della pronuncia)
 - della Corte d’appello di Napoli, che avevarigettato l’appello proposto contro la sentenza del Tribunale di SantaMaria Capua Vetere resa sul reclamo ex art. 630 c.p.c. concernentel’estinzione della procedura esecutiva R.G.E. — _Corte di Cassazione — civile, sez. 3, n. 28021/2026_ (passaggio letto nel testo integrale della pronuncia)
+- (e, dunque, come sospensione giudiziale);— Augusto Garrè proponeva reclamo avverso il provvedimentoex art. 630 c.p.c. dinanzi al Tribunale di Lucca, reiterando la tesidell’applicabilità dell’art. — _Corte di Cassazione — civile, sez. 3, n. 27675/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -53,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 195/1981, Corte costituzionale, n. 45/2023, Corte costituzionale, n. 55/2007, Corte di Cassazione — civile, sez. 2, n. 27406/2025, Corte di Cassazione — civile, sez. 3, n. 24264/2026.
 
 ## Fonti con versione
 - art. 629 c.p.c. (Rinuncia) — testo vigente, aggiornamento archivio n.d., versione `aec6c7069e55d954` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art629
@@ -65,9 +66,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 3, n. 27675/2026 (testo integrale) — versione `b0c2d1b20cb2c25b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327675S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 17397/2026 (testo integrale) — versione `9d712c518254e403` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317397O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 9319/2026 (testo integrale) — versione `8c24cb6005ce3f31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309319O&rows=1&wt=json
-- Corte costituzionale, n. 195/1981 (testo integrale) — versione `cc1:53026c783660` — https://www.cortecostituzionale.it/scheda-pronuncia/1981/195
 - Corte di Cassazione — civile, sez. 3, n. 28681/2026 (testo integrale) — versione `85b15a40864e60cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328681O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28021/2026 (testo integrale) — versione `1a0055631170477d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328021O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|195/1981
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Revocazione delle disposizioni testamentarie
 
-- ID: `ist-cc-revocazione-delle-disposizioni-testamentarie` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-revocazione-delle-disposizioni-testamentarie` · materia: successioni · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 679 c.c., art. 680 c.c., art. 681 c.c., art. 682 c.c..
@@ -49,7 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - atto, i poteridel rappresentante.Secondo questa impostazione, la volontà abdicativa delrappresentato potrebbe mutare, attraverso contegni concludenti,da portare a conoscenza dei terzi per essere efficaci, riattivandocosì la fiducia interrotta.Tanto in analogia con la previsione sulla revocazione dellarevocazione delle disposizioni testamentarie ex art. 681 c.c., chedetermina la reviviscenza delle disposizioni testamentarierevocate.Per contro, in termini normativi, non esiste una proceduraspecifica di “revoca della revoca” per ripristinare automaticamenteuna procura precedentemente revocata, ove la revoca abbiaprodotto effetti.Né è predicabile, all’esito, un’elaborazione sistematicafavorevole all’ammissib — _Corte di Cassazione — civile, sez. 2, n. 16397/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Ulteriore argomento a conforto della tesi della inefficacia del testamento del 19 aprile 2019 - conseguente alla pubblicazione di un successivo testamento revocatorio - a far data dall’apertura della successione, si rinviene nella disciplina successoria all’art. 681 c.c. che regola gli effetti della revocazione del testamento olografo, contenente a sua volta una revocazione: la revocazione della revoca del testamento produce, difatti, la rimozione della revoca con efficacia retroattiva ed automatica (v. — _Corte di Cassazione — civile, sez. 5, n. 14063/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 680 c.c.),cioè manifestata con apposita dichiarazione del testatore, deve concretarsiin uno degli atti incompatibili con una precedente disposizionetestamentaria, che la legge indica nel testamento posteriore (art. 682 c.c.),nella distruzione del testamento olografo (art. — _Corte di Cassazione — civile, sez. 2, n. 18007/2026_ (passaggio letto nel testo integrale della pronuncia)
-- itario, sia con un trattamento diseguale dei chiamati allasuccessione, e che non sussistevano elementi per sostenere che la de cuiusavesse voluto favorire Bruno Mentasti Granelli. Il quarto motivo denuncia la violazione dell’art. 682 c.c., lamentando che laCorte di merito abbia affermato che la conservazione della clausola eraincompatibile con il successivo testamento, essendo, invece, la previsionecoerente con tutte le disposizioni di ultima volontà della de cuius.Mancherebbe il presupposto per configurare una revoca tacita dell’interotestamento del 2005, poiché quello redatto nel — _Corte di Cassazione — civile, sez. 2, n. 16916/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 11, che non contenevadisposizioni incompatibili ex art. 682 cod. civ., è concreta, logica epienamente comprensibile; infatti, l’affermazione in sé esplicita ilconcetto che la Corte d’appello ha proceduto alla disamina delcontenuto dei testamenti, giungendo alla conclusione che ha esposto.Posto che il vizio di motivazione, per essere rilevante in sede dilegittimità, deve risultare dal testo della sentenza, a prescind — _Corte di Cassazione — civile, sez. 2, n. 15785/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 16916/2026, Corte di Cassazione — civile, sez. 2, n. 15785/2026.
 
 ## Fonti con versione
 - art. 679 c.c. (Revocabilità del testamento) — testo vigente, aggiornamento archivio n.d., versione `ca30c6e280f65e76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art679
@@ -79,7 +80,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte di Cassazione — civile, sez. 5, n. 14063/2025 (testo integrale) — versione `195dd7b4540525eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025514063S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 18007/2026 (testo integrale) — versione `517993e6fd7ae88f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218007S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 16397/2026 (testo integrale) — versione `0bc74bd6ffeca7e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216397S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16916/2026 (testo integrale) — versione `0f9c78b7dbee5657` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216916S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 15785/2026 (testo integrale) — versione `806df0f6936b3999` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215785S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15785/2026, pronuncia:Corte di Cassazione — civile|16916/2026

@@ -1,7 +1,7 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 8 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 11 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.
 
@@ -43,12 +43,10 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- la violazione di legge con riferimento in relazione agli artt.244 e 2964 c.c., 11 primo comma preleggi, art. — _Corte di Cassazione — civile, sez. 1, n. 12245/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Il pubblico ministero avrebbe legittimazione ad agire nell'azione di disconoscimento di paternità, ai sensi dell'art. 244 cod. civ., ma non nell'impugnazione del riconoscimento per difetto di veridicità. — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
-- nuale di decadenza il diritto del genitore di esperire l'azione di impugnazione del riconoscimento di figlio naturale per difetto di veridicità»; che, in particolare, il rimettente ritiene ingiustificata la disparità del trattamento che (prendendo quale tertium comparationis il termine di proposizione dell'azione di disconoscimento di paternità ex art. 244 cod. civ.) sarebbe riservata ai minori in ragione del fatto dell'essere o meno nati in costanza di matrimonio (giacché la situazione del figlio legittimo - il quale, decorso il termine di decadenza sancito da tale ultima disposizione, potrà contare sul persistere del legame e sui diritti economici ed ereditari derivanti dal suo status - diverge dalla situaz — _Corte costituzionale, n. 7/2012_ (passaggio letto nel testo integrale della pronuncia)
-- cata coabitazione dei coniugi nel periodo compreso tra il trecentesimo ed il centottantesimo giorno prima della nascita, per impotenza del marito durante il tempo suddetto e per esistenza di una relazione extraconiugale della moglie - parte convenuta ha eccepito pregiudizialmente l'intervenuta decadenza dall'azione di disconoscimento ai sensi dell'art. 244 cod. civ. atteso che, fino alla pronuncia della sentenza di interdizione, l'attore era pienamente capace di agire giuridicamente. — _Corte costituzionale, n. 322/2011_ (passaggio letto nel testo integrale della pronuncia)
 - rticolare, nell'ordinanza si rileva che, «[s]tante il combinato disposto degli articoli 269, comma 1 e 253 del codice civile, la dichiarazione di filiazione fuori del matrimonio presuppone l'assenza di uno stato di figlio il quale, se presente, andrà previamente rimosso - a seconda dei casi - per mezzo delle azioni di disconoscimento di paternità (art. 243-bis del codice civile), di impugnazione del riconoscimento (articoli 263 e seguenti del codice civile) ovvero di contestazione dello stato di figlio (art. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
 - civ., sostituito dalla semplice previsione dell'art. 243-bis, secondo comma, cod. civ., secondo cui «chi esercita l'azione è ammesso a provare che non sussiste rapporto di filiazione tra il figlio e il presunto padre». — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
+- le la nomina di un curatore nominato dal giudice se non in forza di un intervento legislativo ovvero di una pronunzia additiva della Corte costituzionale; che a favore di tale scelta interpretativa deporrebbe l'inequivoco dato letterale che riporta solo il termine «i suoi eredi» (a differenza di quanto espressamente previsto dall'ultimo comma dell'art. 247 cod. civ., che comprende tra i legittimati passivi anche il curatore nominato dal giudice), né potrebbe ritenersi che la norma dettata in materia di azione di disconoscimento sia connessa, sotto un profilo ermeneutico, a quella in materia di dichiarazione giudiziale della paternità e maternità naturale, che la questione sarebbe non manifestamente infondata — _Corte costituzionale, n. 379/2008_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «disconoscimento_paternita»
@@ -56,6 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- art. 244 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 134/1985); il testo va letto con le pronunce della Corte.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 322/2011, Corte di Cassazione — civile, sez. 1, n. 545/2026, Corte costituzionale, n. 450/2007, Corte costituzionale, n. 319/2007.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 162/2014.
 
 ## Fonti con versione
@@ -66,11 +66,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
 - art. 473-bis.11 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.11 c.p.c. (Competenza per territorio) — testo vigente, aggiornamento archivio 05/03/2026, versione `b135ed38f56a250c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.11
-- Corte di Cassazione — civile, sez. 1, n. 12245/2025 (testo integrale) — versione `cbc59fa481a8e491` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025112245O&rows=1&wt=json
 - Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
-- Corte costituzionale, n. 7/2012 (testo integrale) — versione `cc1:0cf8c3ead48e` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/7
-- Corte costituzionale, n. 322/2011 (testo integrale) — versione `cc1:5ff778503614` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/322
 - Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
+- Corte costituzionale, n. 379/2008 (testo integrale) — versione `cc1:888321ee5b6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/379
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -81,3 +79,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|379/2008, pronuncia:Corte costituzionale|7/2012, pronuncia:Corte di Cassazione — civile|12245/2025
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|322/2011
+- r11 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

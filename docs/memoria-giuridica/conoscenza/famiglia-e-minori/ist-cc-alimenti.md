@@ -1,6 +1,6 @@
 # Alimenti
 
-- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.c., art. 434 c.c., art. 436 c.c., art. 437 c.c..
@@ -46,10 +46,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il richiamo, operato dal Tribunale, all’art.433 cod. civ., è inconferente, atteso che le indispensabili esigenze di vita nonpossono considerarsi limitate ai bisogni alimentari. — _Corte di Cassazione — penale, sez. 2, n. 21682/2026_ (passaggio letto nel testo integrale della pronuncia)
 - degli alimenti ex articolo 438 cod.civ.; - in uno di essi era stata esclusa la possibilità di ottenere la risoluzione in caso di inadempimento degli obblighi del cessionario; - non avrebbe avuto senso alcuno alienare degli immobili al fine di ottenere l'adempimento di un obbligo alimentare che già gravava ex legein capo alla figlia cessionaria ex articolo 433 cod.civ.; -il valore degli immobili dichiarato negli atti era esso stesso conforme ai criteri di cui all'articolo 56, comma 4^, d.lgs.346/90 in materia di imposta sulle donazioni. — _Corte di Cassazione — civile, sez. 5, n. 34934/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 115/02 per violazione dell'art. 433 cod. civ., osservandosi come debba distinguersi tra la nozione giuridica di convivenza e quella di coabitazione: la corretta applicazione dei citati art. — _Corte di Cassazione — penale, sez. 4, n. 46835/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 158 del 2007): e ciò con riferimento non solo alla figura tradizionale del matrimonio (art. 433 cod. civ.), ma oggi anche alle unioni civili e alle convivenze di fatto, che fanno sorgere il dovere di «reciproca assistenza morale e materiale» (art. — _Corte costituzionale, n. 197/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Una norma di principio come quella evocata dal giudice a quo non sarebbe, del resto, presente neppure nell'ordinamento statale, posto che, al contrario, il riferimento al reddito del nucleo familiare e al dovere di solidarietà dei congiunti sarebbe «principio ad esso immanente» (a cominciare dall'art. 433 del codice civile e fino alla disciplina sugli indicatori per la valutazione della situazione economica di coloro che richiedono prestazioni o servizi sociali o assistenziali), secondo un'opzione da considerarsi implicitamente asseverata anche da questa Corte (sentenze n. — _Corte costituzionale, n. 2/2016_ (passaggio letto nel testo integrale della pronuncia)
-- 915 del 1978 condiziona il diritto alla pensione della madre separata al mancato ricevimento, da parte della stessa, «degli alimenti», mentre la ricorrente nel giudizio a quo percepiva non gli alimenti di cui all'art. 433 cod. civ., ma l'assegno di mantenimento previsto dall'art. — _Corte costituzionale, n. 191/2015_ (passaggio letto nel testo integrale della pronuncia)
+- civ.), con la precisazione che l'«adottante deve gli alimenti al figlio adottivo con precedenza sui genitori di lui» (art. 436 cod. civ.). — _Corte costituzionale, n. 195/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 1 della legge citata, nei confronti dei congiunti dell'assistito indigente, in quanto tenuti agli alimenti - che è irragionevole la mancata previsione, con precedenza su ogni altro obbligato, del donatario, che è chiamato, ai sensi dell'art. 437 c.c., a prestare gli alimenti al donante come primo obbligato; tanto più che la norma censurata impone una prestazione patrimoniale ai congiunti dell'assistito indigente, che di nulla beneficiano, laddove il donatario ha realizzato un arricchimento. — _Corte costituzionale, n. 349/1989_ (passaggio letto nel testo integrale della pronuncia)
+- È a tal fine sufficienterichiamare sul punto quella giurisprudenza, secondo cui ‹‹tali bisogni nonpossono essere limitati agli obblighi alimentari di cui all’art. 438 c.c., madevono comprendere le varie esigenze morali e materiali che possono esseresoddisfatte in relazione alla condizione economica e sociale di ciascunafamiglia (da ultimo, nel senso che l'inerenza del fatto generatore del debitoai bisogni della famiglia non può escludersi per il solo fatto che l'iniziativafunzionale all'incremento della attività pro — _Corte di Cassazione — civile, sez. 5, n. 25112/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In altri termini, tali bisogni non possono essere limitati agli obblighi alimentari di cui all’art. 438 c.c., ma devono comprendere le varie esigenze morali e materiali che possono essere soddisfatte in relazione alla condizione economica e sociale di ciascuna famiglia(da ultimo, nel senso che l'inerenza del fatto generatore del debito ai bisogni della famiglia non può escludersi per il solo fatto che l'iniziativa funzionale all'incremento della attività — _Corte di Cassazione — civile, sez. 5, n. 29111/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 46835/2023, Corte costituzionale, n. 197/2025, Corte costituzionale, n. 2/2016, Corte costituzionale, n. 191/2015, Corte di Cassazione — civile, sez. 3, n. 10710/2026, Corte di Cassazione — civile, sez. 3, n. 10871/2023.
 
 ## Fonti con versione
 - art. 433 c.c. () — testo vigente, aggiornamento archivio n.d., versione `7d42af5bbdc6f35b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art433
@@ -79,10 +80,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — penale, sez. 2, n. 21682/2026 (testo integrale) — versione `d7084233eaf4ceb7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026221682S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 34934/2023 (testo integrale) — versione `da9e5bfbc75e5c1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023534934S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 46835/2023 (testo integrale) — versione `072c083eac924cc9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023446835S&rows=1&wt=json
-- Corte costituzionale, n. 197/2025 (testo integrale) — versione `cc1:7e56f3255d44` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/197
-- Corte costituzionale, n. 2/2016 (testo integrale) — versione `cc1:bf7801ed9828` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/2
-- Corte costituzionale, n. 191/2015 (testo integrale) — versione `cc1:83303df36ded` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/191
+- Corte costituzionale, n. 195/2026 (testo integrale) — versione `cc1:b55ac6b2765c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/195
+- Corte costituzionale, n. 349/1989 (testo integrale) — versione `cc1:49ab90f34ff4` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/349
+- Corte di Cassazione — civile, sez. 5, n. 25112/2026 (testo integrale) — versione `afe8f9c9cc08bcba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525112O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29111/2025 (testo integrale) — versione `a2e72cf442bbc476` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025529111O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|349/1989, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte costituzionale|191/2015, pronuncia:Corte costituzionale|197/2025, pronuncia:Corte costituzionale|2/2016, pronuncia:Corte di Cassazione — penale|46835/2023

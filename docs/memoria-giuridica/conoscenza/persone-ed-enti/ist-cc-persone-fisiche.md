@@ -1,7 +1,7 @@
 # Persone fisiche
 
-- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.c., art. 2 c.c., art. 4 c.c., art. 5 c.c..
 
@@ -46,10 +46,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 4 del codice civile approvato con regio decreto 25 giugno 1865, n. — _Corte costituzionale, n. 142/2025_ (passaggio letto nel testo integrale della pronuncia)
 - Nell'ordinamento è, d'altro canto, presente una serie di disposizioni di rango primario (dalla disciplina degli stupefacenti a quella contro il doping o in materia di prelievi e trapianti di organi e di tessuti, oltre all'art. 5 del codice civile) finalizzate a tutelare la salute e la vita della persona anche contro la sua stessa volontà. — _Corte costituzionale, n. 135/2024_ (passaggio letto nel testo integrale della pronuncia)
-- il ricorrente lamenta “violazione e falsa applicazione” degli artt. 6 e 11della direttiva 86/653/CEE e 1748 c.c. per avere la Corte territoriale esclusoche i compensi riconosciuti all’agente ai sensi del SII del 2016 e del 2017avessero natura provvigionale e quindi per avere escluso il divieto direstituzione di tali somme di natura provvigionale al di fuori dei casi e deilimiti tassativamente previsti dall’art. — _Corte di Cassazione — civile, sez. L, n. 28331/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nella sua funzione identificativa, il nome - che è composto dal cognome e dal prenome ed è «per legge attribuito» (art. 6 cod. civ.) - è sottratto alla piena disponibilità del titolare, il cui consenso può essere solo il presupposto di eventuali modifiche, disposte o per provvedimento giudiziale o per provvedimento del prefetto (art. — _Corte costituzionale, n. 53/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 5 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 162/2014, Corte cost. n. 96/2015); il testo va letto con le pronunce della Corte.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 142/2025, Corte di Cassazione — civile, sez. L, n. 28331/2026, Corte costituzionale, n. 53/2025.
 
 ## Fonti con versione
 - art. 1 c.c. (Capacità giuridica) — testo vigente, aggiornamento archivio n.d., versione `26a0b15740c6a092` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1
@@ -75,10 +74,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte costituzionale, n. 142/2025 (testo integrale) — versione `cc1:a6b02fddab9b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/142
 - Corte costituzionale, n. 135/2024 (testo integrale) — versione `cc1:903695f715e6` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/135
-- Corte di Cassazione — civile, sez. L, n. 28331/2026 (testo integrale) — versione `a56866c1e5998e6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28331O&rows=1&wt=json
-- Corte costituzionale, n. 53/2025 (testo integrale) — versione `cc1:789363168249` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/53
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|142/2025, pronuncia:Corte costituzionale|53/2025, pronuncia:Corte di Cassazione — civile|28331/2026
+- r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

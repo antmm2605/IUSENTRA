@@ -1,6 +1,6 @@
 # Transazione
 
-- ID: `ist-cc-transazione` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-transazione` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1965 c.c., art. 1966 c.c., art. 1967 c.c., art. 1968 c.c..
@@ -46,12 +46,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - e scaturivano, quindi di chiudere la vicenda e di prevenire liti future mediante le suddette reciproche concessioni; (c) doveva escludersi che nella fattispecie fosse configurabile un errore di diritto su una situazione esterna allo stesso contratto transattivo –come dedotto con l’appello incidentale onde sostenere l’annullabilità del contratto ex art. 1969 c.c. - dovendo ritenersi che ogni questione relativa alle obbligazioni scaturente del contratto assicurativo fosse stata tenuta presente nella formazione del consenso, costituendo essa stessa un caput controversum, in conformità alla giurisprudenza di legittimità peer cui ai fini dell'annullamento della transazione per errore rileva il solo errore di d — _Corte di Cassazione — civile, sez. 1, n. 5573/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., il ricorrente si duole della violazione e falsa applicazionedegli artt. 1965 cod. civ., 115 e 116 cod. — _Corte di Cassazione — civile, sez. 1, n. 29186/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ra i quali, la non obbligatorietà, volontarietà, gratuità, imparzialità, celerità e riservatezza del procedimento conciliativo (lettere a, b, c, e, g ed i), la non vincolatività della decisione della Commissione (lettera d) e la definizione della conciliazione, in caso di accordo fra le parti, con un atto negoziale di diritto privato ai sensi dell'art. 1965 del codice civile (lettera h). — _Corte costituzionale, n. 178/2010_ (passaggio letto nel testo integrale della pronuncia)
 - – più ampia,si è assunto, rispetto all’àmbito della disponibilità ex art. 1966 cod. civ.– si estende, così come è stato suggerito in dottrina, ai rapporti giuridici a contenuto patrimoniale, in relazione ai quali è riconosciuta valenzaall’autonomia privata (del resto, “la legge n. — _Corte di Cassazione — civile, sez. U, n. 29587/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Premesso che la norma denunciata configura un regime di "annullabilità " del negozio transattivo avente ad oggetto diritti del prestatore di lavoro derivanti da disposizioni inderogabili di legge, il pretore scorge una disparità di trattamento tra l'ipotesi in esame e quella generale (art. 1966 cod. civ.) in cui si commina la nullità di analoghe transazioni relative a diritti sottratti alla disponibilità delle parti, ovvero contrarie a norme imperative di legge (art. — _Corte costituzionale, n. 51/1977_ (passaggio letto nel testo integrale della pronuncia)
 - Ciò perchénon aveva partecipato alla stipulazione della transazione e nonera stata provata né una valida procura in favore di Arcangelo,né una successiva ratifica del suo operato.Il tribunale ha aggiunto che tale prova avrebbe dovuto esserescritta, ai sensi dell’art. 1967 c.c., trattandosi di transazione.Ha, quindi, escluso la possibilità di una prova testimoniale. — _Corte di Cassazione — civile, sez. 3, n. 22778/2026_ (passaggio letto nel testo integrale della pronuncia)
-- anto più inconsiderazione del delicato contesto della procedura concorsuale in cuiavveniva la rinuncia al credito, e alla luce del principio codicistico percui non si può provare per via testimoniale la pattuizione di un diversoaccordo rispetto a quello previsto nel contratto scritto, e tanto piùquando la forma scritta sia prevista ad probationem (art.1967 c.c.).D’altronde, è più che logico che, qualora questo patto di accollopersonale fosse realmente esistito, le parti avrebbero provveduto adincluderlo nel contratto, posto che risulta assai poco plausibile che icontraenti abbiano preferito lasciare all’incertezza della forma oraleulteriori pattuizioni aggiuntive o addirittura, contrastanti, con quantori — _Corte di Cassazione — civile, sez. 3, n. 13458/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ha pure negato che la transazione fosse iniqua, richiamando come il Tribunale l’art. 1970 cod.civ., a nulla rilevando che l’accordo fosse stato concluso in concomitanza della separazione legale, non avendo ad oggetto beni caduti in comunione; ha disatteso anche la domanda relativa al pagamento degli interessi perché nuova e quindi inammissibile e perdi più infondata nel merito, essendo stato specificato nella transazione che il pagamento di eur — _Corte di Cassazione — civile, sez. 3, n. 33917/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 1448, 1965 e 1970 c.c.», per avere la Corte di Torino erroneamente ritenuto che il rogito di compravendita non fosse parte integrante e clausola di una transazione, così violando il divieto di impugnazione per lesione di una transazione ex art. 1970 c.c.), l’ordinanza n. — _Corte di Cassazione — civile, sez. 6, n. 25537/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte di Cassazione — civile, sez. 3, n. 13458/2026, Corte di Cassazione — civile, sez. 2, n. 20678/2025, Corte di Cassazione — civile, sez. 3, n. 30182/2024, Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. 1, n. 115/2022.
 
 ## Fonti con versione
 - art. 1965 c.c. (Nozione della transazione) — testo vigente, aggiornamento archivio 29/04/2026, versione `05d0a906e6bbe9c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1965
@@ -81,12 +82,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 5573/2025 (testo integrale) — versione `2374839d808c7a16` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025105573O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29186/2026 (testo integrale) — versione `8b75a5b4a0e9df2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129186O&rows=1&wt=json
 - Corte costituzionale, n. 178/2010 (testo integrale) — versione `cc1:92e1311541a0` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/178
 - Corte di Cassazione — civile, sez. U, n. 29587/2026 (testo integrale) — versione `5e47a77e34aa1fdf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29587O&rows=1&wt=json
 - Corte costituzionale, n. 51/1977 (testo integrale) — versione `cc1:8287fb355672` — https://www.cortecostituzionale.it/scheda-pronuncia/1977/51
 - Corte di Cassazione — civile, sez. 3, n. 22778/2026 (testo integrale) — versione `93ff690e376ccb3e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322778O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 13458/2026 (testo integrale) — versione `602548b7fb9b662c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313458O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 33917/2025 (testo integrale) — versione `d36958b06741a74d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333917O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 6, n. 25537/2022 (testo integrale) — versione `3a766a3707a58e0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022625537O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29299/2026, pronuncia:Corte di Cassazione — civile|30182/2024, pronuncia:Corte di Cassazione — civile|13458/2026, pronuncia:Corte di Cassazione — civile|29186/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25537/2022, pronuncia:Corte di Cassazione — civile|33917/2025, pronuncia:Corte di Cassazione — civile|29299/2026, pronuncia:Corte di Cassazione — civile|30182/2024

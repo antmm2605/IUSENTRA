@@ -1,6 +1,6 @@
 # Deposito in generale
 
-- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1766 c.c., art. 1767 c.c., art. 1768 c.c., art. 1769 c.c..
@@ -48,10 +48,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 5) c.p.c.).Si contesta alla Corte territoriale di non aver valutato, ai fini delcalcolo del compenso, la diligenza richiesta nell’attività di custodia,prendendo in considerazione le modalità del servizio e lo stato diconservazione dei veicoli, tanto sia in applicazione della disciplinaprivatistica (art. 1766 c.c.), sia tenendo conto del modo in cui siprocede per la valutazione delle tariffe applicabili in ipotesi di sequestropenale, anche ai fini della riduzione ad equità del compenso daliquidare.3.1. — _Corte di Cassazione — civile, sez. 2, n. 21340/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 1773,1798 e 1411 c.c., con una pacifica causa negoziale sia fiduciariache di garanzia, nonché l’art. 1766 c.c., prevedente l’obbligo direstituzione al depositante al verificarsi delle condizioni dedotte incontratto, e l’art. — _Corte di Cassazione — civile, sez. 2, n. 7078/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il quarto motivo di critica fa riferimento alla “Violazione e falsa applicazionedegli artt. 1766 e 1418 c.c., con riferimento all’art. — _Corte di Cassazione — civile, sez. 2, n. 7084/2026_ (passaggio letto nel testo integrale della pronuncia)
 - La Corte d’appello di Genova rigettava il gravame, affermando che ilrapporto intercorso tra le parti era riconducibile ad un contratto di depositoe che, in base all’art. 1767 c.c., il deposito si presume gratuito;correttamente, quindi, il Tribunale aveva evidenziato che dal verbale diaffidamento del veicolo del 14.7.2006 non emergeva in alcun modo che ilComune avesse inteso obbligarsi a corrispondere all’Eurocar un compensoper il deposito e la custodia dell’autovettura, posto che queste ultime attivitànon costituivano l’ogg — _Corte di Cassazione — civile, sez. 2, n. 14294/2026_ (passaggio letto nel testo integrale della pronuncia)
 - ositante le «spese per la restituzione» delle cose depositate; ma si tratta di norma che fa parte della disciplinalegale di un altro contratto tipico, ovverosia il deposito, che èun contratto naturalmente a titolo gratuito (art. 1767 c.c.), ciòche giustifica la previsione che il depositario – la cui prestazionedi custodia non viene retribuita – sia tenuto indenne dalle spese.2. — _Corte di Cassazione — civile, sez. 1, n. 7478/2026_ (passaggio letto nel testo integrale della pronuncia)
 - per avere la Corte d'appello ritenuto insussistente il requisito della residua- lità, pur avendo la stessa escluso la conclusione di un contratto scritto e pure non emergendo prova dell'eccezione sollevata dalla controricor- rente in relazione all'art. 1767 c.c. 2. — _Corte di Cassazione — civile, sez. 1, n. 6497/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Casile, sul rilievo che lo stesso avevaosservato la diligenza richiesta ex art. 1768 c.c., dovendosi ricondurrel’ammanco a circostanze a lui non imputabili. — _Corte di Cassazione — civile, sez. 1, n. 18254/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 7084/2026.
 
 ## Fonti con versione
 - art. 1766 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `950e07a9c28cebbe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1766
@@ -85,10 +86,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 2, n. 21340/2026 (testo integrale) — versione `9478963acd2c1e09` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221340O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 7078/2026 (testo integrale) — versione `37d9e03cb1dd21d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026207078O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 7084/2026 (testo integrale) — versione `4d88b1fc3e108c97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026207084O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 14294/2026 (testo integrale) — versione `474ee82dbeb8a701` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214294O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 7478/2026 (testo integrale) — versione `24e1b9315bf24fb2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107478O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 6497/2026 (testo integrale) — versione `36b2e2954fef07c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026106497O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 18254/2026 (testo integrale) — versione `16d1a5a9e756bfef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118254O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18254/2026, pronuncia:Corte di Cassazione — civile|7084/2026

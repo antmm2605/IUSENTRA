@@ -1,6 +1,6 @@
 # Contenzioso sugli appalti pubblici (art. 120 c.p.a.)
 
-- ID: `ist-appalti-120` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-appalti-120` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR nel rito speciale degli appalti, entro trenta giorni, con eventuale istanza cautelare.
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 15402/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 359/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 8352/2024.
 
 ## Fonti con versione
 - art. 120 c.p.a. (Disposizioni specifiche ai giudizi in materia di contratti pubblici) — testo vigente, aggiornamento archivio 12/12/2025, versione `9c267b4072c524b6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art120
@@ -71,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:dlgs36:209
 - r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604071/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604090/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606153/2026, pronuncia:Corte costituzionale|204/2021, pronuncia:Corte costituzionale|271/2019, pronuncia:Corte di Cassazione — civile|30388/2024
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Concordato minore
 
-- ID: `ist-ccii-concordato-minore` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ccii-concordato-minore` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 d.lgs. 14/2019 (CCII), art. 75 d.lgs. 14/2019 (CCII), art. 76 d.lgs. 14/2019 (CCII), art. 77 d.lgs. 14/2019 (CCII).
 
@@ -52,7 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- er cassazione, affidato a tre motivi, cuiGabriele SCARABEO ha resistito con controricorso.La ricorrente ha depositato memoria. RAGIONI DELLA DECISIONE1.Con il primo motivo (in rubrica, “violazione e falsa applicazione degli artt.74, comma 4, e 88, comma 6, del d.lgs. n. 14 del 2019 (CCII), così comenovellato dal D.lgs. — _Corte di Cassazione — civile, sez. 1, n. 14555/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -62,7 +62,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 14555/2026.
 
 ## Fonti con versione
 - art. 74 d.lgs. 14/2019 (CCII) (Proposta di concordato minore) — testo vigente, aggiornamento archivio 21/11/2026, versione `5e2dccbd88b25afc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art74
@@ -75,8 +76,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 81 d.lgs. 14/2019 (CCII) (Esecuzione del concordato minore) — testo vigente, aggiornamento archivio 21/11/2026, versione `0e09b6632e77d217` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art81
 - art. 82 d.lgs. 14/2019 (CCII) (Revoca della sentenza di omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `e60a8be800e187b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art82
 - art. 83 d.lgs. 14/2019 (CCII) (Apertura della liquidazione controllata dopo la revoca della sentenza di omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `2b77f87bac1a3f0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art83
-- Corte di Cassazione — civile, sez. 1, n. 14555/2026 (testo integrale) — versione `679ced9801d45912` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026114555S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14555/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14555/2026

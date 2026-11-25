@@ -1,6 +1,6 @@
 # Scritture contabili
 
-- ID: `ist-cc-scritture-contabili` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-scritture-contabili` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2214 c.c., art. 2215 c.c., art. 2215-bis c.c., art. 2216 c.c..
@@ -42,12 +42,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - La decisione del giudice di merito, appare, pertanto, del tutto conforme a quanto affermato dalla giurisprudenza di legittimità, secondo cui in tema di reati fallimentari, viola il principio di continuità delle scritture di cui all'art. 2216 cod. civ. - per il quale le operazioni devono essere annotate giorno per giorno - la tenuta della contabilità del libro giornale mese per mese, partendo da zero all'inizio di ogni mese come se si tratti di un periodo autonomo rispetto ai precedenti e successivi, violazione che, impedendo la ricostruzione del patrimonio della società, comporta l'integrazione — _Corte di Cassazione — penale, sez. 5, n. 21625/2023_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il sesto motivo la ricorrente denuncia la violazionedell’art. 2214, comma 2, c.c. e dell’art. — _Corte di Cassazione — civile, sez. L, n. 28340/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L’art. 2214 cod. civ. non lo comprende nell’elencazionedelle scritture contabili e l’art. — _Corte di Cassazione — penale, sez. 5, n. 38163/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 275261- 01), che si consuma con il solo mero inadempimento di un precetto formale (ilcomportamento imposto all'imprenditore dall'art. 2214 cod. civ.) e che si realizza,pertanto, anche quando non si verifichi, in concreto, alcun danno per i creditori(Sez. — _Corte di Cassazione — penale, sez. 5, n. 37969/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., nella parte in cui non riconosce la possibilità di intervenire nella esecuzione, in assenza di titolo esecutivo o sequestro o pegno, a soggetti diversi dagli imprenditori, come è desumibile dal rinvio, ad opera della stessa disposizione, alle scritture contabili di cui all'art. 2214 del codice civile; che il rimettente premette: a) che gli interventi dei predetti dipendenti, ancorché esperiti in relazione a procedure precedenti la modifica del codice di procedura civile, sono disciplinati dal novellato art. — _Corte costituzionale, n. 202/2011_ (passaggio letto nel testo integrale della pronuncia)
 - 633 del 1972, in combinazione con gli artt. 2215 c.c. e 8 della legge n.383 del 2001, per avere la CTR erroneamente escluso, l’efficaciaprobatoria della documentazione prodotta dalla contribuente in giudizio agiustificazione del proprio corretto operato limitandosi, quindi,semplicemente a confermare la sentenza di primo grado coninammissibilità del ricorso ».4. — _Corte di Cassazione — civile, sez. 5, n. 8722/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 383 del 18/10/2001, cosiddetta "Manovra 100 giorni', a partire dal 25 ottobre 2001, aveva apportatomodifiche all'art. 2215 c.c., all'art. — _Corte di Cassazione — civile, sez. 1, n. 10690/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Lo stesso curatore fallimentare ha dato atto della tenuta formale dei libri contabili e sociali e del loro costante aggiornamento, pur evidenziando la mancata osservanza delle modalità di tenuta delle scritture di cui all'articolo 2215 cod. civ. La mera irregolarità nella tenuta delle scritture obbligatorie, per la mancata annotazione analitica dovuta per legge, non aveva impedito la ricostruzione del patrimonio sociale e l'imputato aveva "al più omesso uno sforzo di diligenza nella regolarità della tenuta delle scritture obbligatorie ex articoli 2214-2215 cod. — _Corte di Cassazione — penale, sez. 5, n. 34241/2024_ (passaggio letto nel testo integrale della pronuncia)
+- e inserito l'art. 2215-bis c.c. ( che prevede, in caso di tenuta con strumenti informatici, l’apposizione almeno una volta all'anno della marcatura temporale e della firma digitale dell'imprenditore o di altro soggetto del medesimo delegato), mentre l’art. — _Corte di Cassazione — civile, sez. 1, n. 5240/2024_ (passaggio letto nel testo integrale della pronuncia)
+- fini della valutazione del parametro in questione, assume va rilievo ogni genere di ricavo d’impresa, anche se non direttamente imponibile ai fini I.V.A., purché riconducibile all’attività esercitata; (ix) quanto al libro giornale, eranoto che esso dovesse indicare giorno per giorno le operazioni relative all’esercizio dell’impresa, ai sensi dell’art. 2216 c.c.; (x) la società reclamante aveva effettivamente depositato il libro giornale degli esercizi 2017-2018- 2019-2020-2021, ma le ridette scritture contabili apparivano palesemente inattendibili, in quanto esseavrebbero dovuto documentare giornalmente gli atti inerenti alla vita dell’impresa, laddove, nel caso in esame, i libr i , pur riferendosi alle — _Corte di Cassazione — civile, sez. 1, n. 10690/2025_ (passaggio letto nel testo integrale della pronuncia)
+- La vidimazione ha perciò finalità di accertamento, al pari di quella, ad esempio, che la legge richiede al notaio per il libro-giornale dell'impresa (art. 2216 c.c.) o per i fogli sui quali è redatto il testamento olografo (art. — _Corte costituzionale, n. 129/1987_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -55,6 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 28340/2026, Corte di Cassazione — penale, sez. 5, n. 37969/2026, Corte costituzionale, n. 202/2011, Corte di Cassazione — civile, sez. 1, n. 10690/2025, Corte di Cassazione — civile, sez. L, n. 31732/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 18356/2025.
 
 ## Fonti con versione
@@ -73,12 +74,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — penale, sez. 5, n. 21625/2023 (testo integrale) — versione `c685c6d410364393` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023521625S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28340/2026 (testo integrale) — versione `af89b95e283c09bc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28340O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 38163/2026 (testo integrale) — versione `ca339b24dca93a29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538163S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 37969/2026 (testo integrale) — versione `615093bda93d0967` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537969S&rows=1&wt=json
-- Corte costituzionale, n. 202/2011 (testo integrale) — versione `cc1:1321d18aaa78` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/202
 - Corte di Cassazione — civile, sez. 5, n. 8722/2026 (testo integrale) — versione `592a9e6d7c12611c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508722O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 34241/2024 (testo integrale) — versione `42da56ff9136e677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024534241S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 5240/2024 (testo integrale) — versione `d8dc39a0753ed9d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024105240O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 10690/2025 (testo integrale) — versione `646c443fe1ce2ae7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025110690O&rows=1&wt=json
+- Corte costituzionale, n. 129/1987 (testo integrale) — versione `cc1:56839f9378a5` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/129
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|5240/2024, pronuncia:Corte di Cassazione — penale|34241/2024, pronuncia:Corte costituzionale|202/2011, pronuncia:Corte di Cassazione — civile|28340/2026, pronuncia:Corte di Cassazione — penale|37969/2026

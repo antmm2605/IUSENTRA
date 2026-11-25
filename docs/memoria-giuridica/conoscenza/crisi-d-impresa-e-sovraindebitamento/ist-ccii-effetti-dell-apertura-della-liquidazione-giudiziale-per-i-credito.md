@@ -1,6 +1,6 @@
 # Effetti dell'apertura della liquidazione giudiziale per i creditori
 
-- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 2 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 d.lgs. 14/2019 (CCII), art. 151 d.lgs. 14/2019 (CCII), art. 152 d.lgs. 14/2019 (CCII), art. 153 d.lgs. 14/2019 (CCII).
@@ -44,9 +44,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- art. 150 del d.lgs. n. 14 del 2019, recante ilCodice della Crisi d’Impresa e dell’Insolvenza); ii) giusta l’art. — _Corte di Cassazione — civile, sez. 1, n. 19189/2026_ (passaggio letto nel testo integrale della pronuncia)
 - 14 del 2019, recante ilCodice della Crisi d’Impresa e dell’Insolvenza); ii) giusta l’art. 151, comma 2,del d.lgs. n. 14 del 2019, “Ogni credito, anche se munito di diritto diprelazione o prededucibile, nonché ogni diritto reale o personale, mobiliare o immobiliare, deve essere accertato secondo le norme stabilite dal capo III deltitolo III del d.lgs — _Corte di Cassazione — civile, sez. 1, n. 19189/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.1.- Più precisamente, il giudice a quo assume che l'inesigibilità solo temporanea degli accessori del credito per gli enti in dissesto, analogamente a quanto previsto per l'imprenditore insolvente sottoposto a procedura concorsuale (art. 154 del d.lgs. n. 14 del 2019), sarebbe costituzionalmente illegittima per contrasto con il principio di uguaglianza, poiché equipara, sul piano normativo, situazioni ontologicamente diverse, essendo i comuni enti esponenziali della collettività amministrata, non assimilabili ai privati. — _Corte costituzionale, n. 219/2022_ (passaggio letto nel testo integrale della pronuncia)
+- La norma sull'inesigibilità solo temporanea degli accessori del credito per gli enti in dissesto, in quanto analoga alla normativa applicabile all'imprenditore insolvente (segnatamente, l'art. 154 del decreto legislativo 12 gennaio 2019, n. 14, recante «Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 219/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -57,6 +56,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte costituzionale, n. 12/2024, Corte di Cassazione — civile, sez. 5, n. 26898/2024.
 
 ## Fonti con versione
 - art. 150 d.lgs. 14/2019 (CCII) (Divieto di azioni esecutive e cautelari individuali) — testo vigente, aggiornamento archivio 21/11/2026, versione `90c959e38d6c9e62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art150
@@ -79,3 +79,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|219/2022, pronuncia:Corte di Cassazione — civile|19189/2026
+- r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti

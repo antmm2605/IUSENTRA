@@ -1,7 +1,7 @@
 # Lodo
 
-- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpc-lodo` · materia: arbitrato · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 820 c.p.c., art. 821 c.p.c., art. 822 c.p.c., art. 823 c.p.c..
 
@@ -47,11 +47,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - 219/2009, depositata il 28 marzo 2009,previa qualificazione dell’arbitrato come rituale, dichiarava lanullità del lodo arbitrale per mancato rispetto del terminedecadenziale di cui all’art. 820 c.p.c. vigente ratione temporis, scritta ad substantiam, e conseguentemente, nel merito, previadichiarazione della nullità della clausola del preliminare cheobbligava i promissari acquirenti a sottostare ad un indeterminatofuturo — _Corte di Cassazione — civile, sez. 2, n. 21771/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il motivo è inammissibile, considerato che l’impugnazione del lodo non verteva sulla violazione delle regole di diritto applicabili al merito della controversia e che, comunque, annullato il lodo, nella fase rescissoria la Corte d’Appello decide il merito, senza che siano applicabili i limiti disposti dall’art. 820 c.p.c. (relativo alla fase rescindente). — _Corte di Cassazione — civile, sez. 1, n. 5951/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6, c.p.c., degli artt. 820 e 821 c.p.c. e dell’art. — _Corte di Cassazione — civile, sez. 1, n. 5610/2026_ (passaggio letto nel testo integrale della pronuncia)
 - da controparte, l’impugnante ha rinunciato a far valere la decadenza, che aveva eccepito all’udienza del 14 luglio […], posto che alla successiva del 25 settembre ha espressamente concesso la proroga (così come tutte le altre parti), richiesta dagli arbitri, fino al 29 dicembre 2017; ne consegue che anche l’osservanza del combinato disposto degli artt. 821 e 829 c.p.c. –che impone di notificare alla controparte l’intento di far valere la decadenza –è del tutto irrilevante, posto che la decisione del Collegio è intervenuta nel (nuovo) termine contestualmente concesso». — _Corte di Cassazione — civile, sez. 1, n. 5610/2026_ (passaggio letto nel testo integrale della pronuncia)
-- arbitrale o quando vi sia l'accordo scritto delle parti e nella misura stabilità alla segreteria in ogni caso il termine per la pronuncia del lodo può essere prorogato secondo quanto disposto all'articolo 820, terzo comma c.p.c.”) e rimarcato che, «come si evince dalla decisione impugnata, in data 13.6.2016 i convenuti comunicavano gli arbitri, ex art. 821 c.p.c., la volontà di avvalersi della decadenza del termine per il deposito del lodo arbitrale poiché, a loro dire, sia la proroga disposta dal Collegio con l'ordinanza n. — _Corte di Cassazione — civile, sez. 1, n. 20307/2025_ (passaggio letto nel testo integrale della pronuncia)
 - so il lodo arbitrale emesso dal Collegio arbitrale, in data 28/8/2020, in relazione ad un contratto di appalto intercorso tra le parti (la Strike committente e la Edilmac appaltatrice) per la realizzazione di «un complesso intervento edilizio», con il quale, all’esito di CTU e di escussione di testi, rigettata l’eccezione di Strike di decadenza ex articolo 821, primo comma, c.p.c. per decorrenza dei termini, in parziale accoglimento della domanda proposta in via principale dalla ditta Edilmac, si era accertata l’esistenza di un credito a favore di quest’ultima e ritenuta in parte fondata la richiesta di cui al punto «a» della difesa Strike relativa ai vizi nella posa dell’intonaco termoisolante, esclusa la responsabilità di — _Corte di Cassazione — civile, sez. 1, n. 11482/2025_ (passaggio letto nel testo integrale della pronuncia)
+- alia S.p.A.) avrebbe nella specie pronunciato il lodoarbitrale “secondo equità ” in mancanza di espressa e conforme richiestaed autorizzazione delle parti (sia del Riccio che della stessa AVIVA) ed incontraddizione peraltro con la sua testuale denominazione “lodo arbitraledi diritto”; ciò in aperta e palese violazione della disposizione di cui all’art.822 c.p.c., secondo la quale “gli arbitri decidono secondo diritto salvo chele parti abbiano disposto con qualsiasi espressione che gli arbitri pronunciano secondo equità”, così realizzando una violazione dell’ordinepubblico.Rilevav — _Corte di Cassazione — civile, sez. 1, n. 29005/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Anche la decisione degli arbitri può essere pronunciata secondo equità (art. 822 cod. proc. civ.), mentre le regole di diritto relative al merito della controversia vengono in rilievo, all'opposto, solo se espressamente previste dalle parti, nel compromesso o nella clausola compromissoria, o dalla legge (art. — _Corte costituzionale, n. 139/2019_ (passaggio letto nel testo integrale della pronuncia)
+- 6.Infine, la corte territoriale ha disatteso l'ultimo motivo di impugnazione concernente la nullità del lodo per essere stato sottoscritto dagli arbitri il 15 novembre 2013 ma comunicato alle parti soltanto in data 26 novembre 2013, non configurando la violazione dell'articolo 824 cod. proc. civ. inosservanza di un termine dichiarato espressamente perentorio. — _Corte di Cassazione — civile, sez. 1, n. 31350/2022_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 5951/2026, Corte di Cassazione — civile, sez. 1, n. 5610/2026, Corte di Cassazione — civile, sez. 1, n. 20307/2025, Corte di Cassazione — civile, sez. 1, n. 30533/2025, Corte di Cassazione — civile, sez. 1, n. 16118/2024, Corte di Cassazione — civile, sez. 1, n. 11004/2024.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 11842/2026.
 
 ## Fonti con versione
@@ -72,11 +73,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 825 c.p.c. (Deposito del lodo) — testo vigente, aggiornamento archivio n.d., versione `39d933b567a01ed2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art825
 - art. 826 c.p.c. (Correzione del lodo) — testo vigente, aggiornamento archivio n.d., versione `774f5c612902b338` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art826
 - Corte di Cassazione — civile, sez. 2, n. 21771/2026 (testo integrale) — versione `1242b59c4d12d9b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221771S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 5951/2026 (testo integrale) — versione `248ca8f2140552a3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026105951O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 5610/2026 (testo integrale) — versione `f9720846cc4114b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026105610O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 20307/2025 (testo integrale) — versione `ac4bfc2fd540abba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025120307O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 11482/2025 (testo integrale) — versione `32e0c3b86f482487` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111482O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 29005/2026 (testo integrale) — versione `dc1bde23d16b2ad8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129005O&rows=1&wt=json
+- Corte costituzionale, n. 139/2019 (testo integrale) — versione `cc1:6cbb3e5a87ca` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/139
+- Corte di Cassazione — civile, sez. 1, n. 31350/2022 (testo integrale) — versione `7f720bda6d47424e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022131350O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|5951/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31350/2022, pronuncia:Corte di Cassazione — civile|20307/2025

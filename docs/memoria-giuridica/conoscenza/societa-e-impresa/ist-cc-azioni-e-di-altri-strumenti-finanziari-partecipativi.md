@@ -1,7 +1,7 @@
 # Azioni e di altri strumenti finanziari partecipativi
 
-- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2346 c.c., art. 2347 c.c., art. 2348 c.c., art. 2349 c.c..
 
@@ -55,11 +55,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - a), ossia le societàdi capitali residenti, al cui capitale sociale partecipano esclusivamente isoggetti indicati nella medesima disposizione (altre società di capitaliresidenti), ciascuno con una percentuale del diritto di voto esercitabilenell'assemblea generale, richiamata dall’art. 2346 c.c., e di partecipazioneagli utili non inferiore al 10 per cento e non superiore al 50 per cento, èimputato a ciascun socio, indipendentemente dall'effettiva percezione,proporzionalmente alla sua quota di partecipazione agli utili.Il successivo art. — _Corte di Cassazione — civile, sez. 5, n. 15875/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Parte ricorrente, invocando la violazione della norma di cui innanzi, lamenta l’ omessa pronuncia sulla sollevata eccezione di prescrizione del diritto alla costituzione di una rendita vitalizia, ex art. 2346 c.c. 5.Con il residuo censorio, in via subordinata, viene dedotta la violazione dell’art. — _Corte di Cassazione — civile, sez. L, n. 15295/2025_ (passaggio letto nel testo integrale della pronuncia)
 - 73, comma 1, lettera a), al cui capitale sociale partecipano esclusivamente i soggetti indicati nella medesima disposizione, ciascuno con una percentuale del diritto di voto esercitabile nell'assemblea generale, richiamata dall’art. 2346 c.c., e di partecipazione agli utili non inferiore al 10 per cento e non superiore al 50 per cento, è imputato a ciascun socio, indipendentemente dall'effettiva percezione, proporzionalmente alla sua quota di partecipazione agli utili. — _Corte di Cassazione — civile, sez. 5, n. 9221/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 2471- bis), il rappresentante comune (art. 2347 c.c.) e il riportatore, salvo patto contrario (art. — _Corte di Cassazione — civile, sez. 1, n. 14210/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 4 c.p.c., in ragione dell’omessa pronunzia sulla sollevata eccezione di prescrizione ex art. 2348 c.c. quanto alle differenze retributive anteriori al 3.10.2011. — _Corte di Cassazione — civile, sez. L, n. 15300/2025_ (passaggio letto nel testo integrale della pronuncia)
-- ─ Col quinto motivo ci si duole della violazione e falsa applicazionedell’art. 2348 c.c. i n relazione alla disposizione di cui all’art. — _Corte di Cassazione — civile, sez. 1, n. 14016/2025_ (passaggio letto nel testo integrale della pronuncia)
+- zione del prodotto offerto dall'indagato ai clienti, ritenuto, senza adeguata motivazione, un prodotto finanziario in senso stretto, laddove l'indagato si sarebbe limitato ad offrire la sottoscrizione di contratti di finanziamento qualificabili in termini di negozi sinallagnnatici tra privati aventi per oggetto la categoria di azioni prevista dall'art. 2348 del codice civile. — _Corte di Cassazione — penale, sez. 5, n. 33297/2023_ (passaggio letto nel testo integrale della pronuncia)
+- I soci di tali società ( salvo che per le pretese creditorie che gli stessi vantino verso la società stessa quali residual claimants, le quali, però, presuppongono, onde venire in rilievo, la soddisfazione integrale di tutti gli altri creditori e, dunque, l’esistenza effettiva, all’esito della liquidazione, di un “patrimonio netto”: art. 2350 c.c.)sono portatori, tanto prima dell’apertura della procedura (cfr. — _Corte di Cassazione — civile, sez. 1, n. 30903/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Il fatto, dunque, che, sul piano delle nozioni strettamente commercialistiche, vi sia una netta distinzione tra “utili netti” e “patrimonio netto risultante dalla liquidazione” (art. 2350 c.c.) non esclude che la differenza tra la somma spettante in caso di liquidazionee il prezzo pagato per l’acquisto o la sottoscrizione della quota costituisca un “reddito” , cioè un frutto civile della partecipazione sociale, con la conseguenza che, nel caso in cui tale partecipazione sociale sia costituita in usufrutto, quel reddito spetta all’usufru — _Corte di Cassazione — civile, sez. 5, n. 11357/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -67,6 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 15295/2025, Corte di Cassazione — civile, sez. 1, n. 14210/2022, Corte di Cassazione — civile, sez. L, n. 15300/2025, Corte di Cassazione — civile, sez. 1, n. 14016/2025, Corte di Cassazione — civile, sez. 5, n. 19886/2026.
 
 ## Fonti con versione
 - art. 2346 c.c. (Emissione delle azioni) — testo vigente, aggiornamento archivio n.d., versione `ea82c553cfbbfa9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2346
@@ -100,11 +100,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 5, n. 15875/2026 (testo integrale) — versione `f3c5fdc17e42d20a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515875O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 15295/2025 (testo integrale) — versione `ac18eed15fc2297d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L15295O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 9221/2025 (testo integrale) — versione `90c052b25b60bc73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025509221O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 14210/2022 (testo integrale) — versione `679e13e291c0b620` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022114210S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 15300/2025 (testo integrale) — versione `d2fa2c02c60eb7c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L15300O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 14016/2025 (testo integrale) — versione `09df815ea9075b0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025114016O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 33297/2023 (testo integrale) — versione `cc6b04d575f2df49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023533297S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 30903/2025 (testo integrale) — versione `e8f3ba2bfe760fc6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130903O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 11357/2024 (testo integrale) — versione `37dd9072a0e88fe4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024511357S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — penale|33297/2023, pronuncia:Corte di Cassazione — civile|14016/2025, pronuncia:Corte di Cassazione — civile|14210/2022, pronuncia:Corte di Cassazione — civile|15295/2025, pronuncia:Corte di Cassazione — civile|15300/2025

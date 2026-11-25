@@ -1,7 +1,7 @@
 # Diritto di accrescimento
 
-- ID: `ist-cc-diritto-di-accrescimento` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-diritto-di-accrescimento` · materia: successioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 674 c.c., art. 675 c.c., art. 676 c.c., art. 677 c.c..
 
@@ -48,8 +48,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - L'eccezione era però rigettata in quanto secondo la Corte muoveva da un presupposto errato, e cioè che nella fattispecie possa operare il diritto d'accrescimento tra coeredi di cui all'art.674 c.c.e ss.. — _Corte di Cassazione — civile, sez. 2, n. 18519/2024_ (passaggio letto nel testo integrale della pronuncia)
 - a concorrere nella successione legittima con i figli legittimi in base a vocazioni distinte, fondate su titoli successori diversi e in ragione di quote determinate dal concorso, ma contando ciascun legittimo per due: mancando una vocazione congiunta in parti uguali, non poteva verificarsi nei loro reciproci rapporti il fenomeno dell'accrescimento (art. 674 cod. civ.). — _Corte costituzionale, n. 259/1993_ (passaggio letto nel testo integrale della pronuncia)
 - Premesso quanto innanzi, il Tribunale di Catania afferma come nell'ultimo supplemento peritale sia stato calcolato il valore dell'usufrutto sull'intero asse relitto, in considerazione dell'accrescimento ex art. 675 c.c., di spettanza di Giuseppe Cavallaro. — _Corte di Cassazione — civile, sez. 2, n. 23906/2022_ (passaggio letto nel testo integrale della pronuncia)
-- In conseguenza della rinunzia delle figliedella testatrice, istituite eredi universali, erano chiamati allasuccessione, in concorso con il coniuge, anche i genitori e i fratellidella defunta, secondo la regola stabilita dall’art. 677 c.c. La Corte dimerito ha ragionato come se il testamento non fosse mai esistito,considerando le figlie rinunziati, alla stregua di chiamate ex legeoriginariamente con il coniuge.Il terzo motivo denunzia violazione degli art. — _Corte di Cassazione — civile, sez. 2, n. 18000/2026_ (passaggio letto nel testo integrale della pronuncia)
-- di Cass.5037 del 2011, con la quale è stata riconosciuta la validità di una convenzione con la quale il figlio naturale, prima del passaggio in giudicato della sentenza di dichiarazione della paternità, aveva rinunziato dietro corrispettivo, nei confronti dei beneficiari delle disposizioni testamentarie, in ipotesi oggetto di revoca ai sensi dell’art. 678 c.c., a tutti i diritti di natura patrimoniale (ivi compresi quelli successori) derivanti dal suo preteso stato di figlio naturale del testatore. — _Corte di Cassazione — civile, sez. 2, n. 8519/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 8519/2025.
 
 ## Fonti con versione
 - art. 674 c.c. (Accrescimento tra coeredi) — testo vigente, aggiornamento archivio n.d., versione `ac68d00e4f7f632f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art674
@@ -74,8 +73,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 2, n. 18519/2024 (testo integrale) — versione `5eaa9fd46be871e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024218519I&rows=1&wt=json
 - Corte costituzionale, n. 259/1993 (testo integrale) — versione `cc1:01e097bacbd4` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/259
 - Corte di Cassazione — civile, sez. 2, n. 23906/2022 (testo integrale) — versione `0d504cb012547df2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022223906O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18000/2026 (testo integrale) — versione `03b3a7a368680b0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218000S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 8519/2025 (testo integrale) — versione `40b9fdf5c5e3fabb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025208519S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|8519/2025

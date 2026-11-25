@@ -1,6 +1,6 @@
 # Assemblea
 
-- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2363 c.c., art. 2364 c.c., art. 2364-bis c.c., art. 2365 c.c..
@@ -54,11 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - o operato in maniera tecnicamenteineccepibile, guidato anche dalla pluriennale esperienza maturatanel settore specifico quale dottore commercialista e revisorecontabile di chiara fama e di provata rettitudine morale eprofessionale.- Inoltre con riferimento al punto sub D-3) ledoglianze già sollevate da parte avversa per violazione deldisposto dell’art. 2364 c.c. sono del tutto infondate; il fatto chel’avviso di convocazione del 22.04.2011 reciti testualmente chel’Ordine del Giorno sul quale i soci avrebbero dovuto deliberareera: “delibere ai sensi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 14547/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o 1994 risulterebbe che il capitale di tale società non era stato integralmente versato), la sentenza impugnata appare, in effetti, caratterizzata dalle contraddizioni in fatto rimarcate dai ricorrenti, dal momento che essa: espressamente afferma che l'emissione delle obbligazioni (recte, la proposta di emissione di obbligazioni, dal momento che l'art. 2365 cod. civ. attribuiva all'assemblea straordinaria la facoltà di deliberare l'emissione di obbligazioni) venne deliberata dal consiglio di amministrazione di Parfin il giorno 11 dicembre 1995 e che poi l'assemblea straordinaria della stessa società deliberò l'emissione delle obbligazioni, senza peraltro indicare la data in cui tale decisione venne assunta e a — _Corte di Cassazione — civile, sez. 1, n. 5045/2023_ (passaggio letto nel testo integrale della pronuncia)
 - civ.); b) il trasferimento della sede in cornune diverso da quello indicato nell'atto costitutivo e nello statuto, in quanto modificazione statutaria, deve essere deliberato dai soci (assemblea straordinaria per le società per azioni: art. 2365 cod. civ.; assemblea dei soci per le società a responsabilità limitata: artt. — _Corte di Cassazione — civile, sez. 1, n. 4346/2022_ (passaggio letto nel testo integrale della pronuncia)
-- (ex art. 2366 c.c. e 10 dello Statuto)anche senza una elencazione specifica di tali strumenti, e che, ai sensidell’art. — _Corte di Cassazione — civile, sez. 1, n. 15159/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 2367 c.c. in relazioneall’art. — _Corte di Cassazione — civile, sez. 5, n. 29048/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2479 c.c., a differenza della fattispecie di cui all’art. 2367 c.c., dettato per la società per azioni; -con il secondo motivo è stata dedotta, ai sensi dell’art. — _Corte di Cassazione — civile, sez. 6, n. 3574/2023_ (passaggio letto nel testo integrale della pronuncia)
+- I successivi tentativi di convocare l'Assemblea degli azionisti per la revoca del consigliere Petroni, sollecitati dalla richiesta del Ministro dell'economia del 2 agosto 2007, si sono rivelati infruttuosi, sicché il collegio sindacale, agendo ai sensi dell'art. 2367 del codice civile, ha convocato la stessa Assemblea per il 10 settembre. — _Corte costituzionale, n. 69/2009_ (passaggio letto nel testo integrale della pronuncia)
+- Di CristoforoEzio ha impugnato ex art. 2377 c.c. la delibera assunta dall’assemblea deisoci dell’Aca spa in House Providing (Azienda ComprensorialeAcquedottistica) di cui al verbale n. — _Corte di Cassazione — civile, sez. 1, n. 15159/2026_ (passaggio letto nel testo integrale della pronuncia)
+- 3.–– Nel corso di un giudizio civile, proposto per l'annullamento di una delibera di una società a responsabilità limitata ai sensi dell'art. 2377 cod. civ., il Tribunale di Avellino, in composizione collegiale, ha sollevato, in riferimento agli artt. — _Corte costituzionale, n. 321/2007_ (passaggio letto nel testo integrale della pronuncia)
+- - Ed infatti, ove l'opposizione alla fusione sia stata proposta in sede giudiziaria - come in effetti ritengono che debba essere proposta sia la giurisprudenza della Corte di cassazione (che parifica tale opposizione alle impugnative delle delibere assembleari ex art. 2378 c.c.), sia una parte della dottrina -, non può dubitarsi che sarebbe il giudice dell'opposizione - in quanto chiamato a fare applicazione degli artt. — _Corte costituzionale, n. 409/1992_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -66,6 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 5045/2023, Corte di Cassazione — civile, sez. 1, n. 15159/2026, Corte di Cassazione — civile, sez. 5, n. 29048/2026, Corte di Cassazione — civile, sez. 6, n. 3574/2023, Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte di Cassazione — civile, sez. 1, n. 14547/2026.
 
 ## Fonti con versione
 - art. 2363 c.c. (Luogo di convocazione dell'assemblea) — testo vigente, aggiornamento archivio n.d., versione `1388eba409a362e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2363
@@ -89,11 +90,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2379-bis c.c. (Sanatoria della nullità) — testo vigente, aggiornamento archivio n.d., versione `022f87d38d842b62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2379bis
 - art. 2379-ter c.c. (Invalidità delle deliberazioni di aumento o di riduzione del capitale e della emissione di obbligazioni) — testo vigente, aggiornamento archivio n.d., versione `a10537323a2e3a36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2379ter
 - Corte di Cassazione — civile, sez. 1, n. 14547/2026 (testo integrale) — versione `05ae9adaaec1d245` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026114547O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 5045/2023 (testo integrale) — versione `8bd4af57a0c1a320` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023105045O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 4346/2022 (testo integrale) — versione `153474f99ef9b84d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022104346S&rows=1&wt=json
+- Corte costituzionale, n. 69/2009 (testo integrale) — versione `cc1:57322e81b867` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/69
 - Corte di Cassazione — civile, sez. 1, n. 15159/2026 (testo integrale) — versione `a2da2bbac7f50b1c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115159O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29048/2026 (testo integrale) — versione `dafd296d1756a836` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529048O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 3574/2023 (testo integrale) — versione `a35f123853f3787c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023603574O&rows=1&wt=json
+- Corte costituzionale, n. 321/2007 (testo integrale) — versione `cc1:ba2f9dbc201a` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/321
+- Corte costituzionale, n. 409/1992 (testo integrale) — versione `cc1:2dee722d561d` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/409
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|69/2009, pronuncia:Corte di Cassazione — civile|29048/2026, pronuncia:Corte di Cassazione — civile|3574/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|5045/2023

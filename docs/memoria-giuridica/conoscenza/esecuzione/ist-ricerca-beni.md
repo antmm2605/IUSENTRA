@@ -1,7 +1,7 @@
 # Ricerca telematica dei beni (art. 492-bis)
 
-- ID: `ist-ricerca-beni` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricerca-beni` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di ricerca telematica dei beni all'ufficiale giudiziario (o al presidente del tribunale se c'è pericolo nel ritardo).
 
@@ -46,7 +46,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - inanza, con la quale, eseguito pignoramentDoat a pubblicazione 07/08/2026presso terzi per crediti di lavoro, erano state assegnate lesomme pignorate per crediti di lavoro e liquidate le spese dilite, ha respinto il ricorso di Edilcassa Veneto con la quale sidenunziava la mancata liquidazione delle spese di lite afferential procedimento attivato ex art. 492 bis c.p.c.Il giudice dell’esecuzione aveva infatti assegnato le sommepignorate e liquidato le spese di lite, non determinandole conriferimento all'attività posta in essere, ex art. — _Corte di Cassazione — civile, sez. L, n. 24518/2026_ (passaggio letto nel testo integrale della pronuncia)
 - con la quale il debitore era statocondannato a pagare al difensore a titolo di compenso professionale lasomma di euro 900,00 oltre accessori di legge, nonché spese di liteliquidate in euro 400,00 spese generali, IVA e CPA - e coltivando poil’azione esecutiva, rimasta infruttuosa anche all’esito delle ricerche aisensi dell’art. 492-bis c.p.c. e del pignoramento presso terzi.3. — _Corte di Cassazione — civile, sez. 2, n. 21687/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e 1486/2026 e adottate le necessarie iniziative, ha avanzato una seconda istanza di liquidazione, di nuovo respinta.In seguito ad ulteriore attività, ha presentato una terza richiesta diliquidazione che, pur accolta, aveva escluso, ai fini della liquidazione delcompenso, l’istanza ex art. 492 bis c.p.c. e le ulteriori procedure giudiziarie direcupero credito.Contro questa decisione Andrea Massimo Serravallo ha proposto opposizioneche il Tribunale di Milano, con il decreto impugnato, ha rigettato.Andrea Massimo Serravallo ha proposto ricorso per cassazione sulla base diun motivo.Il Ministero della Giustizia ha depositato atto di costituzione.Il ri — _Corte di Cassazione — civile, sez. 2, n. 19294/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - Regola di Lex «es_ricerca_beni»
@@ -54,6 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 19294/2026.
 
 ## Fonti con versione
 - art. 492-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `de0fba3aaa0a58e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art492bis!vig=2022-10-17
@@ -62,7 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 155-quinquies disp. att. c.p.c. (Accesso alle banche dati tramite i gestori) — testo vigente, aggiornamento archivio n.d., versione `c1a74b86dbc465b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1941-12-18;1368~art155quinquies
 - Corte di Cassazione — civile, sez. L, n. 24518/2026 (testo integrale) — versione `c0ba528f61df423b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24518O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 21687/2026 (testo integrale) — versione `12357fbd7c39b32b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221687O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19294/2026 (testo integrale) — versione `1a507c373b93743f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219294O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -70,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19294/2026

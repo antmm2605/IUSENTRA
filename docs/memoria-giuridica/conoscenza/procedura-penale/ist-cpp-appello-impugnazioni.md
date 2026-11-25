@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..
@@ -57,11 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - a alla penadi mesi due di arresto ed euro 2.300,00 di ammenda per il reato previstodall’art.116, commi 15 e 17, Codice della strada.Va premesso che, essendo stata pronunciata una condanna congiunta apena detentiva e a pena pecuniaria, non si verte nell'ambito dei casi diinappellabilità della sentenza da parte dell'imputato, così come delineatedall’art.593 cod.proc.pen.; si verte, pertanto, in una fattispecie di ricorso direttoper Cassazione ai sensi dell’art.569 cod.proc.pen..Tanto premesso, i due motivi di ricorso sono inammissibili in quanto riferitialle ipotesi di cui all’art.606, comma 1, lett.d) ed e), cod.proc.pen., nondeducibili in sede di ricorso immediato ai sensi dell’art.569. — _Corte di Cassazione — penale, sez. 7, n. 40378/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Questa previsione è fatta salva dall’art. 593 cod. proc. pen., comeriformato dall’art. — _Corte di Cassazione — penale, sez. 4, n. 39902/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Procuratore generale della Repubblica presso la Corte di appello diBrescia ha proposto ricorso avverso la sentenza inappellabile (art. 593, comma2, cod. proc. pen.) resa dal giudice monocratico del Tribunale di Bergamo, perreato che prevede la citazione diretta a giudizio, che, all’esito del dibattimento,sulle conclusioni rassegnate dalle parti, ha assolto l’imputato per essere i reati alui ascritti (più episodi di truffa nel pedaggio autostradale commessi dal 4 luglioal 13 agosto 2019) non punibili, ai sens — _Corte di Cassazione — penale, sez. 2, n. 39669/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Delega al Governo in materia di competenza penale del giudice di pace e modifica dell'articolo 593 del codice di procedura penale), l'art. — _Corte costituzionale, n. 45/2024_ (passaggio letto nel testo integrale della pronuncia)
 - Delega al Governo in materia di competenza penale del giudice di pace e modifica dell'articolo 593 del codice di procedura penale), aveva fissato, in modo preciso ed esauriente, il principio e criterio direttivo in presenza di malattia, con determinazione per relationem (sono menzionate le sentenze n. — _Corte costituzionale, n. 166/2023_ (passaggio letto nel testo integrale della pronuncia)
 - a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 593 del codice di procedura penale, come sostituito dall'art. — _Corte costituzionale, n. 34/2020_ (passaggio letto nel testo integrale della pronuncia)
+- pen., è impugnabile con appello dalProcuratore della Repubblica e dal Procuratore generale nei casi previsti dall'art.593-bis, comma 2, cod. proc. pen., e poi da quest'utimo ricorribile percassazione ai sensi dell'art. — _Corte di Cassazione — penale, sez. 4, n. 38321/2026_ (passaggio letto nel testo integrale della pronuncia)
+- pen.,la sentenza di non luogo a procedere è appellabile dal procuratore dellaRepubblica e, nei limiti di cui all’art. 593 bis cod. proc. pen., dal procuratoregenerale presso la corte d’appello. — _Corte di Cassazione — penale, sez. 4, n. 36879/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -69,6 +69,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- art. 593 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 26/2007); il testo va letto con le pronunce della Corte.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026, Corte di Cassazione — penale, sez. 3, n. 26085/2026, Corte di Cassazione — penale, sez. 7, n. 18472/2026, Corte di Cassazione — penale, sez. 5, n. 13777/2026, Corte costituzionale, n. 296/2005.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
@@ -88,11 +90,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 604 c.p.p. (Questioni di nullità) — testo vigente, aggiornamento archivio n.d., versione `b8b7e8f459051a99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art604
 - art. 605 c.p.p. (Sentenza) — testo vigente, aggiornamento archivio n.d., versione `b78cc2945986df00` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art605
 - Corte di Cassazione — penale, sez. 7, n. 40378/2026 (testo integrale) — versione `f2e3d34fd4a0e2b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740378O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 39902/2026 (testo integrale) — versione `c849e31e0a8ed3f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439902S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 39669/2026 (testo integrale) — versione `b22a90ab0f3c60f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239669S&rows=1&wt=json
 - Corte costituzionale, n. 45/2024 (testo integrale) — versione `cc1:092c3bb68d76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/45
 - Corte costituzionale, n. 166/2023 (testo integrale) — versione `cc1:367e1699eee8` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/166
 - Corte costituzionale, n. 34/2020 (testo integrale) — versione `cc1:2d9620cf916b` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/34
+- Corte di Cassazione — penale, sez. 4, n. 38321/2026 (testo integrale) — versione `4e7a66865e138a4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438321S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 4, n. 36879/2026 (testo integrale) — versione `96bae7724965f31d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026436879S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|36879/2026, pronuncia:Corte di Cassazione — penale|38321/2026, pronuncia:Corte di Cassazione — penale|39669/2026, pronuncia:Corte di Cassazione — penale|39902/2026
+- r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti

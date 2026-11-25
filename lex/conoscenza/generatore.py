@@ -435,6 +435,17 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             continue
         if n.nota_commi:
             f["comma_pertinente"], f["nota_commi"] = n.comma, n.nota_commi
+        from .testo_norme import abrogazione_nelle_note
+
+        nota_abr = abrogazione_nelle_note(n.chiave)
+        if nota_abr:
+            f["nota_abrogazione_note"] = nota_abr
+            lacune.append(f"{f['citazione']}: le note di aggiornamento di Normattiva riportano l'abrogazione («{nota_abr}»); "
+                          f"il testo resta stampato ma le sue frasi non sono riportate nella scheda.")
+        sentenze_cost = _illegittimita_nelle_note(n.chiave)
+        if sentenze_cost:
+            lacune.append(f"{f['citazione']}: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità "
+                          f"costituzionale ({', '.join(sentenze_cost)}); il testo va letto con le pronunce della Corte.")
         riferimento.append(f)
         if f.get("applicabile_dal"):
             lacune.append(f"{f['citazione']}: testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 "
@@ -446,6 +457,8 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     # Termini dell'istituto: il nome e il significato delle sole regole proprie (una regola condivisa con altri istituti,
     # come il decreto ingiuntivo nella scheda del TFR, non rende pertinente un passaggio sul suo tema).
     termini, scartate = termini_istituto(ist.nome, tuple(r for r in ist.regole if r == ist.id or _istituti_della_regola().get(r, 0) == 1)), []
+    termini_orient = termini | _radici_descrizione(ist, riferimento)
+    scartate_orient: list[str] = []
     # Orientamenti: solo pronunce con il passaggio letto che cita la norma; prima le norme della conclusione.
     for chiave in list(dict.fromkeys([f["chiave"] for v in sez["rimedi"] + sez["presupposti"] for f in v["fonti"]]
                                      + [f["chiave"] for f in riferimento])):
@@ -470,6 +483,11 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                     voce["etichetta"] = "Questione affrontata dalla pronuncia"
                     _aggiungi(sez["questioni"], voce)
                 continue
+            # Orientamenti: il passaggio deve parlare dell'istituto (un termine dell'istituto, dei sinonimi o della rubrica
+            # della norma) e non essere il solo racconto dei motivi o dei fatti delle parti.
+            if not _orientamento_utile(p["passaggio"], termini_orient):
+                scartate_orient.append(p["estremi"])
+                continue
             if len(sez["orientamenti"]) < 6:
                 _aggiungi(sez["orientamenti"], voce)
             if p.get("tipo_testo") == "massima":
@@ -477,6 +495,9 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         if len(sez["orientamenti"]) >= 6 and len(sez["questioni"]) >= 6:
             break
 
+    if scartate_orient:
+        lacune.append(f"{len(scartate_orient)} passaggi delle pronunce non riportati fra gli orientamenti perché non parlano "
+                      f"dell'istituto o riferiscono solo i motivi delle parti: {', '.join(scartate_orient[:6])}.")
     if scartate:
         lacune.append(f"{len(scartate)} passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema "
                       f"(nella stessa finestra mancano la norma o un termine dell'istituto): {', '.join(scartate[:6])}.")
@@ -610,6 +631,55 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         "dipendenze": {k: v.get("versione", "") for k, v in fonti.items()},
         "impronta": impronta(contenuto),
     }
+
+
+def _illegittimita_nelle_note(chiave: str) -> list[str]:
+    """Le sentenze della Corte costituzionale che, secondo le note di aggiornamento del testo vigente, hanno dichiarato
+    illegittima una parte dell'articolo («La Corte costituzionale, con sentenza 1-10 giugno 1966, n. 63 … ha dichiarato
+    l'illegittimità»)."""
+    from lex.harness.norme import testo_norma
+
+    t = testo_norma(chiave)
+    if t is None:
+        return []
+    out = []
+    for m in re.finditer(r"Corte [Cc]ostituzionale,?\s+con (?:la )?sentenza\s+([^,]{0,40}?(\d{4}))?,?\s*n\.\s*(\d+)"
+                         r"[^;]{0,300}?ha dichiarato l'illegittimit", t.testo):
+        anno = m.group(2) or ""
+        voce = f"Corte cost. n. {m.group(3)}" + (f"/{anno}" if anno else "")
+        if voce not in out:
+            out.append(voce)
+    return out[:6]
+
+
+def _radici_descrizione(ist: Istituto, riferimento: list[dict[str, Any]]) -> frozenset[str]:
+    """Radici delle parole dei sinonimi dell'istituto e delle rubriche delle sue norme (per la pertinenza dei passaggi)."""
+    from lex.harness.norme import normalizza
+
+    testi = list(ist.extra.get("sinonimi", [])) + [f.get("rubrica", "") for f in riferimento]
+    return frozenset(w[:7] for t in testi for w in re.findall(r"[a-z]+", normalizza(t)) if len(w) >= 6 and w not in
+                     _PAROLE_GENERICHE)
+
+
+# Racconto dello svolgimento del processo (chi ha convenuto chi, che cosa ha chiesto la parte): non è un orientamento.
+_RACCONTO = re.compile(r"\b(?:espon\w+|convenn\w+|conveniva|chiedendo|chiedeva|propos\w+ (?:ricorso|appello|domanda)|"
+                       r"(?:contro)?ricorrent\w+|appellant\w+|attor\w+|attric\w+|convenut\w+|resistent\w+|si duole|"
+                       r"lamentav\w+|deducev\w+|motivo di ricorso|con il (?:primo|secondo|terzo) motivo)\b", re.I)
+_PAROLE_GENERICHE = frozenset("disposizioni generali articolo articoli codice decreto legislativo norme comma commi".split())
+
+
+def _orientamento_utile(passaggio: str, termini: frozenset[str]) -> bool:
+    from lex.harness.norme import piano
+
+    from .trasversali import NARRAZIONE
+
+    t = piano(passaggio)
+    if len(t) < 40:
+        return False
+    if (NARRAZIONE.search(t) or _RACCONTO.search(t)) and not e_motivazione(passaggio):
+        return False
+    parole = re.findall(r"[a-z]+", t)
+    return any(w.startswith(r) for w in parole for r in termini)
 
 
 def _sintesi(ist: Istituto, rimedi: list[str], giudici: list[str], riferimento: list[dict[str, Any]]) -> str:

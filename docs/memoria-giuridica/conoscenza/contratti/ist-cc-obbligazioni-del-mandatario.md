@@ -1,7 +1,7 @@
 # Obbligazioni del mandatario
 
-- ID: `ist-cc-obbligazioni-del-mandatario` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-mandatario` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1710 c.c., art. 1711 c.c., art. 1712 c.c., art. 1713 c.c..
 
@@ -45,11 +45,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - ampio e generale,mentre il riferimento allo «smobilizzo crediti nazionali ed export eoperazioni import» aveva funzione meramente esemplificativa;b) la violazione degli obblighi informativi della banca mandataria poichéil contratto prevedeva espressamente, al punto 10, l’esonero della bancadall’obbligo di effettuare le comunicazioni previste dagli artt. 1710,secondo comma, 1712 e 1713 c.c., al punto 8 del medesimo contrattoponeva a carico del mandante l’onere di mantenersi informato sullecondizioni patrimoniali della beneficiaria e sull’andamento dei rapporti diquest’ultima con la banca, rispetto ai quali la mandante disponeva diconcreti strumenti per conoscere la sua situazione economica tanto chedai documenti prodotti emergeva che — _Corte di Cassazione — civile, sez. 1, n. 27047/2026_ (passaggio letto nel testo integrale della pronuncia)
-- erato (fallimento)", mentre ben diversa sarebbe la situazione che si viene a creare con la morte della parte; che, secondo il giudice a quo sostenere che la tutela del soggetto legittimato a proseguire il giudizio in luogo del suo dante causa sarebbe assicurata dalle norme che disciplinano le obbligazioni del mandatario, tra cui, in particolare, l'art. 1710 cod. civ., come affermato dalla sentenza n. — _Corte costituzionale, n. 151/2000_ (passaggio letto nel testo integrale della pronuncia)
 - 2 della stessa norma, di fallimento del mandatario) e dell'art. 1710 cod. civ. A tenore dei quali "quando il mandato si estingue per morte od incapacità sopravvenuta" (come nel caso di fallimento) "del mandante, il mandatario che ha iniziato l'esecuzione deve continuarla se vi è pericolo nel ritardo" (art. — _Corte costituzionale, n. 136/1992_ (passaggio letto nel testo integrale della pronuncia)
-- one le soleoperazioni consentite mediante la linea di credito; in secondo luogo, l'art.1364 c.c., poiché il giudice d'appello avrebbe ampliato indebitamente ilsignificato dell'accordo, finendo per legittimare utilizzi del credito che ladocumentazione contrattuale non contemplava.c) Inoltre, sotto l’ulteriore profilo dell’erronea applicazione degli artt.1711 e 1717 c.c., la Corte d'appello avrebbe ritenuto che Intesa Sanpaolo Singapore potesse, nell'esercizio della propria attività esecutiva, adottareautonome determinazioni circa le modalità di utilizzo della linea di credito,mentre, po — _Corte di Cassazione — civile, sez. 1, n. 27047/2026_ (passaggio letto nel testo integrale della pronuncia)
 - arte trasmittente di impostareautonomamente la data e l’ora di inoltro del messaggio con laconseguenza che la data impressa nelle scritture prodotte [era]priva della necessaria certezza come invece, ad esempio, latimbratura postale quando viene eseguita da un pubblicoufficiale»;- era infondato anche il richiamo all'approvazione tacita previstadall'art. 1712 c.c., con riferimento alla comunicazionedell'eseguito mandato, a fronte della quale il silenzio delmandante poteva valere come assenso alle operazioni svolte,laddove il successivo art. — _Corte di Cassazione — civile, sez. 3, n. 9168/2026_ (passaggio letto nel testo integrale della pronuncia)
 - per tutte le operazioni regolate in conto corrente) ed elementi di altri negozi: tanto non basta, tuttavia, a far credere che il rendiconto della banca per l'attività prestata in esecuzione del contratto trovi la sua disciplina nella regola posta dall'art. 1712 c.c.; vero è invece, che in tema di conto corrente bancario ha fondamento applicativo l'art. — _Corte di Cassazione — civile, sez. 1, n. 32269/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 1856 c.c., che assoggetta alle regole del mandatol’esecuzione degli incarichi conferiti alla banca, e l’art. 1713 c.c.,che impone al mandatario di rendere il conto del propriooperato.− conclude che la Corte territoriale, limitandosi a negarel’applicabilità delle norme sul mandato e ponendo a carico dellacorrentista le conseguenze della mancata produzione deicontratti, avrebbe violato gli artt. — _Corte di Cassazione — civile, sez. 1, n. 27804/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ai sensi dell’art.1714 c.c. il mandatario doveva corrispondere al mandante gli interessi legali con decorrenza dal giorno in cui avrebbe dovuto fargliene consegna. — _Corte di Cassazione — civile, sez. 1, n. 31662/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 151/2000, Corte di Cassazione — civile, sez. 1, n. 27047/2026, Corte di Cassazione — civile, sez. 1, n. 27716/2026, Corte costituzionale, n. 86/2025, Corte costituzionale, n. 101/2023, Corte di Cassazione — civile, sez. 2, n. 9393/2025.
 
 ## Fonti con versione
 - art. 1710 c.c. (Diligenza del mandatario) — testo vigente, aggiornamento archivio n.d., versione `3b7e8ef00c99517a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1710
@@ -74,10 +75,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte di Cassazione — civile, sez. 1, n. 27047/2026 (testo integrale) — versione `0da06f33d1e3195d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127047O&rows=1&wt=json
-- Corte costituzionale, n. 151/2000 (testo integrale) — versione `cc1:8a4f8d639d2b` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/151
 - Corte costituzionale, n. 136/1992 (testo integrale) — versione `cc1:ae63c781eb54` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/136
 - Corte di Cassazione — civile, sez. 3, n. 9168/2026 (testo integrale) — versione `03f906f44e9f7a54` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309168O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 32269/2025 (testo integrale) — versione `5a50316bc902a664` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132269O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27804/2026 (testo integrale) — versione `4e6ee666d3d33659` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127804O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 31662/2024 (testo integrale) — versione `169cc376112b4a45` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024131662O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte di Cassazione — civile|27804/2026, pronuncia:Corte costituzionale|151/2000
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31662/2024, pronuncia:Corte di Cassazione — civile|27716/2026

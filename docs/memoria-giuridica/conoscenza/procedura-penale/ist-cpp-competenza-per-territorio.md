@@ -1,7 +1,7 @@
 # Competenza per territorio
 
-- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 8 c.p.p., art. 9 c.p.p., art. 10 c.p.p., art. 11 c.p.p..
 
@@ -43,12 +43,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il primo motivo, il ricorrente deduce violazione degli artt. 8, 9 e 16 cod.proc. pen. nonché carenza e manifesta illogicità della motivazione in ordine alrigetto dell’eccezione di incompetenza territoriale, sollevata sin dall’udienzapreliminare in favore del Tribunale di Palmi o, in subordine, di quello di ReggioCalabria.2.1. — _Corte di Cassazione — penale, sez. 2, n. 39097/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Stante l'inapplicabilità dell'art. 8 cod. proc. pen., sarebbe in questo caso pertinente l'art. — _Corte costituzionale, n. 66/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen.).Orbene, attesa la natura sostanziale di sentenza da attribuirsi alprovvedimento impugnato, reputa la Corte che, a seguito dell’annullamento dellostesso, il rinvio per nuovo giudizio vada disposto non alla Corte di appelloindividuata ai sensi dell’art. 11 cod. proc. pen. (art. — _Corte di Cassazione — penale, sez. 6, n. 36696/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Con sentenza emessa in data 22 ottobre 2024, il Giudice dell'udienza preliminare del Tribunale di Perugia ha, infatti, riconosciuto la competenza funzionale del Giudice dell'udienza preliminare del Tribunale di Firenze in applicazione del criterio di cui all'art. 11 cod. proc. pen., in quanto Emilia Fargnoli, 4persona offesa nell'ambito del presente procedimento, medio tempore aveva assunto le funzioni di Presidente del Tribunale di Terni. — _Corte di Cassazione — penale, sez. 6, n. 35702/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., secondo cui la Cassazione, quando accoglie il ricorso avverso l'ordinanza di inammissibilità della richiesta, rinvia il giudizio di revisione ad altra corte d'appello, individuata secondo i criteri di cui all'art. 11 cod. proc. pen. (nella specie, si sarebbe dovuto trattare della Corte d'appello di Perugia). — _Corte costituzionale, n. 103/2023_ (passaggio letto nel testo integrale della pronuncia)
 - Il passaggio da funzioni giudicanti a funzioni requirenti, e viceversa, non è consentito all'interno dello stesso distretto, né all'interno di altri distretti della stessa regione, né con riferimento al capoluogo del distretto di corte di appello determinato ai sensi dell'articolo 11 del codice di procedura penale in relazione al distretto nel quale il magistrato presta servizio all'atto del mutamento di funzioni. — _Corte costituzionale, n. 58/2022_ (passaggio letto nel testo integrale della pronuncia)
+- 6 CEDU, con riferimento all’erroneaapplicazione degli artt. 11-bis e 11, comma 3, cod. proc. pen. La difesa avevadedotto in appello che, poiché il procedimento coinvolgeva magistrati addetti allaDirezione Nazionale Antimafia (in qualità di persone offese o comunque in rapportofunzionale con i fatti per cui è processo), doveva applicarsi l’art. — _Corte di Cassazione — penale, sez. 5, n. 14851/2026_ (passaggio letto nel testo integrale della pronuncia)
+- capitolino evidenziava che tra gli indagati vi era il magistrato Giovanni Pio Luciano Melillo, che lo stesso ricopriva l'ufficio di Procuratore nazionale antimafia e antiterrorismo e che, pertanto, doveva essere applicata la speciale regola attributiva della competenza prevista dall'art. 11 bis cod. proc. pen. con estensione anche ai fatti connessi ai sensi dell'articolo 12 cod. — _Corte di Cassazione — penale, sez. 1, n. 33972/2025_ (passaggio letto nel testo integrale della pronuncia)
+- 287100 – 01 ) , che l a regola determinativa della competenzaprevista d all’art. 11 - bis cod. proc. pen. , attraverso il richiamo all’art. — _Corte di Cassazione — penale, sez. 1, n. 33750/2025_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39097/2026, Corte costituzionale, n. 66/2025, Corte di Cassazione — penale, sez. 6, n. 36696/2026, Corte costituzionale, n. 103/2023, Corte costituzionale, n. 91/2014.
 
 ## Fonti con versione
 - art. 8 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `ac569745b57e3167` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art8
@@ -64,12 +64,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 11 c.p.p. (Competenza per i procedimenti riguardanti i magistrati) — testo vigente, aggiornamento archivio n.d., versione `50ad386d89686275` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11
 - art. 11-bis c.p.p. (Competenza per i procedimenti riguardanti i magistrati della Direzione nazionale antimafia) — testo vigente, aggiornamento archivio n.d., versione `feb6d86a6554921b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11bis
 - art. 173 c.p.p. (Termini a pena di decadenza. Abbreviazione) — testo vigente, aggiornamento archivio n.d., versione `98a33491ffed9e98` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art173
-- Corte di Cassazione — penale, sez. 2, n. 39097/2026 (testo integrale) — versione `8950b473bc5c0d43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239097S&rows=1&wt=json
-- Corte costituzionale, n. 66/2025 (testo integrale) — versione `cc1:bdb266ab1682` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/66
-- Corte di Cassazione — penale, sez. 6, n. 36696/2026 (testo integrale) — versione `43a82680a732035d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636696S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 35702/2026 (testo integrale) — versione `ac7f52f81e2b22c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026635702O&rows=1&wt=json
-- Corte costituzionale, n. 103/2023 (testo integrale) — versione `cc1:80e7df25a092` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/103
 - Corte costituzionale, n. 58/2022 (testo integrale) — versione `cc1:7579dbde0c9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/58
+- Corte di Cassazione — penale, sez. 5, n. 14851/2026 (testo integrale) — versione `70f6cbacd41c8001` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026514851S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 33972/2025 (testo integrale) — versione `5704427b202adb36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025133972S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 33750/2025 (testo integrale) — versione `fb2453099e19ad9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025133750S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte costituzionale|103/2023, pronuncia:Corte costituzionale|66/2025, pronuncia:Corte di Cassazione — penale|36696/2026, pronuncia:Corte di Cassazione — penale|39097/2026

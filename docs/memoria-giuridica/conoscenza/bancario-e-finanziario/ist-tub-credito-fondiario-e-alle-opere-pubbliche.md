@@ -1,7 +1,7 @@
 # Credito fondiario e alle opere pubbliche
 
-- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 38 d.lgs. 385/1993 (TUB), art. 39 d.lgs. 385/1993 (TUB), art. 40 d.lgs. 385/1993 (TUB), art. 40-bis d.lgs. 385/1993 (TUB).
 
@@ -16,7 +16,7 @@
 - Ai fini dell'iscrizione ipotecaria le banche possono eleggere domicilio presso la propria sede. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la stipulazione del contratto e l'erogazione del denaro formino oggetto di atti separati, il conservatore dei registri immobiliari, in base alla quietanza rilasciata dal beneficiario del finanziamento, esegue, a margine dell'iscrizione già presa, l'annotazione dell'avvenuto pagamento e dell'eventuale variazione degli interessi convenuta dalle parti; in tal caso l'ipoteca iscritta fa collocare nello stesso grado gli interessi nella misura risultante dall'annotazione stessa. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - L'adeguamento dell'ipoteca si verifica automaticamente se la nota d'iscrizione menziona la clausola di indicizzazione. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Essi hanno inoltre il diritto di ottenere la parziale liberazione di uno o più immobili ipotecati quando, dai documenti prodotti o da perizie, risulti che per le somme ancora dovute i rimanenti beni vincolati costituiscono una garanzia sufficiente ai sensi dell'art. 38. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Essi hanno inoltre il diritto di ottenere la parziale liberazione di uno o più immobili ipotecati quando, dai documenti prodotti o da perizie, risulti che per le somme ancora dovute i rimanenti beni vincolati costituiscono una garanzia sufficiente ai sensi dell'art. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Ai fini di cui all' articolo 2878 del codice civile e in deroga all' articolo 2847 del codice civile , l'ipoteca iscritta a garanzia di obbligazioni derivanti da contratto di mutuo stipulato o accollato a seguito di frazionamento, anche ai sensi del decreto legislativo 20 giugno 2005, n. 122 , ancorchè annotata su titoli cambiari, si estingue automaticamente alla data di estinzione dell'obbligazione garantita ... . — _art. 40-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,12 +48,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1.4.- Il giudice rimettente, pertanto, conclude nel senso che il “meccanismo combinato” dell'art. 38 del d.lgs. n. 385 del 1993 e dell'art. — _Corte costituzionale, n. 175/2004_ (passaggio letto nel testo integrale della pronuncia)
-- La deducente osserva, in proposito, che, anche se fosse dichiarata incostituzionale tale norma, il credito fondiario resterebbe parimenti esentato dalla revocatoria fallimentare in virtù dell'art. 39, comma 4, del d.lgs. n. 385 del 1993 (non censurato dal rimettente), il quale stabilisce: «Le ipoteche a garanzia dei finanziamenti non sono soggette a revocatoria fallimentare quando siano state iscritte dieci giorni prima della pubblicazione della sentenza dichiarativa di fallimento. — _Corte costituzionale, n. 175/2004_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 40 d. lgs. n. 385/1993 (TUB), nellaparte in cui la sentenza impugnata ha ritenuto assorbito il motivo diappello della banca appellante, secondo cui pattuizioni contrattualieventuali come la commissione di estinzione anticipata e il tasso di mora(non corrisposto in concreto nel caso di specie) non dovessero rientrarenel calcolo del tasso soglia, trattandosi di usura orig — _Corte di Cassazione — civile, sez. 1, n. 12810/2026_ (passaggio letto nel testo integrale della pronuncia)
 - Quanto alla domanda di estinzione, il Tribunale vicentino rilevava come la “cancellazione” dell’ipoteca presupponga l’adempimento dell’obbligazione garantita, secondo quanto si evince dal testo dell’art. 40 - bis del d.lgs. n. 385 del 1993, che richiede il rilascio di quietanza.Esperito gravame dal Bellin, il giudice d’appello lo respingeva, ma con motivazione del tutto diversarispetto a quella del primo giudice. — _Corte di Cassazione — civile, sez. 3, n. 23404/2024_ (passaggio letto nel testo integrale della pronuncia)
-- sta insinuata al passivo del fallimento.Instauratosi il contraddittorio, il Tribunale di Rovigo, inaccoglimento dell’opposizione, attribuì tutto il ricavato dellavendita immobiliare al fallimento, statuendo che la bancacreditrice ipotecaria, pur avendo diritto di procedere in viaesecutiva in pendenza del fallimento della proprietariadell’immobile (art. 41, comma 2, d.lgs. n. 385 del 1993, «Testounico delle leggi in materia bancaria e creditizia»), non potevarendersi assegnataria in via definitiva della somma ricavata, inmancanza della previa insinuazione al passivo della proceduraconcorsuale.Contro la sentenza del tribunale, Banca dei Monti dei Paschidi Siena S.p.A. — _Corte di Cassazione — civile, sez. 1, n. 9783/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2, 3, 41 e 111 della Costituzione, dell'art. 41, comma 1, del decreto legislativo n. 385 del 1993, in relazione all'art. — _Corte costituzionale, n. 95/2006_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -61,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 175/2004, Corte costituzionale, n. 175/2004, Corte di Cassazione — civile, sez. 1, n. 12810/2026, Corte di Cassazione — civile, sez. 1, n. 9783/2026, Corte costituzionale, n. 95/2006.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 187/2006.
 
 ## Fonti con versione
@@ -70,12 +66,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 40-bis d.lgs. 385/1993 (TUB) (Cancellazione delle ipoteche) — testo vigente, aggiornamento archivio n.d., versione `78a622ba47a01840` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art40bis
 - art. 41 d.lgs. 385/1993 (TUB) (Procedimento esecutivo) — testo vigente, aggiornamento archivio n.d., versione `b2d23e938e9c0795` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art41
 - art. 42 d.lgs. 385/1993 (TUB) (Nozione di credito alle opere pubbliche) — testo vigente, aggiornamento archivio n.d., versione `102cccbe86abb8fa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art42
-- Corte costituzionale, n. 175/2004 (testo integrale) — versione `cc1:f68d055db976` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/175
-- Corte di Cassazione — civile, sez. 1, n. 12810/2026 (testo integrale) — versione `4d857a6d840bea28` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112810O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 23404/2024 (testo integrale) — versione `bfc464968ce10ad1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024323404O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 9783/2026 (testo integrale) — versione `6bada1aee1bea0ce` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026109783O&rows=1&wt=json
-- Corte costituzionale, n. 95/2006 (testo integrale) — versione `cc1:9da7c9d579c7` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/95
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|175/2004, pronuncia:Corte costituzionale|95/2006, pronuncia:Corte di Cassazione — civile|12810/2026, pronuncia:Corte di Cassazione — civile|23404/2024, pronuncia:Corte di Cassazione — civile|9783/2026
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|175/2004, pronuncia:Corte costituzionale|95/2006, pronuncia:Corte di Cassazione — civile|9783/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12810/2026

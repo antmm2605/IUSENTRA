@@ -1,7 +1,7 @@
 # Obbligazioni alternative
 
-- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 1 · ultimo controllo 25/11/2026 12:51
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1285 c.c., art. 1286 c.c., art. 1287 c.c., art. 1288 c.c..
 
@@ -45,12 +45,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e/o dell’art. 1285 c.c. e/o dell'art. — _Corte di Cassazione — civile, sez. 1, n. 22582/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e l’art. 1286 c.c., non sarebberoapplicabili alla fattispecie, riguardando la materia successoria.Tra l’altro, la conclusione dei controlli sarebbe rimessa ad unavalutazione del tutto discrezionale del Comune, slegata da parametrioggettivi.17. — _Corte di Cassazione — civile, sez. 1, n. 27861/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e/o dell'art. 1286 c.c. inrelazione all’art. — _Corte di Cassazione — civile, sez. 1, n. 22582/2026_ (passaggio letto nel testo integrale della pronuncia)
 - L’art. 1287 cod. civ. (e l’operatività del meccanismoin esso previsto) presuppone, infatti , la pariteticità delle obbligazioni, non riscontrabile invece nell’ambito della collazione, rispetto alla quale, come è stato autorevolmente sostenuto in dottrina, si può al più parlare di “obbligazione con facoltà alternative”, dove l’obbligazione principale è quella costituita — _Corte di Cassazione — civile, sez. 2, n. 19072/2024_ (passaggio letto nel testo integrale della pronuncia)
-- regolati dalla disposizione di legge ex art. 1287 del codice civile». — _Corte di Cassazione — civile, sez. 5, n. 33973/2021_ (passaggio letto nel testo integrale della pronuncia)
 - Ulteriormente assumono che sia stato violato l'art.1288 cod. civ., in quanto essendo impossibile il trasferimento delle due unità immobiliari del primo piano separate, senza il completamento della pratica di condono edilizio e di frazionamento, per tale obbligazione non poteva essere neppure preteso il pagamento, e l'unica obbligazione era quella del trasferimento dell'intera unità del primo piano. — _Corte di Cassazione — civile, sez. 2, n. 19680/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Diversamente, se la prestazione è divenuta impossibile prima della concentrazione, giusta l’art. 1288 cod. civ., l'obbligazione alternativa torna semplice, sicché dovrà eseguirsi la prestazione rimasta. — _Corte di Cassazione — civile, sez. 1, n. 33778/2024_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Strumenti del software
 - nessuno
@@ -58,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 22582/2026, Corte di Cassazione — civile, sez. 1, n. 27861/2026, Corte di Cassazione — civile, sez. 1, n. 22582/2026, Corte di Cassazione — civile, sez. 5, n. 33973/2021, Corte di Cassazione — penale, sez. 3, n. 17894/2025, Corte di Cassazione — penale, sez. 2, n. 14483/2025.
 - 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28788/2026.
 
 ## Fonti con versione
@@ -75,11 +73,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
-- Corte di Cassazione — civile, sez. 1, n. 22582/2026 (testo integrale) — versione `143725d8ed3bb7eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122582O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27861/2026 (testo integrale) — versione `93e45e2b374c6b27` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127861O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 19072/2024 (testo integrale) — versione `d26412f839582d15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024219072O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 33973/2021 (testo integrale) — versione `453e79c881d40f6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021533973O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 19680/2025 (testo integrale) — versione `f1a3416a34187bd5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025219680O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 33778/2024 (testo integrale) — versione `a1dd2abfed35b145` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024133778O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33778/2024, pronuncia:Corte di Cassazione — civile|22582/2026, pronuncia:Corte di Cassazione — civile|27861/2026, pronuncia:Corte di Cassazione — civile|33973/2021

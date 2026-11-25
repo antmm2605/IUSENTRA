@@ -1,6 +1,6 @@
 # Assegnazione e della vendita (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.c., art. 530 c.p.c., art. 531 c.p.c., art. 532 c.p.c..

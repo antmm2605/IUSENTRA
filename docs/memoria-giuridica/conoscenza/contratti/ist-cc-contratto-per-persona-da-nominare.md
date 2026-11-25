@@ -1,6 +1,6 @@
 # Contratto per persona da nominare
 
-- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1401 c.c., art. 1402 c.c., art. 1403 c.c., art. 1404 c.c..

@@ -1,6 +1,6 @@
 # Liquidazione controllata del sovraindebitato
 
-- ID: `ist-liquidazione-controllata` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-liquidazione-controllata` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale per l'apertura della liquidazione controllata, con la relazione dell'OCC.

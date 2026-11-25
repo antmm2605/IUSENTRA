@@ -1,6 +1,6 @@
 # Imprenditore
 
-- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2082 c.c., art. 2083 c.c., art. 2084 c.c., art. 2085 c.c..

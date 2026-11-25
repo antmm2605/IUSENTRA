@@ -1,6 +1,6 @@
 # Passaggio coattivo
 
-- ID: `ist-cc-passaggio-coattivo` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-passaggio-coattivo` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1051 c.c., art. 1052 c.c., art. 1053 c.c., art. 1054 c.c..

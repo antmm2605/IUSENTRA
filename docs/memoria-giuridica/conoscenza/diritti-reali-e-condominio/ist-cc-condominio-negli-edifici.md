@@ -1,6 +1,6 @@
 # Condominio negli edifici
 
-- ID: `ist-cc-condominio-negli-edifici` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-condominio-negli-edifici` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 37 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1117 c.c., art. 1117-bis c.c., art. 1117-ter c.c., art. 1117-quater c.c..

@@ -1,6 +1,6 @@
 # Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
 
-- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:01
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso diretto alla Corte di giustizia tributaria di primo grado, senza reclamo-mediazione.

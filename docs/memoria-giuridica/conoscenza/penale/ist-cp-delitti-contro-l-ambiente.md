@@ -1,6 +1,6 @@
 # Delitti contro l'ambiente
 
-- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 452-bis c.p., art. 452-bis.1 c.p., art. 452-ter c.p., art. 452-quater c.p..

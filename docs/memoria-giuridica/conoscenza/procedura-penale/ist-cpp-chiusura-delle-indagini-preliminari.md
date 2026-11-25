@@ -1,6 +1,6 @@
 # Chiusura delle indagini preliminari
 
-- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 405 c.p.p., art. 406 c.p.p., art. 407 c.p.p., art. 407-bis c.p.p..

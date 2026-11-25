@@ -1,6 +1,6 @@
 # Estinzione del mandato
 
-- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1722 c.c., art. 1723 c.c., art. 1724 c.c., art. 1725 c.c..

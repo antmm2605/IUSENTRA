@@ -1,6 +1,6 @@
 # Vendita con riserva della proprietà
 
-- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1523 c.c., art. 1524 c.c., art. 1525 c.c., art. 1526 c.c..

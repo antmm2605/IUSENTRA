@@ -1,6 +1,6 @@
 # Competenza per territorio (giudice)
 
-- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 c.p.c., art. 19 c.p.c., art. 20 c.p.c., art. 21 c.p.c..

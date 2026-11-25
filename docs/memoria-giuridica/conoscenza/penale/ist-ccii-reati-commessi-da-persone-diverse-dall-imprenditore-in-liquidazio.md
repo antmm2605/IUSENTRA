@@ -1,6 +1,6 @@
 # Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 329 d.lgs. 14/2019 (CCII), art. 330 d.lgs. 14/2019 (CCII), art. 331 d.lgs. 14/2019 (CCII), art. 332 d.lgs. 14/2019 (CCII).

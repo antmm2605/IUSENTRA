@@ -1,6 +1,6 @@
 # Disposizioni sull'ingresso e il soggiorno
 
-- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 d.lgs. 286/1998, art. 4-bis d.lgs. 286/1998, art. 4-ter d.lgs. 286/1998, art. 5 d.lgs. 286/1998.

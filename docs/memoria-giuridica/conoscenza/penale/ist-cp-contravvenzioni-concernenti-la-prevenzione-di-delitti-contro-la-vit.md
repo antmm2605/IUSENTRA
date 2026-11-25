@@ -1,6 +1,6 @@
 # Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 695 c.p., art. 696 c.p., art. 697 c.p., art. 698 c.p..

@@ -1,6 +1,6 @@
 # Revisione
 
-- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.p., art. 629-bis c.p.p., art. 630 c.p.p., art. 631 c.p.p..

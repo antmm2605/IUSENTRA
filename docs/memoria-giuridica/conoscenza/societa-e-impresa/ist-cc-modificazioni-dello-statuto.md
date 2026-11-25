@@ -1,6 +1,6 @@
 # Modificazioni dello statuto
 
-- ID: `ist-cc-modificazioni-dello-statuto` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-modificazioni-dello-statuto` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2436 c.c., art. 2437 c.c., art. 2437-bis c.c., art. 2437-ter c.c..

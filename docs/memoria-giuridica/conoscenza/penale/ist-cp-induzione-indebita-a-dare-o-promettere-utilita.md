@@ -1,6 +1,6 @@
 # Induzione indebita a dare o promettere utilità
 
-- ID: `ist-cp-induzione-indebita-a-dare-o-promettere-utilita` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-induzione-indebita-a-dare-o-promettere-utilita` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 319-quater c.p..

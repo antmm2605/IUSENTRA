@@ -1,6 +1,6 @@
 # Diritti nascenti dall'usufrutto
 
-- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 981 c.c., art. 982 c.c., art. 983 c.c., art. 984 c.c..

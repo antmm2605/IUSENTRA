@@ -1,6 +1,6 @@
 # Professioni intellettuali
 
-- ID: `ist-cc-professioni-intellettuali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-professioni-intellettuali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2229 c.c., art. 2230 c.c., art. 2231 c.c., art. 2232 c.c..

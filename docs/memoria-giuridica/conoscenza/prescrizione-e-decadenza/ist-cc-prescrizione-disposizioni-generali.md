@@ -1,6 +1,6 @@
 # Prescrizione: disposizioni generali
 
-- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2934 c.c., art. 2935 c.c., art. 2936 c.c., art. 2937 c.c..

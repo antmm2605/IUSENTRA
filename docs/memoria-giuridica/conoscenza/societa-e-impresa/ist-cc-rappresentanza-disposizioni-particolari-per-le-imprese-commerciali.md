@@ -1,6 +1,6 @@
 # Rappresentanza (disposizioni particolari per le imprese commerciali)
 
-- ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2203 c.c., art. 2204 c.c., art. 2205 c.c., art. 2206 c.c..

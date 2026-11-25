@@ -1,6 +1,6 @@
 # Contrattazione collettiva e rappresentatività sindacale
 
-- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 165/2001, art. 40-bis d.lgs. 165/2001, art. 41 d.lgs. 165/2001, art. 42 d.lgs. 165/2001.

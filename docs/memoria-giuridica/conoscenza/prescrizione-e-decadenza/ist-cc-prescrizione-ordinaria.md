@@ -1,6 +1,6 @@
 # Prescrizione ordinaria
 
-- ID: `ist-cc-prescrizione-ordinaria` · materia: prescrizione e decadenza · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-prescrizione-ordinaria` · materia: prescrizione e decadenza · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2946 c.c..

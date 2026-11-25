@@ -1,6 +1,6 @@
 # Affitto di fondi rustici
 
-- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1628 c.c., art. 1629 c.c., art. 1630 c.c., art. 1631 c.c..

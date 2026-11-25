@@ -1,6 +1,6 @@
 # Lavoro subordinato in particolari rapporti: disposizioni generali
 
-- ID: `ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2239 c.c..

@@ -1,6 +1,6 @@
 # Intervento dei creditori (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 525 c.p.c., art. 526 c.p.c., art. 528 c.p.c..

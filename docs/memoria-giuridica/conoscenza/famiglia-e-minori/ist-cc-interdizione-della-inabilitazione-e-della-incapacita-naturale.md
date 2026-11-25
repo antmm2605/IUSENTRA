@@ -1,6 +1,6 @@
 # Interdizione, della inabilitazione e della incapacità naturale
 
-- ID: `ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.c., art. 415 c.c., art. 416 c.c., art. 417 c.c..

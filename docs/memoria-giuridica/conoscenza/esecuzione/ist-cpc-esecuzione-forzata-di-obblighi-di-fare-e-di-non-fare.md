@@ -1,6 +1,6 @@
 # Esecuzione forzata di obblighi di fare e di non fare
 
-- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 612 c.p.c., art. 613 c.p.c., art. 614 c.p.c..

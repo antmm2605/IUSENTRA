@@ -1,6 +1,6 @@
 # Ricorso e costituzione delle parti
 
-- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 c.p.a., art. 41 c.p.a., art. 42 c.p.a., art. 43 c.p.a..

@@ -1,6 +1,6 @@
 # Rescissione del contratto
 
-- ID: `ist-rescissione` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-rescissione` · materia: contratti · revisione 9 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di rescissione entro un anno dalla conclusione del contratto.

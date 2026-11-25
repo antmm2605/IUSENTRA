@@ -1,6 +1,6 @@
 # Pignoramento (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 513 c.p.c., art. 514 c.p.c., art. 515 c.p.c., art. 516 c.p.c..

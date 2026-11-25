@@ -1,6 +1,6 @@
 # Procedimenti di denuncia di nuova opera e di danno temuto
 
-- ID: `ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto` · materia: cautelare e urgenza · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto` · materia: cautelare e urgenza · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 688 c.p.c., art. 691 c.p.c..

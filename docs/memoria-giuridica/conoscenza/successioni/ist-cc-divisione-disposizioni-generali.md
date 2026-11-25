@@ -1,6 +1,6 @@
 # Divisione: disposizioni generali
 
-- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 713 c.c., art. 714 c.c., art. 715 c.c., art. 717 c.c..

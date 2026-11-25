@@ -1,6 +1,6 @@
 # Esercizio dell'azione
 
-- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p.c., art. 100 c.p.c., art. 101 c.p.c., art. 102 c.p.c..

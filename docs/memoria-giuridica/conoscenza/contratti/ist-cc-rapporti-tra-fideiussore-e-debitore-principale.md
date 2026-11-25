@@ -1,6 +1,6 @@
 # Rapporti tra fideiussore e debitore principale
 
-- ID: `ist-cc-rapporti-tra-fideiussore-e-debitore-principale` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-rapporti-tra-fideiussore-e-debitore-principale` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1949 c.c., art. 1950 c.c., art. 1951 c.c., art. 1952 c.c..

@@ -1,6 +1,6 @@
 # Prova testimoniale
 
-- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2721 c.c., art. 2722 c.c., art. 2723 c.c., art. 2724 c.c..

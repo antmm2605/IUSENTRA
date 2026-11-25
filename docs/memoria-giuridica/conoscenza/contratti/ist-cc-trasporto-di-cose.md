@@ -1,6 +1,6 @@
 # Trasporto di cose
 
-- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1683 c.c., art. 1684 c.c., art. 1685 c.c., art. 1686 c.c..

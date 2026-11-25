@@ -1,6 +1,6 @@
 # Interpretazione del contratto
 
-- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1362 c.c., art. 1363 c.c., art. 1364 c.c., art. 1365 c.c..

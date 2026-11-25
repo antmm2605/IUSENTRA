@@ -1,6 +1,6 @@
 # Difensori
 
-- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 82 c.p.c., art. 83 c.p.c., art. 84 c.p.c., art. 85 c.p.c..

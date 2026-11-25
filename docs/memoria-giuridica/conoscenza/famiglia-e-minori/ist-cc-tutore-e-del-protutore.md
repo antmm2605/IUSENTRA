@@ -1,6 +1,6 @@
 # Tutore e del protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..

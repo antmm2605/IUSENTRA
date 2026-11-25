@@ -1,6 +1,6 @@
 # Segnalazione illegittima in Centrale Rischi o CRIF
 
-- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida alla banca per la cancellazione; ricorso d'urgenza o azione risarcitoria; reclamo al Garante privacy per i sistemi privati.

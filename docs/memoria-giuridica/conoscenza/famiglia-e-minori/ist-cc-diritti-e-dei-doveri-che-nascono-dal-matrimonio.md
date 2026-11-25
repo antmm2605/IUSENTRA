@@ -1,6 +1,6 @@
 # Diritti e dei doveri che nascono dal matrimonio
 
-- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 143 c.c., art. 143-bis c.c., art. 144 c.c., art. 145 c.c..

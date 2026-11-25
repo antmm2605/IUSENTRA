@@ -1,6 +1,6 @@
 # Pagamento con surrogazione
 
-- ID: `ist-cc-pagamento-con-surrogazione` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-pagamento-con-surrogazione` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1201 c.c., art. 1202 c.c., art. 1203 c.c., art. 1204 c.c..

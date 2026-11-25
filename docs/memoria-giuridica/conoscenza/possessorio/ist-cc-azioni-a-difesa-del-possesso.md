@@ -1,6 +1,6 @@
 # Azioni a difesa del possesso
 
-- ID: `ist-cc-azioni-a-difesa-del-possesso` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-azioni-a-difesa-del-possesso` · materia: possessorio · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1168 c.c., art. 1169 c.c., art. 1170 c.c..

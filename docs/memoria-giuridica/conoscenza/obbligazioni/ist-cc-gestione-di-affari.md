@@ -1,6 +1,6 @@
 # Gestione di affari
 
-- ID: `ist-cc-gestione-di-affari` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-gestione-di-affari` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2028 c.c., art. 2029 c.c., art. 2030 c.c., art. 2031 c.c..

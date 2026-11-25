@@ -1,6 +1,6 @@
 # Piano attestato di risanamento
 
-- ID: `ist-ccii-piano-attestato-di-risanamento` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-ccii-piano-attestato-di-risanamento` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 56 d.lgs. 14/2019 (CCII).

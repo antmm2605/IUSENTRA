@@ -1,6 +1,6 @@
 # Contratti di multiproprietà, contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio
 
-- ID: `ist-dlgs206-contratti-di-multiproprieta-contratti-relativi-ai-prodotti-per` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs206-contratti-di-multiproprieta-contratti-relativi-ai-prodotti-per` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 69 d.lgs. 206/2005 (codice del consumo), art. 70 d.lgs. 206/2005 (codice del consumo), art. 71 d.lgs. 206/2005 (codice del consumo), art. 72 d.lgs. 206/2005 (codice del consumo).

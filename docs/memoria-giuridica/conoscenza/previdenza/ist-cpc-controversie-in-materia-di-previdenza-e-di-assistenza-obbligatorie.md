@@ -1,6 +1,6 @@
 # Controversie in materia di previdenza e di assistenza obbligatorie
 
-- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 40 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 442 c.p.c., art. 443 c.p.c., art. 444 c.p.c., art. 445 c.p.c..

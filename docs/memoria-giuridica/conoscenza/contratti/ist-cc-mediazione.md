@@ -1,6 +1,6 @@
 # Mediazione
 
-- ID: `ist-cc-mediazione` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-mediazione` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1754 c.c., art. 1755 c.c., art. 1756 c.c., art. 1757 c.c..

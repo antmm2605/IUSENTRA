@@ -1,6 +1,6 @@
 # Promessa di matrimonio
 
-- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 c.c., art. 80 c.c., art. 81 c.c..

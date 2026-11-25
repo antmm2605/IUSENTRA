@@ -1,6 +1,6 @@
 # Procedimento per decreto
 
-- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 459 c.p.p., art. 460 c.p.p., art. 461 c.p.p., art. 462 c.p.p..

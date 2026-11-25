@@ -1,6 +1,6 @@
 # Operazioni bancarie in conto corrente
 
-- ID: `ist-cc-operazioni-bancarie-in-conto-corrente` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-operazioni-bancarie-in-conto-corrente` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1852 c.c., art. 1853 c.c., art. 1854 c.c., art. 1855 c.c..

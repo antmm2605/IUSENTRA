@@ -1,6 +1,6 @@
 # Specie di pene, in generale
 
-- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 17 c.p., art. 18 c.p., art. 19 c.p., art. 20 c.p..

@@ -1,6 +1,6 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-cpp-sospensione-del-procedimento-con-messa-alla-prova` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-sospensione-del-procedimento-con-messa-alla-prova` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 464-bis c.p.p., art. 464-ter c.p.p., art. 464-ter.1 c.p.p., art. 464-quater c.p.p..

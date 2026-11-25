@@ -1,6 +1,6 @@
 # Compensazione
 
-- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1241 c.c., art. 1242 c.c., art. 1243 c.c., art. 1244 c.c..

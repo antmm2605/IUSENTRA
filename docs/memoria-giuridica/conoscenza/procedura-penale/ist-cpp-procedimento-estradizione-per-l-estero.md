@@ -1,6 +1,6 @@
 # Procedimento (estradizione per l'estero)
 
-- ID: `ist-cpp-procedimento-estradizione-per-l-estero` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-procedimento-estradizione-per-l-estero` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 697 c.p.p., art. 698 c.p.p., art. 699 c.p.p., art. 700 c.p.p..

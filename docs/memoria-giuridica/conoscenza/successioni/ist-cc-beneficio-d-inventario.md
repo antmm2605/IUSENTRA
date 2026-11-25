@@ -1,6 +1,6 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..

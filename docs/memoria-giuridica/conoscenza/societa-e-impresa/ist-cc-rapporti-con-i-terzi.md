@@ -1,6 +1,6 @@
 # Rapporti con i terzi
 
-- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2266 c.c., art. 2267 c.c., art. 2268 c.c., art. 2269 c.c..

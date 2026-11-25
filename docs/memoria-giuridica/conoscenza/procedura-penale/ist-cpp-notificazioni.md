@@ -1,6 +1,6 @@
 # Notificazioni
 
-- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 148 c.p.p., art. 149 c.p.p., art. 152 c.p.p., art. 153 c.p.p..

@@ -1,6 +1,6 @@
 # Appalto
 
-- ID: `ist-cc-appalto` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-appalto` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1655 c.c., art. 1656 c.c., art. 1657 c.c., art. 1658 c.c..

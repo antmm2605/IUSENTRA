@@ -1,6 +1,6 @@
 # Le impugnazioni in generale
 
-- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 546/1992, art. 50 d.lgs. 546/1992, art. 51 d.lgs. 546/1992.

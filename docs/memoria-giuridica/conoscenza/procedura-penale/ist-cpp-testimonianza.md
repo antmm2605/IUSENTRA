@@ -1,6 +1,6 @@
 # Testimonianza
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..

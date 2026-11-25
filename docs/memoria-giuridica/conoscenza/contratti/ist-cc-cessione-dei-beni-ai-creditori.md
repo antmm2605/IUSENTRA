@@ -1,6 +1,6 @@
 # Cessione dei beni ai creditori
 
-- ID: `ist-cc-cessione-dei-beni-ai-creditori` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-cessione-dei-beni-ai-creditori` · materia: contratti · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1977 c.c., art. 1978 c.c., art. 1979 c.c., art. 1980 c.c..

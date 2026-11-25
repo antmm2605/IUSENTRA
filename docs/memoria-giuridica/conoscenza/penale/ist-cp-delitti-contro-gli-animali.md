@@ -1,6 +1,6 @@
 # Delitti contro gli animali
 
-- ID: `ist-cp-delitti-contro-gli-animali` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-delitti-contro-gli-animali` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 544-bis c.p., art. 544-ter c.p., art. 544-quater c.p., art. 544-quinquies c.p..

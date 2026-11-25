@@ -1,6 +1,6 @@
 # Legati
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-legati` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..

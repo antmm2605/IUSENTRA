@@ -1,6 +1,6 @@
 # Violenza o minaccia a un pubblico ufficiale
 
-- ID: `ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p..

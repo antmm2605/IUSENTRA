@@ -1,6 +1,6 @@
 # Responsabilità patrimoniale, delle cause di prelazione e della conservazione della garanzia patrimoniale: disposizioni generali
 
-- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2740 c.c., art. 2741 c.c., art. 2742 c.c., art. 2743 c.c..

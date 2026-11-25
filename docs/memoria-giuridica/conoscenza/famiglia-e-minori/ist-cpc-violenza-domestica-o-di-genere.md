@@ -1,6 +1,6 @@
 # Violenza domestica o di genere
 
-- ID: `ist-cpc-violenza-domestica-o-di-genere` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-violenza-domestica-o-di-genere` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.40 c.p.c., art. 473-bis.41 c.p.c., art. 473-bis.42 c.p.c., art. 473-bis.43 c.p.c..

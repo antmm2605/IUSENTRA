@@ -1,6 +1,6 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..

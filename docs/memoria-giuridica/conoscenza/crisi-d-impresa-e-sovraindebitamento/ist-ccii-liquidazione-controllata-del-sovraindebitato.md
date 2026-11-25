@@ -1,6 +1,6 @@
 # Liquidazione controllata del sovraindebitato
 
-- ID: `ist-ccii-liquidazione-controllata-del-sovraindebitato` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-ccii-liquidazione-controllata-del-sovraindebitato` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 268 d.lgs. 14/2019 (CCII), art. 269 d.lgs. 14/2019 (CCII), art. 270 d.lgs. 14/2019 (CCII), art. 271 d.lgs. 14/2019 (CCII).

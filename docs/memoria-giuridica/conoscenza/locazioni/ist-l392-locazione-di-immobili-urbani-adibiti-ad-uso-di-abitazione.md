@@ -1,6 +1,6 @@
 # Locazione di immobili urbani adibiti ad uso di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 392/1978, art. 2 l. 392/1978, art. 3 l. 392/1978, art. 4 l. 392/1978.

@@ -1,6 +1,6 @@
 # Locazione di fondi urbani
 
-- ID: `ist-cc-locazione-di-fondi-urbani` · materia: locazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-locazione-di-fondi-urbani` · materia: locazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1607 c.c., art. 1608 c.c., art. 1609 c.c., art. 1610 c.c..

@@ -1,6 +1,6 @@
 # Obbligazioni in solido
 
-- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1292 c.c., art. 1293 c.c., art. 1294 c.c., art. 1295 c.c..

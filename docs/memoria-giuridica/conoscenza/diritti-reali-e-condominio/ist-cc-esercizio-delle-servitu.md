@@ -1,6 +1,6 @@
 # Esercizio delle servitù
 
-- ID: `ist-cc-esercizio-delle-servitu` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-esercizio-delle-servitu` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1063 c.c., art. 1064 c.c., art. 1065 c.c., art. 1066 c.c..

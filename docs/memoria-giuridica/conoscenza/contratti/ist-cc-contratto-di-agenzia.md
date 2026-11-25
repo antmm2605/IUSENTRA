@@ -1,6 +1,6 @@
 # Contratto di agenzia
 
-- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1742 c.c., art. 1743 c.c., art. 1744 c.c., art. 1745 c.c..

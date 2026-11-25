@@ -1,6 +1,6 @@
 # Perquisizioni
 
-- ID: `ist-cpp-perquisizioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-perquisizioni` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 247 c.p.p., art. 248 c.p.p., art. 249 c.p.p., art. 250 c.p.p..

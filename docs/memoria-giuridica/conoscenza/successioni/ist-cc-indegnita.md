@@ -1,6 +1,6 @@
 # Indegnità
 
-- ID: `ist-cc-indegnita` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-indegnita` · materia: successioni · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 463 c.c., art. 463-bis c.c., art. 464 c.c., art. 465 c.c..

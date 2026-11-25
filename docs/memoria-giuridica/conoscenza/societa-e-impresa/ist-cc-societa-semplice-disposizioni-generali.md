@@ -1,6 +1,6 @@
 # Società semplice: disposizioni generali
 
-- ID: `ist-cc-societa-semplice-disposizioni-generali` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-societa-semplice-disposizioni-generali` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2251 c.c., art. 2252 c.c..

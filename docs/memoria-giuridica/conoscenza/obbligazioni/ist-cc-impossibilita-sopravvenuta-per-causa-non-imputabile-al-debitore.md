@@ -1,6 +1,6 @@
 # Impossibilità sopravvenuta per causa non imputabile al debitore
 
-- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1256 c.c., art. 1257 c.c., art. 1258 c.c., art. 1259 c.c..

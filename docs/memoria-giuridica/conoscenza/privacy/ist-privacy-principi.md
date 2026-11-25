@@ -1,6 +1,6 @@
 # Principi
 
-- ID: `ist-privacy-principi` · materia: privacy · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-privacy-principi` · materia: privacy · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-ter d.lgs. 196/2003, art. 2-quater d.lgs. 196/2003, art. 2-quinquies d.lgs. 196/2003, art. 2-sexies d.lgs. 196/2003.

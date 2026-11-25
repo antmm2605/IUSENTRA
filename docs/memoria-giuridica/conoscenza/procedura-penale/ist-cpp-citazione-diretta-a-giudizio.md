@@ -1,6 +1,6 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..

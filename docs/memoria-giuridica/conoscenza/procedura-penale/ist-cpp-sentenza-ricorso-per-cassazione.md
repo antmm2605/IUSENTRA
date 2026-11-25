@@ -1,6 +1,6 @@
 # Sentenza (ricorso per cassazione)
 
-- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 615 c.p.p., art. 616 c.p.p., art. 617 c.p.p., art. 618 c.p.p..

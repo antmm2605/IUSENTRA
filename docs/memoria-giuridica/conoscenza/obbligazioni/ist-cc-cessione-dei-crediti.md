@@ -1,6 +1,6 @@
 # Cessione dei crediti
 
-- ID: `ist-cc-cessione-dei-crediti` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-cessione-dei-crediti` · materia: obbligazioni · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1260 c.c., art. 1261 c.c., art. 1262 c.c., art. 1263 c.c..

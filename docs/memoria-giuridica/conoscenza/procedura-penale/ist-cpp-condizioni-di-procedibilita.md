@@ -1,6 +1,6 @@
 # Condizioni di procedibilità
 
-- ID: `ist-cpp-condizioni-di-procedibilita` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-condizioni-di-procedibilita` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p.p., art. 337 c.p.p., art. 338 c.p.p., art. 339 c.p.p..

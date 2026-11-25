@@ -23774,3 +23774,22 @@ rinominate: 0
 invariate: 713
 ritirate: 0
 schede: 786
+
+## [2026-11-25T12:58:39+01:00] lint | controllo della wiki
+event_id: bfab76e60c6a657696b3
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-25T13:01:02+01:00] controllo | passaggio di controllo
+event_id: fd73058bb7525fc6b33e
+status: completato
+generate: 0
+aggiornate: 0
+rinominate: 0
+invariate: 786
+ritirate: 0
+schede: 786

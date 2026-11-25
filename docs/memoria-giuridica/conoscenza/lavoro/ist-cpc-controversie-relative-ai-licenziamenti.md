@@ -1,6 +1,6 @@
 # Controversie relative ai licenziamenti
 
-- ID: `ist-cpc-controversie-relative-ai-licenziamenti` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-controversie-relative-ai-licenziamenti` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 441-bis c.p.c., art. 441-ter c.p.c., art. 441-quater c.p.c..

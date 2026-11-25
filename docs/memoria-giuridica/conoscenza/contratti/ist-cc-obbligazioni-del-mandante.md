@@ -1,6 +1,6 @@
 # Obbligazioni del mandante
 
-- ID: `ist-cc-obbligazioni-del-mandante` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-obbligazioni-del-mandante` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1719 c.c., art. 1720 c.c., art. 1721 c.c..

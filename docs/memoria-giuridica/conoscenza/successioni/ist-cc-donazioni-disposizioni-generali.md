@@ -1,6 +1,6 @@
 # Donazioni: disposizioni generali
 
-- ID: `ist-cc-donazioni-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-donazioni-disposizioni-generali` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 769 c.c., art. 770 c.c., art. 771 c.c., art. 772 c.c..

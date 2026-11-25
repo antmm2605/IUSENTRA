@@ -1,6 +1,6 @@
 # Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
 
-- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 131-bis c.p., art. 132 c.p., art. 133 c.p., art. 133-bis c.p..

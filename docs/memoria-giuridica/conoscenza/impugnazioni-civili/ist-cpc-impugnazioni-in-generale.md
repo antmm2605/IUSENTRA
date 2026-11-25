@@ -1,6 +1,6 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 323 c.p.c., art. 324 c.p.c., art. 325 c.p.c., art. 326 c.p.c..

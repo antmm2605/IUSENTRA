@@ -1,6 +1,6 @@
 # Società in nome collettivo
 
-- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2291 c.c., art. 2292 c.c., art. 2293 c.c., art. 2294 c.c..

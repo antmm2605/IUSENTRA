@@ -1,6 +1,6 @@
 # Prescrizioni presuntive
 
-- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2954 c.c., art. 2955 c.c., art. 2956 c.c., art. 2957 c.c..

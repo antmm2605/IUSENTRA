@@ -1,6 +1,6 @@
 # Procedimento davanti al tribunale in composizione monocratica
 
-- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-bis c.p.c., art. 281-ter c.p.c., art. 281-quater c.p.c., art. 281-quinquies c.p.c..

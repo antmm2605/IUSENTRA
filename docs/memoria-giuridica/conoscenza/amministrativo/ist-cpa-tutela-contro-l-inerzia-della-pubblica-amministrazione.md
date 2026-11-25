@@ -1,6 +1,6 @@
 # Tutela contro l'inerzia della pubblica amministrazione
 
-- ID: `ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione` · materia: amministrativo · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 117 c.p.a..

@@ -1,6 +1,6 @@
 # Sistema con collegio sindacale
 
-- ID: `ist-cc-sistema-con-collegio-sindacale` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-sistema-con-collegio-sindacale` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2396-decies c.c., art. 2396-undecies c.c., art. 2396-duodecies c.c., art. 2396-terdecies c.c..

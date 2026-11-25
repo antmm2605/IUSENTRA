@@ -1,6 +1,6 @@
 # Misure cautelari personali: disposizioni generali
 
-- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 272 c.p.p., art. 273 c.p.p., art. 274 c.p.p., art. 275 c.p.p..

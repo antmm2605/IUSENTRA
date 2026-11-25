@@ -1,6 +1,6 @@
 # Vendita: disposizioni generali
 
-- ID: `ist-cc-vendita-disposizioni-generali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-vendita-disposizioni-generali` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1470 c.c., art. 1471 c.c., art. 1472 c.c., art. 1473 c.c..

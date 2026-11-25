@@ -1,6 +1,6 @@
 # Novazione
 
-- ID: `ist-cc-novazione` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-novazione` · materia: obbligazioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1230 c.c., art. 1231 c.c., art. 1232 c.c., art. 1233 c.c..

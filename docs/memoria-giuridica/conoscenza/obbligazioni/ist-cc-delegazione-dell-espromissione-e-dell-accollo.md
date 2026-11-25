@@ -1,6 +1,6 @@
 # Delegazione, dell'espromissione e dell'accollo
 
-- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1268 c.c., art. 1269 c.c., art. 1270 c.c., art. 1271 c.c..

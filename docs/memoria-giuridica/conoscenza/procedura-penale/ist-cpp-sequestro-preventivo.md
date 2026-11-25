@@ -1,6 +1,6 @@
 # Sequestro preventivo
 
-- ID: `ist-cpp-sequestro-preventivo` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpp-sequestro-preventivo` · materia: procedura penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 321 c.p.p., art. 321-bis c.p.p., art. 322 c.p.p., art. 322-bis c.p.p..

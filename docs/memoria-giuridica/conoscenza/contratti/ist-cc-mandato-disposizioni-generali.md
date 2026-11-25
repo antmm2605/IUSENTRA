@@ -1,6 +1,6 @@
 # Mandato: disposizioni generali
 
-- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1703 c.c., art. 1704 c.c., art. 1705 c.c., art. 1706 c.c..

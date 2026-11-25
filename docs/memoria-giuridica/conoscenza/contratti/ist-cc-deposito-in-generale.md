@@ -1,6 +1,6 @@
 # Deposito in generale
 
-- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1766 c.c., art. 1767 c.c., art. 1768 c.c., art. 1769 c.c..

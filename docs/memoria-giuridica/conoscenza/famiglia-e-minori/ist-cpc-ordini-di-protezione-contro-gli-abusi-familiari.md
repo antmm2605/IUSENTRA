@@ -1,6 +1,6 @@
 # Ordini di protezione contro gli abusi familiari
 
-- ID: `ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari` · materia: famiglia e minori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.69 c.p.c., art. 473-bis.70 c.p.c., art. 473-bis.71 c.p.c., art. 473-bis.72 c.p.c..

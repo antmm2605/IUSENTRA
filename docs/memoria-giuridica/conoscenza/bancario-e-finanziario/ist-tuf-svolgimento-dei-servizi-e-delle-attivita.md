@@ -1,6 +1,6 @@
 # Svolgimento dei servizi e delle attività
 
-- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 58/1998 (TUF), art. 21-bis d.lgs. 58/1998 (TUF), art. 22 d.lgs. 58/1998 (TUF), art. 23 d.lgs. 58/1998 (TUF).

@@ -1,6 +1,6 @@
 # Servizi di pagamento
 
-- ID: `ist-tub-servizi-di-pagamento` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-tub-servizi-di-pagamento` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 126-bis d.lgs. 385/1993 (TUB), art. 126-quater d.lgs. 385/1993 (TUB), art. 126-quinquies d.lgs. 385/1993 (TUB), art. 126-sexies d.lgs. 385/1993 (TUB).

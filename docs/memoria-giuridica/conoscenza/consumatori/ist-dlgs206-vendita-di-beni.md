@@ -1,6 +1,6 @@
 # Vendita di beni
 
-- ID: `ist-dlgs206-vendita-di-beni` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs206-vendita-di-beni` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 128 d.lgs. 206/2005 (codice del consumo), art. 129 d.lgs. 206/2005 (codice del consumo), art. 130 d.lgs. 206/2005 (codice del consumo), art. 131 d.lgs. 206/2005 (codice del consumo).

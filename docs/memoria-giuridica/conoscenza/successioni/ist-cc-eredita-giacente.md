@@ -1,6 +1,6 @@
 # Eredità giacente
 
-- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 528 c.c., art. 529 c.c., art. 530 c.c., art. 531 c.c..

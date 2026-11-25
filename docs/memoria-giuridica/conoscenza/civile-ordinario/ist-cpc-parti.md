@@ -1,6 +1,6 @@
 # Parti
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..

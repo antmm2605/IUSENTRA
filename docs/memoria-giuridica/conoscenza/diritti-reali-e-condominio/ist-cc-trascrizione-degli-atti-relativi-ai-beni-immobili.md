@@ -1,6 +1,6 @@
 # Trascrizione degli atti relativi ai beni immobili
 
-- ID: `ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2643 c.c., art. 2644 c.c., art. 2645 c.c., art. 2645-bis c.c..

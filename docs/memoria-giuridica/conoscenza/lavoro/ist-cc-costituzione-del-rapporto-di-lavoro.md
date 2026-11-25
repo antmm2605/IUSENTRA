@@ -1,6 +1,6 @@
 # Costituzione del rapporto di lavoro
 
-- ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2096 c.c., art. 2098 c.c..

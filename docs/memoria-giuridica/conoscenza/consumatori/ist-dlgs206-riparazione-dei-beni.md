@@ -1,6 +1,6 @@
 # Riparazione dei beni
 
-- ID: `ist-dlgs206-riparazione-dei-beni` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs206-riparazione-dei-beni` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 127-bis d.lgs. 206/2005 (codice del consumo), art. 127-ter d.lgs. 206/2005 (codice del consumo), art. 127-quater d.lgs. 206/2005 (codice del consumo), art. 127-quinquies d.lgs. 206/2005 (codice del consumo).

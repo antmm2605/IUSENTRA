@@ -1,6 +1,6 @@
 # Disposizioni generali in materia di esdebitazione
 
-- ID: `ist-ccii-disposizioni-generali-in-materia-di-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-ccii-disposizioni-generali-in-materia-di-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 278 d.lgs. 14/2019 (CCII), art. 279 d.lgs. 14/2019 (CCII).

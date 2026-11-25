@@ -1,6 +1,6 @@
 # Sospensione del processo (sospensione, interruzione ed estinzione del processo)
 
-- ID: `ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de` · materia: civile ordinario · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 295 c.p.c., art. 296 c.p.c., art. 297 c.p.c., art. 298 c.p.c..

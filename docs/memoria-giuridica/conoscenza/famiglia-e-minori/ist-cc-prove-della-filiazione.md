@@ -1,6 +1,6 @@
 # Prove della filiazione
 
-- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.c., art. 237 c.c., art. 238 c.c., art. 239 c.c..

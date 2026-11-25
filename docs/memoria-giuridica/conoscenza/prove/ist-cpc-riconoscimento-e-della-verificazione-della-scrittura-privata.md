@@ -1,6 +1,6 @@
 # Riconoscimento e della verificazione della scrittura privata
 
-- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 214 c.p.c., art. 215 c.p.c., art. 216 c.p.c., art. 217 c.p.c..

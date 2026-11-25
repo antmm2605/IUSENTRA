@@ -1,6 +1,6 @@
 # L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
 
-- ID: `ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari` · materia: tributario · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 68 d.lgs. 546/1992, art. 69 d.lgs. 546/1992, art. 70 d.lgs. 546/1992.

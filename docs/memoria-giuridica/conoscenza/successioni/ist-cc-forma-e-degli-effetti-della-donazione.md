@@ -1,6 +1,6 @@
 # Forma e degli effetti della donazione
 
-- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 782 c.c., art. 783 c.c., art. 784 c.c., art. 785 c.c..

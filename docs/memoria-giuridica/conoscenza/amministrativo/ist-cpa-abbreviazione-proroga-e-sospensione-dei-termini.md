@@ -1,6 +1,6 @@
 # Abbreviazione, proroga e sospensione dei termini
 
-- ID: `ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 c.p.a., art. 53 c.p.a., art. 54 c.p.a..

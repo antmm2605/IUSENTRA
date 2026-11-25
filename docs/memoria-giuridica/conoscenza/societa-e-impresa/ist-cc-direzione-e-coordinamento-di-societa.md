@@ -1,6 +1,6 @@
 # Direzione e coordinamento di società
 
-- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2497 c.c., art. 2497-bis c.c., art. 2497-ter c.c., art. 2497-quater c.c..

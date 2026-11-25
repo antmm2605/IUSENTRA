@@ -1,6 +1,6 @@
 # Delitti contro la libertà morale
 
-- ID: `ist-cp-delitti-contro-la-liberta-morale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-delitti-contro-la-liberta-morale` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p., art. 611 c.p., art. 612 c.p., art. 612-bis c.p..

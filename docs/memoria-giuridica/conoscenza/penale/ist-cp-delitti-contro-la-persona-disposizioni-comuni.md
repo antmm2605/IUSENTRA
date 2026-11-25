@@ -1,6 +1,6 @@
 # Delitti contro la persona: disposizioni comuni
 
-- ID: `ist-cp-delitti-contro-la-persona-disposizioni-comuni` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-delitti-contro-la-persona-disposizioni-comuni` · materia: penale · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 623-ter c.p., art. 623-quater c.p..

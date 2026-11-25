@@ -1,6 +1,6 @@
 # Scrittura privata
 
-- ID: `ist-cc-scrittura-privata` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-scrittura-privata` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2702 c.c., art. 2703 c.c., art. 2704 c.c., art. 2705 c.c..

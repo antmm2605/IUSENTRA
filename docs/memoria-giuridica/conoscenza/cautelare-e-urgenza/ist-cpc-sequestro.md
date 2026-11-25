@@ -1,6 +1,6 @@
 # Sequestro
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..

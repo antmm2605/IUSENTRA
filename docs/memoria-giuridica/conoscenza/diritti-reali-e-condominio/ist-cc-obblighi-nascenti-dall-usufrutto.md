@@ -1,6 +1,6 @@
 # Obblighi nascenti dall'usufrutto
 
-- ID: `ist-cc-obblighi-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-obblighi-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1001 c.c., art. 1002 c.c., art. 1003 c.c., art. 1004 c.c..

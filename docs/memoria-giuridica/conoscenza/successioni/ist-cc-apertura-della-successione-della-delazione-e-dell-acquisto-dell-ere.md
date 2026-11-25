@@ -1,6 +1,6 @@
 # Apertura della successione, della delazione e dell'acquisto dell'eredità
 
-- ID: `ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 456 c.c., art. 457 c.c., art. 458 c.c., art. 459 c.c..

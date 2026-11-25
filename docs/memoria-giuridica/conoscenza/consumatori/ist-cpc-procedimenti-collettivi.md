@@ -1,6 +1,6 @@
 # Procedimenti collettivi
 
-- ID: `ist-cpc-procedimenti-collettivi` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-procedimenti-collettivi` · materia: consumatori · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 840-bis c.p.c., art. 840-ter c.p.c., art. 840-quater c.p.c., art. 840-quinquies c.p.c..

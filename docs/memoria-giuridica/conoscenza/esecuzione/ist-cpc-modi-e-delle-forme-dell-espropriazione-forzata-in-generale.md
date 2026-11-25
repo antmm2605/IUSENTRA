@@ -1,6 +1,6 @@
 # Modi e delle forme dell'espropriazione forzata in generale
 
-- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p.c., art. 484 c.p.c., art. 485 c.p.c., art. 486 c.p.c..

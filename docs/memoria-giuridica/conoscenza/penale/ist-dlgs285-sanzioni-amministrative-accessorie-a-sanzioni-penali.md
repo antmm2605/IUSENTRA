@@ -1,6 +1,6 @@
 # Sanzioni amministrative accessorie a sanzioni penali
 
-- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 222 d.lgs. 285/1992 (codice della strada), art. 223 d.lgs. 285/1992 (codice della strada), art. 224 d.lgs. 285/1992 (codice della strada), art. 224-bis d.lgs. 285/1992 (codice della strada).

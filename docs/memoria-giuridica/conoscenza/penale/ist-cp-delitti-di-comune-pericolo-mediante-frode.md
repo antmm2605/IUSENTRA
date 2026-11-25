@@ -1,6 +1,6 @@
 # Delitti di comune pericolo mediante frode
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 438 c.p., art. 439 c.p., art. 440 c.p., art. 441 c.p..

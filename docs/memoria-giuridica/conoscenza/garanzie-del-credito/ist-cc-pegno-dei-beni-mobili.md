@@ -1,6 +1,6 @@
 # Pegno dei beni mobili
 
-- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2786 c.c., art. 2787 c.c., art. 2788 c.c., art. 2789 c.c..

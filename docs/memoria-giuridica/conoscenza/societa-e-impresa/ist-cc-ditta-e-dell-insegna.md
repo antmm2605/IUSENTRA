@@ -1,6 +1,6 @@
 # Ditta e dell'insegna
 
-- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2563 c.c., art. 2564 c.c., art. 2565 c.c., art. 2566 c.c..

@@ -1,6 +1,6 @@
 # Scioglimento e liquidazione delle società di capitali
 
-- ID: `ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2484 c.c., art. 2485 c.c., art. 2486 c.c., art. 2487 c.c..

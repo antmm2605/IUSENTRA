@@ -1,6 +1,6 @@
 # Pagamento dei debiti
 
-- ID: `ist-cc-pagamento-dei-debiti` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-pagamento-dei-debiti` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 752 c.c., art. 753 c.c., art. 754 c.c., art. 755 c.c..

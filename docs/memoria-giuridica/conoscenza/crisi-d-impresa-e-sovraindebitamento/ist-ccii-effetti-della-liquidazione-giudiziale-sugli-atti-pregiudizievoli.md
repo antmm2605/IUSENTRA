@@ -1,6 +1,6 @@
 # Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori
 
-- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli` · materia: crisi d'impresa e sovraindebitamento · revisione 1 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 163 d.lgs. 14/2019 (CCII), art. 164 d.lgs. 14/2019 (CCII), art. 165 d.lgs. 14/2019 (CCII), art. 166 d.lgs. 14/2019 (CCII).

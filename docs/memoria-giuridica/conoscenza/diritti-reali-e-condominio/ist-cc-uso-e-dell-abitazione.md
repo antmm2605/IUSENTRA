@@ -1,6 +1,6 @@
 # Uso e dell'abitazione
 
-- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1021 c.c., art. 1022 c.c., art. 1023 c.c., art. 1024 c.c..

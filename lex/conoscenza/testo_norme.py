@@ -463,7 +463,7 @@ def punti_testo_unico(norme: list[str]) -> list[tuple[str, Punto, str, str]]:
         testo = (f"Dal 1° gennaio 2027 la disciplina dell'art. {num546} d.lgs. 546/1992 è ripresa dall'"
                  f"{NORME[tu].citazione}{rubrica}; fino ad allora si applica il d.lgs. 546/1992.")
         out.append(("eccezioni", Punto(testo, [Rif(decorrenza, ANCORA_DECORRENZA_TU),
-                                               Rif(tu, f"del decreto legislativo n. 546 del 1992")]),
+                                               Rif(tu, "del decreto legislativo n. 546 del 1992")]),
                     "Disciplina futura (testo unico della giustizia tributaria)",
                     "art. 131 d.lgs. 175/2024 (decorrenza) e articolo del testo unico che indica la fonte"))
     return out

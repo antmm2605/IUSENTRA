@@ -1,6 +1,6 @@
 # Obbligazioni del compratore
 
-- ID: `ist-cc-obbligazioni-del-compratore` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 12:58
+- ID: `ist-cc-obbligazioni-del-compratore` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:01
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1498 c.c., art. 1499 c.c..

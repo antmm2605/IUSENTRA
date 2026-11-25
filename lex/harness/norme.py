@@ -296,6 +296,25 @@ for _voce in _NORME_MATERIE:
     NORME.setdefault(_voce[0], Norma(*_voce[:4]))
 ISTANTANEA_MATERIE = CARTELLA_DATI / "norme_vigenti_materie.json"
 
+# Norme degli istituti ricavati dalla struttura dei testi vigenti (scripts/conoscenza_istituti_struttura.py): testo
+# vigente dalla biblioteca di consultazione, si aggiungono senza sostituire le voci già presenti.
+ISTANTANEA_ISTITUTI = CARTELLA_DATI / "norme_vigenti_istituti.json.gz"
+
+
+@lru_cache(maxsize=1)
+def _norme_istituti() -> dict[str, dict[str, Any]]:
+    import gzip
+
+    try:
+        with gzip.open(ISTANTANEA_ISTITUTI, "rt", encoding="utf-8") as f:
+            return json.load(f).get("norme", {})
+    except (OSError, ValueError):
+        return {}
+
+
+for _chiave, _riga in _norme_istituti().items():
+    NORME.setdefault(_chiave, Norma(_chiave, _riga["estremi"], _riga["citazione"], _riga.get("rubrica", "")))
+
 
 def normalizza(testo: str) -> str:
     """Confronto robusto: minuscole, senza accenti né apostrofi tipografici, spazi singoli."""
@@ -328,7 +347,8 @@ def _istantanea() -> dict[str, dict[str, Any]]:
     except (OSError, ValueError):
         norme = {}
     try:
-        for chiave, riga in json.loads(ISTANTANEA_MATERIE.read_text(encoding="utf-8")).get("norme", {}).items():
+        for chiave, riga in list(json.loads(ISTANTANEA_MATERIE.read_text(encoding="utf-8")).get("norme", {}).items()) + \
+                list(_norme_istituti().items()):
             if not (norme.get(chiave) or {}).get("testo"):
                 norme[chiave] = riga
     except (OSError, ValueError):

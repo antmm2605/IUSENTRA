@@ -1,7 +1,7 @@
 # Delitti contro l'attività giudiziaria
 
-- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
-- Stato: completa con norme generali · fonti dirette: 37 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 34 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..
 
@@ -23,10 +23,9 @@
 - Questa disposizione non si applica quando il referto esporrebbe la persona assistita a procedimento penale. — _art. 365 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 376 c.p., primo comma: Corte cost. n. 101/1999 ha dichiarato «l'illegittimità costituzionale dell'art. 376, primo comma, del codice penale nella parte in cui non prevede la ritrattazione come causa di non punibilità per chi, richiesto dalla polizia giudiziaria, delegata dal pubblico ministero a norma dell'art. 370 del codice di procedura penale, di fornire informazioni ai fini delle indagini, abbia reso dichiarazioni false ovvero in tutto o in parte reticenti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 376 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 384 c.p., secondo comma: Corte cost. n. 75/2009 ha dichiarato «l'illegittimità costituzionale dell'art. 384, secondo comma, del codice penale, nella parte in cui non prevede l'esclusione della punibilità per false o reticenti informazioni assunte dalla polizia giudiziaria, fornite da chi non avrebbe potuto essere obbligato a renderle o comunque a rispondere in quanto persona indagata per reato probatoriamente collegato - a norma dell'art. 371, comma 2, lettera b), codice di procedura penale - a quello, commesso da altri, cui le dichiarazioni stesse si riferiscono». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 384 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- art. 361 c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -34,8 +33,7 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 361 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.). — _art. 33-ter c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 361 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,11 +52,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 301/1994: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 37778/2026, Corte di Cassazione — penale, sez. 4, n. 33543/2026, Corte di Cassazione — penale, sez. 3, n. 29212/2026, Corte costituzionale, n. 247/2011, Corte costituzionale, n. 280/2009, Corte di Cassazione — penale, sez. 6, n. 23474/2025.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - art. 384 c.p.: Corte cost. n. 416/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 1 marzo 2001, n. 63 ha disposto (con l'art. 26, comma 1) che "Ne…)); non è riportata come regola attuale.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 361 c.p. (Omessa denuncia di reato da parte del pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `3eb9b6100581bcbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art361
@@ -92,12 +90,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 383 c.p. (Interdizione dai pubblici uffici) — testo vigente, aggiornamento archivio n.d., versione `f84263a4a60a4398` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383
 - art. 383-bis c.p. (Circostanze aggravanti per il caso di condanna) — testo vigente, aggiornamento archivio n.d., versione `f89afc910dd8f6c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383bis
 - art. 384 c.p. (Casi di non punibilità) — testo vigente, aggiornamento archivio n.d., versione `33bbc7c22a37b5b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art384
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte costituzionale, n. 301/1994 (testo integrale) — versione `cc1:d3a8ca2ecd76` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/301
 
 ## Cronologia delle revisioni
@@ -110,3 +105,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — civile|16581/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550

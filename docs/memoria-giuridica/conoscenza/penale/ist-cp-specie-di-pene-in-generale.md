@@ -1,6 +1,6 @@
 # Specie di pene, in generale
 
-- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 17 c.p., art. 18 c.p., art. 19 c.p., art. 20 c.p..
@@ -48,6 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 29390/2026, Corte di Cassazione — penale, sez. 6, n. 23041/2026, Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 54/2026, Corte costituzionale, n. 260/2020, Corte costituzionale, n. 274/1983.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|278/2020
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

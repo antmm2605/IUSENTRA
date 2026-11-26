@@ -1,6 +1,6 @@
 # Falsità in atti
 
-- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 476 c.p., art. 477 c.p., art. 478 c.p., art. 479 c.p..
@@ -50,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39424/2026, Corte di Cassazione — penale, sez. 7, n. 37036/2026, Corte costituzionale, n. 152/2022, Corte costituzionale, n. 349/2002, Corte costituzionale, n. 264/2002, Corte di Cassazione — penale, sez. 7, n. 32787/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 476 c.p. (Falsità materiale commessa dal pubblico ufficiale in atti pubblici) — testo vigente, aggiornamento archivio n.d., versione `7ce6cd4557df7abb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art476
@@ -86,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|16153/2026, pronuncia:Corte di Cassazione — penale|16155/2026, pronuncia:Corte di Cassazione — penale|40212/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39276/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207
+- r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

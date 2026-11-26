@@ -1,6 +1,6 @@
 # Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
 
-- ID: `ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 341 d.lgs. 14/2019 (CCII), art. 342 d.lgs. 14/2019 (CCII), art. 343 d.lgs. 14/2019 (CCII).
@@ -48,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 26886/2024, Corte di Cassazione — penale, sez. 6, n. 40823/2025.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 341 d.lgs. 14/2019 (CCII) (Concordato preventivo e accordo di ristrutturazione con intermediari finanziari e convenzione di moratoria) — testo vigente, aggiornamento archivio 21/11/2026, versione `77a63af77b2ec56e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art341
@@ -63,3 +64,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26886/2024
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2947, norma:cpc:23, norma:cpc:28
+- r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

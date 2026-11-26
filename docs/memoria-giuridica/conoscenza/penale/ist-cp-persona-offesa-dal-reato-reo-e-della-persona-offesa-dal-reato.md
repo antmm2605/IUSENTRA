@@ -1,6 +1,6 @@
 # Persona offesa dal reato (reo e persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 299/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte di Cassazione — civile, sez. 1, n. 21230/2026, Corte costituzionale, n. 248/2020, Corte costituzionale, n. 137/1981, Corte di Cassazione — penale, sez. 7, n. 24378/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 263/2000.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -84,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte di Cassazione — penale|39664/2026, pronuncia:Corte di Cassazione — civile|7224/2026
 - r9 · 26/11/2026 05:55 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

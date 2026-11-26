@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:00
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
 
@@ -16,7 +16,6 @@
 - La disposizione precedente si applica anche nel caso d'incendio della cosa propria, se dal fatto deriva pericolo per la incolumità pubblica. 48 56. — _art. 423 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, al di fuori dei casi di uso legittimo delle tecniche di controfuoco e di fuoco prescritto, cagiona un incendio su boschi, selve , foreste o zone di interfaccia urbano-rurale ovvero su vivai forestali destinati al rimboschimento, propri o altrui, è punito con la reclusione da sei a dieci anni. — _art. 423-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'incendio di cui al primo comma è cagionato per colpa, la pena è della reclusione da due a cinque anni. — _art. 423-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 422 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La condanna per il reato di cui all'articolo 423-bis, primo comma, importa altresì l'interdizione da cinque a dieci anni dall'assunzione di incarichi o dallo svolgimento di servizi nell'ambito della lotta attiva contro gli incedi boschivi nonché l'interdizione dai pubblici uffici e l'incapacità di contrattare con la pubblica amministrazione, salvo che per ottenere prestazioni di un pubblico servizio, per la durata di cinque anni . — _art. 423-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,7 +31,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 422 c.p.: pena dell'ergastolo o della reclusione non inferiore nel massimo a ventiquattro anni, o delitto elencato: competente la corte di assise (art. 5 c.p.p.). — _art. 5 c.p.p.; art. 422 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,8 +50,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28443/2026, Corte di Cassazione — penale, sez. 5, n. 29601/2025, Corte costituzionale, n. 2/2025, Corte costituzionale, n. 94/2023, Corte costituzionale, n. 22/2022, Corte di Cassazione — penale, sez. 1, n. 38615/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 422 c.p. (Strage) — testo vigente, aggiornamento archivio n.d., versione `924e4a2e1bc327d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art422
@@ -77,10 +77,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 436 c.p. (Sottrazione, occultamento o guasto di apparecchi a pubblica difesa da infortuni) — testo vigente, aggiornamento archivio n.d., versione `48c553db5463d31f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art436
 - art. 437 c.p. (Rimozione od omissione dolosa di cautele contro infortuni sul lavoro) — testo vigente, aggiornamento archivio n.d., versione `0ffac8fde6c6cd27` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art437
 - art. 437-bis c.p. (Omessa adozione di misure di sicurezza nei sistemi di intelligenza artificiale e alterazione illecita dei sistemi) — testo vigente, aggiornamento archivio n.d., versione `29bf23860afc9771` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art437bis
-- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
-- art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +92,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1669, norma:cc:2945
+- r12 · 26/11/2026 11:01 · fonti cambiate: norma:cpp:5, norma:cpp:50

@@ -1,7 +1,7 @@
 # Delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
-- Stato: completa con norme generali · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p., art. 577 c.p., art. 577-bis c.p..
 
@@ -16,7 +16,6 @@
 - Si applica la pena dell'ergastolo se il fatto preveduto dall'articolo 575 è commesso: 1° contro l'ascendente o il discendente anche per effetto di adozione di minorenne o contro il coniuge, anche legalmente separato, contro l'altra parte dell'unione civile o contro la persona stabilmente convivente con il colpevole o ad esso legata da relazione affettiva; 2° col mezzo di sostanze venefiche, ovvero con un altro mezzo insidioso; 3° con premeditazione; 4° col concorso di taluna delle circostanze indicate nei numeri 1° e 4° dell'articolo. — _art. 577 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena è della reclusione da ventiquattro a trenta anni, se il fatto è commesso contro il coniuge divorziato, l'altra parte dell'unione civile, ove cessata, la persona legata al colpevole da stabile convivenza o relazione affettiva, ove cessate, il fratello o la sorella, l'adottante o l'adottato nei casi regolati dal titolo VIII del libro primo del codice civile , il padre o la madre adottivi, o il figlio adottivo, o contro un affine in linea retta. — _art. 577 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - . Chiunque cagiona la morte di una donna quando il fatto è commesso come atto di odio o di discriminazione o di prevaricazione o come atto di controllo o possesso o dominio in quanto donna, o in relazione al rifiuto della donna di instaurare o mantenere un rapporto affettivo o come atto di limitazione delle sue libertà individuali è punito con la pena dell'ergastolo. — _art. 577-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 575 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Non si applicano le aggravanti stabilite dall'articolo 61 del codice penale . — _art. 578 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -28,13 +27,11 @@
 - art. 580 c.p.: Corte cost. n. 242/2019 ha dichiarato «l'illegittimità costituzionale dell'art. 580 del codice penale, nella parte in cui non esclude la punibilità di chi, con le modalità previste dagli artt. 1 e 2 della legge 22 dicembre 2017, n. 219 (Norme in materia di consenso informato e di disposizioni anticipate di trattamento) - ovvero, quanto ai fatti anteriori alla pubblicazione della presente sentenza nella Gazzetta Ufficiale della Repubblica, con modalità equivalenti nei sensi di cui in motivazione -, agevola l'esecuzione del proposito di suicidio, autonomamente e liberamente formatosi, di una persona tenuta in vita da trattamenti di sostegno vitale e affetta da una patologia irreversibile, fonte di sofferenze fisiche o psicologiche che ella reputa intollerabili, ma pienamente capace di prendere decisioni libere e consapevoli, sempre che tali condizioni e le modalità di esecuzione siano state verificate da una struttura pubblica del servizio sanitario nazionale, previo parere del comitato etico territorialmente competente». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 580 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 583-quinquies c.p., primo comma: Corte cost. n. 83/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 583-quinquies, primo comma, del codice penale, inserito dall'art. 12, comma 1, della legge 19 luglio 2019, n. 69 (Modifiche al codice penale, al codice di procedura penale e altre disposizioni in materia di tutela delle vittime di violenza domestica e di genere), nella parte in cui non prevede che la pena da esso comminata è diminuita in misura non eccedente un terzo quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità". Ha inoltre dichiarato " l'illegittimità costituzionale dell'art. 583-quinquies, secondo comma, cod. pen., nella parte in cui dispone «comporta l'interdizione perpetua», anziché «può comportare l'interdizione»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 583-quinquies c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 586-bis c.p., settimo comma: Corte cost. n. 105/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 586-bis, settimo comma, del codice penale, introdotto dall'art. 2, comma 1, lettera d), del decreto legislativo 1° marzo 2018, n. 21, recante «Disposizioni di attuazione del principio di delega della riserva di codice nella materia penale a norma dell'articolo 1, comma 85, lettera q), della legge 23 giugno 2017, n. 103», limitatamente alle parole «al fine di alterare le prestazioni agonistiche degli atleti»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 586-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Fuori dei casi di cui al primo periodo si applica l'articolo 575 . Si applicano le circostanze aggravanti di cui agli articoli 576 e 577 . Quando ricorre una sola circostanza attenuante ovvero quando una circostanza attenuante concorre con taluna delle circostanze aggravanti di cui al secondo comma, e la prima è ritenuta prevalente, la pena non può essere inferiore ad anni ventiquattro . Quando ricorrono più circostanze attenuanti, ovvero quando più circostanze attenuanti concorrono con taluna delle circostanze aggravanti di cui al secondo comma, e le prime sono ritenute prevalenti, la pena non può essere inferiore ad anni quindici . — _art. 577-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La condanna ovvero l'applicazione della pena su richiesta delle parti a norma dell' articolo 444 del codice di procedura penale per il reato di cui al presente articolo comporta, qualora il fatto sia commesso dal genitore o dal tutore, rispettivamente: 1) la decadenza dall'esercizio della responsabilità genitoriale ; 2) l'interdizione perpetua da qualsiasi ufficio attinente alla tutela, alla curatela e all'amministrazione di sostegno. — _art. 583-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - . La condanna del coniuge, della parte dell'unione civile o del parente prossimo individuato ai sensi degli articoli 74 e seguenti del codice civile o l'applicazione nei loro confronti della pena su richiesta delle parti ai sensi dell'articolo 444 del codice di procedura penale per alcuno dei delitti previsti dagli articoli 572, terzo comma, nel caso in cui dal fatto sia derivata la morte, 575, 578, primo comma, 579, 580, primo comma, primo periodo, 584 e 591, terzo comma, nel caso in cui dal fatto sia derivata la morte, del presente codice commessi a danno dell'altro coniuge, dell'altra parte dell'unione civile o del parente prossimo, comporta la loro decadenza dall'esercizio di ogni diritto e facoltà in tema di disposizione delle spoglie mortali della vittima . — _art. 585-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 575 c.p.: pena massima di 24 anni (delitto): tempo necessario a prescrivere 24 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 575 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -42,7 +39,7 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 575 c.p.: pena dell'ergastolo o della reclusione non inferiore nel massimo a ventiquattro anni, o delitto elencato: competente la corte di assise (art. 5 c.p.p.). — _art. 5 c.p.p.; art. 575 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -61,9 +58,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 38 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 120/2026, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 151/2025, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 197/2023, Corte costituzionale, n. 214/2021.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 575 c.p. (Omicidio) — testo vigente, aggiornamento archivio n.d., versione `8dba4b54098ed004` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art575
@@ -96,12 +93,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 590-quinquies c.p. (Definizione di strade urbane e extraurbane) — testo vigente, aggiornamento archivio n.d., versione `009a24c0e2a7656d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art590quinquies
 - art. 590-sexies c.p. (Responsabilità colposa per morte o lesioni personali in ambito sanitario) — testo vigente, aggiornamento archivio n.d., versione `efce6acd770b9002` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art590sexies
 - art. 591 c.p. (Abbandono di persone minori o incapaci) — testo vigente, aggiornamento archivio n.d., versione `981e8a6db982ed2a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art591
-- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -112,3 +106,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:5, norma:cpp:50

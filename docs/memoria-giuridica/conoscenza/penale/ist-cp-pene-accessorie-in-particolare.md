@@ -1,6 +1,6 @@
 # Pene accessorie, in particolare
 
-- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 28 c.p., art. 29 c.p., art. 30 c.p., art. 31 c.p..
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 22786/2026, Corte di Cassazione — civile, sez. 1, n. 9216/2026, Corte costituzionale, n. 232/2021, Corte costituzionale, n. 132/2001, Corte costituzionale, n. 297/1993, Corte di Cassazione — penale, sez. 7, n. 40731/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -91,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

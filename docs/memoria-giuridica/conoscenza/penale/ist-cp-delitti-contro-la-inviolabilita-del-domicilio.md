@@ -1,6 +1,6 @@
 # Delitti contro la inviolabilità del domicilio
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-del-domicilio` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-delitti-contro-la-inviolabilita-del-domicilio` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 614 c.p., art. 615 c.p., art. 615-bis c.p., art. 615-ter c.p..
@@ -52,6 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte di Cassazione — penale, sez. 4, n. 38769/2026, Corte costituzionale, n. 116/2023, Corte costituzionale, n. 91/2018, Corte di Cassazione — penale, sez. 6, n. 38001/2026, Corte di Cassazione — penale, sez. 5, n. 10995/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 47/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 614 c.p. (Violazione di domicilio) — testo vigente, aggiornamento archivio n.d., versione `683a69f1f06ac974` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art614
@@ -71,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte di Cassazione — penale|10995/2026, pronuncia:Corte di Cassazione — penale|37806/2026, pronuncia:Corte di Cassazione — penale|40573/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+- r8 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

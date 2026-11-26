@@ -1,6 +1,6 @@
 # Imputabilita (c.p., artt. 85-98)
 
-- ID: `ist-cp-imputabilita` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-imputabilita` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 85 c.p., art. 86 c.p., art. 87 c.p., art. 88 c.p..
@@ -50,6 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 21/2026, Corte di Cassazione — penale, sez. 7, n. 37484/2025, Corte costituzionale, n. 374/2004, Corte costituzionale, n. 114/1998, Corte di Cassazione — penale, sez. 6, n. 8556/2026, Corte costituzionale, n. 86/1977.
 - 2 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 1, n. 18932/2026, Corte costituzionale, n. 298/1995.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 85 c.p. (Capacità d'intendere e di volere) — testo vigente, aggiornamento archivio n.d., versione `08dc3a9815bd5fcf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art85
@@ -77,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|208/2009, pronuncia:Corte costituzionale|21/2026, pronuncia:Corte costituzionale|274/2009, pronuncia:Corte di Cassazione — penale|28856/2026, pronuncia:Corte di Cassazione — penale|39772/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

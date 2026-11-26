@@ -1,6 +1,6 @@
 # Delitti colposi di comune pericolo
 
-- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p., art. 450 c.p., art. 451 c.p., art. 452 c.p..
@@ -49,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 31513/2026, Corte di Cassazione — penale, sez. 1, n. 27154/2026, Corte costituzionale, n. 120/2026, Corte costituzionale, n. 44/2026, Corte costituzionale, n. 5/2026, Corte di Cassazione — penale, sez. 4, n. 3604/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 449 c.p. (Delitti colposi di danno) — testo vigente, aggiornamento archivio n.d., versione `54ebb5b25e53c8df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art449
@@ -68,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|120/2026, pronuncia:Corte costituzionale|44/2026, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|27154/2026, pronuncia:Corte di Cassazione — penale|31513/2026, pronuncia:Corte di Cassazione — penale|3604/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16903/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1669
+- r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

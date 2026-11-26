@@ -1,6 +1,6 @@
 # Falsità personale
 
-- ID: `ist-cp-falsita-personale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-falsita-personale` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 494 c.p., art. 495 c.p., art. 495-bis c.p., art. 495-ter c.p..
@@ -50,6 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 40203/2026, Corte di Cassazione — penale, sez. 2, n. 39663/2026, Corte di Cassazione — penale, sez. 7, n. 39607/2026, Corte di Cassazione — penale, sez. 7, n. 39771/2026, Corte di Cassazione — penale, sez. 7, n. 39590/2026, Corte costituzionale, n. 165/2012.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 111/2023.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 494 c.p. (Sostituzione di persona) — testo vigente, aggiornamento archivio n.d., versione `69fcb307e6e577ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art494
@@ -74,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40178/2026
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:473bis
+- r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

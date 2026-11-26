@@ -1,6 +1,6 @@
 # Estinzione della pena
 
-- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 171 c.p., art. 172 c.p., art. 173 c.p., art. 174 c.p..
@@ -66,6 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 16180/2026, Corte di Cassazione — penale, sez. 5, n. 40764/2024, Corte di Cassazione — penale, sez. 1, n. 33372/2024, Corte costituzionale, n. 280/1987, Corte di Cassazione — penale, sez. 1, n. 40610/2026, Corte di Cassazione — penale, sez. 3, n. 35870/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 1, n. 33296/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 171 c.p. (Morte del reo dopo la condanna) — testo vigente, aggiornamento archivio n.d., versione `15d0e3b3e7429d9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art171
@@ -96,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

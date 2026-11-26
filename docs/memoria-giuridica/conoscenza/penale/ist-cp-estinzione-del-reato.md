@@ -1,6 +1,6 @@
 # Estinzione del reato
 
-- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 c.p., art. 151 c.p., art. 152 c.p., art. 153 c.p..
@@ -73,6 +73,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34265/2026, Corte di Cassazione — penale, sez. 7, n. 32418/2026, Corte di Cassazione — penale, sez. 3, n. 30303/2026, Corte costituzionale, n. 4/2016, Corte costituzionale, n. 45/2015, Corte costituzionale, n. 23/2013.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 - art. 159 c.p.: Corte cost. n. 45/2015 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 23 giugno 2017, n. 103, ha disposto (con l'art. 1, comma 15) che…)); non è riportata come regola attuale.
 
@@ -116,3 +117,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

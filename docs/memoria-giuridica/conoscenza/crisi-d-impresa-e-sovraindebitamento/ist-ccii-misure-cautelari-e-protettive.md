@@ -1,6 +1,6 @@
 # Misure cautelari e protettive
 
-- ID: `ist-ccii-misure-cautelari-e-protettive` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-ccii-misure-cautelari-e-protettive` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 54 d.lgs. 14/2019 (CCII), art. 55 d.lgs. 14/2019 (CCII).

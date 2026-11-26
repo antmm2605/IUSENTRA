@@ -1,7 +1,7 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:00
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
 
@@ -16,22 +16,20 @@
 - Chiunque usa violenza o minaccia per opporsi a un pubblico ufficiale o ad un incaricato di un pubblico servizio, mentre compie un atto di ufficio o di servizio, o a coloro che, richiesti, gli prestano assistenza, è punito con la reclusione da sei mesi a cinque anni. Se la violenza o minaccia è posta in essere per opporsi a un ufficiale o agente di polizia giudiziaria o di pubblica sicurezza mentre compie un atto di ufficio, la pena è aumentata fino alla metà. — _art. 337 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque occulti o custodisca mezzi di trasporto di qualsiasi tipo che, rispetto alle caratteristiche omologate, presentano alterazioni o modifiche o predisposizioni tecniche tali da costituire pericolo per l'incolumità fisica degli operatori di polizia, è punito con la reclusione da due a cinque anni e con la multa da lire cinque milioni a lire venti milioni. — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La stessa pena di cui al primo comma si applica a chiunque altera mezzi di trasporto operando modifiche o predisposizioni tecniche tali da costituire pericolo per l'incolumità fisica degli operatori di polizia. — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 336 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Le disposizioni di cui al secondo comma si applicano anche, salvo che il fatto costituisca più grave reato, nel caso in cui la violenza o la minaccia sia commessa mediante il lancio o l'utilizzo di corpi contundenti o altri oggetti atti ad offendere, compresi gli artifici pirotecnici, in modo da creare pericolo alle persone. Le disposizioni del primo comma si applicano anche se la violenza o la minaccia è commessa al fine di impedire la realizzazione di infrastrutture destinate all'erogazione di energia, di servizi di trasporto, di telecomunicazioni o di altri servizi pubblici. — _art. 339 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il fatto costituisca più grave reato, le pene stabilite per i delitti previsti dagli articoli 582, 610, 612 e 635 sono aumentate da un terzo alla metà se la condotta ha natura ritorsiva ed è commessa ai danni di un componente di un Corpo politico, amministrativo o giudiziario a causa del compimento di un atto nell'adempimento del mandato, delle funzioni o del servizio . — _art. 339-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- art. 336 c.p.: pena massima di 5 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 336 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se il colpevole è titolare di concessione o autorizzazione o licenza o di altro titolo abilitante l'attività, alla condanna consegue la revoca del titolo che legittima la medesima attività . — _art. 337-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Ove l'imputato, prima del giudizio, abbia riparato interamente il danno, mediante risarcimento di esso sia nei confronti della persona offesa sia nei confronti dell'ente di appartenenza della medesima, il reato è estinto. — _art. 341-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- art. 336 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 5 anni. — _art. 33-ter c.p.p.; art. 336 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,10 +48,10 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 35 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40081/2026, Corte di Cassazione — penale, sez. 7, n. 39813/2026, Corte di Cassazione — penale, sez. 7, n. 39176/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 111/2026, Corte costituzionale, n. 172/2025.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - art. 338 c.p.: Corte cost. n. 175/1971 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: -(con l'art. 71, comma…)); non è riportata come regola attuale.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 336 c.p. (Violenza o minaccia a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `1e7bcaea13395827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art336
@@ -80,9 +78,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 354 c.p. (Astensione dagli incanti) — testo vigente, aggiornamento archivio n.d., versione `d8df3a5ac06adef5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art354
 - art. 355 c.p. (Inadempimento di contratti di pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `1e95a0919d2c2bd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art355
 - art. 356 c.p. (Frode nelle pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `3d9317ab82eb41dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art356
-- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +90,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50

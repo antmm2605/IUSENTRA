@@ -1,6 +1,6 @@
 # Concorso di persone nel reato
 
-- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p., art. 111 c.p., art. 112 c.p., art. 113 c.p..
@@ -51,6 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40639/2026, Corte costituzionale, n. 177/2026, Corte costituzionale, n. 202/2025, Corte costituzionale, n. 106/2024, Corte di Cassazione — civile, sez. 5, n. 29452/2026, Corte di Cassazione — penale, sez. 3, n. 38200/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 110 c.p. (Pena per coloro che concorrono nel reato) — testo vigente, aggiornamento archivio n.d., versione `6eb3155f47631c5d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art110
@@ -74,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|224/1985
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:44, norma:dlgs206:126
+- r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

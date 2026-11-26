@@ -595,19 +595,17 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             v["etichetta"] = etichetta
             v["verifica"] = "frase esatta del testo vigente (ancora letterale controllata)"
         _aggiungi(sez[sezione], v, sez)
-    # Reati: competenza, rito, prescrizione e procedibilità calcolati dal testo dell'articolo (lex/conoscenza/speciali.py).
-    from .speciali import nozione, punti_reato
+    # Seconda revisione giuridica, causa B: competenza, rito, prescrizione e procedibilità dei reati NON si calcolano più
+    # dal testo dell'articolo. Il calcolo leggeva male la pena («pena solo pecuniaria» per l'art. 499 c.p., reclusione
+    # da tre a dodici anni; tribunale monocratico per le lesioni colpose a querela, che sono del giudice di pace) e
+    # non conosceva la procedibilità a querela introdotta dalle riforme. Finché non c'è un lettore della pena
+    # collaudato articolo per articolo, queste sezioni restano «da completare» e la pagina lo dichiara.
+    from .speciali import nozione
 
-    if ist.materia == "penale" and chiavi_rif:
-        for sezione, punto, etichetta in punti_reato(chiavi_rif[0]):
-            _verifica_punto(punto)
-            if not punto.verificato:
-                lacune.append(f"Calcolo dal testo escluso dal controllore: {punto.motivo}")
-                continue
-            v = _voce_punto(punto, "calcolo dal testo vigente dell'articolo e dalle norme sulla competenza e sulla prescrizione")
-            if v:
-                v["etichetta"] = etichetta
-            _aggiungi(sez[sezione], v, sez)
+    if ist.materia == "penale" and chiavi_rif and not ist.regole:
+        lacune.append("Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal "
+                      "testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 "
+                      "d.lgs. 274/2000).")
     # Correzioni della revisione giuridica (lex/conoscenza/correzioni.py) e regola risultante dalle sentenze della Corte
     # costituzionale riportate nelle note del testo vigente.
     from . import correzioni as _cz

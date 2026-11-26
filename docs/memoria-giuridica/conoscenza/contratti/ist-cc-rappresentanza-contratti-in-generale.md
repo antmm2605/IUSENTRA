@@ -1,6 +1,6 @@
 # Rappresentanza (contratti in generale)
 
-- ID: `ist-cc-rappresentanza-contratti-in-generale` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cc-rappresentanza-contratti-in-generale` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1387 c.c., art. 1388 c.c., art. 1389 c.c., art. 1390 c.c..

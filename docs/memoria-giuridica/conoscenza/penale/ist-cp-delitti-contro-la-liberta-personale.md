@@ -1,7 +1,7 @@
 # Delitti contro la libertà personale
 
-- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:00
-- Stato: completa con norme generali · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
 
@@ -21,11 +21,9 @@
 - Salvo che il fatto costituisca più grave reato, alla stessa pena di cui al primo comma soggiace chiunque fa assistere una persona minore di anni quattordici al compimento di atti sessuali, ovvero mostra alla medesima materiale pornografico, al fine di indurla a compiere o a subire atti sessuali. — _art. 609-quinquies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando i delitti previsti negli articoli 609-bis, 609-ter, 609-quater, 609-octies e 609-undecies sono commessi in danno di un minore degli anni diciotto, e quando è commesso il delitto di cui all'articolo 609-quinquies, il colpevole non può invocare a propria scusa l'ignoranza dell'età della persona offesa, salvo che si tratti di ignoranza inevitabile . — _art. 609-sexies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 609-octies c.p.: Corte cost. n. 202/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 609-octies del codice penale, nella parte in cui non prevede che nei casi di minore gravità la pena da esso comminata è diminuita in misura non eccedente i due terzi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 609-octies c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La condanna per i delitti previsti dall'articolo 600-bis, secondo comma, dall'articolo 609-bis, nelle ipotesi aggravate di cui all'articolo 609-ter, dagli articoli 609-quater, 609-quinquies e 609-octies, nelle ipotesi aggravate di cui al terzo comma del medesimo articolo, comporta, dopo l'esecuzione della pena e per una durata minima di un anno, l'applicazione delle seguenti misure di sicurezza personali: 1) l'eventuale imposizione di restrizione dei movimenti e della libera circolazione, nonché il divieto di avvicinarsi a luoghi frequentati abitualmente da minori; 2) il divieto di svolgere lavori che prevedano un contatto abituale con minori; 3) l'obbligo di tenere informati gli organi di polizia sulla propria residenza e sugli eventuali spostamenti. — _art. 609-novies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 605 c.p.: pena massima di 8 anni (delitto): tempo necessario a prescrivere 8 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 605 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -33,7 +31,7 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 605 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 8 anni. — _art. 33-ter c.p.p.; art. 605 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,10 +54,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 387/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34104/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 9/2025, Corte di Cassazione — penale, sez. 3, n. 36749/2026, Corte di Cassazione — penale, sez. 3, n. 27312/2026, Corte di Cassazione — penale, sez. 3, n. 17651/2026.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 605 c.p. (Sequestro di persona) — testo vigente, aggiornamento archivio n.d., versione `09e043ed5d3b903f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art605
@@ -78,11 +76,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 609-decies c.p. (Comunicazione al tribunale per i minorenni) — testo vigente, aggiornamento archivio n.d., versione `ece7e6f80c74e9bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609decies
 - art. 609-undecies c.p. (Adescamento di minorenni) — testo vigente, aggiornamento archivio n.d., versione `8be56a78edb5dbd0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609undecies
 - art. 609-duodecies c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `6783c148cda96bb9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609duodecies
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - Corte di Cassazione — penale, sez. 1, n. 36838/2026 (testo integrale) — versione `9d23ee5d04218124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136838S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 33410/2026 (testo integrale) — versione `95428c1470730b9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533410S&rows=1&wt=json
 - Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
@@ -97,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|387/1987, pronuncia:Corte di Cassazione — penale|2747/2024, pronuncia:Corte di Cassazione — penale|33410/2026, pronuncia:Corte di Cassazione — penale|36838/2026, pronuncia:Corte costituzionale|110/2026
 - r6 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter

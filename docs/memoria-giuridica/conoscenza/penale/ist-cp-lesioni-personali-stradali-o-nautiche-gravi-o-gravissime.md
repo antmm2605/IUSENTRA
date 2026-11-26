@@ -1,6 +1,6 @@
 # Lesioni personali stradali o nautiche gravi o gravissime
 
-- ID: `ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 590-bis c.p..
@@ -50,6 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40004/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 590-bis c.p. (Lesioni personali stradali o nautiche gravi o gravissime) — testo vigente, aggiornamento archivio n.d., versione `1b72d1d72a804308` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art590bis
@@ -63,3 +64,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40004/2026
 - r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:447bis
+- r6 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -28,17 +28,15 @@
 - art. 628 c.p., quinto comma: Corte cost. n. 130/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 628, quinto comma, del codice penale, nella parte in cui non consente di ritenere equivalente o prevalente la circostanza attenuante prevista dall'art. 89 cod. pen., allorché concorra con l'aggravante di cui al terzo comma, numero 3-quater), dello stesso art. 628». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 628 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 629 c.p.: Corte cost. n. 120/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 629 del codice penale, nella parte in cui non prevede che la pena da esso comminata è diminuita in misura non eccedente un terzo quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 629 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 630 c.p.: Corte cost. n. 68/2012 ha dichiarato «l'illegittimità costituzionale dell'articolo 630 del codice penale, nella parte in cui non prevede che la pena da esso comminata è diminuita quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 630 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- art. 624 c.p.: pena massima di 3 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 624 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Le pene comminate per i delitti di cui agli articoli 629, terzo comma, 635-ter, 635-quater.1 e 635-quinquies sono diminuite quando, per la natura, la specie, i mezzi, le modalità o le circostanze dell'azione ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità. — _art. 639-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- art. 624 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 3 anni. — _art. 33-ter c.p.p.; art. 624 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 624 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p.; art. 624 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,10 +55,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 37 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 193/2025, Corte costituzionale, n. 171/2025, Corte di Cassazione — penale, sez. 4, n. 40632/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - art. 635 c.p.: Corte cost. n. 119/1970 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: - (con l'art. 71, comm…)); non è riportata come regola attuale.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 624 c.p. (Furto) — testo vigente, aggiornamento archivio n.d., versione `751cab3c376fc2d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624
@@ -91,9 +89,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 639 c.p. (Deturpamento e imbrattamento di cose altrui) — testo vigente, aggiornamento archivio n.d., versione `f5c763158ae3c480` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639
 - art. 639-bis c.p. (Casi di esclusione della perseguibilità a querela) — testo vigente, aggiornamento archivio n.d., versione `5ecfcc888129c03e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639bis
 - art. 639-ter c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `0a0e66f26a2e2055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639ter
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -106,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40636/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550

@@ -1,6 +1,6 @@
 # Reato consumato e tentato
 
-- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 c.p., art. 40 c.p., art. 41 c.p., art. 42 c.p..
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 9/1972: disponibile solo la massima; fatti e motivazione non letti.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 25798/2026, Corte di Cassazione — penale, sez. 6, n. 23041/2026, Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 322/2007, Corte costituzionale, n. 141/2001, Corte di Cassazione — civile, sez. 3, n. 29540/2026.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 39 c.p. (Reato: distinzione fra delitti e contravvenzioni) — testo vigente, aggiornamento archivio n.d., versione `e488840ef40d9649` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art39
@@ -93,3 +94,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|9/1972
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29436/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:dlgs206:33, norma:dlgs206:66bis
+- r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

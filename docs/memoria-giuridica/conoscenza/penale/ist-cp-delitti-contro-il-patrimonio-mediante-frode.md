@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..
 
@@ -21,18 +21,15 @@
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell' articolo 444 del codice di procedura penale , per uno dei delitti previsti dagli articoli 648-bis, 648-ter e 648-ter.1, è sempre ordinata la confisca dei beni che ne costituiscono il prodotto o il profitto, salvo che appartengano a persone estranee al reato. — _art. 648-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 640 c.p., secondo comma: Corte cost. n. 272/1997 ha dichiarato «l'illegittimità costituzionale dell'art. 1, comma 1, lettera c), n. 4 del D.P.R. 12 aprile 1990, n. 75 (che ha modificato il secondo comma del presente articolo) "nella parte in cui non prevede l'applicazione dell'amnistia per il delitto di truffa militare aggravata, previsto e punito dall'art. 234, secondo comma, del codice penale militare di pace, sempre che non ricorra la circostanza aggravante prevista dall'art. 61, n. 7, del codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 640 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 646 c.p., primo comma: Corte cost. n. 46/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 646, primo comma, del codice penale, come modificato dall'art. 1, comma 1, lettera u), della legge 9 gennaio 2019, n. 3 (Misure per il contrasto dei reati contro la pubblica amministrazione, nonché in materia di prescrizione del reato e in materia di trasparenza dei partiti e movimenti politici), nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziché «fino a cinque anni»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 646 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La prescrizione del reato di usura decorre dal giorno dell'ultima riscossione sia degli interessi che del capitale . — _art. 644-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 640 c.p.: pena massima di 3 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 640 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nel caso di condanna, o di applicazione di pena ai sensi dell' articolo 444 del codice di procedura penale , per uno dei delitti di cui al presente articolo, è sempre ordinata la confisca dei beni che costituiscono prezzo o profitto del reato ovvero di somme di denaro, beni ed utilità di cui il reo ha la disponibilità anche per interposta persona per un importo pari al valore degli interessi o degli altri vantaggi o compensi usurari, salvi i diritti della persona offesa dal reato alle restituzioni e al risarcimento dei danni. — _art. 644 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- art. 640 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.), pena massima di 3 anni. — _art. 33-ter c.p.p.; art. 640 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 640 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p.; art. 640 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,9 +48,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 184/2018, Corte costituzionale, n. 85/2011.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 640 c.p. (Truffa) — testo vigente, aggiornamento archivio n.d., versione `6b4dfd54d655629d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art640
@@ -73,9 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 648-ter c.p. (Impiego di denaro, beni o utilità di provenienza illecita) — testo vigente, aggiornamento archivio n.d., versione `8c2baed9c96d7c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter
 - art. 648-ter.1 c.p. (Autoriciclaggio) — testo vigente, aggiornamento archivio n.d., versione `62ad7206443e73c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter1
 - art. 648-quater c.p. (Confisca) — testo vigente, aggiornamento archivio n.d., versione `dec9110f5fda3f9a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648quater
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 6, n. 40644/2026 (testo integrale) — versione `d7e64bf6b0bc1396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640644S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -88,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40644/2026, pronuncia:Corte di Cassazione — penale|39655/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550

@@ -1,6 +1,6 @@
 # Registro delle imprese
 
-- ID: `ist-cc-registro-delle-imprese` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cc-registro-delle-imprese` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2188 c.c., art. 2189 c.c., art. 2190 c.c., art. 2191 c.c..

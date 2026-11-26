@@ -1,7 +1,7 @@
 # Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
 
-- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -16,22 +16,19 @@
 - Nel caso di cui al secondo comma, si applica la pena della reclusione da cinque a dieci anni e della multa da euro 1.000 a euro 2.500 . Le circostanze attenuanti, diverse da quelle previste dagli articoli 98 e 625-bis, concorrenti con una o più delle circostanze aggravanti di cui all'articolo 625, non possono essere ritenute equivalenti o prevalenti rispetto a queste e le diminuzioni di pena si operano sulla quantità della stessa risultante dall'aumento conseguente alle predette circostanze aggravanti. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se concorrono due o più delle circostanze prevedute dai numeri precedenti, ovvero se una di tali circostanze concorre con altra fra quelle indicate nell'articolo 61, la pena è della reclusione da tre a dieci anni e della multa da lire duemila a quindicimila. — _art. 625 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi previsti dagli articoli 624, 624-bis e 625 la pena è diminuita da un terzo alla metà qualora il colpevole, prima del giudizio, abbia consentito l'individuazione dei correi o di coloro che hanno acquistato, ricevuto od occultato la cosa sottratta o si sono comunque intromessi per farla acquistare, ricevere od occultare . — _art. 625-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 624-bis c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - art. 624-bis c.p., quarto comma: Corte cost. n. 173/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 624-bis, quarto comma, del codice penale, nella parte in cui non consente, nel caso del delitto di furto in abitazione, di ritenere equivalente o prevalente la circostanza attenuante prevista dall'art. 89 cod. pen., allorché concorra con l'aggravante di cui all'art. 625, primo comma, numero 2), prima parte, cod. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 624-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- art. 624-bis c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 624-bis c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.). — _art. 33-ter c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 624-bis c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,20 +47,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40632/2026, Corte di Cassazione — penale, sez. 7, n. 40255/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 105/2026, Corte costituzionale, n. 72/2026, Corte di Cassazione — penale, sez. 4, n. 39710/2026.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 624-bis c.p. (Furto in abitazione , furto con strappo e furto con destrezza in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `4e10001328a5f765` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624bis
 - art. 625 c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `8a048917b3a4157e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art625
 - art. 625-bis c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `04a8407054c5e567` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art625bis
-- art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -75,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40636/2026
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550

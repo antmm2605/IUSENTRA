@@ -1,6 +1,6 @@
 # Falsità (c.c., artt. 2621-2625)
 
-- ID: `ist-cc-falsita` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cc-falsita` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2621 c.c., art. 2621-bis c.c., art. 2621-ter c.c., art. 2622 c.c..
@@ -50,6 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 39361/2026, Corte di Cassazione — penale, sez. 3, n. 37331/2026, Corte costituzionale, n. 45/2015, Corte costituzionale, n. 196/2007, Corte costituzionale, n. 70/2006, Corte di Cassazione — penale, sez. 3, n. 36334/2024.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 2621 c.c. (False comunicazioni sociali) — testo vigente, aggiornamento archivio n.d., versione `7aeb7cebd74d5be7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2621
@@ -71,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|70/2006, pronuncia:Corte di Cassazione — penale|17833/2022, pronuncia:Corte di Cassazione — penale|32898/2026, pronuncia:Corte di Cassazione — penale|33942/2026, pronuncia:Corte di Cassazione — penale|36334/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37331/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207
+- r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

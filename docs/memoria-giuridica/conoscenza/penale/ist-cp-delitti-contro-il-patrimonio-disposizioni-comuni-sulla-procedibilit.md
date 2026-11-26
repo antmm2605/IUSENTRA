@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649-bis c.p..
@@ -45,6 +45,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34105/2026, Corte di Cassazione — penale, sez. 2, n. 26323/2026, Corte costituzionale, n. 46/2024, Corte costituzionale, n. 4/2023.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,3 +62,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|4/2023, pronuncia:Corte di Cassazione — penale|34105/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|46/2024
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+- r8 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

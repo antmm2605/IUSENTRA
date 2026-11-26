@@ -1,6 +1,6 @@
 # Assicurazione contro i danni
 
-- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1904 c.c., art. 1905 c.c., art. 1906 c.c., art. 1907 c.c..

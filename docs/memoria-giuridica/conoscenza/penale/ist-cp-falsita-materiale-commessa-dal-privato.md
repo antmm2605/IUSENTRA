@@ -1,6 +1,6 @@
 # Falsità materiale commessa dal privato
 
-- ID: `ist-cp-falsita-materiale-commessa-dal-privato` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-falsita-materiale-commessa-dal-privato` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 482 c.p..
@@ -45,6 +45,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 195/2025, Corte costituzionale, n. 72/2023.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -60,3 +61,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|195/2025
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|72/2023
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2968, norma:cc:2969, norma:cpc:21, norma:cpc:409
+- r8 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

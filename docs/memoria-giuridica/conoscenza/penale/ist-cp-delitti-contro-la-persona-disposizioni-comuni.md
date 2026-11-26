@@ -1,6 +1,6 @@
 # Delitti contro la persona: disposizioni comuni
 
-- ID: `ist-cp-delitti-contro-la-persona-disposizioni-comuni` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-delitti-contro-la-persona-disposizioni-comuni` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 623-ter c.p., art. 623-quater c.p..
@@ -44,6 +44,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 46829/2024, Corte di Cassazione — penale, sez. 5, n. 47147/2022, Corte di Cassazione — penale, sez. 5, n. 33866/2025.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -57,3 +58,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33866/2025, pronuncia:Corte di Cassazione — penale|46829/2024, pronuncia:Corte di Cassazione — penale|47147/2022
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
+- r7 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Usura bancaria
 
-- ID: `ist-usura` · materia: bancario e finanziario · revisione 15 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-usura` · materia: bancario e finanziario · revisione 15 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di accertamento della nullità della clausola degli interessi e di ripetizione (mediazione preventiva obbligatoria).

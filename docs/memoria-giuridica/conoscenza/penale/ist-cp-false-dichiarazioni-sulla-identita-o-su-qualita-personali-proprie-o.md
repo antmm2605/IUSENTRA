@@ -1,6 +1,6 @@
 # False dichiarazioni sulla identità o su qualità personali proprie o di altri
 
-- ID: `ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p..
@@ -45,6 +45,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 37466/2026, Corte di Cassazione — penale, sez. 7, n. 35247/2026, Corte costituzionale, n. 66/2010, Corte costituzionale, n. 48/2001, Corte costituzionale, n. 148/1984.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 496 c.p. (False dichiarazioni sulla identità o su qualità personali proprie o di altri) — testo vigente, aggiornamento archivio n.d., versione `224381fe4c3af6b2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art496
@@ -58,3 +59,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|66/2010
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:473bis
+- r7 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

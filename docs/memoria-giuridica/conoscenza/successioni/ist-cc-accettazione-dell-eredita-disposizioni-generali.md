@@ -1,6 +1,6 @@
 # Accettazione dell'eredità: disposizioni generali
 
-- ID: `ist-cc-accettazione-dell-eredita-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cc-accettazione-dell-eredita-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 470 c.c., art. 471 c.c., art. 472 c.c., art. 473 c.c..

@@ -1,6 +1,6 @@
 # Ipoteca giudiziale
 
-- ID: `ist-cc-ipoteca-giudiziale` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cc-ipoteca-giudiziale` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2818 c.c., art. 2819 c.c., art. 2820 c.c..

@@ -809,3 +809,15 @@ def test_niente_norme_di_competenza_scelte_per_una_parola_del_nome():
         g = consultazione.scheda(ident)["sezioni"]["giudice_rito"]
         assert g["stato"] == "mancante" and g["motivo"].startswith("da completare"), ident
         assert consultazione.scheda(ident)["stato_verifica"] == "lacune"
+
+
+def test_niente_calcoli_automatici_della_pena_nelle_pagine_penali():
+    """Seconda revisione, causa B: pena, prescrizione, competenza e rito dei reati non si calcolano dal testo."""
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            assert not any("calcolo dal testo" in v.get("provenienza", "") or "pena solo pecuniaria" in v["testo"]
+                           or "pena massima di" in v["testo"] for v in z["voci"]), s["id"]
+    s = consultazione.scheda("ist-cp-delitti-contro-l-economia-pubblica")     # art. 499 c.p.: reclusione da tre a dodici anni
+    assert s["stato_verifica"] == "lacune" and s["sezioni"]["termini"]["stato"] == "mancante"
+    assert s["sezioni"]["giudice_rito"]["stato"] == "mancante"
+    assert any("non sono calcolati in automatico" in x for x in s["lacune"])

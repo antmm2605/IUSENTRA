@@ -1,7 +1,7 @@
 # Delitti contro l'assistenza famigliare
 
-- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
-- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 570 c.p., art. 570-bis c.p., art. 570-ter c.p., art. 571 c.p..
 
@@ -23,10 +23,9 @@
 - art. 573 c.p.: Corte cost. n. 9/1964 ha dichiarato «in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 573 del Codice penale, in riferimento all'art. 29, secondo comma, della Costituzione, in quanto limita il diritto di querela al genitore esercente la patria potestà». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 573 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 574 c.p.: Corte cost. n. 9/1964 ha dichiarato «la illegittimità costituzionale dell'art. 574 del Codice penale, in riferimento all'art. 29, secondo comma, della Costituzione, in quanto limita il diritto di querela al genitore esercente la patria potestà». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 574 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 574-bis c.p., terzo comma: Corte cost. n. 102/2020 ha dichiarato «l'illegittimità costituzionale dell'art. 574-bis, terzo comma, del codice penale, nella parte in cui prevede che la condanna pronunciata contro il genitore per il delitto di sottrazione e mantenimento di minore all'estero ai danni del figlio minore comporta la sospensione dell'esercizio della responsabilità genitoriale, anziché la possibilità per il giudice di disporre la sospensione dall'esercizio della responsabilità genitoriale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 574-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- art. 570 c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -34,8 +33,7 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 570 c.p.: tribunale in composizione monocratica (art. 33-ter, comma 2, c.p.p.). — _art. 33-ter c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 570 c.p.: pena non superiore nel massimo a quattro anni o pecuniaria: citazione diretta a giudizio del pubblico ministero (art. 550 c.p.p.). — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,9 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 22961/2026, Corte di Cassazione — penale, sez. 7, n. 13965/2026, Corte costituzionale, n. 198/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 145/2020, Corte di Cassazione — penale, sez. 1, n. 31738/2026.
-- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 570 c.p. (Violazione degli obblighi di assistenza famigliare) — testo vigente, aggiornamento archivio n.d., versione `96f34330a280c2c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art570
@@ -70,12 +68,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 574 c.p. (Sottrazione di persone incapaci) — testo vigente, aggiornamento archivio n.d., versione `4a1377c34aed66c8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art574
 - art. 574-bis c.p. (Sottrazione e trattenimento di minore all'estero) — testo vigente, aggiornamento archivio n.d., versione `1e19a81373d0a2f5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art574bis
 - art. 574-ter c.p. (Costituzione di un'unione civile agli effetti della legge penale) — testo vigente, aggiornamento archivio n.d., versione `8c8e160c7f5e795e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art574ter
-- art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 6, n. 19922/2026 (testo integrale) — versione `482dbcd4caf889bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026619922S&rows=1&wt=json
 - Corte costituzionale, n. 7/2026 (testo integrale) — versione `cc1:01f8e20f1ac5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/7
 
@@ -88,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — penale|19922/2026
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550

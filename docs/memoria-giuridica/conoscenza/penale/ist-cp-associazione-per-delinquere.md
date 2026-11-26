@@ -1,6 +1,6 @@
 # Associazione per delinquere
 
-- ID: `ist-cp-associazione-per-delinquere` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-cp-associazione-per-delinquere` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:01
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416 c.p..
@@ -49,6 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40365/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte costituzionale, n. 138/2024, Corte costituzionale, n. 225/2023, Corte costituzionale, n. 118/2022.
+- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
 
 ## Fonti con versione
 - art. 416 c.p. (Associazione per delinquere) — testo vigente, aggiornamento archivio n.d., versione `455dd4c61b9de9be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art416
@@ -64,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|118/2022, pronuncia:Corte costituzionale|138/2024, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|40159/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40435/2026
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis, norma:l431:2
+- r8 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti

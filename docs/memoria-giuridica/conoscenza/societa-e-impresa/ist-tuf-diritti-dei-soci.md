@@ -1,6 +1,6 @@
 # Diritti dei soci
 
-- ID: `ist-tuf-diritti-dei-soci` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 11:00
+- ID: `ist-tuf-diritti-dei-soci` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 11:01
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 125-bis d.lgs. 58/1998 (TUF), art. 125-bis.1 d.lgs. 58/1998 (TUF), art. 125-ter d.lgs. 58/1998 (TUF), art. 125-quater d.lgs. 58/1998 (TUF).

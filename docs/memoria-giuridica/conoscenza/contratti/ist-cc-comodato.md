@@ -1,6 +1,6 @@
 # Comodato (c.c., artt. 1803-1812)
 
-- ID: `ist-cc-comodato` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cc-comodato` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1803 c.c., art. 1804 c.c., art. 1805 c.c., art. 1806 c.c..

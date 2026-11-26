@@ -1,6 +1,6 @@
 # Concorso di reati
 
-- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 71 c.p., art. 72 c.p., art. 73 c.p., art. 74 c.p..

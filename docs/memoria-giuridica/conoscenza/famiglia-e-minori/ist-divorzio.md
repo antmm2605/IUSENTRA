@@ -1,6 +1,6 @@
 # Divorzio (scioglimento e cessazione degli effetti civili)
 
-- ID: `ist-divorzio` · materia: famiglia e minori · revisione 16 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-divorzio` · materia: famiglia e minori · revisione 16 · ultimo controllo 26/11/2026 10:46
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per divorzio fondato sull'art. 3, n. 1, l. 898/1970 (senza separazione); Tribunale.

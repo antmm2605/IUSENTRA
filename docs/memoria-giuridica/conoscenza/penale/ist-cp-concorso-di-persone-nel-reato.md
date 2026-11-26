@@ -1,6 +1,6 @@
 # Concorso di persone nel reato
 
-- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p., art. 111 c.p., art. 112 c.p., art. 113 c.p..

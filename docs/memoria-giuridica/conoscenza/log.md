@@ -51328,3 +51328,62 @@ rinominate: 0
 invariate: 778
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:43:54+01:00] aggiornamento | Esecuzione forzata contro la PA e ottemperanza del giudicato
+event_id: de6b33f6b705b32bc3e3
+scheda: ist-esecuzione-contro-pa
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:43:54+01:00] aggiornamento | Licenza e sfratto per finita locazione
+event_id: 6005523667486015817c
+scheda: ist-sfratto-finita-locazione
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:l392:29
+fonti_tolte: norma:l392:29
+
+## [2026-11-26T10:43:54+01:00] controllo | passaggio di controllo
+event_id: ebfa223b1f5fd171bf01
+status: completato
+generate: 0
+aggiornate: 2
+rinominate: 0
+invariate: 779
+ritirate: 0
+schede: 781
+
+## [2026-11-26T10:45:25+01:00] aggiornamento | Esecuzione forzata contro la PA e ottemperanza del giudicato
+event_id: a89e039ebce9b8fc74ec
+scheda: ist-esecuzione-contro-pa
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:45:25+01:00] controllo | passaggio di controllo
+event_id: 907ce684ac60b9559fe5
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 780
+ritirate: 0
+schede: 781
+
+## [2026-11-26T10:46:41+01:00] aggiornamento | Esecuzione forzata contro la PA e ottemperanza del giudicato
+event_id: 49bde33ff0a2b69750ff
+scheda: ist-esecuzione-contro-pa
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:46:41+01:00] controllo | passaggio di controllo
+event_id: 2945cfeaf744e9c1dbbb
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 780
+ritirate: 0
+schede: 781

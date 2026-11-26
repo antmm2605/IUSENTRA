@@ -1,6 +1,6 @@
 # Competenza per materia
 
-- ID: `ist-cpp-competenza-per-materia` · materia: procedura penale · revisione 4 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cpp-competenza-per-materia` · materia: procedura penale · revisione 4 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 5 c.p.p., art. 6 c.p.p..

@@ -1,6 +1,6 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-abbreviato` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).

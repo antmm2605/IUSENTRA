@@ -1,6 +1,6 @@
 # Possesso e fabbricazione di documenti di identificazione falsi
 
-- ID: `ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 10:46
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 497-bis c.p..

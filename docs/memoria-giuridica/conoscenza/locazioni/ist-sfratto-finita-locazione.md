@@ -1,7 +1,7 @@
 # Licenza e sfratto per finita locazione
 
-- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 16 · ultimo controllo 26/11/2026 10:42
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 17 · ultimo controllo 26/11/2026 10:46
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di licenza (prima della scadenza) o di sfratto (dopo la scadenza) per finita locazione, con citazione per la convalida; Tribunale del luogo dell'immobile.
 
@@ -15,16 +15,15 @@
 - La mediazione obbligatoria non si applica al procedimento per convalida fino al mutamento del rito. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- art. 29 l. 392/1978, primo comma: Corte cost. n. 348/1998 ha dichiarato «l'illegittimità costituzionale "dell'art. 29, primo comma, lettera d), ultima parte, in relazione alla lettera c), ultima parte, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui prevede che la scadenza, nel corso del processo, del termine per l'inizio dei lavori, indicato nella licenza o concessione, impedisce l'emanazione del provvedimento di rilascio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 29 l. 392/1978_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- I termini di validità della concessione o dell'autorizzazione decorrono dall'effettiva disponibilità a seguito del rilascio dell'immobile. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso in cui il locatore abbia riacquistato, anche con procedura giudiziaria, la disponibilità dell'alloggio e non lo adibisca, nel termine di dodici mesi dalla data in cui ha riacquistato la disponibilità, agli usi per i quali ha esercitato facoltà di disdetta ai sensi del presente articolo, il conduttore ha diritto al ripristino del rapporto di locazione alle medesime condizioni di cui al contratto disdettato o, in alternativa, al risarcimento di cui al comma 3. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il locatore può intimare licenza per finita locazione prima della scadenza del contratto, con contestuale citazione per la convalida, rispettando i termini del contratto, della legge o degli usi; dopo la scadenza può intimare lo sfratto con la stessa citazione. — _art. 657 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nelle locazioni abitative a 4+4 il locatore può negare il rinnovo alla prima scadenza solo per i motivi di legge, con preavviso di almeno sei mesi. — _art. 3 l. 431/1998_ (ancora letterale trovata nel testo vigente)
-- Nelle locazioni ad uso diverso il contratto si rinnova di sei anni in sei anni salvo disdetta da comunicare almeno dodici mesi prima della scadenza; alla prima scadenza il diniego è ammesso solo per i motivi di legge. — _art. 28 l. 392/1978; art. 29 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- Nelle locazioni ad uso diverso dall'abitazione il contratto si rinnova di sei anni in sei anni, salvo disdetta con lettera raccomandata almeno dodici mesi prima della scadenza. Per gli immobili adibiti ad attività alberghiere o teatrali il rinnovo è di nove anni in nove anni e la disdetta va data almeno diciotto mesi prima. Alla prima scadenza il locatore può negare il rinnovo solo per i motivi di legge. — _art. 28 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - È competente il tribunale del luogo in cui si trova la cosa locata. — _art. 661 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -56,8 +55,10 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «loc_disdetta»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 29253/2024, Corte di Cassazione — civile, sez. 3, n. 25286/2024, Corte costituzionale, n. 192/1995, Corte costituzionale, n. 286/1992, Corte costituzionale, n. 1080/1988.
+- Voci tolte da «rimedi» dopo la revisione giuridica (seconda revisione, punto 6): non pertinenti o errate.
+- Voci tolte da «termini» dopo la revisione giuridica (seconda revisione, punto 6): non pertinenti o errate.
 
 ## Fonti con versione
 - art. 657 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `16fe1e288baae6f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art657!vig=2022-10-17
@@ -66,7 +67,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 28 l. 392/1978 (Rinnovazione del contratto) — testo vigente, aggiornamento archivio 21/11/2026, versione `500bdc1a84aa2704` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art28
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
-- art. 29 l. 392/1978 (Diniego di rinnovazione alla prima scadenza) — testo vigente, aggiornamento archivio 21/11/2026, versione `e9cf9ab3d2032cfb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art29
 - art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 665 c.p.c. (Opposizione e provvedimenti del giudice) — testo vigente, aggiornamento archivio 05/03/2026, versione `9fbf736ad8a2171f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art665
@@ -91,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
 - r15 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024
 - r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 10:43 · fonti cambiate: norma:l392:29

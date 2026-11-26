@@ -1,6 +1,6 @@
 # Strumenti di regolazione della crisi e insolvenza delle società
 
-- ID: `ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 26/11/2026 10:46
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120-bis d.lgs. 14/2019 (CCII), art. 120-ter d.lgs. 14/2019 (CCII), art. 120-quater d.lgs. 14/2019 (CCII), art. 120-quinquies d.lgs. 14/2019 (CCII).

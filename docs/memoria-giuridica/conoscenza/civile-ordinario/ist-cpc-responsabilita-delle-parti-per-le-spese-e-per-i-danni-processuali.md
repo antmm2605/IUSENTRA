@@ -1,6 +1,6 @@
 # Responsabilità delle parti per le spese e per i danni processuali
 
-- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.c., art. 92 c.p.c., art. 93 c.p.c., art. 94 c.p.c..

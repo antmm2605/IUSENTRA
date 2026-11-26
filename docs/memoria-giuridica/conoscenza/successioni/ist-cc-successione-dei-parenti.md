@@ -1,6 +1,6 @@
 # Successione dei parenti
 
-- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:46
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 566 c.c., art. 567 c.c., art. 568 c.c., art. 569 c.c..

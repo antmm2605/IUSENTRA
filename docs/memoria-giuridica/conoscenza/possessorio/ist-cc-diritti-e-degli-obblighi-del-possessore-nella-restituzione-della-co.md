@@ -1,6 +1,6 @@
 # Diritti e obblighi del possessore nella restituzione della cosa
 
-- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1148 c.c., art. 1149 c.c., art. 1150 c.c., art. 1151 c.c..

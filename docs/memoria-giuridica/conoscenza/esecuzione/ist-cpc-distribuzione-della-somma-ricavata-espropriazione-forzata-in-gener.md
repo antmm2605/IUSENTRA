@@ -1,6 +1,6 @@
 # Distribuzione della somma ricavata (espropriazione forzata in generale)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener` · materia: esecuzione · revisione 6 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener` · materia: esecuzione · revisione 6 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 509 c.p.c., art. 510 c.p.c., art. 511 c.p.c., art. 512 c.p.c..

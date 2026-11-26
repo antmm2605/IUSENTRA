@@ -1,9 +1,9 @@
 # Esecuzione forzata contro la PA e ottemperanza del giudicato
 
-- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 11 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 14 · ultimo controllo 26/11/2026 10:46
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** notificare il titolo, attendere 120 giorni, poi precetto e pignoramento presso terzi; in alternativa, passata in giudicato la sentenza, ricorso per ottemperanza al TAR; giudice dell'esecuzione (pignoramento presso terzi: foro dell'Avvocatura dello Stato del distretto del creditore) oppure TAR per l'ottemperanza del giudicato.
+**Sintesi.** Notificare il titolo e attendere 120 giorni, poi precetto e pignoramento presso terzi (foro dell'Avvocatura dello Stato; contro INPS, INAIL e gli altri enti previdenziali, foro esclusivo del tribunale dell'ufficio che ha emesso il titolo); in alternativa, per le sentenze passate in giudicato, ricorso per ottemperanza al giudice amministrativo.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: esecuzione contro la PA · giudizio di ottemperanza · pignoramento contro la pubblica amministrazione · commissario ad acta
@@ -16,12 +16,12 @@
 - Atti di precetto e pignoramento verso gli enti pubblici vanno notificati, a pena di nullità, presso la struttura territoriale dell'ente nella cui circoscrizione risiede il creditore. — _art. 14 d.l. 669/1996_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- La reintegrazione dei capitoli avviene a carico del fondo previsto dall' articolo 7 della legge 5 agosto 1978, n. 468 , in deroga alle prescrizioni dell'ultimo comma. — _art. 14 d.l. 669/1996_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, in caso di accoglimento del ricorso: a) ordina l'ottemperanza, prescrivendo le relative modalità, anche mediante la determinazione del contenuto del provvedimento amministrativo o l'emanazione dello stesso in luogo dell'amministrazione; b) dichiara nulli gli eventuali atti in violazione o elusione del giudicato; c) nel caso di ottemperanza di sentenze non passate in giudicato o di altri provvedimenti, determina le modalità esecutive, considerando inefficaci gli atti emessi in violazione o elusione e provvede di conseguenza, tenendo conto degli effetti che ne derivano; d) nomina, ove occorra, un commissario ad acta; e) salvo che ciò sia manifestamente iniquo, e se non sussistono altre ragioni ostative, fissa, su richiesta di parte, la somma di denaro dovuta dal resistente per ogni violazione o inosservanza successiva, ovvero per ogni ritardo nell'esecuzione del giudicato; tale — _art. 114 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - L'azione di ottemperanza si prescrive in dieci anni dal passaggio in giudicato della sentenza. — _art. 114 c.p.a._ (ancora letterale trovata nel testo vigente)
 - Precetto non prima di 120 giorni, con la decorrenza indicata dalla norma citata (senza sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 14 d.l. 669/1996_ (ancora letterale trovata nel testo vigente)
+- Contro gli enti previdenziali il pignoramento perde efficacia se entro un anno dal suo compimento non è disposta l'assegnazione; l'ordinanza di assegnazione perde efficacia se il creditore non riscuote le somme entro un anno da quando è stata emessa. — _art. 14 d.l. 669/1996_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le amministrazioni dello Stato e gli enti pubblici non economici completano il pagamento entro centoventi giorni dalla notificazione del titolo esecutivo: prima di quel termine il creditore non può procedere a esecuzione forzata né notificare il precetto. — _art. 14 d.l. 669/1996_ (ancora letterale trovata nel testo vigente)
@@ -30,7 +30,9 @@
 - Per le sentenze del giudice ordinario passate in giudicato, e i provvedimenti equiparati, si può chiedere in alternativa l'ottemperanza al giudice amministrativo; per una sentenza solo esecutiva, non passata in giudicato, resta l'esecuzione forzata ordinaria. — _art. 112 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Pignoramento di crediti contro una pubblica amministrazione: è competente il giudice del luogo dove ha sede l'ufficio dell'Avvocatura dello Stato nel cui distretto il creditore ha la residenza o la sede. — _art. 26-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+- Pignoramento di crediti contro le pubbliche amministrazioni dell'art. 413, quinto comma, c.p.c.: è competente, salvo quanto disposto dalle leggi speciali, il giudice del luogo dove ha sede l'ufficio dell'Avvocatura dello Stato nel cui distretto il creditore ha la residenza, il domicilio, la dimora o la sede. La legge speciale più importante riguarda gli enti previdenziali (voce che segue). — _art. 26-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+- Pignoramento presso terzi contro INPS, INAIL e gli altri enti di previdenza e assistenza obbligatorie organizzati su base territoriale: va instaurato, a pena di improcedibilità rilevabile d'ufficio, esclusivamente davanti al giudice dell'esecuzione della sede principale del tribunale nella cui circoscrizione ha sede l'ufficio giudiziario che ha emesso il titolo. Il foro dell'Avvocatura dello Stato (art. 26-bis c.p.c.) vale per le altre amministrazioni. — _art. 14 d.l. 669/1996_ (ancora letterale trovata nel testo vigente)
+- Ottemperanza: per le sentenze del giudice amministrativo il ricorso si propone al giudice che ha emesso il provvedimento (lo stesso TAR, anche per le sue sentenze confermate in appello con lo stesso contenuto); per le sentenze del giudice ordinario passate in giudicato, al TAR nella cui circoscrizione ha sede il giudice che ha emesso la sentenza. — _art. 113 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Unitamente al ricorso è depositato in copia autentica il provvedimento di cui si chiede l'ottemperanza, con l'eventuale prova del suo passaggio in giudicato. — _art. 114 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,6 +60,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 225/2018: disponibile solo la massima; fatti e motivazione non letti.
 - 34 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 14206/2026, Corte di Cassazione — civile, sez. 5, n. 13401/2026, Corte di Cassazione — civile, sez. L, n. 11181/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5560/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4359/2026.
+- Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, punto 5): non pertinenti o errate.
+- Voci tolte da «giudice_rito» dopo la revisione giuridica (seconda revisione, punto 5): non pertinenti o errate.
 
 ## Fonti con versione
 - art. 14 d.l. 669/1996 (Esecuzione forzata nei confronti di pubbliche amministrazioni) — testo vigente, aggiornamento archivio n.d., versione `4888ad8a61063942` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1996-12-31;669~art14
@@ -82,3 +86,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:Corte costituzionale|121/2025, pronuncia:Corte costituzionale|225/2018, pronuncia:Corte di Cassazione — civile|11181/2026, pronuncia:Corte di Cassazione — civile|13401/2026, pronuncia:Corte di Cassazione — civile|14206/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|225/2018
+- r12 · 26/11/2026 10:43 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:45 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:46 · contenuto delle regole cambiato con le stesse fonti

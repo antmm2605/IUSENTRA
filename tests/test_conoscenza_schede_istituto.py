@@ -751,3 +751,11 @@ def test_dieci_schede_del_rilascio_regole_della_seconda_revisione():
         assert not any("giudice competente per valore" in t or "giudice di pace o il tribunale" in t for t in tutte)
         assert any("sempre al tribunale in funzione di giudice del lavoro" in t for t in _voci(ident, "giudice_rito"))
         assert any("ricorso, che va depositato in cancelleria entro i quaranta giorni" in t for t in _voci(ident, "termini"))
+    # Punto 5: foro esclusivo per gli enti previdenziali e giudice dell'ottemperanza per le sentenze del TAR.
+    giudice = " ".join(_voci("ist-esecuzione-contro-pa", "giudice_rito"))
+    assert "INPS, INAIL" in giudice and "improcedibilità rilevabile d'ufficio" in giudice and "salvo quanto disposto dalle leggi speciali" in giudice
+    assert "al giudice che ha emesso il provvedimento" in giudice
+    assert any("perde efficacia se entro un anno" in t for t in _voci("ist-esecuzione-contro-pa", "termini"))
+    # Punto 6: diciotto mesi e nove anni per alberghi e teatri.
+    rimedi = " ".join(_voci("ist-sfratto-finita-locazione", "rimedi"))
+    assert "alberghiere o teatrali" in rimedi and "diciotto mesi prima" in rimedi and "nove anni in nove anni" in rimedi

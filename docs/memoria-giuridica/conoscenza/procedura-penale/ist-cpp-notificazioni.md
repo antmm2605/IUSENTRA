@@ -1,6 +1,6 @@
 # Notificazioni (c.p.p., artt. 148-171)
 
-- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:46
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 148 c.p.p., art. 149 c.p.p., art. 152 c.p.p., art. 153 c.p.p..

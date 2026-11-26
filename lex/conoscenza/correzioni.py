@@ -107,6 +107,51 @@ _TOGLI_DI_GENERICO = (("rimedi", r"giudice competente per valore"), ("giudice_ri
                       ("*", r"^La prescrizione decorre dal giorno in cui il diritto può essere fatto valere"))
 
 CORREZIONI: dict[str, Correzione] = {
+    # Seconda revisione, punto 5: foro esclusivo per gli enti previdenziali e giudice dell'ottemperanza.
+    "esecuzione_contro_pa": Correzione(aggiungi=(
+        A("giudice_rito", "Pignoramento di crediti contro le pubbliche amministrazioni dell'art. 413, quinto comma, c.p.c.: è "
+                          "competente, salvo quanto disposto dalle leggi speciali, il giudice del luogo dove ha sede l'ufficio "
+                          "dell'Avvocatura dello Stato nel cui distretto il creditore ha la residenza, il domicilio, la dimora "
+                          "o la sede. La legge speciale più importante riguarda gli enti previdenziali (voce che segue).",
+          (("cpc:26bis", "salvo quanto disposto dalle leggi speciali"),
+           ("cpc:26bis", "il giudice del luogo dove ha sede l'ufficio dell'Avvocatura dello Stato nel cui distretto il "
+                         "creditore ha la residenza, il domicilio, la dimora o la sede"))),
+        A("giudice_rito", "Pignoramento presso terzi contro INPS, INAIL e gli altri enti di previdenza e assistenza "
+                          "obbligatorie organizzati su base territoriale: va instaurato, a pena di improcedibilità rilevabile "
+                          "d'ufficio, esclusivamente davanti al giudice dell'esecuzione della sede principale del tribunale "
+                          "nella cui circoscrizione ha sede l'ufficio giudiziario che ha emesso il titolo. Il foro "
+                          "dell'Avvocatura dello Stato (art. 26-bis c.p.c.) vale per le altre amministrazioni.",
+          (("dl669:14", "deve essere instaurato, a pena di improcedibilità rilevabile d'ufficio, esclusivamente innanzi al "
+                        "giudice dell'esecuzione della sede principale del Tribunale"),)),
+        A("termini", "Contro gli enti previdenziali il pignoramento perde efficacia se entro un anno dal suo compimento non è "
+                     "disposta l'assegnazione; l'ordinanza di assegnazione perde efficacia se il creditore non riscuote le "
+                     "somme entro un anno da quando è stata emessa.",
+          (("dl669:14", "Il pignoramento perde efficacia quando dal suo compimento è trascorso un anno"),
+           ("dl669:14", "entro il termine di un anno dalla data in cui è stata emessa"))),
+        A("giudice_rito", "Ottemperanza: per le sentenze del giudice amministrativo il ricorso si propone al giudice che ha "
+                          "emesso il provvedimento (lo stesso TAR, anche per le sue sentenze confermate in appello con lo "
+                          "stesso contenuto); per le sentenze del giudice ordinario passate in giudicato, al TAR nella cui "
+                          "circoscrizione ha sede il giudice che ha emesso la sentenza.",
+          (("cpa:113", "al giudice che ha emesso il provvedimento della cui ottemperanza si tratta"),
+           ("cpa:113", "al tribunale amministrativo regionale nella cui circoscrizione ha sede il giudice che ha emesso la "
+                       "sentenza"))),),
+        togli=(("eccezioni", r"reintegrazione dei capitoli"),
+               ("giudice_rito", r"^Pignoramento di crediti contro una pubblica amministrazione:")),
+        sintesi="Notificare il titolo e attendere 120 giorni, poi precetto e pignoramento presso terzi (foro dell'Avvocatura "
+                "dello Stato; contro INPS, INAIL e gli altri enti previdenziali, foro esclusivo del tribunale dell'ufficio che "
+                "ha emesso il titolo); in alternativa, per le sentenze passate in giudicato, ricorso per ottemperanza al "
+                "giudice amministrativo.",
+        motivo="seconda revisione, punto 5"),
+    # Seconda revisione, punto 6: disdetta a diciotto mesi e rinnovo di nove anni per alberghi e teatri.
+    "sfratto_finita_locazione": Correzione(aggiungi=(
+        A("rimedi", "Nelle locazioni ad uso diverso dall'abitazione il contratto si rinnova di sei anni in sei anni, salvo "
+                    "disdetta con lettera raccomandata almeno dodici mesi prima della scadenza. Per gli immobili adibiti ad "
+                    "attività alberghiere o teatrali il rinnovo è di nove anni in nove anni e la disdetta va data almeno "
+                    "diciotto mesi prima. Alla prima scadenza il locatore può negare il rinnovo solo per i motivi di legge.",
+          (("l392:28", "rispettivamente almeno 12 o 18 mesi prima della scadenza"), ("l392:28", "di nove anni in nove anni"),
+           ("l392:28", "soltanto per i motivi di cui all'articolo 29"))),),
+        togli=(("rimedi", r"almeno dodici mesi prima della scadenza; alla prima scadenza"),
+               ("termini", r"termini di validità della concessione")), motivo="seconda revisione, punto 6"),
     "di_retribuzioni": Correzione(aggiungi=_DI_LAVORO, togli=_TOGLI_DI_GENERICO, motivo="seconda revisione, punto 3"),
     "tfr": Correzione(aggiungi=_DI_LAVORO, togli=_TOGLI_DI_GENERICO, motivo="seconda revisione, n. 141"),
     "cpa_procedimento_di_ingiunzione": Correzione(aggiungi=(

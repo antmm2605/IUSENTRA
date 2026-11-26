@@ -1,6 +1,6 @@
 # Giuramento (prove)
 
-- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2736 c.c., art. 2737 c.c., art. 2738 c.c., art. 2739 c.c..

@@ -1,6 +1,6 @@
 # Parere legale scritto
 
-- ID: `ist-parere` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-parere` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** parere scritto: quesito, fatti, norme e giurisprudenza, soluzione, rischi e alternative.

@@ -1,6 +1,6 @@
 # Arbitro Bancario Finanziario (ABF)
 
-- ID: `ist-abf` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-abf` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo alla banca e, senza risposta soddisfacente, ricorso all'Arbitro Bancario Finanziario.

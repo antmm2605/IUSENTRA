@@ -1,6 +1,6 @@
 # Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
 
-- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:46
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2632 c.c., art. 2633 c.c., art. 2634 c.c., art. 2635 c.c..

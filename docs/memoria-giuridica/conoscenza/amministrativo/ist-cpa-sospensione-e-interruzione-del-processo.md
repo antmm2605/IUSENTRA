@@ -1,6 +1,6 @@
 # Sospensione e interruzione del processo
 
-- ID: `ist-cpa-sospensione-e-interruzione-del-processo` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 10:42
+- ID: `ist-cpa-sospensione-e-interruzione-del-processo` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 10:46
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 c.p.a., art. 80 c.p.a..
